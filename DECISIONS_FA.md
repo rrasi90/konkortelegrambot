@@ -1,7 +1,7 @@
 # ثبت تصمیم‌های پروژه AEL (DECISIONS)
 
 - **نسخه:** ۱ — ۵ نوامبر ۲۰۲۶
-- **سابقهٔ تصمیم‌های قبلی:** [docs/decisions/decision-log.md](docs/decisions/decision-log.md) (D1 تا D5) و **بخش ۱۹ نقشهٔ راه** [docs/roadmap/AEL_Master_Roadmap_FA_2026-11-05.md](docs/roadmap/AEL_Master_Roadmap_FA_2026-11-05.md) برای پیش‌فرض‌های تا-تعیین-نهایی.
+- **سابقهٔ تصمیم‌های قبلی:** [docs/archive/decisions/decision-log.md](docs/archive/decisions/decision-log.md) (D1 تا D5) و **بخش ۱۹ نقشهٔ راه** [docs/roadmap/AEL_Master_Roadmap_FA_2026-11-05.md](docs/roadmap/AEL_Master_Roadmap_FA_2026-11-05.md) برای پیش‌فرض‌های تا-تعیین-نهایی.
 
 | شناسه | تصمیم | دلیل | اثر | تاریخ |
 |---|---|---|---|---|

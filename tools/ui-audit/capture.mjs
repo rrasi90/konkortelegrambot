@@ -1,7 +1,7 @@
 /**
  * UI Audit Capture Harness — مأموریت تصویربرداری کامل AEL (§4-§6)
  * جدا از کد محصول. اجرا: node tools/ui-audit/capture.mjs [--viewport desktop|mobile|telegram] [--only name]
- * خروجی: artifacts/ui-audit/2026-11-11/screenshots/<viewport>/<page>/*.png + MANIFEST
+ * خروجی: .ael-work/ui-audit/2026-11-11/screenshots/<viewport>/<page>/*.png + MANIFEST
  */
 import { chromium } from 'playwright';
 import fs from 'node:fs';
@@ -9,7 +9,7 @@ import path from 'node:path';
 
 const BASE = 'http://127.0.0.1:3000/';
 const DATE = '2026-11-11';
-const ROOT = path.resolve('artifacts/ui-audit/' + DATE);
+const ROOT = path.resolve('.ael-work/ui-audit/' + DATE);
 const SHOTS = path.join(ROOT, 'screenshots');
 
 const VIEWPORTS = {

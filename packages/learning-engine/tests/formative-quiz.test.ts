@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { learningCourses } from '../../../apps/worker/src/learning-catalog';
 import { courseOverview, createQuiz, gradeFormativeAnswer, gradeFormativeQuiz, normalizeLearningTopicBlocks, projectFormativeQuestion } from '../src/formative-quiz';
 import type { LearningCourse } from '../src/formative-quiz';
-import { extractRecurrence } from '../../../scripts/extract-learning-recurrence.mjs';
-import { buildQuestionIndex } from '../../../scripts/build-question-index.mjs';
+import { extractRecurrence } from '../../../scripts/content/extract-learning-recurrence.mjs';
+import { buildQuestionIndex } from '../../../scripts/content/build-question-index.mjs';
 
 const course = learningCourses[0];
 const stats = learningCourses.find(item => item.id === 'statistics-foundations')!;

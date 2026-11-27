@@ -24,7 +24,7 @@
 ### به‌روزرسانی ۱۴ نوامبر ۲۰۲۶ (بعدازظهر) — «هیچ فصل بدون سؤال»
 
 - **۲۳۱ تست تألیفی فصل** در [src/data/chapterAuthoredQuestions.ts](src/data/chapterAuthoredQuestions.ts) اضافه شد؛ ۷۷ فصل از فصل‌های کلیدی ۱۴ کتاب که سؤال وابسته نداشتند، هرکدام ۳ تست چهارگزینه‌ای هم‌سطح آزمون گرفتند. کلید و تشریح فقط در رجیستری سرور (`apps/worker/src/data/client-bank-keys.server.ts` — مجموع ۴۷۰ کلید) است و `audit:miniapp` بدون افشای کلید می‌گذرد.
-- پوشش سؤال فصل‌ها با [scripts/audit-chapter-questions.mts](scripts/audit-chapter-questions.mts) ممیزی شد: ۱۰/۱۰ فصل برای همهٔ کتاب‌ها، صفر فصل خالی ([reports/chapter-question-audit.txt](reports/chapter-question-audit.txt)). تست پوشش جدید: [src/tests/chapterQuestionCoverage.test.ts](src/tests/chapterQuestionCoverage.test.ts).
+- پوشش سؤال فصل‌ها با [scripts/content/audit-chapter-questions.mts](scripts/content/audit-chapter-questions.mts) ممیزی شد: ۱۰/۱۰ فصل برای همهٔ کتاب‌ها، صفر فصل خالی ([docs/content-coverage/chapter-question-audit.txt](docs/content-coverage/chapter-question-audit.txt)). تست پوشش جدید: [src/tests/content/chapterQuestionCoverage.test.ts](src/tests/content/chapterQuestionCoverage.test.ts).
 - رفع خرابی محتوایی: فصل‌های «کانال توزیع» بازاریابی به‌اشتباه نمودار توزیع نرمال آماری می‌گرفتند ([TopicDiagramVisualizer.tsx](src/components/TopicDiagramVisualizer.tsx)).
 - باندل مینی‌اپ بازساخته و sync شد؛ محیط زندهٔ تلگرام همچنان باندل قدیمی را سرو می‌کند (بند ۱ بخش ۳).
  محیط اجرا: ویندوز (Git Bash)، `core.autocrlf=true`. این خط پایه روی کامیت `abba6c0` ثبت و به `origin/main` push شد. هیچ دیپلوی production انجام نشد: ورکر زنده هنوز باندل قدیمی `index-D8G2k1lT.js` را سرو می‌کند و پیش‌بررسی به‌دلیل دو secret غایب متوقف می‌شود.
@@ -40,7 +40,7 @@
 - **شناسنامه‌ها:** ۲۰۰ رکورد در [content/learning-evidence/question-index.json](content/learning-evidence/question-index.json)؛ فهرست [docs/ael-next/11_SOURCE_INVENTORY_FA.md](docs/ael-next/11_SOURCE_INVENTORY_FA.md). شمار نشان‌دهندهٔ پوشش کل کنکورها نیست.
 - **خطای ← مطالعه:** پیوند هر تمرین تألیفی به نکته/فرمول/مثال (`readingBlock`)؛ ارتباط با صفحهٔ کتاب کنکور تأیید نشده.
 - **شواهد تاریخی:** یک الگوی کاندید BCG (۱۴۰۲/818C/185 و ۱۴۰۵/319A/188) با وضعیت `trace_pending_review`؛ دو رکورد کشش تقاضا به‌دلیل تعارض از استخراج کنار گذاشته شدند ([content/learning-evidence/source-audit.json](content/learning-evidence/source-audit.json)).
-- **بازیابی کلیدهای تاریخی (۲۰۲۶-۱۱-۰۷):** اتحاد OCR + لایهٔ متن PDF، ۴۴۴۹ ورودی کلید (از ۳۸۶۸)؛ پوشش کامل کلید ۱۲ از ۱۵ سال؛ شواهد فقط محلی؛ [MISSING_ANSWER_RECOVERY_REPORT.md](docs/ael-implementation/MISSING_ANSWER_RECOVERY_REPORT.md) و [DATA_QUALITY_DASHBOARD.md](docs/ael-implementation/DATA_QUALITY_DASHBOARD.md)
+- **بازیابی کلیدهای تاریخی (۲۰۲۶-۱۱-۰۷):** اتحاد OCR + لایهٔ متن PDF، ۴۴۴۹ ورودی کلید (از ۳۸۶۸)؛ پوشش کامل کلید ۱۲ از ۱۵ سال؛ شواهد فقط محلی؛ [MISSING_ANSWER_RECOVERY_REPORT.md](docs/archive/ael-implementation/MISSING_ANSWER_RECOVERY_REPORT.md) و [DATA_QUALITY_DASHBOARD.md](docs/archive/ael-implementation/DATA_QUALITY_DASHBOARD.md)
 - **شبیه‌ساز استخری سرور:** با بستن اتمیک و تلاش مجدد (مهاجرت‌های ۰۰۱۷ و ۰۰۱۸، اعمال روی محیط مقصد جداست)؛ `contentOfficiality: scaled_pool` — بازسازی رسمی دفترچه ادعا نمی‌شود.
 - **آفلاین:** فایل HTML مستقل با ذخیره/پشتیبان/بازیابی نسخه‌دار و بدون کلید تصحیح؛ UI وضعیت `offline_unverified` را نشان می‌دهد و آزمون محرمانه در این فایل اجرا نمی‌شود.
 
@@ -60,7 +60,7 @@
 
 | شناسه | شرح | وضعیت |
 |---|---|---|
-| QA-01-F1 | چک‌های `--check` با `core.autocrlf=true` ویندوز به‌دلیل اختلاف CRLF/LF غلط شکست می‌خوردند | رفع شد: نرمال‌سازی EOL در [scripts/extract-learning-recurrence.mjs](scripts/extract-learning-recurrence.mjs) و [scripts/build-question-index.mjs](scripts/build-question-index.mjs) |
+| QA-01-F1 | چک‌های `--check` با `core.autocrlf=true` ویندوز به‌دلیل اختلاف CRLF/LF غلط شکست می‌خوردند | رفع شد: نرمال‌سازی EOL در [scripts/content/extract-learning-recurrence.mjs](scripts/content/extract-learning-recurrence.mjs) و [scripts/content/build-question-index.mjs](scripts/content/build-question-index.mjs) |
 | SEC-01-F1/F2/F3/F6 | دریبل demo وابسته به ENVIRONMENT، سقوط به MemoryStore، CORS wildcard، پذیرش auth_date آینده | **رفع شد در کد (SEC-02):** fail-closed پیش‌فرض + بستن دمو در production + فهرست سفید CORS + رد آینده؛ اعمال روی مقصد باقی است |
 | SEC-01-F4/F5 | توکن نشست بدون انقضا، محدودسازی نرخ per-isolate | باز — بستهٔ جدا |
 | R-009/R-025 | اختلاف موتور React/Worker و دو منبع حقیقت learner store | باز — در جریان مهاجرت |
@@ -78,7 +78,7 @@
 
 ## ۷. مأموریت AEL-implementation (P0 — ۵ نوامبر ۲۰۲۶)
 
-سند مادر نسخهٔ ۲٫۱ به مخزن منتقل شد ([docs/ael-implementation/](docs/ael-implementation/)). مرحلهٔ P0 انجام شد: اصلاح CI (کامیت `68c6c45`)، ایمن‌سازی importer و حذف تب توهمی (`0fd2271`)، آشتی PR و شاخه با ۱۸ تگ آرشیو (`454709b`). ممیزی کامل: [BASELINE_AUDIT.md](docs/ael-implementation/BASELINE_AUDIT.md). باقی‌ماندهٔ انسانی: تأیید CI روی مقصد، Branch Protection، بستن PRها، امضاهای محتوا. فازهای ۱–۸ در BACKLOG ثبت و پس از Gate P0 نوبت‌بندی می‌شوند.
+سند مادر نسخهٔ ۲٫۱ به مخزن منتقل شد ([docs/archive/ael-implementation/](docs/archive/ael-implementation/)). مرحلهٔ P0 انجام شد: اصلاح CI (کامیت `68c6c45`)، ایمن‌سازی importer و حذف تب توهمی (`0fd2271`)، آشتی PR و شاخه با ۱۸ تگ آرشیو (`454709b`). ممیزی کامل: [BASELINE_AUDIT.md](docs/archive/ael-implementation/BASELINE_AUDIT.md). باقی‌ماندهٔ انسانی: تأیید CI روی مقصد، Branch Protection، بستن PRها، امضاهای محتوا. فازهای ۱–۸ در BACKLOG ثبت و پس از Gate P0 نوبت‌بندی می‌شوند.
 
 
 ---
@@ -87,4 +87,4 @@
 - خط ورود PDF فعال: Scanner/Registry/MinerU 4.1.7 local/Classifier/Pairing/Archive محلی/Guard Fail-Closed در CI.
 - ۱۶ کلید پاسخ OCR کامل (middle_json)؛ ۱۵ دفترچه در صف OCR (قابل ازسرگیری: `npm run ael:pdf:ocr`).
 - **وضعیت حقوق:** همهٔ موارد `pending_review` و متن کامل فقط محلی است. تصمیم مالک برای انتشار یک اقدام انسانی است.
-- **ادغام:** به شاخهٔ اصلی با کامیت `08a1293` انجام شد. گزارش کامل: `docs/ael-implementation/AEL_313_REPAIR_AND_MERGE_REPORT.md`
+- **ادغام:** به شاخهٔ اصلی با کامیت `08a1293` انجام شد. گزارش کامل: `docs/archive/ael-implementation/AEL_313_REPAIR_AND_MERGE_REPORT.md`

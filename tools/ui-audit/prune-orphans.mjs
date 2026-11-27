@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = 'artifacts/ui-audit/2026-11-11';
+const ROOT = '.ael-work/ui-audit/2026-11-11';
 const SHOTS = path.join(ROOT, 'screenshots');
 const APPLY = process.argv.includes('--apply');
 

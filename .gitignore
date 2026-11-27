@@ -26,6 +26,10 @@ __pycache__/
 # Anki import raw data — 60MB+ deck files; only generated src/data output is committed
 /anki/
 /anki-extracted/
+*.anki2
+*.anki21b
+*.apkg
+*.colpkg
 dist-miniapp/
 
 # local dev-server pid
@@ -34,3 +38,22 @@ dist-miniapp/
 # scratch of running subagents
 .passB-tmp/
 supabase/.temp/
+
+# Local scratch, logs, and agent workdirs
+*.pid
+.open-design-install.log
+.superpowers/
+.freebuff/
+scratchpad/
+/*.zip
+
+# Python virtualenvs must never live inside repo paths
+.venv/
+venv/
+paddle-env/
+.ael-work/paddle-env/
+.ael-work/ui-audit/
+
+# Built HTML snapshots at root
+/AEL-MINIAPP-LIVE.html
+/AEL_OFFLINE_TEST.html

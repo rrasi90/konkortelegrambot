@@ -1,0 +1,29 @@
+# نقشهٔ مستندات پروژهٔ AEL
+
+این صفحه فهرست یکتای مستندات فعال مخزن را از گزارش‌های تاریخی تفکیک می‌کند. فایل‌های ریشه شامل [README.md](../README.md)، [AGENTS.md](../AGENTS.md)، [STATUS_FA.md](../STATUS_FA.md)، [BACKLOG_FA.md](../BACKLOG_FA.md) و [DECISIONS_FA.md](../DECISIONS_FA.md) هستند.
+
+## پوشه‌های فعال
+
+| پوشه | کاربرد | مرجع کلیدی |
+|---|---|---|
+| `docs/architecture/` | معماری هدف، مدل جامع آزمون و طراحی موتورها | [TARGET_ARCHITECTURE.md](architecture/TARGET_ARCHITECTURE.md) |
+| `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) |
+| `docs/api/` | قرارداد مسیرهای API و احراز هویت ورکر | [api.md](api/api.md) |
+| `docs/product/` | تعریف مسئله و بوم محصول | [product-brief.md](product/product-brief.md) |
+| `docs/roadmap/` | نقشهٔ راه جامع و اولویت‌های اجرا | [AEL_Master_Roadmap_FA_2026-11-05.md](roadmap/AEL_Master_Roadmap_FA_2026-11-05.md) |
+| `docs/operations/` | چک‌لیست آمادگی استقرار و راهنمای عملیاتی | [PRODUCTION_READINESS_CHECKLIST.md](operations/PRODUCTION_READINESS_CHECKLIST.md) |
+| `docs/deploy/` | دستورالعمل استقرار زنده و سناریوهای بازگشت | [ACTIVATION_RUNBOOK_20261103.md](deploy/ACTIVATION_RUNBOOK_20261103.md) |
+| `docs/security/` | ممیزی‌های امنیتی و مرز تحویل محتوا | [SECURITY_AUDIT.md](security/SECURITY_AUDIT.md) |
+| `docs/ael-content/` | چرخهٔ ممیزی درس‌به‌درس و دفتر وضعیت درس‌ها | [COURSE_AUDIT_ROADMAP.md](ael-content/COURSE_AUDIT_ROADMAP.md) |
+| `docs/ael-next/` | راهنماهای اجرایی مسیر یادگیری، منابع و پذیرش | [00_START_HERE_FA.md](ael-next/00_START_HERE_FA.md) |
+| `docs/content-coverage/` | پوشش کتاب‌ها، فصل‌ها و ثبت کدهای آزمون | [BOOKS-COVERAGE.md](content-coverage/BOOKS-COVERAGE.md) |
+| `docs/exam-ocr/` | خروجی OCR دفترچه‌ها برای خط استیجینگ آزمون | — |
+
+## پوشه‌های متصل به اسکریپت‌ها و تست‌ها
+
+- پوشه‌های `docs/ael-implementation/v2/` و `docs/ael-implementation/v3/` — دفترهای پیگیری و شواهد کنترل‌شده با اسکریپت‌های `v2:*` و تست‌های `src/tests/v2/` و `src/tests/v3/`.
+- پوشه‌های `docs/phase-1/` تا `docs/phase-3/` — ماتریس‌های پایهٔ متصل به `npm run validate:phase1` و `scripts/qa/engine-parity-harness.mts`.
+
+## بایگانی تاریخی (`docs/archive/`)
+
+همهٔ گزارش‌های نقطه‌ای، مأموریت‌های پایان‌یافته، بررسی‌های قدیمی و اسناد فازهای تکمیل‌شده زیر `docs/archive/` نگهداری می‌شوند (`missions`، `audit`، `status`، `plans`، `phase-4`، `phase-5`، `reports` و `ael-implementation`). شواهد باینری و لاگ‌های قدیمی پیش از پاکسازی در تگ گیت `archive/pre-cleanup-2026-11` حفظ شده‌اند.

@@ -46,3 +46,33 @@ The user journey and feature expansion spec is `docs/design/USER_JOURNEY_AND_FEA
 When approved, the plan's constraints apply: four top-level destinations (امروز، مطالعه، تمرین، پیشرفت), settings in the header, one card system, radius 12/8/pill, no decorative gradients. The HTML prototype `docs/design/prototypes/ael-today-v2.html` is the visual reference for the new palette.
 
 Do not change engine, data, API, auth or storage shape as part of a UI change. See `.agents/skills/README.md` for skill sources, versions and licenses.
+
+## Repository layout & hygiene
+
+Keep the repo root lean. Never place scratch scripts, binary dumps, logs, ZIP archives, or Python virtual environments in the repo root or tracked directories:
+
+- `src/` — React 19 mini-app source (`src/components/`, `src/data/`, `src/engine/`, `src/import/`, `src/utils/`, `src/tests/{engine,content,exams,security,v2,v3}/`).
+- `apps/` — Deployable apps (`apps/worker/` Hono Cloudflare Worker + server key registry, `apps/miniapp/` synced Vite bundle, `apps/pages/` public entry).
+- `packages/` — Shared TypeScript packages (`contracts`, `learning-engine`, `utils`).
+- `content/` — Structured curriculum, knowledge graph, evidence JSON/JSONL, and OCR staging (no raw `.anki2`/`.apkg`/`.colpkg` binaries or unused media screenshots).
+- `scripts/` — Organized by domain: `build/`, `content/`, `exams/`, `db/`, `qa/`, `lib/`, `v2/`.
+- `tools/` — Specialized offline adapter and exam/UI audit tools (`content-coverage`, `course-audit`, `exam-import`, `offline`, `ui-audit` outputting to `.ael-work/ui-audit/`).
+- `docs/` — Active documentation indexed in `docs/README.md`; historical reports belong under `docs/archive/`.
+- `.ael-work/` — Local gitignored workspace for PDF/OCR/UI-audit artifacts (keep Python venvs outside the repo).
+
+## Skill routing by area
+
+Before editing any area, load the matching repo skill (`.agents/skills/`) and global skill (`~/.gemini/config/skills/`), plus `Cloudflare` / `Supabase` plugins when installed:
+
+| Area | Primary skills |
+|---|---|
+| UI / CSS / Components (`src/components/`, `src/styles/`, `apps/pages/`) | `.agents/skills/elite-frontend-ux`, `.agents/skills/modern-web-guidance`, `react-expert`, `better-interface`, `fixing-accessibility` |
+| Persian copy & RTL (`src/`, `content/`, `docs/`) | `.agents/skills/persian-writing`, `persian-prose-humanizer`, `pol-persian-rtl-qa` |
+| Telegram Mini App & Bot (`src/utils/telegramBridge.ts`, `scripts/qa/telegram-bot-service.mjs`) | `.agents/skills/telegram-miniapp` |
+| Flashcards & Curriculum (`src/data/`, `content/learning-*`) | `.agents/skills/cognitive-flashcards`, `.agents/skills/flashcard-reasoning` |
+| Shared Packages & Engine (`packages/*`, `src/engine/`) | `typescript-pro`, `architecture-designer`, `legacy-modernizer` |
+| Cloudflare Worker API (`apps/worker/`, `wrangler.jsonc`) | `api-designer`, `debugging-wizard`, `security-reviewer`, Cloudflare plugin |
+| Database & Migrations (`supabase/`) | `postgres-pro`, `database-optimizer`, `sql-pro`, Supabase plugin |
+| Tests & E2E (`src/tests/`, `apps/*/tests/`, `packages/*/tests/`, `scripts/qa/`) | `test-master`, `playwright-expert` |
+| Python / OCR Pipelines (`tools/exam-import/`, `scripts/exams/*.py`) | `python-pro`, `managing-python-dependencies` |
+

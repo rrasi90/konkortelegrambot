@@ -392,7 +392,7 @@ AEL نباید به این موارد تبدیل شود یا چنین ادعاه
 
 ### واقعیت پوشش محتوای آزمون
 
-بر اساس [ممیزی پوشش آزمون دکتری](docs/status/phd-coverage-audit-2026-11.md):
+بر اساس [ممیزی پوشش آزمون دکتری](docs/archive/status/phd-coverage-audit-2026-11.md):
 
 - ۱۵ دفترچهٔ ثبت‌شده مربوط به **آزمون کارشناسی ارشد مدیریت، کد ۱۱۴۲، سال‌های ۱۳۹۱ تا ۱۴۰۵** هستند.
 - از مجموع ۴٬۴۸۰ سؤال اعلام‌شده در این دفترچه‌ها، ۹۶ سؤال در بانک سالانه ثبت شده است؛ پوشش آرشیو ارشد حدود **۱٫۹٪** است.
@@ -452,8 +452,8 @@ konkortelegrambot/
 │   ├── seeds/                    # داده‌های اولیه
 │   └── tests/                    # تست‌های یکپارچگی دیتابیس
 │
-├── scripts/                      # تست، استخراج، اعتبارسنجی و عملیات
-├── docs/                         # معماری، API، ممیزی و نقشهٔ راه
+├── scripts/                      # اسکریپت‌های دسته‌بندی‌شده (build, content, exams, db, qa, lib, v2)
+├── docs/                         # معماری، طراحی، API، عملیات و بایگانی (docs/archive/)
 ├── .github/workflows/            # CI و مسیر GitHub Pages
 ├── package.json
 └── package-lock.json
@@ -476,7 +476,7 @@ flowchart TD
 
 ### نکتهٔ معماری دربارهٔ دو موتور
 
-در حال حاضر React از `src/engine/aelEngine.ts` استفاده می‌کند و Worker از پکیج `packages/learning-engine`. اسکریپت `scripts/engine-parity-harness.mts` تعدادی سناریوی قطعی را بین این دو مسیر مقایسه می‌کند؛ این تست، به‌تنهایی اثبات‌کنندهٔ یکپارچگی کامل تمام مصرف‌کنندگان، داده‌ها یا وضعیت یادگیرنده نیست. یکپارچه‌سازی کامل موتور و محتوا از کارهای باز معماری است.
+در حال حاضر React از `src/engine/aelEngine.ts` استفاده می‌کند و Worker از پکیج `packages/learning-engine`. اسکریپت `scripts/qa/engine-parity-harness.mts` تعدادی سناریوی قطعی را بین این دو مسیر مقایسه می‌کند؛ این تست، به‌تنهایی اثبات‌کنندهٔ یکپارچگی کامل تمام مصرف‌کنندگان، داده‌ها یا وضعیت یادگیرنده نیست. یکپارچه‌سازی کامل موتور و محتوا از کارهای باز معماری است.
 
 ---
 
@@ -546,14 +546,14 @@ Vite روی پورت **۳۰۰۰** اجرا می‌شود:
 |---|---|
 | `npm run typecheck` | بررسی TypeScript کل پروژه |
 | `npm test` | اجرای تست‌های Vitest |
-| `npx tsx scripts/engine-parity-harness.mts` | مقایسهٔ سناریوهای منتخب دو مسیر Engine |
+| `npx tsx scripts/qa/engine-parity-harness.mts` | مقایسهٔ سناریوهای منتخب دو مسیر Engine |
 | `npm run validate:content` | اعتبارسنجی بسته‌های محتوایی |
 | `npm run build:worker` | Build/Typecheck مربوط به Worker |
 | `npm run audit:miniapp` | اسکن Assetهای واقعی Mini App و بررسی تنظیمات Wrangler |
 | `npm run audit:client-bundle` | اسکن خروجی عمومی و کنترل حضور فایل‌های مجاز |
 | `npx --yes wrangler deploy --dry-run --config apps/worker/wrangler.jsonc` | اعتبارسنجی بستهٔ Worker بدون انتشار |
 | `npm run test:db` | اجرای تازه، Replay با Ledger، کنترل Drift و Backup/Restore روی PostgreSQL توکار |
-| `node scripts/e2e-miniapp.mjs` | اجرای سناریوهای E2E با Chrome؛ ابتدا سرور محلی را در ترمینال جداگانه با `npm run dev:miniapp` اجرا کنید. |
+| `node scripts/qa/e2e-miniapp.mjs` | اجرای سناریوهای E2E با Chrome؛ ابتدا سرور محلی را در ترمینال جداگانه با `npm run dev:miniapp` اجرا کنید. |
 
 ### آزمون مرورگر E2E
 
@@ -564,7 +564,7 @@ Vite روی پورت **۳۰۰۰** اجرا می‌شود:
 npm run dev:miniapp
 
 # Terminal 2
-node scripts/e2e-miniapp.mjs
+node scripts/qa/e2e-miniapp.mjs
 ```
 
 در Windows مسیر پیش‌فرض Chrome روی `C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe` است؛ در صورت نصب در مسیر دیگر، مقدار `CHROME_PATH` را تنظیم کنید.
@@ -713,7 +713,7 @@ curl -i https://adaptive-exam-worker.ael-worker.workers.dev/api/health
 
 ### هشدار دربارهٔ سرویس Polling قدیمی
 
-اسکریپت `npm run bot`، یعنی `scripts/telegram-bot-service.mjs`، برای Long Polling است و هنگام شروع، Webhook را حذف می‌کند تا بتواند از `getUpdates` استفاده کند. آن را هم‌زمان با Webhook Production اجرا نکنید؛ ممکن است اتصال ورودی ربات را مختل کند. برای مسیر Worker، Webhook باید با روش امن و مستندشده مدیریت شود.
+اسکریپت `npm run bot`، یعنی `scripts/qa/telegram-bot-service.mjs`، برای Long Polling است و هنگام شروع، Webhook را حذف می‌کند تا بتواند از `getUpdates` استفاده کند. آن را هم‌زمان با Webhook Production اجرا نکنید؛ ممکن است اتصال ورودی ربات را مختل کند. برای مسیر Worker، Webhook باید با روش امن و مستندشده مدیریت شود.
 
 ---
 
@@ -832,19 +832,20 @@ git push -u origin feat/short-description
 |---|---|
 | [مرجع API](docs/api/api.md) | مسیرها، ورودی‌ها، خروجی‌ها و قواعد احراز هویت |
 | [ستون فقرات مسئله و راه‌حل محصول](docs/product/product-brief.md) | صورت‌بندی مسئلهٔ مرور جزیره‌ای و حلقهٔ تشخیص تا ترمیم |
-| [معماری هدف](TARGET_ARCHITECTURE.md) | معماری مقصد و برنامهٔ حذف دوگانگی React و Worker |
-| [برنامه‌ریز تطبیقی](ADAPTIVE_PLANNER.md) | منطق اولویت‌بندی، محدودیت زمان و تولید برنامهٔ روزانه |
-| [کاتالوگ سنجه‌های یادگیری](docs/phase-4/LEARNING_ANALYTICS_METRICS.md) | تعریف ۱۳ سنجهٔ مبتنی بر شواهد و محدودیت‌های تفسیر آن‌ها |
-| [دروازهٔ پذیرش فاز ۵](docs/phase-5/PHASE_5_EXECUTION_TRACKER.md) | وضعیت شواهد تست، آمادگی عملیاتی و تصمیم NO-GO / DEFER |
-| [راهنمای ایجنت‌ها](AGENT_INSTRUCTIONS.md) | راهنمای عملیاتی و فنی ایجنت‌ها؛ جزئیات استقرار را با Runbook جدید تطبیق دهید |
+| [معماری هدف](docs/architecture/TARGET_ARCHITECTURE.md) | معماری مقصد و برنامهٔ حذف دوگانگی React و Worker |
+| [برنامه‌ریز تطبیقی](docs/architecture/ADAPTIVE_PLANNER.md) | منطق اولویت‌بندی، محدودیت زمان و تولید برنامهٔ روزانه |
+| [کاتالوگ سنجه‌های یادگیری](docs/archive/phase-4/LEARNING_ANALYTICS_METRICS.md) | تعریف ۱۳ سنجهٔ مبتنی بر شواهد و محدودیت‌های تفسیر آن‌ها |
+| [دروازهٔ پذیرش فاز ۵](docs/archive/phase-5/PHASE_5_EXECUTION_TRACKER.md) | وضعیت شواهد تست، آمادگی عملیاتی و تصمیم NO-GO / DEFER |
+| [راهنمای عملیاتی و استقرار](docs/operations/DEPLOYMENT_HANDBOOK_FA.md) | راهنمای فنی ایجنت‌ها؛ جزئیات استقرار را با Runbook جدید تطبیق دهید |
 | [Runbook فعال‌سازی ۳ نوامبر ۲۰۲۶](docs/deploy/ACTIVATION_RUNBOOK_20261103.md) | شواهد انتشار زنده، مانع‌ها و گام‌های باقی‌مانده |
-| [ممیزی یادگیری و محصول](docs/status/learning-audit-2026.md) | ممیزی محتوا، موتور و تجربهٔ محصول |
-| [ممیزی پوشش دکتری](docs/status/phd-coverage-audit-2026-11.md) | پوشش واقعی، کدهای آزمون و شکاف‌های دفترچه |
-| [چک‌لیست آمادگی Production](PRODUCTION_READINESS_CHECKLIST.md) | ارزیابی آمادگی استقرار |
-| [ممیزی امنیت](SECURITY_AUDIT.md) | یافته‌ها و محدودیت‌های امنیتی |
-| [گزارش E2E](E2E_TEST_REPORT.md) | شواهد تست انتها‌به‌انتها |
-| [گزارش Engine Parity](ENGINE_PARITY_REPORT.md) | مقایسهٔ سناریوهای موتور |
-| [اعتبارسنجی محتوای علمی](SCIENTIFIC_CONTENT_VALIDATION.md) | روش و وضعیت بررسی محتوای علمی |
+| [ممیزی یادگیری و محصول](docs/archive/status/learning-audit-2026.md) | ممیزی محتوا، موتور و تجربهٔ محصول |
+| [ممیزی پوشش دکتری](docs/archive/status/phd-coverage-audit-2026-11.md) | پوشش واقعی، کدهای آزمون و شکاف‌های دفترچه |
+| [چک‌لیست آمادگی Production](docs/operations/PRODUCTION_READINESS_CHECKLIST.md) | ارزیابی آمادگی استقرار |
+| [ممیزی امنیت](docs/security/SECURITY_AUDIT.md) | یافته‌ها و محدودیت‌های امنیتی |
+| [گزارش E2E](docs/archive/reports/E2E_TEST_REPORT.md) | شواهد تست انتها‌به‌انتها |
+| [گزارش Engine Parity](docs/archive/reports/ENGINE_PARITY_REPORT.md) | مقایسهٔ سناریوهای موتور |
+| [اعتبارسنجی محتوای علمی](docs/archive/reports/SCIENTIFIC_CONTENT_VALIDATION.md) | روش و وضعیت بررسی محتوای علمی |
+| [فهرست جامع مستندات](docs/README.md) | نقشهٔ پوشه‌های فعال و آرشیو مستندات پروژه |
 | [نقشهٔ اجرایی ممیزی درس‌ها v2.0](docs/ael-content/COURSE_AUDIT_ROADMAP.md) | چرخهٔ ۱۲مرحله‌ای ممیزی هر درس، معیارهای پذیرش و فاز ممیزی دفترچه‌ها |
 | [دفتر پیگیری ممیزی درس‌ها](docs/ael-content/COURSE_AUDIT_LEDGER.json) | وضعیت زندهٔ هر درس (ترتیب، درس فعال، شواهد، PR و CI) — با هر «ادامه بده» یک درس |
 

@@ -7,7 +7,7 @@ import path from 'node:path';
 import { chromium } from 'playwright';
 
 const DATE_STR = '2026-11-12';
-const ROOT = path.resolve('artifacts/ui-audit/2026-11-11');
+const ROOT = path.resolve('.ael-work/ui-audit/2026-11-11');
 const SHOTS = path.join(ROOT, 'screenshots');
 const BASE = 'http://127.0.0.1:3000/';
 

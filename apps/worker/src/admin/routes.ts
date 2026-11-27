@@ -513,7 +513,7 @@ export function createAdminRouter(deps: AdminDeps) {
       const adapter = String(job.adapter);
       if (adapter === 'pdf_text' || adapter === 'docx') {
         await deps.adminStore!.updateIngestionJob(jobId, { status: 'awaiting_external', heartbeat: true });
-        return c.json({ ok: true, processed: true, jobId, status: 'awaiting_external', reason: 'پردازش این فرمت در Runner خارجی (scripts/run-ingestion-jobs.mts) انجام می‌شود.' });
+        return c.json({ ok: true, processed: true, jobId, status: 'awaiting_external', reason: 'پردازش این فرمت در Runner خارجی (scripts/content/run-ingestion-jobs.mts) انجام می‌شود.' });
       }
       if (adapter === 'pdf_scanned_ocr') {
         // ADR-005: OCR پولی خاموش؛ Provider دستی → صف بازبینی انسانی

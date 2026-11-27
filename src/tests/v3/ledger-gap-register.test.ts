@@ -8,7 +8,7 @@ import {
   loadValidations,
   validateGapRegister,
   validateLedger,
-} from '../../../scripts/ledger-gap-reconcile.mts';
+} from '../../../scripts/qa/ledger-gap-reconcile.mts';
 
 describe('Ledger / Gap Register reconciliation (v5 §3)', () => {
   const { ledger, gap } = loadValidations();

@@ -284,7 +284,7 @@
 
 | شناسه | اولویت | خروجی | وضعیت |
 |---|---|---|---|
-| AEL-000 | P0 | Snapshot و Baseline Audit | **آمادهٔ بازبینی** (docs/ael-implementation/BASELINE_AUDIT.md) |
+| AEL-000 | P0 | Snapshot و Baseline Audit | **آمادهٔ بازبینی** (docs/archive/ael-implementation/BASELINE_AUDIT.md) |
 | AEL-001 | P0 | Fix TypeScript Worker build | **آمادهٔ بازبینی** — کامیت 68c6c45؛ ماتریس محلی ۱۱/۱۱ سبز؛ تأیید Actions = HUMAN-1 |
 | AEL-002 | P0 | Branch Protection | BLOCKED_BY_GITHUB_PERMISSION — HUMAN-2 |
 | AEL-003 | P0 | PR/Branch reconciliation | **آمادهٔ بازبینی** — PR#1/#3/#4 تصمیم‌گرفته؛ ۱۸ تگ آرشیو؛ بستن PRها = HUMAN-3 |

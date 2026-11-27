@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const p = path.resolve('artifacts/ui-audit/2026-11-11/MANIFEST.csv');
+const p = path.resolve('.ael-work/ui-audit/2026-11-11/MANIFEST.csv');
 const raw = fs.readFileSync(p, 'utf8');
 
 function parseCsv(text) {
