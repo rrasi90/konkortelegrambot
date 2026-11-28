@@ -66,12 +66,16 @@ describe('قرارداد بانک سؤالات (Phase 2)', () => {
     expect(all.every((q) => !q.questionText.includes('placeholder'))).toBe(true);
   });
 
-  it('هر آیتم traced ارجاع منبع کامل، حداقل ۲ گزینه و پاسخ صحیح در بازه دارد', () => {
+  it('هر آیتم traced ارجاع منبع کامل، حداقل ۲ گزینه و پاسخ صحیح در بازه دارد (کلید NEEDS_SOURCE فیلد ندارد)', () => {
     for (const q of [...phd.questions, ...arshad.questions]) {
       expect(q.sourceReference.length, q.id).toBeGreaterThan(10);
       expect(q.options.length, q.id).toBeGreaterThanOrEqual(2);
-      expect(q.correctOption, q.id).toBeGreaterThanOrEqual(0);
-      expect(q.correctOption, q.id).toBeLessThan(q.options.length);
+      // سیاست ۱۴۰۵/۰۹: مدخل بدون کلید رسمی فیلد correctOption ندارد (NEEDS_SOURCE
+      // ثبت‌شده در سند ورود)؛ اگر فیلد هست باید در بازهٔ گزینه‌ها باشد.
+      if (q.correctOption !== undefined) {
+        expect(q.correctOption, q.id).toBeGreaterThanOrEqual(0);
+        expect(q.correctOption, q.id).toBeLessThan(q.options.length);
+      }
       expect(q.questionText.length, q.id).toBeGreaterThan(5);
     }
   });

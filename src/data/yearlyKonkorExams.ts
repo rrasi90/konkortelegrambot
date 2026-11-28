@@ -3,6 +3,7 @@ import { EXAM_ARCHIVE_IMPORTED_QUESTIONS } from './examArchiveImported';
 import { EXAM_ARCHIVE_PERSIAN_QUESTIONS } from './examArchivePersian';
 import { EXAM_ARCHIVE_DERIVED_QUESTIONS } from './examArchiveDerived';
 import { EXAM_ARCHIVE_DOCX_QUESTIONS } from './examArchiveDocx';
+import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from './phdExamArchiveDocx';
 
 export type KonkorCourseSectionId =
   | 'english'
@@ -24,7 +25,10 @@ export type KonkorCourseSectionId =
   /** درس «اصول و مبانی نشر» فقط در دفترچهٔ ۱۳۹۶ آمده است و در مدل ۱۶درسی امروز جایی ندارد. */
   | 'publishing'
   /** «حسابداری دولتی» نیز بخش مستقل دفترچه‌های ۱۳۹۱ تا ۱۳۹۳ است و در مدل امروز ادغام‌شدنی نیست. */
-  | 'governmental_accounting';
+  | 'governmental_accounting'
+  /** بخش‌های مخصوص دفترچه‌های دکتری: استعداد تحصیلی و دروس تخصصی ترکیبی چتری (۲۱۶۲). */
+  | 'phd_aptitude'
+  | 'phd_specialized';
 
 export interface BookletSubjectRange {
   sectionId: KonkorCourseSectionId;
@@ -103,6 +107,8 @@ export const KONKOR_COURSE_SECTIONS: {
 export const LEGACY_KONKOR_COURSE_SECTIONS: { id: KonkorCourseSectionId; title: string }[] = [
   { id: 'publishing', title: 'اصول و مبانی نشر' },
   { id: 'governmental_accounting', title: 'حسابداری دولتی' },
+  { id: 'phd_aptitude', title: 'آزمون استعداد تحصیلی دکتری' },
+  { id: 'phd_specialized', title: 'دروس تخصصی دکتری مدیریت (بخش‌های ترکیبی چتری)' },
 ];
 
 export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
@@ -613,11 +619,12 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
  * ============================================================================ */
 
 /**
- * پایهٔ پیش از docx — مدخل‌های کوری‌شدهٔ دستی و سه آرشیو generated قدیمی‌تر.
- * برای ابزارهای ورود منتشر می‌شود تا نگاشت دقیق «گرهٔ دانشی/منبع طراحی»
- * مدخل‌های جایگزین‌شده گم نشود؛ مصرف نهایی بانک همان `YEARLY_KONKOR_QUESTIONS` است.
+ * پایهٔ پیش از docx — مدخل‌های کوری‌شدهٔ دستی و آرشیوهای generated قدیمی‌تر.
+ * در انتهای همین فایل پس از محاسبهٔ اولویت‌ها به‌صورت فیلترشده export می‌شود
+ * (مدخل‌هایی که نسخهٔ docx جایگزین‌شان کرده و کلیدشان هم بازنشسته شده، نباید در
+ * دیدِ auditِ بانک کلاینت بیایند)؛ مصرف نهایی بانک همان `YEARLY_KONKOR_QUESTIONS` است.
  */
-export const YEARLY_KONKOR_BASE_QUESTIONS: YearlyKonkorQuestion[] = [
+const YEARLY_KONKOR_BASE_ALL: YearlyKonkorQuestion[] = [
   /* ------------------------------------------------------------------------
    * کنکور کارشناسی ارشد مدیریت سال ۱۳۹۱ — کد 103D (به ترتیب شماره سؤال دفترچه)
    * ------------------------------------------------------------------------ */
@@ -3734,7 +3741,38 @@ const supersededByDocx = (question: YearlyKonkorQuestion): boolean =>
   question.bookletQuestionNumber !== undefined &&
   DOCX_OVERRIDE_KEYS.has(`${question.examYear}|${question.bookletQuestionNumber}`);
 
+/**
+ * اولویت docx دکتری: نسخهٔ Word رسمی مالک بر مدخل‌های قدیمی OCR همین دفترچه
+ * (زبان ۱۴۰۳/۱۴۰۴ و نمونه‌های تخصصی ۲۱۰/۲۱۱) روی «سال + نقش دفترچه + شماره»
+ * می‌چربد؛ شناسه‌های جدید کدآگاه‌اند (q.phd<کد>.<سال>.<کد کنترل>.<n>) و سایر
+ * مدخل‌های دکتری (۱۳۹۴ تا ۱۴۰۲ منتخب، ۱۴۰۵ زبان) دست‌نخورده می‌مانند.
+ */
+const phdRoleOf = (question: YearlyKonkorQuestion): 'english' | 'specialized' =>
+  question.courseSectionId === 'english' ? 'english' : 'specialized';
+
+const PHD_DOCX_COVERED = new Set(
+  PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.map(
+    (question) => `${question.examYear}|${phdRoleOf(question)}|${question.bookletQuestionNumber}`,
+  ),
+);
+
+const supersededByPhdDocx = (question: YearlyKonkorQuestion): boolean =>
+  /^q\.phd\d{4}\.\d+$/.test(String(question.id)) &&
+  question.bookletQuestionNumber !== undefined &&
+  PHD_DOCX_COVERED.has(`${question.examYear}|${phdRoleOf(question)}|${question.bookletQuestionNumber}`);
+
+/**
+ * پایهٔ قابل‌دیدِ ابزارها: مدخل‌های بازنشستهٔ دکتری (کلیدشان منتقل و رکوردشان
+ * جایگزین شده) از این نمای ابزاری هم حذف می‌شوند تا audit بانک کلاینت آن‌ها را
+ * «سؤال بی‌کلید» نبیند. مدخل‌های بازنشستهٔ ارشد می‌مانند چون شناسه‌شان با نسخهٔ
+ * docx یکی است و کلید سطح شناسه موجود است.
+ */
+export const YEARLY_KONKOR_BASE_QUESTIONS: YearlyKonkorQuestion[] = YEARLY_KONKOR_BASE_ALL.filter(
+  (question) => !supersededByPhdDocx(question),
+);
+
 export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
   ...EXAM_ARCHIVE_DOCX_QUESTIONS,
-  ...YEARLY_KONKOR_BASE_QUESTIONS.filter((question) => !supersededByDocx(question)),
+  ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+  ...YEARLY_KONKOR_BASE_ALL.filter((question) => !supersededByDocx(question) && !supersededByPhdDocx(question)),
 ];

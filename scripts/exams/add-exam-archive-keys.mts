@@ -34,13 +34,14 @@ interface Sidecar {
   keys: Record<string, SidecarEntry>;
 }
 
-/** کلیدهای واردشده انگلیسی، فارسی بازبینی‌شده، استنباطی، docx مالک و تأییدشدهٔ رسمی؛
- *  ترتیب merge از ضعیف به قوی است: تأیید رسمیِ مستقل بر کلید docx می‌چربد. */
+/** کلیدهای واردشده انگلیسی، فارسی بازبینی‌شده، استنباطی، docx مالک، دکتری docx و
+ *  تأییدشدهٔ رسمی؛ ترتیب merge از ضعیف به قوی است: تأیید رسمیِ مستقل بر docx می‌چربد. */
 const sidecarPaths = [
   join(root, 'apps', 'worker', 'src', 'data', 'exam-archive-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-persian-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-derived-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-docx-keys.json'),
+  join(root, 'apps', 'worker', 'src', 'data', 'exam-phd-docx-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-confirmed-keys.json'),
 ];
 
@@ -63,6 +64,7 @@ const derived = new Set([
   'examArchiveDerived',
   'examArchiveConfirmed',
   'examArchiveDocx',
+  'examArchivePhdDocx',
 ]);
 
 const registry = readFileSync(registryPath, 'utf8');
@@ -74,6 +76,17 @@ const registry = readFileSync(registryPath, 'utf8');
  */
 const staleIds = new Set<string>();
 const staleCurated = new Map<string, { explanation?: string; trapNote?: string }>();
+// مدخل‌های بازنشستهٔ سند ورود دکتری: نسخهٔ docx کدآگاه جایگزین‌شان شده و مقدار کلید
+// رسمی‌شان به مدخل جدید منتقل شده است؛ رکورد قدیمی از هر بانکی باید برود —
+// اما فقط وقتی هنوز در رجیستری هست، تا اجرای دوباره شمارش manifest را نلغزد.
+const registryIdsPresent = new Set([...registry.matchAll(ENTRY)].map((match) => match[1]));
+const retiredPath = join(root, 'apps', 'worker', 'src', 'data', 'exam-phd-docx-retired.json');
+if (existsSync(retiredPath)) {
+  const retired = JSON.parse(readFileSync(retiredPath, 'utf8')) as { ids: string[] };
+  for (const id of retired.ids) {
+    if (registryIdsPresent.has(id)) staleIds.add(id);
+  }
+}
 for (const match of registry.matchAll(ENTRY)) {
   const [, id, bank] = match;
   if (bank === 'security-canary') continue;
@@ -131,6 +144,7 @@ const bankComments: Record<string, string> = {
   examArchiveDerived: 'کلید استنباطی بدون پاسخنامه',
   examArchiveConfirmed: 'کلید رسمی تأییدشده با استنتاج مستقل',
   examArchiveDocx: 'کلید فایل Word رسمی مالک و شاهد بازیابی‌شده (توافق یا تک‌منبع)',
+  examArchivePhdDocx: 'کلید فایل Word رسمی دکتری مالک یا کلید رسمی منتقل‌شده از مدخل قدیمی هم‌ارز',
 };
 
 const block = [

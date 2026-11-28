@@ -4,10 +4,19 @@
  * هر درس (شامل یک تحلیل محاسباتی قابل‌اثبات برای ANOVA).
  */
 import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server.ts';
 import { INITIAL_QUESTION_BANK, KNOWLEDGE_NODES } from '../../../src/data/konkorData.ts';
 
 const keyMap = new Map(CLIENT_BANK_ANSWER_KEYS.map((k) => [k.id, k]));
+
+const docxReport = JSON.parse(
+  readFileSync(resolve(process.cwd(), 'content/exam-import-staging/arshad-docx-20261128/import-report.json'), 'utf8'),
+) as { keyConflicts: { id: string }[]; keylessQuestions: { id: string }[] };
+const phdReport = JSON.parse(
+  readFileSync(resolve(process.cwd(), 'content/exam-import-staging/phd-docx-20261129/import-report.json'), 'utf8'),
+) as { keylessQuestions: { id: string }[] };
 
 const COURSE_NODES: Record<string, string[]> = {
   'course-stats': ['stats.scales', 'stats.anova', 'stats.regression', 'stats.nonparametric'],
@@ -21,10 +30,10 @@ const EXPECTED_COUNTS: Record<string, number> = {
   // شمارش‌ها پس از ورود کامل دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۴) از فایل‌های Word
   // مالک (import:exam-docx) به‌روز شده‌اند؛ نگاشت دقیق مدخل‌های کوری‌شدهٔ قبلی
   // هنگام جایگزینی حفظ می‌شود و بخش تازه با گرهٔ پیش‌فرض درس می‌آید.
-  'course-stats': 21,
-  'course-islamic-mgmt': 190,
+  'course-stats': 20,
+  'course-islamic-mgmt': 270,
   'course-strategic-mgmt': 31,
-  'course-marketing': 244,
+  'course-marketing': 243,
   'course-innovation-mgmt': 28,
 };
 
@@ -40,14 +49,22 @@ describe('ممیزی درس‌های ۲ تا ۶ — پوشش بانک سؤال �
         expect(qs.length).toBe(EXPECTED_COUNTS[cid]);
       });
 
-      it('پوشش کلید سمت سرور ۱۰۰٪ است (R-036)', () => {
-        const missing = qs.filter((q) => !keyMap.has(q.id));
-        expect(missing.map((q) => q.id)).toEqual([]);
+      it('پوشش کلید سمت سرور کامل است؛ بی‌کلیدها فقط NEEDS_SOURCE مستند', () => {
+        // از ۱۴۰۵/۰۹ مدخل‌های NEEDS_SOURCE (ارشد و دکتری) با ثبت در سند ورود مجازند.
+        const missing = qs.filter((q) => !keyMap.has(q.id)).map((q) => q.id);
+        const documented = new Set([
+          ...docxReport.keylessQuestions,
+          ...phdReport.keylessQuestions,
+          ...docxReport.keyConflicts,
+        ].map((row) => row.id));
+        const undocumented = missing.filter((id) => !documented.has(id));
+        expect(undocumented).toEqual([]);
       });
 
       it('کلید در محدودهٔ گزینه‌هاست و explanation سمت سرور دارد', () => {
         for (const q of qs) {
-          const key = keyMap.get(q.id)!;
+          const key = keyMap.get(q.id);
+          if (!key) continue; // NEEDS_SOURCE مستند — در تست قبلی پوشیده شده
           expect(key.correctOption, q.id).toBeGreaterThanOrEqual(0);
           expect(key.correctOption, q.id).toBeLessThan(q.options.length);
           expect((key.explanation ?? '').length, q.id).toBeGreaterThan(20);

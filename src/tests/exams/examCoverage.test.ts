@@ -43,14 +43,18 @@ describe('پوشش واقعی بانک سؤال', () => {
     expect(arshad.byYear.every((row) => row.percent >= 0 && row.percent <= 100)).toBe(true);
   });
 
-  it('برای دکتری هیچ دفترچه‌ای ثبت نشده و درصد به‌جای عدد ساختگی صفر است', () => {
+  it('دکتری اکنون رجیستر دفترچهٔ جداگانه دارد؛ اما موجودی جزئی است و درصد از ۱۰۰٪ عبور نمی‌کند', () => {
+    // از ۱۴۰۵/۰۹ دفترچه‌های ۲۱۶۹ (۱۳۹۶–۱۴۰۲) و چتری ۲۱۶۲ (۱۴۰۳–۱۴۰۴) از فایل‌های
+    // Word مالک ثبت شده‌اند؛ هستهٔ ۲۱۶۲، سایر کدها و ۱۴۰۵ هنوز ثبت نشده‌اند.
     const doctorate = getDoctorateCoverage();
 
-    expect(doctorate.hasBooklets).toBe(false);
-    expect(doctorate.bookletCount).toBe(0);
-    expect(doctorate.declared).toBe(0);
-    expect(doctorate.percent).toBe(0);
-    expect(doctorate.note).toContain('قابل محاسبه نیست');
+    expect(doctorate.hasBooklets).toBe(true);
+    expect(doctorate.bookletCount).toBe(13);
+    expect(doctorate.declared).toBe(1320);
+    expect(doctorate.percent).toBeGreaterThanOrEqual(0);
+    expect(doctorate.percent).toBeLessThanOrEqual(100);
+    expect(doctorate.byYear.every((row) => row.percent >= 0 && row.percent <= 100)).toBe(true);
+    expect(doctorate.note).toContain('موجودی جزئی');
   });
 
   it('هر ردیف سالانهٔ ارشد نسبت درصد درستی دارد', () => {

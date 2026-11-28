@@ -28,13 +28,21 @@ const docxImportReport = JSON.parse(
     'utf8',
   ),
 ) as { keyConflicts: { id: string }[]; keylessQuestions: { id: string }[] };
+const phdImportReport = JSON.parse(
+  readFileSync(
+    join(process.cwd(), 'content', 'exam-import-staging', 'phd-docx-20261129', 'import-report.json'),
+    'utf8',
+  ),
+) as { keylessQuestions: { id: string }[] };
 
 const serverKeys = new Map(CLIENT_BANK_ANSWER_KEYS.map((key) => [key.id, key.correctOption]));
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
 const docxIds = new Set(EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => question.id));
-/** سؤال‌هایی که طبق سیاست ثبت‌شده عمداً بدون کلید سمت سرور مانده‌اند (تعارض دو شاهد یا NEEDS_SOURCE). */
+/** سؤال‌هایی که طبق سیاست ثبت‌شده عمداً بدون کلید سمت سرور مانده‌اند (NEEDS_SOURCE ارشد و دکتری). */
 const documentedKeyless = new Set(
-  [...docxImportReport.keyConflicts, ...docxImportReport.keylessQuestions].map((row) => row.id),
+  [...docxImportReport.keyConflicts, ...docxImportReport.keylessQuestions, ...phdImportReport.keylessQuestions].map(
+    (row) => row.id,
+  ),
 );
 const normalize = (text: string) => text.replace(/[\u200c\s]+/g, ' ').trim();
 
@@ -60,14 +68,18 @@ describe('بانک سؤال آزمون‌ها', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('شمارهٔ سؤال در هر سال و مقطع یکتاست و بیرون از بازهٔ دفترچه نیست', () => {
+  it('شمارهٔ سؤال در هر سال و مقطع (و برای دکتری، در هر دفترچه) یکتاست و بیرون از بازهٔ دفترچه نیست', () => {
+    // دفترچه‌های چتری دکتری چند booklet با شماره‌گذاری مستقل در یک سال دارند؛
+    // یکتایی با قطعهٔ کد کنترل شناسه (q.phd<کد>.<سال>.<کنترل>.<n>) سنجیده می‌شود.
     const seen = new Set<string>();
     const problems: string[] = [];
 
     for (const question of YEARLY_KONKOR_QUESTIONS) {
       if (typeof question.bookletQuestionNumber !== 'number') continue;
       const level = isDoctorateQuestion(question) ? 'دکتری' : 'ارشد';
-      const tuple = `${question.examYear}|${level}|${question.bookletQuestionNumber}`;
+      const controlMatch = /^q\.phd\d{4}\.\d{4}\.([A-Za-z0-9]+)\.\d+$/.exec(String(question.id));
+      const bookletSegment = level === 'دکتری' ? (controlMatch?.[1] ?? 'core') : '';
+      const tuple = `${question.examYear}|${level}|${bookletSegment}|${question.bookletQuestionNumber}`;
       if (seen.has(tuple)) problems.push(`تکرار ${tuple}`);
       seen.add(tuple);
 

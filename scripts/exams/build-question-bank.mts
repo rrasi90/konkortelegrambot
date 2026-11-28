@@ -82,6 +82,10 @@ const buckets: Record<Tier, unknown[]> = {
 for (const q of unique) {
   const { tier, verificationStatus } = classifyTier(q);
   const sectionId = (q as { courseSectionId?: string }).courseSectionId ?? null;
+  // R-036: کلید فقط از رجیستری سرور می‌آید — بانک کلاینت public-only است.
+  // سؤال NEEDS_SOURCE فیلد کلید ندارد (نه -1 ساختگی)؛ سیاست ورود docx کلیدless را
+  // با ثبت در سند ورود مجاز می‌داند.
+  const key = CLIENT_BANK_ANSWER_KEY_BY_ID.get(q.id);
   buckets[tier].push({
     id: q.id,
     tier,
@@ -95,10 +99,9 @@ for (const q of unique) {
     sourceReference: q.sourceReference ?? '',
     questionText: q.text,
     options: q.options,
-    // R-036: کلید فقط از رجیستری سرور می‌آید — بانک کلاینت public-only است
-    correctOption: CLIENT_BANK_ANSWER_KEY_BY_ID.get(q.id)?.correctOption ?? -1,
-    explanation: CLIENT_BANK_ANSWER_KEY_BY_ID.get(q.id)?.explanation ?? '',
-    trapNote: CLIENT_BANK_ANSWER_KEY_BY_ID.get(q.id)?.trapNote ?? '',
+    ...(key
+      ? { correctOption: key.correctOption, explanation: key.explanation, trapNote: key.trapNote }
+      : {}),
     expectedTimeMs: q.expectedTimeMs ?? null,
     difficulty: 'unclassified',
     cognitiveLevel: 'unclassified',

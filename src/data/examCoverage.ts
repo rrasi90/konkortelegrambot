@@ -8,12 +8,12 @@
  *   ۱. تعداد سؤالی که دفترچهٔ رسمی اعلام کرده است  (declared)
  *   ۲. تعداد سؤالی که واقعاً در بانک سؤال ثبت شده است (available)
  *
- * دو سطح آزمون جدا شمرده می‌شوند، چون دفترچه‌های موجود همه «کارشناسی ارشد
- * (کد ۱۱۴۲)» هستند و برای دکتری هنوز هیچ دفترچه‌ای در سامانه ثبت نشده است.
- * جمع‌زدن این دو با هم، پوشش دکتری را به‌طور مصنوعی بزرگ نشان می‌دهد.
+ * دو سطح آزمون جدا شمرده می‌شوند و هرگز جمع نمی‌شوند: ارشد روی دفترچه‌های کد ۱۱۴۲
+ * و دکتری روی رجیستر جداگانهٔ دفترچه‌های دکتری (`YEARLY_PHD_BOOKLETS` — موجودی جزئی).
  */
 
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from './yearlyKonkorExams';
+import { YEARLY_PHD_BOOKLETS } from './phdKonkorBooklets';
 import { INITIAL_QUESTION_BANK, mergeQuestionsUnique } from './konkorData';
 
 export type ExamLevel = 'ارشد' | 'دکتری';
@@ -109,9 +109,11 @@ export function getArshadCoverage(): CoverageReport {
 
 /**
  * پوشش آزمون دکتری.
- * برای دکتری هنوز دفترچه‌ای ثبت نشده، پس مخرج کسر وجود ندارد و درصد
- * پوشش قابل محاسبه نیست. به‌جای نمایش یک عدد ساختگی، ۰٪ با توضیح صریح
- * برگردانده می‌شود.
+ * از ۱۴۰۵/۰۹ رجیستر دفترچهٔ دکتری (`YEARLY_PHD_BOOKLETS`) موجود است ولی **موجودی
+ * جزئی** است: ۲۱۶۹ (۱۳۹۶–۱۴۰۲) و چتری ۲۱۶۲ (۱۴۰۳–۱۴۰۴) ثبت شده‌اند؛ هستهٔ ۲۱۶۲
+ * (۱۳۹۶–۱۴۰۲)، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳، ۲۱۱۵ و سال ۱۴۰۵ هنوز ثبت نشده‌اند.
+ * مخرج فقط دفترچه‌های ثبت‌شده است و هرگز به‌عنوان پوشش کامل ده‌سالهٔ دکتری تفسیر
+ * نمی‌شود (سند پوشش §۸). چند دفترچه در یک سال (چتری) جمع مخرج همان سال می‌شوند.
  */
 export function getDoctorateCoverage(): CoverageReport {
   // R-026: YEARLY ⊂ INITIAL — ادغام فقط با یکتاسازی id مجاز است
@@ -119,21 +121,60 @@ export function getDoctorateCoverage(): CoverageReport {
     INITIAL_QUESTION_BANK.filter(isDoctorateQuestion),
     YEARLY_KONKOR_QUESTIONS.filter(isDoctorateQuestion),
   );
+  // مخرج فقط مدخل‌های رسمی دفترچه است؛ سؤال‌های تألییدی/منتخب بدون شمارهٔ دفترچه در این کسر نمی‌آیند.
+  const bookletQuestions = doctorateQuestions.filter((q) => typeof q.bookletQuestionNumber === 'number');
+
+  const byYearMap = new Map<number, { declared: number; available: number; declaredVerified: boolean }>();
+  for (const booklet of YEARLY_PHD_BOOKLETS) {
+    const row = byYearMap.get(booklet.year) ?? { declared: 0, available: 0, declaredVerified: true };
+    row.declared += booklet.totalQuestionsInBooklet;
+    row.declaredVerified = row.declaredVerified && booklet.declaredVerified === true;
+    byYearMap.set(booklet.year, row);
+  }
+  const byYear: CoverageYearRow[] = [...byYearMap.entries()]
+    .map(([year, row]) => {
+      // صورت کسر هر سال: فقط سؤال‌های شماره‌دارِ داخل بازهٔ دفترچه‌های ثبت‌شدهٔ همان سال؛
+      // سؤال‌های تألییدی/منتخب با شمارهٔ بیرون از دفترچه (مثل نمونه‌های ۲۰۱+) این‌جا شمرده نمی‌شوند.
+      const available = bookletQuestions.filter((q) => {
+        const n = q.bookletQuestionNumber ?? 0;
+        return q.examYear === year && n >= 1 && n <= row.declared;
+      }).length;
+      return {
+        year,
+        declared: row.declared,
+        available,
+        percent: percentOf(available, row.declared),
+        declaredVerified: row.declaredVerified,
+        level: 'دکتری' as ExamLevel,
+      };
+    })
+    .sort((a, b) => a.year - b.year);
+
+  const declared = byYear.reduce((sum, r) => sum + r.declared, 0);
+  const available = byYear.reduce((sum, r) => sum + r.available, 0);
+  const verifiedDeclared = byYear.reduce((sum, r) => sum + (r.declaredVerified ? r.declared : 0), 0);
+  const verifiedAvailable = byYear.reduce((sum, r) => sum + (r.declaredVerified ? r.available : 0), 0);
+
+  const bookletAttached = byYear.reduce((sum, r) => sum + r.available, 0);
 
   return {
     level: 'دکتری',
-    declared: 0,
+    declared,
+    // available کل سؤال‌های دکتری بانک است (قرارداد R-026)؛ درصد فقط روی
+    // سؤال‌های چسبیده به دفترچه‌های ثبت‌شده محاسبه می‌شود و مأخذش bookletAttached است.
     available: doctorateQuestions.length,
-    percent: 0,
-    verifiedDeclared: 0,
-    verifiedAvailable: 0,
-    percentVsVerified: 0,
-    bookletCount: 0,
-    byYear: [],
-    hasBooklets: false,
+    percent: percentOf(bookletAttached, declared),
+    verifiedDeclared,
+    verifiedAvailable,
+    percentVsVerified: percentOf(verifiedAvailable, verifiedDeclared),
+    bookletCount: YEARLY_PHD_BOOKLETS.length,
+    byYear,
+    hasBooklets: YEARLY_PHD_BOOKLETS.length > 0,
     note:
-      'برای آزمون دکتری هنوز هیچ دفترچهٔ رسمی در سامانه ثبت نشده است، بنابراین درصد پوشش ' +
-      'قابل محاسبه نیست. عدد نمایش‌داده‌شده فقط تعداد سؤال دکتری موجود است، نه پوشش.',
+      'مخرج دکتری فقط دفترچه‌های ثبت‌شدهٔ رجیستر است (۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲ و چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴) ' +
+      'و شامل هستهٔ ۲۱۶۲ سال‌های ۱۳۹۶ تا ۱۴۰۲، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳، ۲۱۱۵ و سال ۱۴۰۵ نیست؛ ' +
+      `بنابراین درصد (${percentOf(bookletAttached, declared)}٪) پوششِ همین موجودی جزئی است، نه پوشش کامل ده‌سالهٔ دکتری (سند پوشش §۸). ` +
+      `عدد available کل سؤال‌های دکتری بانک (شامل ۱۴۰۵ و تألییدی‌ها) است و در این کسر نیست.`,
   };
 }
 
@@ -181,8 +222,9 @@ export function getCoverageVerdicts(): string[] {
   );
 
   verdicts.push(
-    `آزمون دکتری: ${doctorate.available} سؤال ثبت‌شده و صفر دفترچهٔ رسمی؛ درصد پوشش در حال حاضر ` +
-      'قابل محاسبه نیست.'
+    `آزمون دکتری: ${doctorate.available} سؤال در بانک؛ مخرج رجیستر، ${doctorate.declared} سؤال اعلام‌شدهٔ ` +
+      `${doctorate.bookletCount} دفترچهٔ ثبت‌شده (${doctorate.percent}٪). این موجودی جزئی است ` +
+      'و افزودن دفترچه‌های دکتریِ باقی‌مانده پوشش آزمون را افزایش نمی‌دهد.'
   );
 
   if (englishCount <= 5) {

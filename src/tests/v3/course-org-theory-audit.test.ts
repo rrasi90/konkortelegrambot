@@ -5,6 +5,8 @@
  * این تست وضعیت ممیزی‌شده را قفل می‌کند تا رگرسیون آینده آشکار شود.
  */
 import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server.ts';
 import { INITIAL_INTERACTIVE_LESSONS, INITIAL_QUESTION_BANK, KNOWLEDGE_NODES } from '../../../src/data/konkorData.ts';
 
@@ -29,14 +31,25 @@ describe('ممیزی درس ۱ — مبانی سازمان و مدیریت (cour
     // فایل‌های Word مالک وارد شده‌اند (import:exam-docx)؛ مدخل‌های کوری‌شدهٔ قبلی
     // گرهٔ دانشی دقیق‌شان (mb.culture و mb.contingency) حفظ شده و باقی با
     // mb.structure می‌آیند. کلید همه از جدول کلید رسمی فایل‌ها یا شاهد بازیابی‌شده است.
-    expect(courseQuestions.length).toBe(426);
-    const missing = courseQuestions.filter((q) => !keyMap.has(q.id));
+    expect(courseQuestions.length).toBe(543);
+    // از ۱۴۰۵/۰۹/۰۸ سؤال‌های ۲۱۶۹ (مبانی سازمان) هم در همین گره‌اند؛ سال‌های
+    // ۱۳۹۶ و ۱۳۹۹ کلید رسمی ندارند و NEEDS_SOURCE مستند در سند ورود دکتری‌اند.
+    const documented = new Set(
+      (JSON.parse(
+        readFileSync(
+          resolve(process.cwd(), 'content/exam-import-staging/phd-docx-20261129/import-report.json'),
+          'utf8',
+        ) as { keylessQuestions: { id: string }[] },
+      ).keylessQuestions ?? []).map((row) => row.id),
+    );
+    const missing = courseQuestions.filter((q) => !keyMap.has(q.id) && !documented.has(q.id));
     expect(missing.map((q) => q.id)).toEqual([]);
   });
 
   it('کلید هر سؤال رسمی در محدودهٔ گزینه‌هاست و explanation سمت سرور دارد', () => {
     for (const q of courseQuestions) {
-      const key = keyMap.get(q.id)!;
+      const key = keyMap.get(q.id);
+      if (!key) continue; // NEEDS_SOURCE مستند — در تست قبلی پوشیده شده
       expect(key.correctOption, q.id).toBeGreaterThanOrEqual(0);
       expect(key.correctOption, q.id).toBeLessThan(q.options.length);
       expect((key.explanation ?? '').length, q.id).toBeGreaterThan(20);
