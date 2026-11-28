@@ -18,12 +18,13 @@ const COURSE_NODES: Record<string, string[]> = {
 };
 
 const EXPECTED_COUNTS: Record<string, number> = {
-  // شمارش‌ها پس از افزودن تست‌های تألیفی فصل (q.auth.*)، سؤال‌های بازبینی‌شدهٔ
-  // دفترچه‌های ۱۳۹۶ و ۱۳۹۷ (q.k1396.* تا q.k1404.*) و ۲۰ کلید استنباطی ۱۴۰۴/۱۴۰۵ به‌روز شده‌اند
+  // شمارش‌ها پس از ورود کامل دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۴) از فایل‌های Word
+  // مالک (import:exam-docx) به‌روز شده‌اند؛ نگاشت دقیق مدخل‌های کوری‌شدهٔ قبلی
+  // هنگام جایگزینی حفظ می‌شود و بخش تازه با گرهٔ پیش‌فرض درس می‌آید.
   'course-stats': 21,
-  'course-islamic-mgmt': 92,
+  'course-islamic-mgmt': 190,
   'course-strategic-mgmt': 31,
-  'course-marketing': 104,
+  'course-marketing': 244,
   'course-innovation-mgmt': 28,
 };
 

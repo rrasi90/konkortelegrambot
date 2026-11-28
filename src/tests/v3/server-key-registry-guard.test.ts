@@ -42,12 +42,15 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     }
   });
 
-  it('۳. پوشش رجیستری: ۱٬۲۸۰ کلید واقعی (۴۴۳ konkorData + ۲۷ referenceBooksRepo + ۱۱۲ دفترچهٔ زبان دکتری + ۱۹ سؤال واردشده + ۶۴۶ سؤال بازبینی‌شدهٔ فارسی + ۳۳ کلید استنباطی) + ۲ canary؛ تکراری/بی‌شناسه ممنوع', () => {
+  it('۳. پوشش رجیستری: ۴٬۶۷۲ کلید واقعی (۳۶۷ konkorData + ۲۷ referenceBooksRepo + ۱۱۲ دفترچهٔ زبان دکتری + ۴٬۱۳۲ docx ارشد ۱۱۴۲ + ۱ فارسی باقی‌مانده + ۲۳ کلید استنباطی + ۱۰ تأیید رسمی) + ۲ canary؛ تکراری/بی‌شناسه ممنوع', () => {
     const real = CLIENT_BANK_ANSWER_KEYS.filter((k) => !k.id.startsWith('sec.'));
-    // شمارش به تفکیک بانک (با اجرای promote و keys:sync بازتولید می‌شود):
-    // konkorData ۴۴۳ + referenceBooksRepo ۲۷ + yearlyKonkorExams ۱۱۲
-    // + examArchiveImported ۱۹ + examArchivePersian ۶۴۶ + examArchiveDerived ۳۳ = ۱۲۸۰
-    expect(real.length).toBe(1280);
+    // شمارش به تفکیک بانک (با اجرای import:exam-docx و keys:sync بازتولید می‌شود):
+    // از ۱۴۰۵/۰۹ دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۴) از فایل‌های Word مالک وارد
+    // شده‌اند و نسخهٔ docx بر آرشیوهای md/فارسی قدیمی‌تر همان «سال+شماره» می‌چربد؛
+    // konkorData ۳۶۷ + referenceBooksRepo ۲۷ + yearlyKonkorExams ۱۱۲
+    // + examArchiveDocx ۴٬۱۳۲ + examArchivePersian ۱ + examArchiveDerived ۲۳
+    // + examArchiveConfirmed ۱۰ = ۴٬۶۷۲
+    expect(real.length).toBe(4672);
     const conceptChecks = real.filter((k) => k.id.endsWith('#conceptCheck'));
     expect(conceptChecks.length).toBe(25);
     const ids = new Set(real.map((k) => k.id));

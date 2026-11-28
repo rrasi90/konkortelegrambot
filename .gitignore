@@ -57,3 +57,6 @@ paddle-env/
 # Built HTML snapshots at root
 /AEL-MINIAPP-LIVE.html
 /AEL_OFFLINE_TEST.html
+
+# Raw konkor source PDFs stay local; only owner DOCX transcriptions are tracked (phd precedent)
+konkor/master/**/pdf/

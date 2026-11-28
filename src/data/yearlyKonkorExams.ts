@@ -2,6 +2,7 @@ import type { QuestionItem } from './konkorData';
 import { EXAM_ARCHIVE_IMPORTED_QUESTIONS } from './examArchiveImported';
 import { EXAM_ARCHIVE_PERSIAN_QUESTIONS } from './examArchivePersian';
 import { EXAM_ARCHIVE_DERIVED_QUESTIONS } from './examArchiveDerived';
+import { EXAM_ARCHIVE_DOCX_QUESTIONS } from './examArchiveDocx';
 
 export type KonkorCourseSectionId =
   | 'english'
@@ -21,7 +22,9 @@ export type KonkorCourseSectionId =
   | 'transportation'
   | 'business_transportation'
   /** درس «اصول و مبانی نشر» فقط در دفترچهٔ ۱۳۹۶ آمده است و در مدل ۱۶درسی امروز جایی ندارد. */
-  | 'publishing';
+  | 'publishing'
+  /** «حسابداری دولتی» نیز بخش مستقل دفترچه‌های ۱۳۹۱ تا ۱۳۹۳ است و در مدل امروز ادغام‌شدنی نیست. */
+  | 'governmental_accounting';
 
 export interface BookletSubjectRange {
   sectionId: KonkorCourseSectionId;
@@ -99,6 +102,7 @@ export const KONKOR_COURSE_SECTIONS: {
  */
 export const LEGACY_KONKOR_COURSE_SECTIONS: { id: KonkorCourseSectionId; title: string }[] = [
   { id: 'publishing', title: 'اصول و مبانی نشر' },
+  { id: 'governmental_accounting', title: 'حسابداری دولتی' },
 ];
 
 export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
@@ -139,9 +143,10 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
     bookletCode: '519C',
     examDateLabel: 'جمعه ۳ اسفند ۱۴۰۳ — کنکور ارشد ۱۴۰۴ (کد ۱۱۴۲)',
     totalQuestionsInBooklet: 285,
-    declaredVerified: false,
+    declaredVerified: true,
     declaredEvidence: [
-      'سند کلید ۱۴۰۴ با مخرج نمی‌خواند: ۲۹۳ مدخل و بالاترین شماره ۳۹۹؛ بازبینی تصویر جلد و کلید لازم است.',
+      'جدول مواد امتحانی سربرگ فایل Word رسمی مالک (کد کنترل 519C) — ۱۶ بخش با مجموع ۲۸۵ سؤال؛ با رکورد فعلی می‌خواند.',
+      'جدول کلید سنجش در انتهای همان فایل (۱۵۰ مدخل) با شاهد کلید بازیابی‌شده توافق دارد؛ شاهد بیرونی مدخل‌های ۳۹۹+ را ندارد و مدخل‌های اضافهٔ آن کنار گذاشته شد.',
     ],
     durationMinutes: 150,
     pdfAssetUrl: '/assets/aistudio/1142-_______fde40152.pdf',
@@ -445,15 +450,29 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
     pdfAssetUrl: '/assets/aistudio/________________________________1395_8fa34e52.pdf',
     description:
       'دفترچه رسمی کنکور کارشناسی ارشد مجموعه مدیریت (کد ۱۱۴۲) سال ۱۳۹۵ — کد کنترل 107A با ۳۱۰ سؤال.',
+    declaredVerified: true,
+    declaredEvidence: [
+      'جدول مواد امتحانی سربرگ فایل Word رسمی مالک (کد کنترل 107A) — ۱۷ بخش با مجموع ۳۱۰ سؤال.',
+      'جدول کلید اولیهٔ سنجش در انتهای همان فایل (۱۶۰ مدخل) و توافق بخش عمدهٔ آن با شاهد کلید بازیابی‌شده.',
+    ],
     subjectRanges: [
       { sectionId: 'english', title: 'زبان عمومی و تخصصی (انگلیسی)', fromQuestion: 1, toQuestion: 30, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'islamic', title: 'اصول و مبانی مدیریت از دیدگاه اسلام', fromQuestion: 31, toQuestion: 45, count: 15, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'math_stats', title: 'ریاضی و آمار', fromQuestion: 46, toQuestion: 65, count: 20, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'management_theories', title: 'تئوری‌های مدیریت', fromQuestion: 66, toQuestion: 95, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'economics', title: 'اقتصاد خرد و کلان', fromQuestion: 96, toQuestion: 115, count: 20, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
+      { sectionId: 'public_finance', title: 'مالیه عمومی و بودجه', fromQuestion: 116, toQuestion: 130, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'human_resources', title: 'مدیریت منابع انسانی', fromQuestion: 131, toQuestion: 145, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'operations_research', title: 'تحقیق در عملیات', fromQuestion: 146, toQuestion: 160, count: 15, coeffBusiness: 2, coeffIndustrial: 3, coeffTechnology: 2 },
+      { sectionId: 'financial_management', title: 'مدیریت مالی', fromQuestion: 161, toQuestion: 175, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'production', title: 'مدیریت تولید', fromQuestion: 176, toQuestion: 190, count: 15, coeffBusiness: 0, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'marketing', title: 'بازاریابی', fromQuestion: 191, toQuestion: 205, count: 15, coeffBusiness: 4, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'investment_risk', title: 'مدیریت سرمایه‌گذاری و ریسک', fromQuestion: 206, toQuestion: 220, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'entrepreneurship', title: 'مبانی کارآفرینی', fromQuestion: 221, toQuestion: 235, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'accounting', title: 'حسابداری مالی و صنعتی', fromQuestion: 236, toQuestion: 250, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'publishing', title: 'اصول و مبانی نشر', fromQuestion: 251, toQuestion: 265, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'transportation', title: 'دانش حمل و نقل (دریایی، زمینی و هوایی)', fromQuestion: 266, toQuestion: 280, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'business_transportation', title: 'دانش مدیریت بازرگانی و حمل و نقل', fromQuestion: 281, toQuestion: 310, count: 30, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
     ],
   },
   {
@@ -465,15 +484,29 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
     pdfAssetUrl: '/assets/aistudio/________________________________1394_0b1b7bc9.pdf',
     description:
       'دفترچه رسمی کنکور کارشناسی ارشد مجموعه مدیریت (کد ۱۱۴۲) سال ۱۳۹۴ — کد کنترل 103C با ۳۱۰ سؤال و جدول توزیع نرمال/خی‌دو در انتهای دفترچه.',
+    declaredVerified: true,
+    declaredEvidence: [
+      'جدول مواد امتحانی سربرگ فایل Word رسمی مالک (کد کنترل 103C) — ۱۷ بخش با مجموع ۳۱۰ سؤال.',
+      'جدول کلید اولیهٔ سنجش در انتهای همان فایل (۱۶۰ مدخل) و توافق بخش عمدهٔ آن با شاهد کلید بازیابی‌شده.',
+    ],
     subjectRanges: [
       { sectionId: 'english', title: 'زبان عمومی و تخصصی', fromQuestion: 1, toQuestion: 30, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'math_stats', title: 'ریاضی و آمار', fromQuestion: 31, toQuestion: 50, count: 20, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'management_theories', title: 'تئوری‌های مدیریت', fromQuestion: 51, toQuestion: 80, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'economics', title: 'اقتصاد خرد و کلان', fromQuestion: 81, toQuestion: 100, count: 20, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
+      { sectionId: 'public_finance', title: 'مالیه عمومی و بودجه', fromQuestion: 101, toQuestion: 115, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'islamic', title: 'اصول و مبانی مدیریت از دیدگاه اسلام', fromQuestion: 116, toQuestion: 130, count: 15, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'operations_research', title: 'تحقیق در عملیات (بازرگانی و صنعتی)', fromQuestion: 131, toQuestion: 145, count: 15, coeffBusiness: 2, coeffIndustrial: 3, coeffTechnology: 2 },
+      { sectionId: 'financial_management', title: 'مدیریت مالی', fromQuestion: 146, toQuestion: 160, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'production', title: 'مدیریت تولید', fromQuestion: 161, toQuestion: 175, count: 15, coeffBusiness: 0, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'marketing', title: 'بازاریابی', fromQuestion: 176, toQuestion: 190, count: 15, coeffBusiness: 4, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'investment_risk', title: 'مدیریت سرمایه‌گذاری و ریسک', fromQuestion: 191, toQuestion: 205, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'entrepreneurship', title: 'مبانی کارآفرینی', fromQuestion: 206, toQuestion: 220, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'accounting', title: 'حسابداری (حسابداری مالی و حسابداری صنعتی)', fromQuestion: 221, toQuestion: 235, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'publishing', title: 'اصول و مبانی نشر', fromQuestion: 236, toQuestion: 250, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'transportation', title: 'دانش حمل و نقل (دریایی، زمینی و هوایی)', fromQuestion: 251, toQuestion: 265, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'business_transportation', title: 'دانش مدیریت بازرگانی و حمل و نقل', fromQuestion: 266, toQuestion: 295, count: 30, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'human_resources', title: 'مدیریت منابع انسانی', fromQuestion: 296, toQuestion: 310, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
     ],
   },
   {
@@ -485,14 +518,28 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
     pdfAssetUrl: '/assets/aistudio/________________________________1393_1ebaf5ec.pdf',
     description:
       'دفترچه رسمی کنکور کارشناسی ارشد مجموعه مدیریت (کد ۱۱۴۲) سال ۱۳۹۳ — کد کنترل 103A با ۲۹۵ سؤال.',
+    declaredVerified: true,
+    declaredEvidence: [
+      'جدول مواد امتحانی سربرگ فایل Word رسمی مالک (کد کنترل 103A) — ۱۶ بخش با مجموع ۲۹۵ سؤال.',
+      'جدول کلید اولیهٔ سنجش در انتهای همان فایل (۱۵۰ مدخل) و توافق بخش عمدهٔ آن با شاهد کلید بازیابی‌شده.',
+    ],
     subjectRanges: [
       { sectionId: 'english', title: 'زبان عمومی و تخصصی', fromQuestion: 1, toQuestion: 30, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'math_stats', title: 'ریاضی و آمار', fromQuestion: 31, toQuestion: 60, count: 30, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'management_theories', title: 'تئوری‌های مدیریت', fromQuestion: 61, toQuestion: 80, count: 20, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'economics', title: 'اقتصاد خرد و کلان', fromQuestion: 81, toQuestion: 100, count: 20, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
+      { sectionId: 'public_finance', title: 'مالیه عمومی و بودجه', fromQuestion: 101, toQuestion: 115, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'governmental_accounting', title: 'حسابداری دولتی', fromQuestion: 116, toQuestion: 130, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'operations_research', title: 'تحقیق در عملیات (بازرگانی و صنعتی)', fromQuestion: 131, toQuestion: 145, count: 15, coeffBusiness: 2, coeffIndustrial: 3, coeffTechnology: 2 },
+      { sectionId: 'financial_management', title: 'مدیریت مالی', fromQuestion: 146, toQuestion: 160, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'production', title: 'مدیریت تولید', fromQuestion: 161, toQuestion: 175, count: 15, coeffBusiness: 0, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'marketing', title: 'بازاریابی', fromQuestion: 176, toQuestion: 190, count: 15, coeffBusiness: 4, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'investment_risk', title: 'مدیریت سرمایه‌گذاری و ریسک', fromQuestion: 191, toQuestion: 205, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'entrepreneurship', title: 'مبانی کارآفرینی', fromQuestion: 206, toQuestion: 220, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'accounting', title: 'حسابداری (حسابداری مالی و حسابداری صنعتی)', fromQuestion: 221, toQuestion: 235, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'publishing', title: 'اصول و مبانی نشر', fromQuestion: 236, toQuestion: 250, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'transportation', title: 'دانش حمل و نقل (دریایی، زمینی و هوایی)', fromQuestion: 251, toQuestion: 265, count: 15, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'business_transportation', title: 'دانش مدیریت بازرگانی و حمل و نقل', fromQuestion: 266, toQuestion: 295, count: 30, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
     ],
   },
   {
@@ -504,13 +551,25 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
     pdfAssetUrl: '/assets/aistudio/________________________________1392_e52c7fb6.pdf',
     description:
       'دفترچه رسمی کنکور کارشناسی ارشد مجموعه مدیریت (کد ۱۱۴۲) سال ۱۳۹۲ — کد کنترل 103A همراه با کلید رسمی سازمان سنجش در صفحات ۳۷ و ۳۸ فایل پیوست.',
+    declaredVerified: true,
+    declaredEvidence: [
+      'جدول مواد امتحانی سربرگ فایل Word رسمی مالک (کد کنترل 103A) — ۱۴ بخش با مجموع ۳۲۰ سؤال؛ تئوری‌های مدیریت در این سال ۳۰ سؤال است.',
+      'جدول کلید اولیهٔ سنجش در انتهای همان فایل (۱۶۰ مدخل) و توافق بخش عمدهٔ آن با شاهد کلید بازیابی‌شده.',
+    ],
     subjectRanges: [
       { sectionId: 'english', title: 'زبان عمومی و تخصصی', fromQuestion: 1, toQuestion: 30, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
-      { sectionId: 'management_theories', title: 'تئوری‌های مدیریت', fromQuestion: 31, toQuestion: 55, count: 25, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
-      { sectionId: 'operations_research', title: 'تحقیق در عملیات (بازرگانی و صنعتی)', fromQuestion: 56, toQuestion: 80, count: 25, coeffBusiness: 2, coeffIndustrial: 3, coeffTechnology: 2 },
+      { sectionId: 'management_theories', title: 'تئوری‌های مدیریت', fromQuestion: 31, toQuestion: 60, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
+      { sectionId: 'operations_research', title: 'تحقیق در عملیات (بازرگانی و صنعتی)', fromQuestion: 61, toQuestion: 80, count: 20, coeffBusiness: 2, coeffIndustrial: 3, coeffTechnology: 2 },
+      { sectionId: 'public_finance', title: 'مالیه عمومی و بودجه', fromQuestion: 81, toQuestion: 100, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'investment_risk', title: 'مدیریت سرمایه‌گذاری و ریسک', fromQuestion: 101, toQuestion: 120, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'accounting', title: 'حسابداری (حسابداری مالی و حسابداری صنعتی)', fromQuestion: 121, toQuestion: 140, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'entrepreneurship', title: 'مبانی کارآفرینی', fromQuestion: 141, toQuestion: 160, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'math_stats', title: 'ریاضی و آمار', fromQuestion: 161, toQuestion: 200, count: 40, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'economics', title: 'اقتصاد خرد و کلان', fromQuestion: 201, toQuestion: 220, count: 20, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'production', title: 'مدیریت تولید', fromQuestion: 221, toQuestion: 240, count: 20, coeffBusiness: 0, coeffIndustrial: 2, coeffTechnology: 2 },
+      { sectionId: 'governmental_accounting', title: 'حسابداری دولتی', fromQuestion: 241, toQuestion: 260, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'financial_management', title: 'مدیریت مالی', fromQuestion: 261, toQuestion: 280, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'publishing', title: 'اصول و مبانی نشر', fromQuestion: 281, toQuestion: 300, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'marketing', title: 'بازاریابی', fromQuestion: 301, toQuestion: 320, count: 20, coeffBusiness: 4, coeffIndustrial: 0, coeffTechnology: 0 },
     ],
   },
@@ -523,13 +582,25 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
     pdfAssetUrl: '/assets/aistudio/________________________________1391_1a3b5f9e.pdf',
     description:
       'دفترچه رسمی کنکور کارشناسی ارشد مجموعه مدیریت (کد ۱۱۴۲) سال ۱۳۹۱ — کد کنترل 103D همراه با کلید رسمی سازمان سنجش در صفحات ۴۹ تا ۵۱ فایل پیوست.',
+    declaredVerified: true,
+    declaredEvidence: [
+      'جدول مواد امتحانی سربرگ فایل Word رسمی مالک (کد کنترل 103D) — ۱۴ بخش با مجموع ۳۲۰ سؤال.',
+      'جدول کلید اولیهٔ سنجش در انتهای همان فایل (۱۶۰ مدخل) و توافق بخش عمدهٔ آن با شاهد کلید بازیابی‌شده.',
+    ],
     subjectRanges: [
       { sectionId: 'english', title: 'زبان عمومی و تخصصی', fromQuestion: 1, toQuestion: 30, count: 30, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'management_theories', title: 'تئوری‌های مدیریت', fromQuestion: 31, toQuestion: 55, count: 25, coeffBusiness: 3, coeffIndustrial: 3, coeffTechnology: 3 },
       { sectionId: 'operations_research', title: 'تحقیق در عملیات (بازرگانی و صنعتی)', fromQuestion: 56, toQuestion: 80, count: 25, coeffBusiness: 2, coeffIndustrial: 3, coeffTechnology: 2 },
+      { sectionId: 'public_finance', title: 'مالیه عمومی و بودجه', fromQuestion: 81, toQuestion: 100, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'investment_risk', title: 'مدیریت سرمایه‌گذاری و ریسک', fromQuestion: 101, toQuestion: 120, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'accounting', title: 'حسابداری (حسابداری مالی و حسابداری صنعتی)', fromQuestion: 121, toQuestion: 140, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'entrepreneurship', title: 'مبانی کارآفرینی', fromQuestion: 141, toQuestion: 160, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'math_stats', title: 'ریاضی و آمار', fromQuestion: 161, toQuestion: 200, count: 40, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'economics', title: 'اقتصاد خرد و کلان', fromQuestion: 201, toQuestion: 220, count: 20, coeffBusiness: 2, coeffIndustrial: 2, coeffTechnology: 2 },
       { sectionId: 'production', title: 'مدیریت تولید', fromQuestion: 221, toQuestion: 240, count: 20, coeffBusiness: 0, coeffIndustrial: 2, coeffTechnology: 2 },
+      { sectionId: 'governmental_accounting', title: 'حسابداری دولتی', fromQuestion: 241, toQuestion: 260, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'financial_management', title: 'مدیریت مالی', fromQuestion: 261, toQuestion: 280, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
+      { sectionId: 'publishing', title: 'اصول و مبانی نشر', fromQuestion: 281, toQuestion: 300, count: 20, coeffBusiness: 0, coeffIndustrial: 0, coeffTechnology: 0 },
       { sectionId: 'marketing', title: 'بازاریابی', fromQuestion: 301, toQuestion: 320, count: 20, coeffBusiness: 4, coeffIndustrial: 0, coeffTechnology: 0 },
     ],
   },
@@ -541,7 +612,12 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
  * پاسخ تشریحی کامل + دام طراح مجهز شده است.
  * ============================================================================ */
 
-export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
+/**
+ * پایهٔ پیش از docx — مدخل‌های کوری‌شدهٔ دستی و سه آرشیو generated قدیمی‌تر.
+ * برای ابزارهای ورود منتشر می‌شود تا نگاشت دقیق «گرهٔ دانشی/منبع طراحی»
+ * مدخل‌های جایگزین‌شده گم نشود؛ مصرف نهایی بانک همان `YEARLY_KONKOR_QUESTIONS` است.
+ */
+export const YEARLY_KONKOR_BASE_QUESTIONS: YearlyKonkorQuestion[] = [
   /* ------------------------------------------------------------------------
    * کنکور کارشناسی ارشد مدیریت سال ۱۳۹۱ — کد 103D (به ترتیب شماره سؤال دفترچه)
    * ------------------------------------------------------------------------ */
@@ -3641,4 +3717,24 @@ export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
   ...EXAM_ARCHIVE_IMPORTED_QUESTIONS,
   ...EXAM_ARCHIVE_PERSIAN_QUESTIONS,
   ...EXAM_ARCHIVE_DERIVED_QUESTIONS,
+];
+
+/**
+ * اولویت docx: نسخهٔ متنی رسمی مالک (فایل‌های Word دفترچه‌ها) بر هر مدخل قدیمی‌تر
+ * همان «سال + شمارهٔ دفترچه» ترجیح دارد (تصمیم مالک، ۱۴۰۵/۰۹/۰۷). سؤال‌های دکتری
+ * و مدخل‌های بدون شمارهٔ دفترچه از این اولویت مستثنا هستند چون دفترچهٔ جداگانه دارند.
+ */
+const DOCX_OVERRIDE_KEYS = new Set(
+  EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => `${question.examYear}|${question.bookletQuestionNumber}`),
+);
+
+const supersededByDocx = (question: YearlyKonkorQuestion): boolean =>
+  question.examLevel !== 'دکتری' &&
+  !String(question.id).startsWith('q.phd') &&
+  question.bookletQuestionNumber !== undefined &&
+  DOCX_OVERRIDE_KEYS.has(`${question.examYear}|${question.bookletQuestionNumber}`);
+
+export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
+  ...EXAM_ARCHIVE_DOCX_QUESTIONS,
+  ...YEARLY_KONKOR_BASE_QUESTIONS.filter((question) => !supersededByDocx(question)),
 ];

@@ -33,13 +33,14 @@ describe('پوشش واقعی بانک سؤال', () => {
     expect(arshad.percent).toBeCloseTo((sumAvailable / sumDeclared) * 100, 0);
   });
 
-  it('پوشش ارشد بزرگ‌تر از ۱۰۰٪ یا منفی نیست و واقعاً پایین است', () => {
+  it('پوشش ارشد بزرگ‌تر از ۱۰۰٪ یا منفی نیست', () => {
     const arshad = getArshadCoverage();
 
     expect(arshad.percent).toBeGreaterThanOrEqual(0);
     expect(arshad.percent).toBeLessThanOrEqual(100);
-    // بانک هنوز فاصلهٔ زیادی تا پوشش کامل دارد؛ این گارد جلوی ادعای «نزدیک ۱۰۰٪» را می‌گیرد.
-    expect(arshad.percent).toBeLessThan(30);
+    // از ۱۴۰۵/۰۹ پنجرهٔ ۱۳۹۱ تا ۱۴۰۴ از فایل‌های Word رسمی کامل شده است؛
+    // این گارد فقط بازهٔ مجاز را نگه می‌دارد، نه ادعای «پایین بودن».
+    expect(arshad.byYear.every((row) => row.percent >= 0 && row.percent <= 100)).toBe(true);
   });
 
   it('برای دکتری هیچ دفترچه‌ای ثبت نشده و درصد به‌جای عدد ساختگی صفر است', () => {

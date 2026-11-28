@@ -37,6 +37,7 @@
     "audit:exam-bank": "node --import tsx scripts/exams/audit-exam-bank.mts",
     "evidence:exam-keys": "node --import tsx scripts/exams/build-exam-key-evidence.mts",
     "import:exam-markdown": "node --import tsx scripts/exams/import-exam-markdown.mts",
+    "import:exam-docx": "node --import tsx scripts/exams/import-exam-docx.mts",
     "ael:exam:analyze": "node scripts/exams/ael-exam-analyze.mjs --run-id structural-20261106f",
     "ael:exam:recovery": "python -I scripts/exams/ael-key-text-recovery.py",
     "ael:exam:merge-keys": "python -I scripts/exams/ael-key-merge-recovered.py",

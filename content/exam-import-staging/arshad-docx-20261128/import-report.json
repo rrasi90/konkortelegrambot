@@ -1,0 +1,4008 @@
+{
+ "note": "سند قبول/رد ورود سؤال از فایل‌های Word رسمی مالک (ارشد ۱۱۴۲، ۱۳۹۱ تا ۱۴۰۴).",
+ "policy": "کلید جدول docx مبناست؛ توافق با شاهد رسمی قوت می‌گیرد، تعارض با verdict «docx_key» در known-key-conflicts ثبت می‌شود و نبود کلید در هر دو منبع NEEDS_SOURCE می‌ماند.",
+ "sources": [
+  ".ael-work/exam-docx-import/staging-1391.json",
+  ".ael-work/exam-docx-import/staging-1392.json",
+  ".ael-work/exam-docx-import/staging-1393.json",
+  ".ael-work/exam-docx-import/staging-1394.json",
+  ".ael-work/exam-docx-import/staging-1395.json",
+  ".ael-work/exam-docx-import/staging-1396.json",
+  ".ael-work/exam-docx-import/staging-1397.json",
+  ".ael-work/exam-docx-import/staging-1398.json",
+  ".ael-work/exam-docx-import/staging-1399.json",
+  ".ael-work/exam-docx-import/staging-1400.json",
+  ".ael-work/exam-docx-import/staging-1401.json",
+  ".ael-work/exam-docx-import/staging-1402.json",
+  ".ael-work/exam-docx-import/staging-1403.json",
+  ".ael-work/exam-docx-import/staging-1404.json"
+ ],
+ "report": [
+  {
+   "year": 1391,
+   "sha256": "bc04ffcd3d384c35ecba6f81734b92db5b4ba20cabc41c626945f03a4680fec8",
+   "controlCode": "103D",
+   "bookletTotal": 320,
+   "candidates": 320,
+   "accepted": 320,
+   "docxKeys": 160,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 31,
+     "to": 55,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "from": 56,
+     "to": 80,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 81,
+     "to": 100,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 101,
+     "to": 120,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "from": 121,
+     "to": 140,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 141,
+     "to": 160,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 161,
+     "to": 200,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 201,
+     "to": 220,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 221,
+     "to": 240,
+     "sectionId": "production"
+    },
+    {
+     "title": "حسابداری دولتی",
+     "from": 241,
+     "to": 260,
+     "sectionId": "governmental_accounting"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 261,
+     "to": 280,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "اصول و مبانی نشر",
+     "from": 281,
+     "to": 300,
+     "sectionId": "publishing"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 301,
+     "to": 320,
+     "sectionId": "marketing"
+    }
+   ]
+  },
+  {
+   "year": 1392,
+   "sha256": "ceca19178956538a82bb93526e4b9ef81593a60d65025ef6c5411aba7b38c8ef",
+   "controlCode": "103A",
+   "bookletTotal": 320,
+   "candidates": 320,
+   "accepted": 320,
+   "docxKeys": 160,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 31,
+     "to": 60,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "from": 61,
+     "to": 80,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 81,
+     "to": 100,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 101,
+     "to": 120,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "from": 121,
+     "to": 140,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 141,
+     "to": 160,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 161,
+     "to": 200,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 201,
+     "to": 220,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 221,
+     "to": 240,
+     "sectionId": "production"
+    },
+    {
+     "title": "حسابداری دولتی",
+     "from": 241,
+     "to": 260,
+     "sectionId": "governmental_accounting"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 261,
+     "to": 280,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "اصول و مبانی نشر",
+     "from": 281,
+     "to": 300,
+     "sectionId": "publishing"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 301,
+     "to": 320,
+     "sectionId": "marketing"
+    }
+   ]
+  },
+  {
+   "year": 1393,
+   "sha256": "111078cc8ad1ba23ee53605774ba9dad63a2ea2e1ef400cb1b87bba8012fc1aa",
+   "controlCode": "103A",
+   "bookletTotal": 295,
+   "candidates": 295,
+   "accepted": 295,
+   "docxKeys": 150,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 31,
+     "to": 60,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 61,
+     "to": 80,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 81,
+     "to": 100,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 101,
+     "to": 115,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "حسابداری دولتی",
+     "from": 116,
+     "to": 130,
+     "sectionId": "governmental_accounting"
+    },
+    {
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "from": 131,
+     "to": 145,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 146,
+     "to": 160,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 161,
+     "to": 175,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 176,
+     "to": 190,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 191,
+     "to": 205,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 206,
+     "to": 220,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "from": 221,
+     "to": 235,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "اصول و مبانی نشر",
+     "from": 236,
+     "to": 250,
+     "sectionId": "publishing"
+    },
+    {
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "from": 251,
+     "to": 265,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 266,
+     "to": 295,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1394,
+   "sha256": "656c928f8dff9a6f966941387e2abb73a782b14fb3862ef0ccb78d28a1b2bd91",
+   "controlCode": "103C",
+   "bookletTotal": 310,
+   "candidates": 310,
+   "accepted": 310,
+   "docxKeys": 160,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 31,
+     "to": 50,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 51,
+     "to": 80,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 81,
+     "to": 100,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 101,
+     "to": 115,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 116,
+     "to": 130,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "from": 131,
+     "to": 145,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 146,
+     "to": 160,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 161,
+     "to": 175,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 176,
+     "to": 190,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 191,
+     "to": 205,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 206,
+     "to": 220,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "from": 221,
+     "to": 235,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "اصول و مبانی نشر",
+     "from": 236,
+     "to": 250,
+     "sectionId": "publishing"
+    },
+    {
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "from": 251,
+     "to": 265,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 266,
+     "to": 295,
+     "sectionId": "business_transportation"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 296,
+     "to": 310,
+     "sectionId": "human_resources"
+    }
+   ]
+  },
+  {
+   "year": 1395,
+   "sha256": "6108aa6080c4daf7d50af86ce540df21e077f275fcb32f36b6c9e551bed6fc31",
+   "controlCode": "107A",
+   "bookletTotal": 310,
+   "candidates": 310,
+   "accepted": 310,
+   "docxKeys": 160,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 31,
+     "to": 45,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 46,
+     "to": 65,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 66,
+     "to": 95,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 96,
+     "to": 115,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 116,
+     "to": 130,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 131,
+     "to": 145,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 146,
+     "to": 160,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 161,
+     "to": 175,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 176,
+     "to": 190,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 191,
+     "to": 205,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 206,
+     "to": 220,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 221,
+     "to": 235,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 236,
+     "to": 250,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "اصول و مبانی نشر",
+     "from": 251,
+     "to": 265,
+     "sectionId": "publishing"
+    },
+    {
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "from": 266,
+     "to": 280,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 281,
+     "to": 310,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1396,
+   "sha256": "18a379f8d1917df083926893456ada3996f0e08f1d6c6084290365d3d7a7bdab",
+   "controlCode": "106C",
+   "bookletTotal": 310,
+   "candidates": 310,
+   "accepted": 310,
+   "docxKeys": 160,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 31,
+     "to": 45,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 46,
+     "to": 65,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 66,
+     "to": 95,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 96,
+     "to": 115,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 116,
+     "to": 130,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 131,
+     "to": 145,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 146,
+     "to": 160,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 161,
+     "to": 175,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 176,
+     "to": 190,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 191,
+     "to": 205,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 206,
+     "to": 220,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 221,
+     "to": 235,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 236,
+     "to": 250,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "اصول و مبانی نشر",
+     "from": 251,
+     "to": 265,
+     "sectionId": "publishing"
+    },
+    {
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "from": 266,
+     "to": 280,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 281,
+     "to": 310,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1397,
+   "sha256": "a288a66cdedad26dedb5ac1f09a7905a207fd1ff8a844b90b0c1c5c0c77fd6a3",
+   "controlCode": "116A",
+   "bookletTotal": 295,
+   "candidates": 295,
+   "accepted": 295,
+   "docxKeys": 150,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 31,
+     "to": 45,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 46,
+     "to": 65,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 66,
+     "to": 95,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 96,
+     "to": 115,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 116,
+     "to": 130,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 131,
+     "to": 145,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 146,
+     "to": 160,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 161,
+     "to": 175,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 176,
+     "to": 190,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 191,
+     "to": 205,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 206,
+     "to": 220,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 221,
+     "to": 235,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 236,
+     "to": 250,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 251,
+     "to": 265,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 266,
+     "to": 295,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1398,
+   "sha256": "c629171bc735d7eaa5ea06a88335a4d2d8a04b4d3dc33db181877c0b65b5538f",
+   "controlCode": "716C",
+   "bookletTotal": 295,
+   "candidates": 295,
+   "accepted": 295,
+   "docxKeys": 150,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 31,
+     "to": 45,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 46,
+     "to": 65,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 66,
+     "to": 95,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 96,
+     "to": 115,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 116,
+     "to": 130,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 131,
+     "to": 145,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 146,
+     "to": 160,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 161,
+     "to": 175,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 176,
+     "to": 190,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 191,
+     "to": 205,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 206,
+     "to": 220,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 221,
+     "to": 235,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 236,
+     "to": 250,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 251,
+     "to": 265,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 266,
+     "to": 295,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1399,
+   "sha256": "8873948e0dcd6a7da861415982aa26e82ec9c73536635363b72f7a30c398e0da",
+   "controlCode": "316A",
+   "bookletTotal": 295,
+   "candidates": 295,
+   "accepted": 295,
+   "docxKeys": 150,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 31,
+     "to": 45,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 46,
+     "to": 65,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 66,
+     "to": 95,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 96,
+     "to": 115,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 116,
+     "to": 130,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 131,
+     "to": 145,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 146,
+     "to": 160,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 161,
+     "to": 175,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 176,
+     "to": 190,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 191,
+     "to": 205,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 206,
+     "to": 220,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 221,
+     "to": 235,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 236,
+     "to": 250,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 251,
+     "to": 265,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 266,
+     "to": 295,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1400,
+   "sha256": "2b1345b22b0a2ee38bbc6c99c27756a874ce31bbb6248426f78ad9335b424efb",
+   "controlCode": "716C",
+   "bookletTotal": 295,
+   "candidates": 295,
+   "accepted": 295,
+   "docxKeys": 150,
+   "keylessCount": 42,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 31,
+     "to": 45,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 46,
+     "to": 65,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 66,
+     "to": 95,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 96,
+     "to": 115,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 116,
+     "to": 130,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 131,
+     "to": 145,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 146,
+     "to": 160,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 161,
+     "to": 175,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 176,
+     "to": 190,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 191,
+     "to": 205,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 206,
+     "to": 220,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 221,
+     "to": 235,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 236,
+     "to": 250,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 251,
+     "to": 265,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 266,
+     "to": 295,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1401,
+   "sha256": "045a215d61ee2e5a7f08902f6b6f5b91236fe66f94c1689fc83beb3b910c4ec5",
+   "controlCode": "517A",
+   "bookletTotal": 295,
+   "candidates": 295,
+   "accepted": 294,
+   "docxKeys": 150,
+   "keylessCount": 0,
+   "rejected": {
+    "متن کامل سؤال تکراری در همین ورود": 1
+   },
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 30,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 31,
+     "to": 45,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 46,
+     "to": 65,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 66,
+     "to": 95,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 96,
+     "to": 115,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 116,
+     "to": 130,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 131,
+     "to": 145,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 146,
+     "to": 160,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 161,
+     "to": 175,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 176,
+     "to": 190,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 191,
+     "to": 205,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 206,
+     "to": 220,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 221,
+     "to": 235,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 236,
+     "to": 250,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 251,
+     "to": 265,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 266,
+     "to": 295,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1402,
+   "sha256": "760b23c07f2d7fe6a39ec5db7de73bbffe5367af090583145a0241413ff5be6d",
+   "controlCode": "818C",
+   "bookletTotal": 285,
+   "candidates": 285,
+   "accepted": 285,
+   "docxKeys": 150,
+   "keylessCount": 10,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 25,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 26,
+     "to": 40,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 41,
+     "to": 60,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 61,
+     "to": 85,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 86,
+     "to": 105,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 106,
+     "to": 120,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 121,
+     "to": 135,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 136,
+     "to": 150,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 151,
+     "to": 165,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 166,
+     "to": 180,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 181,
+     "to": 195,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 196,
+     "to": 210,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 211,
+     "to": 225,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 226,
+     "to": 240,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 241,
+     "to": 255,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 256,
+     "to": 285,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1403,
+   "sha256": "f21fe3b16587efd0042c8b716660660f96b448bc845f803370fd3ca75b27692b",
+   "controlCode": "141C",
+   "bookletTotal": 285,
+   "candidates": 285,
+   "accepted": 285,
+   "docxKeys": 150,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 25,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 26,
+     "to": 40,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 41,
+     "to": 60,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 61,
+     "to": 85,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 86,
+     "to": 105,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 106,
+     "to": 120,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 121,
+     "to": 135,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 136,
+     "to": 150,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 151,
+     "to": 165,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 166,
+     "to": 180,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 181,
+     "to": 195,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 196,
+     "to": 210,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 211,
+     "to": 225,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 226,
+     "to": 240,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 241,
+     "to": 255,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 256,
+     "to": 285,
+     "sectionId": "business_transportation"
+    }
+   ]
+  },
+  {
+   "year": 1404,
+   "sha256": "9fcbda825ad9d8c13c030951cfa5156ccffe0d25e3af5082fbb7b4be29870b85",
+   "controlCode": "519C",
+   "bookletTotal": 285,
+   "candidates": 285,
+   "accepted": 285,
+   "docxKeys": 150,
+   "keylessCount": 0,
+   "rejected": {},
+   "sectionMapping": [
+    {
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "from": 1,
+     "to": 25,
+     "sectionId": "english"
+    },
+    {
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "from": 26,
+     "to": 40,
+     "sectionId": "islamic"
+    },
+    {
+     "title": "ریاضی و آمار",
+     "from": 41,
+     "to": 60,
+     "sectionId": "math_stats"
+    },
+    {
+     "title": "تئوری‌های مدیریت",
+     "from": 61,
+     "to": 85,
+     "sectionId": "management_theories"
+    },
+    {
+     "title": "اقتصاد خرد و کلان",
+     "from": 86,
+     "to": 105,
+     "sectionId": "economics"
+    },
+    {
+     "title": "مالیه عمومی و بودجه",
+     "from": 106,
+     "to": 120,
+     "sectionId": "public_finance"
+    },
+    {
+     "title": "مدیریت منابع انسانی",
+     "from": 121,
+     "to": 135,
+     "sectionId": "human_resources"
+    },
+    {
+     "title": "تحقیق در عملیات",
+     "from": 136,
+     "to": 150,
+     "sectionId": "operations_research"
+    },
+    {
+     "title": "مدیریت مالی",
+     "from": 151,
+     "to": 165,
+     "sectionId": "financial_management"
+    },
+    {
+     "title": "مدیریت تولید",
+     "from": 166,
+     "to": 180,
+     "sectionId": "production"
+    },
+    {
+     "title": "بازاریابی",
+     "from": 181,
+     "to": 195,
+     "sectionId": "marketing"
+    },
+    {
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "from": 196,
+     "to": 210,
+     "sectionId": "investment_risk"
+    },
+    {
+     "title": "مبانی کارآفرینی",
+     "from": 211,
+     "to": 225,
+     "sectionId": "entrepreneurship"
+    },
+    {
+     "title": "حسابداری مالی و صنعتی",
+     "from": 226,
+     "to": 240,
+     "sectionId": "accounting"
+    },
+    {
+     "title": "دانش حمل و نقل",
+     "from": 241,
+     "to": 255,
+     "sectionId": "transportation"
+    },
+    {
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "from": 256,
+     "to": 285,
+     "sectionId": "business_transportation"
+    }
+   ]
+  }
+ ],
+ "keyConflicts": [
+  {
+   "id": "q.k1391.28",
+   "year": 1391,
+   "number": 28,
+   "docxKey": 1,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1391.61",
+   "year": 1391,
+   "number": 61,
+   "docxKey": 2,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1391.62",
+   "year": 1391,
+   "number": 62,
+   "docxKey": 2,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1391.67",
+   "year": 1391,
+   "number": 67,
+   "docxKey": 1,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1391.164",
+   "year": 1391,
+   "number": 164,
+   "docxKey": 2,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1391.169",
+   "year": 1391,
+   "number": 169,
+   "docxKey": 3,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1391.182",
+   "year": 1391,
+   "number": 182,
+   "docxKey": 2,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1391.184",
+   "year": 1391,
+   "number": 184,
+   "docxKey": 1,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1391.186",
+   "year": 1391,
+   "number": 186,
+   "docxKey": 3,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1391.199",
+   "year": 1391,
+   "number": 199,
+   "docxKey": 1,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1391.202",
+   "year": 1391,
+   "number": 202,
+   "docxKey": 4,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1391.204",
+   "year": 1391,
+   "number": 204,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1391.223",
+   "year": 1391,
+   "number": 223,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1392.48",
+   "year": 1392,
+   "number": 48,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1392.49",
+   "year": 1392,
+   "number": 49,
+   "docxKey": 1,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1392.50",
+   "year": 1392,
+   "number": 50,
+   "docxKey": 2,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1392.58",
+   "year": 1392,
+   "number": 58,
+   "docxKey": 1,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1392.59",
+   "year": 1392,
+   "number": 59,
+   "docxKey": 1,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1392.77",
+   "year": 1392,
+   "number": 77,
+   "docxKey": 1,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1392.176",
+   "year": 1392,
+   "number": 176,
+   "docxKey": 4,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1392.204",
+   "year": 1392,
+   "number": 204,
+   "docxKey": 1,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1392.236",
+   "year": 1392,
+   "number": 236,
+   "docxKey": 2,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1393.7",
+   "year": 1393,
+   "number": 7,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1393.8",
+   "year": 1393,
+   "number": 8,
+   "docxKey": 4,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1393.47",
+   "year": 1393,
+   "number": 47,
+   "docxKey": 2,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1393.48",
+   "year": 1393,
+   "number": 48,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1393.50",
+   "year": 1393,
+   "number": 50,
+   "docxKey": 2,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1393.58",
+   "year": 1393,
+   "number": 58,
+   "docxKey": 3,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1393.59",
+   "year": 1393,
+   "number": 59,
+   "docxKey": 1,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1393.69",
+   "year": 1393,
+   "number": 69,
+   "docxKey": 4,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1393.73",
+   "year": 1393,
+   "number": 73,
+   "docxKey": 1,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1393.75",
+   "year": 1393,
+   "number": 75,
+   "docxKey": 3,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1393.183",
+   "year": 1393,
+   "number": 183,
+   "docxKey": 2,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1393.185",
+   "year": 1393,
+   "number": 185,
+   "docxKey": 2,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1393.200",
+   "year": 1393,
+   "number": 200,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1393.210",
+   "year": 1393,
+   "number": 210,
+   "docxKey": 4,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1394.78",
+   "year": 1394,
+   "number": 78,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1394.79",
+   "year": 1394,
+   "number": 79,
+   "docxKey": 2,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1394.182",
+   "year": 1394,
+   "number": 182,
+   "docxKey": 2,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1398.1",
+   "year": 1398,
+   "number": 1,
+   "docxKey": 4,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1398.194",
+   "year": 1398,
+   "number": 194,
+   "docxKey": 2,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1399.178",
+   "year": 1399,
+   "number": 178,
+   "docxKey": 2,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1399.197",
+   "year": 1399,
+   "number": 197,
+   "docxKey": 3,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1399.198",
+   "year": 1399,
+   "number": 198,
+   "docxKey": 2,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1400.54",
+   "year": 1400,
+   "number": 54,
+   "docxKey": 4,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1400.55",
+   "year": 1400,
+   "number": 55,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1400.181",
+   "year": 1400,
+   "number": 181,
+   "docxKey": 4,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1401.56",
+   "year": 1401,
+   "number": 56,
+   "docxKey": 2,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1401.61",
+   "year": 1401,
+   "number": 61,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1401.151",
+   "year": 1401,
+   "number": 151,
+   "docxKey": 2,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1401.166",
+   "year": 1401,
+   "number": 166,
+   "docxKey": 2,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1402.220",
+   "year": 1402,
+   "number": 220,
+   "docxKey": 1,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1403.28",
+   "year": 1403,
+   "number": 28,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1403.55",
+   "year": 1403,
+   "number": 55,
+   "docxKey": 3,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1403.67",
+   "year": 1403,
+   "number": 67,
+   "docxKey": 4,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1403.179",
+   "year": 1403,
+   "number": 179,
+   "docxKey": 3,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1403.204",
+   "year": 1403,
+   "number": 204,
+   "docxKey": 2,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1404.26",
+   "year": 1404,
+   "number": 26,
+   "docxKey": 3,
+   "evidenceKey": 1
+  },
+  {
+   "id": "q.k1404.31",
+   "year": 1404,
+   "number": 31,
+   "docxKey": 4,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1404.52",
+   "year": 1404,
+   "number": 52,
+   "docxKey": 1,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1404.60",
+   "year": 1404,
+   "number": 60,
+   "docxKey": 2,
+   "evidenceKey": 4
+  },
+  {
+   "id": "q.k1404.62",
+   "year": 1404,
+   "number": 62,
+   "docxKey": 4,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1404.176",
+   "year": 1404,
+   "number": 176,
+   "docxKey": 1,
+   "evidenceKey": 2
+  },
+  {
+   "id": "q.k1404.191",
+   "year": 1404,
+   "number": 191,
+   "docxKey": 2,
+   "evidenceKey": 3
+  },
+  {
+   "id": "q.k1404.215",
+   "year": 1404,
+   "number": 215,
+   "docxKey": 1,
+   "evidenceKey": 2
+  }
+ ],
+ "keylessQuestions": [
+  {
+   "id": "q.k1400.226",
+   "year": 1400,
+   "number": 226
+  },
+  {
+   "id": "q.k1400.227",
+   "year": 1400,
+   "number": 227
+  },
+  {
+   "id": "q.k1400.228",
+   "year": 1400,
+   "number": 228
+  },
+  {
+   "id": "q.k1400.229",
+   "year": 1400,
+   "number": 229
+  },
+  {
+   "id": "q.k1400.230",
+   "year": 1400,
+   "number": 230
+  },
+  {
+   "id": "q.k1400.231",
+   "year": 1400,
+   "number": 231
+  },
+  {
+   "id": "q.k1400.232",
+   "year": 1400,
+   "number": 232
+  },
+  {
+   "id": "q.k1400.233",
+   "year": 1400,
+   "number": 233
+  },
+  {
+   "id": "q.k1400.234",
+   "year": 1400,
+   "number": 234
+  },
+  {
+   "id": "q.k1400.235",
+   "year": 1400,
+   "number": 235
+  },
+  {
+   "id": "q.k1400.236",
+   "year": 1400,
+   "number": 236
+  },
+  {
+   "id": "q.k1400.237",
+   "year": 1400,
+   "number": 237
+  },
+  {
+   "id": "q.k1400.238",
+   "year": 1400,
+   "number": 238
+  },
+  {
+   "id": "q.k1400.239",
+   "year": 1400,
+   "number": 239
+  },
+  {
+   "id": "q.k1400.240",
+   "year": 1400,
+   "number": 240
+  },
+  {
+   "id": "q.k1400.255",
+   "year": 1400,
+   "number": 255
+  },
+  {
+   "id": "q.k1400.256",
+   "year": 1400,
+   "number": 256
+  },
+  {
+   "id": "q.k1400.257",
+   "year": 1400,
+   "number": 257
+  },
+  {
+   "id": "q.k1400.258",
+   "year": 1400,
+   "number": 258
+  },
+  {
+   "id": "q.k1400.259",
+   "year": 1400,
+   "number": 259
+  },
+  {
+   "id": "q.k1400.260",
+   "year": 1400,
+   "number": 260
+  },
+  {
+   "id": "q.k1400.261",
+   "year": 1400,
+   "number": 261
+  },
+  {
+   "id": "q.k1400.262",
+   "year": 1400,
+   "number": 262
+  },
+  {
+   "id": "q.k1400.263",
+   "year": 1400,
+   "number": 263
+  },
+  {
+   "id": "q.k1400.264",
+   "year": 1400,
+   "number": 264
+  },
+  {
+   "id": "q.k1400.265",
+   "year": 1400,
+   "number": 265
+  },
+  {
+   "id": "q.k1400.266",
+   "year": 1400,
+   "number": 266
+  },
+  {
+   "id": "q.k1400.267",
+   "year": 1400,
+   "number": 267
+  },
+  {
+   "id": "q.k1400.268",
+   "year": 1400,
+   "number": 268
+  },
+  {
+   "id": "q.k1400.269",
+   "year": 1400,
+   "number": 269
+  },
+  {
+   "id": "q.k1400.270",
+   "year": 1400,
+   "number": 270
+  },
+  {
+   "id": "q.k1400.285",
+   "year": 1400,
+   "number": 285
+  },
+  {
+   "id": "q.k1400.286",
+   "year": 1400,
+   "number": 286
+  },
+  {
+   "id": "q.k1400.287",
+   "year": 1400,
+   "number": 287
+  },
+  {
+   "id": "q.k1400.288",
+   "year": 1400,
+   "number": 288
+  },
+  {
+   "id": "q.k1400.289",
+   "year": 1400,
+   "number": 289
+  },
+  {
+   "id": "q.k1400.290",
+   "year": 1400,
+   "number": 290
+  },
+  {
+   "id": "q.k1400.291",
+   "year": 1400,
+   "number": 291
+  },
+  {
+   "id": "q.k1400.292",
+   "year": 1400,
+   "number": 292
+  },
+  {
+   "id": "q.k1400.293",
+   "year": 1400,
+   "number": 293
+  },
+  {
+   "id": "q.k1400.294",
+   "year": 1400,
+   "number": 294
+  },
+  {
+   "id": "q.k1400.295",
+   "year": 1400,
+   "number": 295
+  },
+  {
+   "id": "q.k1402.226",
+   "year": 1402,
+   "number": 226
+  },
+  {
+   "id": "q.k1402.227",
+   "year": 1402,
+   "number": 227
+  },
+  {
+   "id": "q.k1402.228",
+   "year": 1402,
+   "number": 228
+  },
+  {
+   "id": "q.k1402.229",
+   "year": 1402,
+   "number": 229
+  },
+  {
+   "id": "q.k1402.230",
+   "year": 1402,
+   "number": 230
+  },
+  {
+   "id": "q.k1402.256",
+   "year": 1402,
+   "number": 256
+  },
+  {
+   "id": "q.k1402.257",
+   "year": 1402,
+   "number": 257
+  },
+  {
+   "id": "q.k1402.258",
+   "year": 1402,
+   "number": 258
+  },
+  {
+   "id": "q.k1402.259",
+   "year": 1402,
+   "number": 259
+  },
+  {
+   "id": "q.k1402.260",
+   "year": 1402,
+   "number": 260
+  }
+ ],
+ "bookletFacts": [
+  {
+   "year": 1391,
+   "bookletControlCode": "103D",
+   "totalQuestions": 320,
+   "durationMinutes": null,
+   "examDate": "صبح چهارشنبه 1390/11/26 | تعداد کل سؤالات: 320 سؤال | مدت پاسخگویی: 180 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+   "sourceSha256": "bc04ffcd3d384c35ecba6f81734b92db5b4ba20cabc41c626945f03a4680fec8",
+   "docxKeyCount": 160,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "تئوری‌های مدیریت",
+     "count": 25,
+     "from": 31,
+     "to": 55
+    },
+    {
+     "row": 3,
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "count": 25,
+     "from": 56,
+     "to": 80
+    },
+    {
+     "row": 4,
+     "title": "مالیه عمومی و بودجه",
+     "count": 20,
+     "from": 81,
+     "to": 100
+    },
+    {
+     "row": 5,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 20,
+     "from": 101,
+     "to": 120
+    },
+    {
+     "row": 6,
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "count": 20,
+     "from": 121,
+     "to": 140
+    },
+    {
+     "row": 7,
+     "title": "مبانی کارآفرینی",
+     "count": 20,
+     "from": 141,
+     "to": 160
+    },
+    {
+     "row": 8,
+     "title": "ریاضی و آمار",
+     "count": 40,
+     "from": 161,
+     "to": 200
+    },
+    {
+     "row": 9,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 201,
+     "to": 220
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 20,
+     "from": 221,
+     "to": 240
+    },
+    {
+     "row": 11,
+     "title": "حسابداری دولتی",
+     "count": 20,
+     "from": 241,
+     "to": 260
+    },
+    {
+     "row": 12,
+     "title": "مدیریت مالی",
+     "count": 20,
+     "from": 261,
+     "to": 280
+    },
+    {
+     "row": 13,
+     "title": "اصول و مبانی نشر",
+     "count": 20,
+     "from": 281,
+     "to": 300
+    },
+    {
+     "row": 14,
+     "title": "بازاریابی",
+     "count": 20,
+     "from": 301,
+     "to": 320
+    }
+   ]
+  },
+  {
+   "year": 1392,
+   "bookletControlCode": "103A",
+   "totalQuestions": 320,
+   "durationMinutes": null,
+   "examDate": "صبح چهارشنبه 1391/11/18 | تعداد کل سؤالات: 320 سؤال | مدت پاسخگویی: 180 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+   "sourceSha256": "ceca19178956538a82bb93526e4b9ef81593a60d65025ef6c5411aba7b38c8ef",
+   "docxKeyCount": 160,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 31,
+     "to": 60
+    },
+    {
+     "row": 3,
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "count": 20,
+     "from": 61,
+     "to": 80
+    },
+    {
+     "row": 4,
+     "title": "مالیه عمومی و بودجه",
+     "count": 20,
+     "from": 81,
+     "to": 100
+    },
+    {
+     "row": 5,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 20,
+     "from": 101,
+     "to": 120
+    },
+    {
+     "row": 6,
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "count": 20,
+     "from": 121,
+     "to": 140
+    },
+    {
+     "row": 7,
+     "title": "مبانی کارآفرینی",
+     "count": 20,
+     "from": 141,
+     "to": 160
+    },
+    {
+     "row": 8,
+     "title": "ریاضی و آمار",
+     "count": 40,
+     "from": 161,
+     "to": 200
+    },
+    {
+     "row": 9,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 201,
+     "to": 220
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 20,
+     "from": 221,
+     "to": 240
+    },
+    {
+     "row": 11,
+     "title": "حسابداری دولتی",
+     "count": 20,
+     "from": 241,
+     "to": 260
+    },
+    {
+     "row": 12,
+     "title": "مدیریت مالی",
+     "count": 20,
+     "from": 261,
+     "to": 280
+    },
+    {
+     "row": 13,
+     "title": "اصول و مبانی نشر",
+     "count": 20,
+     "from": 281,
+     "to": 300
+    },
+    {
+     "row": 14,
+     "title": "بازاریابی",
+     "count": 20,
+     "from": 301,
+     "to": 320
+    }
+   ]
+  },
+  {
+   "year": 1393,
+   "bookletControlCode": "103A",
+   "totalQuestions": 295,
+   "durationMinutes": null,
+   "examDate": "صبح چهارشنبه 1392/11/16 | تعداد کل سؤالات: 295 سؤال | مدت پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+   "sourceSha256": "111078cc8ad1ba23ee53605774ba9dad63a2ea2e1ef400cb1b87bba8012fc1aa",
+   "docxKeyCount": 150,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "ریاضی و آمار",
+     "count": 30,
+     "from": 31,
+     "to": 60
+    },
+    {
+     "row": 3,
+     "title": "تئوری‌های مدیریت",
+     "count": 20,
+     "from": 61,
+     "to": 80
+    },
+    {
+     "row": 4,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 81,
+     "to": 100
+    },
+    {
+     "row": 5,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 101,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "حسابداری دولتی",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "اصول و مبانی نشر",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 266,
+     "to": 295
+    }
+   ]
+  },
+  {
+   "year": 1394,
+   "bookletControlCode": "103C",
+   "totalQuestions": 310,
+   "durationMinutes": null,
+   "examDate": "صبح چهارشنبه 1393/11/15 | تعداد کل سؤالات: 310 سؤال | مدت پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1394.docx",
+   "sourceSha256": "656c928f8dff9a6f966941387e2abb73a782b14fb3862ef0ccb78d28a1b2bd91",
+   "docxKeyCount": 160,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 31,
+     "to": 50
+    },
+    {
+     "row": 3,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 51,
+     "to": 80
+    },
+    {
+     "row": 4,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 81,
+     "to": 100
+    },
+    {
+     "row": 5,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 101,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "تحقیق در عملیات (بازرگانی و صنعتی)",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "حسابداری (حسابداری مالی و حسابداری صنعتی)",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "اصول و مبانی نشر",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 266,
+     "to": 295
+    },
+    {
+     "row": 17,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 296,
+     "to": 310
+    }
+   ]
+  },
+  {
+   "year": 1395,
+   "bookletControlCode": "107A",
+   "totalQuestions": 310,
+   "durationMinutes": null,
+   "examDate": "صبح پنج‌شنبه 1395/02/16 | تعداد کل سؤالات: 310 سؤال | مدت پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1395.docx",
+   "sourceSha256": "6108aa6080c4daf7d50af86ce540df21e077f275fcb32f36b6c9e551bed6fc31",
+   "docxKeyCount": 160,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 31,
+     "to": 45
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 46,
+     "to": 65
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 66,
+     "to": 95
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 96,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "اصول و مبانی نشر",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "count": 15,
+     "from": 266,
+     "to": 280
+    },
+    {
+     "row": 17,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 281,
+     "to": 310
+    }
+   ]
+  },
+  {
+   "year": 1396,
+   "bookletControlCode": "106C",
+   "totalQuestions": 310,
+   "durationMinutes": null,
+   "examDate": "صبح پنج‌شنبه 1396/02/07 | تعداد کل سؤالات: 310 سؤال | مدت پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1396.docx",
+   "sourceSha256": "18a379f8d1917df083926893456ada3996f0e08f1d6c6084290365d3d7a7bdab",
+   "docxKeyCount": 160,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 31,
+     "to": 45
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 46,
+     "to": 65
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 66,
+     "to": 95
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 96,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "اصول و مبانی نشر",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش حمل و نقل (دریایی، زمینی و هوایی)",
+     "count": 15,
+     "from": 266,
+     "to": 280
+    },
+    {
+     "row": 17,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 281,
+     "to": 310
+    }
+   ]
+  },
+  {
+   "year": 1397,
+   "bookletControlCode": "116A",
+   "totalQuestions": 295,
+   "durationMinutes": null,
+   "examDate": "صبح پنج‌شنبه 1397/02/06 | تعداد کل سؤالات: 295 سؤال | مدت پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1397.docx",
+   "sourceSha256": "a288a66cdedad26dedb5ac1f09a7905a207fd1ff8a844b90b0c1c5c0c77fd6a3",
+   "docxKeyCount": 150,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 31,
+     "to": 45
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 46,
+     "to": 65
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 66,
+     "to": 95
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 96,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 266,
+     "to": 295
+    }
+   ]
+  },
+  {
+   "year": 1398,
+   "bookletControlCode": "716C",
+   "totalQuestions": 295,
+   "durationMinutes": null,
+   "examDate": "صبح پنج‌شنبه 1398/03/23 | تعداد کل سؤالات: 295 سؤال | مدت پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1398.docx",
+   "sourceSha256": "c629171bc735d7eaa5ea06a88335a4d2d8a04b4d3dc33db181877c0b65b5538f",
+   "docxKeyCount": 150,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 31,
+     "to": 45
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 46,
+     "to": 65
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 66,
+     "to": 95
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 96,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 266,
+     "to": 295
+    }
+   ]
+  },
+  {
+   "year": 1399,
+   "bookletControlCode": "316A",
+   "totalQuestions": 295,
+   "durationMinutes": null,
+   "examDate": "صبح پنج‌شنبه 1399/05/02 | تعداد کل سؤالات: 295 سؤال | مدت پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
+   "sourceSha256": "8873948e0dcd6a7da861415982aa26e82ec9c73536635363b72f7a30c398e0da",
+   "docxKeyCount": 150,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 31,
+     "to": 45
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 46,
+     "to": 65
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 66,
+     "to": 95
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 96,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 266,
+     "to": 295
+    }
+   ]
+  },
+  {
+   "year": 1400,
+   "bookletControlCode": "716C",
+   "totalQuestions": 295,
+   "durationMinutes": 150,
+   "examDate": null,
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
+   "sourceSha256": "2b1345b22b0a2ee38bbc6c99c27756a874ce31bbb6248426f78ad9335b424efb",
+   "docxKeyCount": 150,
+   "keylessCount": 42,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 31,
+     "to": 45
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 46,
+     "to": 65
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 66,
+     "to": 95
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 96,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 266,
+     "to": 295
+    }
+   ]
+  },
+  {
+   "year": 1401,
+   "bookletControlCode": "517A",
+   "totalQuestions": 295,
+   "durationMinutes": null,
+   "examDate": "صبح پنج‌شنبه 1401/02/29 | تعداد کل سؤالات: 295 سؤال | زمان پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1401.docx",
+   "sourceSha256": "045a215d61ee2e5a7f08902f6b6f5b91236fe66f94c1689fc83beb3b910c4ec5",
+   "docxKeyCount": 150,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 30,
+     "from": 1,
+     "to": 30
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 31,
+     "to": 45
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 46,
+     "to": 65
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 30,
+     "from": 66,
+     "to": 95
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 96,
+     "to": 115
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 116,
+     "to": 130
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 131,
+     "to": 145
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 146,
+     "to": 160
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 161,
+     "to": 175
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 176,
+     "to": 190
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 191,
+     "to": 205
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 206,
+     "to": 220
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 221,
+     "to": 235
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 236,
+     "to": 250
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 251,
+     "to": 265
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 266,
+     "to": 295
+    }
+   ]
+  },
+  {
+   "year": 1402,
+   "bookletControlCode": "818C",
+   "totalQuestions": 285,
+   "durationMinutes": null,
+   "examDate": "صبح جمعه 1401/12/12 | تعداد کل سؤالات: 285 سؤال | زمان پاسخگویی: 145 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1402.docx",
+   "sourceSha256": "760b23c07f2d7fe6a39ec5db7de73bbffe5367af090583145a0241413ff5be6d",
+   "docxKeyCount": 150,
+   "keylessCount": 10,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 25,
+     "from": 1,
+     "to": 25
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 26,
+     "to": 40
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 41,
+     "to": 60
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 25,
+     "from": 61,
+     "to": 85
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 86,
+     "to": 105
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 106,
+     "to": 120
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 121,
+     "to": 135
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 136,
+     "to": 150
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 151,
+     "to": 165
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 166,
+     "to": 180
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 181,
+     "to": 195
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 196,
+     "to": 210
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 211,
+     "to": 225
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 226,
+     "to": 240
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 241,
+     "to": 255
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 256,
+     "to": 285
+    }
+   ]
+  },
+  {
+   "year": 1403,
+   "bookletControlCode": "141C",
+   "totalQuestions": 285,
+   "durationMinutes": 145,
+   "examDate": "صبح جمعه 1402/12/04 | تعداد کل سؤالات: 285 سؤال | مدت زمان پاسخگویی: 145 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
+   "sourceSha256": "f21fe3b16587efd0042c8b716660660f96b448bc845f803370fd3ca75b27692b",
+   "docxKeyCount": 150,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 25,
+     "from": 1,
+     "to": 25
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 26,
+     "to": 40
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 41,
+     "to": 60
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 25,
+     "from": 61,
+     "to": 85
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 86,
+     "to": 105
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 106,
+     "to": 120
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 121,
+     "to": 135
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 136,
+     "to": 150
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 151,
+     "to": 165
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 166,
+     "to": 180
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 181,
+     "to": 195
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 196,
+     "to": 210
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 211,
+     "to": 225
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 226,
+     "to": 240
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 241,
+     "to": 255
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 256,
+     "to": 285
+    }
+   ]
+  },
+  {
+   "year": 1404,
+   "bookletControlCode": "519C",
+   "totalQuestions": 285,
+   "durationMinutes": 150,
+   "examDate": "صبح جمعه 1403/12/03 | تعداد کل سؤالات: 285 سؤال | مدت زمان پاسخگویی: 150 دقیقه",
+   "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+   "sourceSha256": "9fcbda825ad9d8c13c030951cfa5156ccffe0d25e3af5082fbb7b4be29870b85",
+   "docxKeyCount": 150,
+   "keylessCount": 0,
+   "sections": [
+    {
+     "row": 1,
+     "title": "زبان عمومی و تخصصی (انگلیسی)",
+     "count": 25,
+     "from": 1,
+     "to": 25
+    },
+    {
+     "row": 2,
+     "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "count": 15,
+     "from": 26,
+     "to": 40
+    },
+    {
+     "row": 3,
+     "title": "ریاضی و آمار",
+     "count": 20,
+     "from": 41,
+     "to": 60
+    },
+    {
+     "row": 4,
+     "title": "تئوری‌های مدیریت",
+     "count": 25,
+     "from": 61,
+     "to": 85
+    },
+    {
+     "row": 5,
+     "title": "اقتصاد خرد و کلان",
+     "count": 20,
+     "from": 86,
+     "to": 105
+    },
+    {
+     "row": 6,
+     "title": "مالیه عمومی و بودجه",
+     "count": 15,
+     "from": 106,
+     "to": 120
+    },
+    {
+     "row": 7,
+     "title": "مدیریت منابع انسانی",
+     "count": 15,
+     "from": 121,
+     "to": 135
+    },
+    {
+     "row": 8,
+     "title": "تحقیق در عملیات",
+     "count": 15,
+     "from": 136,
+     "to": 150
+    },
+    {
+     "row": 9,
+     "title": "مدیریت مالی",
+     "count": 15,
+     "from": 151,
+     "to": 165
+    },
+    {
+     "row": 10,
+     "title": "مدیریت تولید",
+     "count": 15,
+     "from": 166,
+     "to": 180
+    },
+    {
+     "row": 11,
+     "title": "بازاریابی",
+     "count": 15,
+     "from": 181,
+     "to": 195
+    },
+    {
+     "row": 12,
+     "title": "مدیریت سرمایه‌گذاری و ریسک",
+     "count": 15,
+     "from": 196,
+     "to": 210
+    },
+    {
+     "row": 13,
+     "title": "مبانی کارآفرینی",
+     "count": 15,
+     "from": 211,
+     "to": 225
+    },
+    {
+     "row": 14,
+     "title": "حسابداری مالی و صنعتی",
+     "count": 15,
+     "from": 226,
+     "to": 240
+    },
+    {
+     "row": 15,
+     "title": "دانش حمل و نقل",
+     "count": 15,
+     "from": 241,
+     "to": 255
+    },
+    {
+     "row": 16,
+     "title": "دانش مدیریت بازرگانی و حمل و نقل",
+     "count": 30,
+     "from": 256,
+     "to": 285
+    }
+   ]
+  }
+ ]
+}

@@ -72,6 +72,8 @@ describe('پوشش سؤال فصل‌ها', () => {
     return inferred;
   };
 
+  // استخر سؤال از ۱۴۰۵/۰۹ با ورود دفترچه‌های ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۴) چند برابر شده؛
+  // گروه‌بندی فصل‌ها سنگین است و زیر بار موازی از مهلت پیش‌فرض رد می‌شود.
   it('هیچ فصلی بدون سؤال وابسته نمی‌ماند', () => {
     const gaps: string[] = [];
     for (const [bookId, chapters] of Object.entries(BOOK_CHAPTERS)) {
@@ -82,7 +84,7 @@ describe('پوشش سؤال فصل‌ها', () => {
       }
     }
     expect(gaps, `فصل‌های بدون سؤال: ${gaps.join('، ')}`).toEqual([]);
-  });
+  }, 30_000);
 
   it('هر فصل خالی دست‌کم سه تست تألیفی دارد', () => {
     const authoredByChapter = new Map<string, number>();

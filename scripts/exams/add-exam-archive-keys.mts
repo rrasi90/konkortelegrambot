@@ -34,11 +34,13 @@ interface Sidecar {
   keys: Record<string, SidecarEntry>;
 }
 
-/** کلیدهای واردشده انگلیسی، فارسی بازبینی‌شده، استنباطی و تأییدشدهٔ رسمی؛ چهار سند جدا. */
+/** کلیدهای واردشده انگلیسی، فارسی بازبینی‌شده، استنباطی، docx مالک و تأییدشدهٔ رسمی؛
+ *  ترتیب merge از ضعیف به قوی است: تأیید رسمیِ مستقل بر کلید docx می‌چربد. */
 const sidecarPaths = [
   join(root, 'apps', 'worker', 'src', 'data', 'exam-archive-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-persian-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-derived-keys.json'),
+  join(root, 'apps', 'worker', 'src', 'data', 'exam-docx-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-confirmed-keys.json'),
 ];
 
@@ -55,20 +57,49 @@ const sidecar = merged;
 const bankOf = (entry: SidecarEntry): string => entry.bank ?? 'examArchiveImported';
 
 const ENTRY = /\{ id: "([^"]+)", bank: "([^"]+)", correctOption: (\d+)/g;
-const derived = new Set(['examArchiveImported', 'examArchivePersian', 'examArchiveDerived', 'examArchiveConfirmed']);
+const derived = new Set([
+  'examArchiveImported',
+  'examArchivePersian',
+  'examArchiveDerived',
+  'examArchiveConfirmed',
+  'examArchiveDocx',
+]);
 
 const registry = readFileSync(registryPath, 'utf8');
 
 /**
  * کلیدی که سؤالش از بانک حذف شده باید از رجیستری هم برود؛ وگرنه کلید یتیم
- * می‌ماند و شمارش رجیستری با بانک نمی‌خواند.
+ * می‌ماند و شمارش رجیستری با بانک نمی‌خواند. توضیح و دامِ رکوردهای کهنه‌ای که
+ * فقط بانکشان عوض شده (مثل انتقال به آرشیو docx) برای استفادهٔ دوباره نگه داشته می‌شود.
  */
 const staleIds = new Set<string>();
+const staleCurated = new Map<string, { explanation?: string; trapNote?: string }>();
 for (const match of registry.matchAll(ENTRY)) {
   const [, id, bank] = match;
-  if (!derived.has(bank)) continue;
+  if (bank === 'security-canary') continue;
   const entry = sidecar.keys[id];
-  if (!entry || bankOf(entry) !== bank) staleIds.add(id); // نبود کلید یا تغییر بانک (استنتاج↔تأیید رسمی)
+  if (!entry) {
+    // نبود کلید سندیکا برای بانک‌های generated یعنی سؤال حذف شده است.
+    if (derived.has(bank)) staleIds.add(id);
+    continue;
+  }
+  // کلید سندیکا بر هر رکورد هم‌شناسهٔ بانک دیگر می‌چربد (مثلاً سؤالی که از
+  // konkorData به آرشیو docx منتقل شده؛ کلید نسخهٔ قدیم با ترتیب گزینهٔ جدید
+  // نمی‌خواند و باید با بانک docx جایگزین شود).
+  if (bankOf(entry) !== bank) {
+    staleIds.add(id);
+    const line = registry.split('\n').find((candidate) => candidate.includes(`id: "${id}"`));
+    if (line) {
+      const explanation = /explanation: "((?:[^"\\]|\\.)*)"/.exec(line)?.[1];
+      const trapNote = /trapNote: "((?:[^"\\]|\\.)*)"/.exec(line)?.[1];
+      if (explanation || trapNote) {
+        staleCurated.set(id, {
+          explanation: explanation ? JSON.parse(`"${explanation}"`) : undefined,
+          trapNote: trapNote ? JSON.parse(`"${trapNote}"`) : undefined,
+        });
+      }
+    }
+  }
 }
 
 const pruned =
@@ -78,7 +109,8 @@ const pruned =
         .split('\n')
         .filter((line) => {
           const hit = /\{ id: "([^"]+)", bank: "([^"]+)", correctOption: \d+/.exec(line);
-          return !(hit && derived.has(hit[2]) && staleIds.has(hit[1]));
+          // هر رکورد کهنه حذف می‌شود، از هر بانکی؛ سندیکای ادغام‌شده منبع حقیقت است.
+          return !(hit && staleIds.has(hit[1]));
         })
         .join('\n');
 
@@ -98,6 +130,7 @@ const bankComments: Record<string, string> = {
   examArchivePersian: 'شاهد کلید رسمی فارسی بازبینی‌شده',
   examArchiveDerived: 'کلید استنباطی بدون پاسخنامه',
   examArchiveConfirmed: 'کلید رسمی تأییدشده با استنتاج مستقل',
+  examArchiveDocx: 'کلید فایل Word رسمی مالک و شاهد بازیابی‌شده (توافق یا تک‌منبع)',
 };
 
 const block = [
@@ -109,10 +142,13 @@ const block = [
   '   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.',
   '   * ------------------------------------------------------------------ */',
   ...additions.map(([id, entry]) => {
+    // توضیح کوری‌شدهٔ نسخهٔ قبلی همان سؤال حفظ می‌شود؛ سندیکای docx توضیح سفارشی ندارد.
+    const curated = staleCurated.get(id);
     const explanation =
       entry.explanation ??
+      curated?.explanation ??
       `کلید رسمی بازیابی‌شدهٔ آزمون ارشد ${entry.examYear}، سؤال ${entry.bookletQuestionNumber} (${entry.source}).`;
-    const trapNote = entry.trapNote ?? '';
+    const trapNote = entry.trapNote ?? curated?.trapNote ?? '';
     return `  { id: ${JSON.stringify(id)}, bank: ${JSON.stringify(bankOf(entry))}, correctOption: ${entry.correctOption}, explanation: ${JSON.stringify(explanation)}, trapNote: ${JSON.stringify(trapNote)} },`;
   }),
   '',

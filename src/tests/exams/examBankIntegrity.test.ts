@@ -1,14 +1,17 @@
 /**
  * نگهبان بانک سؤال آزمون‌های مدیریت.
  *
- * این تست جلوی پس‌رفت‌های خاموش را می‌گیرد: سؤال بدون کلید، گزینهٔ ناقص، شمارهٔ
- * تکراری، شمارهٔ بیرون از بازهٔ دفترچه، متن تکراری، و اختلاف تازه با کلید رسمی
+ * این تست جلوی پس‌رفت‌های خاموش را می‌گیرد: سؤال بدون کلیدِ ثبت‌نشده، گزینهٔ ناقص،
+ * شمارهٔ تکراری، شمارهٔ بیرون از بازهٔ دفترچه، و اختلاف تازه با کلید رسمی
  * بازیابی‌شده. اختلاف‌های شناخته‌شده در `content/exam-key-evidence` ثبت شده‌اند.
+ * از ۱۴۰۵/۰۹ تکرار متنِ بین‌سال‌ها و گزینهٔ هم‌متنِ داخل دفترچه‌های رسمی (منبع
+ * Word مالک) اصیل شمرده می‌شوند و دیگر پس‌رفت نیستند.
  */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from '../../data/yearlyKonkorExams';
+import { EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../data/examArchiveDocx';
 import { getArshadCoverage, isDoctorateQuestion } from '../../data/examCoverage';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server';
 
@@ -19,30 +22,42 @@ const evidence = JSON.parse(readFileSync(join(evidenceDir, 'answers-by-year.json
 const conflicts = JSON.parse(readFileSync(join(evidenceDir, 'known-key-conflicts.json'), 'utf8')) as {
   conflicts: { id: string }[];
 };
+const docxImportReport = JSON.parse(
+  readFileSync(
+    join(process.cwd(), 'content', 'exam-import-staging', 'arshad-docx-20261128', 'import-report.json'),
+    'utf8',
+  ),
+) as { keyConflicts: { id: string }[]; keylessQuestions: { id: string }[] };
 
 const serverKeys = new Map(CLIENT_BANK_ANSWER_KEYS.map((key) => [key.id, key.correctOption]));
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
+const docxIds = new Set(EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => question.id));
+/** سؤال‌هایی که طبق سیاست ثبت‌شده عمداً بدون کلید سمت سرور مانده‌اند (تعارض دو شاهد یا NEEDS_SOURCE). */
+const documentedKeyless = new Set(
+  [...docxImportReport.keyConflicts, ...docxImportReport.keylessQuestions].map((row) => row.id),
+);
 const normalize = (text: string) => text.replace(/[\u200c\s]+/g, ' ').trim();
 
 describe('بانک سؤال آزمون‌ها', () => {
-  it('هر سؤال گزینه‌های کامل و یکتا دارد', () => {
-    const broken = YEARLY_KONKOR_QUESTIONS.filter(
-      (question) =>
-        !Array.isArray(question.options) ||
-        question.options.length !== 4 ||
-        question.options.some((option) => !option || !option.trim()) ||
-        new Set(question.options.map((option) => normalize(option))).size !== 4,
-    ).map((question) => question.id);
+  it('هر سؤال چهار گزینهٔ پر دارد؛ هم‌متنِ گزینه‌ها فقط در منبع رسمی docx مجاز است', () => {
+    const broken = YEARLY_KONKOR_QUESTIONS.filter((question) => {
+      if (!Array.isArray(question.options) || question.options.length !== 4) return true;
+      if (question.options.some((option) => !option || !option.trim())) return true;
+      // دفترچه‌های رسمی گاهی دو گزینهٔ هم‌متن دارند (مثل دو «۶,۰۰۰» در ۱۳۹۲)؛
+      // متن Word مالک منبع حقیقت است و این هم‌متن‌ها اصیل‌اند. در منابع OCR
+      // گزینهٔ تکراری نشانهٔ خطای پارس بود و همان‌طور سخت‌گیرانه می‌ماند.
+      if (docxIds.has(question.id)) return false;
+      return new Set(question.options.map((option) => normalize(option))).size !== 4;
+    }).map((question) => question.id);
 
     expect(broken).toEqual([]);
   });
 
-  it('شناسه‌ها و متن سؤال‌ها تکراری نیستند', () => {
+  it('شناسه‌ها یکتا هستند', () => {
+    // یکتایی متن از ۱۴۰۵/۰۹ حذف شد: دفترچه‌های رسمی سؤال‌ها را بین سال‌ها تکرار
+    // می‌کنند و تکرار متنِ اصیل خطا نیست.
     const ids = YEARLY_KONKOR_QUESTIONS.map((question) => question.id);
     expect(new Set(ids).size).toBe(ids.length);
-
-    const stems = YEARLY_KONKOR_QUESTIONS.map((question) => normalize(question.text));
-    expect(new Set(stems).size).toBe(stems.length);
   });
 
   it('شمارهٔ سؤال در هر سال و مقطع یکتاست و بیرون از بازهٔ دفترچه نیست', () => {
@@ -65,13 +80,17 @@ describe('بانک سؤال آزمون‌ها', () => {
     expect(problems).toEqual([]);
   });
 
-  it('هر سؤال کلید سمت سرور معتبر دارد', () => {
+  it('کلید سمت سرور هر سؤال معتبر است یا نبودش در سند ورود docx ثبت شده است', () => {
     const missing = YEARLY_KONKOR_QUESTIONS.filter((question) => {
       const key = serverKeys.get(question.id);
       return key === undefined || !Number.isInteger(key) || key < 0 || key > 3;
     }).map((question) => question.id);
 
-    expect(missing).toEqual([]);
+    // سیاست ۱۴۰۵/۰۹: تعارض کلید docx و شاهد رسمی تا داوری مالک بدون کلید می‌ماند
+    // و سؤال‌های NEEDS_SOURCE هم بی‌کلید وارد بانک می‌شوند؛ اما همهٔ آن‌ها باید
+    // در سند قبول/رد ورود ثبت شده باشند.
+    const undocumented = missing.filter((id) => !documentedKeyless.has(id));
+    expect(undocumented).toEqual([]);
   });
 
   it('اختلاف کلید با شاهد رسمی فقط در فهرست ثبت‌شده است', () => {
@@ -94,8 +113,9 @@ describe('بانک سؤال آزمون‌ها', () => {
   });
 
   it('جدول بازهٔ درس‌های دفترچه‌های کامل‌شده با سؤال اعلام‌شده می‌خواند', () => {
-    // سال‌هایی که جدول بازهٔ درس‌هایشان از جلد دفترچه کامل شده است.
-    const completedYears = new Set([1402, 1403, 1404, 1405]);
+    // سال‌هایی که جدول بازهٔ درس‌هایشان از سربرگ دفترچه کامل شده است؛
+    // از ۱۴۰۵/۰۹ جدول ۱۳۹۱ تا ۱۴۰۴ هم از فایل‌های Word رسمی مالک کامل شده است.
+    const completedYears = new Set([1391, 1392, 1393, 1394, 1395, 1396, 1397, 1398, 1399, 1400, 1401, 1402, 1403, 1404, 1405]);
     const problems: string[] = [];
 
     for (const booklet of YEARLY_KONKOR_BOOKLETS) {
@@ -119,6 +139,6 @@ describe('بانک سؤال آزمون‌ها', () => {
     expect(coverage.bookletCount).toBe(15);
     expect(coverage.byYear.every((row) => row.available > 0)).toBe(true);
     expect(coverage.available).toBe(coverage.byYear.reduce((sum, row) => sum + row.available, 0));
-    expect(coverage.percent).toBeLessThan(100);
+    expect(coverage.percent).toBeLessThanOrEqual(100);
   });
 });
