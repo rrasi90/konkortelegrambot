@@ -34,14 +34,13 @@ describe('ممیزی درس ۱ — مبانی سازمان و مدیریت (cour
     expect(courseQuestions.length).toBe(543);
     // از ۱۴۰۵/۰۹/۰۸ سؤال‌های ۲۱۶۹ (مبانی سازمان) هم در همین گره‌اند؛ سال‌های
     // ۱۳۹۶ و ۱۳۹۹ کلید رسمی ندارند و NEEDS_SOURCE مستند در سند ورود دکتری‌اند.
-    const documented = new Set(
-      (JSON.parse(
-        readFileSync(
-          resolve(process.cwd(), 'content/exam-import-staging/phd-docx-20261129/import-report.json'),
-          'utf8',
-        ) as { keylessQuestions: { id: string }[] },
-      ).keylessQuestions ?? []).map((row) => row.id),
-    );
+    const importReport = JSON.parse(
+      readFileSync(
+        resolve(process.cwd(), 'content/exam-import-staging/phd-docx-20261129/import-report.json'),
+        'utf8',
+      ),
+    ) as { keylessQuestions?: Array<{ id: string }> };
+    const documented = new Set((importReport.keylessQuestions ?? []).map((row) => row.id));
     const missing = courseQuestions.filter((q) => !keyMap.has(q.id) && !documented.has(q.id));
     expect(missing.map((q) => q.id)).toEqual([]);
   });
