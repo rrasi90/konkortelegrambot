@@ -67,13 +67,13 @@ export interface YearlyKonkorBooklet {
   declaredEvidence?: string[];
 }
 
-export interface YearlyKonkorQuestion extends QuestionItem {
+export type YearlyKonkorQuestion = QuestionItem & {
   bookletQuestionNumber: number;
   courseSectionId: KonkorCourseSectionId;
   courseSectionTitle: string;
   designedFromTextbook: string;
   examLevel?: 'ارشد' | 'دکتری';
-}
+};
 
 export const KONKOR_COURSE_SECTIONS: {
   id: KonkorCourseSectionId;
