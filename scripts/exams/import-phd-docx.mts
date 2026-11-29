@@ -61,6 +61,7 @@ interface StagingBooklet {
   questions: StagingQuestion[];
   keys: Record<string, number>;
   questionCount: number;
+  declaredTotal?: number | null;
 }
 
 interface StagingFile {
