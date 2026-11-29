@@ -79698,5 +79698,5420 @@ export const EXAM_ARCHIVE_DOCX_QUESTIONS: YearlyKonkorQuestion[] = [
       "حمل کانتینر"
     ],
     "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.1",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 1,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "زبان عمومی و تخصصی مدیریت آرمان اشراقی و زیر ذره‌بین (واژگان عمومی کنکور ارشد)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Remember that Instagram is not a good ............... of medical and health-related information.",
+    "options": [
+      "discovery",
+      "source",
+      "cause",
+      "agreement"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.2",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 2,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Management says that the person who built the building is ............... for the current problems.",
+    "options": [
+      "leading",
+      "different",
+      "surprising",
+      "responsible"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.3",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 3,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "The psychologist told him to ............... on the part of the problem that troubled him.",
+    "options": [
+      "focus",
+      "solve",
+      "blame",
+      "base"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.4",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 4,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Some of his scenarios are too extreme, but they have the ............... of acknowledging the darkness that lies in all human hearts.",
+    "options": [
+      "dissipation",
+      "omission",
+      "advantage",
+      "flaw"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.5",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 5,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "You can easily ............... some students to a category, and some students belong to several, and some just sit in the back and all you know is their names.",
+    "options": [
+      "assign",
+      "abdicate",
+      "rejoice",
+      "falter"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.6",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 6,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "What aggravated his offense was the ............... attitude he exhibited before the jury in the courtroom.",
+    "options": [
+      "ingenious",
+      "defiant",
+      "versatile",
+      "reverent"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.7",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 7,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "In a video statement, Mr. Comey declared his innocence and welcomed an opportunity to ............... himself in a trial.",
+    "options": [
+      "obviate",
+      "vindicate",
+      "repudiate",
+      "retaliate"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.8",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 8,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Modern psychologists have many interests, .......(8)....... upon different theories and approaches depending on what they are studying. There has been tremendous growth in the topics studied by psychologists .......(9)....... developments in computers and data analysis. The American Psychological Association currently has 45 divisions, .......(10)....... representing areas of special interest to psychologists.\n\nجای خالی (۸) در متن بالا با کدام گزینه کامل می‌شود؟",
+    "options": [
+      "drawing",
+      "that draw",
+      "draw",
+      "who draws"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.9",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 9,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Modern psychologists have many interests, .......(8)....... upon different theories and approaches depending on what they are studying. There has been tremendous growth in the topics studied by psychologists .......(9)....... developments in computers and data analysis. The American Psychological Association currently has 45 divisions, .......(10)....... representing areas of special interest to psychologists.\n\nجای خالی (۹) در متن بالا با کدام گزینه کامل می‌شود؟",
+    "options": [
+      "that part is due to",
+      "of which part due to",
+      "whose due part into",
+      "due in part to"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.10",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 10,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Modern psychologists have many interests, .......(8)....... upon different theories and approaches depending on what they are studying. There has been tremendous growth in the topics studied by psychologists .......(9)....... developments in computers and data analysis. The American Psychological Association currently has 45 divisions, .......(10)....... representing areas of special interest to psychologists.\n\nجای خالی (۱۰) در متن بالا با کدام گزینه کامل می‌شود؟",
+    "options": [
+      "which",
+      "they",
+      "each",
+      "them"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.11",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 11,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Introduced in the early 1940s, Maslow's theory of motivation remained primarily in the realm of clinical psychology where he did most of his developmental work. It was in 1957 that management and organizational theorists began to take note, beginning with Davis, Pellegrin and Coates, and McGregor. McGregor is credited with introducing Maslow to business educators in his 1960 book on the human side of enterprise. However, it was Davis who did more than anyone to bring Maslow's name to the fore. In his 1957 textbook on Human Relations in business, Davis outlined Maslow's hierarchy of needs.\nThat same year, Pellegrin and Coates, in an article in the Administrative Science Quarterly, discussed Maslow's 'well known formulation' on motivation in relation to executive career success, and McGregor, presenting at a conference at MIT, credited the influence of Maslow on his work. Two years later both the McGregor presentation and the Pellegrin and Coates article were reproduced by Davis and Scott (1959) in a book of readings on Human Relations in business. A revised version of the McGregor paper appeared in The Management Review but without the previous reference to Maslow. It was McGregor's (1960) popular book that restored reference to Maslow and helped establish McGregor as Maslow's popularizer among business educators.\n\nThe underlined word \"motivation\" in paragraph 1 is closest in meaning to ............... .",
+    "options": [
+      "inspiration",
+      "attempt",
+      "toleration",
+      "requirement"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.12",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 12,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Introduced in the early 1940s, Maslow's theory of motivation remained primarily in the realm of clinical psychology where he did most of his developmental work. It was in 1957 that management and organizational theorists began to take note, beginning with Davis, Pellegrin and Coates, and McGregor. McGregor is credited with introducing Maslow to business educators in his 1960 book on the human side of enterprise. However, it was Davis who did more than anyone to bring Maslow's name to the fore. In his 1957 textbook on Human Relations in business, Davis outlined Maslow's hierarchy of needs.\nThat same year, Pellegrin and Coates, in an article in the Administrative Science Quarterly, discussed Maslow's 'well known formulation' on motivation in relation to executive career success, and McGregor, presenting at a conference at MIT, credited the influence of Maslow on his work. Two years later both the McGregor presentation and the Pellegrin and Coates article were reproduced by Davis and Scott (1959) in a book of readings on Human Relations in business. A revised version of the McGregor paper appeared in The Management Review but without the previous reference to Maslow. It was McGregor's (1960) popular book that restored reference to Maslow and helped establish McGregor as Maslow's popularizer among business educators.\n\nThe underlined word \"his\" in paragraph 1 refers to ............... .",
+    "options": [
+      "McGregor",
+      "Maslow",
+      "Davis",
+      "textbook"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.13",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 13,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Introduced in the early 1940s, Maslow's theory of motivation remained primarily in the realm of clinical psychology where he did most of his developmental work. It was in 1957 that management and organizational theorists began to take note, beginning with Davis, Pellegrin and Coates, and McGregor. McGregor is credited with introducing Maslow to business educators in his 1960 book on the human side of enterprise. However, it was Davis who did more than anyone to bring Maslow's name to the fore. In his 1957 textbook on Human Relations in business, Davis outlined Maslow's hierarchy of needs.\nThat same year, Pellegrin and Coates, in an article in the Administrative Science Quarterly, discussed Maslow's 'well known formulation' on motivation in relation to executive career success, and McGregor, presenting at a conference at MIT, credited the influence of Maslow on his work. Two years later both the McGregor presentation and the Pellegrin and Coates article were reproduced by Davis and Scott (1959) in a book of readings on Human Relations in business. A revised version of the McGregor paper appeared in The Management Review but without the previous reference to Maslow. It was McGregor's (1960) popular book that restored reference to Maslow and helped establish McGregor as Maslow's popularizer among business educators.\n\nAll of the following words are mentioned in the passage EXCEPT ............... .",
+    "options": [
+      "revised",
+      "beginning",
+      "readings",
+      "essay"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.14",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 14,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Introduced in the early 1940s, Maslow's theory of motivation remained primarily in the realm of clinical psychology where he did most of his developmental work. It was in 1957 that management and organizational theorists began to take note, beginning with Davis, Pellegrin and Coates, and McGregor. McGregor is credited with introducing Maslow to business educators in his 1960 book on the human side of enterprise. However, it was Davis who did more than anyone to bring Maslow's name to the fore. In his 1957 textbook on Human Relations in business, Davis outlined Maslow's hierarchy of needs.\nThat same year, Pellegrin and Coates, in an article in the Administrative Science Quarterly, discussed Maslow's 'well known formulation' on motivation in relation to executive career success, and McGregor, presenting at a conference at MIT, credited the influence of Maslow on his work. Two years later both the McGregor presentation and the Pellegrin and Coates article were reproduced by Davis and Scott (1959) in a book of readings on Human Relations in business. A revised version of the McGregor paper appeared in The Management Review but without the previous reference to Maslow. It was McGregor's (1960) popular book that restored reference to Maslow and helped establish McGregor as Maslow's popularizer among business educators.\n\nAccording to paragraph 2, the revised version of McGregor's paper ............... .",
+    "options": [
+      "helped establish McGregor as Maslow's popularizer",
+      "did not mention Maslow's influence on his work",
+      "acknowledged Maslow's impact on his studies",
+      "summarized a conference at MIT university"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.15",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 15,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Introduced in the early 1940s, Maslow's theory of motivation remained primarily in the realm of clinical psychology where he did most of his developmental work. It was in 1957 that management and organizational theorists began to take note, beginning with Davis, Pellegrin and Coates, and McGregor. McGregor is credited with introducing Maslow to business educators in his 1960 book on the human side of enterprise. However, it was Davis who did more than anyone to bring Maslow's name to the fore. In his 1957 textbook on Human Relations in business, Davis outlined Maslow's hierarchy of needs.\nThat same year, Pellegrin and Coates, in an article in the Administrative Science Quarterly, discussed Maslow's 'well known formulation' on motivation in relation to executive career success, and McGregor, presenting at a conference at MIT, credited the influence of Maslow on his work. Two years later both the McGregor presentation and the Pellegrin and Coates article were reproduced by Davis and Scott (1959) in a book of readings on Human Relations in business. A revised version of the McGregor paper appeared in The Management Review but without the previous reference to Maslow. It was McGregor's (1960) popular book that restored reference to Maslow and helped establish McGregor as Maslow's popularizer among business educators.\n\nAccording to the passage, which of the following statements is true?",
+    "options": [
+      "Pellegrin and Coates collected articles in a book on Human Relations in business.",
+      "Davis is falsely credited with introducing Maslow's theories to business educators.",
+      "Davis and Scott established McGregor as Maslow's popularizer in business education.",
+      "Maslow's work did not appear in management theory in the first half of the 20th century."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.16",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 16,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "One of the biggest business developments in recent years has been the outsourcing of many of the tasks in the human resources (HR) arena to vendors. Everything from benefits to candidate search to training to outplacement can be done by vendors. As more companies move to the global market, they have operations of their own in many parts of the world. More choices about where and how needed tasks can be performed put organizations and many HR executives in the role of making decisions about sourcing: where will our different tasks be performed?\nOutsourcing in particular is not unique to the HR function, of course. But because the motivation for outsourcing is usually to cut labor costs, as labor is the majority of all operating costs, HR issues are involved in almost every outsourcing call. Data reported by the Human Resources Outsourcing Association (HROA) suggests that outsourcing of HR tasks grew by over 20% points from 2007 to 2009 alone and now exists in about 90% of organizations.\nChoices about sourcing are not new, either. Manufacturing firms have long had to decide in which of their locations to produce the various components of their final products or, more fundamentally, whether to use subcontractors to produce them. Better information technology has expanded the range of businesses where sourcing choices are possible, especially in white collar jobs. We could have the software done by our Indian office, the outbound calls initiated by our Philippine call center, and the policies drafted in the U.S.\n\nThe underlined word \"initiated\" in paragraph 3 is closest in meaning to ............... .",
+    "options": [
+      "accredited",
+      "extinguished",
+      "commenced",
+      "specified"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.17",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 17,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "One of the biggest business developments in recent years has been the outsourcing of many of the tasks in the human resources (HR) arena to vendors. Everything from benefits to candidate search to training to outplacement can be done by vendors. As more companies move to the global market, they have operations of their own in many parts of the world. More choices about where and how needed tasks can be performed put organizations and many HR executives in the role of making decisions about sourcing: where will our different tasks be performed?\nOutsourcing in particular is not unique to the HR function, of course. But because the motivation for outsourcing is usually to cut labor costs, as labor is the majority of all operating costs, HR issues are involved in almost every outsourcing call. Data reported by the Human Resources Outsourcing Association (HROA) suggests that outsourcing of HR tasks grew by over 20% points from 2007 to 2009 alone and now exists in about 90% of organizations.\nChoices about sourcing are not new, either. Manufacturing firms have long had to decide in which of their locations to produce the various components of their final products or, more fundamentally, whether to use subcontractors to produce them. Better information technology has expanded the range of businesses where sourcing choices are possible, especially in white collar jobs. We could have the software done by our Indian office, the outbound calls initiated by our Philippine call center, and the policies drafted in the U.S.\n\nAccording to paragraph 1, one of the tasks which has not yet been relegated to vendors is ............... .",
+    "options": [
+      "discharging the companies' redundant employees",
+      "making the decisions about sourcing in organizations",
+      "educating the organizations' new or senior employees",
+      "looking for qualified workers to be hired by employers"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.18",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 18,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "One of the biggest business developments in recent years has been the outsourcing of many of the tasks in the human resources (HR) arena to vendors. Everything from benefits to candidate search to training to outplacement can be done by vendors. As more companies move to the global market, they have operations of their own in many parts of the world. More choices about where and how needed tasks can be performed put organizations and many HR executives in the role of making decisions about sourcing: where will our different tasks be performed?\nOutsourcing in particular is not unique to the HR function, of course. But because the motivation for outsourcing is usually to cut labor costs, as labor is the majority of all operating costs, HR issues are involved in almost every outsourcing call. Data reported by the Human Resources Outsourcing Association (HROA) suggests that outsourcing of HR tasks grew by over 20% points from 2007 to 2009 alone and now exists in about 90% of organizations.\nChoices about sourcing are not new, either. Manufacturing firms have long had to decide in which of their locations to produce the various components of their final products or, more fundamentally, whether to use subcontractors to produce them. Better information technology has expanded the range of businesses where sourcing choices are possible, especially in white collar jobs. We could have the software done by our Indian office, the outbound calls initiated by our Philippine call center, and the policies drafted in the U.S.\n\nAccording to paragraph 2, the reason why HR matters play a part in more or less every outsourcing decision is that ............... .",
+    "options": [
+      "the employees' payments are the largest part of an organization's expenses",
+      "as a matter of fact, outsourcing is by no means confined to the HR function",
+      "nowadays, only about 10% of organizations have not outsourced their HR tasks",
+      "reports indicate that outsourcing of HR tasks increased rapidly within only two years"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.19",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 19,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "One of the biggest business developments in recent years has been the outsourcing of many of the tasks in the human resources (HR) arena to vendors. Everything from benefits to candidate search to training to outplacement can be done by vendors. As more companies move to the global market, they have operations of their own in many parts of the world. More choices about where and how needed tasks can be performed put organizations and many HR executives in the role of making decisions about sourcing: where will our different tasks be performed?\nOutsourcing in particular is not unique to the HR function, of course. But because the motivation for outsourcing is usually to cut labor costs, as labor is the majority of all operating costs, HR issues are involved in almost every outsourcing call. Data reported by the Human Resources Outsourcing Association (HROA) suggests that outsourcing of HR tasks grew by over 20% points from 2007 to 2009 alone and now exists in about 90% of organizations.\nChoices about sourcing are not new, either. Manufacturing firms have long had to decide in which of their locations to produce the various components of their final products or, more fundamentally, whether to use subcontractors to produce them. Better information technology has expanded the range of businesses where sourcing choices are possible, especially in white collar jobs. We could have the software done by our Indian office, the outbound calls initiated by our Philippine call center, and the policies drafted in the U.S.\n\nAccording to the passage, which of the following statements is NOT true?",
+    "options": [
+      "In most cases, outsourcing is stimulated by the organizations' financial policies.",
+      "Sourcing options have been exploited since long ago by a variety of manufacturers.",
+      "Advances in IT have made outsourcing more viable, especially regarding manual labor.",
+      "Globalization of the markets has contributed to an increase in outsourcing various tasks."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.20",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 20,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "One of the biggest business developments in recent years has been the outsourcing of many of the tasks in the human resources (HR) arena to vendors. Everything from benefits to candidate search to training to outplacement can be done by vendors. As more companies move to the global market, they have operations of their own in many parts of the world. More choices about where and how needed tasks can be performed put organizations and many HR executives in the role of making decisions about sourcing: where will our different tasks be performed?\nOutsourcing in particular is not unique to the HR function, of course. But because the motivation for outsourcing is usually to cut labor costs, as labor is the majority of all operating costs, HR issues are involved in almost every outsourcing call. Data reported by the Human Resources Outsourcing Association (HROA) suggests that outsourcing of HR tasks grew by over 20% points from 2007 to 2009 alone and now exists in about 90% of organizations.\nChoices about sourcing are not new, either. Manufacturing firms have long had to decide in which of their locations to produce the various components of their final products or, more fundamentally, whether to use subcontractors to produce them. Better information technology has expanded the range of businesses where sourcing choices are possible, especially in white collar jobs. We could have the software done by our Indian office, the outbound calls initiated by our Philippine call center, and the policies drafted in the U.S.\n\nThe passage provides sufficient information to answer which of the following questions?",
+    "options": [
+      "In what year was the first report on outsourcing of Human Resources tasks published?",
+      "What is the name of an organization that provides information about HR outsourcing?",
+      "Approximately, how many companies are now involved in outsourcing HR tasks?",
+      "In which countries are the greatest number of outsourcing vendors located?"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.21",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 21,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "By April 2005, more than 88,800 facilities worldwide had certified their environmental management systems (EMS) to ISO 14001, the global EMS standard, and thousands more had adopted uncertified EMSs. [1] EMSs are strategic management approaches that define how an organization will address its impacts on the natural environment. While prior research has evaluated the reasons why organizations adopt an EMS and the potential these environmental strategies have for improving the environment, questions remain about whether organizations are using their EMSs to challenge their supplier networks to become more environmentally sustainable. At issue is that EMSs do not require organizations to improve their environmental performance, but instead focus on creating and documenting environmental policies and procedures. Additionally, there is no way of externally verifying that an organization's environmental performance improvements actually occur. EMSs therefore may represent only symbolic efforts to improve an organization's image. In instances where EMSs enhance an organization's environmental performance, some scholars suggest that improvements are likely to occur within the organization's operational boundaries rather than being extended throughout the supply chain. [2]\nDespite these concerns, the operational capabilities necessary to adopt an EMS may also assist an organization's efforts to reduce its environmental impacts throughout its supply chain. EMS adopters therefore may be more likely to rely on their complementary knowledge-based capabilities towards working with their networks of suppliers and customers to minimize system-wide environmental impacts. [3] In other instances, organizations that chose to adopt an EMS may endure the same institutional pressures as organizations that adopt Green Supply Chain Management (GSCM) practices, which is why they utilize both environmental management practices simultaneously. Regardless of the nature of their potential complementarity, organizations that adopt EMSs may have a greater probability of implementing environmentally sustainable management practices by considering their environmental impacts beyond their organizational boundaries. [4]\n\nWhich of the following techniques is used in paragraph 1?",
+    "options": [
+      "Anecdote",
+      "Direct quotation",
+      "Rhetorical question",
+      "Cause and effect"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.22",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 22,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "By April 2005, more than 88,800 facilities worldwide had certified their environmental management systems (EMS) to ISO 14001, the global EMS standard, and thousands more had adopted uncertified EMSs. [1] EMSs are strategic management approaches that define how an organization will address its impacts on the natural environment. While prior research has evaluated the reasons why organizations adopt an EMS and the potential these environmental strategies have for improving the environment, questions remain about whether organizations are using their EMSs to challenge their supplier networks to become more environmentally sustainable. At issue is that EMSs do not require organizations to improve their environmental performance, but instead focus on creating and documenting environmental policies and procedures. Additionally, there is no way of externally verifying that an organization's environmental performance improvements actually occur. EMSs therefore may represent only symbolic efforts to improve an organization's image. In instances where EMSs enhance an organization's environmental performance, some scholars suggest that improvements are likely to occur within the organization's operational boundaries rather than being extended throughout the supply chain. [2]\nDespite these concerns, the operational capabilities necessary to adopt an EMS may also assist an organization's efforts to reduce its environmental impacts throughout its supply chain. EMS adopters therefore may be more likely to rely on their complementary knowledge-based capabilities towards working with their networks of suppliers and customers to minimize system-wide environmental impacts. [3] In other instances, organizations that chose to adopt an EMS may endure the same institutional pressures as organizations that adopt Green Supply Chain Management (GSCM) practices, which is why they utilize both environmental management practices simultaneously. Regardless of the nature of their potential complementarity, organizations that adopt EMSs may have a greater probability of implementing environmentally sustainable management practices by considering their environmental impacts beyond their organizational boundaries. [4]\n\nAccording to paragraph 1, the main problems regarding the effectiveness of EMSs are that ............... .",
+    "options": [
+      "only 88,800 facilities worldwide have certified their EMS and thousands more have adopted uncertified EMSs",
+      "they are more concerned with policymaking than with tangible results and it is also impossible to assess their outcome",
+      "organizations only use their EMSs to challenge their supplier networks to become sustainable and refrain from doing so themselves",
+      "the only instances where EMSs enhance an organization's environmental performance are where scholars intervene and it requires an extended supply chain"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.23",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 23,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "By April 2005, more than 88,800 facilities worldwide had certified their environmental management systems (EMS) to ISO 14001, the global EMS standard, and thousands more had adopted uncertified EMSs. [1] EMSs are strategic management approaches that define how an organization will address its impacts on the natural environment. While prior research has evaluated the reasons why organizations adopt an EMS and the potential these environmental strategies have for improving the environment, questions remain about whether organizations are using their EMSs to challenge their supplier networks to become more environmentally sustainable. At issue is that EMSs do not require organizations to improve their environmental performance, but instead focus on creating and documenting environmental policies and procedures. Additionally, there is no way of externally verifying that an organization's environmental performance improvements actually occur. EMSs therefore may represent only symbolic efforts to improve an organization's image. In instances where EMSs enhance an organization's environmental performance, some scholars suggest that improvements are likely to occur within the organization's operational boundaries rather than being extended throughout the supply chain. [2]\nDespite these concerns, the operational capabilities necessary to adopt an EMS may also assist an organization's efforts to reduce its environmental impacts throughout its supply chain. EMS adopters therefore may be more likely to rely on their complementary knowledge-based capabilities towards working with their networks of suppliers and customers to minimize system-wide environmental impacts. [3] In other instances, organizations that chose to adopt an EMS may endure the same institutional pressures as organizations that adopt Green Supply Chain Management (GSCM) practices, which is why they utilize both environmental management practices simultaneously. Regardless of the nature of their potential complementarity, organizations that adopt EMSs may have a greater probability of implementing environmentally sustainable management practices by considering their environmental impacts beyond their organizational boundaries. [4]\n\nAccording to paragraph 2, notwithstanding the concerns voiced in paragraph 1, it is probable that ............... .",
+    "options": [
+      "organizations that opt for an EMS may be able to avoid the kind of institutional pressures that organizations adopting GSCM practices will have to endure",
+      "organizations that adopt EMSs may rely on the knowledge-based capabilities of their suppliers and customers to utilize system-wide environmental impacts",
+      "the operational capabilities required for implementing an EMS would indeed help make an organization more environmentally sustainable all across its supply chain",
+      "considering their environmental impacts beyond their organizational boundaries, the lack of regard for the natural environment will prevent EMS adopters from being more sustainable"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.24",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 24,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "By April 2005, more than 88,800 facilities worldwide had certified their environmental management systems (EMS) to ISO 14001, the global EMS standard, and thousands more had adopted uncertified EMSs. [1] EMSs are strategic management approaches that define how an organization will address its impacts on the natural environment. While prior research has evaluated the reasons why organizations adopt an EMS and the potential these environmental strategies have for improving the environment, questions remain about whether organizations are using their EMSs to challenge their supplier networks to become more environmentally sustainable. At issue is that EMSs do not require organizations to improve their environmental performance, but instead focus on creating and documenting environmental policies and procedures. Additionally, there is no way of externally verifying that an organization's environmental performance improvements actually occur. EMSs therefore may represent only symbolic efforts to improve an organization's image. In instances where EMSs enhance an organization's environmental performance, some scholars suggest that improvements are likely to occur within the organization's operational boundaries rather than being extended throughout the supply chain. [2]\nDespite these concerns, the operational capabilities necessary to adopt an EMS may also assist an organization's efforts to reduce its environmental impacts throughout its supply chain. EMS adopters therefore may be more likely to rely on their complementary knowledge-based capabilities towards working with their networks of suppliers and customers to minimize system-wide environmental impacts. [3] In other instances, organizations that chose to adopt an EMS may endure the same institutional pressures as organizations that adopt Green Supply Chain Management (GSCM) practices, which is why they utilize both environmental management practices simultaneously. Regardless of the nature of their potential complementarity, organizations that adopt EMSs may have a greater probability of implementing environmentally sustainable management practices by considering their environmental impacts beyond their organizational boundaries. [4]\n\nWhich of the following statements can best be inferred from the passage?",
+    "options": [
+      "Today, organizations are somewhat under pressure to give consumers and other actors an impression of being concerned with environmental issues.",
+      "In the coming years, certainly fewer companies will show a tendency to adopt certified EMSs compatible with standards such as ISO 14001.",
+      "Prior to the year 2005, environmentally sustainable management was not among the topics of interest for directors and executives of large-scale firms.",
+      "In general, there is no difference between adopting EMSs and the lack of any such management approaches regarding an organization's environmental impacts."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.25",
+    "nodeId": "bus.english_eshraghi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 25,
+    "courseSectionId": "english",
+    "courseSectionTitle": "زبان عمومی و تخصصی (انگلیسی)",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس زبان عمومی و تخصصی (انگلیسی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "By April 2005, more than 88,800 facilities worldwide had certified their environmental management systems (EMS) to ISO 14001, the global EMS standard, and thousands more had adopted uncertified EMSs. [1] EMSs are strategic management approaches that define how an organization will address its impacts on the natural environment. While prior research has evaluated the reasons why organizations adopt an EMS and the potential these environmental strategies have for improving the environment, questions remain about whether organizations are using their EMSs to challenge their supplier networks to become more environmentally sustainable. At issue is that EMSs do not require organizations to improve their environmental performance, but instead focus on creating and documenting environmental policies and procedures. Additionally, there is no way of externally verifying that an organization's environmental performance improvements actually occur. EMSs therefore may represent only symbolic efforts to improve an organization's image. In instances where EMSs enhance an organization's environmental performance, some scholars suggest that improvements are likely to occur within the organization's operational boundaries rather than being extended throughout the supply chain. [2]\nDespite these concerns, the operational capabilities necessary to adopt an EMS may also assist an organization's efforts to reduce its environmental impacts throughout its supply chain. EMS adopters therefore may be more likely to rely on their complementary knowledge-based capabilities towards working with their networks of suppliers and customers to minimize system-wide environmental impacts. [3] In other instances, organizations that chose to adopt an EMS may endure the same institutional pressures as organizations that adopt Green Supply Chain Management (GSCM) practices, which is why they utilize both environmental management practices simultaneously. Regardless of the nature of their potential complementarity, organizations that adopt EMSs may have a greater probability of implementing environmentally sustainable management practices by considering their environmental impacts beyond their organizational boundaries. [4]\n\nIn which position marked by [1], [2], [3] and [4], can the following sentence best be inserted in the passage?\nMoreover, EMS adopters may have little reason to 'green' their supply chains, since they can market themselves as being environmentally proactive (by virtue of having an EMS) without undertaking these additional efforts.",
+    "options": [
+      "[1]",
+      "[2]",
+      "[3]",
+      "[4]"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.26",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 26,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "اصول و مبانی مدیریت از دیدگاه اسلام دکتر سید محمد مقیمی (فصل نظام کنترل و پاداش و کیفر الهی)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "رابطه «فضل» و «عدل» در نظام کنترل الهی بر اساس آیات ۲۷ - ۲۶ سوره یونس چگونه تبیین می‌شود؟",
+    "options": [
+      "در هر دو حوزه پاداش و کیفر مبنا بر تفضل الهی است و عدل صرفاً جنبه ارشادی دارد.",
+      "هر دو تابع عدل تکوینی الهی‌اند که در آن هیچ تفاوتی میان نیکوکار و بدکار لحاظ نمی‌شود.",
+      "در حوزه پاداش رفتار الهی مبتنی بر فضل و در حوزه کیفر، مبتنی بر عدل و استحقاق واقعی است.",
+      "فضل در مقام تشریع و عدل در مقام تکوین اعمال می‌شود بی‌آنکه تفاوتی در نتیجه تربیتی حاصل گردد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.27",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 27,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "رعایت کدام مهارت گفتاری از شایعه‌سازی و پایمال شدن حقوق و آبروی افراد جلوگیری می‌کند؟",
+    "options": [
+      "هماهنگی زبان با دل و قلب - سکوت در برابر ندانسته‌ها",
+      "سکوت در برابر ندانسته‌ها - صداقت گفتاری",
+      "اعتدال گفتاری - هماهنگی زبان با دل و قلب",
+      "زبان گفتاری مشترک - صداقت گفتاری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.28",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 28,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در نظام ولایت فقیه کسب اعتبار و مشروعیت حاکم و حکومت امری الهی است اما برای اعمال حاکمیت نیازمند کدام مورد است؟",
+    "options": [
+      "اقبال و پشتیبانی مردم",
+      "احکام و قوانین موضوعه",
+      "حق تصدی و تداوم از جانب امام یا رهبری قبلی",
+      "الزام حاکم در عدالت و شفقت و انصاف که کفایت می‌کند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.29",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 29,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "از دیدگاه ابن سینا عالی‌ترین نظام روانی و مهم‌ترین بعد انسانی که او را از دیگر حیوانات متمایز می‌کند کدام نظام است و کدام مؤلفه در آن نقش مهمی ایفا می‌کند؟",
+    "options": [
+      "تعقلی - اختیار",
+      "تدبیری - اراده",
+      "تعبدی - اخلاص",
+      "جهادی - شهادت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.30",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 30,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "خوب بودن، سودمندی و ضرورت از ارکان تحقق کدام مورد است؟",
+    "options": [
+      "سعادت",
+      "منفعت",
+      "اخلاق",
+      "مصلحت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.31",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 31,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "شرایطی را در نظر بگیرید که قادر متعال با امدادی غیبی مشکلات پیش روی یک سازمان آخرت‌گرا را مرتفع می‌کند؛ این کنش خداوند بی‌همتا نشانگر کدام مورد است؟",
+    "options": [
+      "توحید صفاتی و ذاتی",
+      "سکولاریزم دینی در سازمان آخرت‌گرا",
+      "ربوبیت خدا و خداوند فعال",
+      "استراتژی شخص ثالث"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.32",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 32,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "آیه شریفه «يُرِيدُ اللَّهُ أَنْ يُخَفِّفَ عَنْكُمْ وَخُلِقَ الْإِنْسَانُ ضَعِيفًا» به کدام اصل اشاره دارد و از کدام مجموعه اصول صحبت می‌کند؟",
+    "options": [
+      "سهولت و سماحت - برنامه‌ریزی در اسلام",
+      "تبعیت - هماهنگی در اسلام",
+      "انعطاف - هماهنگی در اسلام",
+      "اعتدال - برنامه‌ریزی در اسلام"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.33",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 33,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در انتخاب متصدیان و مسئولان امور عمومی و مدیریتی و به کارگماری حاکمان، کارگزاران و مدیران ارشد حکومتی و در تمام سلسله مراتب اداری و تشکیلاتی کدام قاعده مهم است؟",
+    "options": [
+      "علاوه بر کسب صلاحیت، مصلحت هم باید مورد عنایت قرار گیرد.",
+      "علاوه بر لحاظ کردن صلاحیت، باید اصلحیت هم مدنظر باشد.",
+      "صلاحیت و مصلحیت بعد از کسب جواز علمی و توانایی است.",
+      "حسن ولایت و رشد یافتگی باید مورد نظر باشد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.34",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 34,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام سبک رهبری مبتنی بر اصل مدارا و مهرورزی و رعایت تاب و توان مردم و زیرمجموعه‌های حکمرانی سازمانی است؟",
+    "options": [
+      "مشفقانه",
+      "مدیریت جهادی",
+      "تعاون‌محور و همیاری",
+      "اعتدالی و مبتنی بر عدالت و انصاف"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.35",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 35,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در دوره خاتمیت برای مدیریت و زمامداری و حکمرانی جامعه کدام مؤلفه به عنوان یکی از شرایط امکان جاوید ماندن اسلام برشمرده شده است؟",
+    "options": [
+      "اجماع عقول و خردورزان اندیشه‌ورز",
+      "ولایت معصومین (علیهم السلام)",
+      "رجوع به کتاب و سنت",
+      "اجتهاد یا تفقه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.36",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 36,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در مدیریت اسلامی مؤلفه‌های شناختی شامل حقیقت‌جویی، گرایش به خیر، فضیلت، عشق و پرستش به کدام گرایش / گرایش‌ها معروف هستند؟",
+    "options": [
+      "زیبایی‌شناسی و حسی",
+      "اشراقی و شهودی",
+      "حسی و عاطفی",
+      "فطری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.37",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 37,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام استنباط از حکایت قرآنی حضرت موسی و اسباط بنی‌اسرائیل درست است؟",
+    "options": [
+      "در صورت وجود شرایط حیطه نظارت یک مدیر حتی می‌تواند تا ۱۲ نفر باشد.",
+      "عدد ۱۳ منحوس است و یک مدیر هیچ‌گاه نباید چنین حیطه نظارتی داشته باشد.",
+      "حیطه نظارت در یک سازمان موفق لزوماً باید کوچک‌تر یا مساوی عدد اسطوره‌ای هفت باشد.",
+      "تعریف رسمی حیطه نظارت نیازمند بازنگری است چون هزاران نفر از قوم موسی زیر نظر وی بودند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.38",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 38,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد مراتب یقین را به ترتیب صعودی (راست به چپ) به درستی نشان می‌دهد؟",
+    "options": [
+      "حق‌الیقین - علم‌الیقین - عین‌الیقین",
+      "علم‌الیقین - حق‌الیقین - عین‌الیقین",
+      "علم‌الیقین - عین‌الیقین - حق‌الیقین",
+      "عین‌الیقین - حق‌الیقین - علم‌الیقین"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.39",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 39,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در خطبه ۳۲ نهج‌البلاغه برای تمایز گروه‌های اجتماعی پس از رحلت پیامبر (ص) چرا گروه چهارم با وجود ترک قدرت مورد نقد امام علی (ع) هستند؟",
+    "options": [
+      "با ترک قدرت فرصت اجرای عدالت را از بین می‌برند.",
+      "خضوع اجتماعی‌شان ناشی از ذلت نه بصیرت است.",
+      "از زهد برای تحقیر دیگران استفاده می‌کنند.",
+      "عقل عملی را بر عقل نظری ترجیح می‌دهند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.40",
+    "nodeId": "bus.islamic_moghimi",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 40,
+    "courseSectionId": "islamic",
+    "courseSectionTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اصول و مبانی مدیریت از دیدگاه اسلام",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "قرآن کریم که برای سرنوشت فرد اهمیت زیادی قائل است کدام فعالیت را اولی‌تر و مؤکدتر قرار داده است؟",
+    "options": [
+      "فعالیت فردی خالصانه همراه با عدالت‌خواهی",
+      "فعالیت فضیلت‌گرایانه موجب پالایش منابع انسانی",
+      "فعالیت معنوی مقدم بر فعالیت فردی و جمعی",
+      "فعالیت جمعی و گرایش به جمع‌گرایی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.41",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 41,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "آمار و احتمال محسن طورانی (فصل آنالیز ترکیبی و احتمال شرطی بدون جایگذاری)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کیسه‌ای ۴ مهره سفید و ۲ مهره سیاه شماره‌گذاری شده قرار دارد. به چند طریق می‌توان ۳ مهره از کیسه بیرون آورد (بدون جایگذاری) به طوری که مهره سوم سیاه باشد؟",
+    "options": [
+      "۲۰",
+      "۲۴",
+      "۳۶",
+      "۴۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.42",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 42,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "فرض کنید A = {1, 2, 3} و B = {1, 3, 5}؛ تعداد توابع یک به یک با دامنه A و برد B کدام است؟",
+    "options": [
+      "۱۲",
+      "۷",
+      "۶",
+      "۱"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.43",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 43,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر α و β دو عدد حقیقی و lim_{x→+∞} ((x² + 1)/(x + 1) - α x - β) = 0 باشد آنگاه مقدار α β کدام است؟",
+    "options": [
+      "۴",
+      "۱",
+      "-۱",
+      "-۴"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.44",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 44,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "به ازای کدام مقدار a تابع f(x) = { x² + 3x + 1 : x ≥ 0 ; 4^{ax} : x < 0 } در R مشتق‌پذیر است؟",
+    "options": [
+      "ln 2",
+      "2 / ln 2",
+      "3 / (2 ln 2)",
+      "1 / ln 2"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.45",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 45,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تابع f(x) = (x - 1/2) e^{-x²} در کدام بازه اکیداً صعودی است؟",
+    "options": [
+      "(-1/2, 1)",
+      "(-1, 1/2)",
+      "(-1, 1)",
+      "(-1, 2)"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.46",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 46,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "هر خط موازی با محور x دو خط 4y = x + 4 و x + 2y = 10 را به ترتیب در نقاط A و B قطع می‌کند. اگر پاره‌خط‌های AB در ربع اول صفحه مختصات واقع باشند آنگاه اندازه بلندترین پاره‌خط AB کدام است؟",
+    "options": [
+      "۳",
+      "5/2",
+      "2/3",
+      "3/2"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.47",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 47,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد برای منحنی xy(x + y) = -2 در نقطه A(-1, -1) درست است؟",
+    "options": [
+      "A نقطه بحرانی منحنی است.",
+      "A نقطه عطف منحنی است.",
+      "تقعر منحنی در نقطه A به سمت بالا است.",
+      "تقعر منحنی در نقطه A به سمت پایین است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.48",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 48,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "حاصل ∫ (tan² √x / √x) dx کدام است؟",
+    "options": [
+      "2(√x + tan √x) + c",
+      "2(-√x + tan √x) + c",
+      "x + 2 tan √x + c",
+      "-x + 2 tan √x + c"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.49",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 49,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "به ازای کدام مقدار a و b دستگاه معادلات خطی زیر دارای بی‌شمار جواب است؟\nx + y + 3z = 5 ; ax + 2y + z = 1 ; 3x + 2y + 5z = b",
+    "options": [
+      "a = 1 و b = 11",
+      "a = 1 و b = 10",
+      "a = -1 و b = 11",
+      "a = -1 و b = 10"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.50",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 50,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر z = ln(x² e^{-y/x}) باشد آنگاه حاصل x(∂z/∂x) + y(∂z/∂y) کدام است؟",
+    "options": [
+      "صفر",
+      "2 x² e^{-y/x}",
+      "۲",
+      "ln 2"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.51",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 51,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "ضریب تغییرات متغیر x برابر ۰/۴۰ است. اگر میانه این متغیر ۰/۸ میانگین آن باشد ضریب چولگی این متغیر چقدر است؟",
+    "options": [
+      "۰/۵",
+      "۱",
+      "۰/۲۴",
+      "۱/۵"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.52",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 52,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در جدول فراوانی زیر نما (مد) در طبقه ۲۲ - ۲۸ قرار دارد و برابر با ۲۴ است (حدود طبقه: ...، ۱۶-۲۲، ۲۲-۲۸، ۲۸-۳۲ | فراوانی تجمعی: ...، ۲۲، ؟، ۴۶). اگر تفاوت فراوانی مطلق این طبقه با طبقه بعد از آن ۴ باشد فراوانی مطلق طبقه‌ای که مد در آن قرار دارد چقدر است؟",
+    "options": [
+      "۱۸",
+      "۱۴",
+      "۲۰",
+      "۲۴"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.53",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 53,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "انحراف معیار متغیر y، دو برابر انحراف معیار متغیر x است. اگر انحراف معیار (x + y) و کوواریانس (x, y) به ترتیب ۳ و ۲/۵ باشد واریانس متغیر x چقدر است؟",
+    "options": [
+      "10/3",
+      "4/5",
+      "16/4",
+      "14/5"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.54",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 54,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "احتمال اینکه علی یک پیام بازرگانی را مشاهده کند ۰/۳ است. اگر احتمال اینکه همسر علی این پیام را مشاهده نکند، در صورتی که علی آن پیام را مشاهده نکرده باشد ۰/۵ باشد احتمال اینکه علی یا همسر علی این پیام را مشاهده کنند چقدر است؟",
+    "options": [
+      "۰/۶۵",
+      "۰/۵۶",
+      "۰/۴۴",
+      "۰/۳۵"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.55",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 55,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "توزیع احتمال مشترک دو متغیر تصادفی X و Y به صورت زیر است (X=1: Y=1→0.6, Y=2→0.2 | X=2: Y=1→a, Y=2→b). اگر P(Y = 2 | X = 2) = 0.25 باشد E(Y) چقدر است؟",
+    "options": [
+      "۱/۵",
+      "۱/۴",
+      "۰/۵",
+      "۲"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.56",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 56,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "به طور متوسط هر ساعت ۱۲ نفر طبق توزیع پواسون با مرکز اورژانس تماس می‌گیرند. اگر در دو دقیقه اخیر با این مرکز تماس گرفته نشده باشد احتمال اینکه حداقل چند دقیقه دیگر با این مرکز تماس گرفته نشود برابر e^{-1.2} است؟",
+    "options": [
+      "۵/۵",
+      "۶",
+      "۷/۵",
+      "۸"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.57",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 57,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تعداد روزهای غیبت کارکنان یک دفتر خدماتی در طی سال عبارت است از ۵، ۷، ۹، ۶ و ۳. میانگین توزیع نمونه‌گیری واریانس روزهای غیبت کارکنان این دفتر برای نمونه‌های تصادفی ۴ تایی چقدر است؟",
+    "options": [
+      "۶",
+      "۵",
+      "۴",
+      "۳"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.58",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 58,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مأمور کنترل کیفیت به طور تصادفی ۴۰۰ عدد از محصولات تولیدی کارخانه را مورد بررسی قرار داده است که ۸ عدد از آن‌ها فاقد کیفیت لازم بوده است. اگر مقدار آماره آزمون در سطح اطمینان مورد نظر ۲ باشد انحراف از نسبت کالاهای بدون کیفیت تولیدی این کارخانه چند درصد است؟",
+    "options": [
+      "۰/۷",
+      "۱/۳",
+      "۱/۴",
+      "۲/۶"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.59",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 59,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اطلاعات نمونه‌های تصادفی انتخاب شده از تولیدات دو دستگاه به صورت جدول زیر است (دستگاه ۱: تعداد ۱۶، میانگین ۳۶، انحراف معیار ۲ | دستگاه ۲: تعداد ۱۱، میانگین ۲۵، انحراف معیار ۳). با فرض نرمال بودن توزیع وزن محصولات دو دستگاه و برابری واریانس آن‌ها می‌خواهیم وزن محصولات تولید شده با دو دستگاه را با هم مقایسه کنیم؛ واریانس توزیع نمونه‌گیری آماره آزمون مناسب چقدر است؟",
+    "options": [
+      "۰/۹۲",
+      "۱",
+      "۲/۴۰",
+      "۴/۸۵"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.60",
+    "nodeId": "bus.math_stats_ranjbaran_tourani",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 60,
+    "courseSectionId": "math_stats",
+    "courseSectionTitle": "ریاضی و آمار",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس ریاضی و آمار",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بر اساس نمونه ۲۵ تایی از یک جامعه نرمال دوبعدی (x, y)، معادلات رگرسیون x̂_y = 8 - 0.48 y و ŷ_x = 5 - 2x به دست آمده است. ضریب همبستگی x و y چقدر است؟",
+    "options": [
+      "۰/۹۶",
+      "-۰/۹۶",
+      "۱/۲",
+      "-۱/۲"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.61",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 61,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بر اساس نظریه تصمیم رفتاری کدام ویژگی متمایزکننده مذاکره‌کنندگان ورزیده است؟",
+    "options": [
+      "اتکا به اطلاعات و بی‌توجهی به پیامدهای تصمیمات",
+      "اجتناب از خطاهای تصمیم‌گیری و لغزش‌های قضاوتی",
+      "تأکید بر چانه‌زنی عاطفی و فشار روانی برای دستیابی به اهداف",
+      "تمرکز بر تجربه شخصی به جای تحلیل منطقی یا بررسی رفتار طرف مقابل"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.62",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 62,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر سازمانی برای تحلیل و طراحی ساختار هم‌زمان بر اصول رسمی و جهان‌شمول مدیریت، بر نیازها و انگیزش کارکنان و ارتباط پویا با محیط بیرونی تأکید کند این رویکرد بیشتر با کدام طبقه‌بندی اسکات سازگار است؟",
+    "options": [
+      "کمی",
+      "کلاسیک",
+      "نئوکلاسیک",
+      "سیستمی (باز)"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.63",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 63,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد درست است؟",
+    "options": [
+      "در سازمان بر مبنای عملیات به تعداد وظایف تخصصی واحد ایجاد می‌کنیم.",
+      "در سازمان ماتریسی به تعداد پروژه‌های موجود خزانه تخصصی ایجاد می‌کنیم.",
+      "در سازمان بر مبنای پروژه به تعداد پروژه‌های موجود واحد مستقل ایجاد می‌کنیم.",
+      "در سازمان بر مبنای منطقه عملیات به تعداد محصولات تولیدی واحد ایجاد می‌کنیم."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.64",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 64,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "یادگیری برای رشد شخصی که با شغل فعلی یا آتی مرتبط نیست به کدام مفهوم نادلر در حوزه یادگیری اشاره دارد؟",
+    "options": [
+      "توسعه یا بهبود",
+      "آموزش",
+      "تحصیل",
+      "تعلیم"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.65",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 65,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در ساختار ادهوکراسی محیط چگونه است؟",
+    "options": [
+      "ساده و پویا",
+      "پیچیده و پویا",
+      "ساده و باثبات",
+      "پیچیده و باثبات"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.66",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 66,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "تئوری سازمان رابینز و مقیمی (کژکارکردهای بوروکراسی — رابرت مرتون)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "طبق نظر چه کسی در بوروکراسی وسایل می‌توانند از طریق جابه‌جایی اهداف جایگزین نتایج یا اهداف نهایی شوند؟",
+    "options": [
+      "آلوین گلدنر",
+      "رابرت مرتون",
+      "ویکتور تامپسون",
+      "فیلیپ سلزنیک"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.67",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 67,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "استفاده از ساختارهای منعطف و تشکیل گروه‌های کوچک رقیب برای تسهیل و امکان‌پذیر ساختن استفاده از نوآوران در اجرای پروژه‌های خاص بیانگر کدام ویژگی سازمان‌های کمال‌یافته است؟",
+    "options": [
+      "تمایل به استقلال و کارآفرینی",
+      "استفاده از شکل ساده و ستاد کوچک",
+      "تکیه کردن بر مزیت رقابتی خود",
+      "حفظ توأمان انعطاف‌پذیری و عدم انعطاف"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.68",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 68,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در فرایند ارتباطات سازمانی یکی از موانع مهم طرز بیان و معناشناسی است؛ کدام مورد دقیق‌ترین و اثربخش‌ترین راهکار برای رفع این مانع است؟",
+    "options": [
+      "تکیه صرف بر تجربه و دانش قبلی گیرنده بدون توضیح مفاهیم جدید برای تسریع در فرایند ارتباط",
+      "استفاده از واژه‌ها و اصطلاحات تخصصی و انتزاعی برای انتقال پیام و اعتماد به تفسیر شخصی گیرنده",
+      "محدود کردن ارتباطات به پیام‌های کتبی و اجتناب از گفت‌وگوهای رودررو برای حذف تفسیرهای شخصی",
+      "به کارگیری زبان دقیق و روشن همراه با بازخورد مکرر برای رسیدن به فهم مشترک بین فرستنده و گیرنده"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.69",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 69,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "منبع قدرت در فرهنگ سلسله مراتبی کدام است؟",
+    "options": [
+      "منابع غیررسمی",
+      "ارزش‌ها",
+      "دانش فنی",
+      "شایستگی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.70",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 70,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در مرحله رشد از طریق هدایت تمرکز مدیریت بر کدام مورد است؟",
+    "options": [
+      "حل مسئله و نوآوری",
+      "یکپارچه‌سازی سازمان",
+      "کارایی عملیات",
+      "توسعه بازار"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.71",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 71,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد ادعای اصلی نظریه وابستگی به منابع را نشان می‌دهد؟",
+    "options": [
+      "حکمرانی سازمانی از طریق محیط اعمال می‌شود.",
+      "قدرت بر تعریف مرزهای سازمانی تأثیر می‌گذارد.",
+      "مرز سازمان باید برای حداکثرسازی کنترل منابع در محیط برپا شود.",
+      "هر چه هزینه‌های مبادله سازمان پایین‌تر باشد کنترل منابع اثربخش‌تر خواهد بود."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.72",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 72,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "«روابط بین فردی» و «خط‌مشی‌ها و مدیریت سازمان» به ترتیب جزو کدام عوامل نظریه دو عاملی هرزبرگ هستند؟",
+    "options": [
+      "انگیزشی - انگیزشی",
+      "بهداشتی - بهداشتی",
+      "بهداشتی - انگیزشی",
+      "انگیزشی - بهداشتی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.73",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 73,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تفاوت اصلی نگرش کلاسیک و نئوکلاسیک در محتوای ارتباطات سازمانی چیست؟",
+    "options": [
+      "در نگرش کلاسیک تنها اطلاعات شغلی منتقل می‌شود اما در نئوکلاسیک هم اطلاعات شغلی و هم اجتماعی انتقال می‌یابد.",
+      "نگرش کلاسیک بر تعاملات اجتماعی تأکید دارد در حالی که نگرش نئوکلاسیک فقط بر اطلاعات فنی متمرکز است.",
+      "نگرش کلاسیک تنها شامل داده‌های فردی است و نگرش نئوکلاسیک فقط اطلاعات گروهی را منتقل می‌کند.",
+      "در نگرش کلاسیک ارتباطات غیررسمی حذف می‌شود اما در نئوکلاسیک ارتباطات غیررسمی غالب است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.74",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 74,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "قضاوتی برخورد کردن، تشخیص و ارزیابی واقعیات مطابق مجموعه ارزش‌های فردی ویژگی‌های کدام سبک مذاکره است؟",
+    "options": [
+      "تحلیلی",
+      "واقع‌گرایی",
+      "شهودی",
+      "هنجاری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.75",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 75,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام نظریه سازمان و مدیریت سازمان‌های نوظهور می‌کوشند شکاف موجود در بازار را کشف کرده، نیازی ویژه را تشخیص دهند و منابع لازم را برای بهره‌برداری از آن حفظ کنند؟",
+    "options": [
+      "وابستگی منابع",
+      "بوم‌شناختی جمعیت",
+      "مدیریت محیطی",
+      "سیستم‌ها"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.76",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 76,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد از مهم‌ترین پیامدهای نظریه نهادی برای سازمان‌ها است؟",
+    "options": [
+      "تقویت توان مقابله‌ای با فشارهای نهادی",
+      "حمایت اجتماعی و نهادینه شدن محصولات",
+      "مشروعیت اجتماعی و کاهش وابستگی به محیط",
+      "حمایت اجتماعی و مشروعیت اجتماعی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.77",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 77,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در چارچوب استراتژی کنترل فنی کدام ویژگی بیش از همه ماهیت این نوع کنترل را از سایر اشکال کنترل مدیریتی متمایز می‌کند؟",
+    "options": [
+      "وضع سیستم‌های قانونی و مقرراتی، هدف‌گذاری و عقلانیت ابزاری",
+      "تنظیم تعاملات سازمانی بر پایه معیارهای عملکردی استاندارد شده",
+      "انتقال پیام‌های مدیریت از طریق ابزارهای بیرونی و با واسطه",
+      "ساماندهی نقش‌ها و خروجی‌ها بر مبنای استانداردسازی رویه‌ها"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.78",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 78,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "توصیف «بی‌توجهی به کرامت انسانی» و «منفعت‌جویی» به ترتیب در کدام نگاه‌ها به سازمان انجام می‌شود؟",
+    "options": [
+      "ابزار سلطه - نظام سیاسی",
+      "ابزار سلطه - ابزار عقلایی",
+      "زندان روح - ابزار سلطه",
+      "ابزار عقلایی - نظام سیاسی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.79",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 79,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تبانی و هماهنگی میان کارگران برای جلوگیری از ارائه حداکثر توان کاری به کدام مفهوم کم‌کاری در مدیریت علمی مرتبط است؟",
+    "options": [
+      "تعاملی",
+      "نظام‌یافته",
+      "رفتاری",
+      "تضایفی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.80",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 80,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در شرایط بن‌بست دوسویه که پیام‌های کلامی و غیرکلامی فرد ناسازگار هستند کدام مورد بهترین راهکار برای فهم دقیق منظور فرد است؟",
+    "options": [
+      "تکیه بر پیام‌های غیرکلامی زیرا رفتارهای غیرکلامی غالباً ناخودآگاه بوده و پیام واقعی فرد را آشکار می‌کنند.",
+      "تلفیق هم‌زمان پیام‌های کلامی و غیرکلامی و میانگین‌گیری مفهومی تا هر دو نوع پیام اثرگذاری برابر داشته باشند.",
+      "تکیه بر پیام‌های غیرکلامی چون آن‌ها ساختارمند و قابل تحلیل منطقی هستند و کنترل بیشتری بر ارسال پیام‌ها دارند.",
+      "تکیه بر پیام‌های غیرکلامی و تمرکز بر قضاوت ذهنی فرد گیرنده زیرا تفسیر شخصی همواره دقیق‌تر از رفتارهای ارسالی است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.81",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 81,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بر اساس نظر تامپسون سیستم اجتماعی نظام مطلوب برای کدام سطح طبقه‌بندی پارسونز محسوب می‌شود؟",
+    "options": [
+      "فرهنگ",
+      "مدیریت",
+      "نهادی",
+      "فرایندی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.82",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 82,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد عبارت زیر را به درستی تکمیل می‌کند؟ «در فرایند ارتباطات سازمانی پدیده گرانباری اطلاعات زمانی رخ می‌دهد که حجم اطلاعات ...................»",
+    "options": [
+      "بیش از حد باشد و باعث تأخیر در پردازش شود.",
+      "به حد کافی برسد ولی گیرنده اطلاع نداشته باشد.",
+      "بیش از حد باشد و باعث سردرگمی گیرنده شود.",
+      "بیش از حد باشد ولی گیرنده توان مدیریت آن را داشته باشد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.83",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 83,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در سازمانی که فرهنگ آن غالباً سلسله مراتبی است کدام ویژگی مدیریتی بیش از همه با اثربخشی و موفقیت مدیریتی همسو شناخته می‌شود؟",
+    "options": [
+      "مهارت در سازماندهی، کنترل، هماهنگی و حفظ کارایی عملیاتی",
+      "تمرکز بر ایجاد شبکه‌های بیرونی و جذب فرصت‌های محیطی",
+      "توانایی الهام‌بخشی و تحریک نوآوری از طریق ریسک‌پذیری",
+      "توانایی ایجاد جو مشارکتی و تقویت تعهد عاطفی اعضا"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.84",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 84,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در حالت ترکیب در مدیریت دانش کدام فضا شکل می‌گیرد؟",
+    "options": [
+      "فضای تعامل",
+      "فضای مشارکت",
+      "فضای مجازی",
+      "فضای عمل"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.85",
+    "nodeId": "mb.structure",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 85,
+    "courseSectionId": "management_theories",
+    "courseSectionTitle": "تئوری‌های مدیریت",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس تئوری‌های مدیریت",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام یک از توانمندی‌های مدیریت به مدیران کمک می‌کند تا با شناخت و کنترل عواطف و هیجان‌های خود و دیگران مدیریت مؤثری در سازمان داشته باشند؟",
+    "options": [
+      "هوش فرهنگی",
+      "مهارت انسانی",
+      "مهارت ادراکی",
+      "هوش عاطفی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.86",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 86,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "با فرض ثابت بودن تقاضا افزایش قیمت مواد اولیه موجب می‌شود در تعادل جدید قیمت ................... و مقدار ................... یابد.",
+    "options": [
+      "افزایش - کاهش",
+      "افزایش - افزایش",
+      "کاهش - افزایش",
+      "کاهش - کاهش"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.87",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 87,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "اقتصاد خرد دکتر محسن نظری (کشش قیمتی تقاضا در نقطه میانی خط)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تابع تقاضای Q_d = 14 - 0.5 P را در نظر بگیرید؛ در قیمت P = 7 کشش قیمتی تقاضا چقدر است؟",
+    "options": [
+      "بزرگ‌تر از یک",
+      "کوچک‌تر از یک",
+      "مساوی یک",
+      "منفی یک"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.88",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 88,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کشش متقاطع متقابل بین ماهی و میگو کدام است؟",
+    "options": [
+      "بین صفر و یک",
+      "صفر",
+      "منفی",
+      "مثبت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.89",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 89,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تمام موارد درست هستند به جز:",
+    "options": [
+      "هنگامی که AP_L کاهش می‌یابد AVC نیز افزایش می‌یابد.",
+      "هنگامی که AP_L کاهش می‌یابد MP_L نیز کاهش می‌یابد.",
+      "هنگامی که AP_L افزایش می‌یابد MP_L نیز افزایش می‌یابد.",
+      "هنگامی که MP_L افزایش می‌یابد AP_L نیز افزایش می‌یابد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.90",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 90,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "نرخ نهایی جانشینی فنی (MRTS) بین دو نهاده مانند سرمایه و نیروی کار چه مفهومی را بیان می‌کند؟",
+    "options": [
+      "نرخی که یک نهاده را می‌توان با نهاده دیگر بدون تغییر در سطح ستاده جایگزین کرد.",
+      "نرخی که یک نهاده را می‌توان با نهاده دیگر بدون تغییر هزینه کل جایگزین کرد.",
+      "نرخی که با آن می‌توان یک محصول را با محصول دیگر در تولید جایگزین کرد.",
+      "نرخ تغییر در ستاده کل به ازای یک واحد تغییر در نهاده."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.91",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 91,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد به صرفه‌جویی‌های ناشی از مقیاس (Economies of Scale) منجر می‌شود؟",
+    "options": [
+      "مدیریت ناکارآمد",
+      "کاهش حجم تولید",
+      "افزایش قیمت نهاده‌ها",
+      "تقسیم کار و تخصص‌گرایی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.92",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 92,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "«مسیر گسترش» (Expansion Path) در تئوری تولید چه چیزی را نشان می‌دهد؟",
+    "options": [
+      "مجموعه ترکیب‌های بهینه نهاده‌ها برای تولید سطوح مختلف ستاده با توجه به قیمت‌های ثابت نهاده‌ها",
+      "مسیری که بنگاه برای کاهش هزینه‌های خود در طول زمان طی می‌کند.",
+      "مجموعه ترکیب‌های ستاده‌ها که حداکثر سود را تولید می‌کنند.",
+      "مجموعه ترکیب‌های نهاده‌ها که هزینه کل یکسانی دارند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.93",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 93,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کوتاه‌مدت کدام هزینه‌ها همیشه با افزایش تولید کاهش می‌یابد؟",
+    "options": [
+      "هزینه نهایی",
+      "هزینه متوسط کل",
+      "هزینه متوسط ثابت",
+      "هزینه متوسط متغیر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.94",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 94,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در تحلیل هزینه «هزینه فرصت» (Opportunity Cost) به چه معناست؟",
+    "options": [
+      "هزینه‌های حسابداری یک بنگاه",
+      "هزینه‌هایی که به طور مستقیم با تولید مرتبط هستند.",
+      "هزینه‌هایی که در گذشته اتفاق افتاده و قابل بازیابی نیستند.",
+      "ارزش بهترین گزینه از دست رفته که به دلیل انتخاب یک گزینه دیگر فدا شده است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.95",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 95,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر یک بنگاه در بازار رقابت کامل در کوتاه‌مدت زیان ببیند اما همچنان به تولید ادامه دهد دلیل اصلی آن چیست؟",
+    "options": [
+      "قیمت محصول حداقل هزینه‌های متوسط متغیر بنگاه را پوشش می‌دهد.",
+      "قیمت محصول حداقل هزینه‌های ثابت بنگاه را پوشش می‌دهد.",
+      "بنگاه در تلاش برای کسب سود اقتصادی در بلندمدت است.",
+      "دولت به بنگاه یارانه می‌دهد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.96",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 96,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر شاخص قیمت مصرف‌کننده در تیرماه سال ۱۴۰۳ و تیرماه سال ۱۴۰۴ به ترتیب ۲۷۵ و ۳۸۳ باشد تورم نقطه به نقطه چند درصد است؟",
+    "options": [
+      "۳۵",
+      "۳۹",
+      "۴۵",
+      "۸۳"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.97",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 97,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر میل نهایی به مصرف ۰/۸ و نرخ مالیاتی ۰/۰۵ باشد برای افزایش ۲۰ واحد در درآمد ملی، مخارج دولت باید چقدر افزایش یابد؟",
+    "options": [
+      "۵/۸",
+      "۵/۵",
+      "۴/۸",
+      "۴/۵"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.98",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 98,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مفهوم ضریب افزایش (Multiplier) در اقتصاد کلان چیست؟",
+    "options": [
+      "نسبت تغییر در مخارج دولت به GDP",
+      "نسبت سطح عمومی قیمت‌ها به نرخ تورم",
+      "نسبت تغییر در مصرف به تغییر در سرمایه‌گذاری",
+      "نسبت تغییر در تولید ملی به تغییر در یکی از اجزای مخارج کل"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.99",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 99,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۹۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام نظریه مربوط به اقتصاددانان کینزی نیست؟",
+    "options": [
+      "نرخ بهره در بازار پول تعیین می‌شود.",
+      "نرخ بهره در بازار سرمایه تعیین می‌شود.",
+      "دخالت دولت در اقتصاد را مجاز می‌داند.",
+      "نرخ بهره با تقاضای سفته‌بازی پول رابطه معکوس دارد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.100",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 100,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد برای کنترل تورم مناسب است؟",
+    "options": [
+      "کاهش نرخ تنزیل مجدد",
+      "افزایش مخارج دولتی",
+      "کاهش مالیات یکجا",
+      "افزایش مالیات‌ها"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.101",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 101,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "چنانچه مالیات و واردات تابعی از درآمد ملی باشد و دولت قصد داشته باشد هم مالیات مستقل و هم هزینه‌های خود را به اندازه یک تومان افزایش دهد درآمد ملی چه تغییری می‌کند؟",
+    "options": [
+      "تغییر نمی‌کند.",
+      "یک تومان افزایش می‌یابد.",
+      "کمتر از یک تومان افزایش می‌یابد.",
+      "بیشتر از یک تومان افزایش می‌یابد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.102",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 102,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد برای خروج از رکود مناسب است؟",
+    "options": [
+      "افزایش نرخ ذخیره قانونی",
+      "کاهش نرخ تنزیل مجدد",
+      "کاهش مخارج دولتی",
+      "افزایش مالیات یکجا"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.103",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 103,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بر اساس نظریه پول‌گرایان کدام مورد در خصوص رابطه بین عرضه پول و متغیرهای اقتصاد کلان درست‌تر است؟",
+    "options": [
+      "تغییرات در عرضه پول تنها بر سطح قیمت‌ها تأثیر می‌گذارد و تأثیر ناچیزی بر تولید واقعی در بلندمدت دارد.",
+      "تغییرات در عرضه پول تأثیرات غیرقابل پیش‌بینی و نامنظمی بر اقتصاد دارد و باید از مداخله فعال اجتناب کرد.",
+      "سیاست پولی فعال و هدفمند برای تثبیت اقتصاد در کوتاه‌مدت ضروری است.",
+      "افزایش عرضه پول به طور مداوم منجر به افزایش بیکاری در بلندمدت می‌شود."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.104",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 104,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد می‌تواند منجر به تله نقدینگی در مدل IS-LM شود؟",
+    "options": [
+      "سیاست پولی انبساطی شدید در حالی که منحنی IS بسیار شیب‌دار باشد.",
+      "سیاست پولی انبساطی شدید در حالی که منحنی LM بسیار افقی باشد.",
+      "سیاست مالی انقباضی شدید همراه با عرضه پول ثابت",
+      "کاهش عرضه پول همراه با افزایش مصرف مستقل"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.105",
+    "nodeId": "bus.econ_nazari",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 105,
+    "courseSectionId": "economics",
+    "courseSectionTitle": "اقتصاد خرد و کلان",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس اقتصاد خرد و کلان",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "منحنی فیلیپس بلندمدت در دیدگاه کینزین‌های جدید و نئوکلاسیک‌ها چگونه است؟",
+    "options": [
+      "در هر دو دیدگاه عمودی است.",
+      "در هر دو دیدگاه شیب منفی است.",
+      "از نظر کینزین‌های جدید دارای شیب منفی و از نظر نئوکلاسیک‌ها عمودی",
+      "از نظر کینزین‌های جدید دارای شیب مثبت و از نظر نئوکلاسیک‌ها عمودی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.106",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 106,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام نظریه دخالت دولت در اقتصاد را عمدتاً به دلیل شکست‌های بازار (Market Failures) توجیه می‌کند؟",
+    "options": [
+      "اقتصاد اتریشی",
+      "اقتصاد رفاه",
+      "اقتصاد طرف عرضه",
+      "اقتصاد کلاسیک"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.107",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 107,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام یک از ویژگی‌های زیر یک کالای عمومی (Public Good) را مشخص می‌کند؟",
+    "options": [
+      "رقابت در مصرف و قابلیت محروم‌سازی",
+      "عدم رقابت در مصرف و قابلیت محروم‌سازی",
+      "رقابت در مصرف و عدم قابلیت محروم‌سازی",
+      "عدم رقابت در مصرف و عدم قابلیت محروم‌سازی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.108",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 108,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام نوع مالیات بر اساس مبانی نظری اقتصاد مالیاتی معمولاً کمترین اضافه بار مالیاتی (DWL) را ایجاد می‌کند؟",
+    "options": [
+      "مالیات بر مصرف مانند مالیات بر ارزش افزوده",
+      "مالیات بر درآمد شخصی با نرخ‌های تصاعدی بالا",
+      "مالیات بر سود سرمایه با نرخ بالا",
+      "مالیات بر ارث با نرخ بالا"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.109",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 109,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "«بودجه عملیاتی» (Performance Budgeting) چیست و چه هدفی را دنبال می‌کند؟",
+    "options": [
+      "اولویت‌بندی مخارج دولت بر اساس اهداف سیاسی کوتاه‌مدت",
+      "تمرکز بر تراز بودن درآمدها و مخارج دولت در طول سال مالی",
+      "ایجاد یک سیستم بایگانی دقیق از تمام تراکنش‌های مالی دولت",
+      "تخصیص بودجه بر اساس فعالیت‌ها، برنامه‌ها و نتایج مورد انتظار به جای اقلام هزینه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.110",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 110,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام اصل از اصول طراحی مالیات بر این ایده تأکید دارد که افراد یا شرکت‌ها باید بر اساس منافعی که از خدمات دولتی می‌برند مالیات بپردازند؟",
+    "options": [
+      "اصل کارایی",
+      "اصل سادگی",
+      "اصل منافع",
+      "اصل توانایی پرداخت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.111",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 111,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اصل توازن بودجه در اقتصاد عمومی عمدتاً به چه معناست؟",
+    "options": [
+      "مخارج دولت باید با درآمدهای پایدار تأمین مالی شوند به طوری که از ایجاد بدهی‌های غیرقابل تحمل در بلندمدت جلوگیری شود.",
+      "دولت باید کسری بودجه را از طریق انتشار اوراق قرضه جبران کند تا هزینه‌های عمومی تأمین شود.",
+      "هدف اصلی بودجه‌ریزی ایجاد کسری بودجه هدفمند برای تحریک تقاضای کل است.",
+      "مجموع درآمدها باید همیشه برابر با مجموع مخارج باشد تا از بدهی جلوگیری شود."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.112",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 112,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "منظور از اصل عدم تخصیص در بودجه‌ریزی چیست؟",
+    "options": [
+      "کل بودجه باید به طور مساوی بین تمام بخش‌های دولتی توزیع شود.",
+      "تمامی وجوه بودجه باید به صورت کامل و در همان سال مالی هزینه شود.",
+      "بودجه باید به گونه‌ای تنظیم شود که از هرگونه تخصیص اضافی یا مازاد بر نیاز جلوگیری شود.",
+      "وجوه تخصیص یافته به یک بخش یا پروژه نباید به بخش یا پروژه دیگری منتقل یا جابه‌جا شود مگر با مجوز قانونی."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.113",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 113,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بودجه عملیاتی و بودجه مالی از عناصر کدام یک از انواع بودجه هستند؟",
+    "options": [
+      "ثابت",
+      "جامع",
+      "جاری",
+      "منعطف"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.114",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 114,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "انعطاف‌پذیری بیشتر، خودسازماندهی و خودکنترلی از اهداف کدام یک از انواع اصلاحات زیر در بودجه دولتی است؟",
+    "options": [
+      "بودجه‌ریزی در حال بهبود",
+      "بودجه‌ریزی نوین",
+      "بودجه‌ریزی ماورایی",
+      "بودجه‌ریزی پیشرفته"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.115",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 115,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "عصر همکاری منبعث از مدل‌های کدام یک از مکاتب مدیریت است؟",
+    "options": [
+      "بوروکراسی",
+      "مدیریت علمی",
+      "مدیریت اداری",
+      "مدیریت دولتی جدید"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.116",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 116,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "ثبت هزینه‌ها به محض تعهد و ثبت درآمدها با دو شرط قابلیت اندازه‌گیری و قابلیت وصول در کوتاه‌مدت نشان‌دهنده کدام یک از انواع ثبت‌های بودجه‌ای هستند؟",
+    "options": [
+      "تعهدی تعدیل شده",
+      "نقدی تعدیل شده",
+      "نیمه‌تعهدی",
+      "نقدی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.117",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 117,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "دکترین مطلوبیت نهایی در نظریه بودجه توسط کدام دانشمند مطرح شده است؟",
+    "options": [
+      "لئون سه",
+      "پیگو",
+      "ویلد اوسکی",
+      "ویلیام او کی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.118",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 118,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "احتمال بروز تعارض میان منافع فردی و گروهی در استفاده از کالاهای عمومی به کدام مورد اشاره دارد؟",
+    "options": [
+      "سواری رایگان",
+      "سواری رقابتی",
+      "تخصیص نامرغوب کالاهای عمومی پارتو",
+      "تخصیص مرغوب کالاهای عمومی پارتو"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.119",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 119,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بودجه‌ریزی PPBS را می‌توان ذیل کدام یک از رویکردهای بودجه‌ریزی قرار داد؟",
+    "options": [
+      "بودجه‌ریزی عقلانی",
+      "بودجه‌ریزی اداری",
+      "بودجه‌ریزی پورتفولیو",
+      "بودجه‌ریزی مشارکتی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.120",
+    "nodeId": "fin.public_finance",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 120,
+    "courseSectionId": "public_finance",
+    "courseSectionTitle": "مالیه عمومی و بودجه",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مالیه عمومی و بودجه",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در چارچوب «نظریه انتخاب عمومی» (Public Choice Theory) استدلال اصلی علیه دخالت گسترده دولت در اقتصاد چیست؟",
+    "options": [
+      "مالیات‌ستانی دولت همیشه ناکارآمد و منجر به اتلاف منابع می‌شود.",
+      "دولت همواره به دنبال حداکثر کردن رفاه اجتماعی از طریق سیاست‌های کارآمد است.",
+      "بازارهای آزاد همواره به نتایج بهینه پارتو (Pareto Optimality) دست می‌یابند و نیازی به مداخله نیست.",
+      "سیاستمداران و بوروکرات‌ها به طور ذاتی انگیزه‌های خود را مانند کسب رأی، افزایش بودجه و قدرت بر منافع عمومی ترجیح می‌دهند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.121",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 121,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در محیط پویا از کدام روش تحلیل شغل استفاده می‌شود؟",
+    "options": [
+      "مبتنی بر شایستگی",
+      "تحلیل پویایی سمت",
+      "گروه کانونی",
+      "فلیشمن"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.122",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 122,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بیت زیر به کدام یک از خطاهای ادراکی در ارزشیابی عملکرد کارکنان اشاره دارد؟\n«به یک صفت نگریستم و همه را دیدم نکو / غافل از آن که خطا بود و دگر عیب‌ها فرو»",
+    "options": [
+      "فرافکنی",
+      "اثر هاله‌ای",
+      "خطای لنگرگاه",
+      "ادراک کلیشه‌ای"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.123",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 123,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مزایای کارکنان مزدور و نخبگان متعهد به ترتیب چگونه است؟",
+    "options": [
+      "بلندمدت - کوتاه‌مدت",
+      "بلندمدت - بلندمدت",
+      "کوتاه‌مدت - کوتاه‌مدت",
+      "کوتاه‌مدت - بلندمدت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.124",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 124,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد در برگیرنده اطلاعات حاصل از مقایسات بیرونی و درونی است؟",
+    "options": [
+      "ساختار مزایا",
+      "ساختار پرداخت",
+      "سیاست پرداخت",
+      "درجات پرداخت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.125",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 125,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام نوع جلسه بازخورد مدیر و کارمند در یک فضای محترمانه سعی می‌کنند مشکلات عملکرد را بررسی و حل کنند؟",
+    "options": [
+      "حل مسئله",
+      "صمیمانه",
+      "گفتن و متقاعد کردن",
+      "گفتن و گوش دادن"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.126",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 126,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در روش‌های امتیازی و رتبه‌بندی برای ارزشیابی مشاغل به ترتیب از کدام عوامل استفاده می‌شود؟",
+    "options": [
+      "کل شغل - کل شغل",
+      "کل شغل - عوامل کلیدی",
+      "عوامل کلیدی - عوامل کلیدی",
+      "عوامل کلیدی - کل شغل"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.127",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 127,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "سرعت اثرگذاری استفاده از روش‌های ممنوعیت استخدام و انتقال به ترتیب چگونه است؟",
+    "options": [
+      "کند - کند",
+      "سریع - سریع",
+      "کند - سریع",
+      "سریع - کند"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.128",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 128,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بر اساس نظریه فعال‌سازی ایجاد کدام مورد زیر موجب فعال‌تر شدن کارکنان می‌شود؟",
+    "options": [
+      "بازخور",
+      "تنوع",
+      "استقلال",
+      "اهمیت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.129",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 129,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مقیاس رفتاری از جمله کدام یک از انواع مقیاس‌های رتبه‌بندی است؟",
+    "options": [
+      "فردی",
+      "زوجی",
+      "ترسیمی",
+      "توصیفی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.130",
+    "nodeId": "bus.hr_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 130,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام یک از انواع روش‌های سنجش پایایی آزمون‌های انتخاب و استخدام دو آزمون مختلف که شبیه به یکدیگر ولی یکسان نیستند از داوطلبان به عمل آمده و سپس ضریب همبستگی میان نتایج تعیین می‌شود؟",
+    "options": [
+      "روش معادل‌سازی",
+      "روش دونیم‌سازی",
+      "آزمون هم‌زمان",
+      "تکرار آزمون"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.131",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 131,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر همسویی عمودی و افقی هر دو کم باشد کدام حالت پیش می‌آید؟",
+    "options": [
+      "استراتژی‌گرا و فرایندگرا",
+      "استراتژی‌گرا",
+      "فرایندگرا",
+      "تاکتیک‌گرا"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.132",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 132,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "استراتژی ایجاد برای سیستم منابع انسانی هم‌ردیف با کدام استراتژی است؟",
+    "options": [
+      "تهاجمی",
+      "تدافعی",
+      "تحلیل‌گرا",
+      "انفعالی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.133",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 133,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام استراتژی منابع انسانی بر تمایز و نیروهای درونی تأکید دارد؟",
+    "options": [
+      "نیروهای آزاد",
+      "کارشناس عملیاتی",
+      "نخبگان متعهد",
+      "کارکنان مزدور"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.134",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 134,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در فرایند تنبیه مرحله‌ای و تضاعفی در صورتی که روش انفصال موقت اثربخش نبود از کدام روش مجازات استفاده می‌شود؟",
+    "options": [
+      "تقلیل گروه",
+      "اخطار کتبی",
+      "اخراج",
+      "کسر حقوق و مزایا"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.135",
+    "nodeId": "hr.practices_hrm",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 135,
+    "courseSectionId": "human_resources",
+    "courseSectionTitle": "مدیریت منابع انسانی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت منابع انسانی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام نوع روش کاری با انعطاف‌پذیری، اشتغال دوره‌ای و آنکال بودن ارتباط بیشتری دارد؟",
+    "options": [
+      "تأمین داخلی",
+      "برون‌سپاری",
+      "شغل‌سپاری",
+      "لیزینگ کارکنان"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.136",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 136,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "پژوهش عملیاتی دکتر عارفه فدوی (مدل‌سازی برنامه‌ریزی خطی — مسئله مونتاژ قطعات و تابع هدف مکس‌مین)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "محصول «الف» از مونتاژ ۲ قطعه A و ۳ قطعه B ساخته می‌شود. تولید این قطعات در سه بخش تولیدی ۱، ۲ و ۳ کارخانه انجام می‌شود که ظرفیت تولید روزانه هر بخش به صورت جدول زیر است (قطعه A: بخش ۱=۳، بخش ۲=۶، بخش ۳=۴ | قطعه B: بخش ۱=۶، بخش ۲=۳، بخش ۳=۹). اگر هدف حداکثر کردن تولید محصول «الف» باشد تابع هدف کدام است؟ (x_i: تعداد روز تولید در بخش i ام)",
+    "options": [
+      "Min Z = Max(1.5 x1 + 3x2 + 2x3, 2x1 + x2 + 3x3)",
+      "Max Z = Min(1.5 x1 + 3x2 + 2x3, 2x1 + x2 + 3x3)",
+      "Min Z = Max(3x1 + 6x2 + 4x3, 6x1 + 3x2 + 9x3)",
+      "Max Z = Min(3x1 + 6x2 + 4x3, 6x1 + 3x2 + 9x3)"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.137",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 137,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "یک شرکت شیشه‌بری ۳ سفارش به شرح زیر دریافت کرده است (سفارش ۱: طول ۴۰، تعداد ۳۰ | سفارش ۲: طول ۵۰، تعداد ۶۰ | سفارش ۳: طول ۸۰، تعداد ۴۰). تأمین‌کننده شیشه‌هایی به طول ۱۵۰ سانتی‌متر در اختیار این شرکت قرار می‌دهد. قطعاتی که اندازه آن‌ها کمتر از ۴۰ سانتی‌متر باشد ضایعات تلقی می‌شود. این شرکت قصد دارد تا سفارش‌ها را به نحوی برآورده سازد که نسبت ضایعات به طول کل شیشه‌های برش داده شده حداکثر ۱۰ درصد باشد؛ محدودیت متناظر با این سیاست کدام است؟ (x_i: تعداد شیشه برش داده شده به روش i)",
+    "options": [
+      "5x1 + 15x2 - 5x3 + 5x4 + 15x5 - 15x6 ≤ 0",
+      "5x1 + 15x2 - 5x3 + 5x4 + 15x5 - 15x6 ≥ 0",
+      "2x1 + 3x2 + x3 + 2x4 + 3x5 ≤ 1.5",
+      "2x1 + 3x2 + x3 + 2x4 + 3x5 ≥ 1.5"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.138",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 138,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "قطعات A و B به وسیله دو ماشین تولید می‌شود که زمان تولید هر قطعه با هر یک از ماشین‌ها (دقیقه) به صورت جدول زیر است (قطعه A: ماشین ۱=۲، ماشین ۲=۵ | قطعه B: ماشین ۱=۴، ماشین ۲=۳). مدیر تولید تمایل دارد کار روی ماشین‌ها به نحوی تقسیم شود که هیچ کدام از ماشین‌ها یک ساعت بیش از دیگری در روز کار نکند؛ محدودیت متناظر با این سیاست کدام است؟ (x_i: تعداد قطعه تولید شده i ام در روز)",
+    "options": [
+      "|6x1 - 7x2| ≤ 60",
+      "|6x1 - 7x2| ≥ 60",
+      "|3x1 - x2| ≤ 60",
+      "|3x1 - x2| ≥ 60"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.139",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 139,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مسئله برنامه‌ریزی خطی زیر دارای چه حالت خاصی است؟\nMax Z = Min{(2/5)x, x - 3} ; s.t: 2 ≤ x ≤ 5",
+    "options": [
+      "جواب تبهگن موقت",
+      "فاقد جواب بهینه",
+      "جواب بهینه چندگانه",
+      "جواب تبهگن بهینه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.140",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 140,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول یکی از تکرارهای سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: x1=-4, x2=0, s1=2, s2=0, RHS=-6؛ سطر x2: x1=1, x2=1, s1=1, s2=0, RHS=3؛ سطر s2: x1=2, x2=0, s1=1, s2=1, RHS=4). تابع هدف مسئله کدام است؟",
+    "options": [
+      "Max Z = x1 - 2x2",
+      "Min Z = x1 - 2x2",
+      "Max Z = 5x1 + 2x2",
+      "Min Z = 5x1 + 2x2"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.141",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 141,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مدل برنامه‌ریزی خطی زیر و بخشی از جدول نهایی سیمپلکس آن را در نظر بگیرید:\nMax Z = 4x1 + 3x2 + 2x3 ; s.t: x1 + x2 + x3 ≤ 3 ; x1 + 4x2 + 7x3 ≤ 9 ; x1, x2, x3 ≥ 0\n(جدول نهایی: سطر Z: x3=6؛ سطر x1: x1=1, x3=-1, s1=4/3, s2=-1/3, RHS=1؛ سطر x2: x2=1, x3=2, s1=-1/3, s2=1/3, RHS=2)\nقیمت سایه منابع اول و دوم (y1, y2) و مقدار تابع هدف چقدر است؟",
+    "options": [
+      "Z = 14 , y1 = 10/3 , y2 = 2/3",
+      "Z = 10 , y1 = 10/3 , y2 = 2/3",
+      "Z = 16 , y1 = 2/3 , y2 = 10/3",
+      "Z = 14 , y1 = 8/3 , y2 = 2/3"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.142",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 142,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول نهایی سیمپلکس زیر را در نظر بگیرید (سطر Z: x1=a, x2=0, s1=b, s2=c, RHS=15؛ سطر x2: x1=1/2, x2=1, s1=1/4, s2=0, RHS=5؛ سطر s2: x1=3/2, x2=0, s1=-1/4, s2=1, RHS=5). در صورتی که محدودیت اول مسئله ثانویه به صورت 2y1 + 3y2 ≥ 3 باشد مقدار a کدام است؟",
+    "options": [
+      "۰/۵",
+      "۱",
+      "۱/۵",
+      "۲"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.143",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 143,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: x1=4, s2=1/2, RHS=16؛ سطر s1: x1=2, s1=1, s2=-1/2, RHS=2؛ سطر x2: x1=3/2, x2=1, s2=1/4, RHS=2؛ سطر x3: x1=-1, x3=1, s2=-1/4, RHS=3). اگر بخواهیم x1 یک واحد تولید شود کدام گزینه درست است؟",
+    "options": [
+      "مقدار Z به ۲۰ افزایش می‌یابد.",
+      "تولید x2 به اندازه 3/2 واحد کاهش می‌یابد.",
+      "به مصرف ۲ واحد از منبع اول (s1) نیاز است.",
+      "منابع لازم برای تولید x1 از کاهش تولید x3 تأمین می‌شود."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.144",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 144,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول بهینه سیمپلکس مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: s1=1/3, s2=7/3, RHS=15؛ سطر x1: x1=1, s1=-1/9, s2=1/9, RHS=5/3؛ سطر x2: x2=1, s1=5/18, s2=-1/9, RHS=10/3). اگر به طور هم‌زمان سمت راست محدودیت اول ۴ واحد افزایش و مقدار سمت راست محدودیت دوم ۴ واحد کاهش یابد چه تأثیری بر جواب مسئله خواهد داشت؟",
+    "options": [
+      "متغیرهای اساسی تغییر می‌کند و مقدار بهینه کاهش می‌یابد.",
+      "متغیرهای اساسی تغییر می‌کند و مقدار بهینه افزایش می‌یابد.",
+      "متغیرهای اساسی تغییر نمی‌کند اما مقدار بهینه کاهش می‌یابد.",
+      "متغیرهای اساسی تغییر نمی‌کند اما مقدار بهینه افزایش می‌یابد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.145",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 145,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: s1=3, s2=5, RHS=20؛ سطر x2: x2=1, s1=1, s2=0, RHS=4؛ سطر s2: x1=?, s1=-1, s2=1, RHS=10). اگر تابع هدف به صورت Max Z = 2x1 + 5x2 باشد به ازای چه مقادیری برای ضریب x1 در محدودیت دوم (a_{21})، x1 به عنوان متغیر ورودی انتخاب می‌شود؟",
+    "options": [
+      "a_{21} ≥ 2/5",
+      "a_{21} ≤ 2/5",
+      "a_{21} ≥ 12/20",
+      "a_{21} ≤ 12/20"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.146",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 146,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: x3=3/5, s1=26/5, R=M - 3/5, RHS=55؛ سطر x2: x2=1, x3=-1/5, s1=2/5, R=-1/5, RHS=3؛ سطر x1: x1=1, x3=7/5, s1=-1/5, R=3/5, RHS=6). اگر عدد سمت راست محدودیت اول ۳۵ افزایش و عدد سمت راست محدودیت دوم ۹ کاهش یابد به ازای چه مقدار M، مقدار Z تغییر نخواهد داشت؟",
+    "options": [
+      "2/3",
+      "-2/3",
+      "3",
+      "2"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.147",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 147,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول نهایی حل مسئله حمل و نقل با هدف حداقل‌سازی هزینه به صورت زیر است (مبدأ ۱: به ۱ جریان ۹۰ هزینه ۱۲، به ۲ هزینه ۶، به ۳ هزینه ۴ | مبدأ ۲: به ۱ جریان ۴۰ هزینه ۱۰، به ۲ هزینه C_{22}، به ۳ جریان ۱۱۰ هزینه ۷ | مبدأ ۳: به ۱ هزینه ۹، به ۲ جریان ۱۵۰ هزینه ۵، به ۳ هزینه ۸). دامنه مجاز تغییرات هزینه انتقال از مبدأ ۲ به مقصد ۲ (C_{22}) کدام است؟",
+    "options": [
+      "7 ≤ C_{22} ≤ 10",
+      "4 ≤ C_{22} ≤ 9",
+      "-1 ≤ C_{22} ≤ 8",
+      "0 ≤ C_{22} ≤ 8"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.148",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 148,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تعداد متغیر تبهگن در حل یک مسئله تخصیص با روش برنامه‌ریزی خطی و حمل و نقل به ترتیب از راست به چپ کدام است؟",
+    "options": [
+      "n و n - 1",
+      "n - 1 و n",
+      "n - 1 و 2n - 1",
+      "2n - 1 و n - 1"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.149",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 149,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در برنامه‌ریزی سه پروژه ۱، ۲ و ۳ قید شده است: «اگر پروژه ۱ یا ۲ انتخاب شود پروژه ۳ انتخاب نمی‌شود.» محدودیت متناظر با این محدودیت کدام است؟ (x_j بیانگر انتخاب یا عدم انتخاب پروژه j ام است)",
+    "options": [
+      "x3(x1 + x2) ≤ 2",
+      "x1 + x2 - 2x3 ≤ 1",
+      "x3(x1 + x2) ≤ 1",
+      "x1 + x2 + 2x3 ≤ 2"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.150",
+    "nodeId": "ind.or_simplex_duality",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 150,
+    "courseSectionId": "operations_research",
+    "courseSectionTitle": "تحقیق در عملیات",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس تحقیق در عملیات",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در مدل برنامه‌ریزی عدد صحیح زیر محدودیت برش به صورت (3/5) s3 + (2/5) s4 ≥ 3/5 است. این محدودیت جدید به صورت کدام محدودیت در صورت مسئله اصلی ظاهر خواهد شد؟\nMax Z = 4x1 + 9x2 ; s.t: 2x1 + 7x2 ≤ 13 ; x1 + 4x2 ≤ 5 ; x1, x2 ≥ 0 عدد صحیح",
+    "options": [
+      "3x1 + 5x2 ≥ 7",
+      "2x1 + 8x2 ≤ 13",
+      "x2 ≥ 5/3",
+      "x1 ≤ 13/3"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.151",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 151,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "شرکت «الف» در حال بررسی انتخاب انتشار ۵۰ درصد سود سهمی یا تجزیه سهام با نسبت ۲ به ۳ است. کاهش مورد انتظار قیمت هر سهم در کدام حالت بیشتر است؟",
+    "options": [
+      "در هر دو حالت یکسان است.",
+      "انتشار سود سهمی",
+      "تجزیه سهام",
+      "در بازار صعودی سود سهمی و در بازار نزولی تجزیه سهام"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.152",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 152,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر در ساختار سرمایه شرکت نسبت بدهی کاهش یابد لزوماً:",
+    "options": [
+      "ارزش شرکت افزایش می‌یابد.",
+      "ارزش شرکت کاهش می‌یابد.",
+      "ریسک صاحبان سهام عادی افزایش می‌یابد.",
+      "ریسک صاحبان سهام عادی کاهش می‌یابد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.153",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 153,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "سود نقدی هر سهم شرکت آلفا در سال گذشته (D_0) ۲۰۰ ریال و نرخ بازده مورد انتظار ۱۵ درصد است. بر اساس مدل رشد ثابت و با نرخ تنزیل ۱۵ درصد ارزش هر سهم شرکت ۴۴۰۰ ریال برآورد شده است. اگر نرخ رشد نصف و سود نقدی هر سهم (D_0) ۲ برابر منظور شود ارزش هر سهم شرکت چند ریال تغییر می‌کند؟",
+    "options": [
+      "۲۳۰۰ کاهش",
+      "۲۳۰۰ افزایش",
+      "۱۲۵۰ کاهش",
+      "۱۸۰۰ کاهش"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.154",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 154,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "ارزش فعلی جریان‌های نقدی به مقدار یک واحد پولی که در ۳ دوره اول ۱۵ درصد و پس از آن ۵ درصد رشد ثابت دارد با نرخ تنزیل ۴۰ درصد برابر کدام است؟",
+    "options": [
+      "0.4 [1 - (1/1.4)^3] × (1.15/1.4)^3 (1.05/0.35)",
+      "4.6 [1 - 1/(1.4)^3] + (1.15/1.4)^3 (1.05/0.35)",
+      "4.6 [1 - (1.15/1.4)^3] + (1.15/1.4)^3 (1.05/0.35)",
+      "[1 - 1/(1.4)^3] + (1.15 × 1.05) / (1.4^3 × 0.35)"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.155",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 155,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "ارزش فعلی یک ریال ۵ دوره بعد با نرخ ۱۰ درصد کدام است؟ با فرض PVIFA(5, 10%) = 3.8",
+    "options": [
+      "۰/۱۷",
+      "۰/۲۶",
+      "۰/۵",
+      "۰/۶۲"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.156",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 156,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در شرکت‌هایی که سرمایه در گردش مورد نیاز آن‌ها نسبت به هزینه استهلاک بالاتر است نقطه سربه‌سر نقدی:",
+    "options": [
+      "بیشتر از نقطه سربه‌سر حسابداری است.",
+      "کمتر از نقطه سربه‌سر حسابداری است.",
+      "بیشتر از نقطه سربه‌سر مالی است.",
+      "کمتر از نقطه سربه‌سر مالی است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.157",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 157,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "نظریه سلسله مراتب تأمین مالی در ساختار سرمایه:",
+    "options": [
+      "بدهی را پرریسک‌ترین و کم‌ترجیح‌ترین منبع تأمین مالی می‌داند.",
+      "پیشنهاد می‌کند بدهی اولین انتخاب در تأمین مالی باشد.",
+      "پیشنهاد می‌کند بیشترین مقدار ممکن سود تقسیم شود.",
+      "بر اساس اطلاعات نامتقارن است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.158",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 158,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "ارزش یک دارایی هنری در طول ۲ سال گذشته ۲ برابر شده است. بازده سالانه این دارایی چند درصد بوده است؟",
+    "options": [
+      "۱۰۰",
+      "۵۰",
+      "۳۶",
+      "کمتر از ۳۶"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.159",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 159,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "شرکت «الف» در حال حاضر سود نقدی پرداخت نمی‌کند اما انتظار می‌رود در پایان سال چهارم ۵۰ درصد سود خالص ۱۰۰۰ ریالی خود را تقسیم کند و پس از آن نسبت پرداخت سود را حفظ کند. با فرض نرخ رشد ثابت ۵ درصد و نرخ بازده مورد انتظار ۱۰ درصد ارزش فعلی هر سهم چند ریال است؟",
+    "options": [
+      "۷۵۱۳",
+      "۱۰۰۰۰",
+      "۹۰۹۱",
+      "۶۸۳۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.160",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 160,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام عبارت در نقطه سربه‌سر مالی درست است؟\nالف) دوره بازگشت تنزیلی برابر عمر مفید است.\nب) ارزش فعلی خالص صفر است.\nج) نرخ بازده داخلی بیشتر از نرخ بازده مورد انتظار است.\nد) نرخ بازده داخلی برابر با نرخ بازده مورد انتظار است.",
+    "options": [
+      "«الف» - «ب» - «د»",
+      "«الف» - «ب» - «ج»",
+      "«ب» - «د»",
+      "«ج»"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.161",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 161,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "یک شرکت سهامی مشمول مالیات شرکتی به نرخ ۱۰ درصد است. سهامداران نیز بابت سود نقدی دریافتی مشمول ۱۵ درصد مالیات هستند. اگر شرکت تمام سود خالص پس از کسر مالیات خود را تقسیم کند نرخ مؤثر مالیاتی بر سود شرکت چند درصد است؟",
+    "options": [
+      "۲۵",
+      "۲۳/۵",
+      "۱۵",
+      "۱۲/۵"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.162",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 162,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "قیمت پایانی سهم A در ابتدای هر یک از ۳ هفته گذشته به شرح زیر بوده است (۱۴۰۴/۲/۱: ۱۰,۰۰۰ | ۱۴۰۴/۲/۸: ۱۵,۰۰۰ | ۱۴۰۴/۲/۱۵: ۷,۵۰۰ ریال). بازده مرکب پیوسته سهم A از ۱۴۰۴/۲/۱ تا ۱۴۰۴/۲/۱۵ کدام است؟",
+    "options": [
+      "-۹/۵",
+      "۰/۲۵",
+      "-۲۵",
+      "صفر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.163",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 163,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جریان نقد آزاد عبارت است از جریان نقد حاصل از فعالیت‌های عملیاتی:",
+    "options": [
+      "به علاوه جریان نقد خروجی حاصل از فعالیت‌های سرمایه‌گذاری منهای جریان نقد حاصل از فعالیت‌های تأمین مالی",
+      "منهای جریان نقد خروجی حاصل از فعالیت‌های سرمایه‌گذاری به علاوه جریان نقد حاصل از فعالیت‌های تأمین مالی",
+      "به علاوه خالص جریان نقد خروجی حاصل از فعالیت‌های سرمایه‌گذاری",
+      "منهای خالص جریان نقد خروجی حاصل از فعالیت‌های سرمایه‌گذاری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.164",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 164,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "شرکت «الف» با سرمایه ۲۰ میلیارد ریالی (هر سهم ۱۰,۰۰۰ ریال) برای تأمین مالی پروژه‌های خود به مبلغ ۱۰/۵ میلیارد ریال ۲ گزینه دارد:\nالف) انتشار ۱۰ میلیارد ریال سهام عادی و ۵۰۰ میلیون ریال سهام ممتاز به نرخ ۳۰ درصد\nب) انتشار ۱۰ میلیارد ریال سهام عادی و ۵۰۰ میلیون ریال اوراق بدهی با نرخ ۴۰ درصد\nاگر نرخ مالیات بر درآمد شرکت ۲۵ درصد باشد کدام گزینه مناسب‌تر است؟",
+    "options": [
+      "هر دو یکسان هستند چون نرخ هزینه سرمایه هر دو یکسان است.",
+      "«ب»، چون ساختار مالی شرکت را اصلاح می‌کند.",
+      "«الف»، چون سود شرکت را افزایش می‌دهد.",
+      "«الف»، چون هزینه سرمایه کمتری دارد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.165",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 165,
+    "courseSectionId": "financial_management",
+    "courseSectionTitle": "مدیریت مالی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت مالی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "میانگین هندسی بازده همواره:",
+    "options": [
+      "کمتر از میانگین حسابی است.",
+      "بیشتر از میانگین حسابی است.",
+      "کمتر یا مساوی میانگین حسابی است.",
+      "بیشتر یا مساوی میانگین حسابی است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.166",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 166,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "مدیریت تولید و عملیات دکتر حامد متقی (فصل زمان‌بندی کارها در تک‌ماشین — الگوریتم مور / هاجسون)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام یک از روش‌های زمان‌بندی زیر تعداد سفارشات انجام شده با دیرکرد را حداقل می‌کند؟",
+    "options": [
+      "نزدیک‌ترین موعد تحویل (EDD)",
+      "الگوریتم مور (Moore)",
+      "کمترین زمان عملیات (SPT)",
+      "اولین ورودی، اولین خدمت‌گیرنده (FCFS)"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.167",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 167,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد از محدودیت‌های مکتب مدیریت علمی نظریه تیلور است؟",
+    "options": [
+      "بهره‌وری",
+      "طراحی روش‌های کار",
+      "بهبود فرایند",
+      "خلاقیت نیروی کار"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.168",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 168,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در روش PERT واریانس تاریخ تکمیل پروژه بر اساس کدام مورد تعیین می‌شود؟",
+    "options": [
+      "مجموع واریانس زمان فعالیت‌های بحرانی",
+      "مجموع واریانس زمان فعالیت‌های عادی",
+      "مجموع زمان فعالیت‌های بحرانی",
+      "مجموع زمان فعالیت‌های عادی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.169",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 169,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در تحلیل حالات و اثرات شکست (FMEA) مجموعه‌ای از عوامل ریسک به شرح زیر حاصل شده است (A: S=5, O=3, D=2 | B: S=3, O=4, D=1 | C: S=3, O=2, D=3 | D: S=1, O=7, D=4). کدام مورد در اولویت بالاتری برای اقدامات اصلاحی قرار می‌گیرد؟",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.170",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 170,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد از مزایای تولید انبوه نسبت به تولید سفارشی است؟",
+    "options": [
+      "کاهش سطح موجودی",
+      "افزایش انعطاف‌پذیری",
+      "افزایش قابلیت اطمینان تحویل",
+      "افزایش تنوع و نوآوری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.171",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 171,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر n نشان‌دهنده نوبت تولید باشد زمان تحویل محصول n ام با کدام مورد رابطه معکوس دارد؟",
+    "options": [
+      "زمان تکمیل محصول n-1",
+      "ضریب یادگیری",
+      "زمان تکمیل اولین محصول",
+      "مقدار n"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.172",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 172,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام سیستم تولید سطح مهارت کارکنان و تعدادشان نسبت به سایر سیستم‌ها کمتر است؟",
+    "options": [
+      "تولید پیوسته",
+      "تولید گسسته",
+      "تولید پروژه‌ای",
+      "تولید سلولی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.173",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 173,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "رعایت ملاحظات زیست‌محیطی، اقتصادی و اجتماعی در تولید در کدام یک از رویکردهای زیر مورد تأکید است؟",
+    "options": [
+      "هوشمندسازی",
+      "تاب‌آوری",
+      "تولید سبز",
+      "پایداری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.174",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 174,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "جدول زیر میزان فروش واقعی را برای ماه‌های فروردین و اردیبهشت و پیش‌بینی را برای فروردین ماه نشان می‌دهد (فروردین: واقعی ۵۰۰، پیش‌بینی ۶۰۰ | اردیبهشت: واقعی ۸۰۰). پیش‌بینی فروش در ماه خرداد با روش نمو هموار در صورتی که α = 0.7 باشد چقدر است؟",
+    "options": [
+      "۷۱۹",
+      "۷۹۱",
+      "۶۲۰",
+      "۵۳۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.175",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 175,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مشاهدات نمونه‌گیری در مدت ۱۰۰ ساعت بر روی یک برشکار نشان داده است که او ۸۰٪ اوقات به کار مشغول بوده و راندمان کاری او معادل ۹۰ درصد است. در صورتی که میزان تولید وی در همان مدت ۵۰۰ قطعه باشد و اضافات مجاز معادل ۲۰٪ برای او در نظر گرفته شود زمان استاندارد برش هر قطعه چند دقیقه است؟",
+    "options": [
+      "۸/۶۴",
+      "۱۰/۳۶",
+      "۱۱/۳۶",
+      "۱۲/۵"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.176",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 176,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "فرمول زیر در چه صورتی به یک نزدیک می‌شود؟ TC / TC_e = (1/2) (Q_e / Q + Q / Q_e)",
+    "options": [
+      "هزینه کل انبار غیربهینه باشد.",
+      "تعداد دفعات سفارش در طول سال کم شود.",
+      "میزان هر بار سفارش به سفارش اقتصادی نزدیک شود.",
+      "هزینه کل انبار حساسیت کمتری نسبت به میزان هر بار سفارش داشته باشد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.177",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 177,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر در سیستم تولیدی زیر P نرخ تولید در هر دوره، T زمان عملیات برای هر واحد بر حسب دقیقه و E کارایی هر مرحله باشد (مرحله ۱: P=70, T=6, E=0.9 | مرحله ۲: P=61, T=7, E=0.95 | مرحله ۳: P=52, T=5, E=0.84) در یک شیفت کاری ۸ ساعته تعداد ماشین‌آلات و تجهیزات مرحله دوم چقدر است؟",
+    "options": [
+      "۱",
+      "۲",
+      "۳",
+      "۴"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.178",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 178,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "پیش‌بینی تقاضای چهار ماه آینده شرکتی مطابق جدول زیر است (ماه ۱: ۳۰۰۰، ماه ۲: ۹۰۰۰، ماه ۳: ۶۰۰۰، ماه ۴: ۵۰۰۰؛ روزهای کاری هر ماه ۲۵ روز). با در نظر گرفتن استراتژی تولید ثابت موجودی کالا در پایان ماه دوم چقدر خواهد بود؟ (موجودی اول دوره ۳۵۰۰ واحد است)",
+    "options": [
+      "۶۵۰۰",
+      "۳۰۰۰",
+      "۵۰۰",
+      "صفر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.179",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 179,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مجموع زمان‌های پردازش فعالیت‌های یک خط تولید ۳۶ دقیقه است. در صورتی که قرار باشد در هر شیفت کاری ۸ ساعته ۱۰۰ محصول بر روی خط تولید شود حداقل چند ایستگاه کاری نیاز است؟",
+    "options": [
+      "۹",
+      "۸",
+      "۷",
+      "۶"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.180",
+    "nodeId": "ind.pom_eoq_mrp",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 180,
+    "courseSectionId": "production",
+    "courseSectionTitle": "مدیریت تولید",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت تولید",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "درخت محصول زیر مفروض است (A شامل B(2) و C(3)؛ B شامل C(1) و D(2)؛ C شامل D(1) و E(2)؛ D شامل E(1) و F(2)). چنانچه ۱۰۰ واحد موجودی B در اختیار داشته باشیم و بخواهیم ۱۰۰ واحد A تولید کنیم به چند واحد E نیاز داریم؟",
+    "options": [
+      "۹۰۰",
+      "۱۰۰۰",
+      "۱۴۰۰",
+      "۱۹۰۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.181",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 181,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام روش قیمت‌گذاری بر اساس ارزش ادراک شده توسط مشتری است؟",
+    "options": [
+      "قیمت‌گذاری نفوذی",
+      "قیمت‌گذاری روان‌شناختی",
+      "قیمت‌گذاری مبتنی بر ارزش",
+      "قیمت‌گذاری مبتنی بر هزینه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.182",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 182,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "با توجه به چرخه عمر محصول هدف استراتژیک بازاریابی شرکت در مرحله بلوغ محصول کدام مورد است؟",
+    "options": [
+      "تمایز",
+      "حذف محصول",
+      "افزایش آگاهی",
+      "حفظ وفاداری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.183",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 183,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "یکی از جاذبه‌های احساسی در تبلیغات استفاده از شوخ‌طبعی و طنز (Humor) است؛ در این خصوص کدام مورد درست است؟",
+    "options": [
+      "اعتبار منبع پیام را ارتقا می‌بخشند.",
+      "توجه مصرف‌کننده / مشتری را جلب می‌کنند.",
+      "برای معرفی محصولات جدید دارای اثربخشی بالاتری هستند.",
+      "در زمینه متقاعدسازی مصرف‌کننده / مشتری دارای اثربخشی بالاتری هستند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.184",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 184,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "رضایت کلی مشتری بر اساس کدام رابطه اندازه‌گیری می‌شود؟",
+    "options": [
+      "عملکرد درک شده و انتظار",
+      "تجربه گذشته و تجربه حال",
+      "نتایج تبلیغ شده و نتایج واقعی",
+      "ارزش مورد انتظار و کل منفعت مشتری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.185",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 185,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد دروازه تعامل مشتریان با پیشنهادهای شرکت است و در آن مشتریان هدف با پیشنهادهای شرکت مواجه می‌شوند؟",
+    "options": [
+      "جذب",
+      "پرسیدن",
+      "پیش‌بینی",
+      "آگاهی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.186",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 186,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "ارائه ویژگی‌ها و شرایط متناسب با عرف بازار در کدام لایه محصول قرار می‌گیرد؟",
+    "options": [
+      "منفعت اصلی",
+      "مورد انتظار",
+      "افزوده",
+      "پایه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.187",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 187,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد جزو ربع‌های چارچوب رشد محصول - بازار نیست؟",
+    "options": [
+      "توسعه بازار",
+      "توسعه محصول",
+      "کاهش هزینه‌ها در بازار",
+      "نفوذ / رسوخ در بازار"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.188",
+    "nodeId": "sm.portfolio",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 188,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "مدیریت بازاریابی دکتر حسین جلیلیان و مدیریت استراتژیک دیوید (ماتریس BCG)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در ماتریس BCG کدام مورد بهترین توصیف از واحدهای کسب و کار «ستاره» (Stars) است؟",
+    "options": [
+      "سهم بازار پایین و رشد بازار پایین دارند و معمولاً کاندیدای خروج از سبد محصولات هستند.",
+      "سهم بازار بالا و رشد بازار پایین دارند و معمولاً کاندیدای خروج از سبد محصولات هستند.",
+      "سهم بازار پایین و رشد بازار بالا دارند و معمولاً به منابع مالی زیادی برای رقابت با رهبران بازار نیاز دارند.",
+      "سهم بازار بالا و رشد بازار بالا دارند و نیازمند سرمایه‌گذاری قابل توجه برای حفظ جایگاه خود هستند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.189",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 189,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "حرکت اصلی بازار برای یک محصول جدید از طرف کدام طبقه مشتریان انجام می‌گیرد؟",
+    "options": [
+      "پذیرندگان اولیه",
+      "اکثریت اولیه",
+      "اکثریت ثانویه",
+      "نوآوران"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.190",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 190,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "قضاوت‌های مدیران در کدام روش پیش‌بینی فروش اعمال می‌شود؟",
+    "options": [
+      "هموارسازی نمایی",
+      "میانگین‌های متحرک",
+      "تحلیل‌های سری زمانی",
+      "مدل باکس - جنکینز"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.191",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 191,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "به دلیل کدام ویژگی نقش عامل توزیع در استراتژی بازاریابی خدمات اهمیت زیادی دارد؟",
+    "options": [
+      "غیرقابل ذخیره بودن",
+      "ناملموس بودن",
+      "تفکیک‌ناپذیری",
+      "ناپیوسته بودن"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.192",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 192,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "مدیریت بازاریابی کاتلر و کلر — دکتر حسین جلیلیان (استراتژی قیمت‌گذاری سرشیرگیری Skimming)",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام شرایط استفاده از استراتژی قیمت‌گذاری حداکثری (Skimming) بیشترین کارایی را دارد؟",
+    "options": [
+      "زمانی که محصول جدید و نوآورانه است و تقاضای اولیه کم‌کشش است.",
+      "زمانی که شرکت می‌خواهد سریع سهم بازار را بگیرد.",
+      "زمانی که هزینه تولید بالاست.",
+      "زمانی که رقابت شدید است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.193",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 193,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "یک شرکت نرم‌افزاری خدماتش را به گونه‌ای ارائه می‌دهد که هر بار کیفیت و تجربه مشتری متفاوت است. این ویژگی به کدام خصوصیت بازاریابی خدمات اشاره دارد؟",
+    "options": [
+      "تفکیک‌ناپذیر",
+      "ناملموس",
+      "فناپذیر",
+      "ناهمگن"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.194",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 194,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در بازاریابی خدمات ناهمگنی (Heterogeneity) به چه معناست؟",
+    "options": [
+      "کیفیت خدمات بسته به ارائه‌دهنده و زمان متفاوت است.",
+      "خدمات قابل ذخیره‌سازی نیست.",
+      "تنوع‌سازی در خدمات",
+      "خدمات ناملموس‌اند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.195",
+    "nodeId": "mkt.plc",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 195,
+    "courseSectionId": "marketing",
+    "courseSectionTitle": "بازاریابی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس بازاریابی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "وقتی یک شرکت خدماتی در زمان اوج تقاضا از قیمت‌های متغیر استفاده می‌کند (مانند شرکت‌های ایرلاین) از کدام استراتژی قیمت‌گذاری بهره می‌گیرد؟",
+    "options": [
+      "روانی",
+      "پویا",
+      "رقابتی",
+      "ارزش‌محور"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.196",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 196,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بر اساس داده‌های زیر صرف ریسک نقدشوندگی چند درصد است؟ (قرضه A: سررسید ۲ سال، نقدشوندگی زیاد، ریسک نکول کم، نرخ کوپن ۱۰٪ | قرضه B: سررسید ۲ سال، نقدشوندگی کم، ریسک نکول زیاد، نرخ کوپن ۱۲/۵٪ | قرضه C: سررسید ۵ سال، نقدشوندگی کم، ریسک نکول کم، نرخ کوپن ۲۰٪ | قرضه D: سررسید ۵ سال، نقدشوندگی زیاد، ریسک نکول کم، نرخ کوپن ۱۸٪)",
+    "options": [
+      "۲/۵",
+      "۱۰",
+      "۰/۵",
+      "۲"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.197",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 197,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "واریانس بازده فصلی دارایی A یک درصد است. انحراف معیار سالانه بازده این دارایی چند درصد است؟",
+    "options": [
+      "۴۰",
+      "۲۰",
+      "۴",
+      "۲"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.198",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 198,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "با توجه به اطلاعات زیر ضریب P/E شرکت کدام است؟ (سود مورد انتظار هر سهم ۱۰۰ ریال | سود نقدی مورد انتظار هر سهم ۶۰ ریال | نرخ رشد ثابت سود نقدی ۱۰ درصد | نرخ تنزیل مناسب ۴۰ درصد)",
+    "options": [
+      "۲",
+      "۲/۱",
+      "۲/۵",
+      "۳/۳۳"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.199",
+    "nodeId": "bus.invrisk_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 199,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد از جمله مزیت‌های سرمایه‌گذاری مستقیم در املاک در مقایسه با سرمایه‌گذاری در صندوق سرمایه‌گذاری املاک و مستغلات است؟",
+    "options": [
+      "تنوع‌بخشی درون طبقه‌ای",
+      "نقدشوندگی بالاتر",
+      "ریسک کمتر",
+      "کنترل بیشتر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.200",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 200,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "شخصی در ۳ قرارداد آتی با مشخصات زیر در موقعیت خرید قرار دارد (ارزش هر قرارداد ۵۰,۰۰۰ ریال | وجه تضمین اولیه به ازای هر قرارداد ۳,۰۰۰ ریال | حداقل وجه تضمین به ازای هر قرارداد ۲,۰۰۰ ریال | موجودی حساب تضمین ۹,۰۰۰ ریال). اگر قیمت آتی ۲ درصد کاهش یابد حساب تضمین وی باید چند ریال افزایش یابد؟",
+    "options": [
+      "۱,۰۰۰",
+      "۲,۰۰۰",
+      "۳,۰۰۰",
+      "صفر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.201",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 201,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر در نمودار توزیع بازده میانگین بزرگ‌تر از میانه باشد این توزیع چگونه است؟",
+    "options": [
+      "چولگی مثبت دارد.",
+      "چولگی منفی دارد.",
+      "کشیدگی مازاد مثبت دارد.",
+      "کشیدگی مازاد منفی دارد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.202",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 202,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "انحراف معیار بازده بازار ۲۰ درصد و کوواریانس بین بازده‌های دو سهم A و B برابر ۸ درصد است. اگر بتای سهم A یک باشد بتای سهم B چقدر است؟",
+    "options": [
+      "۰/۸",
+      "۱",
+      "۱/۲",
+      "۲"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.203",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 203,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کاهش نرخ بهره بدون ریسک منجر به کدام مورد می‌شود؟",
+    "options": [
+      "افزایش قیمت اختیار فروش و کاهش قیمت اختیار خرید",
+      "کاهش قیمت اختیار فروش و افزایش قیمت اختیار خرید",
+      "کاهش قیمت اختیار فروش و اختیار خرید",
+      "افزایش قیمت اختیار خرید و اختیار فروش"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.204",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 204,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "بازده مورد انتظار پرتفوی حداقل ریسک P شامل ۲۰ درصد دارایی A و ۸۰ درصد دارایی B، ۳۸ درصد است. اگر انحراف معیار بازده دارایی A و B به ترتیب ۲۰ و ۱۰ درصد و بازده مورد انتظار A، ۳۰ درصد باشد همبستگی بین بازده دارایی‌های A و B کدام است؟",
+    "options": [
+      "-۱",
+      "+۱",
+      "۰/۲",
+      "صفر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.205",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 205,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر P/E فعلی ۲۰ و P/E آینده‌نگر ۱۶ باشد رشد مورد انتظار سال آینده چند درصد است؟",
+    "options": [
+      "۴",
+      "۲۰",
+      "۲۵",
+      "-۲۵"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.206",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 206,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام مورد نیم‌واریانس بزرگ‌تر از واریانس یک سهم در طول یک دوره ده‌ساله است؟",
+    "options": [
+      "بتای سهم بالاتر از یک است.",
+      "بتای سهم پایین‌تر از منفی یک است.",
+      "در اکثر دوره‌ها بازده‌های منفی کوچک اما در برخی دوره‌ها بازده مثبت بزرگ وجود دارد.",
+      "در اکثر دوره‌ها بازده‌های مثبت کوچک اما در برخی دوره‌ها بازده منفی بزرگ وجود دارد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.207",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 207,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "پرتفویی که در سمت راست پرتفوی حداقل واریانس در مرز کارآ قرار دارد پرتفویی است که:",
+    "options": [
+      "با خط بازار سرمایه مماس است.",
+      "بالاترین نسبت شارپ ممکن را دارد.",
+      "شامل هیچ موقعیت فروش استقراضی نیست.",
+      "بازده مورد انتظار به ازای هر واحد ریسک نهایی را حداکثر می‌کند."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.208",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 208,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر بازده مورد انتظار بازار (M) و نرخ بازده بدون ریسک به ترتیب ۴۵ و ۳۰ درصد و واریانس بازده سبد بازار یک درصد باشد کدام سبد اهرمی است؟ (سبد A: بازده ۳۵٪، انحراف معیار ۰/۰۵ | سبد B: بازده ۵۰٪، انحراف معیار ۰/۱۵ | سبد C: بازده ۴۵٪، انحراف معیار ۰/۱۰ | سبد D: بازده ۴۰٪، انحراف معیار ۰/۰۸)",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.209",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 209,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "یک فرصت سرمایه‌گذاری با نرخ اسمی ۲۰ درصد اعلام شده است. اگر سود با دفعات مختلف از ۶ ماهه تا پیوسته پرداخت شود دامنه نرخ سود مؤثر سالانه این سرمایه‌گذاری کدام است؟",
+    "options": [
+      "(e^{0.2} + 1) تا (e^{0.2} - 1)",
+      "(e^{0.2} - 1) تا [(1.1)^2 - 1]",
+      "۲۰ درصد تا (e^{0.2} - 1)",
+      "[(1.2)^{0.5} - 1] تا (e^{0.2} - 1)"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.210",
+    "nodeId": "fin.risk_investment",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 210,
+    "courseSectionId": "investment_risk",
+    "courseSectionTitle": "مدیریت سرمایه‌گذاری و ریسک",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مدیریت سرمایه‌گذاری و ریسک",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "قیمت تعادلی دارایی A در بازار ۱,۰۰۰ ریال و نرخ بازده مورد انتظار آن طبق CAPM ۴۰ درصد است. با انتشار خبر خوب که انتظار می‌رود قیمت A در یک سال بعد ۴۲۰ ریال بیش از پیش‌بینی قبلی باشد قیمت تعادلی هر سهم A چند ریال افزایش می‌یابد؟",
+    "options": [
+      "۱۶۸",
+      "۲۵۰",
+      "۳۰۰",
+      "۴۲۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.211",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 211,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد بیانگر تفاوت اساسی بین کسب و کارهای کوچک و متوسط است؟",
+    "options": [
+      "نوع بازار هدف",
+      "سطح استقلال مالی",
+      "ساختار سازمانی و سلسله مراتب تصمیم‌گیری",
+      "میزان استفاده از نوآوری در محصول و خدمت"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.212",
+    "nodeId": "bus.entrep_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 212,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "یکی از نشانه‌های ورود کسب و کار کارآفرینانه به مرحله «افول» چیست؟",
+    "options": [
+      "تنوع‌سازی در محصولات جدید",
+      "افزایش مقاومت در برابر تغییر",
+      "افزایش نرخ بازگشت سرمایه",
+      "بهبود مستمر در فرایند"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.213",
+    "nodeId": "bus.entrep_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 213,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام نوع شرکت از نظر جذب سرمایه برای رشد ظرفیت بیشتری دارد؟",
+    "options": [
+      "شراکت محدود",
+      "شرکت تضامنی",
+      "مالکیت انفرادی",
+      "شرکت سهامی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.214",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 214,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام ویژگی شخصیتی کارآفرین به او کمک می‌کند تا اهل اقدام کردن باشد؟",
+    "options": [
+      "حالت‌های ذهنی مثبت",
+      "گرایش به خلاقیت و نوآوری",
+      "داشتن مرکز کنترل درونی",
+      "توفیق‌طلبی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.215",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 215,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام نکات کاربردی زیر برای راه‌اندازی و مدیریت کسب و کار درست است؟",
+    "options": [
+      "یافتن سرمایه‌گذار برای کسب و کار جدید سخت است.",
+      "کارهای تولیدی برای شروع ساده‌تر از کارهای خدماتی‌اند.",
+      "وقتی شرکت دچار افت شدید است باید با تعدیل نیروی کار هزینه‌ها را کم کنید.",
+      "در همان اوایل کار سرمایه خود را صرف بهره‌گیری از مشورت‌های حقوقی از وکلا نکنید."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.216",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 216,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام روش تأمین مالی کارآفرینان منابع مالی را از افراد عادی که می‌توانند سرمایه‌گذاری اندکی در برابر منافع ملموس یا ناملموس انجام دهند دریافت می‌کنند و ایده‌ها را مستقیم و از طریق اینترنت با افراد به اشتراک می‌گذارند؟",
+    "options": [
+      "جمع‌سپاری",
+      "دوستان و خانواده",
+      "فرشتگان کسب و کار",
+      "تأمین مالی خودراه‌انداز"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.217",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 217,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر یک کارآفرین با استفاده از داده‌های بزرگ (Big Data) و هوش مصنوعی الگوریتمی طراحی کند که بتواند بیماری‌های نادر را زودتر و دقیق‌تر از روش‌های فعلی تشخیص دهد چه نوع فرصتی را محقق کرده است؟",
+    "options": [
+      "خلق",
+      "تخصیصی",
+      "کشف",
+      "تقلیدی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.218",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 218,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد بهترین تعریف برای کسب و کار خانگی است؟",
+    "options": [
+      "کسب و کاری که تنها اعضای خانواده در آن اشتغال دارند.",
+      "هر نوع فروشگاهی که در یک مجتمع مسکونی واقع شده باشد.",
+      "کسب و کاری که فقط در آن محصولات دست‌ساز و خانگی به فروش می‌رسد.",
+      "فعالیتی اقتصادی که در محل سکونت شخصی و با کمک امکانات منزل راه‌اندازی می‌شود."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.219",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 219,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد تفاوت بین بیزینس پلن (BP) و مطالعات امکان‌سنجی (FS) را نشان نمی‌دهد؟",
+    "options": [
+      "در بیزینس پلن مشخصات تیم مدیریتی درج می‌شود اما در مطالعات امکان‌سنجی این طور نیست.",
+      "بیزینس پلن در طول مسیر پروژه به‌روزرسانی می‌شود اما مطالعات امکان‌سنجی یک بار تهیه می‌شود.",
+      "مطالعات امکان‌سنجی پروژه را به شکل جزئی بررسی می‌کند اما بیزینس پلن کمتر بر جزئیات متمرکز است.",
+      "در مطالعات امکان‌سنجی سناریوهای مختلف ممکن است بررسی شود اما در بیزینس پلن فقط یک سناریو بررسی می‌شود."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.220",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 220,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "از دیدگاه فرایند کارآفرینی رابطه بین «ریسک‌پذیری» و «خلاقیت» چگونه است؟",
+    "options": [
+      "هر دو مستقل از یکدیگر هستند.",
+      "خلاقیت نتیجه کاهش ریسک است.",
+      "ریسک‌پذیری پیش‌شرط بروز خلاقیت است.",
+      "خلاقیت منجر به حذف ریسک می‌شود."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.221",
+    "nodeId": "bus.entrep_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 221,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در ساختار «شراکت» مهم‌ترین ریسک نسبت به مالکیت انفرادی چیست؟",
+    "options": [
+      "کاهش استقلال تصمیم‌گیری",
+      "افزایش هزینه‌های مالیاتی",
+      "عدم امکان گسترش بازار",
+      "محدود شدن دسترسی به سرمایه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.222",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 222,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام عامل بیشترین نقش را در تبدیل یک «ایده» به فرصت واقعی ایفا می‌کند؟",
+    "options": [
+      "قوانین و مقررات دولتی",
+      "شانس و تصادف بازار",
+      "حمایت مالی از سوی نهادهای دولتی",
+      "دسترسی به شبکه‌های اجتماعی قوی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.223",
+    "nodeId": "inno.s-curve",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 223,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در روش راه‌اندازی از طریق «فرانشیز» محدودیت اصلی کارآفرین چیست؟",
+    "options": [
+      "عدم امکان بهره‌گیری از برند شرکت مادر",
+      "محدودیت در اعمال نوآوری و تغییرات",
+      "وابستگی شدید به نیروی کار متخصص",
+      "نیاز به سرمایه‌گذاری کلان اولیه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.224",
+    "nodeId": "bus.entrep_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 224,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در روش خرید کسب و کار موجود اصلی‌ترین مزیت نسبت به ایجاد از صفر کدام است؟",
+    "options": [
+      "امکان بیشتر برای خلاقیت",
+      "استقلال مدیریتی بیشتر",
+      "ریسک کمتر",
+      "مالیات کمتر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.225",
+    "nodeId": "bus.entrep_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 225,
+    "courseSectionId": "entrepreneurship",
+    "courseSectionTitle": "مبانی کارآفرینی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس مبانی کارآفرینی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "شبکه‌های اجتماعی برای کارآفرینان در تشخیص فرصت‌ها چه نقشی دارند؟",
+    "options": [
+      "افزایش سرعت انتقال اطلاعات",
+      "ایجاد ارتباطات مالی بین شرکت‌ها",
+      "کاهش هزینه‌های بازاریابی",
+      "جایگزینی تجربه شخصی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.226",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 226,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد در خصوص ماهیت حساب «برداشت» درست است؟",
+    "options": [
+      "بدهکار و در ترازنامه نشان داده می‌شود.",
+      "بستانکار و در سود و زیان نشان داده می‌شود.",
+      "بستانکار و در صورت حساب سرمایه یک رقم کاهنده است.",
+      "بدهکار و در صورت حساب سرمایه یک رقم کاهنده است."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.227",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 227,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام موارد از حساب‌های موقت هستند؟",
+    "options": [
+      "فروش - هزینه استهلاک - مواد مصرفی",
+      "حساب‌های پرداختنی - موجودی مواد - فروش",
+      "حساب‌های پرداختنی - هزینه استهلاک - فروش",
+      "حساب‌های پرداختنی - هزینه استهلاک - موجودی مواد"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.228",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 228,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "افزایش هزینه استهلاک با فرض ثابت بودن سایر عوامل به ترتیب چه تغییری در درجه اهرم عملیات و نقطه سربه‌سر ایجاد می‌کند؟",
+    "options": [
+      "کاهش - کاهش",
+      "کاهش - افزایش",
+      "افزایش - افزایش",
+      "افزایش - کاهش"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.229",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 229,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "نسبت سودبری سه شریک در یک شرکت تضامنی به قرار زیر است: آقای «الف» نصف سود، آقای «ب» 1/3 آقای «ج» سود می‌برد. چنانچه سود ۱۲,۰۰۰ ریال باشد آقای «ج» چه میزان سود می‌برد؟",
+    "options": [
+      "۶,۰۰۰",
+      "۴,۰۰۰",
+      "۳,۰۰۰",
+      "۲,۰۰۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.230",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 230,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "حساب پیش‌پرداخت و حساب پیش‌دریافت به ترتیب در کدام گروه حساب طبقه‌بندی می‌شوند؟",
+    "options": [
+      "دارایی - دارایی",
+      "دارایی - بدهی",
+      "بدهی - دارایی",
+      "هزینه - دارایی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.231",
+    "nodeId": "bus.accounting_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 231,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "دریافت یک وام بانکی چه تأثیری بر معادله حسابداری دارد؟",
+    "options": [
+      "فقط افزایش بدهی",
+      "کاهش دارایی و افزایش بدهی",
+      "افزایش دارایی و بدهی",
+      "افزایش بدهی و افزایش سرمایه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.232",
+    "nodeId": "bus.accounting_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 232,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "دارایی‌ها، سرمایه و درآمد به ترتیب چه ماهیتی دارند؟",
+    "options": [
+      "بستانکار - بستانکار - بدهکار",
+      "بستانکار - بدهکار - بدهکار",
+      "بدهکار - بستانکار - بدهکار",
+      "بدهکار - بستانکار - بستانکار"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.233",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 233,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "شرکتی ۴,۰۰۰ ریال نقد، ۳,۵۰۰ ریال پیش‌دریافت درآمد، ۵۰۰ ریال ملزومات، ۱۰,۰۰۰ ریال اثاثه و ۴۰۰ ریال دستمزد پرداختنی دارد؛ جمع دارایی شرکت کدام است؟",
+    "options": [
+      "۱۴,۵۰۰",
+      "۱۷,۵۰۰",
+      "۱۸,۰۰۰",
+      "۱۸,۴۰۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.234",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 234,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در چه زمانی قبض انبار تهیه می‌شود؟",
+    "options": [
+      "قرار دادن مواد و کالا در جای مناسب",
+      "تحویل گرفتن مواد وارده",
+      "ارسال تقاضای خرید کالا به اداره خرید",
+      "تهیه گزارش مواد کم‌مصرف"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.235",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 235,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در زمان جذب سربار چه ثبتی در حساب‌ها به عمل خواهد آمد؟",
+    "options": [
+      "حساب کالای در جریان ساخت بدهکار - حساب صندوق / حساب‌های پرداختنی بستانکار",
+      "حساب کنترل سربار بدهکار - حساب صندوق / حساب‌های پرداختنی بستانکار",
+      "حساب کالای در جریان ساخت بدهکار - حساب کنترل سربار بستانکار",
+      "حساب سربار جذب شده بدهکار - حساب کنترل سربار بستانکار"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.236",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 236,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "دستمزد پرداختی به کارگر خمیرسازی در کارگاه نان فانتزی در کدام گروه هزینه‌های زیر بر اساس ارتباط آن با محصول قرار خواهد گرفت؟",
+    "options": [
+      "ساخت",
+      "نیمه‌متغیر",
+      "غیرمستقیم",
+      "مستقیم"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.237",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 237,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد از انواع طبقه‌بندی مواد اولیه است؟",
+    "options": [
+      "مستقیم و غیرمستقیم",
+      "مستقیم و ضروری",
+      "پرهزینه و غیرمستقیم",
+      "غیرمستقیم و ضروری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.238",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 238,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام حساب مربوط به عملیات ساخت و تولید نیست؟",
+    "options": [
+      "کنترل مواد",
+      "کنترل سربار",
+      "موجودی کار در جریان ساخت",
+      "بهای تمام شده کالای فروش رفته"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.239",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 239,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد ویژگی خاص بهایابی سفارش کار در مقایسه با بهایابی مرحله‌ای است؟",
+    "options": [
+      "استفاده از حساب‌های کنترل",
+      "رعایت اصل گردش هزینه‌یابی تولید",
+      "استفاده از سیستم ثبت دائمی موجودی‌ها",
+      "ثبت‌های جداگانه برای محاسبه بهای تمام شده مقدار مشخصی از تولید"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.240",
+    "nodeId": "fin.accounting",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 240,
+    "courseSectionId": "accounting",
+    "courseSectionTitle": "حسابداری مالی و صنعتی",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس حسابداری مالی و صنعتی",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام یک از رویدادهای زیر حساب سربار جذب شده بستانکار می‌شود؟",
+    "options": [
+      "هزینه استهلاک کارخانه",
+      "جذب هزینه‌های سربار",
+      "بستن حساب سربار جذب شده",
+      "حق بیمه تأمین اجتماعی - سهم کارفرما"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.241",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 241,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "Draught Survey در کشتی‌ها به چه منظوری انجام می‌شود؟",
+    "options": [
+      "تهیه گزارش در زمان تصادف",
+      "تشخیص صدمات وارده به کالا و کشتی",
+      "تشخیص ترک و یا شکستگی بر بدنه کشتی",
+      "تشخیص خمش در طول کشتی و محاسبه مقدار بار"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.242",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 242,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "استفاده از کانال سوئز چند درصد مسیر لندن - بمبئی و لندن - شانگهای را کوتاه‌تر می‌کند؟ (به ترتیب از راست به چپ)",
+    "options": [
+      "۳۱ و ۴۲",
+      "۳۲ و ۴۱",
+      "۴۱ و ۳۲",
+      "۴۲ و ۳۱"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.243",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 243,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اصطلاح Tare weight در صنعت کانتینر به چه معنی است؟",
+    "options": [
+      "وزن کانتینر پر به اضافه تجهیزات نصبی آن",
+      "وزن کانتینر پر بدون تجهیزات نصبی آن",
+      "وزن کانتینر خالی بدون تجهیزات نصبی آن",
+      "وزن کانتینر خالی به اضافه تجهیزات نصبی آن"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.244",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 244,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید رسمی در دو منبع در دسترس نیست",
+    "text": "ساخت کانال‌های سوئز و پاناما منتسب به کدام عصر حمل و نقل است؟",
+    "options": [
+      "ظهور سیستم‌های حمل و نقل مدرن",
+      "حمل و نقل قبل از انقلاب صنعتی",
+      "حمل و نقل در انقلاب صنعتی",
+      "فوردیست"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.245",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 245,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "حمل و نقل ریلی محصول کدام عصر حمل و نقل است؟",
+    "options": [
+      "ظهور سیستم‌های حمل و نقل مدرن",
+      "حمل و نقل در انقلاب صنعتی",
+      "پسافوردیست",
+      "فوردیست"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.246",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 246,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مزیت اصلی حمل و نقل Multimodal بر Intermodal چیست؟",
+    "options": [
+      "حمل کالا با یک وسیله حمل و نقل با یک قرارداد",
+      "حمل کالا با انواع مختلف حمل و نقل‌ها بدون قرارداد",
+      "حمل کالا با انواع مختلف حمل و نقل‌ها تحت چند قرارداد",
+      "حمل کالا با انواع مختلف حمل و نقل‌ها تحت یک قرارداد"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.247",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 247,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "از Spar Ceiling در انبار کشتی‌ها به چه منظوری استفاده می‌شود؟",
+    "options": [
+      "جلوگیری از تماس کالا با دیواره داخلی کشتی",
+      "جمع‌آوری تعریق دیواره داخلی کشتی",
+      "جلوگیری از اختلاط کالاهای مختلف",
+      "جلوگیری از تماس کالا با کف انبار"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.248",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 248,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "نقطه انجماد روغن هسته پالم و روغن پالم برای حمل توسط کشتی‌های تانکری به ترتیب از راست به چپ چند درجه سانتی‌گراد است؟",
+    "options": [
+      "۳۲ و ۳۹",
+      "۳۶ و ۴۳",
+      "۳۹ و ۳۲",
+      "۴۳ و ۳۶"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.249",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 249,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در خط شاهین کشتی‌ها علامت WNA مورد استفاده چه کشتی‌هایی است؟",
+    "options": [
+      "کشتی‌های بالای ۱۰۰ متر طول فعال در فصل زمستان در مناطق خاصی از اقیانوس اطلس شمالی",
+      "کشتی‌های زیر ۱۰۰ متر طول فعال در فصل زمستان در مناطق خاصی از اقیانوس اطلس شمالی",
+      "کشتی‌های بالای ۱۰۰ متر طول فعال در مناطق غربی اقیانوس اطلس شمالی",
+      "کشتی‌های زیر ۱۰۰ متر طول فعال در مناطق غربی اقیانوس اطلس شمالی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.250",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 250,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اصطلاح Tandem lifting در تخلیه و بارگیری کشتی به معنی بلند کردن بارهای سنگین توسط ................... است.",
+    "options": [
+      "جرثقیل جامبو",
+      "جرثقیل کنار اسکله‌ای",
+      "جرثقیلی به نام Tandem",
+      "دو جرثقیل به صورت هم‌زمان"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.251",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 251,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "دلیل استفاده تانک عمیق (Deep Tank) در کشتی‌ها چیست؟",
+    "options": [
+      "بارگیری آب توازن و کالای فله مایع دیگر به صورت هم‌زمان",
+      "حمل آب توازن و انواع مختلف کالاهای دیگر",
+      "فقط حمل روغن‌های خوراکی",
+      "فقط حمل آب توازن"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.252",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 252,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "علامت LWNA در خط شاهین تیمبر (Timber Loadline) در کشتی‌ها در چه سطحی نسبت به خط شاهین معمولی قرار می‌گیرد؟",
+    "options": [
+      "زیر WNA",
+      "بالای LTF",
+      "هم‌سطح WNA",
+      "هم‌سطح LTF"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.253",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 253,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "SBM در حمل و نقل دریایی چیست؟",
+    "options": [
+      "بویه‌ای مخصوص در آب‌های عمیق برای مهار نفتکش جهت تخلیه یا بارگیری",
+      "زمان تقریبی رسیدن نفتکش برای تخلیه و بارگیری",
+      "زمان دقیق تخلیه و بارگیری یک نفتکش",
+      "نقطه دقیق لنگر کردن کشتی تانکر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.254",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 254,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مهم‌ترین میانبرهای دریایی ساخته دست بشر در دنیا کدامند؟",
+    "options": [
+      "تنگه‌های ماژلان و هرمز",
+      "کانال‌های پاناما و سوئز",
+      "تنگه‌های مالاکا و سوندا",
+      "کانال‌های مانش و دانمارک"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.255",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 255,
+    "courseSectionId": "transportation",
+    "courseSectionTitle": "دانش حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "فرمول 0.9 LBD در تخلیه و بارگیری کالا در کشتی چه کاربردی دارد؟",
+    "options": [
+      "سقف مجاز حجم کالای فله در انبار پایین کشتی",
+      "سقف مجاز ارتفاع کالا در انبار پایین کشتی",
+      "سقف مجاز مقدار بار در انبار پایین کشتی",
+      "سقف مجاز ارتفاع کالای روی عرشه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.256",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 256,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام محیط موانع فناوری جدیدی توسط رقبا ایجاد نمی‌شود و فعالیت‌های محدودی توسط گروه‌های عمومی فشار به منظور نفوذ بر سازمان صورت می‌گیرد؟",
+    "options": [
+      "ایستا",
+      "پویا",
+      "ساده",
+      "پیچیده"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.257",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 257,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اولین مرحله تصمیم‌گیری چیست؟",
+    "options": [
+      "ارزیابی",
+      "تعیین راه‌حل‌ها",
+      "تعیین شاخص‌ها",
+      "شناسایی و تعریف مسئله"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.258",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 258,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کانال‌های سوئز و پاناما به ترتیب از راست به چپ در چه سال‌هایی تأسیس و شروع به کار کردند؟",
+    "options": [
+      "۱۹۱۴ و ۱۸۶۹",
+      "۱۹۴۱ و ۱۸۹۶",
+      "۱۸۶۹ و ۱۹۱۴",
+      "۱۸۹۶ و ۱۹۴۱"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.259",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 259,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام مورد از تخصص‌گرایی و تقسیم کار استفاده می‌شود؟",
+    "options": [
+      "تفکیک",
+      "ظرفیت جذب",
+      "وحدت مدیریت",
+      "وحدت فرماندهی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.260",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 260,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "نام دیگر کارآفرین شرکتی چه نوع کارآفرینی است؟",
+    "options": [
+      "هویتی",
+      "سازمانی",
+      "مستقل",
+      "تجاری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.261",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 261,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "طولانی‌ترین تونل ریلی که از زیر دریا عبور کرده چه نام دارد و چند کیلومتر است؟",
+    "options": [
+      "مانش (Channel Tunnel) - ۵۰/۴۵",
+      "گوتهارد (Gotthard) - ۵۷/۰۹",
+      "سیکان (Seikan) - ۵۳/۸۵",
+      "یولهیون (Yulhyeon) - ۵۰/۳"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.262",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 262,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اگر تجارت الکترونیک بین فروشنده و مصرف‌کننده باشد آن تجارت چه نامیده می‌شود؟",
+    "options": [
+      "B2B",
+      "B2C",
+      "C2C",
+      "C2B"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.263",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 263,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام مورد تقسیم کار برای ایجاد هماهنگی میان افراد انجام می‌شود؟",
+    "options": [
+      "رهبری",
+      "کنترل",
+      "برنامه‌ریزی",
+      "سازماندهی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.264",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 264,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کرئوزوت (Creosote) چه نوع باری است و تحت چه شرایطی باید حمل شود؟",
+    "options": [
+      "کالایی بسیار سنگین است و نیاز به گرمایش ثابت در طول سفر دارد.",
+      "کالایی بسیار سنگین است و نیاز به سرمایش ثابت در طول سفر دارد.",
+      "کالای جامد است و نیاز به چرخش هوای تازه در طول سفر دارد.",
+      "کالای جامد است و نیاز به سرمایش ثابت در طول سفر دارد."
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.265",
+    "nodeId": "bus.commerce_transport_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 265,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در کدام برنامه‌ریزی مشارکت توأم رئیس و مرئوس در تبدیل اهداف کلی به اهداف فردی تأثیر مثبتی بر عملکرد کارکنان دارد؟",
+    "options": [
+      "عملیاتی",
+      "وظیفه‌ای",
+      "بر مبنای هدف",
+      "تاکتیکی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.266",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 266,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مهم‌ترین وظیفه مدیر در سطح عالی چیست؟",
+    "options": [
+      "کنترل",
+      "رهبری",
+      "بسیج منافع",
+      "تصمیم‌گیری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.267",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 267,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام وسیله نقلیه بیشترین تأثیر را بر روش زندگی مردم جهان داشته است؟",
+    "options": [
+      "قطار",
+      "اتومبیل",
+      "کشتی",
+      "هواپیما"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.268",
+    "nodeId": "bus.commerce_transport_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 268,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "امروزه کدام عامل باعث از بین رفتن مرزهای ملی شده است؟",
+    "options": [
+      "جهانی شدن",
+      "قوانین سخت‌گیرانه",
+      "تعرفه‌های وارداتی",
+      "محدودیت‌های وارداتی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.269",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 269,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام یک از ساختارهای زیر بر خط‌مشی‌های رسمی تنظیم‌کننده رفتار کارکنان دلالت دارد و با محدود کردن ارتباطات روابط کار در سازمان را تحت تأثیر قرار می‌دهد؟",
+    "options": [
+      "فیزیکی",
+      "الگویی",
+      "رویه‌ای",
+      "غیررسمی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.270",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 270,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اولین پرواز تجاری در چه سالی و بین کدام شهرها / کشورها انجام شد؟",
+    "options": [
+      "۱۹۳۷ - نیویورک و سانفرانسیسکو",
+      "۱۹۳۷ - آمریکا و استرالیا",
+      "۱۹۱۹ - آمریکا و کانادا",
+      "۱۹۱۹ - انگلیس و فرانسه"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.271",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 271,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "اولین مرحله برنامه‌ریزی چیست؟",
+    "options": [
+      "کنترل",
+      "تعیین اهداف",
+      "انتخاب راه‌حل‌ها",
+      "ارزیابی راه‌حل‌ها"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.272",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 272,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تمام عواملی که در خارج از مرز سازمان قرار داشته و بر سازمان تأثیر می‌گذارند چه نام دارند؟",
+    "options": [
+      "محیط",
+      "واحد تولید خارجی",
+      "واحد تحقیق و توسعه",
+      "واحد بازاریابی شبکه‌ای"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.273",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 273,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در تقسیم‌بندی IMO ذغال‌سنگ نوع D چه خصوصیتی دارد؟",
+    "options": [
+      "بدون خطر",
+      "خطر گازهای اشتعال‌زا",
+      "خطر افزایش حرارت خود به خود",
+      "خطر گازهای اشتعال‌زا و افزایش حرارت خود به خود"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.274",
+    "nodeId": "bus.commerce_transport_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 274,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تأثیرگذاری بر افراد برای نیل به اهداف خاص در شرایط ویژه چه نام دارد؟",
+    "options": [
+      "استراتژی",
+      "برنامه ریزی",
+      "رهبری",
+      "هدف‌گذاری"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.275",
+    "nodeId": "bus.commerce_transport_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 275,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "در پایین‌ترین سطح سلسله مراتب نیازهای مازلو کدام نیاز قرار دارد؟",
+    "options": [
+      "ایمنی",
+      "فیزیولوژیکی",
+      "اجتماعی",
+      "احترام"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.276",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 276,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "نقطه اشتعال کالاهای خطرناک در زیرکلاس 3.2 چند درجه سانتی‌گراد است؟",
+    "options": [
+      "کمتر از ۱۸",
+      "از ۱۸ تا ۲۳",
+      "از ۱۸ تا زیر ۲۳",
+      "از ۲۳ تا ۶۱"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.277",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 277,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "تلاش برای برآورد پیشاپیش چگونگی تحقق یک هدف چه نام دارد؟",
+    "options": [
+      "هدایت",
+      "بسیج منافع",
+      "سازماندهی",
+      "برنامه‌ریزی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.278",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 278,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام مورد به نظریه نیازهای سه‌گانه مک‌کللند اشاره دارد؟",
+    "options": [
+      "موفقیت - قدرت - روابط",
+      "موفقیت - دانش - اعتبار",
+      "روابط - معرفت - ثروت",
+      "روابط - ثروت - احترام"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.279",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 279,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "پایان دوره حمل و نقل کانالی در چه عصر و حدوداً چه سالی به وقوع پیوست؟",
+    "options": [
+      "ظهور سیستم‌های حمل و نقل مدرن - ۱۸۹۰",
+      "حمل و نقل در انقلاب صنعتی - ۱۸۵۰",
+      "فوردیست - ۱۹۵۰",
+      "پسافوردیست - ۱۹۸۰"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.280",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 280,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مسئولیت اخلاقی سازمان در برابر گروه‌های ذی‌نفع چه نوع مسئولیتی است؟",
+    "options": [
+      "اقتصادی",
+      "مدرن",
+      "فرهنگی",
+      "اجتماعی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.281",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 281,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کهن‌ترین شیوه تفکر در مورد میزان اثربخشی رهبری کدام رویکرد یا نظریه است؟",
+    "options": [
+      "رویکرد صفات شخصی",
+      "رویکرد محتوایی",
+      "نظریه انتظار",
+      "نظریه فیدلر"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.282",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 282,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "ضریب ذخیره‌سازی (Stowage Factor) برنج در حمل و نقل دریایی به صورت فله و کیسه به ترتیب از راست به چپ چند متر مکعب بر تن است؟",
+    "options": [
+      "۱/۴۴ و ۱/۲۵",
+      "۱/۳۹ و ۱/۲۰",
+      "۱/۲۵ و ۱/۴۴",
+      "۱/۲۰ و ۱/۳۹"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.283",
+    "nodeId": "bus.commerce_transport_hub",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 283,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "مجموعه ارزش‌ها، باورها و شیوه‌های تفکر که اعضای سازمان در آن‌ها وجوه مشترک دارند چه نامیده می‌شوند؟",
+    "options": [
+      "سلسله مراتب",
+      "فرهنگ",
+      "سبک",
+      "استراتژی"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.284",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 284,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "کدام سبک رهبری توجهی به کارمند و کار ندارد؟",
+    "options": [
+      "آمرانه",
+      "مشارکتی",
+      "تفویضی",
+      "متقاعدکننده"
+    ],
+    "expectedTimeMs": 80000
+  },
+  {
+    "id": "q.k1405.285",
+    "nodeId": "ops.transport",
+    "examYear": 1405,
+    "examLevel": "ارشد",
+    "bookletQuestionNumber": 285,
+    "courseSectionId": "business_transportation",
+    "courseSectionTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+    "designedFromTextbook": "دفترچهٔ رسمی ارشد 1405 (کد 319A) — درس دانش مدیریت بازرگانی و حمل‌ونقل",
+    "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+    "text": "به طور معمول چه درصدی از قیمت تمام شده کالاها مربوط به حمل و نقل است؟",
+    "options": [
+      "۲۰",
+      "۱۵",
+      "۱۰",
+      "۵"
+    ],
+    "expectedTimeMs": 80000
   }
 ];

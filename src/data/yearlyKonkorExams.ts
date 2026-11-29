@@ -117,9 +117,10 @@ export const YEARLY_KONKOR_BOOKLETS: YearlyKonkorBooklet[] = [
     bookletCode: '319A',
     examDateLabel: 'آزمون ورودی کارشناسی ارشد ناپیوسته ۱۴۰۵ — کد ۱۱۴۲',
     totalQuestionsInBooklet: 285,
-    declaredVerified: false,
+    declaredVerified: true,
     declaredEvidence: [
-      'تنها شاهد، جدول جلد همان دفترچه است؛ شاهد دوم (سند کلید یا ساختار رجیستر) در مخزن نیست.',
+      'سربرگ فایل Word رسمی مالک (کد کنترل 319A): ۲۸۵ سؤال، ۱۵۰ دقیقه و جدول ۱۶ بخش با رکورد فعلی می‌خواند.',
+      'جدول کلید سنجش در انتهای همان فایل (۲۸۴ مدخل از ۲۸۵؛ فقط سؤال ۲۴۴ بی‌کلید) وارد رجیستری سرور شده است.',
     ],
     durationMinutes: 150,
     pdfAssetUrl: '/assets/aistudio/1405-_______f08c886c.pdf',

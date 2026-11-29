@@ -31,7 +31,7 @@ describe('ممیزی درس ۱ — مبانی سازمان و مدیریت (cour
     // فایل‌های Word مالک وارد شده‌اند (import:exam-docx)؛ مدخل‌های کوری‌شدهٔ قبلی
     // گرهٔ دانشی دقیق‌شان (mb.culture و mb.contingency) حفظ شده و باقی با
     // mb.structure می‌آیند. کلید همه از جدول کلید رسمی فایل‌ها یا شاهد بازیابی‌شده است.
-    expect(courseQuestions.length).toBe(543);
+    expect(courseQuestions.length).toBe(564);
     // از ۱۴۰۵/۰۹/۰۸ سؤال‌های ۲۱۶۹ (مبانی سازمان) هم در همین گره‌اند؛ سال‌های
     // ۱۳۹۶ و ۱۳۹۹ کلید رسمی ندارند و NEEDS_SOURCE مستند در سند ورود دکتری‌اند.
     const importReport = JSON.parse(

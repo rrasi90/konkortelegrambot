@@ -31,9 +31,9 @@ const EXPECTED_COUNTS: Record<string, number> = {
   // مالک (import:exam-docx) به‌روز شده‌اند؛ نگاشت دقیق مدخل‌های کوری‌شدهٔ قبلی
   // هنگام جایگزینی حفظ می‌شود و بخش تازه با گرهٔ پیش‌فرض درس می‌آید.
   'course-stats': 20,
-  'course-islamic-mgmt': 270,
+  'course-islamic-mgmt': 284,
   'course-strategic-mgmt': 31,
-  'course-marketing': 243,
+  'course-marketing': 255,
   'course-innovation-mgmt': 28,
 };
 

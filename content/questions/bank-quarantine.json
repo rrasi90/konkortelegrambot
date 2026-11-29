@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-11-29",
   "generator": "scripts/build-question-bank.mts",
   "schema": "items follow the Phase-2 question contract (docs/phase-2/QUESTION_BANK_SPECIFICATION.md)",
   "notes": [
@@ -9,9 +9,9 @@
   "tier": "quarantine",
   "counts": {
     "total": 17,
-    "corpusTotal": 5918,
-    "rawInput": 11514,
-    "mergedDuplicates": 5596,
+    "corpusTotal": 6171,
+    "rawInput": 12020,
+    "mergedDuplicates": 5849,
     "contentConflicts": 0,
     "quarantine": 17
   },
