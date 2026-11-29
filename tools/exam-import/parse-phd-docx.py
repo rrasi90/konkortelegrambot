@@ -183,10 +183,10 @@ def parse_docx(path: Path) -> dict:
         m = re.search(r'(?:مجموعه\s*امتحانی|رشته\s*امتحانی)\s*[:：]\s*(.+?)\s*\(|(?:مجموعه\s*امتحانی|رشته\s*امتحانی)\s*[:：]\s*(.+)$', flat)
         if m and 'setName' not in header:
             header['setName'] = (m.group(1) or m.group(2)).strip()
-        m = re.search(r'کد\s*(\d{4})\)', flat)
-        if m and 'familyCode' not in header:
+        m = re.search(r'کد\s*\(?\s*(\d{4})\s*\)?', flat)
+        if m and 'familyCode' not in header and 'کنترل' not in flat[max(0, m.start() - 12):m.start()]:
             header['familyCode'] = m.group(1)
-        m = re.search(r'تعداد\s*کل\s*سؤال\w*\s*[:：]?\s*(\d{2,3})', flat)
+        m = re.search(r'تعداد\s*(?:کل\s*)?سؤال\w*\s*[:：]?\s*(\d{2,3})', flat)
         if m and 'totalQuestions' not in header:
             header['totalQuestions'] = int(m.group(1))
         m = re.search(r'(?:مدت\s*پاسخگویی|مدت\s*زمان\s*پاسخگویی)\s*[:：]?\s*(\d{2,3})', flat)

@@ -219,10 +219,15 @@ for (const stagingName of stagingFiles) {
     } else if (role === 'aptitude') {
       sectionId = 'phd_aptitude';
       sectionTitle = 'آزمون استعداد تحصیلی';
-    } else if (familyCode === '2162') {
+    } else if (familyCode === '2162' && year >= 1403) {
+      // دفترچهٔ چتری: بخش‌های ترکیبی چنددرسه — نگاشت به درس واحد ممکن نیست.
       sectionId = 'phd_specialized';
       // عنوان چاپی هر «بخش» دفترچهٔ چتری عیناً به‌ازای سؤال‌های همان بخش حفظ می‌شود.
       sectionTitle = booklet.sections[0]?.title ?? 'دروس تخصصی دکتری مدیریت';
+    } else if (familyCode === '2162') {
+      // هستهٔ ۲۱۶۲ (۱۳۹۷ تا ۱۴۰۲): بخش‌ها تک‌درس‌اند؛ مثل ۲۱۶۹ نگاشت سؤال‌به‌سؤال انجام می‌شود.
+      sectionId = 'phd_core';
+      sectionTitle = booklet.sections[0]?.title ?? 'دروس مجموعهٔ مدیریت';
     } else {
       // ۲۱۶۹: هر بخش درس واحد دارد؛ نگاشت در سطح بخش با عنوان بخش همان بخش انجام می‌شود.
       const rule = SECTION_RULES.find(([pattern]) => pattern.test((booklet.sections[0]?.title ?? '').replace(/\u200c/g, '')));
@@ -235,9 +240,10 @@ for (const stagingName of stagingFiles) {
     }
 
     const sectionForQuestion = (question: StagingQuestion): { sectionId: string; sectionTitle: string } | null => {
-      if (role !== 'specialized' || familyCode === '2162') {
+      if (role !== 'specialized' || (familyCode === '2162' && year >= 1403)) {
         return { sectionId, sectionTitle: role === 'specialized' && familyCode === '2162' ? question.sectionTitle ?? sectionTitle : sectionTitle };
       }
+      // هستهٔ ۲۱۶۲ و مجموعهٔ ۲۱۶۹: هر بخش تک‌درس است.
       const rule = SECTION_RULES.find(([pattern]) => pattern.test((question.sectionTitle ?? '').replace(/\u200c/g, '')));
       if (!rule) return null;
       return { sectionId: rule[1], sectionTitle: rule[2] };

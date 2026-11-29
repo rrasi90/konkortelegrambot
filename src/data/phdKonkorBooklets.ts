@@ -34,6 +34,252 @@ export interface PhdKonkorBooklet {
 
 export const YEARLY_PHD_BOOKLETS: PhdKonkorBooklet[] = [
   {
+    "year": 1397,
+    "examSetCode": "2162",
+    "bookletNumber": "1",
+    "bookletControlCode": "126D",
+    "role": "specialized",
+    "title": "دفترچهٔ بدون سربرگ (تک‌دفترچه‌ای)",
+    "totalQuestionsInBooklet": 80,
+    "parsedQuestionParagraphs": 80,
+    "durationMinutes": 120,
+    "examDate": "صبح جمعه 1396/12/04",
+    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1397_D.docx",
+    "sourceSha256": "cb552e86b22a0468900a6df0081273ae1e977506e7e477c291aba7a3747502bb",
+    "docxKeyCount": 80,
+    "sections": [
+      {
+        "title": "آمار و کاربرد آن در مدیریت",
+        "fromQuestion": 1,
+        "toQuestion": 16
+      },
+      {
+        "title": "مبانی سازمان و مدیریت",
+        "fromQuestion": 17,
+        "toQuestion": 32
+      },
+      {
+        "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+        "fromQuestion": 33,
+        "toQuestion": 44
+      },
+      {
+        "title": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
+        "fromQuestion": 45,
+        "toQuestion": 80
+      }
+    ],
+    "declaredVerified": true,
+    "declaredEvidence": [
+      "سربرگ فایل Word رسمی مالک: کد کنترل، تعداد سؤال و جدول مواد امتحانی با متن دفترچه می‌خواند."
+    ]
+  },
+  {
+    "year": 1398,
+    "examSetCode": "2162",
+    "bookletNumber": "1",
+    "bookletControlCode": "525B",
+    "role": "specialized",
+    "title": "دفترچهٔ بدون سربرگ (تک‌دفترچه‌ای)",
+    "totalQuestionsInBooklet": 80,
+    "parsedQuestionParagraphs": 80,
+    "durationMinutes": 120,
+    "examDate": "صبح جمعه 1397/12/03",
+    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1398_B.docx",
+    "sourceSha256": "348ff55e49b5e65c75e34924b8cdc0595e81c62a5c0276f5392d5ab4f12687d4",
+    "docxKeyCount": 80,
+    "sections": [
+      {
+        "title": "آمار و کاربرد آن در مدیریت",
+        "fromQuestion": 1,
+        "toQuestion": 16
+      },
+      {
+        "title": "مبانی سازمان و مدیریت",
+        "fromQuestion": 17,
+        "toQuestion": 32
+      },
+      {
+        "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+        "fromQuestion": 33,
+        "toQuestion": 44
+      },
+      {
+        "title": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
+        "fromQuestion": 45,
+        "toQuestion": 80
+      }
+    ],
+    "declaredVerified": true,
+    "declaredEvidence": [
+      "سربرگ فایل Word رسمی مالک: کد کنترل، تعداد سؤال و جدول مواد امتحانی با متن دفترچه می‌خواند."
+    ]
+  },
+  {
+    "year": 1399,
+    "examSetCode": "2162",
+    "bookletNumber": "1",
+    "bookletControlCode": "125D",
+    "role": "specialized",
+    "title": "دفترچهٔ بدون سربرگ (تک‌دفترچه‌ای)",
+    "totalQuestionsInBooklet": 80,
+    "parsedQuestionParagraphs": 80,
+    "durationMinutes": 120,
+    "examDate": "صبح جمعه 1398/12/09",
+    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1399_D.docx",
+    "sourceSha256": "77144b50442e1df40f00fa94cb719c8c20c061d857cbf8e370b9aeeccad8adf0",
+    "docxKeyCount": 78,
+    "sections": [
+      {
+        "title": "آمار و کاربرد آن در مدیریت",
+        "fromQuestion": 1,
+        "toQuestion": 16
+      },
+      {
+        "title": "مبانی سازمان و مدیریت",
+        "fromQuestion": 17,
+        "toQuestion": 32
+      },
+      {
+        "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+        "fromQuestion": 33,
+        "toQuestion": 44
+      },
+      {
+        "title": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
+        "fromQuestion": 45,
+        "toQuestion": 80
+      }
+    ],
+    "declaredVerified": true,
+    "declaredEvidence": [
+      "سربرگ فایل Word رسمی مالک: کد کنترل، تعداد سؤال و جدول مواد امتحانی با متن دفترچه می‌خواند."
+    ]
+  },
+  {
+    "year": 1400,
+    "examSetCode": "2162",
+    "bookletNumber": "1",
+    "bookletControlCode": "325B",
+    "role": "specialized",
+    "title": "دفترچهٔ بدون سربرگ (تک‌دفترچه‌ای)",
+    "totalQuestionsInBooklet": 80,
+    "parsedQuestionParagraphs": 80,
+    "durationMinutes": 120,
+    "examDate": "صبح جمعه 1399/12/15",
+    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1400_B.docx",
+    "sourceSha256": "d036d5763b376ff125b85fe0789e3708196e3d9855cd342a9c6ed0a1674ec3e9",
+    "docxKeyCount": 80,
+    "sections": [
+      {
+        "title": "آمار و کاربرد آن در مدیریت",
+        "fromQuestion": 1,
+        "toQuestion": 16
+      },
+      {
+        "title": "مبانی سازمان و مدیریت",
+        "fromQuestion": 17,
+        "toQuestion": 32
+      },
+      {
+        "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+        "fromQuestion": 33,
+        "toQuestion": 44
+      },
+      {
+        "title": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
+        "fromQuestion": 45,
+        "toQuestion": 80
+      }
+    ],
+    "declaredVerified": true,
+    "declaredEvidence": [
+      "سربرگ فایل Word رسمی مالک: کد کنترل، تعداد سؤال و جدول مواد امتحانی با متن دفترچه می‌خواند."
+    ]
+  },
+  {
+    "year": 1401,
+    "examSetCode": "2162",
+    "bookletNumber": "1",
+    "bookletControlCode": "125D",
+    "role": "specialized",
+    "title": "دفترچهٔ بدون سربرگ (تک‌دفترچه‌ای)",
+    "totalQuestionsInBooklet": 80,
+    "parsedQuestionParagraphs": 80,
+    "durationMinutes": 120,
+    "examDate": "صبح جمعه 1400/12/06",
+    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1401_D.docx",
+    "sourceSha256": "d70b995fe71e6ecbb1b6d8f0a0c63d832e126b1b4f7a225bb979bc10783dd73d",
+    "docxKeyCount": 80,
+    "sections": [
+      {
+        "title": "آمار و کاربرد آن در مدیریت",
+        "fromQuestion": 1,
+        "toQuestion": 16
+      },
+      {
+        "title": "مبانی سازمان و مدیریت",
+        "fromQuestion": 17,
+        "toQuestion": 32
+      },
+      {
+        "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+        "fromQuestion": 33,
+        "toQuestion": 44
+      },
+      {
+        "title": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
+        "fromQuestion": 45,
+        "toQuestion": 80
+      }
+    ],
+    "declaredVerified": true,
+    "declaredEvidence": [
+      "سربرگ فایل Word رسمی مالک: کد کنترل، تعداد سؤال و جدول مواد امتحانی با متن دفترچه می‌خواند."
+    ]
+  },
+  {
+    "year": 1402,
+    "examSetCode": "2162",
+    "bookletNumber": "1",
+    "bookletControlCode": "325A",
+    "role": "specialized",
+    "title": "دفترچهٔ بدون سربرگ (تک‌دفترچه‌ای)",
+    "totalQuestionsInBooklet": 70,
+    "parsedQuestionParagraphs": 70,
+    "durationMinutes": null,
+    "examDate": "صبح پنج‌شنبه 1401/12/11",
+    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1402_A.docx",
+    "sourceSha256": "04924b7a597f39a9b8a612c671f41c64a3be12b1a875e9a55fcbe3ad7e54d324",
+    "docxKeyCount": 70,
+    "sections": [
+      {
+        "title": "آمار و کاربرد آن در مدیریت",
+        "fromQuestion": 1,
+        "toQuestion": 10
+      },
+      {
+        "title": "مبانی سازمان و مدیریت",
+        "fromQuestion": 11,
+        "toQuestion": 30
+      },
+      {
+        "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+        "fromQuestion": 31,
+        "toQuestion": 40
+      },
+      {
+        "title": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
+        "fromQuestion": 41,
+        "toQuestion": 70
+      }
+    ],
+    "declaredVerified": true,
+    "declaredEvidence": [
+      "سربرگ فایل Word رسمی مالک: کد کنترل، تعداد سؤال و جدول مواد امتحانی با متن دفترچه می‌خواند."
+    ]
+  },
+  {
     "year": 1403,
     "examSetCode": "2162",
     "bookletNumber": "3",
