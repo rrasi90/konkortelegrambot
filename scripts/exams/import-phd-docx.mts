@@ -400,7 +400,7 @@ const header = `/**
  */
 import type { YearlyKonkorQuestion } from './yearlyKonkorExams';
 
-export const PHD_EXAM_ARCHIVE_DOCX_QUESTIONS: YearlyKonkorQuestion[] = JSON.parse("${JSON.stringify(imported)}" as string) as YearlyKonkorQuestion[];
+export const PHD_EXAM_ARCHIVE_DOCX_QUESTIONS: YearlyKonkorQuestion[] = JSON.parse(${JSON.stringify(JSON.stringify(imported))}) as YearlyKonkorQuestion[];
 `;
 
 writeFileSync(join(root, 'src', 'data', 'phdExamArchiveDocx.ts'), header, 'utf8');

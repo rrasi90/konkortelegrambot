@@ -410,7 +410,7 @@ for (const year of YEARS) {
 const header = `/**
  * GENERATED FILE — دست نزنید.
  *
- * سؤال‌های دفترچه‌های رسمی ارشد مجموعهٔ مدیریت (کد ۱۱۴۲) سال‌های ۱۳۹۱ تا ۱۴۰۴
+ * سؤال‌های دفترچه‌های رسمی ارشد مجموعهٔ مدیریت (کد ۱۱۴۲) سال‌های ۱۳۹۱ تا ۱۴۰۵
  * که از فایل‌های Word رسمی مالک (konkor/master/ارشد مدیریت/word) وارد شده‌اند.
  * کلید پاسخ این سؤال‌ها عمداً اینجا نیست (R-036) و در
  * \`apps/worker/src/data/exam-docx-keys.json\` نگه داشته می‌شود.
@@ -421,7 +421,7 @@ const header = `/**
  */
 import type { YearlyKonkorQuestion } from './yearlyKonkorExams';
 
-export const EXAM_ARCHIVE_DOCX_QUESTIONS: YearlyKonkorQuestion[] = JSON.parse("${JSON.stringify(imported)}" as string) as YearlyKonkorQuestion[];
+export const EXAM_ARCHIVE_DOCX_QUESTIONS: YearlyKonkorQuestion[] = JSON.parse(${JSON.stringify(JSON.stringify(imported))}) as YearlyKonkorQuestion[];
 `;
 
 writeFileSync(join(root, 'src', 'data', 'examArchiveDocx.ts'), header, 'utf8');
@@ -436,7 +436,7 @@ writeFileSync(
   join(stagingReportDir, 'import-report.json'),
   `${JSON.stringify(
     {
-      note: 'سند قبول/رد ورود سؤال از فایل‌های Word رسمی مالک (ارشد ۱۱۴۲، ۱۳۹۱ تا ۱۴۰۴).',
+      note: 'سند قبول/رد ورود سؤال از فایل‌های Word رسمی مالک (ارشد ۱۱۴۲، ۱۳۹۱ تا ۱۴۰۵).',
       policy: 'کلید جدول docx مبناست؛ توافق با شاهد رسمی قوت می‌گیرد، تعارض با verdict «docx_key» در known-key-conflicts ثبت می‌شود و نبود کلید در هر دو منبع NEEDS_SOURCE می‌ماند.',
       sources: YEARS.map((year) => `.ael-work/exam-docx-import/staging-${year}.json`),
       report,

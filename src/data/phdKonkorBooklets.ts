@@ -23,10 +23,6 @@ export interface PhdKonkorBooklet {
   role: 'english' | 'aptitude' | 'specialized';
   title: string;
   totalQuestionsInBooklet: number;
-  /** تعداد پاراگراف‌های سؤال استخراج‌شده؛ ممکن است به‌علت واریانت‌ها از تعداد رسمی بیشتر باشد. */
-  parsedQuestionParagraphs: number;
-  /** تعداد کلیدهای موجود در جدول کلید همان سند Word؛ شاخص منبع است، نه تأیید علمی. */
-  docxKeyCount: number;
   durationMinutes: number | null;
   examDate: string | null;
   sections: Array<{ title: string; fromQuestion: number | null; toQuestion: number | null }>;
