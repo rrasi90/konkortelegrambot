@@ -127,3 +127,22 @@
 ## ۱۲. جمع‌بندی
 
 از ۵۸ ردیف این ماتریس، ۲۰ مورد تأییدشده، ۲۵ مورد جزئی، یک مورد مسدود، ۱۱ مورد غایب و یک مورد فقط مستند است. تمرکز اصلی برنامه اجرایی روی پنج غایب بحرانی است: موتور eligibility مرکزی، سطح آزمون در پروفایل، صف آفلاین، برنامه‌ریز تطبیقی و دستیار AI با حاکمیت.
+
+## ۱۳. به‌روزرسانی در انتظار ادغام
+
+این بخش وضعیت پایه را تغییر نمی‌دهد؛ فقط کارهای آماده در شاخه‌های پیشنهادی را ثبت می‌کند تا پس از ادغام، ردیف‌های بالا بازبینی شوند.
+
+| قابلیت | وضعیت پیشنهادی | شاهد |
+|---|---|---|
+| سطح آزمون ارشد یا دکتری در پروفایل | IMPLEMENTED_VERIFIED | ستون `exam_level`، مهاجرت `0030`، واژگان `packages/contracts/src/exam-level.ts` |
+| فیلتر سطح در شبیه‌سازی | IMPLEMENTED_VERIFIED | `exam-simulation.ts` با `evaluateQuestionSet` |
+| فیلتر سطح در صف، شبانه و تشخیص | IMPLEMENTED_VERIFIED | `/api/queue`، `/api/night-quiz` و `/api/diagnostic` با `levelFilter` |
+| کد دلیل استاندارد | IMPLEMENTED_VERIFIED | ۲۱ کد دلیل در `eligibility.ts` |
+| سیاست نسخه‌دار فعالیت | IMPLEMENTED_VERIFIED | `eligibility-policy-v1` |
+| کش با کلید نسخه‌دار | IMPLEMENTED_PARTIAL | `eligibilityCacheKey` بدون لایهٔ کش مشترک |
+| مسیر bulk و محافظت از دسترسی مستقیم | MISSING | هیچ endpoint مستقیم eligibility ساخته نشد |
+| آزمون آرشیو سالانه | IMPLEMENTED_PARTIAL | تفکیک ارشد و دکتری؛ نمای دکتری بسته |
+| صفحه پروفایل آزمونی | IMPLEMENTED_PARTIAL | همگام‌سازی انتخاب مقطع؛ بدون رابط اختصاصی سطح |
+
+گزارش کامل شواهد و تصمیم‌ها در `docs/audit/PHASE_1_2_IMPLEMENTATION_REPORT.md` است.
+
