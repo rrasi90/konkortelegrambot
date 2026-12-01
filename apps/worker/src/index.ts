@@ -3042,13 +3042,24 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     ]);
     const questionMap = new Map(questions.map((q) => [q.id, q]));
     const nodeMap = new Map((await store.listNodes()).map((n) => [n.id, n]));
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileExamLevel = selection?.examLevel ?? null;
+    const eligibility = evaluateQuestionSet(
+      questions.map(factsFromQuestion),
+      {
+        examLevel: profileExamLevel,
+        profileVersion: buildProfileVersion({ examLevel: profileExamLevel, examYear: selection?.examYear ?? null }),
+      },
+      { activity: 'night_quiz', surface: 'server_session' },
+    );
+    const eligibleQuestionIds = new Set(allowedQuestionIds(eligibility.results));
     const wrongIds = [...new Set(todayAnswers.filter((a) => !a.isCorrect).map((a) => a.questionId))];
     // ترتیب سؤال‌ها را می‌شکنیم؛ ترتیب گزینه‌ها ثابت می‌ماند (شناسهٔ گزینه کلید ثبت پاسخ است)
     // Fisher-Yates: مقایسه‌کنندهٔ sort(() => Math.random()-0.5) یکنواخت نیست و
     // ترتیب‌های میانی را ترجیح می‌دهد.
     const shuffled = wrongIds
       .map((id) => questionMap.get(id))
-      .filter((q): q is Question => !!q && !isProofQuestion(q));
+      .filter((q): q is Question => !!q && eligibleQuestionIds.has(q.id) && !isProofQuestion(q));
     for (let i = shuffled.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       const tmp = shuffled[i]!;
@@ -3099,7 +3110,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         attemptType: 'verification' as const,
       };
     });
-    return c.json({ items });
+    return c.json({ items, levelFilter: { examLevel: profileExamLevel, summary: eligibility.summary } });
   });
 
   /* ---------- قفل کردن روز پیوسته (Streak Freeze) ---------- */
