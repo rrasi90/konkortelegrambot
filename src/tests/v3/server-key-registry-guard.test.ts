@@ -54,8 +54,8 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     //   و ۲۵ پاسخ‌نامهٔ میزبانی‌شدهٔ دکتری ۱۴۰۴، 950A)
     // + examArchivePersian ۱ + examArchiveConfirmed ۱۰
     // + examArchiveSourceVerified ۲۳ (منابع ثالثِ مدعی تطبیق با کلید سنجش)
-    // + examArchiveDerived ۲ کلید داوری مستقل = ۶٬۱۹۸
-    expect(real.length).toBe(6198);
+    // + examArchiveDerived ۲ کلید داوری مستقل = ۶٬۲۰۳
+    expect(real.length).toBe(6203);
     const conceptChecks = real.filter((k) => k.id.endsWith('#conceptCheck'));
     expect(conceptChecks.length).toBe(25);
     const ids = new Set(real.map((k) => k.id));
