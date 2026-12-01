@@ -37,7 +37,15 @@ interface ConflictFile {
 }
 
 interface DuplicateOptionSourceReview {
-  items: { id: string; duplicateOptions: number[]; duplicateText: string; status: string }[];
+  items: {
+    id: string;
+    duplicateOptions: number[];
+    duplicateText: string;
+    status: string;
+    scoringPolicy?: string;
+    acceptedEquivalentOptionNumbers?: number[];
+    keyEvidence?: { officialAnswerOption?: number | null };
+  }[];
 }
 
 const duplicateOptionReviewPath = join(evidenceDir, 'duplicate-option-source-review-2026-12-01.json');
@@ -46,6 +54,14 @@ const duplicateOptionReview = existsSync(duplicateOptionReviewPath)
   : { items: [] };
 const duplicateOptionReviewById = new Map(duplicateOptionReview.items.map((item) => [item.id, item]));
 const sourceConfirmedOptionDefects: string[] = [];
+const hasDocumentedDuplicateScoring = (id: string): boolean => {
+  const review = duplicateOptionReviewById.get(id);
+  const official = review?.keyEvidence?.officialAnswerOption;
+  return typeof official === 'number' &&
+    Array.isArray(review?.acceptedEquivalentOptionNumbers) &&
+    review.acceptedEquivalentOptionNumbers.includes(official) &&
+    typeof review.scoringPolicy === 'string' && review.scoringPolicy.trim().length > 0;
+};
 
 const evidence = JSON.parse(readFileSync(join(evidenceDir, 'answers-by-year.json'), 'utf8')) as KeyEvidenceFile;
 const conflicts = JSON.parse(readFileSync(join(evidenceDir, 'known-key-conflicts.json'), 'utf8')) as ConflictFile;
@@ -398,15 +414,20 @@ const missingDuplicateReviewIds = [...reviewedDuplicateIds].filter((id) => !sour
 if (missingDuplicateReviewIds.length > 0) {
   violations.push(`گزارش تکرار گزینه با بانک هم‌خوان نیست یا سؤال پیدا نشد: ${missingDuplicateReviewIds.join('، ')}`);
 }
-if (sourceConfirmedOptionDefects.length > 0) {
-  console.error(`\\n[نقص محتوایی تأییدشده در DOCX منبع] ${sourceConfirmedOptionDefects.length} سؤال: ${sourceConfirmedOptionDefects.join('، ')} — تصویر PDF اصلی هنوز بررسی نشده است.`);
+const unresolvedSourceConfirmedOptionDefects = sourceConfirmedOptionDefects.filter((id) => !hasDocumentedDuplicateScoring(id));
+const resolvedDuplicateOptionCount = sourceConfirmedOptionDefects.length - unresolvedSourceConfirmedOptionDefects.length;
+if (resolvedDuplicateOptionCount > 0) {
+  notices.push(`${resolvedDuplicateOptionCount} سؤال دارای گزینه‌های تکراریِ مستند، کلید رسمی/معتبر و سیاست امتیازدهی صریح هستند؛ تا مشاهده PDF اصلی، همان سیاست ثبت‌شده اعمال می‌شود.`);
+}
+if (unresolvedSourceConfirmedOptionDefects.length > 0) {
+  console.error(`\\n[نقص محتوایی تأییدشده و فاقد سیاست امتیازدهی در DOCX منبع] ${unresolvedSourceConfirmedOptionDefects.length} سؤال: ${unresolvedSourceConfirmedOptionDefects.join('، ')} — تصویر PDF اصلی هنوز بررسی نشده است.`);
 }
 
-if (violations.length > 0 || sourceConfirmedOptionDefects.length > 0) {
+if (violations.length > 0 || unresolvedSourceConfirmedOptionDefects.length > 0) {
   const missingKeyViolations = violations.filter((item) => item.startsWith('کلید سمت سرور ندارد:'));
   const structuralViolations = violations.filter((item) => !item.startsWith('کلید سمت سرور ندارد:'));
-  const totalFailures = violations.length + sourceConfirmedOptionDefects.length;
-  console.error(`\\n[خطا] ${totalFailures} مورد (${missingKeyViolations.length} کلید مفقود، ${sourceConfirmedOptionDefects.length} نقص مستندشده در سند منبع، ${structuralViolations.length} خطای ساختاری/محتوایی دیگر):`);
+  const totalFailures = violations.length + unresolvedSourceConfirmedOptionDefects.length;
+  console.error(`\\n[خطا] ${totalFailures} مورد (${missingKeyViolations.length} کلید مفقود، ${unresolvedSourceConfirmedOptionDefects.length} نقص مستندشده بدون سیاست امتیازدهی، ${structuralViolations.length} خطای ساختاری/محتوایی دیگر):`);
   for (const violation of structuralViolations) console.error(`  - ${violation}`);
   console.error('  شناسه‌های فاقد کلید فقط در خلاصهٔ مقطع و نمونه‌های بالا نمایش داده شدند.');
   process.exit(1);
