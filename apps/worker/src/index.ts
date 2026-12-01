@@ -69,6 +69,7 @@ import { createAdminRouter } from './admin/routes';
 import { loadPublishedCatalog } from './catalog/service';
 import { MemoryAdminStore, SupabaseAdminStore, sha256Hex, type AdminStore } from './admin/store';
 import { hasPermission } from './admin/rbac';
+import { isTrackInCandidateScope, resolveCandidateTrackScope } from './candidate-scope';
 
 export interface Env {
   ENVIRONMENT?: string;
@@ -190,6 +191,17 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     // اگر کاربر در لایهٔ داده نباشد (مثلاً ری‌استارت حافظهٔ موقت) نشست باطل است؛
     // کلاینت با ورود خودکار مجدد پروفایل تازه می‌سازد. ساختن پروفایل جعلی اینجا ممنوع است.
     return store.getUser(userId);
+  }
+
+  /**
+   * یک مرز واحد برای دامنهٔ محتوای داوطلب:
+   * در صورت وجود انتخاب رسمی آزمون، آن انتخاب بر Trackهای دستی مقدم است.
+   * زیرگروه‌هایی که crosswalk دقیق ندارند فقط محتوای مشترک را می‌بینند؛
+   * تا زمان تکمیل نگاشت، نمایش سؤال گرایش دیگر مجاز نیست.
+   */
+  async function candidateTrackScope(user: AppUser) {
+    const selection = await store.getActiveExamSelection(user.id);
+    return resolveCandidateTrackScope(selection, user.activeTracks);
   }
 
   /** Token comparison without leaking the matching prefix through timing. */
@@ -1323,10 +1335,11 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const requested = Number(c.req.query('count') ?? 10);
     const count = Number.isFinite(requested) ? Math.max(1, Math.min(20, Math.floor(requested))) : 10;
     const state = await loadEngineState(user.id);
+    const candidateScope = await candidateTrackScope(user);
 
     const allowed = (nodeId: string): boolean => {
       const n = state.nodes.get(nodeId);
-      return !!n && (n.track === 'common' || user.activeTracks.includes(n.track));
+      return !!n && isTrackInCandidateScope(n.track, candidateScope);
     };
     const seenQuestionIds = new Set(state.cards.map((card) => card.questionId).filter(Boolean));
     // گره‌های ارزیابی‌نشده اول؛ تنوع با گروهبندی بر حسب course
@@ -1823,8 +1836,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       store.listMasteryHistorySince(user.id, since7d).catch(() => []),
     ]);
 
+    const candidateScope = await candidateTrackScope(user);
     const visible = [...state.nodes.values()].filter(
-      (n) => n.track === 'common' || user.activeTracks.includes(n.track),
+      (n) => isTrackInCandidateScope(n.track, candidateScope),
     );
     const visibleIds = new Set(visible.map((n) => n.id));
     const questionCountByNode = new Map<string, number>();
@@ -1986,7 +2000,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const requestedBudget = Number(c.req.query('budgetMinutes') ?? 0);
     const budgetMinutes = Number.isFinite(requestedBudget) && requestedBudget > 0 ? requestedBudget : undefined;
     const state = await loadEngineState(user.id);
-    const engineUser = { userId: user.id, activeTracks: user.activeTracks };
+    const candidateScope = await candidateTrackScope(user);
+    const engineUser = { userId: user.id, activeTracks: candidateScope.tracks };
     const stats = await ensureStats(user.id);
 
     // در حالت «در مسیر» (مترو)، سؤال‌های محاسباتی آمار پیش از رتبه‌بندی و limit کنار گذاشته می‌شوند.
@@ -2114,7 +2129,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       const seenQuestionIds = new Set(state.cards.map((card) => card.questionId).filter(Boolean));
       const allowed = (nodeId: string): boolean => {
         const n = state.nodes.get(nodeId);
-        return !!n && (n.track === 'common' || user.activeTracks.includes(n.track));
+        return !!n && isTrackInCandidateScope(n.track, candidateScope);
       };
       const freshQuestions = [...state.questions.values()].filter(
         (q) =>
@@ -2156,7 +2171,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       if (st.coverageStatus !== 'needs_proof') continue;
       const meta = (state.skills ?? new Map()).get(st.skillId);
       const node = meta ? state.nodes.get(meta.nodeId) : undefined;
-      if (!node || (node.track !== 'common' && !user.activeTracks.includes(node.track))) continue;
+      if (!node || !isTrackInCandidateScope(node.track, candidateScope)) continue;
       if (!isConceptualNode(node.id)) continue;
       const proofQuestion = [...state.questions.values()].find(
         (q) => q.nodeId === node.id && isProofQuestion(q),
@@ -2447,7 +2462,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'دسترسی این سؤال تغییر کرده است؛ صف را تازه‌سازی کنید.' }, 409);
     }
 
-    const engineUser = { userId: user.id, activeTracks: user.activeTracks };
+    const candidateScope = await candidateTrackScope(user);
+    const engineUser = { userId: user.id, activeTracks: candidateScope.tracks };
     let result;
     try {
       result = applyAnswer(
@@ -2735,8 +2751,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       const nodeId = nodeForSkill(st.skillId);
       if (nodeId) coverageByNode.set(nodeId, st);
     }
+    const candidateScope = await candidateTrackScope(user);
     const visible = nodes.filter(
-      (n) => n.track === 'common' || user.activeTracks.includes(n.track),
+      (n) => isTrackInCandidateScope(n.track, candidateScope),
     );
     const courses = new Map<
       string,
@@ -2822,8 +2839,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       store.listAnswersSince(user.id, tehranMidnightIso()),
     ]);
     const masteryByNode = new Map(masteryRows.map((m) => [m.nodeId, m.mastery]));
+    const candidateScope = await candidateTrackScope(user);
     const visible = nodes.filter(
-      (n) => n.track === 'common' || user.activeTracks.includes(n.track),
+      (n) => isTrackInCandidateScope(n.track, candidateScope),
     );
     // §8.1: میانگین فقط روی گره‌های «سنجیده‌شده». قبلاً گره‌های بدون شاهد با ۰
     // جمع می‌شدند و درصد پیشرفت نوپا را مصنوعی پایین نشان می‌داد (نقص null-vs-zero).
@@ -2835,7 +2853,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const reviewDue = cards.filter((card) => {
       if (new Date(card.dueAt).getTime() > now) return false;
       const node = nodes.find((n) => n.id === card.nodeId);
-      return !!node && (node.track === 'common' || user.activeTracks.includes(node.track));
+      return !!node && isTrackInCandidateScope(node.track, candidateScope);
     }).length;
     const wrongToday = todayAnswers.filter((a) => !a.isCorrect);
     return c.json({
