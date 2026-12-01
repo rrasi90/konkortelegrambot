@@ -56,10 +56,12 @@ const duplicateOptionReviewById = new Map(duplicateOptionReview.items.map((item)
 const sourceConfirmedOptionDefects: string[] = [];
 const hasDocumentedDuplicateScoring = (id: string): boolean => {
   const review = duplicateOptionReviewById.get(id);
-  const official = review?.keyEvidence?.officialAnswerOption;
+  if (!review) return false;
+  const official = review.keyEvidence?.officialAnswerOption;
+  const accepted = review.acceptedEquivalentOptionNumbers;
   return typeof official === 'number' &&
-    Array.isArray(review?.acceptedEquivalentOptionNumbers) &&
-    review.acceptedEquivalentOptionNumbers.includes(official) &&
+    Array.isArray(accepted) &&
+    accepted.includes(official) &&
     typeof review.scoringPolicy === 'string' && review.scoringPolicy.trim().length > 0;
 };
 
