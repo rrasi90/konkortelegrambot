@@ -1223,7 +1223,7 @@
    "candidates": 285,
    "accepted": 285,
    "docxKeys": 150,
-   "keylessCount": 5,
+   "keylessCount": 0,
    "rejected": {},
    "sectionMapping": [
     {
@@ -1323,7 +1323,8 @@
      "sectionId": "business_transportation"
     }
    ],
-   "sourceVerifiedKeyCount": 5
+   "sourceVerifiedKeyCount": 8,
+   "independentlyAdjudicatedKeyCount": 2
   },
   {
    "year": 1403,
@@ -2245,31 +2246,6 @@
    "id": "q.k1400.295",
    "year": 1400,
    "number": 295
-  },
-  {
-   "id": "q.k1402.256",
-   "year": 1402,
-   "number": 256
-  },
-  {
-   "id": "q.k1402.257",
-   "year": 1402,
-   "number": 257
-  },
-  {
-   "id": "q.k1402.258",
-   "year": 1402,
-   "number": 258
-  },
-  {
-   "id": "q.k1402.259",
-   "year": 1402,
-   "number": 259
-  },
-  {
-   "id": "q.k1402.260",
-   "year": 1402,
-   "number": 260
   },
   {
    "id": "q.k1405.244",
@@ -3656,7 +3632,7 @@
    "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1402.docx",
    "sourceSha256": "760b23c07f2d7fe6a39ec5db7de73bbffe5367af090583145a0241413ff5be6d",
    "docxKeyCount": 150,
-   "keylessCount": 5,
+   "keylessCount": 0,
    "sections": [
     {
      "row": 1,
@@ -3771,7 +3747,8 @@
      "to": 285
     }
    ],
-   "sourceVerifiedKeyCount": 5
+   "sourceVerifiedKeyCount": 8,
+   "independentlyAdjudicatedKeyCount": 2
   },
   {
    "year": 1403,
@@ -4149,5 +4126,6 @@
    ]
   }
  ],
- "sourceVerifiedAnswerKeyEvidencePath": "content/exam-key-evidence/master-answer-key-sources.json"
+ "sourceVerifiedAnswerKeyEvidencePath": "content/exam-key-evidence/master-answer-key-sources.json",
+ "independentAdjudicationEvidencePath": "content/exam-key-evidence/master-1402-adjudicated-answers.json"
 }
