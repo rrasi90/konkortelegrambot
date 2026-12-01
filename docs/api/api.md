@@ -36,6 +36,21 @@ Authorization: Bearer <session_token>
 
 گرایش‌های موجود بر اساس پک‌های نصب‌شده (و `packs`).
 
+### دامنهٔ محتوای داوطلب (Candidate Exam Scope)
+
+اگر داوطلب `exam-selection` فعال داشته باشد، پروفایل آزمون بر Trackهای دستی مقدم است و دامنهٔ مجاز در تمام مسیرهای صف، تشخیص، نقشه، تحلیل، ثبت پاسخ و شبیه‌ساز اعمال می‌شود. در نبود پروفایل آزمون، رفتار قبلی `activeTracks` حفظ می‌شود.
+
+نگاشت‌های فعلی که در taxonomy محتوای محصول قابل دفاع‌اند:
+- `business` ← `common + business + strategy`
+- `industrial` ← `common + industrial`
+- `technology` ← `common + technology`
+
+برای زیرگروه‌های فاقد crosswalk دقیق (از جمله public، media، foresight، stpolicy، financial و amad)، سامانه fail-closed عمل می‌کند و فعلاً فقط هستهٔ مشترک را مجاز می‌داند. این رفتار به معنی تکمیل پوشش تخصصی آن زیرگروه‌ها نیست؛ API مقدار `candidateScope.completeness = shared_only_pending_mapping` را افشا می‌کند. محتوای سایر گرایش‌ها به‌جای پرکردن مصنوعی این شکاف نمایش داده نمی‌شود.
+
+`GET /api/me` و `GET /api/exam-selection` دامنهٔ مؤثر را در `candidateScope` برمی‌گردانند. فهرست `user.activeTracks` در پاسخ `/api/me`، دامنهٔ مؤثر است و Trackهای دستی در `studyTracks` حفظ می‌شوند.
+
+**محدودیت سطح:** انتخاب ذخیره‌شدهٔ فعلی فقط مدل زیرگروه مدیریت را پوشش می‌دهد. شبیه‌سازی سروری ارشد همچنان `content_gap` است؛ این تغییر آن را به‌اشتباه فعال نمی‌کند.
+
 ### `GET /api/queue?limit=10`
 
 صف امروز: کارت‌های سررسیدشدهٔ گرایش‌های فعال؛ در صورت کمبود، کارت تازه برای سؤال‌های دیده‌نشده ساخته می‌شود.
