@@ -12,11 +12,11 @@
  * مدخل‌های قدیمی `q.phd<سال>.<n>` که نسخهٔ docx همان «سال + نقش دفترچه + شماره» را
  * پوشش می‌دهد، در تجمیع `yearlyKonkorExams` کنار می‌روند (تصمیم مالک: docx می‌چربد).
  *
- * سیاست کلید (R-036؛ تصمیم مالک — ورود کامل با ثبت بی‌کلیدها):
- *   ۱. جدول کلید خود docx → ثبت («phd-docx-key-table»)
- *   ۲. نبود کلید docx ولی وجود کلید رسمی قبلی برای مدخل قدیمی هم‌ارز (زبان ۱۴۰۳/۱۴۰۴
- *      و نمونه‌های تخصصی ۲۱۰/۲۱۱) → انتقال با ثبت مأخذ («carried-registry-key»)
- *   ۳. هیچ‌کدام → NEEDS_SOURCE؛ سؤال بی‌کلید وارد بانک می‌شود و در سند ورود ثبت است.
+ * سیاست کلید (R-036؛ بدون ساخت پاسخ حدسی):
+ *   ۱. جدول کلید همان DOCX → «phd-docx-key-table»
+ *   ۲. پاسخ‌نامهٔ منتشرشده با هویت دفترچه و منبع ثبت‌شده → «external-published-answer-key»
+ *   ۳. کلید رسمی قبلی برای مدخل قدیمی هم‌ارز → «carried-registry-key»
+ *   ۴. نبود همهٔ منابع → NEEDS_SOURCE و ثبت سؤال بی‌کلید برای رسیدگی.
  *   واریانت «ب» استعداد تحصیلی (تجسمی؛ شماره‌های ۲۱–۲۵ مشترک با واریانت الف) از
  *   آرشیو کنار گذاشته و در سند ورود قرنطینه می‌شود تا داوری مالک.
  *
@@ -209,7 +209,7 @@ interface ImportedQuestion {
 const imported: ImportedQuestion[] = [];
 const serverKeys: Record<
   string,
-  { correctOption: number; examYear: number; bookletQuestionNumber: number; source: string; bank: 'examArchivePhdDocx' }
+  { correctOption: number; examYear: number; bookletQuestionNumber: number; source: string; bank: 'examArchivePhdDocx'; explanation?: string }
 > = {};
 const keyConflicts: Array<{ id: string; oldId: string; year: number; number: number; docxKey: number; carriedKey: number }> = [];
 const externalKeyConflicts: Array<{ id: string; sourceId: string; externalAnswerOption: number; otherSource: string; otherAnswerOption: number }> = [];
@@ -411,6 +411,9 @@ for (const stagingName of stagingFiles) {
           bookletQuestionNumber: number,
           source: keySource,
           bank: 'examArchivePhdDocx',
+          explanation: keySource.startsWith('external-published-answer-key:')
+            ? 'کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ ' + (externalSource?.title ?? '') + '؛ منبع ' + (externalKey?.sourceId ?? '')
+            : undefined,
         };
       }
     }
