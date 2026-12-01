@@ -11,6 +11,8 @@ import { createApp, resetRateLimitsForTesting } from '../src/index.ts';
 import { MemoryStore } from '../src/memory-store.ts';
 import { CLIENT_BANK_ANSWER_KEY_BY_ID, SECURITY_CANARY_IDS } from '../src/data/client-bank-keys.server.ts';
 import pack from '../../../content/examples/demo-pack.json';
+import { YEARLY_KONKOR_QUESTIONS } from '../../../src/data/yearlyKonkorExams';
+import { acceptedCorrectOptionsForQuestion } from '../src/data/exam-option-equivalents.server';
 
 const ENV = {
   ENVIRONMENT: 'development',
@@ -101,6 +103,49 @@ describe('SEC — تحویل server-only کلید پاسخ برای بانک ک�
     const res = await (await issueAndAnswer(token, derivedKey.id, derivedKey.correctOption)).json();
     expect(res.keySource).toBe('derived');
     expect(String(res.explanation)).toContain('کلید استنباطی');
+  });
+
+  it('SEC-012: گزینه‌های عیناً هم‌متنِ کلیددار، هر دو درست تصحیح می‌شوند؛ فقط سه شناسهٔ ممیزی‌شده', async () => {
+    const cases = ['q.k1392.264', 'q.k1392.274', 'q.k1399.148'];
+    const questionById = new Map(YEARLY_KONKOR_QUESTIONS.map((question) => [question.id, question]));
+
+    for (const questionId of cases) {
+      const question = questionById.get(questionId);
+      const key = CLIENT_BANK_ANSWER_KEY_BY_ID.get(questionId);
+      expect(question).toBeDefined();
+      expect(key).toBeDefined();
+      if (!question || !key) continue;
+
+      const accepted = acceptedCorrectOptionsForQuestion(questionId, key.correctOption);
+      expect(accepted).toHaveLength(2);
+      expect(accepted).toContain(key.correctOption);
+      expect(new Set(accepted.map((index) => question.options[index])).size).toBe(1);
+
+      for (const optionIndex of accepted) {
+        const token = await login('duplicate-equivalent-' + questionId + '-' + optionIndex);
+        const result = await (await issueAndAnswer(token, questionId, optionIndex)).json() as {
+          wasCorrect: boolean;
+          correctOption: number;
+          acceptedCorrectOptions: number[];
+        };
+        expect(result.wasCorrect).toBe(true);
+        expect(result.correctOption).toBe(key.correctOption);
+        expect(result.acceptedCorrectOptions).toEqual(accepted);
+      }
+
+      const wrongOption = [0, 1, 2, 3].find((index) => !accepted.includes(index));
+      expect(wrongOption).toBeDefined();
+      if (wrongOption !== undefined) {
+        const token = await login('duplicate-not-equivalent-' + questionId);
+        const result = await (await issueAndAnswer(token, questionId, wrongOption)).json() as { wasCorrect: boolean };
+        expect(result.wasCorrect).toBe(false);
+      }
+    }
+
+    // تکرار گزینه‌های غیرصحیح، گزینهٔ تازه‌ای را به پاسخ‌های پذیرفته‌شده اضافه نمی‌کند.
+    expect(acceptedCorrectOptionsForQuestion('q.k1392.272', 2)).toEqual([2]);
+    expect(acceptedCorrectOptionsForQuestion('q.k1394.159', 3)).toEqual([3]);
+    expect(acceptedCorrectOptionsForQuestion('q.k1397.246', 3)).toEqual([3]);
   });
 
   it('SEC-005: پاسخ صحیح و غلط سمت سرور تشخیص داده می‌شود (کلید از registry سرور)', async () => {
