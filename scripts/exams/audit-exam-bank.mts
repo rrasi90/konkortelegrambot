@@ -36,6 +36,17 @@ interface ConflictFile {
   conflicts: { id: string; year: number; number: number; bankKey: number; officialKey: number; verdict: string }[];
 }
 
+interface DuplicateOptionSourceReview {
+  items: { id: string; duplicateOptions: number[]; duplicateText: string; status: string }[];
+}
+
+const duplicateOptionReviewPath = join(evidenceDir, 'duplicate-option-source-review-2026-12-01.json');
+const duplicateOptionReview = existsSync(duplicateOptionReviewPath)
+  ? (JSON.parse(readFileSync(duplicateOptionReviewPath, 'utf8')) as DuplicateOptionSourceReview)
+  : { items: [] };
+const duplicateOptionReviewById = new Map(duplicateOptionReview.items.map((item) => [item.id, item]));
+const sourceConfirmedOptionDefects: string[] = [];
+
 const evidence = JSON.parse(readFileSync(join(evidenceDir, 'answers-by-year.json'), 'utf8')) as KeyEvidenceFile;
 const conflicts = JSON.parse(readFileSync(join(evidenceDir, 'known-key-conflicts.json'), 'utf8')) as ConflictFile;
 const conflictIds = new Set(conflicts.conflicts.map((c) => c.id));
@@ -148,8 +159,25 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
     violations.push(`تعداد گزینه غیر از ۴: ${question.id}`);
   } else if (question.options.some((option) => !option || !option.trim())) {
     violations.push(`گزینهٔ خالی: ${question.id}`);
-  } else if (new Set(question.options.map((option) => normalize(option))).size !== 4) {
-    violations.push(`گزینهٔ تکراری: ${question.id}`);
+  } else {
+    const optionGroups = new Map<string, number[]>();
+    question.options.forEach((option, index) => {
+      const normalized = normalize(option);
+      optionGroups.set(normalized, [...(optionGroups.get(normalized) ?? []), index + 1]);
+    });
+    const duplicateGroups = [...optionGroups.entries()]
+      .filter(([, indexes]) => indexes.length > 1)
+      .map(([value, indexes]) => ({ value, indexes: indexes.sort((a, b) => a - b) }));
+    if (duplicateGroups.length > 0) {
+      const sourceReview = duplicateOptionReviewById.get(question.id);
+      const matchesSourceReview =
+        sourceReview?.status === 'source_docx_duplicate_confirmed' &&
+        duplicateGroups.length === 1 &&
+        JSON.stringify(duplicateGroups[0].indexes) === JSON.stringify([...sourceReview.duplicateOptions].sort((a, b) => a - b)) &&
+        duplicateGroups[0].value === normalize(sourceReview.duplicateText);
+      if (matchesSourceReview) sourceConfirmedOptionDefects.push(question.id);
+      else violations.push(`گزینهٔ تکراری بدون تطبیق کامل با گزارش منبع: ${question.id}`);
+    }
   }
 
   const level = isDoctorateQuestion(question) ? 'دکتری' : 'ارشد';
@@ -365,13 +393,23 @@ for (const level of ['ارشد', 'دکتری'] as const) {
   if (ids.length > 0) console.log(`    نمونه: ${ids.slice(0, 25).join('، ')}${ids.length > 25 ? '، ...' : ''}`);
 }
 
-if (violations.length > 0) {
+const reviewedDuplicateIds = new Set(duplicateOptionReview.items.map((item) => item.id));
+const missingDuplicateReviewIds = [...reviewedDuplicateIds].filter((id) => !sourceConfirmedOptionDefects.includes(id));
+if (missingDuplicateReviewIds.length > 0) {
+  violations.push(`گزارش تکرار گزینه با بانک هم‌خوان نیست یا سؤال پیدا نشد: ${missingDuplicateReviewIds.join('، ')}`);
+}
+if (sourceConfirmedOptionDefects.length > 0) {
+  console.error(`\\n[نقص محتوایی تأییدشده در DOCX منبع] ${sourceConfirmedOptionDefects.length} سؤال: ${sourceConfirmedOptionDefects.join('، ')} — تصویر PDF اصلی هنوز بررسی نشده است.`);
+}
+
+if (violations.length > 0 || sourceConfirmedOptionDefects.length > 0) {
   const missingKeyViolations = violations.filter((item) => item.startsWith('کلید سمت سرور ندارد:'));
   const structuralViolations = violations.filter((item) => !item.startsWith('کلید سمت سرور ندارد:'));
-  console.error(`\n[خطا] ${violations.length} نقض (${missingKeyViolations.length} کلید مفقود، ${structuralViolations.length} خطای ساختاری/محتوایی):`);
+  const totalFailures = violations.length + sourceConfirmedOptionDefects.length;
+  console.error(`\\n[خطا] ${totalFailures} مورد (${missingKeyViolations.length} کلید مفقود، ${sourceConfirmedOptionDefects.length} نقص مستندشده در سند منبع، ${structuralViolations.length} خطای ساختاری/محتوایی دیگر):`);
   for (const violation of structuralViolations) console.error(`  - ${violation}`);
-  console.error('  برای جلوگیری از خروجی حجیم، شناسه‌های فاقد کلید فقط در خلاصهٔ مقطع و نمونه‌های بالا نمایش داده شدند.');
+  console.error('  شناسه‌های فاقد کلید فقط در خلاصهٔ مقطع و نمونه‌های بالا نمایش داده شدند.');
   process.exit(1);
 }
 
-console.log('\nEXAM_BANK_AUDIT_PASS');
+console.log('\\nEXAM_BANK_AUDIT_PASS');
