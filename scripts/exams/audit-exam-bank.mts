@@ -309,8 +309,10 @@ console.log('== کلید ==');
 const realKeys = CLIENT_BANK_ANSWER_KEYS.filter((k) => !k.id.startsWith('sec.'));
 const derivedKeyCount = realKeys.filter((k) => k.bank === 'examArchiveDerived').length;
 const officialArchiveKeyCount = realKeys.filter((k) => k.bank === 'examArchiveImported' || k.bank === 'examArchivePersian' || k.bank === 'examArchiveConfirmed' || k.bank === 'examArchiveDocx').length;
+const sourceVerifiedKeyCount = realKeys.filter((k) => k.bank === 'examArchiveSourceVerified').length;
 console.log(`  کلید سمت سرور: ${CLIENT_BANK_ANSWER_KEYS.length} — سؤال بانک سالی: ${YEARLY_KONKOR_QUESTIONS.length}`);
 console.log(`  دو شمارش جدا: کلید رسمی ${officialArchiveKeyCount} — کلید استنباطی ${derivedKeyCount}`);
+console.log(`  کلید از منبع ثالثِ مدعی تطبیق با کلید رسمی: ${sourceVerifiedKeyCount}`);
 const derivedEvidenceFile = join(evidenceDir, 'derived-keys.json');
 const derivedEvidenceCount = existsSync(derivedEvidenceFile)
   ? Object.keys((JSON.parse(readFileSync(derivedEvidenceFile, 'utf8')) as { keys: Record<string, unknown> }).keys).length
