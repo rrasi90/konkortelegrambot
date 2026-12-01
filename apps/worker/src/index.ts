@@ -47,7 +47,10 @@ import {
   getSubGroups,
   isExamLevel,
   LATEST_EXAM_YEAR,
+  normalizeExamLevel,
+  examLevelLabel,
 } from '@ael/contracts';
+import type { NormalizedExamLevel } from '@ael/contracts';
 import { answerLearningQuiz, finishLearningQuiz, learningOverview, startLearningQuiz, startTransferQuiz } from './learning-paths';
 import { learningCourses } from './learning-catalog';
 import { initializeFSRSState, Rating, scheduleNextFSRS } from '@ael/engine';
@@ -1240,7 +1243,13 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const user = await currentUser(c);
     if (!user) return authError(c);
     const body = (await c.req.json().catch(() => null)) as
-      | { examYear?: unknown; subGroupId?: unknown; combinationCode?: unknown; setCode?: unknown }
+      | {
+          examYear?: unknown;
+          subGroupId?: unknown;
+          combinationCode?: unknown;
+          setCode?: unknown;
+          examLevel?: unknown;
+        }
       | null;
     if (!body) return c.json({ error: 'ورودی نامعتبر' }, 400);
     const examYear = Number(body.examYear);
@@ -1261,11 +1270,20 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (combinationCode === 'invalid' || setCode === 'invalid') {
       return c.json({ error: 'کد ترکیب/مجموعه نامعتبر است' }, 400);
     }
+    // سطح آزمون بخشی از پروفایل فعال است؛ ارزش نامعلوم ذخیره نمی‌شود.
+    let examLevel: NormalizedExamLevel | null = null;
+    if (body.examLevel !== undefined && body.examLevel !== null && body.examLevel !== '') {
+      examLevel = normalizeExamLevel(body.examLevel);
+      if (!examLevel) {
+        return c.json({ error: 'سطح آزمون نامعتبر است؛ «ارشد» یا «دکتری».' }, 400);
+      }
+    }
     const selection = await store.saveExamSelection(user.id, {
       examYear,
       subGroupId: body.subGroupId.trim(),
       combinationCode,
       setCode,
+      examLevel,
     });
     store
       .logAudit({
@@ -1273,7 +1291,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         action: 'exam_selection_saved',
         entityType: 'exam_selection',
         entityId: `${examYear}`,
-        details: { examYear, subGroupId: body.subGroupId.trim(), combinationCode, setCode },
+        details: { examYear, subGroupId: body.subGroupId.trim(), combinationCode, setCode, examLevel },
         sourceIp: c.req.header('x-forwarded-for') ?? null,
       })
       .catch((e) => console.error('[worker] audit log failed:', e));
@@ -1477,10 +1495,25 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       scale?: number;
     } | null;
     if (!body) return c.json({ error: 'بدنهٔ درخواست نامعتبر است.' }, 400);
-    if (!isExamLevel(body.level)) {
-      return c.json({ error: 'سطح آزمون نامعتبر است؛ «doctorate» یا «master».' }, 400);
+    // کلاینت ممکن است «دکتری» بفرستد؛ سطح پیش از هر تصمیمی به واژگان قرارداد تبدیل می‌شود.
+    const requestedLevel = normalizeExamLevel(body.level);
+    if (!requestedLevel) {
+      return c.json({ error: 'سطح آزمون نامعتبر است؛ «ارشد» یا «دکتری».' }, 400);
     }
-    const path = getExamPath(body.level);
+    // سطح درخواست با پروفایل فعال تطبیق داده می‌شود؛ جلسهٔ سطح دیگر ساخته نمی‌شود.
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileLevel = selection?.examLevel ?? null;
+    if (profileLevel && profileLevel !== requestedLevel) {
+      return c.json(
+        {
+          error: `سطح پروفایل شما «${examLevelLabel(profileLevel)}» است و جلسهٔ «${examLevelLabel(requestedLevel)}» با آن نمی‌خواند؛ اول سطح پروفایل را درست کنید.`,
+          code: 'exam_level_mismatch',
+          profileExamLevel: profileLevel,
+        },
+        409,
+      );
+    }
+    const path = getExamPath(requestedLevel);
     if (path.serverSimulation !== 'available') {
       return c.json(
         { error: path.serverSimulationReason ?? 'شبیه‌سازی این سطح در سرور فعال نیست.', path },
@@ -1492,12 +1525,32 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'سال آزمون نامعتبر است.' }, 400);
     }
     const subGroupId = String(body.subGroupId ?? '');
+    // نخستین انتخاب صریح سطح، پروفایل ناقص را کامل می‌کند و در audit ثبت می‌شود.
+    if (selection && !profileLevel) {
+      await store.saveExamSelection(user.id, {
+        examYear: selection.examYear,
+        subGroupId: selection.subGroupId,
+        combinationCode: selection.combinationCode,
+        setCode: selection.setCode,
+        examLevel: requestedLevel,
+      });
+      store
+        .logAudit({
+          userId: user.id,
+          action: 'exam_level_inferred',
+          entityType: 'exam_selection',
+          entityId: `${selection.examYear}`,
+          details: { examLevel: requestedLevel, examYear },
+          sourceIp: c.req.header('x-forwarded-for') ?? null,
+        })
+        .catch((e) => console.error('[worker] audit log failed:', e));
+    }
     const state = await loadEngineState(user.id);
 
     let plan: ExamSessionPlan;
     try {
       plan = buildExamSessionPlan({
-        level: body.level,
+        level: requestedLevel,
         examYear,
         subGroupId,
         combinationCode:
@@ -1593,6 +1646,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         sections: plan.sections,
         officiality: plan.contentOfficiality,
         contentOrigins: plan.contentOrigins,
+        contentLevels: plan.contentLevels,
+        eligibility: plan.eligibilitySummary,
+        profileExamLevel: profileLevel ?? requestedLevel,
+        profileLevelSource: profileLevel ? 'profile' : selection ? 'inferred_from_request' : 'none',
       },
       items,
       disclosures: plan.disclosures,
