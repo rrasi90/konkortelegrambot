@@ -1,6 +1,6 @@
 {
  "note": "سند قبول/رد ورود سؤال از فایل‌های Word رسمی مالک (ارشد ۱۱۴۲، ۱۳۹۱ تا ۱۴۰۵).",
- "policy": "کلید جدول docx مبناست؛ توافق با شاهد رسمی قوت می‌گیرد، تعارض با verdict «docx_key» در known-key-conflicts ثبت می‌شود و نبود کلید در هر دو منبع NEEDS_SOURCE می‌ماند.",
+ "policy": "کلید جدول DOCX و شواهد رسمی بازیابی‌شده مبنای اصلی‌اند. پاسخ‌های منبع ثالث که صریحاً مدعی تطبیق با کلید رسمی‌اند، جدا از کلید مستقیم و پاسخ استنباطی ثبت می‌شوند. نبود همهٔ منابع = NEEDS_SOURCE.",
  "sources": [
   ".ael-work/exam-docx-import/staging-1391.json",
   ".ael-work/exam-docx-import/staging-1392.json",
@@ -1002,7 +1002,7 @@
    "candidates": 295,
    "accepted": 295,
    "docxKeys": 150,
-   "keylessCount": 42,
+   "keylessCount": 27,
    "rejected": {},
    "sectionMapping": [
     {
@@ -1101,7 +1101,8 @@
      "to": 295,
      "sectionId": "business_transportation"
     }
-   ]
+   ],
+   "sourceVerifiedKeyCount": 15
   },
   {
    "year": 1401,
@@ -2109,81 +2110,6 @@
   }
  ],
  "keylessQuestions": [
-  {
-   "id": "q.k1400.226",
-   "year": 1400,
-   "number": 226
-  },
-  {
-   "id": "q.k1400.227",
-   "year": 1400,
-   "number": 227
-  },
-  {
-   "id": "q.k1400.228",
-   "year": 1400,
-   "number": 228
-  },
-  {
-   "id": "q.k1400.229",
-   "year": 1400,
-   "number": 229
-  },
-  {
-   "id": "q.k1400.230",
-   "year": 1400,
-   "number": 230
-  },
-  {
-   "id": "q.k1400.231",
-   "year": 1400,
-   "number": 231
-  },
-  {
-   "id": "q.k1400.232",
-   "year": 1400,
-   "number": 232
-  },
-  {
-   "id": "q.k1400.233",
-   "year": 1400,
-   "number": 233
-  },
-  {
-   "id": "q.k1400.234",
-   "year": 1400,
-   "number": 234
-  },
-  {
-   "id": "q.k1400.235",
-   "year": 1400,
-   "number": 235
-  },
-  {
-   "id": "q.k1400.236",
-   "year": 1400,
-   "number": 236
-  },
-  {
-   "id": "q.k1400.237",
-   "year": 1400,
-   "number": 237
-  },
-  {
-   "id": "q.k1400.238",
-   "year": 1400,
-   "number": 238
-  },
-  {
-   "id": "q.k1400.239",
-   "year": 1400,
-   "number": 239
-  },
-  {
-   "id": "q.k1400.240",
-   "year": 1400,
-   "number": 240
-  },
   {
    "id": "q.k1400.255",
    "year": 1400,
@@ -3503,7 +3429,7 @@
    "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
    "sourceSha256": "2b1345b22b0a2ee38bbc6c99c27756a874ce31bbb6248426f78ad9335b424efb",
    "docxKeyCount": 150,
-   "keylessCount": 42,
+   "keylessCount": 27,
    "sections": [
     {
      "row": 1,
@@ -3617,7 +3543,8 @@
      "from": 266,
      "to": 295
     }
-   ]
+   ],
+   "sourceVerifiedKeyCount": 15
   },
   {
    "year": 1401,
@@ -4244,5 +4171,6 @@
     }
    ]
   }
- ]
+ ],
+ "sourceVerifiedAnswerKeyEvidencePath": "content/exam-key-evidence/master-answer-key-sources.json"
 }
