@@ -1125,7 +1125,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   app.get('/api/me', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);
-    return c.json({ user });
+    const candidateScope = await candidateTrackScope(user);
+    return c.json({
+      user: { ...user, activeTracks: candidateScope.tracks },
+      studyTracks: user.activeTracks,
+      candidateScope,
+    });
   });
 
   /* ---------- گزارش محتوا و پیام به ادمین از داخل مینی‌اپ ---------- */
@@ -1245,7 +1250,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const user = await currentUser(c);
     if (!user) return authError(c);
     const selection = await store.getActiveExamSelection(user.id);
-    return c.json({ selection });
+    const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
+    return c.json({ selection, candidateScope });
   });
 
   app.put('/api/exam-selection', async (c) => {
@@ -2905,7 +2911,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }).length;
     const wrongToday = todayAnswers.filter((a) => !a.isCorrect);
     return c.json({
-      user: { displayName: user.displayName, activeTracks: user.activeTracks },
+      user: { displayName: user.displayName, activeTracks: candidateScope.tracks },
+      studyTracks: user.activeTracks,
+      candidateScope,
       stats: {
         coins: stats.coins,
         streakDays: stats.streakDays,
