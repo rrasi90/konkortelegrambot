@@ -48,7 +48,7 @@ const notices: string[] = [];
 const normalize = (text: string): string => text.replace(/[\u200c\s]+/g, ' ').trim();
 
 const idSeen = new Set<string>();
-const stemSeenByBooklet = new Map<string, string>();
+const questionSeenByBooklet = new Map<string, string>();
 const stemScopes = new Map<string, Set<string>>();
 const numberSeen = new Set<string>();
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
@@ -185,10 +185,14 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
   }
 
   const stem = normalize(question.text ?? '');
-  const scopedStem = `${bookletScope}|${stem}`;
-  const previousInBooklet = stemSeenByBooklet.get(scopedStem);
-  if (previousInBooklet) violations.push(`متن سؤال تکراری در همان دفترچه: ${previousInBooklet} و ${question.id}`);
-  else stemSeenByBooklet.set(scopedStem, question.id);
+  const normalizedOptions = Array.isArray(question.options)
+    ? question.options.map((option) => normalize(option ?? '')).join('\\u241f')
+    : '';
+  const questionSignature = `${stem}\\u241e${normalizedOptions}`;
+  const scopedQuestion = `${bookletScope}|${questionSignature}`;
+  const previousInBooklet = questionSeenByBooklet.get(scopedQuestion);
+  if (previousInBooklet) violations.push(`متن و گزینه‌های سؤال عیناً تکراری در همان دفترچه: ${previousInBooklet} و ${question.id}`);
+  else questionSeenByBooklet.set(scopedQuestion, question.id);
 
   const scopesForStem = stemScopes.get(stem) ?? new Set<string>();
   if (scopesForStem.size > 0 && !scopesForStem.has(bookletScope)) crossBookletStemReuseCount += 1;
@@ -308,23 +312,39 @@ console.log(`  سؤال ثبت‌شده: ${doctorate.available} — دفترچه
 console.log('== کلید ==');
 const realKeys = CLIENT_BANK_ANSWER_KEYS.filter((k) => !k.id.startsWith('sec.'));
 const derivedKeyCount = realKeys.filter((k) => k.bank === 'examArchiveDerived').length;
-const officialArchiveKeyCount = realKeys.filter((k) => k.bank === 'examArchiveImported' || k.bank === 'examArchivePersian' || k.bank === 'examArchiveConfirmed' || k.bank === 'examArchiveDocx').length;
 const sourceVerifiedKeyCount = realKeys.filter((k) => k.bank === 'examArchiveSourceVerified').length;
+const phdKeySidecarPath = join(root, 'apps', 'worker', 'src', 'data', 'exam-phd-docx-keys.json');
+const phdKeySidecar = existsSync(phdKeySidecarPath)
+  ? (JSON.parse(readFileSync(phdKeySidecarPath, 'utf8')) as { keys: Record<string, { source?: string }> }).keys
+  : {};
+const hostedPhdKeyCount = Object.values(phdKeySidecar).filter((key) => key.source?.startsWith('external-published-answer-key:')).length;
+const archiveKeyCount = realKeys.filter((k) => k.bank === 'examArchiveImported' || k.bank === 'examArchivePersian' || k.bank === 'examArchiveConfirmed' || k.bank === 'examArchiveDocx' || k.bank === 'examArchivePhdDocx').length;
+const directOfficialArchiveKeyCount = archiveKeyCount - hostedPhdKeyCount;
 console.log(`  کلید سمت سرور: ${CLIENT_BANK_ANSWER_KEYS.length} — سؤال بانک سالی: ${YEARLY_KONKOR_QUESTIONS.length}`);
-console.log(`  دو شمارش جدا: کلید رسمی ${officialArchiveKeyCount} — کلید استنباطی ${derivedKeyCount}`);
+console.log(`  کلیدهای مستقیم DOCX/شاهد رسمی: ${directOfficialArchiveKeyCount}`);
+console.log(`  پاسخ‌نامهٔ منتشرشدهٔ دکتری (نسخهٔ میزبانی‌شده): ${hostedPhdKeyCount}`);
 console.log(`  کلید از منبع ثالثِ مدعی تطبیق با کلید رسمی: ${sourceVerifiedKeyCount}`);
+console.log(`  کلید استنباطی فعال در رجیستری: ${derivedKeyCount}`);
 const derivedEvidenceFile = join(evidenceDir, 'derived-keys.json');
-const derivedEvidenceCount = existsSync(derivedEvidenceFile)
-  ? Object.keys((JSON.parse(readFileSync(derivedEvidenceFile, 'utf8')) as { keys: Record<string, unknown> }).keys).length
-  : 0;
+const derivedEvidence = existsSync(derivedEvidenceFile)
+  ? (JSON.parse(readFileSync(derivedEvidenceFile, 'utf8')) as { keys: Record<string, unknown> }).keys
+  : {};
+const derivedEvidenceCount = Object.keys(derivedEvidence).length;
+const registeredById = new Map(realKeys.map((key) => [key.id, key]));
+const supersededDerivedEvidenceIds = Object.keys(derivedEvidence).filter((id) => {
+  const registered = registeredById.get(id);
+  return registered !== undefined && registered.bank !== 'examArchiveDerived';
+});
+const missingDerivedEvidenceIds = Object.keys(derivedEvidence).filter((id) => !registeredById.has(id));
 const confirmedEvidenceFile = join(evidenceDir, 'derived-confirmed.json');
 const confirmedEvidenceCount = existsSync(confirmedEvidenceFile)
   ? Object.keys((JSON.parse(readFileSync(confirmedEvidenceFile, 'utf8')) as { keys: Record<string, unknown> }).keys).length
   : 0;
 const confirmedRegistryCount = realKeys.filter((k) => k.bank === 'examArchiveConfirmed').length;
-console.log(`  شواهد استنتاج: ${derivedEvidenceCount} کلید بدون پاسخنامه + ${confirmedEvidenceCount} تأیید رسمیِ مستقل`);
-if (derivedEvidenceCount !== derivedKeyCount) {
-  violations.push(`شمارش شواهد استنتاج (${derivedEvidenceCount}) با رجیستری (${derivedKeyCount}) نمی‌خواند`);
+console.log(`  شواهد استنتاج: ${derivedEvidenceCount} کلید بدون پاسخنامه؛ ${derivedKeyCount} فعال و ${supersededDerivedEvidenceIds.length} جایگزین‌شده با منبع قوی‌تر`);
+console.log(`  تأیید رسمی مستقل: ${confirmedEvidenceCount}`);
+if (missingDerivedEvidenceIds.length > 0 || derivedEvidenceCount !== derivedKeyCount + supersededDerivedEvidenceIds.length) {
+  violations.push(`ناهمخوانی شواهد استنتاج: ${derivedEvidenceCount} شاهد؛ ${derivedKeyCount} فعال، ${supersededDerivedEvidenceIds.length} جایگزین‌شده، ${missingDerivedEvidenceIds.length} شناسهٔ بدون رجیستری`);
 }
 if (confirmedEvidenceCount !== confirmedRegistryCount) {
   violations.push(`شمارش تأییدهای رسمی (${confirmedEvidenceCount}) با رجیستری (${confirmedRegistryCount}) نمی‌خواند`);
