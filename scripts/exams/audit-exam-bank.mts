@@ -346,7 +346,7 @@ for (const level of ['ارشد', 'دکتری'] as const) {
 if (violations.length > 0) {
   const missingKeyViolations = violations.filter((item) => item.startsWith('کلید سمت سرور ندارد:'));
   const structuralViolations = violations.filter((item) => !item.startsWith('کلید سمت سرور ندارد:'));
-  console.error(`\\n[خطا] ${violations.length} نقض (${missingKeyViolations.length} کلید مفقود، ${structuralViolations.length} خطای ساختاری/محتوایی):`);
+  console.error(`\n[خطا] ${violations.length} نقض (${missingKeyViolations.length} کلید مفقود، ${structuralViolations.length} خطای ساختاری/محتوایی):`);
   for (const violation of structuralViolations) console.error(`  - ${violation}`);
   console.error('  برای جلوگیری از خروجی حجیم، شناسه‌های فاقد کلید فقط در خلاصهٔ مقطع و نمونه‌های بالا نمایش داده شدند.');
   process.exit(1);
