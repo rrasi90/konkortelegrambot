@@ -1,6 +1,6 @@
 {
  "note": "سند قبول/رد ورود سؤال از فایل‌های Word رسمی مالک (ارشد ۱۱۴۲، ۱۳۹۱ تا ۱۴۰۵).",
- "policy": "کلید مستقیم DOCX/شاهد رسمی در اولویت است؛ سپس پاسخ منبع ثالث سؤال‌به‌سؤال و در مرحلهٔ بعد داوری مستقل با استدلال و منبع تخصصی جداگانه ثبت می‌شود. موارد بدون شواهد کافی NEEDS_SOURCE باقی می‌مانند.",
+ "policy": "کلید DOCX و شاهد رسمی اولویت دارند؛ پاسخ‌های ثالث سؤال‌به‌سؤال یا سؤال عیناً متناظر بین سال‌ها با نگاشت مجدد شمارهٔ گزینه ثبت می‌شوند؛ داوری مستقل در sidecar استنباطی و جداگانه است. همهٔ کلیدها provenance دارند.",
  "sources": [
   ".ael-work/exam-docx-import/staging-1391.json",
   ".ael-work/exam-docx-import/staging-1392.json",
@@ -1002,7 +1002,7 @@
    "candidates": 295,
    "accepted": 295,
    "docxKeys": 150,
-   "keylessCount": 1,
+   "keylessCount": 0,
    "rejected": {},
    "sectionMapping": [
     {
@@ -1102,7 +1102,7 @@
      "sectionId": "business_transportation"
     }
    ],
-   "sourceVerifiedKeyCount": 34,
+   "sourceVerifiedKeyCount": 35,
    "independentlyAdjudicatedKeyCount": 7
   },
   {
@@ -2113,13 +2113,7 @@
    "evidenceKey": 2
   }
  ],
- "keylessQuestions": [
-  {
-   "id": "q.k1400.293",
-   "year": 1400,
-   "number": 293
-  }
- ],
+ "keylessQuestions": [],
  "bookletFacts": [
   {
    "year": 1391,
@@ -3248,7 +3242,7 @@
    "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
    "sourceSha256": "2b1345b22b0a2ee38bbc6c99c27756a874ce31bbb6248426f78ad9335b424efb",
    "docxKeyCount": 150,
-   "keylessCount": 1,
+   "keylessCount": 0,
    "sections": [
     {
      "row": 1,
@@ -3363,7 +3357,7 @@
      "to": 295
     }
    ],
-   "sourceVerifiedKeyCount": 34,
+   "sourceVerifiedKeyCount": 35,
    "independentlyAdjudicatedKeyCount": 7
   },
   {
