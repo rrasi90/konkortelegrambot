@@ -18,7 +18,7 @@ export interface CandidateExamSelection {
 export interface CandidateTrackScope {
   tracks: TrackId[];
   source: 'exam_selection' | 'study_tracks';
-  completeness: 'mapped' | 'shared_only_pending_mapping';
+  completeness: 'mapped' | 'partial_mapping' | 'shared_only_pending_mapping';
   subGroupId: string | null;
 }
 
