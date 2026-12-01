@@ -33,6 +33,28 @@
         "q.k1400.240": "https://konkurstudy.ir/questions/mgacc-0080-subscribed-common-stock-paid-plus-unpaid"
       },
       "verificationNote": "پاسخ‌های گزینه‌ای مستقیماً از صفحهٔ هر سؤال خوانده شده‌اند. توضیح ناشر دربارهٔ تطبیق با کلید رسمی، ادعای منبع ثالث است؛ نسخهٔ PDF مستقیم کلید سنجش در این مرحله بازیابی نشد."
+    },
+    "konkurstudy-1402-management-accounting-answers": {
+      "title": "سؤالات حسابداری مالی و صنعتی کنکور ارشد مدیریت ۱۴۰۲ با پاسخ تشریحی",
+      "domain": "konkurstudy.ir",
+      "url": "https://konkurstudy.ir/konkurs/management/1402",
+      "retrievedAt": "2026-12-01",
+      "evidenceStatus": "third_party_question_level_solution_claims_verified_against_official_sanjesh_key",
+      "issuerClaim": "صفحهٔ اصلی مجموعه اعلام می‌کند پاسخ‌های تشریحی هر سؤال با کلید رسمی سازمان سنجش تطبیق داده شده‌اند. پنج صفحهٔ سؤال به‌صورت جداگانه باز و پاسخ و گزینه‌ها با متن و گزینه‌های فایل Word مخزن تطبیق داده شدند.",
+      "bookletIdentity": {
+        "examCode": "1142",
+        "year": 1402,
+        "bookletControlCode": "818C",
+        "questionCount": 285
+      },
+      "questionUrls": {
+        "q.k1402.226": "https://konkurstudy.ir/questions/mgacc-0046-conversion-cost-direct-labour-plus-overh",
+        "q.k1402.227": "https://konkurstudy.ir/questions/mgacc-0047-variable-cost-consumed-materials",
+        "q.k1402.228": "https://konkurstudy.ir/questions/mgacc-0048-inventory-shortage-credit-materials-cont",
+        "q.k1402.229": "https://konkurstudy.ir/questions/mgacc-0049-recover-direct-labour-prime-conversion-t",
+        "q.k1402.230": "https://konkurstudy.ir/questions/mgacc-0050-electricity-mixed-cost-fixed-plus-variab"
+      },
+      "verificationNote": "منبع ثالث، نه فایل مستقیم پاسخ‌نامهٔ سازمان سنجش. پاسخ هر پنج سؤال از صفحهٔ جزئی همان سؤال خوانده شده و متن و گزینه‌ها با بانک مقایسه شده است."
     }
   },
   "keys": {
@@ -110,6 +132,31 @@
       "answerOption": 3,
       "sourceId": "konkurstudy-1400-management-key-aligned",
       "sourceUrl": "https://konkurstudy.ir/questions/mgacc-0080-subscribed-common-stock-paid-plus-unpaid"
+    },
+    "q.k1402.226": {
+      "answerOption": 1,
+      "sourceId": "konkurstudy-1402-management-accounting-answers",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgacc-0046-conversion-cost-direct-labour-plus-overh"
+    },
+    "q.k1402.227": {
+      "answerOption": 3,
+      "sourceId": "konkurstudy-1402-management-accounting-answers",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgacc-0047-variable-cost-consumed-materials"
+    },
+    "q.k1402.228": {
+      "answerOption": 2,
+      "sourceId": "konkurstudy-1402-management-accounting-answers",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgacc-0048-inventory-shortage-credit-materials-cont"
+    },
+    "q.k1402.229": {
+      "answerOption": 3,
+      "sourceId": "konkurstudy-1402-management-accounting-answers",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgacc-0049-recover-direct-labour-prime-conversion-t"
+    },
+    "q.k1402.230": {
+      "answerOption": 4,
+      "sourceId": "konkurstudy-1402-management-accounting-answers",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgacc-0050-electricity-mixed-cost-fixed-plus-variab"
     }
   }
 }
