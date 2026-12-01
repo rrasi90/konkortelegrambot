@@ -1002,7 +1002,7 @@
    "candidates": 295,
    "accepted": 295,
    "docxKeys": 150,
-   "keylessCount": 12,
+   "keylessCount": 9,
    "rejected": {},
    "sectionMapping": [
     {
@@ -1102,7 +1102,7 @@
      "sectionId": "business_transportation"
     }
    ],
-   "sourceVerifiedKeyCount": 30
+   "sourceVerifiedKeyCount": 34
   },
   {
    "year": 1401,
@@ -1552,7 +1552,7 @@
    "candidates": 285,
    "accepted": 285,
    "docxKeys": 284,
-   "keylessCount": 1,
+   "keylessCount": 0,
    "rejected": {},
    "sectionMapping": [
     {
@@ -1651,7 +1651,8 @@
      "to": 285,
      "sectionId": "business_transportation"
     }
-   ]
+   ],
+   "sourceVerifiedKeyCount": 1
   }
  ],
  "keyConflicts": [
@@ -2128,29 +2129,9 @@
    "number": 269
   },
   {
-   "id": "q.k1400.285",
-   "year": 1400,
-   "number": 285
-  },
-  {
    "id": "q.k1400.287",
    "year": 1400,
    "number": 287
-  },
-  {
-   "id": "q.k1400.288",
-   "year": 1400,
-   "number": 288
-  },
-  {
-   "id": "q.k1400.289",
-   "year": 1400,
-   "number": 289
-  },
-  {
-   "id": "q.k1400.291",
-   "year": 1400,
-   "number": 291
   },
   {
    "id": "q.k1400.292",
@@ -2171,11 +2152,6 @@
    "id": "q.k1400.295",
    "year": 1400,
    "number": 295
-  },
-  {
-   "id": "q.k1405.244",
-   "year": 1405,
-   "number": 244
   }
  ],
  "bookletFacts": [
@@ -3306,7 +3282,7 @@
    "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
    "sourceSha256": "2b1345b22b0a2ee38bbc6c99c27756a874ce31bbb6248426f78ad9335b424efb",
    "docxKeyCount": 150,
-   "keylessCount": 12,
+   "keylessCount": 9,
    "sections": [
     {
      "row": 1,
@@ -3421,7 +3397,7 @@
      "to": 295
     }
    ],
-   "sourceVerifiedKeyCount": 30
+   "sourceVerifiedKeyCount": 34
   },
   {
    "year": 1401,
@@ -3934,7 +3910,7 @@
    "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1405_319A.docx",
    "sourceSha256": "e0077078596ffc7fb751b98e78a9c42ce94d9e87e07def5ce387c316d94503e5",
    "docxKeyCount": 284,
-   "keylessCount": 1,
+   "keylessCount": 0,
    "sections": [
     {
      "row": 1,
@@ -4048,7 +4024,8 @@
      "from": 256,
      "to": 285
     }
-   ]
+   ],
+   "sourceVerifiedKeyCount": 1
   }
  ],
  "sourceVerifiedAnswerKeyEvidencePath": "content/exam-key-evidence/master-answer-key-sources.json",
