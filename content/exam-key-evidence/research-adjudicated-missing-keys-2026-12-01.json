@@ -1,0 +1,716 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01",
+  "title": "Independent research adjudication of all missing master's answer keys",
+  "policy": "correctOption is zero-based as in exam-docx-keys.json; correctOptionNumber is one-based for human review. Third-party answer pages are not represented as primary Sanjesh documents.",
+  "totals": {
+    "previouslyMissing": 53,
+    "adjudicatedAndAdded": 53,
+    "remainingMissingMaster": 0,
+    "byYear": {
+      "1400": 42,
+      "1402": 10,
+      "1405": 1
+    }
+  },
+  "notes": [
+    "Question 1400/255 has a source-text discrepancy: the repository extraction says LBD/10 while the referenced technical source uses 0.9×LBD. The answer option is clear, but the stem requires source-layer correction.",
+    "All new keys remain server-side only (R-036)."
+  ],
+  "items": [
+    {
+      "id": "q.k1400.226",
+      "year": 1400,
+      "questionNumber": 226,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0085-sociological-entrepreneurship-approaches"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.227",
+      "year": 1400,
+      "questionNumber": 227,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0086-entrepreneurial-independence-self-employ"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.228",
+      "year": 1400,
+      "questionNumber": 228,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0087-venture-growth-strategy-reconfiguration"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.229",
+      "year": 1400,
+      "questionNumber": 229,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0088-dealership-entry-capital-requirement"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.230",
+      "year": 1400,
+      "questionNumber": 230,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0089-timmons-opportunity-resources-team-leade"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.231",
+      "year": 1400,
+      "questionNumber": 231,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0090-venture-entry-self-realization-motivatio"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.232",
+      "year": 1400,
+      "questionNumber": 232,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0091-strategic-entrepreneurship-turbulent-env"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.233",
+      "year": 1400,
+      "questionNumber": 233,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0092-positive-mental-states-time-varying-perf"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.234",
+      "year": 1400,
+      "questionNumber": 234,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0093-growth-founder-to-management-team-leader"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.235",
+      "year": 1400,
+      "questionNumber": 235,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgent-0094-opportunity-discovery-information-prior-"
+      ],
+      "rationale": "پاسخ منتشرشده برای همین سؤال با متن و گزینه‌های دفترچه تطبیق داده شد."
+    },
+    {
+      "id": "q.k1400.236",
+      "year": 1400,
+      "questionNumber": 236,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgacc-0076-common-share-subscriptions-receivable-co"
+      ],
+      "rationale": "پاسخ صفحه سؤال با متن و گزینه‌های دفترچه تطبیق داده شد؛ قواعد حسابداری و ماده قانونی مرتبط نیز کنترل شد."
+    },
+    {
+      "id": "q.k1400.237",
+      "year": 1400,
+      "questionNumber": 237,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgacc-0077-joint-stock-minimum-annual-dividend"
+      ],
+      "rationale": "پاسخ صفحه سؤال با متن و گزینه‌های دفترچه تطبیق داده شد؛ قواعد حسابداری و ماده قانونی مرتبط نیز کنترل شد."
+    },
+    {
+      "id": "q.k1400.238",
+      "year": 1400,
+      "questionNumber": 238,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgacc-0078-partnership-general-reserve-partners-dec"
+      ],
+      "rationale": "پاسخ صفحه سؤال با متن و گزینه‌های دفترچه تطبیق داده شد؛ قواعد حسابداری و ماده قانونی مرتبط نیز کنترل شد."
+    },
+    {
+      "id": "q.k1400.239",
+      "year": 1400,
+      "questionNumber": 239,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgacc-0079-supervision-cost-step-behaviour"
+      ],
+      "rationale": "پاسخ صفحه سؤال با متن و گزینه‌های دفترچه تطبیق داده شد؛ قواعد حسابداری و ماده قانونی مرتبط نیز کنترل شد."
+    },
+    {
+      "id": "q.k1400.240",
+      "year": 1400,
+      "questionNumber": 240,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgacc-0080-subscribed-common-stock-paid-plus-unpaid"
+      ],
+      "rationale": "پاسخ صفحه سؤال با متن و گزینه‌های دفترچه تطبیق داده شد؛ قواعد حسابداری و ماده قانونی مرتبط نیز کنترل شد."
+    },
+    {
+      "id": "q.k1400.255",
+      "year": 1400,
+      "questionNumber": 255,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgtrn-0091-bulk-cargo-lower-hold-mass-limit-09-lbd",
+        "https://www.imo.org/en/OurWork/Safety/Pages/GrainCode.aspx"
+      ],
+      "rationale": "قاعده 0.9×LBD نشانگر حداکثر تناژ بار در فضای بار است. متن واردشده به مخزن LBD/10 نشان می‌دهد و اختلاف متن منبع در گزارش علامت‌گذاری شده است."
+    },
+    {
+      "id": "q.k1400.256",
+      "year": 1400,
+      "questionNumber": 256,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://www.jrtt.go.jp/english/asset/Summary03.pdf"
+      ],
+      "rationale": "Seikan با طول 53.85 کیلومتر طولانی‌ترین تونل ریلی دارای بخش زیر دریا است."
+    },
+    {
+      "id": "q.k1400.257",
+      "year": 1400,
+      "questionNumber": 257,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://www.ocimf.org/document-libary/96-inert-gas-systems-the-use-of-inert-gas-for-the-carriage-of-flammable-oil-cargoes/file"
+      ],
+      "rationale": "گاز خنثی با پایین نگه‌داشتن اکسیژن مخزن، فضای غیرقابل‌اشتعال ایجاد می‌کند."
+    },
+    {
+      "id": "q.k1400.258",
+      "year": 1400,
+      "questionNumber": 258,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgtrn-0093-deep-tank-ballast-liquid-and-dry-bulk-co"
+      ],
+      "rationale": "Deep Tank برای بالاست و حمل محموله‌های مایع و در بعضی کشتی‌ها محموله خشک به کار می‌رود."
+    },
+    {
+      "id": "q.k1400.259",
+      "year": 1400,
+      "questionNumber": 259,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://www.law.cornell.edu/cfr/text/46/42.13-30"
+      ],
+      "rationale": "WNA برای کشتی‌های حداکثر 100 متر در ناحیه زمستانی اطلس شمالی به کار می‌رود."
+    },
+    {
+      "id": "q.k1400.260",
+      "year": 1400,
+      "questionNumber": 260,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://law.resource.org/pub/in/bis/S08/is.6549.1972.pdf",
+        "https://konkurstudy.ir/questions/mgtrn-0095-ramshorn-double-hook-lifting-gear"
+      ],
+      "rationale": "Ramshorn قلاب دوشاخه برای عملیات بلندکردن بار است."
+    },
+    {
+      "id": "q.k1400.261",
+      "year": 1400,
+      "questionNumber": 261,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.193%2879%29.pdf#page=8"
+      ],
+      "rationale": "زاویه سکون، زاویه سطح افقی با شیب توده ماده دانه‌ای آزادرو است."
+    },
+    {
+      "id": "q.k1400.262",
+      "year": 1400,
+      "questionNumber": 262,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://www.iqytechnicalcollege.com/MarE106%20Seamanship_Techniques_2E.pdf#page=163"
+      ],
+      "rationale": "Spar ceiling کالا را از تماس مستقیم با بدنه فولادی و رطوبت دیواره دور نگه می‌دارد."
+    },
+    {
+      "id": "q.k1400.263",
+      "year": 1400,
+      "questionNumber": 263,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://tc.canada.ca/en/dangerous-goods/safety-awareness-materials-faq/industry/dangerous-goods-marks/dangerous-goods-marks-classes-description"
+      ],
+      "rationale": "گاز غیرقابل‌اشتعال و غیرسمی در طبقه 2.2 از کلاس 2 قرار دارد."
+    },
+    {
+      "id": "q.k1400.264",
+      "year": 1400,
+      "questionNumber": 264,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://maritimesafetyinnovationlab.org/timber-cargo/",
+        "https://www.law.cornell.edu/cfr/text/46/42.13-30"
+      ],
+      "rationale": "LWNA در Timber Loadline در همان تراز WNA قرار می‌گیرد."
+    },
+    {
+      "id": "q.k1400.265",
+      "year": 1400,
+      "questionNumber": 265,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://www.imo.org/en/OurWork/Safety/Pages/GrainCode.aspx"
+      ],
+      "rationale": "دیواره‌های طولی و تقسیم‌کننده‌ها برای محدود کردن جابه‌جایی بار فله‌ای به کار می‌روند."
+    },
+    {
+      "id": "q.k1400.266",
+      "year": 1400,
+      "questionNumber": 266,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgthr-0242-planning-hierarchy-strategic-to-operatio",
+        "https://fadak.ir/fa/Article/1000541"
+      ],
+      "rationale": "برنامه عملیاتی جزئیات اجرای برنامه استراتژیک را مشخص می‌کند."
+    },
+    {
+      "id": "q.k1400.267",
+      "year": 1400,
+      "questionNumber": 267,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgctm-0045-indirect-derived-demand-energy-storage-a"
+      ],
+      "rationale": "انرژی، انبارداری و اسکان هر سه در این سؤال به‌عنوان تقاضای مشتق‌شده غیرمستقیم مطرح‌اند."
+    },
+    {
+      "id": "q.k1400.268",
+      "year": 1400,
+      "questionNumber": 268,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://fadak.ir/fa/Article/1000541"
+      ],
+      "rationale": "برنامه‌ریزی عملیاتی در افق کوتاه‌مدت انجام می‌شود."
+    },
+    {
+      "id": "q.k1400.269",
+      "year": 1400,
+      "questionNumber": 269,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/transport-development-waves/"
+      ],
+      "rationale": "موج پنجم تحول حمل‌ونقل با فرودگاه‌ها و کشتی‌های کانتینری شناخته می‌شود."
+    },
+    {
+      "id": "q.k1400.270",
+      "year": 1400,
+      "questionNumber": 270,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://catalogimages.wiley.com/images/db/pdf/9781119620679.excerpt.pdf#page=22"
+      ],
+      "rationale": "مهارت انسانی در مدل کاتز توانایی همکاری مؤثر با دیگران است."
+    },
+    {
+      "id": "q.k1400.285",
+      "year": 1400,
+      "questionNumber": 285,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgtrn-0002-suez-canal-percentage-distance-saving-by"
+      ],
+      "rationale": "کاهش مسیر لندن–بمبئی حدود 41٪ و لندن–شانگهای حدود 32٪ است."
+    },
+    {
+      "id": "q.k1400.286",
+      "year": 1400,
+      "questionNumber": 286,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://fadak.ir/fa/Article/1000541"
+      ],
+      "rationale": "سازمان به‌عنوان خرده‌سیستم جامعه از نظام ارزشی جامعه اثر می‌پذیرد."
+    },
+    {
+      "id": "q.k1400.287",
+      "year": 1400,
+      "questionNumber": 287,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://dgg.bam.de/dgginfo/detailinfo/rid/2jk48rcn?lang=en"
+      ],
+      "rationale": "برچسب با نوارهای عمودی و نماد باتری، برچسب 9A از کلاس 9 است."
+    },
+    {
+      "id": "q.k1400.288",
+      "year": 1400,
+      "questionNumber": 288,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1400"
+      ],
+      "rationale": "پاسخ صفحه سالانه با متن سؤال درباره هزینه بالای راهنمای مکتوب تطبیق داده شد؛ گزینه ارتباط شفاهی است."
+    },
+    {
+      "id": "q.k1400.289",
+      "year": 1400,
+      "questionNumber": 289,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/transport-development-waves/"
+      ],
+      "rationale": "راه‌آهن مکانیکی و موتور بخار از تحولات انقلاب صنعتی‌اند."
+    },
+    {
+      "id": "q.k1400.290",
+      "year": 1400,
+      "questionNumber": 290,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://onlinelibrary.wiley.com/doi/full/10.1111/joms.12960"
+      ],
+      "rationale": "در وابستگی ترتیبی، خروجی یک واحد ورودی واحد بعدی می‌شود."
+    },
+    {
+      "id": "q.k1400.291",
+      "year": 1400,
+      "questionNumber": 291,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/transport-development-waves/"
+      ],
+      "rationale": "کانال‌های سوئز و پاناما در عصر ظهور سیستم‌های حمل‌ونقل مدرن قرار می‌گیرند."
+    },
+    {
+      "id": "q.k1400.292",
+      "year": 1400,
+      "questionNumber": 292,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://journals.aom.org/doi/10.5465/AMR.1982.4285427"
+      ],
+      "rationale": "مدیریت علمی تیلور بر افزایش کارایی از طریق مطالعه کار و استانداردسازی متمرکز است."
+    },
+    {
+      "id": "q.k1400.293",
+      "year": 1400,
+      "questionNumber": 293,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1400"
+      ],
+      "rationale": "مالیات بر سوخت و وسایل نقلیه از هزینه‌ها و عوارض حمل‌ونقل جاده‌ای است."
+    },
+    {
+      "id": "q.k1400.294",
+      "year": 1400,
+      "questionNumber": 294,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://fadak.ir/fa/Article/1000541"
+      ],
+      "rationale": "فلسفه برنامه‌ریزی شامل تعهد به اقدام و جهت‌گیری آینده‌نگر است."
+    },
+    {
+      "id": "q.k1400.295",
+      "year": 1400,
+      "questionNumber": 295,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://www.monash.edu/business/marketing/marketing-dictionary/n/negative-demand"
+      ],
+      "rationale": "تقاضای منفی یعنی مصرف‌کننده محصول را نمی‌خواهد و حتی برای اجتناب از آن هزینه می‌کند."
+    },
+    {
+      "id": "q.k1402.226",
+      "year": 1402,
+      "questionNumber": 226,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1402"
+      ],
+      "rationale": "پاسخ منتشرشده سؤال حسابداری با گزینه‌های دفترچه تطبیق داده شد؛ محاسبه سؤال 229 نیز مستقل کنترل شد."
+    },
+    {
+      "id": "q.k1402.227",
+      "year": 1402,
+      "questionNumber": 227,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1402"
+      ],
+      "rationale": "پاسخ منتشرشده سؤال حسابداری با گزینه‌های دفترچه تطبیق داده شد؛ محاسبه سؤال 229 نیز مستقل کنترل شد."
+    },
+    {
+      "id": "q.k1402.228",
+      "year": 1402,
+      "questionNumber": 228,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1402"
+      ],
+      "rationale": "پاسخ منتشرشده سؤال حسابداری با گزینه‌های دفترچه تطبیق داده شد؛ محاسبه سؤال 229 نیز مستقل کنترل شد."
+    },
+    {
+      "id": "q.k1402.229",
+      "year": 1402,
+      "questionNumber": 229,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1402"
+      ],
+      "rationale": "پاسخ منتشرشده سؤال حسابداری با گزینه‌های دفترچه تطبیق داده شد؛ محاسبه سؤال 229 نیز مستقل کنترل شد."
+    },
+    {
+      "id": "q.k1402.230",
+      "year": 1402,
+      "questionNumber": 230,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1402"
+      ],
+      "rationale": "پاسخ منتشرشده سؤال حسابداری با گزینه‌های دفترچه تطبیق داده شد؛ محاسبه سؤال 229 نیز مستقل کنترل شد."
+    },
+    {
+      "id": "q.k1402.256",
+      "year": 1402,
+      "questionNumber": 256,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "independent_textbook_adjudication",
+      "sources": [
+        "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/practice-standard-scheduling.pdf?v=c7ca2721-8c26-4e07-ba47-069d0987bc0c#page=28"
+      ],
+      "rationale": "PERT عدم‌قطعیت مدت فعالیت را با سه برآورد خوش‌بینانه، محتمل‌ترین و بدبینانه مدل می‌کند."
+    },
+    {
+      "id": "q.k1402.257",
+      "year": 1402,
+      "questionNumber": 257,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/konkurs/management/1402"
+      ],
+      "rationale": "مدیران عملیاتی بیشتر با تصمیم‌های تکراری و اطلاعات نسبتاً قطعی روبه‌رو هستند."
+    },
+    {
+      "id": "q.k1402.258",
+      "year": 1402,
+      "questionNumber": 258,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgtrn-0070-multimodal-single-contract-versus-interm"
+      ],
+      "rationale": "حمل‌ونقل چندوجهی چند شیوه حمل را تحت یک قرارداد واحد پوشش می‌دهد."
+    },
+    {
+      "id": "q.k1402.259",
+      "year": 1402,
+      "questionNumber": 259,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://fadak.ir/fa/Article/1000541"
+      ],
+      "rationale": "رویه، جریان و توالی عملیات را مشخص می‌کند."
+    },
+    {
+      "id": "q.k1402.260",
+      "year": 1402,
+      "questionNumber": 260,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "independent_textbook_adjudication",
+      "sources": [
+        "https://modiranyekta.ir/wp-content/uploads/2025/02/%D8%A7%D8%B5%D9%88%D9%84-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%8C-%D8%B9%D9%84%DB%8C-%D8%B1%D8%B6%D8%A7%D8%A6%DB%8C%D8%A7%D9%86.pdf#page=38"
+      ],
+      "rationale": "تعریف تفکر سببی/علی در کتاب اصول مدیریت علی رضائیان با عبارت سؤال منطبق است."
+    },
+    {
+      "id": "q.k1405.244",
+      "year": 1405,
+      "questionNumber": 244,
+      "correctOption": 0,
+      "correctOptionNumber": 1,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        null,
+        "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/transport-development-waves/"
+      ],
+      "rationale": "کانال‌های سوئز و پاناما در طبقه‌بندی تحول حمل‌ونقل به عصر ظهور سیستم‌های حمل‌ونقل مدرن تعلق دارند."
+    }
+  ]
+}
