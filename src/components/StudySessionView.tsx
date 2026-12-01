@@ -53,7 +53,7 @@ interface StudySessionViewProps {
     selectedOption: number | null;
     confidence: 'high' | 'low';
     responseTimeMs: number;
-  }) => Promise<{ report: RippleReport; snapshot: SnapshotForRollback; reveal?: { correctOption: number; explanation: string; trapNote: string; keySource?: 'official' | 'derived' }; reviewCard?: MistakeReviewOutcome | null }>;
+  }) => Promise<{ report: RippleReport; snapshot: SnapshotForRollback; reveal?: { correctOption: number; acceptedCorrectOptions?: number[]; explanation: string; trapNote: string; keySource?: 'official' | 'derived' }; reviewCard?: MistakeReviewOutcome | null }>;
   onRollbackSlip: (snapshot: SnapshotForRollback, report: RippleReport) => RippleReport;
   onRateLessonInSession: (nodeId: string, rating: 1 | 2 | 3 | 4 | 5) => string;
   onDismissNonQuestionCard: (cardId: string) => void;
@@ -101,7 +101,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
   const [isFinished, setIsFinished] = useState(false);
   const [confidence, setConfidence] = useState<'high' | 'low'>('high');
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
-  const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; explanation: string; trapNote: string; keySource?: 'official' | 'derived' }>>({});
+  const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; acceptedCorrectOptions?: number[]; explanation: string; trapNote: string; keySource?: 'official' | 'derived' }>>({});
   const [gradingNotice, setGradingNotice] = useState<string | null>(null);
   const [reviewNotice, setReviewNotice] = useState<string | null>(null);
   const [mistakeReasonSaved, setMistakeReasonSaved] = useState<MistakeErrorType | null>(null);
@@ -226,7 +226,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
     setSelectedOption(choice);
 
     void (async () => {
-    let reveal: { correctOption: number; explanation: string; trapNote: string; keySource?: 'official' | 'derived' } | undefined;
+    let reveal: { correctOption: number; acceptedCorrectOptions?: number[]; explanation: string; trapNote: string; keySource?: 'official' | 'derived' } | undefined;
     try {
       const out = await onSubmitAnswer({
       card: currentCard,
@@ -779,7 +779,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
           <div className="space-y-2.5">
             {question.options.map((opt, idx) => {
               const isSelected = selectedOption === idx;
-              const isCorrectOption = idx === activeReveal?.correctOption;
+              const isCorrectOption = (activeReveal?.acceptedCorrectOptions ?? (activeReveal ? [activeReveal.correctOption] : [])).includes(idx);
 
               let optionStyle =
                 'bg-slate-50/70 dark:bg-slate-800/45 border-slate-200/90 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-400 text-slate-800 dark:text-slate-200';
@@ -930,7 +930,14 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-slate-200/70 dark:border-slate-700/70">
                   <div className="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
                     <BookOpen className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
-                    <span>پاسخ تشریحی کامل (گزینه صحیح: گزینه {(activeReveal?.correctOption ?? 0) + 1})</span>
+                    <span>
+                      {(() => {
+                        const accepted = activeReveal?.acceptedCorrectOptions ?? [activeReveal?.correctOption ?? 0];
+                        return accepted.length > 1
+                          ? `پاسخ تشریحی کامل (گزینه‌های هم‌متن پذیرفته‌شده: ${accepted.map((option) => option + 1).join(' و ')})`
+                          : `پاسخ تشریحی کامل (گزینه صحیح: گزینه ${accepted[0] + 1})`;
+                      })()}
+                    </span>
                   </div>
                   <span className="text-[11px] text-slate-500 dark:text-slate-400">
                     {question.designedFromTextbook || question.sourceReference || node.sourceBookCitation}
