@@ -12,8 +12,9 @@
       "1402": 10,
       "1405": 1
     },
-    "supplementalQuestionAdded": 1,
-    "acceptedMasterQuestionsAfterRecovery": 4480
+    "supplementalQuestionAdded": 0,
+    "acceptedMasterQuestionsAfterRecovery": 4480,
+    "legacyQuestionKeyRecovered": 1
   },
   "notes": [
     "Question 1400/255 has a source-text discrepancy: the repository extraction says LBD/10 while the referenced technical source uses 0.9×LBD. The answer option is clear, but the stem requires source-layer correction.",
@@ -725,7 +726,7 @@
       "sources": [
         "https://konkurstudy.ir/questions/mgprd-0077-pert-versus-cpm-time-uncertainty"
       ],
-      "rationale": "صفحه سؤال ۲۸۶ سال ۱۴۰۱، متن و چهار گزینه را منتشر کرده و گزینه ۴ را پاسخ صحیح می‌داند؛ مفهوم با تفاوت PERT و CPM در مدل‌سازی عدم‌قطعیت زمان سازگار است. این رکورد به‌عنوان supplement ثالث ثبت شده، نه رونوشت Word مالک؛ PDF اولیه سازمان سنجش برای تأیید نهایی باید بازیابی شود."
+      "rationale": "سؤال ۲۸۶ از قبل در src/data/examArchivePersian.ts با شناسه q.k1401.286 وجود داشت؛ فقط از فایل Word جدید وارد نشده بود. صفحه مستقل، متن و گزینه‌ها و پاسخ گزینه ۴ را تأیید می‌کند. کلید برای رکورد موجود اضافه شد و هیچ سؤال تکراری ساخته نشد."
     }
   ]
 }
