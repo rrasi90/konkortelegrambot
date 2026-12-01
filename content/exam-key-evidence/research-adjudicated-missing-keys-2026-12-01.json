@@ -11,7 +11,9 @@
       "1400": 42,
       "1402": 10,
       "1405": 1
-    }
+    },
+    "supplementalQuestionAdded": 1,
+    "acceptedMasterQuestionsAfterRecovery": 4480
   },
   "notes": [
     "Question 1400/255 has a source-text discrepancy: the repository extraction says LBD/10 while the referenced technical source uses 0.9×LBD. The answer option is clear, but the stem requires source-layer correction.",
@@ -711,6 +713,19 @@
         "https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/transport-development-waves/"
       ],
       "rationale": "کانال‌های سوئز و پاناما در طبقه‌بندی تحول حمل‌ونقل به عصر ظهور سیستم‌های حمل‌ونقل مدرن تعلق دارند."
+    },
+    {
+      "id": "q.k1401.286",
+      "year": 1401,
+      "questionNumber": 286,
+      "correctOption": 3,
+      "correctOptionNumber": 4,
+      "confidence": "high",
+      "sourceType": "external_answer_page_claims_official_key",
+      "sources": [
+        "https://konkurstudy.ir/questions/mgprd-0077-pert-versus-cpm-time-uncertainty"
+      ],
+      "rationale": "صفحه سؤال ۲۸۶ سال ۱۴۰۱، متن و چهار گزینه را منتشر کرده و گزینه ۴ را پاسخ صحیح می‌داند؛ مفهوم با تفاوت PERT و CPM در مدل‌سازی عدم‌قطعیت زمان سازگار است. این رکورد به‌عنوان supplement ثالث ثبت شده، نه رونوشت Word مالک؛ PDF اولیه سازمان سنجش برای تأیید نهایی باید بازیابی شود."
     }
   ]
 }
