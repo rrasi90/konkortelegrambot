@@ -66,7 +66,7 @@ let crossBookletStemReuseCount = 0;
 
 /** هویت دفترچه از شناسهٔ منبع استخراج می‌شود، نه فقط از سال و مقطع. */
 const bookletScopeFor = (question: (typeof YEARLY_KONKOR_QUESTIONS)[number]): string => {
-  const phdMatch = /^q\\.phd(\\d+)\\.(\\d{4})\\.([A-Za-z0-9]+)\\.(\\d+)$/.exec(question.id);
+  const phdMatch = /^q\.phd(\d+)\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/.exec(question.id);
   if (phdMatch) {
     const [, examSetCode, yearText, controlCode, numberText] = phdMatch;
     const year = Number(yearText);
@@ -81,7 +81,7 @@ const bookletScopeFor = (question: (typeof YEARLY_KONKOR_QUESTIONS)[number]): st
     return `phd|${examSetCode}|${year}|${controlCode}`;
   }
 
-  const masterMatch = /^q\\.k(\\d{4})\\.(\\d+)$/.exec(question.id);
+  const masterMatch = /^q\.k(\d{4})\.(\d+)$/.exec(question.id);
   if (masterMatch) {
     const year = Number(masterMatch[1]);
     const number = Number(masterMatch[2]);
@@ -98,8 +98,8 @@ const bookletScopeFor = (question: (typeof YEARLY_KONKOR_QUESTIONS)[number]): st
   // شناسه‌های قدیمی دکتری: کد مجموعه و کد کنترل از sourceReference بازیابی می‌شود.
   if (isDoctorateQuestion(question)) {
     const reference = question.sourceReference ?? '';
-    const setCode = /کد\\s*(216\\d|217\\d|2143|2115)/.exec(reference)?.[1];
-    const controlCode = /کد کنترل\\s*([A-Za-z0-9]+)/.exec(reference)?.[1];
+    const setCode = /کد\s*(216\d|217\d|2143|2115)/.exec(reference)?.[1];
+    const controlCode = /کد کنترل\s*([A-Za-z0-9]+)/.exec(reference)?.[1];
     if (setCode && controlCode) {
       const key = `${setCode}|${question.examYear}|${controlCode}`;
       if (!phdBookletByIdentity.has(key)) violations.push(`مرجع منبع به دفترچهٔ دکتری ثبت‌شده متصل نیست: ${question.id} (${key})`);
@@ -166,7 +166,7 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
         violations.push(`شمارهٔ بیرون از بازهٔ دفترچهٔ ${question.examYear}: ${question.id} (#${number})`);
       }
     } else {
-      const phd = /^q\\.phd(\\d+)\\.(\\d{4})\\.([A-Za-z0-9]+)\\.(\\d+)$/.exec(question.id);
+      const phd = /^q\.phd(\d+)\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/.exec(question.id);
       if (phd) {
         const booklet = phdBookletByIdentity.get(`${phd[1]}|${Number(phd[2])}|${phd[3]}`);
         if (booklet && (number < 1 || number > booklet.totalQuestionsInBooklet)) {
