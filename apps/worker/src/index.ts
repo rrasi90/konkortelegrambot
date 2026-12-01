@@ -1268,7 +1268,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (typeof body.subGroupId !== 'string' || body.subGroupId.trim().length === 0 || body.subGroupId.length > 64) {
       return c.json({ error: 'شناسه زیرگروه نامعتبر است' }, 400);
     }
-    const selectedGroup = getSubGroups().find((group) => group.id === body.subGroupId);
+    const selectedGroup = getSubGroups().find((group) => group.id === body.subGroupId.trim());
     if (!selectedGroup) {
       return c.json({ error: 'زیرگروه انتخاب‌شده در کاتالوگ آزمون وجود ندارد.' }, 400);
     }
