@@ -3018,8 +3018,16 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       store.listAnswersSince(user.id, tehranMidnightIso()),
       store.listQuestions(),
     ]);
-    const questionMap = new Map(questions.map((q) => [q.id, q]));
+    const candidateScope = await candidateTrackScope(user);
     const nodeMap = new Map((await store.listNodes()).map((n) => [n.id, n]));
+    const questionMap = new Map(
+      questions
+        .filter((question) => {
+          const node = nodeMap.get(question.nodeId);
+          return !!node && isTrackInCandidateScope(node.track, candidateScope);
+        })
+        .map((q) => [q.id, q]),
+    );
     const wrongIds = [...new Set(todayAnswers.filter((a) => !a.isCorrect).map((a) => a.questionId))];
     // ترتیب سؤال‌ها را می‌شکنیم؛ ترتیب گزینه‌ها ثابت می‌ماند (شناسهٔ گزینه کلید ثبت پاسخ است)
     // Fisher-Yates: مقایسه‌کنندهٔ sort(() => Math.random()-0.5) یکنواخت نیست و
