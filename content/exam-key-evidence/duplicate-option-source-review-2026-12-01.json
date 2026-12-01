@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01",
+  "title": "Source-side duplicate-option audit of six management master's exam questions",
+  "policy": "این شش مورد در فایل DOCX منبع نیز با گزینه‌های تکراری وجود دارند. بنابراین ایراد ناشی از parser یا ساخت رجیستری نیست. تا زمان مقابلهٔ تصویری با PDF دفترچهٔ اصلی، هیچ گزینه‌ای حذف، جابه‌جا یا به گزینهٔ دیگری تبدیل نمی‌شود. کلید فعلی نیز بدون شاهد مستقل تغییر نمی‌کند.",
+  "statusDefinitions": {
+    "source_docx_duplicate_confirmed": "تکرار گزینه در فایل Word مبدأ به‌صورت مستقیم مشاهده شده است.",
+    "original_pdf_visual_check_pending": "برای تعیین اینکه خطا در خود آزمون چاپی هم وجود داشته یا در بازنویسی Word ایجاد شده، تصویر PDF اصلی لازم است.",
+    "answer_key_change_blocked": "بدون دیدن نسخهٔ چاپی، اصلاح کلید یا گزینه ممنوع است."
+  },
+  "items": [
+    {
+      "id": "q.k1392.264",
+      "year": 1392,
+      "questionNumber": 264,
+      "bookletCode": "103A",
+      "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "sourceSha256": "ceca19178956538a82bb93526e4b9ef81593a60d65025ef6c5411aba7b38c8ef",
+      "duplicateOptions": [
+        1,
+        4
+      ],
+      "duplicateText": "۶,۰۰۰",
+      "sourceQuestionText": "بر اساس داده‌های زیر قیمت ذاتی هر سهم آلفا در ابتدای سال ۹۱ چند ریال است؟ نرخ تنزیل ۱۰ درصد؛ زیان هر سهم در سال ۹۱، ۵۰۰ ریال؛ سود نقدی پایان سال‌های ۹۲ و پس از آن ۶۶۰ ریال.",
+      "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۴ عیناً ۶,۰۰۰ هستند.",
+      "status": "source_docx_duplicate_confirmed",
+      "originalPdfVisualCheck": "pending",
+      "answerKeyChange": "blocked"
+    },
+    {
+      "id": "q.k1392.272",
+      "year": 1392,
+      "questionNumber": 272,
+      "bookletCode": "103A",
+      "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "sourceSha256": "ceca19178956538a82bb93526e4b9ef81593a60d65025ef6c5411aba7b38c8ef",
+      "duplicateOptions": [
+        1,
+        2
+      ],
+      "duplicateText": "۳۲",
+      "sourceQuestionText": "برای بودجه‌بندی سال آینده شرکت الف، افزایش در مجموع دارایی‌ها ۵۰ میلیارد ریال پیش‌بینی شده است. سود خالص پیش‌بینی‌شده ۳۰ میلیارد ریال است و سیاست شرکت تقسیم ۶۰ درصد سود سالانه است. میزان تأمین مالی خارجی مورد نیاز چند میلیارد ریال است؟",
+      "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۲ هر دو ۳۲ هستند.",
+      "status": "source_docx_duplicate_confirmed",
+      "originalPdfVisualCheck": "pending",
+      "answerKeyChange": "blocked"
+    },
+    {
+      "id": "q.k1392.274",
+      "year": 1392,
+      "questionNumber": 274,
+      "bookletCode": "103A",
+      "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "sourceSha256": "ceca19178956538a82bb93526e4b9ef81593a60d65025ef6c5411aba7b38c8ef",
+      "duplicateOptions": [
+        1,
+        3
+      ],
+      "duplicateText": "۳۰۰",
+      "sourceQuestionText": "متوسط دوره وصول مطالبات شرکتی ۶۰ روز است. اگر متوسط مانده مطالبات ۵۰ میلیون ریال باشد فروش نسیه دوره چند میلیون ریال است؟ سال ۳۶۰ روز فرض شود.",
+      "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۳ هر دو ۳۰۰ هستند.",
+      "status": "source_docx_duplicate_confirmed",
+      "originalPdfVisualCheck": "pending",
+      "answerKeyChange": "blocked"
+    },
+    {
+      "id": "q.k1394.159",
+      "year": 1394,
+      "questionNumber": 159,
+      "bookletCode": "103C",
+      "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1394.docx",
+      "sourceSha256": "656c928f8dff9a6f966941387e2abb73a782b14fb3862ef0ccb78d28a1b2bd91",
+      "duplicateOptions": [
+        1,
+        2
+      ],
+      "duplicateText": "۰/۲",
+      "sourceQuestionText": "اگر بازده شرکت الف ۲۵ درصد و بتای آن ۰/۱ باشد، با فرض نرخ بازدهی بدون ریسک ۱۰ درصد در یک بازار کارآ بتای شرکتی با بازده ۵۵ درصد چقدر است؟",
+      "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۲ هر دو ۰/۲ هستند.",
+      "status": "source_docx_duplicate_confirmed",
+      "originalPdfVisualCheck": "pending",
+      "answerKeyChange": "blocked"
+    },
+    {
+      "id": "q.k1397.246",
+      "year": 1397,
+      "questionNumber": 246,
+      "bookletCode": "116A",
+      "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1397.docx",
+      "sourceSha256": "a288a66cdedad26dedb5ac1f09a7905a207fd1ff8a844b90b0c1c5c0c77fd6a3",
+      "duplicateOptions": [
+        2,
+        3
+      ],
+      "duplicateText": "۱۰,۰۰۰ - ۱۶,۰۰۰",
+      "sourceQuestionText": "واحدهای تکمیلی و انتقالی به انبار ۱۰٬۰۰۰ واحد، واحد در جریان ساخت پایان دوره ۶٬۰۰۰ واحد با درجه تکمیل ۵/۶ است. ماده ب در مرحله ۹۰٪ و ماده ج در مرحله ۲۰٪ تکمیل وارد جریان تولید می‌شوند. معادل آحاد تکمیلی ماده ب و تبدیل چند واحد است؟",
+      "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۲ و ۳ هر دو ۱۰٬۰۰۰ - ۱۶٬۰۰۰ هستند.",
+      "status": "source_docx_duplicate_confirmed",
+      "originalPdfVisualCheck": "pending",
+      "answerKeyChange": "blocked"
+    },
+    {
+      "id": "q.k1399.148",
+      "year": 1399,
+      "questionNumber": 148,
+      "bookletCode": "316A",
+      "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
+      "sourceSha256": "8873948e0dcd6a7da861415982aa26e82ec9c73536635363b72f7a30c398e0da",
+      "duplicateOptions": [
+        1,
+        2
+      ],
+      "duplicateText": "Max Z = -3x1 + x2 - 2x3",
+      "sourceQuestionText": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی داده شده است. تابع هدف مسئله کدام است؟",
+      "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۲ عیناً تابع هدف یکسان دارند.",
+      "status": "source_docx_duplicate_confirmed",
+      "originalPdfVisualCheck": "pending",
+      "answerKeyChange": "blocked"
+    }
+  ],
+  "auditResult": {
+    "duplicateQuestionsInSource": 6,
+    "sourceDocumentChecked": "DOCX source files in repository",
+    "pdfScanChecked": false,
+    "conclusion": "The duplicate-option anomalies are present in the source DOCX. Whether they were also present in the printed examination booklet remains unresolved."
+  }
+}
