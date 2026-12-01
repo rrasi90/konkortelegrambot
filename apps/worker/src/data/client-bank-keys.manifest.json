@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-15T00:55:50.679Z",
+  "generatedAt": "2026-12-01T00:00:00.000Z",
   "registryPath": "apps/worker/src/data/client-bank-keys.server.ts",
-  "registrySha256": "ab1e7457e1b05ae0fc605384b624e8edee07f3d8aa82285b1cd4c4e2f1542075",
+  "registrySha256": "eac1701541dd69b2fcfffab9adb87f8f6dfd93ba5d77781b1efd8267b7c9187a",
   "totalKeys": 6135,
   "perBank": {
     "konkorData": 356,
@@ -43,5 +43,6 @@
       "bank": "bookChaptersRepo",
       "sourcePath": "src/data/bookChaptersRepo.ts"
     }
-  ]
+  ],
+  "adjudicationSource": "content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json"
 }
