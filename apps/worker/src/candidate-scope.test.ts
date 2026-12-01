@@ -21,6 +21,7 @@ describe('candidate specialization question scope', () => {
   it('limits business candidates to shared, business and strategy material', () => {
     const scope = resolveCandidateTrackScope(selection('business'), ['industrial']);
     expect(scope.tracks).toEqual(['common', 'business', 'strategy']);
+    expect(scope.completeness).toBe('partial_mapping');
     expect(isTrackInCandidateScope('common', scope)).toBe(true);
     expect(isTrackInCandidateScope('business', scope)).toBe(true);
     expect(isTrackInCandidateScope('strategy', scope)).toBe(true);
@@ -31,6 +32,7 @@ describe('candidate specialization question scope', () => {
   it('limits industrial candidates to shared and industrial material', () => {
     const scope = resolveCandidateTrackScope(selection('industrial'), ['business']);
     expect(scope.tracks).toEqual(['common', 'industrial']);
+    expect(scope.completeness).toBe('partial_mapping');
     expect(isTrackInCandidateScope('business', scope)).toBe(false);
   });
 
