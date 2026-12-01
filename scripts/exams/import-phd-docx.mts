@@ -467,6 +467,10 @@ export interface PhdKonkorBooklet {
   role: 'english' | 'aptitude' | 'specialized';
   title: string;
   totalQuestionsInBooklet: number;
+  /** Parsed question paragraphs retained for import-quality diagnostics. */
+  parsedQuestionParagraphs?: number;
+  /** Number of answer keys extracted from the source DOCX booklet. */
+  docxKeyCount?: number;
   durationMinutes: number | null;
   examDate: string | null;
   sections: Array<{ title: string; fromQuestion: number | null; toQuestion: number | null }>;
