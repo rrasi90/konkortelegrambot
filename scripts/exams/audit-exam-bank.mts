@@ -14,6 +14,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from '../../src/data/yearlyKonkorExams';
+import { YEARLY_PHD_BOOKLETS } from '../../src/data/phdKonkorBooklets';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import { getArshadCoverage, getDoctorateCoverage, isDoctorateQuestion } from '../../src/data/examCoverage';
 import { DOCTORATE_EXAM_YEAR_STRUCTURES } from '@ael/contracts';
@@ -47,9 +48,68 @@ const notices: string[] = [];
 const normalize = (text: string): string => text.replace(/[\u200c\s]+/g, ' ').trim();
 
 const idSeen = new Set<string>();
-const stemSeen = new Map<string, string>();
+const stemSeenByBooklet = new Map<string, string>();
+const stemScopes = new Map<string, Set<string>>();
 const numberSeen = new Set<string>();
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
+const phdBookletByIdentity = new Map(
+  YEARLY_PHD_BOOKLETS.map((booklet) => [
+    `${booklet.examSetCode}|${booklet.year}|${booklet.bookletControlCode}`,
+    booklet,
+  ]),
+);
+const missingServerKeysByLevel = new Map<'ارشد' | 'دکتری', string[]>([
+  ['ارشد', []],
+  ['دکتری', []],
+]);
+let crossBookletStemReuseCount = 0;
+
+/** هویت دفترچه از شناسهٔ منبع استخراج می‌شود، نه فقط از سال و مقطع. */
+const bookletScopeFor = (question: (typeof YEARLY_KONKOR_QUESTIONS)[number]): string => {
+  const phdMatch = /^q\\.phd(\\d+)\\.(\\d{4})\\.([A-Za-z0-9]+)\\.(\\d+)$/.exec(question.id);
+  if (phdMatch) {
+    const [, examSetCode, yearText, controlCode, numberText] = phdMatch;
+    const year = Number(yearText);
+    const number = Number(numberText);
+    const key = `${examSetCode}|${year}|${controlCode}`;
+    const booklet = phdBookletByIdentity.get(key);
+    if (!booklet) violations.push(`شناسهٔ دکتری به دفترچهٔ ثبت‌شده متصل نیست: ${question.id}`);
+    else {
+      if (year !== question.examYear) violations.push(`سال شناسه و دادهٔ دکتری ناسازگار است: ${question.id} / examYear=${question.examYear}`);
+      if (number !== question.bookletQuestionNumber) violations.push(`شمارهٔ شناسه و دادهٔ دکتری ناسازگار است: ${question.id} / bookletQuestionNumber=${question.bookletQuestionNumber}`);
+    }
+    return `phd|${examSetCode}|${year}|${controlCode}`;
+  }
+
+  const masterMatch = /^q\\.k(\\d{4})\\.(\\d+)$/.exec(question.id);
+  if (masterMatch) {
+    const year = Number(masterMatch[1]);
+    const number = Number(masterMatch[2]);
+    const booklet = bookletByYear.get(year);
+    if (!booklet) {
+      violations.push(`شناسهٔ ارشد به دفترچهٔ ثبت‌شده متصل نیست: ${question.id}`);
+      return `master-unregistered|${year}|${question.id}`;
+    }
+    if (year !== question.examYear) violations.push(`سال شناسه و دادهٔ ارشد ناسازگار است: ${question.id} / examYear=${question.examYear}`);
+    if (number !== question.bookletQuestionNumber) violations.push(`شمارهٔ شناسه و دادهٔ ارشد ناسازگار است: ${question.id} / bookletQuestionNumber=${question.bookletQuestionNumber}`);
+    return `master|1142|${year}|${booklet.bookletCode}`;
+  }
+
+  // شناسه‌های قدیمی دکتری: کد مجموعه و کد کنترل از sourceReference بازیابی می‌شود.
+  if (isDoctorateQuestion(question)) {
+    const reference = question.sourceReference ?? '';
+    const setCode = /کد\\s*(216\\d|217\\d|2143|2115)/.exec(reference)?.[1];
+    const controlCode = /کد کنترل\\s*([A-Za-z0-9]+)/.exec(reference)?.[1];
+    if (setCode && controlCode) {
+      const key = `${setCode}|${question.examYear}|${controlCode}`;
+      if (!phdBookletByIdentity.has(key)) violations.push(`مرجع منبع به دفترچهٔ دکتری ثبت‌شده متصل نیست: ${question.id} (${key})`);
+      return `phd|${setCode}|${question.examYear}|${controlCode}`;
+    }
+  }
+
+  notices.push(`هویت دفترچه از شناسه/مرجع سؤال قابل تشخیص نیست: ${question.id}`);
+  return `unresolved|${question.id}`;
+};
 
 /**
  * سال‌هایی که جدول بازهٔ درس‌هایشان در بانک ناقص است. بازه‌ها برای ۱۴۰۲ تا ۱۴۰۵
@@ -94,25 +154,46 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
 
   const level = isDoctorateQuestion(question) ? 'دکتری' : 'ارشد';
   const number = question.bookletQuestionNumber;
+  const bookletScope = bookletScopeFor(question);
   if (typeof number === 'number') {
-    const tuple = `${question.examYear}|${level}|${number}`;
-    if (numberSeen.has(tuple)) violations.push(`شمارهٔ تکراری در یک آزمون: ${tuple}`);
+    const tuple = `${bookletScope}|${number}`;
+    if (numberSeen.has(tuple)) violations.push(`شمارهٔ تکراری در همان دفترچه: ${tuple}`);
     numberSeen.add(tuple);
 
-    const booklet = bookletByYear.get(question.examYear);
-    if (level === 'ارشد' && booklet && (number < 1 || number > booklet.totalQuestionsInBooklet)) {
-      violations.push(`شمارهٔ بیرون از بازهٔ دفترچهٔ ${question.examYear}: ${question.id} (#${number})`);
+    if (level === 'ارشد') {
+      const booklet = bookletByYear.get(question.examYear);
+      if (booklet && (number < 1 || number > booklet.totalQuestionsInBooklet)) {
+        violations.push(`شمارهٔ بیرون از بازهٔ دفترچهٔ ${question.examYear}: ${question.id} (#${number})`);
+      }
+    } else {
+      const phd = /^q\\.phd(\\d+)\\.(\\d{4})\\.([A-Za-z0-9]+)\\.(\\d+)$/.exec(question.id);
+      if (phd) {
+        const booklet = phdBookletByIdentity.get(`${phd[1]}|${Number(phd[2])}|${phd[3]}`);
+        if (booklet && (number < 1 || number > booklet.totalQuestionsInBooklet)) {
+          violations.push(`شمارهٔ بیرون از بازهٔ دفترچهٔ دکتری ${booklet.examSetCode}/${booklet.year}/${booklet.bookletControlCode}: ${question.id} (#${number})`);
+        }
+      }
     }
   }
 
   const key = serverKeys.get(question.id);
-  if (key === undefined) violations.push(`کلید سمت سرور ندارد: ${question.id}`);
-  else if (!Number.isInteger(key) || key < 0 || key > 3) violations.push(`کلید نامعتبر (${key}): ${question.id}`);
+  if (key === undefined) {
+    missingServerKeysByLevel.get(level)!.push(question.id);
+    violations.push(`کلید سمت سرور ندارد: ${question.id}`);
+  } else if (!Number.isInteger(key) || key < 0 || key > 3) {
+    violations.push(`کلید نامعتبر (${key}): ${question.id}`);
+  }
 
   const stem = normalize(question.text ?? '');
-  const previous = stemSeen.get(stem);
-  if (previous) violations.push(`متن سؤال تکراری: ${previous} و ${question.id}`);
-  else stemSeen.set(stem, question.id);
+  const scopedStem = `${bookletScope}|${stem}`;
+  const previousInBooklet = stemSeenByBooklet.get(scopedStem);
+  if (previousInBooklet) violations.push(`متن سؤال تکراری در همان دفترچه: ${previousInBooklet} و ${question.id}`);
+  else stemSeenByBooklet.set(scopedStem, question.id);
+
+  const scopesForStem = stemScopes.get(stem) ?? new Set<string>();
+  if (scopesForStem.size > 0 && !scopesForStem.has(bookletScope)) crossBookletStemReuseCount += 1;
+  scopesForStem.add(bookletScope);
+  stemScopes.set(stem, scopesForStem);
 }
 
 // مقایسهٔ کلید بانک با کلید رسمی بازیابی‌شده (فقط برای ارشد، چون شاهد رسمی موجود برای دکتری نیست)
@@ -252,9 +333,22 @@ for (const line of acknowledged) console.log(`    - ${line}`);
 
 for (const notice of notices) console.log(`\n[هشدار] ${notice}`);
 
+if (crossBookletStemReuseCount > 0) {
+  notices.push(`${crossBookletStemReuseCount} تکرار متن دقیق بین دفترچه‌های مستقل دیده شد؛ به‌عنوان سؤال تکرارشدهٔ تاریخی گزارش شد، نه تکرار رکورد داخل یک دفترچه.`);
+}
+
+for (const level of ['ارشد', 'دکتری'] as const) {
+  const ids = missingServerKeysByLevel.get(level) ?? [];
+  console.log(`  سؤال فاقد کلید سمت سرور — ${level}: ${ids.length}`);
+  if (ids.length > 0) console.log(`    نمونه: ${ids.slice(0, 25).join('، ')}${ids.length > 25 ? '، ...' : ''}`);
+}
+
 if (violations.length > 0) {
-  console.error(`\n[خطا] ${violations.length} نقض:`);
-  for (const violation of violations) console.error(`  - ${violation}`);
+  const missingKeyViolations = violations.filter((item) => item.startsWith('کلید سمت سرور ندارد:'));
+  const structuralViolations = violations.filter((item) => !item.startsWith('کلید سمت سرور ندارد:'));
+  console.error(`\\n[خطا] ${violations.length} نقض (${missingKeyViolations.length} کلید مفقود، ${structuralViolations.length} خطای ساختاری/محتوایی):`);
+  for (const violation of structuralViolations) console.error(`  - ${violation}`);
+  console.error('  برای جلوگیری از خروجی حجیم، شناسه‌های فاقد کلید فقط در خلاصهٔ مقطع و نمونه‌های بالا نمایش داده شدند.');
   process.exit(1);
 }
 
