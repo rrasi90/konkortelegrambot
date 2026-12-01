@@ -1657,7 +1657,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         ...plan.warnings,
         ...(candidateScope.completeness === 'shared_only_pending_mapping'
           ? ['نگاشت دقیق این زیرگروه به مسیرهای محتوایی هنوز تکمیل نشده است؛ فقط سؤال‌های هستهٔ مشترک مجازند و پوشش تخصصی این جلسه کامل نیست.']
-          : []),
+          : candidateScope.completeness === 'partial_mapping'
+            ? ['نگاشت این زیرگروه به Trackهای موجود ناقص است؛ فقط دروس دارای نگاشت فعلی نمایش داده می‌شوند و برخی مواد تخصصی ممکن است هنوز پوشش نداشته باشند.']
+            : []),
       ],
       candidateScope: {
         subGroupId: candidateScope.subGroupId,
