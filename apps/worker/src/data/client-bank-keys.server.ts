@@ -6510,6 +6510,12 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1400.238", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "پاسخ سؤال 238 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgacc-0078-partnership-general-reserve-partners-dec", trapNote: "" },
   { id: "q.k1400.239", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "پاسخ سؤال 239 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgacc-0079-supervision-cost-step-behaviour", trapNote: "" },
   { id: "q.k1400.240", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "پاسخ سؤال 240 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgacc-0080-subscribed-common-stock-paid-plus-unpaid", trapNote: "" },
+  // پاسخ‌های ثالث ارشد ۱۴۰۲ (سؤالات ۲۲۶ تا ۲۳۰)؛ شواهد در master-answer-key-sources.json.
+  { id: "q.k1402.226", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 226. https://konkurstudy.ir/questions/mgacc-0046-conversion-cost-direct-labour-plus-overh", trapNote: "" },
+  { id: "q.k1402.227", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 227. https://konkurstudy.ir/questions/mgacc-0047-variable-cost-consumed-materials", trapNote: "" },
+  { id: "q.k1402.228", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 228. https://konkurstudy.ir/questions/mgacc-0048-inventory-shortage-credit-materials-cont", trapNote: "" },
+  { id: "q.k1402.229", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 229. https://konkurstudy.ir/questions/mgacc-0049-recover-direct-labour-prime-conversion-t", trapNote: "" },
+  { id: "q.k1402.230", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 230. https://konkurstudy.ir/questions/mgacc-0050-electricity-mixed-cost-fixed-plus-variab", trapNote: "" },
 ];
 
 export const CLIENT_BANK_ANSWER_KEY_BY_ID: ReadonlyMap<string, ClientBankAnswerKey> =
