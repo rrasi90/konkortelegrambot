@@ -3,6 +3,7 @@
  * - SupabaseStore: اتصال به Supabase PostgreSQL از طریق REST (کلید سرویس، فقط سمت سرور)
  * - MemoryStore: برای تست و محیط دمو
  */
+import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
 import type {
   KnowledgeNode,
   LearnerSkillState,
@@ -75,6 +76,8 @@ export interface ExamSelection {
   subGroupId: string;
   combinationCode: string | null;
   setCode: string | null;
+  /** سطح آزمون هدف؛ null یعنی هنوز انتخاب نشده و ارزیابی رسمی با آن شروع نمی‌شود. */
+  examLevel: NormalizedExamLevel | null;
   selectedAt: string;
 }
 
@@ -231,6 +234,7 @@ export interface DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
+    examLevel?: NormalizedExamLevel | null;
   }): Promise<ExamSelection>;
   getActiveExamSelection(userId: string): Promise<ExamSelection | null>;
 
@@ -565,7 +569,8 @@ export class SupabaseStore implements DataStore {
         correctOption: r.correct_option,
         explanation: r.explanation ?? undefined,
         trapNote: r.trap_note ?? undefined,
-        examLevel: (r.exam_level ?? undefined) as Question['examLevel'],
+        // برچسب خام پایگاه داده ممکن است فارسی یا ناشناخته باشد؛ فقط دو مقدار قرارداد عبور می‌کنند.
+        examLevel: normalizeExamLevel(r.exam_level) ?? undefined,
         contentOrigin: (r.content_origin ?? undefined) as Question['contentOrigin'],
         // MemoryStore مقدار isVerified را از seed نگه می‌دارد؛ اینجا باید از
         // verification_status خوانده شود وگرنه در پروداکشن همیشه false است.
@@ -923,6 +928,7 @@ export class SupabaseStore implements DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
+    examLevel?: NormalizedExamLevel | null;
   }): Promise<ExamSelection> {
     // یکتایی (user_id, exam_year) در 0011 تعریف شده؛ بدون on_conflict، دومین
     // PUT برای همان سال خطای duplicate key می‌داد (MemoryStore با Map.set این
@@ -933,6 +939,7 @@ export class SupabaseStore implements DataStore {
       sub_group_id: input.subGroupId,
       combination_code: input.combinationCode ?? null,
       set_code: input.setCode ?? null,
+      exam_level: input.examLevel ?? null,
       is_active: true,
       selected_at: new Date().toISOString(),
     })) as Record<string, unknown>[] | null;
@@ -942,6 +949,8 @@ export class SupabaseStore implements DataStore {
       subGroupId: String(row.sub_group_id ?? input.subGroupId),
       combinationCode: row.combination_code == null ? input.combinationCode ?? null : String(row.combination_code),
       setCode: row.set_code == null ? input.setCode ?? null : String(row.set_code),
+      // ستون ممکن است در ردیف‌های قدیمی نباشد؛ مقدار ناشناخته null می‌ماند.
+      examLevel: normalizeExamLevel(row.exam_level),
       selectedAt: String(row.selected_at ?? new Date().toISOString()),
     };
   }
@@ -960,6 +969,7 @@ export class SupabaseStore implements DataStore {
       subGroupId: String(row.sub_group_id),
       combinationCode: row.combination_code == null ? null : String(row.combination_code),
       setCode: row.set_code == null ? null : String(row.set_code),
+      examLevel: normalizeExamLevel(row.exam_level),
       selectedAt: String(row.selected_at),
     };
   }

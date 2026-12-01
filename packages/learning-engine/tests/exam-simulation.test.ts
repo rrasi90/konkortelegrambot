@@ -474,3 +474,33 @@ describe('§8.7 نمره‌دهی رسمی جلسه', () => {
     expect(reportedReport.readinessConfidence).toBeLessThan(perfect.readinessConfidence);
   });
 });
+
+describe('§8.7b پذیرش سؤال از موتور eligibility', () => {
+  it('سؤال با برچسب فارسی «دکتری» وارد جلسه می‌شود', () => {
+    const pool = [
+      ...doctoratePool,
+      mk('q-fa', 'mb.structure', 0, {
+        examLevel: 'دکتری' as unknown as Question['examLevel'],
+        contentOrigin: 'official_booklet',
+      }),
+    ];
+    const plan = buildDoctorate1405(pool);
+    expect(plan.answerSheet.map((slot) => slot.questionId)).toContain('q-fa');
+  });
+
+  it('سؤال بی‌برچسب و بی‌مبدأ سرو نمی‌شود', () => {
+    const pool = [...doctoratePool, mk('q-nolabel', 'mb.structure', 0)];
+    const plan = buildDoctorate1405(pool);
+    expect(plan.answerSheet.map((slot) => slot.questionId)).not.toContain('q-nolabel');
+    expect(plan.eligibilitySummary.unknown).toBeGreaterThanOrEqual(1);
+  });
+
+  it('محتوای تألیفی بی‌مقطع در استخر مجاز می‌ماند', () => {
+    const pool = [
+      ...doctoratePool,
+      mk('q-authored', 'mb.structure', 0, { contentOrigin: 'textbook_designed' }),
+    ];
+    const plan = buildDoctorate1405(pool);
+    expect(plan.answerSheet.map((slot) => slot.questionId)).toContain('q-authored');
+  });
+});

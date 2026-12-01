@@ -612,7 +612,7 @@ export const defaultSeed = {
       "id": "phd-exp-001",
       "nodeId": "pa.public_theories",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "کدام گزاره، هستهٔ آموزه‌های «مدیریت دولتی جدید» (NPM) به‌روایت کریستوفر هود را به‌درستی بیان می‌کند؟",
       "options": [
         "بازگشت به بوروکراسی کلاسیک وبر با تأکید بر قوانین مکتوب و سلسله‌مراتب منظم",
@@ -629,7 +629,7 @@ export const defaultSeed = {
       "id": "phd-exp-002",
       "nodeId": "pa.public_theories",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در ادبیات «حکمروایی خوب» (Good Governance)، کدام مجموعه مؤلفه‌ها با این مفهوم هم‌خوان است؟",
       "options": [
         "مشارکت، پاسخ‌گویی، شفافیت، حاکمیت قانون و کارایی-اثربخشی",
@@ -646,7 +646,7 @@ export const defaultSeed = {
       "id": "phd-exp-003",
       "nodeId": "pa.public_theories",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در کتاب «بازآفرینی دولت» آزبورن و گبلر، تفکیک کلیدی «کاسه‌بازی از داوری» به چه معناست؟",
       "options": [
         "جداسازی سیاست‌گذاری و تأمین خدمات (برنامه‌ریزی) از اجرا/تحویل، با ابزارهای قرارداد و برون‌سپاری",
@@ -663,7 +663,7 @@ export const defaultSeed = {
       "id": "phd-exp-004",
       "nodeId": "pa.policy_theories",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "مبنای اصلی نقد چارلز لیندبلوم بر «مدل عقلایی جامع» خط‌مشی‌گذاری چیست؟",
       "options": [
         "دولت‌ها عمداً اطلاعات را پنهان می‌کنند",
@@ -680,7 +680,7 @@ export const defaultSeed = {
       "id": "phd-exp-005",
       "nodeId": "pa.policy_theories",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در مدل سه‌جریان جان کینگدون، «پنجرهٔ خط‌مشی» کی باز می‌شود؟",
       "options": [
         "وقتی فقط جریان سیاسی فعال شود",
@@ -697,7 +697,7 @@ export const defaultSeed = {
       "id": "phd-exp-006",
       "nodeId": "pa.policy_theories",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "بسته‌بندی ادوات خط‌مشی، کدام ترتیب «اجبار → ترغیب → تشویق» را درست نشان می‌دهد؟",
       "options": [
         "مالیات تصدیقی، اطلاعات‌رسانی، یارانهٔ مصرفی",
@@ -714,7 +714,7 @@ export const defaultSeed = {
       "id": "phd-exp-007",
       "nodeId": "mis.sims_advanced",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "سامانه‌ای که گزارش‌های تجمیعی دوره‌ای برای مدیران میانی از داده‌های TPS تولید می‌کند، در سلسله‌مراتب لائودون جزو کدام طبقه است؟",
       "options": [
         "TPS — سیستم پردازش تراکنش",
@@ -731,7 +731,7 @@ export const defaultSeed = {
       "id": "phd-exp-008",
       "nodeId": "mis.sims_advanced",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در معماری هوش تجاری، «انبار داده» را از «مجموعه‌دادهٔ عملیاتی» جدا می‌سازند عمدتاً به‌دلیل…",
       "options": [
         "کاهش هزینهٔ ذخیره‌سازی؛ انبار داده ارزان‌تر از پایگاه عملیاتی است",
@@ -748,7 +748,7 @@ export const defaultSeed = {
       "id": "phd-exp-009",
       "nodeId": "mis.knowledge_mgmt",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "ترتیب درست مراحل مدل SECI نوناکی برای تبدیل «دانش ضمنی استادکار» به دانش سازمانی کدام است؟",
       "options": [
         "درونی‌سازی ← برآمده‌سازی ← ترکیب ← نهادینه‌سازی",
@@ -765,7 +765,7 @@ export const defaultSeed = {
       "id": "phd-exp-010",
       "nodeId": "mis.knowledge_mgmt",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در نردبان DIKW، تفاوت «اطلاعات» با «دانش» در چیست؟",
       "options": [
         "اطلاعات دادهٔ عددی است و دانش دادهٔ متنی",
@@ -782,7 +782,7 @@ export const defaultSeed = {
       "id": "phd-exp-011",
       "nodeId": "mis.knowledge_mgmt",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "سه سازهٔ اصلی «اجتماع عمل» (CoP) ونگر کدام‌اند؟",
       "options": [
         "بودجه، ساختار، فناوری",
@@ -799,7 +799,7 @@ export const defaultSeed = {
       "id": "phd-exp-012",
       "nodeId": "fin.risk_investment",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "با افزودن سهام‌هایی که همبستگی آن‌ها با پرتفوی موجود کمتر از ۱ ولی مثبت است، کدام اتفاق می‌افتد؟",
       "options": [
         "ریسک پرتفوی صفر می‌شود",
@@ -816,7 +816,7 @@ export const defaultSeed = {
       "id": "phd-exp-013",
       "nodeId": "fin.risk_investment",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "طبق CAPM، بازده مورد انتظار سهامی با بتای ۱٫۵ وقتی بازده بدون ریسک ۲۰٪ و بازده بازار ۳۰٪ است چقدر می‌شود؟",
       "options": [
         "۳۵٪",
@@ -833,7 +833,7 @@ export const defaultSeed = {
       "id": "phd-exp-014",
       "nodeId": "fin.markets_institutions",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در کدام سطح کارایی بازار فاما، قیمت‌ها «تمام اطلاعات در دسترس عموم از جمله صورت‌های مالی و رویدادهای اعلام‌شده» را منعکس می‌کنند؟",
       "options": [
         "کارایی ضعیف",
@@ -850,7 +850,7 @@ export const defaultSeed = {
       "id": "phd-exp-015",
       "nodeId": "rm.research_design",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "پژوهشگری برای برآورد ویژگی‌های جامعهٔ ناهمگون با «طبقات طبیعی مشخص»، هر طبقه را به نسبت حجمش در نمونه می‌گنجاند. کدام روش درست است؟",
       "options": [
         "نمونه‌گیری طبقه‌ای متناسب",
@@ -867,7 +867,7 @@ export const defaultSeed = {
       "id": "phd-exp-016",
       "nodeId": "rm.research_design",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "کاهش آلفا از ۰٫۰۵ به ۰٫۰۱ با ثابت بودن سایر شرایط، چه اثری بر خطای نوع II و توان آزمون دارد؟",
       "options": [
         "خطای نوع II کم و توان زیاد می‌شود",
@@ -884,7 +884,7 @@ export const defaultSeed = {
       "id": "phd-exp-017",
       "nodeId": "rm.research_design",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "کدام ویژگی، «طرح شبه‌تجربی» را از تجربی کامل جدا می‌کند؟",
       "options": [
         "نداشتن گروه گواه",
@@ -901,7 +901,7 @@ export const defaultSeed = {
       "id": "phd-exp-018",
       "nodeId": "rm.reliability_forms",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "آلفای کرونباخ برای مقیاسی ۸ گویه‌ای برابر ۰٫۷۲ شده است. بعد از حذف یک گویهٔ ناسازگار، آلفا به ۰٫۸۳ می‌رسد. تفسیر درست کدام است؟",
       "options": [
         "آلفا ثابت باید بماند؛ تغییر آن نشانهٔ خطای محاسبه است",
@@ -918,7 +918,7 @@ export const defaultSeed = {
       "id": "phd-exp-019",
       "nodeId": "rm.reliability_forms",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در روایی محتوایی، CVR گویه‌ای با ۹ داور که ۷ نفر آن را «ضروری» اعلام کرده‌اند چقدر است و آیا نگه داشته می‌شود؟",
       "options": [
         "CVR = 0٫۲۲؛ بسته به جدول لوشه برای ۹ داور، کمتر از مقدار بحرانی و رد می‌شود",
@@ -935,7 +935,7 @@ export const defaultSeed = {
       "id": "phd-exp-020",
       "nodeId": "hr.ob_leadership",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "چهار مؤلفهٔ رهبری تحول‌آفرین برنز و بس به ترتیب درست کدام‌اند؟",
       "options": [
         "نظارت موقعیتی، پاداش مشروط، مدیریت مبتنی بر استثنا، لسه‌فر",
@@ -952,7 +952,7 @@ export const defaultSeed = {
       "id": "phd-exp-021",
       "nodeId": "hr.ob_leadership",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در مدل اقتضایی فیدلر، اگر «موقعیت برای رهبر متوسط مطلوب» باشد، کدام رهبر عملکرد بهتری دارد؟",
       "options": [
         "رهبر وظیفه‌گرا در همهٔ موقعیت‌ها",
@@ -969,7 +969,7 @@ export const defaultSeed = {
       "id": "phd-exp-022",
       "nodeId": "hr.practices_hrm",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "مدل نقش‌های چهارگانهٔ اولریچ، بر اساس کدام دو بُعد ساخته می‌شود و نقش «شریک راهبردی» در کدام خانه است؟",
       "options": [
         "بُعد: فرآیندهای استراتژیک/عملیاتی × تأکید بر مدیریت مردم/فرآیندها — شریک راهبردی = آینده‌نگر + فرآیندمحور",
@@ -986,7 +986,7 @@ export const defaultSeed = {
       "id": "phd-exp-023",
       "nodeId": "lang.phd_readings",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "در متن پژوهشی «The board serves as a steward of shareholders' interests rather than a mere monitor»، نزدیک‌ترین معنی steward کدام است؟",
       "options": [
         "ناظر بی‌طرف",
@@ -1003,7 +1003,7 @@ export const defaultSeed = {
       "id": "phd-exp-024",
       "nodeId": "lang.phd_readings",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "کدام هم‌نشینی در متون مدیریت استاندارد نیست؟",
       "options": [
         "competitive advantage",
@@ -1020,7 +1020,7 @@ export const defaultSeed = {
       "id": "phd-exp-025",
       "nodeId": "lang.phd_readings",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "معنای جملهٔ «Findings were robust to alternative model specifications» چیست؟",
       "options": [
         "یافته‌ها تنها با یک مدل خاص معتبر بودند",
@@ -1037,7 +1037,7 @@ export const defaultSeed = {
       "id": "phd-exp-026",
       "nodeId": "stats.nonparametric",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "برای بررسی «رابطهٔ دو متغیر کیفی چنددرجه‌ای» در یک جدول توافقی ۳×۴ با حجم نمونهٔ ۱۲۰، کدام آزمون مناسب است و درجات آزادی چقدر است؟",
       "options": [
         "آزمون ت تک‌نمونه‌ای؛ df=۱۱",
@@ -1054,7 +1054,7 @@ export const defaultSeed = {
       "id": "phd-exp-027",
       "nodeId": "stats.nonparametric",
       "examYear": 1405,
-      "examLevel": "دکتری",
+      "examLevel": "doctorate",
       "text": "برای آزمون نرمال بودن توزیع یک متغیر کمی در نمونهٔ ۶۰ تایی، کدام جفت آزمون در نرم‌افزارهای استاندارد گزارش می‌شود؟",
       "options": [
         "من-ویتنی و کروسکال-والیس",

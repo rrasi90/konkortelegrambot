@@ -4,6 +4,7 @@
  */
 
 export * from './exam-structure';
+export * from './exam-level';
 export * from './exam-selection';
 export * from './exam-family';
 export * from './english-skills';

@@ -839,6 +839,7 @@ export type {
 
 export * from './fsrs';
 export * from './exam-simulation';
+export * from './eligibility';
 
 export * from './formative-quiz';
 
