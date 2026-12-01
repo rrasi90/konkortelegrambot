@@ -1,8 +1,8 @@
 {
   "generatedAt": "2026-12-01T00:00:00.000Z",
   "registryPath": "apps/worker/src/data/client-bank-keys.server.ts",
-  "registrySha256": "2a5941d3c5a72df18b33bda80f10486d24480597f2dae85c7e78f63f800160d2",
-  "totalKeys": 6175,
+  "registrySha256": "f400f2d891c464812e3d1045479c4040e40bfc5a738d8afe890fb6f3deb13761",
+  "totalKeys": 6180,
   "perBank": {
     "konkorData": 356,
     "referenceBooksRepo": 27,
@@ -13,7 +13,7 @@
     "examArchiveDocx": 4416,
     "examArchiveConfirmed": 10,
     "examArchivePhdDocx": 1308,
-    "examArchiveSourceVerified": 15
+    "examArchiveSourceVerified": 20
   },
   "canaryIds": [
     "sec.canary.correct.0001",
