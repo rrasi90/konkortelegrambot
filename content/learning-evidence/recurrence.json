@@ -7,8 +7,8 @@
     {
       "examLevel": "ارشد",
       "path": "content/questions/bank-official_traced_arshad.json",
-      "candidateRows": 65,
-      "traceableRows": 47,
+      "candidateRows": 3176,
+      "traceableRows": 2923,
       "yearsWithTraceableRows": [
         1396,
         1397,
@@ -25,12 +25,38 @@
     {
       "examLevel": "دکتری",
       "path": "content/questions/bank-official_traced_phd.json",
-      "candidateRows": 36,
+      "candidateRows": 1891,
       "traceableRows": 0,
       "yearsWithTraceableRows": []
     }
   ],
   "patterns": [
+    {
+      "id": "econ.price-elasticity.point",
+      "title": "محاسبهٔ کشش نقطه‌ای تقاضا",
+      "examLevel": "ارشد",
+      "years": [
+        1397,
+        1400
+      ],
+      "summary": "در قیمت داده‌شده ابتدا مقدار را به دست بیاور. سپس مشتق مقدار نسبت به قیمت را در نسبت قیمت به مقدار ضرب کن. برای تابع معکوس، مشتق dP/dQ را با dQ/dP اشتباه نگیر.",
+      "practicePrompt": "در تابع Q = 30 − 2P، کشش نقطه‌ای را در P = 5 محاسبه کن و جهت اثر را توضیح بده.",
+      "status": "trace_pending_review",
+      "occurrences": [
+        {
+          "year": 1397,
+          "booklet": "116A",
+          "number": 102,
+          "itemId": "q.k1397.102"
+        },
+        {
+          "year": 1400,
+          "booklet": "716C",
+          "number": 96,
+          "itemId": "q.k1400.96"
+        }
+      ]
+    },
     {
       "id": "strategy.bcg.quadrants",
       "title": "تشخیص خانه‌های ماتریس BCG",
