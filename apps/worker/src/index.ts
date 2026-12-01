@@ -1262,6 +1262,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (typeof body.subGroupId !== 'string' || body.subGroupId.trim().length === 0 || body.subGroupId.length > 64) {
       return c.json({ error: 'شناسه زیرگروه نامعتبر است' }, 400);
     }
+    const selectedGroup = getSubGroups().find((group) => group.id === body.subGroupId);
+    if (!selectedGroup) {
+      return c.json({ error: 'زیرگروه انتخاب‌شده در کاتالوگ آزمون وجود ندارد.' }, 400);
+    }
     const optionalCode = (v: unknown): string | null | 'invalid' => {
       if (v === undefined || v === null || v === '') return null;
       if (typeof v !== 'string' && typeof v !== 'number') return 'invalid';
@@ -1272,6 +1276,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const setCode = optionalCode(body.setCode);
     if (combinationCode === 'invalid' || setCode === 'invalid') {
       return c.json({ error: 'کد ترکیب/مجموعه نامعتبر است' }, 400);
+    }
+    if (combinationCode !== null && !selectedGroup.combinationCodes.includes(combinationCode)) {
+      return c.json({
+        error: 'کد ترکیب انتخاب‌شده با زیرگروه آزمون سازگار نیست.',
+        allowedCombinationCodes: selectedGroup.combinationCodes,
+      }, 400);
     }
     const selection = await store.saveExamSelection(user.id, {
       examYear,
