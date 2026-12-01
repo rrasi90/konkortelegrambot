@@ -163,6 +163,24 @@
         "q.k1405.244": "https://konkurstudy.ir/questions/mgtrn-0004-transport-history-eras-suez-panama-canal"
       },
       "verificationNote": "متن و گزینه‌ها با رکورد سؤال ۲۴۴ در دفترچهٔ Word مخزن تطبیق داده شد."
+    },
+    "konkurstudy-1404-identical-road-transport-cost-question": {
+      "title": "سؤال متناظر هزینهٔ حمل‌ونقل جاده‌ای، کنکور ارشد مدیریت ۱۴۰۴، سؤال ۲۴۶",
+      "domain": "konkurstudy.ir",
+      "url": "https://konkurstudy.ir/questions/mgtrn-0022-road-infrastructure-land-acquisition-cos",
+      "retrievedAt": "2026-12-01",
+      "evidenceStatus": "third_party_question_level_answer_for_identical_cross_year_question",
+      "issuerClaim": "صفحهٔ سؤال پاسخ را «سلب مالکیت از مالکین خصوصی» معرفی می‌کند؛ صفحهٔ اصلی آزمون ۱۴۰۴ ادعا می‌کند پاسخ‌ها با کلید رسمی سازمان سنجش راستی‌آزمایی شده‌اند.",
+      "bookletIdentity": {
+        "examCode": "1142",
+        "year": 1404,
+        "bookletControlCode": "319A",
+        "questionCount": 285
+      },
+      "questionUrls": {
+        "q.k1400.293": "https://konkurstudy.ir/questions/mgtrn-0022-road-infrastructure-land-acquisition-cos"
+      },
+      "verificationNote": "متن سؤال در دفترچهٔ ۱۴۰۰ و ۱۴۰۴ یکسان است. گزینه‌ها در دو سال ترتیب متفاوت دارند: در ۱۴۰۴ سلب مالکیت گزینهٔ ۳ و در دفترچهٔ ۱۴۰۰ گزینهٔ ۲ است. پاسخ از صفحهٔ سؤال متناظر ۱۴۰۴ منتقل شده، نه با حفظ شمارهٔ گزینه."
     }
   },
   "keys": {
@@ -380,6 +398,11 @@
       "answerOption": 1,
       "sourceId": "konkurstudy-1405-q244",
       "sourceUrl": "https://konkurstudy.ir/questions/mgtrn-0004-transport-history-eras-suez-panama-canal"
+    },
+    "q.k1400.293": {
+      "answerOption": 2,
+      "sourceId": "konkurstudy-1404-identical-road-transport-cost-question",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgtrn-0022-road-infrastructure-land-acquisition-cos"
     }
   }
 }
