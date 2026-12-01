@@ -41,11 +41,11 @@ Authorization: Bearer <session_token>
 اگر داوطلب `exam-selection` فعال داشته باشد، پروفایل آزمون بر Trackهای دستی مقدم است و دامنهٔ مجاز در تمام مسیرهای صف، تشخیص، نقشه، تحلیل، ثبت پاسخ و شبیه‌ساز اعمال می‌شود. در نبود پروفایل آزمون، رفتار قبلی `activeTracks` حفظ می‌شود.
 
 نگاشت‌های فعلی که در taxonomy محتوای محصول قابل دفاع‌اند:
-- `business` ← `common + business + strategy`
-- `industrial` ← `common + industrial`
-- `technology` ← `common + technology`
+- `business` ← `common + business + strategy` (نگاشت ناقص؛ برخی مواد رفتار سازمانی/خط‌مشی در Track مستقل ندارند)
+- `industrial` ← `common + industrial` (نگاشت ناقص؛ همهٔ حوزه‌های زنجیره تأمین/استراتژی صنعتی هنوز نماینده ندارند)
+- `technology` ← `common + technology` (نگاشت ناقص؛ همهٔ حوزه‌های انتقال فناوری/کارآفرینی مستقل نشده‌اند)
 
-برای زیرگروه‌های فاقد crosswalk دقیق (از جمله public، media، foresight، stpolicy، financial و amad)، سامانه fail-closed عمل می‌کند و فعلاً فقط هستهٔ مشترک را مجاز می‌داند. این رفتار به معنی تکمیل پوشش تخصصی آن زیرگروه‌ها نیست؛ API مقدار `candidateScope.completeness = shared_only_pending_mapping` را افشا می‌کند. محتوای سایر گرایش‌ها به‌جای پرکردن مصنوعی این شکاف نمایش داده نمی‌شود.
+برای زیرگروه‌های فاقد crosswalk قابل دفاع (از جمله public، media، foresight، stpolicy، financial و amad)، سامانه fail-closed عمل می‌کند و فعلاً فقط هستهٔ مشترک را مجاز می‌داند. زیرگروه‌های business، industrial و technology نیز فقط بخشی از دروس را در Trackهای فعلی پوشش می‌دهند. API این تفاوت را با `candidateScope.completeness = partial_mapping` یا `shared_only_pending_mapping` افشا می‌کند؛ بنابراین نباید پوشش کامل آن گرایش‌ها ادعا شود. محتوای سایر گرایش‌ها به‌جای پرکردن مصنوعی این شکاف نمایش داده نمی‌شود.
 
 `GET /api/me` و `GET /api/exam-selection` دامنهٔ مؤثر را در `candidateScope` برمی‌گردانند. فهرست `user.activeTracks` در پاسخ `/api/me`، دامنهٔ مؤثر است و Trackهای دستی در `studyTracks` حفظ می‌شوند.
 
