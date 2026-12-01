@@ -25,17 +25,21 @@ import { cors } from 'hono/cors';
 import {
   DEFAULT_ENGINE_CONFIG,
   ERROR_TYPE_CAUSES,
+  allowedQuestionIds,
   applyAnswer,
   buildDailyQueue,
   buildExamSessionPlan,
+  buildProfileVersion,
   calculateRetrievability,
   isTrackId,
   questionCardId,
+  evaluateQuestionSet,
+  factsFromQuestion,
   isProofQuestion,
   scoreExamSession,
   statusFromMastery,
 } from '@ael/engine';
-import type { EngineState, ExamSessionPlan, QueueItem } from '@ael/engine';
+import type { EligibilityProfile, EngineState, ExamSessionPlan, QueueItem } from '@ael/engine';
 import type { ReviewCard, TrackId, Question, PublicQuestion } from '@ael/contracts';
 import {
   ENGLISH_SKILLS,
@@ -2045,6 +2049,21 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const state = await loadEngineState(user.id);
     const engineUser = { userId: user.id, activeTracks: user.activeTracks };
     const stats = await ensureStats(user.id);
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileExamLevel = selection?.examLevel ?? null;
+    const eligibilityProfile: EligibilityProfile = {
+      examLevel: profileExamLevel,
+      profileVersion: buildProfileVersion({
+        examLevel: profileExamLevel,
+        examYear: selection?.examYear ?? null,
+      }),
+    };
+    const eligibility = evaluateQuestionSet(
+      [...state.questions.values()].map(factsFromQuestion),
+      eligibilityProfile,
+      { activity: 'practice', surface: 'server_session' },
+    );
+    const eligibleQuestionIds = new Set(allowedQuestionIds(eligibility.results));
 
     // در حالت «در مسیر» (مترو)، سؤال‌های محاسباتی آمار پیش از رتبه‌بندی و limit کنار گذاشته می‌شوند.
     const isConceptualNode = (nodeId: string): boolean =>
@@ -2154,6 +2173,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       if (!card.questionId) return !card.isProof;
       const question = state.questions.get(card.questionId);
       if (!question || question.nodeId !== card.nodeId) return false;
+      if (!eligibleQuestionIds.has(question.id)) return false;
       if (isProofQuestion(question)) return card.isProof === true && canScheduleProof(card.nodeId);
       return !card.isProof;
     };
@@ -2176,6 +2196,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       const freshQuestions = [...state.questions.values()].filter(
         (q) =>
           allowed(q.nodeId) &&
+          eligibleQuestionIds.has(q.id) &&
           !seenQuestionIds.has(q.id) &&
           !isProofQuestion(q) &&
           isConceptualNode(q.nodeId),
@@ -2392,6 +2413,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       // §8.5: تفکیک شفاف هزینهٔ زمان — اثبات از بودجه کسر می‌شود، قابل‌هزینه تا سقف باقی‌مانده
       proofMinutes,
       spendableMinutes,
+      // شفافیت سطح: کاربر می‌بیند صف بر چه سطحی فیلتر شده و چند سؤال کنار رفته است.
+      levelFilter: {
+        examLevel: profileExamLevel,
+        policyVersion: eligibility.summary.policyVersion,
+        summary: eligibility.summary,
+      },
     });
   });
 

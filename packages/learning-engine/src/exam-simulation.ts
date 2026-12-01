@@ -26,6 +26,7 @@ import {
   allowedQuestionIds,
   buildProfileVersion,
   evaluateQuestionSet,
+  factsFromQuestion,
   normalizeExamLevel,
   type EligibilityProfile,
   type EligibilitySummary,
@@ -233,13 +234,7 @@ export function buildExamSessionPlan(input: BuildExamSessionPlanInput): ExamSess
   // شمارش eligibility فقط دربارهٔ سؤال‌های واقعاً نامزد باشد.
   const candidates = input.questions.filter((q) => !isProofQuestion(q));
   const eligibility = evaluateQuestionSet(
-    candidates.map((q) => ({
-      questionId: q.id,
-      examLevel: q.examLevel ?? null,
-      examYear: q.examYear ?? null,
-      nodeId: q.nodeId,
-      contentOrigin: q.contentOrigin ?? null,
-    })),
+    candidates.map(factsFromQuestion),
     eligibilityProfile,
     { activity: 'official_exam', surface: 'server_session' },
   );

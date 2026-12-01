@@ -201,6 +201,16 @@ describe('practice eligibility', () => {
     expect(official.reasonCodes).toContain('profile_level_unknown');
   });
 
+  it('lets a labeled demo question stay in practice when the profile level is unknown', () => {
+    const result = evaluateQuestionEligibility(
+      facts({ examLevel: 'doctorate', contentOrigin: 'synthetic_demo' }),
+      profile({ examLevel: null }),
+      { activity: 'practice' },
+    );
+    expect(result.decision).toBe('allowed');
+    expect(result.warnings.length).toBeGreaterThan(0);
+  });
+
   it('honours the course scope', () => {
     const outside = evaluateQuestionEligibility(facts({ courseId: 'accounting' }), profile({ courseIds: ['management'] }), {
       activity: 'practice',

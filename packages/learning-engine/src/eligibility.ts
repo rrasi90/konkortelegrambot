@@ -10,6 +10,7 @@
  * اما ارزیابی رسمی هرگز بر حدس ساخته نمی‌شود.
  */
 import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
+import type { Question } from '@ael/contracts';
 
 export { normalizeExamLevel };
 export type { NormalizedExamLevel };
@@ -166,6 +167,18 @@ export function eligibilityCacheKey(input: {
  * تصمیم واحد. ترتیب قاعده‌ها یک انتخاب طراحی است: نخست یکپارچگی محتوا، سپس دامنه درس،
  * سپس سطح و سال. نخستین قاعده‌ای که رد کند، تصمیم را قطعی می‌کند.
  */
+/** نگاشت یکسان سؤال مخزن به واقعیت‌های eligibility؛ هر مصرف‌کننده همین را می‌خواند. */
+export function factsFromQuestion(question: Question): QuestionEligibilityFacts {
+  return {
+    questionId: question.id,
+    examLevel: question.examLevel ?? null,
+    examYear: question.examYear ?? null,
+    nodeId: question.nodeId,
+    contentOrigin: question.contentOrigin ?? null,
+    accessType: question.accessType ?? null,
+  };
+}
+
 export function evaluateQuestionEligibility(
   facts: QuestionEligibilityFacts,
   profile: EligibilityProfile,
@@ -196,7 +209,7 @@ export function evaluateQuestionEligibility(
   // ۲. حقوق: رد قطعی در همه جا؛ محدودیت فقط در تحویل عمومی.
   const rights = (facts.rightsStatus ?? 'unknown').trim();
   if (rights === 'denied') blocked.push('rights_denied');
-  if (rights === 'restricted' && surface!== 'server_session') blocked.push('rights_restricted');
+  if (rights === 'restricted' && surface !== 'server_session') blocked.push('rights_restricted');
   if ((rights === 'pending_review' || rights === 'unknown') && official) {
     if (surface === 'server_session') warnings.push('rights_pending_review');
     else blocked.push('rights_pending_review');
@@ -232,8 +245,9 @@ export function evaluateQuestionEligibility(
     if (levelAgnostic) {
       warnings.push('allowed_level_agnostic');
     } else if (profile.examLevel === null) {
-      // تمرین با پروفایل ناقص: فقط محتوای بی‌مقطع، نه سؤال رسمی.
-      if (official || level!== null) blocked.push('profile_level_unknown');
+      // تمرین با پروفایل ناقص: سؤال رسمی سرو نمی‌شود، محتوای تألیفی یا نمایشی
+      // با هشدار می‌ماند تا کاربر بدون انتخاب سطح هم بتواند تمرین کند.
+      if (official) blocked.push('profile_level_unknown');
       else warnings.push('allowed_practice_without_profile_level');
     } else if (level === null) {
       if (official) blocked.push('exam_level_unknown');
