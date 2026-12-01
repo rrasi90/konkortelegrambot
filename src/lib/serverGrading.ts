@@ -24,6 +24,8 @@ export interface PracticeReveal {
   submitted: true;
   wasCorrect: boolean;
   correctOption: number;
+  /** گزینه‌های هم‌متن پذیرفته‌شده (صفرمبنا)؛ در حالت عادی فقط correctOption است. */
+  acceptedCorrectOptions?: number[];
   explanation: string;
   trapNote: string;
   /** منشأ کلید: رسمی یا استنباطی؛ برچسب صداقت در رابط کاربری. */

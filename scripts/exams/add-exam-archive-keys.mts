@@ -42,6 +42,7 @@ const sidecarPaths = [
   join(root, 'apps', 'worker', 'src', 'data', 'exam-derived-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-docx-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-phd-docx-keys.json'),
+  join(root, 'apps', 'worker', 'src', 'data', 'exam-source-verified-keys.json'),
   join(root, 'apps', 'worker', 'src', 'data', 'exam-confirmed-keys.json'),
 ];
 
@@ -65,6 +66,7 @@ const derived = new Set([
   'examArchiveConfirmed',
   'examArchiveDocx',
   'examArchivePhdDocx',
+  'examArchiveSourceVerified',
 ]);
 
 const registry = readFileSync(registryPath, 'utf8');
@@ -145,6 +147,7 @@ const bankComments: Record<string, string> = {
   examArchiveConfirmed: 'کلید رسمی تأییدشده با استنتاج مستقل',
   examArchiveDocx: 'کلید فایل Word رسمی مالک و شاهد بازیابی‌شده (توافق یا تک‌منبع)',
   examArchivePhdDocx: 'کلید فایل Word رسمی دکتری مالک یا کلید رسمی منتقل‌شده از مدخل قدیمی هم‌ارز',
+  examArchiveSourceVerified: 'کلید برگرفته از پاسخ تشریحی ثالث با ادعای تطبیق با کلید رسمی سنجش',
 };
 
 const block = [

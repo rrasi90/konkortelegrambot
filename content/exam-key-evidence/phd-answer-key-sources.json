@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "note": "پاسخ‌ها یک‌مبنا هستند. هر رکورد به شناسهٔ سؤال کدآگاه متصل است. این مجموعه از PDF پاسخ‌نامه‌ای استخراج شده که در سربرگ آن «سازمان سنجش آموزش کشور» درج شده؛ فایل روی میزبان ثالث قرار دارد و به‌عنوان نسخهٔ میزبانی‌شدهٔ سند منتشرشده ثبت شده، نه URL مستقیم سنجش.",
+  "sources": {
+    "phd-1404-950A-published-key-mirror": {
+      "title": "کلید سؤالات آزمون دکتری نیمه‌متمرکز سال ۱۴۰۴ — دفترچه استعداد تحصیلی 950A",
+      "issuingAuthorityLabel": "سازمان سنجش آموزش کشور (طبق سربرگ سند PDF)",
+      "hostingDomain": "ravanamooz.ir",
+      "url": "https://ravanamooz.ir/wp-content/uploads/2025/02/%DA%A9%D9%84%DB%8C%D8%AF_%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C_1404_%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%AA%D8%AD%D8%B5%DB%8C%D9%84%DB%8C_%D8%B9%D9%85%D9%88%D9%85%DB%8C.pdf",
+      "retrievedAt": "2026-12-01",
+      "evidenceStatus": "hosted_copy_of_published_answer_key",
+      "bookletIdentity": {
+        "examSetCode": "2162",
+        "year": 1404,
+        "bookletControlCode": "950A",
+        "role": "aptitude",
+        "questionCount": 25
+      },
+      "verificationNote": "جدول PDF کد کنترل 950A و پاسخ سؤالات ۱ تا ۲۵ را نشان می‌دهد. چون فایل در میزبان ثالث میزبانی شده، در رجیستری منبع به‌عنوان نسخه میزبانی‌شده ثبت می‌شود؛ نه فایل مستقیم دامنه سنجش."
+    }
+  },
+  "keys": {
+    "q.phd2162.1404.950A.1": {
+      "answerOption": 4,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.2": {
+      "answerOption": 1,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.3": {
+      "answerOption": 3,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.4": {
+      "answerOption": 2,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.5": {
+      "answerOption": 4,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.6": {
+      "answerOption": 3,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.7": {
+      "answerOption": 1,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.8": {
+      "answerOption": 1,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.9": {
+      "answerOption": 3,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.10": {
+      "answerOption": 2,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.11": {
+      "answerOption": 2,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.12": {
+      "answerOption": 4,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.13": {
+      "answerOption": 3,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.14": {
+      "answerOption": 4,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.15": {
+      "answerOption": 1,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.16": {
+      "answerOption": 3,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.17": {
+      "answerOption": 4,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.18": {
+      "answerOption": 2,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.19": {
+      "answerOption": 1,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.20": {
+      "answerOption": 2,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.21": {
+      "answerOption": 2,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.22": {
+      "answerOption": 3,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.23": {
+      "answerOption": 1,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.24": {
+      "answerOption": 4,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    },
+    "q.phd2162.1404.950A.25": {
+      "answerOption": 2,
+      "sourceId": "phd-1404-950A-published-key-mirror"
+    }
+  }
+}

@@ -12,11 +12,11 @@
  * مدخل‌های قدیمی `q.phd<سال>.<n>` که نسخهٔ docx همان «سال + نقش دفترچه + شماره» را
  * پوشش می‌دهد، در تجمیع `yearlyKonkorExams` کنار می‌روند (تصمیم مالک: docx می‌چربد).
  *
- * سیاست کلید (R-036؛ تصمیم مالک — ورود کامل با ثبت بی‌کلیدها):
- *   ۱. جدول کلید خود docx → ثبت («phd-docx-key-table»)
- *   ۲. نبود کلید docx ولی وجود کلید رسمی قبلی برای مدخل قدیمی هم‌ارز (زبان ۱۴۰۳/۱۴۰۴
- *      و نمونه‌های تخصصی ۲۱۰/۲۱۱) → انتقال با ثبت مأخذ («carried-registry-key»)
- *   ۳. هیچ‌کدام → NEEDS_SOURCE؛ سؤال بی‌کلید وارد بانک می‌شود و در سند ورود ثبت است.
+ * سیاست کلید (R-036؛ بدون ساخت پاسخ حدسی):
+ *   ۱. جدول کلید همان DOCX → «phd-docx-key-table»
+ *   ۲. پاسخ‌نامهٔ منتشرشده با هویت دفترچه و منبع ثبت‌شده → «external-published-answer-key»
+ *   ۳. کلید رسمی قبلی برای مدخل قدیمی هم‌ارز → «carried-registry-key»
+ *   ۴. نبود همهٔ منابع → NEEDS_SOURCE و ثبت سؤال بی‌کلید برای رسیدگی.
  *   واریانت «ب» استعداد تحصیلی (تجسمی؛ شماره‌های ۲۱–۲۵ مشترک با واریانت الف) از
  *   آرشیو کنار گذاشته و در سند ورود قرنطینه می‌شود تا داوری مالک.
  *
@@ -37,6 +37,40 @@ import { CLIENT_BANK_ANSWER_KEY_BY_ID } from '../../apps/worker/src/data/client-
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const STAGING_DIR = join(root, '.ael-work', 'exam-phd-docx-import');
+const EXTERNAL_ANSWER_KEY_EVIDENCE_PATH = join(root, 'content', 'exam-key-evidence', 'phd-answer-key-sources.json');
+
+interface ExternalPhdAnswerKeySource {
+  title: string;
+  issuingAuthorityLabel: string;
+  hostingDomain: string;
+  url: string;
+  retrievedAt: string;
+  evidenceStatus: string;
+  bookletIdentity: { examSetCode: string; year: number; bookletControlCode: string; role: 'english' | 'aptitude' | 'specialized'; questionCount: number };
+  verificationNote: string;
+}
+
+interface ExternalPhdAnswerKeyEvidence {
+  schemaVersion: number;
+  sources: Record<string, ExternalPhdAnswerKeySource>;
+  keys: Record<string, { answerOption: number; sourceId: string }>;
+}
+
+const externalPhdKeyEvidence: ExternalPhdAnswerKeyEvidence = existsSync(EXTERNAL_ANSWER_KEY_EVIDENCE_PATH)
+  ? JSON.parse(readFileSync(EXTERNAL_ANSWER_KEY_EVIDENCE_PATH, 'utf8')) as ExternalPhdAnswerKeyEvidence
+  : { schemaVersion: 1, sources: {}, keys: {} };
+
+for (const [id, entry] of Object.entries(externalPhdKeyEvidence.keys)) {
+  if (!/^q\\.phd\\d+\\.\\d{4}\\.[A-Za-z0-9]+\\.\\d+$/.test(id)) {
+    throw new Error('شناسهٔ کلید تکمیلی دکتری معتبر نیست: ' + id);
+  }
+  if (!Number.isInteger(entry.answerOption) || entry.answerOption < 1 || entry.answerOption > 4) {
+    throw new Error('گزینهٔ پاسخ تکمیلی باید عدد ۱ تا ۴ باشد: ' + id);
+  }
+  if (!externalPhdKeyEvidence.sources[entry.sourceId]) {
+    throw new Error('منبع کلید تکمیلی تعریف نشده است: ' + id + ' / ' + entry.sourceId);
+  }
+}
 
 interface StagingQuestion {
   number: number;
@@ -175,9 +209,10 @@ interface ImportedQuestion {
 const imported: ImportedQuestion[] = [];
 const serverKeys: Record<
   string,
-  { correctOption: number; examYear: number; bookletQuestionNumber: number; source: string; bank: 'examArchivePhdDocx' }
+  { correctOption: number; examYear: number; bookletQuestionNumber: number; source: string; bank: 'examArchivePhdDocx'; explanation?: string }
 > = {};
 const keyConflicts: Array<{ id: string; oldId: string; year: number; number: number; docxKey: number; carriedKey: number }> = [];
+const externalKeyConflicts: Array<{ id: string; sourceId: string; externalAnswerOption: number; otherSource: string; otherAnswerOption: number }> = [];
 const keyless: Array<{ id: string; year: number; number: number; control: string | null; reason: string }> = [];
 const quarantined: Array<{ id: string; year: number; number: number; reason: string; stem: string }> = [];
 const bookletFacts: Record<string, unknown>[] = [];
@@ -208,6 +243,7 @@ for (const stagingName of stagingFiles) {
       accepted: 0,
       keylessCount: 0,
       docxKeys: Object.keys(booklet.keys).length,
+      externalKeyCount: 0,
       rejected: {} as Record<string, number>,
     };
 
@@ -296,8 +332,16 @@ for (const stagingName of stagingFiles) {
         continue;
       }
 
-      // کلید: جدول docx → انتقال کلید رسمی مدخل قدیمی هم‌ارز → NEEDS_SOURCE.
+      // اولویت کلید: جدول همین DOCX → منبع تکمیلیِ ثبت‌شده → کلید رسمی قدیمی هم‌ارز → NEEDS_SOURCE.
       const docxKey = booklet.keys[String(number)];
+      const externalKey = externalPhdKeyEvidence.keys[id];
+      const externalSource = externalKey ? externalPhdKeyEvidence.sources[externalKey.sourceId] : undefined;
+      if (externalKey && externalSource) {
+        const identity = externalSource.bookletIdentity;
+        if (identity.examSetCode !== familyCode || identity.year !== year || identity.bookletControlCode !== control || identity.role !== role || number > identity.questionCount) {
+          throw new Error('کلید تکمیلی به دفترچهٔ دیگری تعلق دارد: ' + id + ' / ' + externalKey.sourceId);
+        }
+      }
       const oldId = oldIdFor(year, role, number);
       const carriedBase = oldId ? carriedKeyFor(oldId) : undefined;
       let correctOption: number | undefined;
@@ -306,21 +350,24 @@ for (const stagingName of stagingFiles) {
         correctOption = docxKey;
         keySource = 'phd-docx-key-table';
         if (carriedBase !== undefined && carriedBase !== docxKey - 1) {
-          keyConflicts.push({
-            id,
-            oldId: oldId!,
-            year,
-            number,
-            docxKey,
-            carriedKey: carriedBase + 1,
-          });
+          keyConflicts.push({ id, oldId: oldId!, year, number, docxKey, carriedKey: carriedBase + 1 });
+        }
+        if (externalKey && externalKey.answerOption !== docxKey) {
+          externalKeyConflicts.push({ id, sourceId: externalKey.sourceId, externalAnswerOption: externalKey.answerOption, otherSource: 'phd-docx-key-table', otherAnswerOption: docxKey });
+        }
+      } else if (externalKey) {
+        correctOption = externalKey.answerOption;
+        keySource = 'external-published-answer-key:' + externalKey.sourceId;
+        stats.externalKeyCount += 1;
+        if (carriedBase !== undefined && carriedBase + 1 !== externalKey.answerOption) {
+          externalKeyConflicts.push({ id, sourceId: externalKey.sourceId, externalAnswerOption: externalKey.answerOption, otherSource: 'carried-registry-key:' + oldId, otherAnswerOption: carriedBase + 1 });
         }
       } else if (carriedBase !== undefined) {
         correctOption = carriedBase + 1;
-        keySource = `carried-registry-key:${oldId}`;
+        keySource = 'carried-registry-key:' + oldId;
       } else {
         keySource = 'needs-source-no-key';
-        keyless.push({ id, year, number, control, reason: 'جدول کلید docx و کلید قدیمی هر دو موجود نیست' });
+        keyless.push({ id, year, number, control, reason: 'جدول کلید DOCX، منبع تکمیلی و کلید قدیمی هر سه موجود نیست' });
         stats.keylessCount += 1;
       }
 
@@ -337,9 +384,11 @@ for (const stagingName of stagingFiles) {
       const keyPhrase =
         keySource === 'phd-docx-key-table'
           ? 'کلید از جدول کلید همان فایل'
-          : keySource.startsWith('carried-registry-key')
-            ? `کلید رسمی قبلی از ${keySource.slice('carried-registry-key:'.length)}`
-            : 'کلید رسمی در دسترس نیست';
+          : keySource.startsWith('external-published-answer-key:')
+            ? 'کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ شناسهٔ منبع ' + externalKey?.sourceId
+            : keySource.startsWith('carried-registry-key')
+              ? 'کلید رسمی قبلی از ' + keySource.slice('carried-registry-key:'.length)
+              : 'کلید رسمی در منابع بررسی‌شده در دسترس نیست';
       imported.push({
         id,
         nodeId: SECTION_NODE[sectionId] ?? 'phd.specialized',
@@ -362,6 +411,9 @@ for (const stagingName of stagingFiles) {
           bookletQuestionNumber: number,
           source: keySource,
           bank: 'examArchivePhdDocx',
+          explanation: keySource.startsWith('external-published-answer-key:')
+            ? 'کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ ' + (externalSource?.title ?? '') + '؛ منبع ' + (externalKey?.sourceId ?? '')
+            : undefined,
         };
       }
     }
@@ -380,6 +432,7 @@ for (const stagingName of stagingFiles) {
       sourceFile: staging.sourceFile,
       sourceSha256: staging.sha256,
       docxKeyCount: stats.docxKeys,
+      externalKeyCount: stats.externalKeyCount,
       sections: booklet.sections.map((section) => ({
         title: section.title,
         fromQuestion: section.from,
@@ -467,6 +520,10 @@ export interface PhdKonkorBooklet {
   role: 'english' | 'aptitude' | 'specialized';
   title: string;
   totalQuestionsInBooklet: number;
+  /** Parsed question paragraphs retained for import-quality diagnostics. */
+  parsedQuestionParagraphs?: number;
+  /** Number of answer keys extracted from the source DOCX booklet. */
+  docxKeyCount?: number;
   durationMinutes: number | null;
   examDate: string | null;
   sections: Array<{ title: string; fromQuestion: number | null; toQuestion: number | null }>;
@@ -494,10 +551,12 @@ writeFileSync(
   `${JSON.stringify(
     {
       note: 'سند قبول/رد ورود سؤال از فایل‌های Word رسمی دکتری مالک (خانوادهٔ ۲۱۶۲ و ۲۱۶۹).',
-      policy: 'کلید جدول docx مبنا؛ کلید رسمی قبلی برای مدخل هم‌ارز منتقل می‌شود؛ تعارض دو منبع ثبت و کلید docx می‌چربد؛ نبود هر دو = NEEDS_SOURCE. واریانت «ب» استعداد تحصیلی تا داوری مالک قرنطینه است.',
+      policy: 'اولویت کلید: جدول DOCX همان دفترچه؛ سپس پاسخ‌نامهٔ منتشرشده با منبع ثبت‌شده؛ سپس کلید رسمی قدیمی هم‌ارز. تعارض‌ها ثبت می‌شوند؛ نبود همهٔ منابع = NEEDS_SOURCE. واریانت «ب» استعداد تحصیلی تا داوری مالک قرنطینه است.',
       sources: stagingFiles,
+      externalAnswerKeyEvidencePath: 'content/exam-key-evidence/phd-answer-key-sources.json',
       report,
       keyConflicts,
+      externalKeyConflicts,
       keylessQuestions: keyless,
       quarantinedVariants: quarantined,
       bookletFacts,
@@ -511,6 +570,8 @@ writeFileSync(
 const registrySha = createHash('sha256').update(JSON.stringify(serverKeys)).digest('hex');
 console.log(`\nimported ${imported.length} PhD questions | server keys ${Object.keys(serverKeys).length}`);
 console.log(`key conflicts (کلید docx بر کلید قدیمی چربید و ثبت شد): ${keyConflicts.length}`);
+console.log(`external published-key answers applied: ${report.reduce((sum, row) => sum + Number((row as { externalKeyCount?: number }).externalKeyCount ?? 0), 0)}`);
+console.log(`external key conflicts: ${externalKeyConflicts.length}`);
 console.log(`keyless (NEEDS_SOURCE): ${keyless.length}`);
 console.log(`superseded old ids: ${supersededOldIds.size} | quarantined variant-B: ${quarantined.length}`);
 console.log(`exam-phd-docx-keys.json sha256: ${registrySha}`);

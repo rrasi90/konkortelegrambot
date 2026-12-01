@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01",
+  "title": "Independent review of the remaining master's 1402 answer keys",
+  "policy": "Answers based on a source definition or technical method are separated from keys transcribed from third-party answer pages. Where an initial key conflict is reported, it remains explicit.",
+  "items": [
+    {
+      "id": "q.k1402.256",
+      "year": 1402,
+      "questionNumber": 256,
+      "question": "کدام روش، با مسئله عدم اطمینان زمانی، مستقیم‌تر برخورد می‌کند؟",
+      "options": [
+        "پرت (PERT)",
+        "طرح‌ریزی شبکه",
+        "سی‌پی‌ام (CPM)",
+        "نمودار گانت"
+      ],
+      "thirdPartyReportedPreliminaryKey": {
+        "option": 4,
+        "source": "KonkurStudy page 256",
+        "url": "https://konkurstudy.ir/questions/mgprd-0060-time-uncertainty-versus-gantt-calendar-d"
+      },
+      "reviewedAnswerOption": 1,
+      "status": "independently_adjudicated_conflict",
+      "rationale": "صورت سؤال مستقیماً دربارهٔ عدم‌اطمینان زمانی فعالیت است. PERT برای مدت فعالیتِ نامطمئن سه برآورد خوش‌بینانه، محتمل‌ترین و بدبینانه می‌گیرد و مدت مورد انتظار/پراکندگی را برآورد می‌کند. نمودار گانت نمایش میله‌ایِ زمان‌بندی است و خودش عدم‌اطمینان مدت را مدل نمی‌کند؛ CPM کلاسیک نیز مدت قطعی می‌گیرد. بنابراین گزینهٔ ۱ (PERT) پاسخ مفهومی است.",
+      "evidence": [
+        "https://konkurstudy.ir/questions/mgprd-0060-time-uncertainty-versus-gantt-calendar-d",
+        "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/practice-standard-scheduling.pdf?v=c7ca2721-8c26-4e07-ba47-069d0987bc0c#page=28",
+        "https://publications.gc.ca/collections/collection_2023/isde-ised/re22/RE22-350-1-1981-eng.pdf#page=165",
+        "https://ntrs.nasa.gov/api/citations/19870020777/downloads/19870020777.pdf#page=30"
+      ],
+      "confidence": "high",
+      "note": "The page explicitly distinguishes its transcribed preliminary key (4) from the conceptually supported answer (1). The active key is set to PERT with this conflict preserved."
+    },
+    {
+      "id": "q.k1402.260",
+      "year": 1402,
+      "questionNumber": 260,
+      "question": "کدام شیوه تفکر، بر شکل دادن حوادث و دستاوردهای آتی به‌جای واگذار کردن مسائل به حوادث آینده تأکید دارد؟",
+      "reviewedAnswerOption": 2,
+      "status": "textbook_definition_match",
+      "rationale": "عبارت صورت سؤال با تعریف «تفکر سببی یا علی» در کتاب اصول مدیریت علی رضائیان منطبق است. کتاب این شیوه را تأکید بر شکل دادن حوادث و دستاوردهای آینده به‌جای واگذار کردن مسائل به حوادث آینده تعریف می‌کند؛ بنابراین گزینهٔ ۲ (سببی یا علی) صحیح است.",
+      "evidence": [
+        "https://modiranyekta.ir/wp-content/uploads/2025/02/%D8%A7%D8%B5%D9%88%D9%84-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%8C-%D8%B9%D9%84%DB%8C-%D8%B1%D8%B6%D8%A7%D8%A6%DB%8C%D8%A7%D9%86.pdf#page=38"
+      ],
+      "confidence": "high",
+      "note": "Matches the definition of causal/causative thinking in Ali Rezaian's Principles of Management; the PDF is a third-party-hosted copy of the book."
+    }
+  ]
+}

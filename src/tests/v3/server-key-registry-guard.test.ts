@@ -2,7 +2,7 @@
  * V3-Hardening R-036 — گارد ساختاری رجیستری کلید سمت سرور:
  *  ۱) هیچ ماژول کلاینت (src/) رجیستری سرور را import نمی‌کند.
  *  ۲) رجیستری شامل Canary است و شمار کلیدهای آن با manifest سازگار است.
- *  ۳) پوشش رجیستری با افشای شناخته‌شدهٔ باندل هم‌خوان است (۲۱۰ سؤال + ۲۵ conceptCheck = ۲۳۵ کلید واقعی + ۲ canary).
+ *  ۳) تعداد کلیدها با موجودی بانک‌ها و manifest به‌روز هم‌خوان است؛ منابع مستقیم، ثالثِ تأییدشده و پاسخ‌نامه‌های میزبانی‌شده جداگانه شمرده می‌شوند.
  *  ۴) شکل‌های دو بانک (QuestionItem و RefBook) نرمال شده‌اند.
  */
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -42,7 +42,7 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     }
   });
 
-  it('۳. پوشش رجیستری: ۶٬۱۳۳ کلید واقعی (۳۵۶ konkorData + ۲۷ referenceBooksRepo + ۴۰ زبان دکتری ۱۴۰۵ + ۴٬۴۱۶ docx ارشد ۱۱۴۲ + ۱٬۲۸۳ docx دکتری + ۱ فارسی باقی‌مانده + ۱۰ تأیید رسمی) + ۲ canary؛ تکراری/بی‌شناسه ممنوع', () => {
+  it('۳. پوشش رجیستری: ۶٬۱۷۳ کلید واقعی + ۲ canary؛ منابع و شمارش هر بانک باید دقیق باشد و شناسهٔ تکراری/بی‌شناسه ممنوع است', () => {
     const real = CLIENT_BANK_ANSWER_KEYS.filter((k) => !k.id.startsWith('sec.'));
     // شمارش به تفکیک بانک (با اجرای import:exam-docx / import:exam-phd-docx و keys:sync بازتولید می‌شود):
     // از ۱۴۰۵/۰۹ دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۵) و دفترچه‌های دکتری (هستهٔ ۲۱۶۲
@@ -50,9 +50,12 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     // از فایل‌های Word مالک وارد شده‌اند؛ شناسه‌های قدیمی هم‌ارز بازنشسته و کلید رسمی‌شان
     // منتقل شده است. کلیدهای استنباطی ۱۴۰۵ با کلید رسمی docx جایگزین شده‌اند.
     // konkorData ۳۵۶ + referenceBooksRepo ۲۷ + yearlyKonkorExams ۴۰ (زبان دکتری ۱۴۰۵)
-    // + examArchiveDocx ۴٬۴۱۶ + examArchivePhdDocx ۱٬۲۸۳ + examArchivePersian ۱
-    // + examArchiveConfirmed ۱۰ = ۶٬۱۳۳
-    expect(real.length).toBe(6133);
+    // + examArchiveDocx ۴٬۴۱۶ + examArchivePhdDocx ۱٬۳۰۸ (۱٬۲۸۳ کلید DOCX
+    //   و ۲۵ پاسخ‌نامهٔ میزبانی‌شدهٔ دکتری ۱۴۰۴، 950A)
+    // + examArchivePersian ۱ + examArchiveConfirmed ۱۰
+    // + examArchiveSourceVerified ۲۳ (منابع ثالثِ مدعی تطبیق با کلید سنجش)
+    // + examArchiveDerived ۲ کلید داوری مستقل = ۶٬۲۱۱
+    expect(real.length).toBe(6211);
     const conceptChecks = real.filter((k) => k.id.endsWith('#conceptCheck'));
     expect(conceptChecks.length).toBe(25);
     const ids = new Set(real.map((k) => k.id));

@@ -1,18 +1,19 @@
 {
-  "generatedAt": "2026-11-15T00:55:50.679Z",
+  "generatedAt": "2026-12-01T00:00:00.000Z",
   "registryPath": "apps/worker/src/data/client-bank-keys.server.ts",
-  "registrySha256": "ab1e7457e1b05ae0fc605384b624e8edee07f3d8aa82285b1cd4c4e2f1542075",
-  "totalKeys": 6135,
+  "registrySha256": "1a937ec909c34e08e79e6fa7385d6bd669e0a6f83fd7756154bda7391aa1ee67",
+  "totalKeys": 6213,
   "perBank": {
     "konkorData": 356,
     "referenceBooksRepo": 27,
     "security-canary": 2,
     "yearlyKonkorExams": 40,
     "examArchivePersian": 1,
-    "examArchiveDerived": 0,
+    "examArchiveDerived": 9,
     "examArchiveDocx": 4416,
     "examArchiveConfirmed": 10,
-    "examArchivePhdDocx": 1283
+    "examArchivePhdDocx": 1308,
+    "examArchiveSourceVerified": 44
   },
   "canaryIds": [
     "sec.canary.correct.0001",
@@ -43,5 +44,6 @@
       "bank": "bookChaptersRepo",
       "sourcePath": "src/data/bookChaptersRepo.ts"
     }
-  ]
+  ],
+  "adjudicationSource": "content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json"
 }

@@ -62,7 +62,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   const [revealedQuestions, setRevealedQuestions] = useState<Record<string, boolean>>({});
   const [activeQuestionIndex, setActiveQuestionIndex] = useState<number>(0);
   const [showBudgetTable, setShowBudgetTable] = useState<boolean>(false);
-  const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; explanation: string; trapNote: string }>>({});
+  const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; acceptedCorrectOptions?: number[]; explanation: string; trapNote: string }>>({});
   const [gradingNotice, setGradingNotice] = useState<string | null>(null);
   const [reviewNotice, setReviewNotice] = useState<string | null>(null);
   const [mistakeReasonSaved, setMistakeReasonSaved] = useState<MistakeErrorType | null>(null);
@@ -170,7 +170,8 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
         // R-036: صحت فقط با نتیجهٔ سمت سرور (reveal) محاسبه می‌شود — نه کلید محلی
         const reveal = questionReveals[q.id];
         if (ans !== undefined && ans !== null && reveal) {
-          if (ans === reveal.correctOption) c++;
+          const accepted = reveal.acceptedCorrectOptions ?? [reveal.correctOption];
+          if (accepted.includes(ans)) c++;
           else w++;
         }
       }
@@ -237,9 +238,9 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
           const reveal = await gradeAnswerOnServer(q.id, optIdx);
           setQuestionReveals((prev) => ({
             ...prev,
-            [q.id]: { correctOption: reveal.correctOption, explanation: reveal.explanation, trapNote: reveal.trapNote },
+            [q.id]: { correctOption: reveal.correctOption, acceptedCorrectOptions: reveal.acceptedCorrectOptions, explanation: reveal.explanation, trapNote: reveal.trapNote },
           }));
-          if (reveal.correctOption !== optIdx) {
+          if (!(reveal.acceptedCorrectOptions ?? [reveal.correctOption]).includes(optIdx)) {
             const outcome = queueMistakeReview(q, optIdx, reveal);
             if (outcome.queued) {
               setReviewNotice(
@@ -653,7 +654,8 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
               {yearQuestions.map((q, idx) => {
                 const ans = userAnswers[q.id];
                 const isAnswered = ans !== undefined && ans !== null;
-                const isCorrect = isAnswered && ans === (questionReveals[q.id]?.correctOption ?? -1);
+                const navReveal = questionReveals[q.id];
+                const isCorrect = isAnswered && !!navReveal && (navReveal.acceptedCorrectOptions ?? [navReveal.correctOption]).includes(ans);
                 const isActive = idx === activeQuestionIndex;
 
                 return (
@@ -752,7 +754,8 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                 const selectedOpt = userAnswers[currentQuestion.id];
                 const isRevealed = !!revealedQuestions[currentQuestion.id];
                 const isSelected = selectedOpt === optIdx;
-                const isCorrect = optIdx === (questionReveals[currentQuestion.id]?.correctOption ?? -1);
+                const currentReveal = questionReveals[currentQuestion.id];
+                const isCorrect = !!currentReveal && (currentReveal.acceptedCorrectOptions ?? [currentReveal.correctOption]).includes(optIdx);
 
                 let style =
                   'bg-slate-50/80 dark:bg-slate-800/50 border-slate-200 dark:border-slate-800 hover:border-blue-500 text-slate-800 dark:text-slate-200';
@@ -900,7 +903,9 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                           <span className="text-xs font-bold text-blue-800 dark:text-blue-300 flex items-center gap-1.5">
                             <BookOpen className="w-4 h-4" />
                             <span>
-                              پاسخ تشریحی کامل (گزینه صحیح: گزینه {serverReveal.correctOption + 1})
+                              {(serverReveal.acceptedCorrectOptions ?? [serverReveal.correctOption]).length > 1
+                                ? `پاسخ تشریحی کامل (گزینه‌های هم‌متن پذیرفته‌شده: ${(serverReveal.acceptedCorrectOptions ?? [serverReveal.correctOption]).map((option) => option + 1).join(' و ')})`
+                                : `پاسخ تشریحی کامل (گزینه صحیح: گزینه ${serverReveal.correctOption + 1})`}
                             </span>
                           </span>
                           <span className="text-[11px] text-slate-600 dark:text-slate-400">
@@ -1003,7 +1008,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                   {q.options.map((opt, idx) => {
-                    const isCorrect = idx === (activeReveal?.correctOption ?? -1);
+                    const isCorrect = !!activeReveal && (activeReveal.acceptedCorrectOptions ?? [activeReveal.correctOption]).includes(idx);
                     return (
                       <div
                         key={idx}
@@ -1031,7 +1036,9 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                   {activeReveal ? (
                     <>
                       <div className="font-bold text-blue-800 dark:text-blue-300">
-                        پاسخ تشریحی کامل (گزینه {activeReveal.correctOption + 1}):
+                        {(activeReveal.acceptedCorrectOptions ?? [activeReveal.correctOption]).length > 1
+                          ? `پاسخ تشریحی کامل (گزینه‌های هم‌متن پذیرفته‌شده: ${(activeReveal.acceptedCorrectOptions ?? [activeReveal.correctOption]).map((option) => option + 1).join(' و ')}):`
+                          : `پاسخ تشریحی کامل (گزینه ${activeReveal.correctOption + 1}):`}
                       </div>
                       <div className="text-slate-800 dark:text-slate-200 leading-7 whitespace-pre-line">
                         <MathText text={activeReveal.explanation} />

@@ -1,6 +1,6 @@
 {
  "note": "سند قبول/رد ورود سؤال از فایل‌های Word رسمی دکتری مالک (خانوادهٔ ۲۱۶۲ و ۲۱۶۹).",
- "policy": "کلید جدول docx مبنا؛ کلید رسمی قبلی برای مدخل هم‌ارز منتقل می‌شود؛ تعارض دو منبع ثبت و کلید docx می‌چربد؛ نبود هر دو = NEEDS_SOURCE. واریانت «ب» استعداد تحصیلی تا داوری مالک قرنطینه است.",
+ "policy": "اولویت کلید: جدول DOCX همان دفترچه؛ سپس پاسخ‌نامهٔ منتشرشده با منبع ثبت‌شده؛ سپس کلید رسمی قدیمی هم‌ارز. تعارض‌ها ثبت می‌شوند؛ نبود همهٔ منابع = NEEDS_SOURCE. واریانت «ب» استعداد تحصیلی تا داوری مالک قرنطینه است.",
  "sources": [
   "staging-2162-1397.json",
   "staging-2162-1398.json",
@@ -149,11 +149,12 @@
    "bookletTitle": "آزمون استعداد تحصیلی (کد کنترل 950A - ۲۵ سؤال - ۵۰ دقیقه)",
    "candidates": 30,
    "accepted": 25,
-   "keylessCount": 25,
+   "keylessCount": 0,
    "docxKeys": 0,
    "rejected": {
     "واریانت ب (شمارهٔ مشترک)": 5
-   }
+   },
+   "externalKeyCount": 25
   },
   {
    "year": 1404,
@@ -1883,181 +1884,6 @@
    "year": 1403,
    "number": 320,
    "control": "620C",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.1",
-   "year": 1404,
-   "number": 1,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.2",
-   "year": 1404,
-   "number": 2,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.3",
-   "year": 1404,
-   "number": 3,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.4",
-   "year": 1404,
-   "number": 4,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.5",
-   "year": 1404,
-   "number": 5,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.6",
-   "year": 1404,
-   "number": 6,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.7",
-   "year": 1404,
-   "number": 7,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.8",
-   "year": 1404,
-   "number": 8,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.9",
-   "year": 1404,
-   "number": 9,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.10",
-   "year": 1404,
-   "number": 10,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.11",
-   "year": 1404,
-   "number": 11,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.12",
-   "year": 1404,
-   "number": 12,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.13",
-   "year": 1404,
-   "number": 13,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.14",
-   "year": 1404,
-   "number": 14,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.15",
-   "year": 1404,
-   "number": 15,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.16",
-   "year": 1404,
-   "number": 16,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.17",
-   "year": 1404,
-   "number": 17,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.18",
-   "year": 1404,
-   "number": 18,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.19",
-   "year": 1404,
-   "number": 19,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.20",
-   "year": 1404,
-   "number": 20,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.21",
-   "year": 1404,
-   "number": 21,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.22",
-   "year": 1404,
-   "number": 22,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.23",
-   "year": 1404,
-   "number": 23,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.24",
-   "year": 1404,
-   "number": 24,
-   "control": "950A",
-   "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
-  },
-  {
-   "id": "q.phd2162.1404.950A.25",
-   "year": 1404,
-   "number": 25,
-   "control": "950A",
    "reason": "جدول کلید docx و کلید قدیمی هر دو موجود نیست"
   },
   {
@@ -4409,7 +4235,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1398,
@@ -4446,7 +4273,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1399,
@@ -4483,7 +4311,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1400,
@@ -4520,7 +4349,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1401,
@@ -4557,7 +4387,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1402,
@@ -4594,7 +4425,8 @@
      "fromQuestion": 41,
      "toQuestion": 70
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1403,
@@ -4651,7 +4483,8 @@
      "fromQuestion": null,
      "toQuestion": null
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1403,
@@ -4693,7 +4526,8 @@
      "fromQuestion": null,
      "toQuestion": null
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1403,
@@ -4709,7 +4543,8 @@
    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
    "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e",
    "docxKeyCount": 40,
-   "sections": []
+   "sections": [],
+   "externalKeyCount": 0
   },
   {
    "year": 1404,
@@ -4725,7 +4560,8 @@
    "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
    "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca",
    "docxKeyCount": 0,
-   "sections": []
+   "sections": [],
+   "externalKeyCount": 0
   },
   {
    "year": 1404,
@@ -4767,7 +4603,8 @@
      "fromQuestion": null,
      "toQuestion": null
     }
-   ]
+   ],
+   "externalKeyCount": 25
   },
   {
    "year": 1404,
@@ -4824,7 +4661,8 @@
      "fromQuestion": null,
      "toQuestion": null
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1396,
@@ -4861,7 +4699,8 @@
      "fromQuestion": 41,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1397,
@@ -4898,7 +4737,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1398,
@@ -4935,7 +4775,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1399,
@@ -4972,7 +4813,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1400,
@@ -5009,7 +4851,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1401,
@@ -5046,7 +4889,8 @@
      "fromQuestion": 45,
      "toQuestion": 80
     }
-   ]
+   ],
+   "externalKeyCount": 0
   },
   {
    "year": 1402,
@@ -5083,7 +4927,10 @@
      "fromQuestion": 41,
      "toQuestion": 70
     }
-   ]
+   ],
+   "externalKeyCount": 0
   }
- ]
+ ],
+ "externalAnswerKeyEvidencePath": "content/exam-key-evidence/phd-answer-key-sources.json",
+ "externalKeyConflicts": []
 }

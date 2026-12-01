@@ -36,6 +36,50 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
 const STAGING_DIR = join(root, '.ael-work', 'exam-docx-import');
+const SOURCE_VERIFIED_KEYS_PATH = join(root, 'apps', 'worker', 'src', 'data', 'exam-source-verified-keys.json');
+const DERIVED_KEYS_PATH = join(root, 'apps', 'worker', 'src', 'data', 'exam-derived-keys.json');
+
+interface SourceVerifiedMasterKey {
+  correctOption: number; // صفرمبنا در sidecar
+  examYear: number;
+  bookletQuestionNumber: number;
+  source: string;
+  bank: 'examArchiveSourceVerified';
+  explanation?: string;
+}
+interface SourceVerifiedMasterKeySidecar { note?: string; keys: Record<string, SourceVerifiedMasterKey> }
+const sourceVerifiedMasterKeys: SourceVerifiedMasterKeySidecar = existsSync(SOURCE_VERIFIED_KEYS_PATH)
+  ? JSON.parse(readFileSync(SOURCE_VERIFIED_KEYS_PATH, 'utf8')) as SourceVerifiedMasterKeySidecar
+  : { keys: {} };
+for (const [id, entry] of Object.entries(sourceVerifiedMasterKeys.keys)) {
+  if (!/^q\\.k\\d{4}\\.\\d+$/.test(id)) throw new Error('شناسهٔ کلید تکمیلی ارشد نامعتبر است: ' + id);
+  if (!Number.isInteger(entry.correctOption) || entry.correctOption < 0 || entry.correctOption > 3) {
+    throw new Error('کلید تکمیلی ارشد باید صفرمبنای ۰ تا ۳ باشد: ' + id);
+  }
+}
+
+interface DerivedMasterKey {
+  correctOption: number; // صفرمبنا
+  examYear: number;
+  bookletQuestionNumber: number;
+  source: string;
+  bank: 'examArchiveDerived';
+  explanation?: string;
+  trapNote?: string;
+}
+interface DerivedMasterKeySidecar { note?: string; keys: Record<string, DerivedMasterKey> }
+const derivedMasterKeys: DerivedMasterKeySidecar = existsSync(DERIVED_KEYS_PATH)
+  ? JSON.parse(readFileSync(DERIVED_KEYS_PATH, 'utf8')) as DerivedMasterKeySidecar
+  : { keys: {} };
+for (const [id, entry] of Object.entries(derivedMasterKeys.keys)) {
+  if (!/^q\\.k\\d{4}\\.\\d+$/.test(id)) throw new Error('شناسهٔ کلید استنباطی ارشد نامعتبر است: ' + id);
+  if (!Number.isInteger(entry.correctOption) || entry.correctOption < 0 || entry.correctOption > 3) {
+    throw new Error('کلید استنباطی ارشد باید صفرمبنای ۰ تا ۳ باشد: ' + id);
+  }
+  if (Number(id.split('.').at(-1)) !== entry.bookletQuestionNumber || Number(id.split('.')[1].slice(1)) !== entry.examYear) {
+    throw new Error('سال/شمارهٔ کلید استنباطی با شناسه ناسازگار است: ' + id);
+  }
+}
 const YEARS = [1391, 1392, 1393, 1394, 1395, 1396, 1397, 1398, 1399, 1400, 1401, 1402, 1403, 1404, 1405];
 
 interface StagingQuestion {
@@ -190,6 +234,8 @@ const imported: ImportedQuestion[] = [];
 const serverKeys: Record<string, ServerKey> = {};
 const report: Record<string, unknown>[] = [];
 const keyConflicts: Array<{ id: string; year: number; number: number; docxKey: number; evidenceKey: number }> = [];
+const sourceVerifiedKeyConflicts: Array<{ id: string; sourceKey: number; primarySource: string; primaryKey: number }> = [];
+const derivedKeyConflicts: Array<{ id: string; derivedKey: number; primarySource: string; primaryKey: number }> = [];
 const keyless: Array<{ id: string; year: number; number: number }> = [];
 const bookletFacts: Record<string, unknown>[] = [];
 
@@ -225,6 +271,8 @@ for (const year of YEARS) {
     accepted: 0,
     docxKeys: Object.keys(staging.keys).length,
     keylessCount: 0,
+    sourceVerifiedKeyCount: 0,
+    derivedKeyCount: 0,
     rejected: {} as Record<string, number>,
     sectionMapping: [] as Array<{ title: string; from: number; to: number; sectionId: string | null }>,
   };
@@ -311,9 +359,26 @@ for (const year of YEARS) {
     seenStems.add(stemKey);
 
     // کلید: توافق/تک‌منبع/تعارض/نیست — هیچ کلیدی جعل نمی‌شود.
+    const id = `q.k${year}.${number}`;
     const docxKey = staging.keys[String(number)];
     const evidenceEntry = evidence.years[String(year)]?.entries[String(number)];
     const evidenceKey = evidence.correctOptionBase === 1 ? evidenceEntry : undefined;
+    const sourceVerified = sourceVerifiedMasterKeys.keys[id];
+    const derivedKey = derivedMasterKeys.keys[id];
+    if (sourceVerified && (sourceVerified.examYear !== year || sourceVerified.bookletQuestionNumber !== number)) {
+      throw new Error('کلید تکمیلی به شناسهٔ سؤال دیگری تعلق دارد: ' + id);
+    }
+    if (derivedKey && (derivedKey.examYear !== year || derivedKey.bookletQuestionNumber !== number)) {
+      throw new Error('کلید استنباطی به شناسهٔ سؤال دیگری تعلق دارد: ' + id);
+    }
+    const primaryKey = docxKey ?? evidenceKey ?? (sourceVerified ? sourceVerified.correctOption + 1 : undefined);
+    const primarySource = docxKey !== undefined ? 'docx-key-table' : evidenceKey !== undefined ? 'official-evidence' : 'source-verified';
+    if (sourceVerified && (docxKey !== undefined || evidenceKey !== undefined) && primaryKey !== sourceVerified.correctOption + 1) {
+      sourceVerifiedKeyConflicts.push({ id, sourceKey: sourceVerified.correctOption + 1, primarySource, primaryKey: primaryKey! });
+    }
+    if (derivedKey && primaryKey !== undefined && primaryKey !== derivedKey.correctOption + 1) {
+      derivedKeyConflicts.push({ id, derivedKey: derivedKey.correctOption + 1, primarySource, primaryKey });
+    }
     let keySource: string;
     let correctOption: number | undefined;
     if (docxKey !== undefined && evidenceKey !== undefined && docxKey === evidenceKey) {
@@ -321,7 +386,7 @@ for (const year of YEARS) {
       keySource = 'docx-key-table+official-evidence-agree';
     } else if (docxKey !== undefined && evidenceKey !== undefined) {
       // تعارض: کلید رسمی مالک (docx) می‌چربد و اختلاف برای داوری ثبت می‌شود.
-      keyConflicts.push({ id: `q.k${year}.${number}`, year, number, docxKey, evidenceKey });
+      keyConflicts.push({ id, year, number, docxKey, evidenceKey });
       correctOption = docxKey;
       keySource = 'docx-key-table-vs-evidence-registered';
     } else if (docxKey !== undefined) {
@@ -330,13 +395,20 @@ for (const year of YEARS) {
     } else if (evidenceKey !== undefined) {
       correctOption = evidenceKey;
       keySource = 'official-evidence';
+    } else if (sourceVerified) {
+      correctOption = sourceVerified.correctOption + 1;
+      keySource = 'third-party-source-verified:' + sourceVerified.source;
+      stats.sourceVerifiedKeyCount += 1;
+    } else if (derivedKey) {
+      correctOption = derivedKey.correctOption + 1;
+      keySource = 'derived-key-sidecar:' + derivedKey.source;
+      stats.derivedKeyCount += 1;
     } else {
       keySource = 'needs-source-no-key';
-      keyless.push({ id: `q.k${year}.${number}`, year, number });
+      keyless.push({ id, year, number });
       stats.keylessCount += 1;
     }
 
-    const id = `q.k${year}.${number}`;
     if (imported.some((q) => q.id === id)) {
       reject(stats, 'شناسهٔ تکراری');
       continue;
@@ -353,7 +425,11 @@ for (const year of YEARS) {
             ? 'کلید از شاهد رسمی بازیابی‌شده'
             : keySource === 'docx-key-table-vs-evidence-registered'
               ? 'کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است'
-              : 'کلید رسمی در دو منبع در دسترس نیست';
+              : keySource.startsWith('third-party-source-verified:')
+                ? 'کلید از منبع ثالثِ مدعی تطبیق با کلید رسمی سنجش؛ منبع ' + keySource.slice('third-party-source-verified:'.length)
+                : keySource.startsWith('derived-key-sidecar:')
+                  ? 'کلید استنباطی — بدون پاسخنامهٔ رسمی؛ داوری مستقل ثبت‌شده در ' + keySource.slice('derived-key-sidecar:'.length)
+                  : 'کلید رسمی در منابع بررسی‌شده در دسترس نیست';
 
     stats.accepted += 1;
     // حفظ کوریِ آموزشی: اگر مدخل قدیمی همان سؤال گرهٔ دانشی/منبع طراحی دقیق‌تری
@@ -377,7 +453,7 @@ for (const year of YEARS) {
       expectedTimeMs: 80_000,
     });
 
-    if (correctOption !== undefined) {
+    if (correctOption !== undefined && !keySource.startsWith('third-party-source-verified:') && !keySource.startsWith('derived-key-sidecar:')) {
       serverKeys[id] = {
         correctOption: correctOption - 1, // بانک کلید یک‌مبناست؛ رجیستری صفرمبناست.
         examYear: year,
@@ -397,6 +473,8 @@ for (const year of YEARS) {
     sourceFile: staging.sourceFile,
     sourceSha256: staging.sha256,
     docxKeyCount: stats.docxKeys,
+    sourceVerifiedKeyCount: stats.sourceVerifiedKeyCount,
+    derivedKeyCount: stats.derivedKeyCount,
     keylessCount: stats.keylessCount,
     sections: staging.sections,
   });
@@ -437,10 +515,14 @@ writeFileSync(
   `${JSON.stringify(
     {
       note: 'سند قبول/رد ورود سؤال از فایل‌های Word رسمی مالک (ارشد ۱۱۴۲، ۱۳۹۱ تا ۱۴۰۵).',
-      policy: 'کلید جدول docx مبناست؛ توافق با شاهد رسمی قوت می‌گیرد، تعارض با verdict «docx_key» در known-key-conflicts ثبت می‌شود و نبود کلید در هر دو منبع NEEDS_SOURCE می‌ماند.',
+      policy: 'اولویت کلید: DOCX و شاهد رسمی؛ سپس منبع ثالثِ سؤال‌محور با ادعای تطبیق؛ سپس داوری مستقل استنباطی در sidecar مجزا. تعارض‌ها ثبت می‌شوند؛ نبود همهٔ منابع = NEEDS_SOURCE.',
       sources: YEARS.map((year) => `.ael-work/exam-docx-import/staging-${year}.json`),
+      sourceVerifiedAnswerKeySidecar: 'apps/worker/src/data/exam-source-verified-keys.json',
       report,
       keyConflicts,
+      sourceVerifiedKeyConflicts,
+      derivedKeyConflicts,
+      derivedAnswerKeySidecar: 'apps/worker/src/data/exam-derived-keys.json',
       keylessQuestions: keyless,
       bookletFacts,
     },

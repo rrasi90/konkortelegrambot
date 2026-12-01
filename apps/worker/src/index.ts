@@ -18,6 +18,7 @@ export function resetRateLimitsForTesting(): void {
  * همهٔ منطق تصمیم در @ael/engine است؛ این لایه فقط ارکستراسیون و پایدارسازی است.
  */
 import { CLIENT_BANK_ANSWER_KEY_BY_ID } from './data/client-bank-keys.server';
+import { acceptedCorrectOptionsForQuestion } from './data/exam-option-equivalents.server';
 import { Hono } from 'hono';
 import type { Context } from 'hono';
 import { cors } from 'hono/cors';
@@ -2646,6 +2647,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         submitted: true,
         wasCorrect: existing.isCorrect,
         correctOption: key.correctOption,
+        acceptedCorrectOptions: acceptedCorrectOptionsForQuestion(body.questionId, key.correctOption),
         explanation: key.explanation,
         trapNote: key.trapNote,
         keySource: key.bank === 'examArchiveDerived' ? 'derived' : 'official',
@@ -2659,7 +2661,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'بلیت این تلاش نامعتبر، مصرف‌شده یا منقضی است.' }, 403);
     }
 
-    const wasCorrect = body.selectedOption === key.correctOption;
+    const acceptedCorrectOptions = acceptedCorrectOptionsForQuestion(body.questionId, key.correctOption);
+    const wasCorrect = acceptedCorrectOptions.includes(body.selectedOption);
     await store.insertAnswerEvent({
       id: crypto.randomUUID(),
       userId: user.id,
@@ -2687,6 +2690,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       submitted: true,
       wasCorrect,
       correctOption: key.correctOption,
+      acceptedCorrectOptions,
       explanation: key.explanation,
       trapNote: key.trapNote,
       keySource: key.bank === 'examArchiveDerived' ? 'derived' : 'official',
