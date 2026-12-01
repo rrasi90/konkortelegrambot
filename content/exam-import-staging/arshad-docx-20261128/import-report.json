@@ -1,6 +1,6 @@
 {
  "note": "سند قبول/رد ورود سؤال از فایل‌های Word رسمی مالک (ارشد ۱۱۴۲، ۱۳۹۱ تا ۱۴۰۵).",
- "policy": "کلید DOCX و شاهد رسمی بازیابی‌شده اولویت دارند؛ در نبود آن‌ها، پاسخ سؤال‌به‌سؤال منبع ثالثِ مدعی تطبیق با کلید رسمی در بانک جداگانه ثبت می‌شود. پاسخ‌های داوری‌شدهٔ مستقل در sidecar استنباطی جدا نگهداری می‌شوند. نبود همهٔ منابع = NEEDS_SOURCE.",
+ "policy": "کلید مستقیم DOCX/شاهد رسمی در اولویت است؛ سپس پاسخ منبع ثالث سؤال‌به‌سؤال و در مرحلهٔ بعد داوری مستقل با استدلال و منبع تخصصی جداگانه ثبت می‌شود. موارد بدون شواهد کافی NEEDS_SOURCE باقی می‌مانند.",
  "sources": [
   ".ael-work/exam-docx-import/staging-1391.json",
   ".ael-work/exam-docx-import/staging-1392.json",
@@ -1002,7 +1002,7 @@
    "candidates": 295,
    "accepted": 295,
    "docxKeys": 150,
-   "keylessCount": 9,
+   "keylessCount": 1,
    "rejected": {},
    "sectionMapping": [
     {
@@ -1102,7 +1102,8 @@
      "sectionId": "business_transportation"
     }
    ],
-   "sourceVerifiedKeyCount": 34
+   "sourceVerifiedKeyCount": 34,
+   "independentlyAdjudicatedKeyCount": 7
   },
   {
    "year": 1401,
@@ -2114,44 +2115,9 @@
  ],
  "keylessQuestions": [
   {
-   "id": "q.k1400.261",
-   "year": 1400,
-   "number": 261
-  },
-  {
-   "id": "q.k1400.263",
-   "year": 1400,
-   "number": 263
-  },
-  {
-   "id": "q.k1400.269",
-   "year": 1400,
-   "number": 269
-  },
-  {
-   "id": "q.k1400.287",
-   "year": 1400,
-   "number": 287
-  },
-  {
-   "id": "q.k1400.292",
-   "year": 1400,
-   "number": 292
-  },
-  {
    "id": "q.k1400.293",
    "year": 1400,
    "number": 293
-  },
-  {
-   "id": "q.k1400.294",
-   "year": 1400,
-   "number": 294
-  },
-  {
-   "id": "q.k1400.295",
-   "year": 1400,
-   "number": 295
   }
  ],
  "bookletFacts": [
@@ -3282,7 +3248,7 @@
    "sourceFile": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
    "sourceSha256": "2b1345b22b0a2ee38bbc6c99c27756a874ce31bbb6248426f78ad9335b424efb",
    "docxKeyCount": 150,
-   "keylessCount": 9,
+   "keylessCount": 1,
    "sections": [
     {
      "row": 1,
@@ -3397,7 +3363,8 @@
      "to": 295
     }
    ],
-   "sourceVerifiedKeyCount": 34
+   "sourceVerifiedKeyCount": 34,
+   "independentlyAdjudicatedKeyCount": 7
   },
   {
    "year": 1401,
@@ -4029,5 +3996,5 @@
   }
  ],
  "sourceVerifiedAnswerKeyEvidencePath": "content/exam-key-evidence/master-answer-key-sources.json",
- "independentAdjudicationEvidencePath": "content/exam-key-evidence/master-1402-adjudicated-answers.json"
+ "independentAdjudicationEvidencePath": "content/exam-key-evidence/derived-keys.json"
 }
