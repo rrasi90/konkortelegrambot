@@ -1505,7 +1505,35 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'سال آزمون نامعتبر است.' }, 400);
     }
     const subGroupId = String(body.subGroupId ?? '');
+    const savedSelection = await store.getActiveExamSelection(user.id);
+    if (
+      savedSelection &&
+      (savedSelection.examYear !== examYear ||
+        savedSelection.subGroupId !== subGroupId ||
+        (savedSelection.combinationCode !== null &&
+          savedSelection.combinationCode !== (body.combinationCode ?? null)))
+    ) {
+      return c.json({
+        error: 'ترکیب آزمون با پروفایل فعال داوطلب یکسان نیست؛ ابتدا پروفایل آزمون را به‌روزرسانی کنید.',
+        activeSelection: savedSelection,
+      }, 409);
+    }
+    const requestedSelection = savedSelection ?? {
+      examYear,
+      subGroupId,
+      combinationCode: typeof body.combinationCode === 'string' ? body.combinationCode : null,
+      setCode: null,
+      selectedAt: new Date().toISOString(),
+    };
+    const candidateScope = resolveCandidateTrackScope(requestedSelection, user.activeTracks);
     const state = await loadEngineState(user.id);
+    const scopedNodes = [...state.nodes.values()].filter((node) =>
+      isTrackInCandidateScope(node.track, candidateScope),
+    );
+    const scopedNodeIds = new Set(scopedNodes.map((node) => node.id));
+    const scopedQuestions = [...state.questions.values()].filter((question) =>
+      scopedNodeIds.has(question.nodeId),
+    );
 
     let plan: ExamSessionPlan;
     try {
@@ -1515,8 +1543,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         subGroupId,
         combinationCode:
           typeof body.combinationCode === 'string' ? body.combinationCode : undefined,
-        questions: [...state.questions.values()],
-        nodes: [...state.nodes.values()],
+        questions: scopedQuestions,
+        nodes: scopedNodes,
         scale: typeof body.scale === 'number' ? body.scale : undefined,
         random: Math.random,
         newAttemptId: () => `att-${crypto.randomUUID()}`,
@@ -1572,7 +1600,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'ثبت جلسهٔ شبیه‌سازی ممکن نشد؛ لطفاً دوباره تلاش کنید.' }, 503);
     }
 
-    const questionById = new Map([...state.questions.values()].map((q) => [q.id, q]));
+    const questionById = new Map(scopedQuestions.map((q) => [q.id, q]));
     const items = plan.answerSheet.map((slot) => {
       const question = questionById.get(slot.questionId);
       return {
@@ -1609,7 +1637,17 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       },
       items,
       disclosures: plan.disclosures,
-      warnings: plan.warnings,
+      warnings: [
+        ...plan.warnings,
+        ...(candidateScope.completeness === 'shared_only_pending_mapping'
+          ? ['نگاشت دقیق این زیرگروه به مسیرهای محتوایی هنوز تکمیل نشده است؛ فقط سؤال‌های هستهٔ مشترک مجازند و پوشش تخصصی این جلسه کامل نیست.']
+          : []),
+      ],
+      candidateScope: {
+        subGroupId: candidateScope.subGroupId,
+        tracks: candidateScope.tracks,
+        completeness: candidateScope.completeness,
+      },
       answer_registration: 'POST /api/exam-simulation/answer با attemptId هر آیتم',
     });
   });
