@@ -234,7 +234,8 @@ const imported: ImportedQuestion[] = [];
 const serverKeys: Record<string, ServerKey> = {};
 const report: Record<string, unknown>[] = [];
 const keyConflicts: Array<{ id: string; year: number; number: number; docxKey: number; evidenceKey: number }> = [];
-const sourceVerifiedKeyConflicts: Array<{ id: string; sourceKey: number; primarySource: string; primaryKey: number }> = [];\nconst derivedKeyConflicts: Array<{ id: string; derivedKey: number; primarySource: string; primaryKey: number }> = [];
+const sourceVerifiedKeyConflicts: Array<{ id: string; sourceKey: number; primarySource: string; primaryKey: number }> = [];
+const derivedKeyConflicts: Array<{ id: string; derivedKey: number; primarySource: string; primaryKey: number }> = [];
 const keyless: Array<{ id: string; year: number; number: number }> = [];
 const bookletFacts: Record<string, unknown>[] = [];
 
