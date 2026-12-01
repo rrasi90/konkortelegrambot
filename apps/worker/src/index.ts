@@ -1345,6 +1345,17 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const requested = Number(c.req.query('count') ?? 10);
     const count = Number.isFinite(requested) ? Math.max(1, Math.min(20, Math.floor(requested))) : 10;
     const state = await loadEngineState(user.id);
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileExamLevel = selection?.examLevel ?? null;
+    const eligibility = evaluateQuestionSet(
+      [...state.questions.values()].map(factsFromQuestion),
+      {
+        examLevel: profileExamLevel,
+        profileVersion: buildProfileVersion({ examLevel: profileExamLevel, examYear: selection?.examYear ?? null }),
+      },
+      { activity: 'diagnostic', surface: 'server_session' },
+    );
+    const eligibleQuestionIds = new Set(allowedQuestionIds(eligibility.results));
 
     const allowed = (nodeId: string): boolean => {
       const n = state.nodes.get(nodeId);
@@ -1353,10 +1364,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const seenQuestionIds = new Set(state.cards.map((card) => card.questionId).filter(Boolean));
     // گره‌های ارزیابی‌نشده اول؛ تنوع با گروهبندی بر حسب course
     const unseen = [...state.questions.values()].filter(
-      (q) => allowed(q.nodeId) && !seenQuestionIds.has(q.id) && !isProofQuestion(q),
+      (q) => allowed(q.nodeId) && eligibleQuestionIds.has(q.id) && !seenQuestionIds.has(q.id) && !isProofQuestion(q),
     );
     const seen = [...state.questions.values()].filter(
-      (q) => allowed(q.nodeId) && seenQuestionIds.has(q.id) && !isProofQuestion(q),
+      (q) => allowed(q.nodeId) && eligibleQuestionIds.has(q.id) && seenQuestionIds.has(q.id) && !isProofQuestion(q),
     );
     const diversify = (pool: Question[]): Question[] => {
       const byCourse = new Map<string, Question[]>();
@@ -1429,6 +1440,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       count: picked.length,
       meta: {
         unassessed_node_count: picked.filter((q) => !assessedNodeIds.has(q.nodeId)).length,
+        levelFilter: { examLevel: profileExamLevel, summary: eligibility.summary },
         answer_registration: 'POST /api/answers با attemptId این آیتم‌ها (attemptType=diagnostic)',
         confidence_note:
           'خوداظهاری همراه پاسخ ثبت شود (self-report)؛ به‌تنهایی شاهد تسلط نیست.',

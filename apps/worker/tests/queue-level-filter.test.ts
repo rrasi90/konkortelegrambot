@@ -111,6 +111,18 @@ describe('AEL-ELIG-02 — فیلتر سطح در صف روزانه', () => {
     expect(queue.levelFilter.summary.excluded).toBeGreaterThan(0);
   });
 
+  it('آزمون تشخیصی هم سؤال رسمی سطح مخالف را کنار می‌گذارد', async () => {
+    await app.request(
+      '/api/exam-selection',
+      authed({ method: 'PUT', body: JSON.stringify({ examYear: 1405, subGroupId: 'industrial', examLevel: 'master' }) }),
+    );
+    const diagnostic = (await (await app.request('/api/diagnostic?count=20', authed())).json()) as any;
+    const ids = diagnostic.items.map((item: any) => item.question?.id);
+    expect(diagnostic.meta.levelFilter.examLevel).toBe('master');
+    expect(ids).not.toContain('test-q-doctorate');
+    expect(diagnostic.meta.levelFilter.summary.excluded).toBeGreaterThan(0);
+  });
+
   it('بدون سطح پروفایل، سؤال رسمی سرو نمی‌شود ولی صف خالی نمی‌ماند', async () => {
     await makeCards();
 
