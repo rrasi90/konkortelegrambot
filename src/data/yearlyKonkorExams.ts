@@ -3777,3 +3777,19 @@ export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
   ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
   ...YEARLY_KONKOR_BASE_ALL.filter((question) => !supersededByDocx(question) && !supersededByPhdDocx(question)),
 ];
+
+/**
+ * آرشیو سالانه تا وقتی دفترچه‌های دکتری در همین ساختار ثبت نشده‌اند، سطح‌محور نیست.
+ * دفترچه‌های ثبت‌شده همه ارشد (کد ۱۱۴۲) هستند و مدخل‌های دکتری فقط به‌صورت پرسش
+ * جدا وارد همین مجموعه شده‌اند؛ نمایش دوباره‌شان زیر «دفترچهٔ ارشد» هم سطح را
+ * جعل می‌کند و هم مخرج پوشش را می‌شکند. پس دو نمای صریح ساخته می‌شود:
+ * نمای ارشد فقط مدخل‌های بدون برچسب یا برچسب ارشد، و نمای دکتری فقط مدخل‌های برچسب‌دار.
+ * تا زمانی که دفترچهٔ دکتری ثبت نشود، نمای دکتری در رابط کاربری ارائه نمی‌شود.
+ */
+export const MASTER_YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = YEARLY_KONKOR_QUESTIONS.filter(
+  (question) => question.examLevel !== 'دکتری',
+);
+
+export const DOCTORATE_YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = YEARLY_KONKOR_QUESTIONS.filter(
+  (question) => question.examLevel === 'دکتری',
+);
