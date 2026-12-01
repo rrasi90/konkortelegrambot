@@ -190,6 +190,22 @@ async function main(): Promise<void> {
     }
   }
 
+  // Independently reviewed answer-key adjudications override source-key conflicts.
+  // Report options are one-based; runtime registry keys are zero-based.
+  const adjudicationPath = path.resolve('content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json');
+  if (fs.existsSync(adjudicationPath)) {
+    const adjudication = JSON.parse(fs.readFileSync(adjudicationPath, 'utf8')) as {
+      items: Array<{ id: string; disposition: string; reviewedCorrectOption: number | null; rationale?: string }>;
+    };
+    for (const item of adjudication.items) {
+      if (item.disposition !== 'adjudicated' || typeof item.reviewedCorrectOption !== 'number') continue;
+      const current = keys.get(item.id);
+      if (!current) throw new Error(`Adjudicated key missing from registry: ${item.id}`);
+      keys.set(item.id, { ...current, correctOption: item.reviewedCorrectOption - 1,
+        explanation: `Independent adjudication 2026-12-01: option ${item.reviewedCorrectOption}. ${item.rationale ?? ''}` });
+    }
+  }
+
   const orderOf = (id: string) => existingOrder.get(id) ?? Number.MAX_SAFE_INTEGER;
   const sorted = [...keys.values()].sort((a, b) => {
     const delta = orderOf(a.id) - orderOf(b.id);
