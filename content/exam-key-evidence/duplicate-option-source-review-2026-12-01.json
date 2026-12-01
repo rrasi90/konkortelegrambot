@@ -25,7 +25,21 @@
       "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۴ عیناً ۶,۰۰۰ هستند.",
       "status": "source_docx_duplicate_confirmed",
       "originalPdfVisualCheck": "pending",
-      "answerKeyChange": "blocked"
+      "answerKeyChange": "blocked",
+      "keyEvidence": {
+        "officialAnswerOption": 4,
+        "officialKeyStatus": "preliminary",
+        "keySource": "content/exam-key-evidence/answers-by-year.json",
+        "acceptedEquivalentOptionNumbers": [
+          1,
+          4
+        ]
+      },
+      "acceptedEquivalentOptionNumbers": [
+        1,
+        4
+      ],
+      "scoringPolicy": "Until original PDF option text is visually confirmed, accept both exact-text duplicate positions as correct because the preliminary key points to one of two indistinguishable displayed choices. Keep the keyed position as canonical answer."
     },
     {
       "id": "q.k1392.272",
@@ -43,7 +57,19 @@
       "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۲ هر دو ۳۲ هستند.",
       "status": "source_docx_duplicate_confirmed",
       "originalPdfVisualCheck": "pending",
-      "answerKeyChange": "blocked"
+      "answerKeyChange": "blocked",
+      "keyEvidence": {
+        "officialAnswerOption": 3,
+        "officialKeyStatus": "preliminary",
+        "keySource": "content/exam-key-evidence/answers-by-year.json",
+        "acceptedEquivalentOptionNumbers": [
+          3
+        ]
+      },
+      "acceptedEquivalentOptionNumbers": [
+        3
+      ],
+      "scoringPolicy": "No extra answer position is accepted: the duplicate source options are distractors and do not include the keyed answer."
     },
     {
       "id": "q.k1392.274",
@@ -61,7 +87,21 @@
       "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۳ هر دو ۳۰۰ هستند.",
       "status": "source_docx_duplicate_confirmed",
       "originalPdfVisualCheck": "pending",
-      "answerKeyChange": "blocked"
+      "answerKeyChange": "blocked",
+      "keyEvidence": {
+        "officialAnswerOption": 3,
+        "officialKeyStatus": "preliminary",
+        "keySource": "content/exam-key-evidence/answers-by-year.json",
+        "acceptedEquivalentOptionNumbers": [
+          1,
+          3
+        ]
+      },
+      "acceptedEquivalentOptionNumbers": [
+        1,
+        3
+      ],
+      "scoringPolicy": "Until original PDF option text is visually confirmed, accept both exact-text duplicate positions as correct because the preliminary key points to one of two indistinguishable displayed choices. Keep the keyed position as canonical answer."
     },
     {
       "id": "q.k1394.159",
@@ -79,7 +119,20 @@
       "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۲ هر دو ۰/۲ هستند.",
       "status": "source_docx_duplicate_confirmed",
       "originalPdfVisualCheck": "pending",
-      "answerKeyChange": "blocked"
+      "answerKeyChange": "blocked",
+      "keyEvidence": {
+        "officialAnswerOption": 4,
+        "officialKeyStatus": "preliminary_answer_key_pdf_found",
+        "keySource": "https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-the-entrance-exam-questions-of-the-Master-Management-Collection-94.pdf",
+        "keyPdfPage": 7,
+        "acceptedEquivalentOptionNumbers": [
+          4
+        ]
+      },
+      "acceptedEquivalentOptionNumbers": [
+        4
+      ],
+      "scoringPolicy": "No extra answer position is accepted: the duplicate source options are distractors and do not include the keyed answer."
     },
     {
       "id": "q.k1397.246",
@@ -97,7 +150,20 @@
       "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۲ و ۳ هر دو ۱۰٬۰۰۰ - ۱۶٬۰۰۰ هستند.",
       "status": "source_docx_duplicate_confirmed",
       "originalPdfVisualCheck": "pending",
-      "answerKeyChange": "blocked"
+      "answerKeyChange": "blocked",
+      "keyEvidence": {
+        "officialAnswerOption": 4,
+        "officialKeyStatus": "preliminary_answer_key_pdf_found",
+        "keySource": "https://iranmoshavere.com/wp-content/uploads/2018/06/Answers-to-the-entrance-exam-questions-of-the-Master-Management-Collection-97.pdf",
+        "keyPdfPage": 9,
+        "acceptedEquivalentOptionNumbers": [
+          4
+        ]
+      },
+      "acceptedEquivalentOptionNumbers": [
+        4
+      ],
+      "scoringPolicy": "No extra answer position is accepted: the duplicate source options are distractors and do not include the keyed answer."
     },
     {
       "id": "q.k1399.148",
@@ -115,13 +181,31 @@
       "sourceEvidence": "متن کامل سؤال و گزینه‌ها از word/document.xml همان DOCX استخراج شد؛ گزینه‌های ۱ و ۲ عیناً تابع هدف یکسان دارند.",
       "status": "source_docx_duplicate_confirmed",
       "originalPdfVisualCheck": "pending",
-      "answerKeyChange": "blocked"
+      "answerKeyChange": "blocked",
+      "keyEvidence": {
+        "officialAnswerOption": 1,
+        "officialKeyStatus": "preliminary",
+        "keySource": "content/exam-key-evidence/answers-by-year.json",
+        "acceptedEquivalentOptionNumbers": [
+          1,
+          2
+        ]
+      },
+      "acceptedEquivalentOptionNumbers": [
+        1,
+        2
+      ],
+      "scoringPolicy": "Until original PDF option text is visually confirmed, accept both exact-text duplicate positions as correct because the preliminary key points to one of two indistinguishable displayed choices. Keep the keyed position as canonical answer."
     }
   ],
   "auditResult": {
     "duplicateQuestionsInSource": 6,
     "sourceDocumentChecked": "DOCX source files in repository",
     "pdfScanChecked": false,
-    "conclusion": "The duplicate-option anomalies are present in the source DOCX. Whether they were also present in the printed examination booklet remains unresolved."
+    "conclusion": "The duplicate-option anomalies are present in the source DOCX. Whether they were also present in the printed examination booklet remains unresolved.",
+    "keyedQuestions": 6,
+    "scoringEquivalenceApplied": 3,
+    "preliminaryKeyEvidenceRecorded": 6,
+    "originalPdfVisualCheckPending": 6
   }
 }
