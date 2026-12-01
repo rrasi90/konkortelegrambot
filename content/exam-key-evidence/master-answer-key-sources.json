@@ -55,6 +55,26 @@
         "q.k1402.230": "https://konkurstudy.ir/questions/mgacc-0050-electricity-mixed-cost-fixed-plus-variab"
       },
       "verificationNote": "منبع ثالث، نه فایل مستقیم پاسخ‌نامهٔ سازمان سنجش. پاسخ هر پنج سؤال از صفحهٔ جزئی همان سؤال خوانده شده و متن و گزینه‌ها با بانک مقایسه شده است."
+    },
+    "konkurstudy-1402-management-questions-257-259": {
+      "title": "سؤالات ۲۵۷ تا ۲۵۹ کنکور ارشد مدیریت ۱۴۰۲ با پاسخ تشریحی",
+      "domain": "konkurstudy.ir",
+      "url": "https://konkurstudy.ir/konkurs/management/1402",
+      "retrievedAt": "2026-12-01",
+      "evidenceStatus": "third_party_question_level_answers_claimed_verified_against_official_sanjesh_key",
+      "issuerClaim": "صفحهٔ اصلی بانک سؤال اعلام می‌کند پاسخ‌ها مطابق کلید رسمی سنجش هستند. صفحات سؤال به‌صورت جداگانه بازبینی و متن، گزینه‌ها و جواب اعلام‌شده با بانک مخزن تطبیق داده شدند.",
+      "bookletIdentity": {
+        "examCode": "1142",
+        "year": 1402,
+        "bookletControlCode": "818C",
+        "questionCount": 285
+      },
+      "questionUrls": {
+        "q.k1402.257": "https://konkurstudy.ir/questions/mgthr-0151-operating-managers-decisions-under-certa",
+        "q.k1402.258": "https://konkurstudy.ir/questions/mgtrn-0070-multimodal-single-contract-versus-interm",
+        "q.k1402.259": "https://konkurstudy.ir/questions/mgthr-0152-procedure-sequence-versus-policy-and-met"
+      },
+      "verificationNote": "منبع ثالث با ادعای تطبیق با کلید رسمی؛ فایل مستقیم کلید سنجش در این مرحله بازیابی نشده است."
     }
   },
   "keys": {
@@ -157,6 +177,21 @@
       "answerOption": 4,
       "sourceId": "konkurstudy-1402-management-accounting-answers",
       "sourceUrl": "https://konkurstudy.ir/questions/mgacc-0050-electricity-mixed-cost-fixed-plus-variab"
+    },
+    "q.k1402.257": {
+      "answerOption": 3,
+      "sourceId": "konkurstudy-1402-management-questions-257-259",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgthr-0151-operating-managers-decisions-under-certa"
+    },
+    "q.k1402.258": {
+      "answerOption": 4,
+      "sourceId": "konkurstudy-1402-management-questions-257-259",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgtrn-0070-multimodal-single-contract-versus-interm"
+    },
+    "q.k1402.259": {
+      "answerOption": 1,
+      "sourceId": "konkurstudy-1402-management-questions-257-259",
+      "sourceUrl": "https://konkurstudy.ir/questions/mgthr-0152-procedure-sequence-versus-policy-and-met"
     }
   }
 }
