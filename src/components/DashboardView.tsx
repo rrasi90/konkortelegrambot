@@ -21,6 +21,7 @@ import {
   MajorExamBranch,
 } from '../engine/aelEngine';
 import { shareProgressToTelegramChat, tmaHaptic } from '../utils/telegramBridge';
+import { syncExamProfile } from '../lib/examSelection';
 import { formatJalaliFa } from '../utils/jalali';
 import {
   Play,
@@ -945,6 +946,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   onClick={() => {
                     tmaHaptic.selection();
                     onUpdateStudyPreferences({ selectedMajorBranch: 'phd_all', selectedMajorBranches: [] });
+                    void syncExamProfile({ level: 'phd', track: 'phd_all' });
                   }}
                   className={`w-full p-2.5 rounded-xl border text-right transition-all cursor-pointer ${
                     activeBranch === 'phd_all'
@@ -987,6 +989,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                             selectedMajorBranch: fallback[0],
                             selectedMajorBranches: next,
                           });
+                          void syncExamProfile({ level: 'arshad', track: fallback[0] });
                         }}
                         className={`p-2.5 rounded-xl border text-right transition-all cursor-pointer ${
                           active
