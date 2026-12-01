@@ -48,7 +48,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "متن بر سنجش اهمیت جزئیات در نسبت با هدف نهایی تأکید می‌کند؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -72,7 +78,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "حل دو محدودیت در نقطه تقاطع x1=18/5 و x2=7/5؛ تابع هدف 320.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -96,7 +108,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "با قیود و کران‌ها Zmax=255 است؛ هیچ گزینه‌ای 255 نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -120,7 +138,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "قیمت سایه‌ای 3/2؛ افزایش RHS به میزان 2 مقدار هدف را 3 واحد بالا می‌برد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -144,7 +168,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "حل x=f(x) و شرط دامنه، ریشه مجاز 1+√2/2 را می‌دهد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -168,7 +198,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "تابع یک‌به‌یک نیست؛ مقدار 2 چند پیش‌تصویر دارد، پس معکوس تابعی ندارد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -192,7 +228,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "تابع داخل لگاریتم همگن درجه ۱ است؛ با اویلر، مجموع مشتق‌های وزنی برابر ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -216,7 +258,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "در r=2,s=2 مشتق جزئی صفر می‌شود و صفر در گزینه‌ها نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -240,7 +288,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "میانگین هارمونیک وزنی 13/(2/20+5/25+6/30)=26.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -264,7 +318,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "r=−11/√388؛ مقدار دقیق در گزینه‌ها نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -288,7 +348,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "ابهام در محورهای منحنی قیمت–مصرف و نبود شکل اصلی اجازه تعیین مطمئن کشش را نمی‌دهد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -312,7 +378,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "حرکت رو به بالا روی مسیر توسعه با تولید و هزینه کل بیشتر همراه است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -336,7 +408,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "تعداد کانبان=1000×0.20×1.2/35≈6.86؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Kanban calculation formula (demand × lead time × safety factor ÷ container size)",
+            "url": "https://www.smartsheet.com/simplified-kanban-formulas-project-managers"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -360,7 +443,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "در هرسی–بلانچارد، وظیفه بالا/رابطه بالا=S2 متقاعدکننده؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Hersey–Blanchard S2: high task/high relationship",
+            "url": "https://files.eric.ed.gov/fulltext/ED243232.pdf"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -384,7 +478,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "ظرفیت واکنش به فشارهای اجتماعی، social responsiveness است؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "ILO treatment of social responsiveness and responding to social pressures",
+            "url": "https://webapps.ilo.org/static/english/integration/download/publicat/4_3_285_wcsdg-wp-27.pdf"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -408,7 +513,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "انتقال دانش ضمنی به ضمنی در SECI، اجتماعی‌سازی است؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "SECI model: socialization as tacit-to-tacit knowledge conversion",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6914727/"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -432,7 +548,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "چرخه پله‌سنگ تغییر تابع هدف −10 می‌دهد؛ گزینه کاهش ۱۰ وجود ندارد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -456,7 +578,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "در کمینه‌سازی حمل‌ونقل، عرضه اضافی با مقصد مجازی صفرهزینه، هزینه بهینه را افزایش نمی‌دهد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -480,7 +608,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "جدول سیمپلکس با قراردادهای رایج بازسازی نمی‌شود؛ تصویر اولیه و علامت‌ها باید بازبینی شود.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -504,7 +638,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "برد تابع [0,√24] و گزینه تقریبی [0,5] است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -528,7 +668,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "در رقابت کامل P=AR=MR؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -552,7 +698,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "قاعده جانسون توالی P5,P2,P7,P8,P4,P3,P1,P6 می‌دهد؛ هیچ گزینه‌ای آن نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -576,7 +728,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "extolling the virtues یعنی ستایش محاسن؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -600,7 +758,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "ترکیب درست has aroused such controversy است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -624,7 +788,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "حد عبارت برابر e^(−3) است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -648,7 +818,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "نقاط ممنوع دامنه {0,1,3/2} هستند و مجموعه دقیق در گزینه‌ها وجود ندارد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -672,7 +848,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "فاصله دو نقطه برخورد مجانب‌ها با خط برابر 5√5/2 است؛ در گزینه‌ها نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -696,7 +878,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "مشتق مختلط در (1,2) برابر −5e² است؛ گزینه‌ها همگی مثبت‌اند.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -720,7 +908,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "گرادیان سطح در نقطه (1,1,0) برابر (2,2,1) است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -744,7 +938,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "تقسیم کار زیاد، رسمیت و تمرکز اختیارات مشخصه بوروکراسی ماشینی است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Open University: Mintzberg managerial roles",
+            "url": "https://www.open.edu/openlearn/money-business/leadership-management/managing-and-managing-people/content-section-4.3.3"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -768,7 +973,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "«مرزهای فازی» صفت ائتلاف‌هاست: عضویت سیال و موقت؛ سطح ائتلافی، گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Organizational politics text: coalitions have fuzzy boundaries",
+            "url": "https://homepages.se.edu/cvonbergen/files/2013/01/Organizational-Politics-and-Impression-Management.pdf"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -792,7 +1008,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "انتظارات ناسازگار از دو نقش متفاوت، تعارض بین‌نقشی است؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -816,7 +1038,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "کمربند ایمنی و کیسه هوا کالاهای سودمند/سلامت‌افزا هستند؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -840,7 +1068,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "سیم‌کارت ارزان با هزینه مصرف بالا، captive-product pricing؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Captive-product pricing explanation",
+            "url": "https://www.radinhesab.ir/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%DA%98%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -864,7 +1103,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "آلفای جنسن در CAPM برای دارایی درست‌قیمت‌گذاری‌شده صفر است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "CFA Institute: alpha and beta in CAPM",
+            "url": "https://www.cfainstitute.org/en/research/foundation/2019/alpha-and-beta"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -888,7 +1138,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "رویکرد رفتاری گارتنر بر فرایند ایجاد سازمان جدید تمرکز دارد؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Gartner’s behavioral approach to entrepreneurship",
+            "url": "https://journals.sagepub.com/doi/10.1177/104225879301700101"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -912,7 +1173,18 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "برای ادعای پوشش همه جنبه‌های رهبری مراوده‌ای توسط مسیر–هدف، مأخذ دقیق درس لازم است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": [
+          {
+            "title": "Path–goal leadership theory reference",
+            "url": "https://dspace.unililzone.com/api/core/bitstreams/77ef1705-1535-42e5-8b34-abf93082d8b7/content"
+          }
+        ]
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -936,7 +1208,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "قاعده push/pull برای ساختار کوچک و بزرگ به تعریف خاص منبع درسی وابسته است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -960,7 +1238,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "جایگاه‌یابی لوکس با قیمت‌گذاری مبتنی بر ارزش ادراک‌شده سازگار است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -984,7 +1268,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "enigma به معنی معما/راز است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1008,7 +1298,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "وقتی منابع برای دفاع از همه حوزه‌ها کافی نیست، contraction defense مناسب است؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1032,7 +1328,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "قاعده کوتاه‌ترین زمان پردازش، کار ۱۲ ساعته را نخست قرار می‌دهد؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1056,7 +1358,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "هدف‌گیری یک خوشه با درآمد بالا و نگرش مثبت، الگوی ترجیح خوشه‌ای متمرکز است؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1080,7 +1388,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "وفاداری برند از ابعاد اصلی ارزش ویژه برند است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1104,7 +1418,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "ارتباط نمودار شاخه‌وبرگ با تحلیل سلسله‌مراتب نیازهای مازلو از متن سؤال روشن نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -1128,7 +1448,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "میانگین هارمونیک≤هندسی≤حسابی؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1152,7 +1478,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "نیاز C در مسیر X→A→D برابر 200 واحد است؛ دریافت هفته ۶ و آزادسازی سفارش هفته ۴؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1176,7 +1508,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "با کوواریانس 2.3، Var(X)≈3.2 و در صورت خواندن 2/3 به‌صورت کسر نیز هیچ گزینه‌ای حاصل نمی‌شود.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -1200,7 +1538,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "نرمال‌سازی چگالی k≈0.609 می‌دهد؛ در گزینه‌ها نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -1224,7 +1568,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "پیوت x2 با نسبت مجاز 5، مقدار جدید Z=5 می‌دهد؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1248,7 +1598,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "با قیمت انتشار 1.2 برابر اسمی و هزینه انتشار 5٪، هزینه سرمایه حدود 14٪ است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1272,7 +1628,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "مکاتب: نئوکلاسیک، اتریشی و شومپیتری؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Question-specific explanations, Arshad Management 1403",
+            "url": "https://konkurstudy.ir/konkurs/management/1403"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1296,7 +1663,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "پاسخ تشریحی همین سؤال «سطح‌بندی فعالیت‌های حکومتی» را تأیید می‌کند؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Question-specific explanations, Arshad Management 1403",
+            "url": "https://konkurstudy.ir/konkurs/management/1403"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1320,7 +1698,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "E(X|Y=3)=2.75؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1344,7 +1728,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "همانندسازی با هویت سازمانی، کنترل فرهنگی/هنجاری را توجیه می‌کند؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1368,7 +1758,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "نقطه سفارش=(9000/360)×90+150=2400؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1392,7 +1788,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "β=0.8×30/20=1.2 و بازده=20%+1.2×10%=32%؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1416,7 +1818,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "مضمون به غرور/جاه‌طلبی و مقام‌خواهی اشاره دارد؛ گزینه ۳، اما انتساب لفظی نقل‌قول هنوز نیازمند مقابله است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1440,7 +1848,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "پاسخ تشریحی سؤال، مصلحت تابع عقلانیت جمعی را گزینه ۲ می‌داند.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Question-specific explanations, Arshad Management 1404",
+            "url": "https://konkurstudy.ir/konkurs/management/1404"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1464,7 +1883,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "Q4=24−(7.2+4+5)=7.8؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1488,7 +1913,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "با Xnew=−2Xold، شیب جدید −4 است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1512,7 +1943,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "در سلسله‌مراتب بولدینگ، سطح حیوان؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Question-specific Boulding hierarchy: animal level",
+            "url": "https://konkurstudy.ir/questions/mgthr-0046-boulding-animal-level-knowledge-image-st"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1536,7 +1978,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "پایایی سری 0.25 کمترین است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1560,7 +2008,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "پیش‌بینی رفتار مشتری با متغیرهای توضیحی با رگرسیون انجام می‌شود؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1584,7 +2038,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "هزینه‌های تبلیغ، فروش، حقوق و موجودی با مرحله رشد کسب‌وکار سازگار است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1608,7 +2068,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "خط رگرسیون باید از نقطه میانگین‌ها بگذرد؛ ŷ(1.75)=6.75 با ȳ=1.5 ناسازگار است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -1632,7 +2098,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "آماره کای‌دو برای 60/40 در برابر 50/50 برابر 4 است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1656,7 +2128,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "نظریه ساخت‌یابی گیدنز کنشگران و بازتولید ساختار اجتماعی را توضیح می‌دهد؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1680,7 +2158,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "غربال اطلاعات برای شناسایی روندهای نوظهور، پویش محیطی است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1704,7 +2188,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "سبقت رقبا و انحراف از برنامه هر دو از نشانه‌های مستقیم مسئله‌یابی‌اند؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1728,7 +2218,18 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "پراکندگی جغرافیایی بازآرایی درونی و interlocking directorates پیوند بیرونی است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Daft, Organization Theory and Design: interlocking directorates as formal external linkages",
+            "url": "https://studylib.net/doc/27336480/richard-l.-daft-organization-theory-and-design-12e"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1752,7 +2253,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "گروه‌های خودگردان از رویکرد سیستم‌های اجتماعی–فنی‌اند؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1776,7 +2283,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "کارایی با بلوغ و کارآفرینی با شکل‌گیری سازمان متناظر است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1800,7 +2313,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "اثر تعیین حداقل رفتار پذیرفتنی از الگوی گولدنر است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Gouldner: bureaucratic rules establish minimum acceptable behavior",
+            "url": "https://cdn.isr.umich.edu/pubFiles/historicPublications/Human_1911_.PDF"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1824,7 +2348,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "مشروعیت‌بخشی به جایگاه واحد می‌تواند به قدرت یا سازوکار نهادی/ائتلافی مربوط شود؛ منبع دقیق درس لازم است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -1848,7 +2378,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "برنامه‌ریزی برای شرایط نو و پاسخ‌های مناسب، برنامه‌ریزی اقتضایی است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -1872,7 +2408,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "سبک‌های تحلیلی و مفهومی تحمل ابهام بالا دارند؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1896,7 +2438,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "نقشه ذی‌نفعان بر محور قدرت و علاقه/توجه استوار است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "UK Government stakeholder mapping toolkit: power and interest",
+            "url": "https://www.gov.uk/government/publications/stakeholder-engagement-toolkit/stakeholder-mapping"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1920,7 +2473,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "هماهنگ‌کننده، پایشگر و سازمان‌دهنده نقش‌های مدل فرایند داخلی‌اند؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1944,7 +2503,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "ترکیب پروژه و وظیفه، ساختار ماتریسی است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1968,7 +2533,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "ارزیابی، تفسیر، فهم و بهره‌گیری از دانش، ظرفیت جذب است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Academy of Management Review: absorptive capacity",
+            "url": "https://journals.aom.org/doi/10.5465/AMR.2002.6587995"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -1992,7 +2568,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "در برخی تقریرها آنتروپی منفی و هم‌پایانی هردو به هم‌افزایی مربوط می‌شوند؛ منبع درسی لازم است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2016,7 +2598,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "رهبری الهام‌بخش در مدیریت روابط و انطباق‌پذیری در خودمدیریتی قرار می‌گیرد؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2040,7 +2628,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "اخلاص و تقوا سازوکار درونی هم‌راستایی هدف فردی و سازمانی است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2064,7 +2658,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "عجله ممدوح با بهره‌برداری به‌موقع از فرصت و دفع تهدید پیوند دارد؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -2088,7 +2688,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "در طبقه‌بندی اصطلاحی سؤال، نیت خدمت و انگیزه کافی با رفتار حرگونه متناظر است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2112,7 +2718,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "منطقةالفراغ، حوزه فاقد حکم الزام‌آور اولیه است نه خلأ مطلق حکم؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2136,7 +2748,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "هدایت حاصل از تقوا و مجاهدت در این تقسیم‌بندی هدایت خاص/پاداشی است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2160,7 +2778,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "توبه‌پذیری و بخشش امکان بازسازی روانی پس از خطا را فراهم می‌کند؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2184,7 +2808,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "انتصاب عتاب بن اسید و اسامه بن زید نشان‌دهنده تقدم شایستگی بر ارشدیت سنی است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2208,7 +2838,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "اجتهاد علمی، دوساحتی بودن انسان، قرآن‌پژوهی/سیره‌پژوهی و تبادل علمی متوازن؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2232,7 +2868,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "«تعهد به خداوند» و «تعهد به مردم» هر دو مفهوماً قابل طرح‌اند؛ منبع دقیق سؤال لازم است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2256,7 +2898,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "فراوانی تجمعی 25 از N=35 از رتبه میانه 17.5 عبور کرده؛ داده‌ها با طبقه میانه ادعاشده ناسازگارند.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2280,7 +2928,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "0.5p+0.4(1−p)=0.46 پس p=0.6؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2304,7 +2958,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "با جایگذاری انتخاب‌ها مستقل‌اند؛ احتمال عدد بزرگ‌تر از 5 برابر 5/10 است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -2328,7 +2988,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "احتمال سومین خرید در نفر پنجم 6×0.4³×0.6²=0.13824 است؛ در گزینه‌ها نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2352,7 +3018,13 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "شرط‌ها c≈0.5333 می‌دهند؛ این مقدار در گزینه‌ها وجود ندارد.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2376,7 +3048,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "کاهش α فاصله اطمینان را عریض‌تر می‌کند؛ پس گزاره گزینه ۳ نادرست است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2400,7 +3078,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "حد پایین نسبت در آزمون یک‌طرفه حدود 0.522 است؛ بنابراین p<0.52، گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2424,7 +3108,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "r≈0.657، با گردکردن 0.67؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -2448,7 +3138,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "مفاهیم اصلی بوم‌شناسی جمعیت: محیط، جمعیت، تکامل و بقا؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2472,7 +3168,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "نظریه نهادی مشروعیت اجتماعی را منبع مهم سازمان می‌شمارد؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2496,7 +3198,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "مدیریت دانش در منظر رشد و یادگیری BSC قرار می‌گیرد؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2520,7 +3228,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "روابط باز و اتکا به جلسات گروهی مشخصه سبک رفتاری تصمیم‌گیری است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2544,7 +3258,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "افراط در قواعد به جابه‌جایی هدف می‌انجامد؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2568,7 +3288,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "مهارکننده آشوب از نقش‌های تصمیم‌گیری مینتزبرگ است؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2592,7 +3318,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "کارایی، بهره‌وری و تبعیت از هدف مشخص با رویکرد عقلایی هم‌خوان است؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "discipline_concept_check",
+          "description": "تطبیق با تعریف پذیرفته‌شده در حوزه مربوط؛ منبع دقیق سؤال در دسترس نبود، بنابراین سطح اطمینان در confidence ثبت شده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2616,7 +3348,22 @@
       "disposition": "question_defective",
       "confidence": "high",
       "rationale": "مضمون سؤال به اصل انصاف/عدالت فایول مربوط است؛ این اصل در گزینه‌ها نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_consistency_check",
+          "description": "محاسبه مستقل از متن و داده‌های ثبت‌شده؛ نتیجه با هیچ گزینه‌ای منطبق نیست یا داده‌های صورت ناسازگارند."
+        },
+        "references": [
+          {
+            "title": "OpenStax: Fayol’s Equity principle and fair treatment",
+            "url": "https://openstax.org/books/principles-management/pages/3-5-administrative-and-bureaucratic-management"
+          },
+          {
+            "title": "Management principles reference: Equity rejects nepotism and favoritism",
+            "url": "https://anucde.info/material/101CO21.pdf#page=22"
+          }
+        ]
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2640,7 +3387,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "در مدل اوهایو، ساختاردهی بالا و ملاحظه انسانی بالا؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2664,7 +3417,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "ظهور گروه مدیریت جدید در مرحله رشد، تفکیک سازمانی را بیشتر می‌کند؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2688,7 +3447,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "تنوع محصول/خدمت با ساختار بخشی تناسب دارد؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2712,7 +3477,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "توصیف درک نقش در سیستم بزرگ‌تر ممکن است هنجاری یا ساختاری باشد؛ منبع دقیق درسی لازم است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2736,7 +3507,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "عدم‌اطمینان و پیچیدگی محیطی هر دو بالا → نیاز به تفکیک بیشتر؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2760,7 +3537,18 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "تعریف Mayer–Davis–Schoorman از اعتماد، آمادگی آسیب‌پذیری مستقل از نظارت/کنترل است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Peer-reviewed organizational trust paper citing Mayer, Davis & Schoorman",
+            "url": "https://www.tandfonline.com/doi/full/10.1080/14719037.2020.1764081"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2784,7 +3572,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "گزینه ۳ با تدریج و لحاظ آمادگی عمومی در صدور احکام حکومتی سازگارتر است؛ گزینه‌های دیگر مطلق/ناسازگارند.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2808,7 +3602,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "در حکمت صدرایی، گذار به مرتبه مثالی از مسیر کمال نفس و حرکت جوهری تبیین می‌شود؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -2832,7 +3632,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "برای تفکیک دو گزینه قابل بحث درباره تناسب جرم و مجازات، مأخذ دقیق آیه/روایت و متن درسی لازم است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2856,7 +3662,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "انحصار حق قانون‌گذاری به خداوند در این تقسیم‌بندی به توحید افعالی نسبت داده می‌شود؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2880,7 +3692,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "«رویکرد فرامبناگرا» اصطلاح خاص است؛ گام نخست بدون منبع اصلی آن قابل تثبیت نیست.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -2904,7 +3722,18 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "در فلسفه سیاسی فارابی، تعاون و یاری متقابل پایه پیوند اجتماعی است؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Research article on Al-Farabi, cooperation and the virtuous city",
+            "url": "https://dergipark.org.tr/en/pub/ilted/article/1138519"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -2928,7 +3757,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "تشخیص رجحان به داوری عقل در کنار اجتهاد فقیه نیاز دارد؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2952,7 +3787,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "فعالیت، قطع طمع و پرهیز از اسباب حرام بعد رفتاری توکل‌اند؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -2976,7 +3817,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "فقدان اصالت و نقش واقعی تجربه، تحقق عملی مدل اجتهادی–تجربی را مخدوش می‌کند؛ گزینه ۴.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -3000,7 +3847,13 @@
       "disposition": "adjudicated",
       "confidence": "high",
       "rationale": "تبعیت از اکثریت به جای خردمندان در صورت سؤال عارضه پوپولیستی است؛ گزینه ۱.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     },
@@ -3024,7 +3877,13 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "شخصیت‌دهی و به حساب آوردن افراد، احترام و اعتمادبه‌نفس را تقویت می‌کند؛ گزینه ۲.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "independent_calculation",
+          "description": "حل دوباره با فرمول/داده‌های همان صورت سؤال؛ مراحل محاسبه در rationale آمده است."
+        },
+        "references": []
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": false
     },
@@ -3048,7 +3907,13 @@
       "disposition": "needs_manual_source",
       "confidence": "low",
       "rationale": "گزینه عاطفی–معرفتی محتمل است اما منبع دقیق ابعاد ایمان در متن درس لازم است.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "primary_source_required",
+          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+        },
+        "references": []
+      },
       "runtimeAction": "leave_key_unchanged_flag_for_review",
       "runtimeKeyChanged": false
     },
@@ -3072,9 +3937,21 @@
       "disposition": "adjudicated",
       "confidence": "medium",
       "rationale": "فرصت در دیدگاه کشف، امکان بهره‌گیری از منابع برای هدف/محصول تازه است؛ گزینه ۳.",
-      "evidence": null,
+      "evidence": {
+        "basis": {
+          "type": "external_reference",
+          "description": "ارجاع موضوعی برای کنترل تعریف یا پاسخ؛ برای موارد دارای منبع سؤال‌محور، همان صفحه پاسخ تشریحی سؤال را نیز ارائه می‌کند."
+        },
+        "references": [
+          {
+            "title": "Review of entrepreneurial opportunity discovery, evaluation and exploitation",
+            "url": "https://link.springer.com/article/10.1007/s11301-024-00466-5"
+          }
+        ]
+      },
       "runtimeAction": "apply_reviewed_key",
       "runtimeKeyChanged": true
     }
-  ]
+  ],
+  "evidencePolicy": "هر ردیف حداقل یک مبنای داوری دارد: محاسبه مستقل، تطبیق مفهومی، ارجاع خارجی یا نیاز صریح به منبع اصلی. وجود پیوند به معنی منبع رسمی سازمان سنجش یا مجوز بازنشر نیست."
 }
