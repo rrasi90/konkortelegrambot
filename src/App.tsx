@@ -65,7 +65,7 @@ import { TelegramBotSimulatorModal } from './components/TelegramBotSimulatorModa
 import { YearlyKonkorExamView } from './components/YearlyKonkorExamView';
 import { MistakeNotebookView } from './components/MistakeNotebookView';
 import { SubjectDedicatedHubView } from './components/SubjectDedicatedHubView';
-import { YEARLY_KONKOR_QUESTIONS, KonkorCourseSectionId } from './data/yearlyKonkorExams';
+import { MASTER_YEARLY_KONKOR_QUESTIONS, KonkorCourseSectionId } from './data/yearlyKonkorExams';
 import {
   MistakeEntry,
   MistakeErrorType,
@@ -1155,7 +1155,7 @@ export default function App() {
             }}
             onStartYearAdaptiveSession={(year, sectionId) => {
               const now = new Date();
-              const filtered = YEARLY_KONKOR_QUESTIONS.filter((q) => {
+              const filtered = MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => {
                 if (q.examYear !== year || q.isQuarantinedProof) return false;
                 if (sectionId !== 'all' && q.courseSectionId !== sectionId) return false;
                 return true;
@@ -1194,7 +1194,7 @@ export default function App() {
             nodes={nodes}
             lessons={lessons}
             questions={questions}
-            yearlyQuestions={YEARLY_KONKOR_QUESTIONS}
+            yearlyQuestions={MASTER_YEARLY_KONKOR_QUESTIONS}
             onStartCoursePractice={handleStartCoursePractice}
             onOpenLesson={(nodeId) => {
               setSelectedLessonNodeId(nodeId);
