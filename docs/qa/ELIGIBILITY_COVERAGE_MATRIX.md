@@ -32,7 +32,7 @@
 | `POST /api/exam-simulation/start` | `official_exam` | دارد؛ سطح و سال از پروفایل جلسه | `packages/learning-engine/tests/exam-simulation-year.test.ts` |
 | `POST /api/practice/attempts` | `practice` | دارد برای شناسهٔ دارای رکورد کاتالوگ؛ بقیه بدون فراداده | `apps/worker/tests/practice-eligibility-gate.test.ts` |
 | `POST /api/practice/answer` | `practice` | مصرف بلیت؛ بدون ارزیابی تازه | `apps/worker/tests/practice-eligibility-gate.test.ts` |
-| `POST /api/answers` | `practice`، `verification` | بلیت صادرشده از مسیر گیت‌شده | `apps/worker/tests/worker.test.ts` |
+| `POST /api/answers` | `practice`، `verification` | بلیت صادرشده از مسیر گیت‌شده؛ ارزیابی تازهٔ نسخه و صلاحیت هنگام پاسخ | `apps/worker/tests/worker.test.ts`، `apps/worker/tests/attempt-adjudication.test.ts` |
 
 ## ۳. مسیرهای بدون گیت (شکاف ثبت‌شده)
 
@@ -59,6 +59,7 @@
 | `apps/worker/tests/night-quiz-eligibility.test.ts` | ۸ تست کوییز شبانه و عدم صدور بلیت برای سؤال ردشده |
 | `apps/worker/tests/practice-eligibility-gate.test.ts` | ۴ تست بلیت تمرین |
 | `apps/worker/tests/offline-eligibility.test.ts` | ۶ تست هم‌راستایی سیاست آفلاین و مرکزی |
+| `apps/worker/tests/attempt-adjudication.test.ts` | ۲ تست تغییر نسخه و قرنطینه‌شدن پس از صدور بلیت (AER-10) |
 
 ## ۶. آزمون‌های منفی که باید بمانند
 
@@ -73,3 +74,5 @@
 ۵. سؤال رسمی سال دیگر در جلسهٔ همان سال نمی‌نشیند.
 
 ۶. برای سؤال ردشده در کوییز شبانه و تمرین هیچ بلیتی صادر نمی‌شود.
+
+۷. تغییر نسخه یا قرنطینه‌شدن سؤال پس از صدور بلیت، پاسخ را با `409` رد می‌کند و بلیت را نمی‌سوزاند.
