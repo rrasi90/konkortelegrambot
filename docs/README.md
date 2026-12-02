@@ -6,6 +6,7 @@
 
 | پوشه | کاربرد | مرجع کلیدی |
 |---|---|---|
+| `docs/aer/` | تصمیم‌های معماری و گزارش‌های اجرایی مأموریت AER | [AER04_CANONICAL_EXAM_REGISTRY.md](aer/AER04_CANONICAL_EXAM_REGISTRY.md) |
 | `docs/architecture/` | معماری هدف، مدل جامع آزمون و طراحی موتورها | [TARGET_ARCHITECTURE.md](architecture/TARGET_ARCHITECTURE.md) |
 | `docs/audit/` | خط مبنا، معماری، مدل داده، ماتریس قابلیت و گزارش دروازه‌ها | [GATE_0_REPORT.md](audit/GATE_0_REPORT.md) |
 | `docs/data/` | رجیستری ساختار رسمی آزمون و واژگان داده | [EXAM_STRUCTURE_REGISTRY.md](data/EXAM_STRUCTURE_REGISTRY.md) |

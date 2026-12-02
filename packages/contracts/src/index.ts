@@ -474,6 +474,9 @@ export * from './question-lifecycle';
 // V3-040 — مدل canonical سؤال (هویت/revision/appearance/key append-only)
 export * from './question-model';
 
+// AER-04 — رجیستری canonical بانک سؤال کلاینت (مقطع/سال/هویت دفترچه/منبع/block)
+export * from './canonical-question-registry';
+
 // exam-model چند نام مشترک با registry/academic-foundation دارد (CoefficientScope،
 // ExamSelectionPolicy، ExamSubjectCourseMapping) — نسخه‌های exam-model با پسوند
 // ExamModel صادر می‌شوند تا مصرف‌کنندگان index دچار ابهام نشوند؛ تست‌ها مستقیم از

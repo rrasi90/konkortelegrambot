@@ -1,13 +1,14 @@
 /**
- * ELIG-006 — صدور بلیت تمرین فقط پس از تأیید موتور صلاحیت.
- * شناسه‌ای که در کاتالوگ سرور رکورد دارد از موتور می‌گذرد و سؤال ردشده هیچ بلیتی
- * نمی‌گیرد؛ شناسهٔ بانک کلاینت بدون رکورد کاتالوگ، فرادادهٔ سطح ندارد و این
- * فاصله در پاسخ صریح ثبت می‌شود.
+ * ELIG-006 + AER-04 — صدور بلیت تمرین فقط پس از تأیید موتور صلاحیت.
+ * شناسه‌ای که در کاتالوگ سرور رکورد دارد از واقعیت‌های کاتالوگ می‌گذرد و شناسهٔ
+ * بانک کلاینت بدون رکورد کاتالوگ از رجیستری canonical ارزیابی می‌شود؛ هیچ شناسه‌ای
+ * بدون رکورد قابل‌صدور بلیت نمی‌گیرد.
  */
 import { beforeEach, describe, expect, it } from 'vitest';
 import { createApp, resetRateLimitsForTesting } from '../src/index.ts';
 import { MemoryStore } from '../src/memory-store.ts';
 import { CLIENT_BANK_ANSWER_KEY_BY_ID } from '../src/data/client-bank-keys.server.ts';
+import { getCanonicalRecord } from '../src/canonical-question-registry.ts';
 import pack from '../../../content/examples/demo-pack.json';
 
 const ENV = {
@@ -93,6 +94,8 @@ describe('practice ticket eligibility gate', () => {
   });
 
   it('سؤال هم‌سطح و منتشرشده بلیت می‌گیرد و خلاصهٔ صلاحیت برمی‌گردد', async () => {
+    // نسخهٔ کاتالوگ با نسخهٔ رکورد canonical متفاوت است؛ پاسخ باید نسخهٔ کاتالوگ را
+    // ملاک بگیرد، چون همان هنگام صدور بلیت حاکم بود.
     store.questions.push({
       ...base,
       id: CATALOG_BANKED_ID,
@@ -101,6 +104,7 @@ describe('practice ticket eligibility gate', () => {
       examYear: 1405,
       keyStatus: 'verified',
       lifecycleStatus: 'published',
+      itemVersion: 'catalog-v-7',
     } as typeof store.questions[number]);
 
     const res = await requestAttempts([CATALOG_BANKED_ID]);
@@ -113,17 +117,36 @@ describe('practice ticket eligibility gate', () => {
     expect(body.eligibility.policyVersion).toBe('eligibility-policy-v1');
     expect(body.eligibility).toMatchObject({ total: 1, allowed: 1 });
     expect(store.tickets.size).toBe(1);
+
+    const answer = await app.request('/api/practice/answer', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${token}` },
+      body: JSON.stringify({
+        attemptId: body.attempts[0]!.attemptId,
+        questionId: CATALOG_BANKED_ID,
+        selectedOption: CLIENT_BANK_ANSWER_KEY_BY_ID.get(CATALOG_BANKED_ID)!.correctOption,
+      }),
+    });
+    expect(answer.status).toBe(200);
+    expect(store.tickets.get(body.attempts[0]!.attemptId)?.consumedAt).not.toBeNull();
   });
 
-  it('شناسهٔ بانک بدون رکورد کاتالوگ با خلاصهٔ خالی صادر می‌شود (فاصلهٔ ثبت‌شده)', async () => {
+  it('شناسهٔ بانک بدون رکورد کاتالوگ از رجیستری canonical ارزیابی می‌شود', async () => {
     const unlisted = [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].find(
       (id) => !store.questions.some((q) => q.id === id),
     )!;
+    const record = getCanonicalRecord(unlisted);
+    expect(record).not.toBeNull();
+    expect(record!.status).toBe('authored');
+
     const res = await requestAttempts([unlisted]);
     expect(res.status).toBe(200);
-    const body = (await res.json()) as { eligibility: { total: number } };
-    // صفر یعنی هیچ واقعیت کاتالوگی برای قضاوت نبود؛ این همان فاصله‌ای است که
-    // AER-04 (رجیستری با سطح و سال) باید ببندد.
-    expect(body.eligibility.total).toBe(0);
+    const body = (await res.json()) as {
+      attempts: { attemptId: string; questionId: string }[];
+      eligibility: { total: number; allowed: number };
+    };
+    // پیش از AER-04 این عدد صفر بود؛ حالا واقعیت‌های رجیستری وارد تصمیم شده‌اند.
+    expect(body.eligibility).toMatchObject({ total: 1, allowed: 1 });
+    expect(store.tickets.get(body.attempts[0]!.attemptId)?.itemVersion).toBe(record!.recordVersion);
   });
 });

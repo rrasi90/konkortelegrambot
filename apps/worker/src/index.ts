@@ -19,6 +19,12 @@ export function resetRateLimitsForTesting(): void {
  */
 import { CLIENT_BANK_ANSWER_KEY_BY_ID } from './data/client-bank-keys.server';
 import { acceptedCorrectOptionsForQuestion } from './data/exam-option-equivalents.server';
+import {
+  canonicalFactsFor,
+  canonicalRecordVersion,
+  getCanonicalRecord,
+  isCanonicalQuestionIssuable,
+} from './canonical-question-registry';
 import { Hono } from 'hono';
 import type { Context } from 'hono';
 import { cors } from 'hono/cors';
@@ -40,7 +46,7 @@ import {
   scoreExamSession,
   statusFromMastery,
 } from '@ael/engine';
-import type { EligibilityProfile, EngineState, ExamSessionPlan, QueueItem } from '@ael/engine';
+import type { EligibilityProfile, EngineState, ExamSessionPlan, QueueItem, QuestionEligibilityFacts } from '@ael/engine';
 import type { ReviewCard, TrackId, Question, PublicQuestion } from '@ael/contracts';
 import {
   ENGLISH_SKILLS,
@@ -2759,17 +2765,42 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (unknown.length > 0) {
       return c.json({ error: 'شناسهٔ سؤال در بانک سمت سرور یافت نشد', unknownCount: unknown.length }, 404);
     }
-    // گیت صلاحیت: شناسه‌ای که در فهرست سؤال سرور رکورد دارد از موتور مرکزی می‌گذرد و
-    // برای سؤال ردشده هیچ بلیتی صادر نمی‌شود. شناسهٔ بانک کلاینت که رکورد کاتالوگ
-    // ندارد فراداده سطح/انتشار ندارد؛ این فاصله در گزارش نهایی صریح ثبت شده است.
+    // AER-04: هر شناسه باید رکورد canonical داشته باشد. سؤال کاتالوگ از واقعیت‌های
+    // خود رکورد، بقیه از رجیستری. رکورد غایب یا غیرقابل‌صدور هرگز بلیت نمی‌گیرد؛
+    // شناسه/سطح/سال فقط از رکورد خوانده می‌شود و payload کلاینت چنین فیلدهایی ندارد.
     const state = await loadEngineState(user.id);
     const selection = await store.getActiveExamSelection(user.id);
-    const catalogFacts = questionIds
-      .map((id) => state.questions.get(id))
-      .filter((q): q is Question => !!q)
-      .map(factsFromQuestion);
+    const facts: QuestionEligibilityFacts[] = [];
+    const preBlocked: { questionId: string; reason: string }[] = [];
+    for (const id of questionIds as string[]) {
+      const catalogQuestion = state.questions.get(id);
+      if (catalogQuestion) {
+        facts.push(factsFromQuestion(catalogQuestion));
+        continue;
+      }
+      const record = getCanonicalRecord(id);
+      const registryFacts = record ? canonicalFactsFor(id) : null;
+      if (!record || !registryFacts) {
+        return c.json(
+          {
+            error: 'فرادادهٔ canonical این سؤال در دسترس نیست؛ بلیتی صادر نشد.',
+            code: 'registry_unlisted',
+            unknownCount: 1,
+          },
+          409,
+        );
+      }
+      if (!isCanonicalQuestionIssuable(id)) {
+        preBlocked.push({
+          questionId: id,
+          reason: record.blockReason ?? record.ambiguityReason ?? 'registry_not_issuable',
+        });
+        continue;
+      }
+      facts.push(registryFacts);
+    }
     const practiceEligibility = evaluateQuestionSet(
-      catalogFacts,
+      facts,
       {
         examLevel: selection?.examLevel ?? null,
         profileVersion: buildProfileVersion({
@@ -2779,15 +2810,17 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       },
       { activity: 'practice', surface: 'server_session' },
     );
-    const blockedQuestionIds = practiceEligibility.results
+    const evaluatedBlocked = practiceEligibility.results
       .filter((result) => result.decision !== 'allowed')
       .map((result) => result.questionId);
+    const blockedQuestionIds = [...preBlocked.map((entry) => entry.questionId), ...evaluatedBlocked];
     if (blockedQuestionIds.length > 0) {
       return c.json(
         {
           error: 'برخی سؤال‌ها با سطح آزمون یا وضعیت انتشار شما نمی‌خوانند؛ بلیتی صادر نشد.',
           code: 'practice_eligibility_blocked',
           blockedQuestionIds,
+          blockedReasons: preBlocked,
           summary: practiceEligibility.summary,
         },
         409,
@@ -2797,7 +2830,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       attemptId: crypto.randomUUID(),
       questionId,
       attemptType: 'practice' as const,
-      itemVersion: state.questions.get(questionId)?.itemVersion,
+      // نسخهٔ رکورد canonical همان چیزی است که مصرف بلیت باید تطبیق دهد.
+      itemVersion: state.questions.get(questionId)?.itemVersion ?? canonicalRecordVersion(questionId) ?? undefined,
     }));
     await store.issueAttemptTickets(user.id, attempts);
     store
@@ -2853,6 +2887,42 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         keySource: key.bank === 'examArchiveDerived' ? 'derived' : 'official',
         replay: true,
       });
+    }
+
+    // AER-04: بلیت فقط برای رکورد canonical قابل‌صدور معتبر است و نسخهٔ ثبت‌شده در
+    // بلیت باید با نسخهٔ فعلی رکورد بخواند؛ تغییر رجیستری پس از صدور بلیت، پیش از
+    // مصرف و بدون ثبت پاسخ، دیده می‌شود. پاسخ‌های قبلی (replay) دست‌نخورده می‌مانند.
+    const record = getCanonicalRecord(body.questionId);
+    if (!record || !isCanonicalQuestionIssuable(body.questionId)) {
+      return c.json(
+        {
+          error: 'این سؤال در رجیستری canonical مجاز به استفاده نیست.',
+          code: 'content_ineligible',
+          reason: record ? (record.blockReason ?? record.ambiguityReason ?? 'registry_not_issuable') : 'registry_unlisted',
+        },
+        409,
+      );
+    }
+    const ticket = await store.getAttemptTicket(user.id, body.attemptId, body.questionId);
+    if (
+      !ticket ||
+      ticket.consumedAt !== null ||
+      Date.parse(ticket.expiresAt) <= Date.now()
+    ) {
+      return c.json({ error: 'بلیت این تلاش نامعتبر، مصرف‌شده یا منقضی است.' }, 403);
+    }
+    // نسخهٔ معتبر همان منبعی است که هنگام صدور بلیت حاکم بود: کاتالوگ سرور مقدم است
+    // و شناسهٔ خارج از کاتالوگ به نسخهٔ رکورد canonical تکیه می‌کند.
+    const catalogQuestion = (await store.listQuestions()).find((question) => question.id === body.questionId);
+    const currentVersion = catalogQuestion?.itemVersion ?? record.recordVersion;
+    if (ticket.itemVersion && ticket.itemVersion !== currentVersion) {
+      return c.json(
+        {
+          error: 'نسخهٔ محتوای این سؤال پس از صدور بلیت تغییر کرده است؛ بلیت تازه بگیرید.',
+          code: 'content_version_changed',
+        },
+        409,
+      );
     }
 
     // ownership از بلیت سمت سرور — هیچ شناسهٔ کلاینتی مدرک مجوز نیست

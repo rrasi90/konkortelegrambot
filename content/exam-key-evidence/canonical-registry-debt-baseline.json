@@ -1,0 +1,401 @@
+{
+  "schema": "canonical-question-registry-debt-baseline-v1",
+  "generatedAt": "2026-12-02T16:02:11.297Z",
+  "counts": {
+    "partial": 50,
+    "blocked": 28,
+    "unknown": 0
+  },
+  "debt": [
+    {
+      "questionId": "q.k1391.169",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1391.184",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1391.199",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1391.202",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.k1391.62",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1392.236",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1392.58",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1392.77",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.k1393.48",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1393.50",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1393.58",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1394.78",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.k1394.79",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.k1400.54",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.k1401.286",
+      "status": "partial",
+      "reason": "source_not_primary_docx"
+    },
+    {
+      "questionId": "q.k1401.56",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1401.61",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.phd1394.201",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1395.202",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1396.203",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1397.204",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1398.205",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1399.206",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1400.207",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1401.208",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1402.209",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.1",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.10",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.11",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.12",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.13",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.14",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.15",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.16",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.17",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.18",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.19",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.2",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.20",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.21",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.22",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.23",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.24",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.25",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.26",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.27",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.28",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.29",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.3",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.30",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.31",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.32",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.33",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.34",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.35",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.36",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.37",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.38",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.39",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.4",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.40",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.5",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.6",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.7",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.8",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd1405.9",
+      "status": "partial",
+      "reason": "legacy_phd_id_without_register_booklet"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.19",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.26",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.40",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.9",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.2",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.20",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.26",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.31",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.33",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.40",
+      "status": "blocked",
+      "reason": "quarantined:needs_manual_source"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.6",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.7",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import { beforeEach, describe, expect, it } from 'vitest';
 import { createApp, resetRateLimitsForTesting } from '../src/index.ts';
 import { MemoryStore } from '../src/memory-store.ts';
 import { CLIENT_BANK_ANSWER_KEY_BY_ID, SECURITY_CANARY_IDS } from '../src/data/client-bank-keys.server.ts';
+import { getCanonicalRecord } from '../src/canonical-question-registry.ts';
 import pack from '../../../content/examples/demo-pack.json';
 import { YEARLY_KONKOR_QUESTIONS } from '../../../src/data/yearlyKonkorExams';
 import { acceptedCorrectOptionsForQuestion } from '../src/data/exam-option-equivalents.server';
@@ -59,7 +60,24 @@ const realBankId = [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].find((id) => !id.sta
 const canaryId = SECURITY_CANARY_IDS[0];
 const derivedKey = [...CLIENT_BANK_ANSWER_KEY_BY_ID.values()].find((k) => k.bank === 'examArchiveDerived');
 
+// AER-04: صدور بلیت سؤال رسمی به پروفایل سطح/سال هم‌خوان نیاز دارد؛ پروفایل را
+// از رکورد canonical همان سؤال می‌سازیم تا تست به دادهٔ ثابت سال/سطح تکیه نکند.
+async function ensureExamProfile(token: string, questionId: string) {
+  const record = getCanonicalRecord(questionId);
+  if (!record || record.usagePolicy !== 'exam_scoped' || !record.examLevel || record.examYear === null) return;
+  const res = await app.request('/api/exam-selection', authed(token, {
+    method: 'PUT',
+    body: JSON.stringify({
+      examYear: record.examYear,
+      subGroupId: 'business',
+      examLevel: record.examLevel,
+    }),
+  }));
+  expect(res.status).toBe(200);
+}
+
 async function issueAndAnswer(token: string, questionId: string, selectedOption: number) {
+  await ensureExamProfile(token, questionId);
   const issue = await app.request('/api/practice/attempts', authed(token, {
     method: 'POST',
     body: JSON.stringify({ questionIds: [questionId] }),
@@ -229,10 +247,14 @@ describe('SEC — تحویل server-only کلید پاسخ برای بانک ک�
     expect(misuse.status).toBe(400); // attempt قبلاً برای سؤال دیگری ثبت شده
   });
 
-  it('SEC-010 (بخش API): Canary در پاسخ‌های این endpointها فقط پس از submit همان canary ظاهر می‌شود', async () => {
+  it('SEC-010 (بخش API): canary بیرون از جهان رجیستری است؛ نه بلیت می‌گیرد نه پاسخ، و نشانه‌اش لو نمی‌رود', async () => {
     const token = await login('canary-SEC010');
     const canaryKey = CLIENT_BANK_ANSWER_KEY_BY_ID.get(canaryId)!;
-    // قبل از submit: هیچ canary explanation/trapNote در هیچ پاسخی نیست
+    // نشانه‌ها در بانک سمت سرور زنده‌اند؛ اگر جایی لو بروند، همین رشته‌ها ظاهر می‌شوند.
+    expect(canaryKey.explanation).toContain('CANARY-EXPLANATION-R036');
+    expect(canaryKey.trapNote).toContain('CANARY-TRAPNOTE-R036');
+
+    // قبل از هر submit: هیچ canary explanation/trapNote در پاسخ صدور نیست
     const issue = await app.request('/api/practice/attempts', authed(token, {
       method: 'POST',
       body: JSON.stringify({ questionIds: [realBankId] }),
@@ -241,9 +263,29 @@ describe('SEC — تحویل server-only کلید پاسخ برای بانک ک�
     expect(rawIssue).not.toContain('CANARY-EXPLANATION-R036');
     expect(rawIssue).not.toContain('CANARY-TRAPNOTE-R036');
 
-    // بعد از submit همان canary: افشا فقط برای همان canary
-    const answered = await (await issueAndAnswer(token, canaryId, canaryKey.correctOption)).json();
-    expect(answered.explanation).toContain('CANARY-EXPLANATION-R036');
+    // AER-04: شناسهٔ canary رکورد canonical ندارد؛ دروازهٔ fail-closed صدور را
+    // می‌بندد و هیچ بلیتی برای آن ثبت نمی‌شود.
+    const canaryIssue = await app.request('/api/practice/attempts', authed(token, {
+      method: 'POST',
+      body: JSON.stringify({ questionIds: [canaryId] }),
+    }));
+    expect(canaryIssue.status).toBe(409);
+    expect(JSON.stringify(await canaryIssue.json())).not.toContain('CANARY-EXPLANATION-R036');
+    expect([...store.tickets.values()].some((t) => t.questionId === canaryId)).toBe(false);
+
+    // حتی بدون بلیت معتبر، مسیر پاسخ هم چیزی از canary برنمی‌گرداند.
+    const forged = await app.request('/api/practice/answer', authed(token, {
+      method: 'POST',
+      body: JSON.stringify({
+        attemptId: 'canary-no-such-ticket',
+        questionId: canaryId,
+        selectedOption: canaryKey.correctOption,
+      }),
+    }));
+    expect(forged.status).toBe(409);
+    const rawForged = JSON.stringify(await forged.json());
+    expect(rawForged).not.toContain('CANARY-EXPLANATION-R036');
+    expect(rawForged).not.toContain('CANARY-TRAPNOTE-R036');
 
     // نتیجهٔ سؤال دیگر never شامل canary نمی‌شود
     const otherResult = await (await issueAndAnswer(token, realBankId, 0)).json();
