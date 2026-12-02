@@ -30,8 +30,9 @@ const EXPECTED_COUNTS: Record<string, number> = {
   // شمارش‌ها پس از ورود کامل دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۴) از فایل‌های Word
   // مالک (import:exam-docx) به‌روز شده‌اند؛ نگاشت دقیق مدخل‌های کوری‌شدهٔ قبلی
   // هنگام جایگزینی حفظ می‌شود و بخش تازه با گرهٔ پیش‌فرض درس می‌آید.
+  // ۲۲ سؤال این گره به‌دلیل نداشتن کلید معتبر/نیاز به منبع، در quarantine فعال نیستند.
   'course-stats': 20,
-  'course-islamic-mgmt': 354,
+  'course-islamic-mgmt': 332,
   'course-strategic-mgmt': 31,
   'course-marketing': 465,
   'course-innovation-mgmt': 28,

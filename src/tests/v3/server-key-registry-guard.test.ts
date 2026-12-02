@@ -42,7 +42,7 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     }
   });
 
-  it('۳. پوشش رجیستری: ۶٬۱۷۳ کلید واقعی + ۲ canary؛ منابع و شمارش هر بانک باید دقیق باشد و شناسهٔ تکراری/بی‌شناسه ممنوع است', () => {
+  it('۳. پوشش رجیستری: ۶٬۲۱۳ کلید واقعی + ۲ canary؛ منابع و شمارش هر بانک باید دقیق باشد و شناسهٔ تکراری/بی‌شناسه ممنوع است', () => {
     const real = CLIENT_BANK_ANSWER_KEYS.filter((k) => !k.id.startsWith('sec.'));
     // شمارش به تفکیک بانک (با اجرای import:exam-docx / import:exam-phd-docx و keys:sync بازتولید می‌شود):
     // از ۱۴۰۵/۰۹ دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۵) و دفترچه‌های دکتری (هستهٔ ۲۱۶۲
@@ -53,9 +53,9 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     // + examArchiveDocx ۴٬۴۱۶ + examArchivePhdDocx ۱٬۳۰۸ (۱٬۲۸۳ کلید DOCX
     //   و ۲۵ پاسخ‌نامهٔ میزبانی‌شدهٔ دکتری ۱۴۰۴، 950A)
     // + examArchivePersian ۱ + examArchiveConfirmed ۱۰
-    // + examArchiveSourceVerified ۲۳ (منابع ثالثِ مدعی تطبیق با کلید سنجش)
-    // + examArchiveDerived ۲ کلید داوری مستقل = ۶٬۲۱۱
-    expect(real.length).toBe(6211);
+    // + examArchiveSourceVerified ۲۵ (منابع ثالثِ مدعی تطبیق با کلید سنجش)
+    // + examArchiveDerived ۲ کلید داوری مستقل + ۲ کلید دکتریِ پژوهش‌شده = ۶٬۲۱۳
+    expect(real.length).toBe(6213);
     const conceptChecks = real.filter((k) => k.id.endsWith('#conceptCheck'));
     expect(conceptChecks.length).toBe(25);
     const ids = new Set(real.map((k) => k.id));
