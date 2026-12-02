@@ -66,7 +66,16 @@ async function selectMaster(year = 1405) {
 beforeEach(async () => {
   resetRateLimitsForTesting();
   store = new MemoryStore();
-  store.nodes = pack.nodes.map((n) => ({ ...n })) as typeof store.nodes;
+  store.nodes = [
+    ...pack.nodes.map((n) => ({ ...n })),
+    {
+      id: 'bus.english_eshraghi',
+      track: 'common',
+      course: 'زبان انگلیسی',
+      chapter: 'درک مطلب',
+      topic: 'واژگان و درک مطلب',
+    },
+  ] as typeof store.nodes;
   store.dependencies = pack.dependencies.map((d) => ({ ...d })) as typeof store.dependencies;
   store.questions = pack.questions.map((q) => ({ ...q })) as typeof store.questions;
   app = createApp(ENV, { store });
@@ -92,13 +101,24 @@ describe('registry facts are the only source of exam metadata', () => {
     expect(ticket?.itemVersion).toBe(canonicalRecordVersion(MASTER_EXAM_ID));
   });
 
-  it('سؤال تألیفی تنها به‌عنوان تمرین بلیت می‌گیرد', async () => {
+  it('سؤال تألیفی بدون نگاشت گره/Track در پروفایل گرایش‌دار بلیت نمی‌گیرد', async () => {
     const record = getCanonicalRecord(AUTHORED_ID);
     expect(record?.status).toBe('authored');
     expect(record?.usagePolicy).toBe('practice_only');
+    expect(record?.nodeId).toBeNull();
 
     const res = await requestAttempts({ questionIds: [AUTHORED_ID] });
-    expect(res.status).toBe(200);
+    expect(res.status).toBe(409);
+    const body = (await res.json()) as {
+      code: string;
+      blockedReasons: { questionId: string; reason: string }[];
+    };
+    expect(body.code).toBe('practice_eligibility_blocked');
+    expect(body.blockedReasons).toContainEqual({
+      questionId: AUTHORED_ID,
+      reason: 'candidate_scope_unmapped',
+    });
+    expect(store.tickets.size).toBe(0);
   });
 
   it('سؤال دکتری با پروفایل ارشد بلیت نمی‌گیرد', async () => {
@@ -223,4 +243,40 @@ describe('ticket version binding on answer', () => {
     const res = await requestAnswer({ attemptId, questionId: MASTER_EXAM_ID, selectedOption: 0 });
     expect(res.status).toBe(200);
   });
+  it('canonical questions outside the candidate track never receive a ticket', async () => {
+    const record = getCanonicalRecord(MASTER_EXAM_ID);
+    expect(record?.nodeId).toBe('bus.english_eshraghi');
+    store.nodes = store.nodes.map((node) =>
+      node.id === record!.nodeId ? { ...node, track: 'industrial' } : node,
+    );
+
+    const res = await requestAttempts({ questionIds: [MASTER_EXAM_ID] });
+    expect(res.status).toBe(409);
+    const body = (await res.json()) as {
+      blockedReasons: { questionId: string; reason: string }[];
+    };
+    expect(body.blockedReasons).toContainEqual({
+      questionId: MASTER_EXAM_ID,
+      reason: 'candidate_scope_mismatch',
+    });
+    expect(store.tickets.size).toBe(0);
+  });
+
+  it('practice answer rechecks candidate scope before consuming the ticket', async () => {
+    const attemptId = 'candidate-scope-changed-after-issue';
+    const record = getCanonicalRecord(MASTER_EXAM_ID)!;
+    await store.issueAttemptTickets(userId, [
+      { attemptId, questionId: MASTER_EXAM_ID, attemptType: 'practice', itemVersion: record.recordVersion },
+    ]);
+    store.nodes = store.nodes.map((node) =>
+      node.id === record.nodeId ? { ...node, track: 'industrial' } : node,
+    );
+
+    const res = await requestAnswer({ attemptId, questionId: MASTER_EXAM_ID, selectedOption: 0 });
+    expect(res.status).toBe(409);
+    expect(((await res.json()) as { code: string }).code).toBe('candidate_scope_changed');
+    expect(await store.findAnswerByAttempt(userId, attemptId)).toBeNull();
+    expect(store.tickets.get(attemptId)?.consumedAt ?? null).toBeNull();
+  });
+
 });

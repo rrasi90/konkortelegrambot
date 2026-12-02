@@ -129,6 +129,17 @@ Authorization: Bearer <session_token>
 
 انتخاب فعال کنکور داوطلب (`exam_selections`) یا `null`.
 
+### دامنهٔ تخصصی داوطلب (Candidate Scope)
+
+پروفایل فعال زیرگروه بر Trackهای دستی مطالعه مقدم است. `GET /api/me` و `GET /api/exam-selection` مقدار `candidateScope` و فهرست `studyTracks` را برای حفظ ترجیحات دستی برمی‌گردانند. در نبود پروفایل آزمون، دامنه از Trackهای دستی به‌علاوهٔ هستهٔ مشترک ساخته می‌شود.
+
+- بازرگانی: `common + business + strategy`؛ نگاشت ناقص است.
+- صنعتی: `common + industrial`؛ نگاشت ناقص است.
+- فناوری: `common + technology`؛ نگاشت ناقص است.
+- زیرگروه‌های فاقد crosswalk قابل دفاع فعلاً فقط `common` را می‌بینند؛ سامانه Track دیگری را حدس نمی‌زند.
+
+این دامنه در تشخیص، صف، ثبت پاسخ، نقشه، خانه، تحلیل، کوییز شبانه، صدور بلیت بانک کلاینت و شبیه‌ساز اعمال می‌شود. سؤال فاقد نگاشت گره به Track در مسیر بانک کلاینت بلیت نمی‌گیرد؛ ابتدا باید نگاشت مستند شود. مقدار `candidateScope.completeness` ناقص‌بودن پوشش یا shared-only بودن را آشکار می‌کند.
+
 ### `PUT /api/exam-selection`
 
 بدنه: `{ "examYear": 1406, "subGroupId": "…", "combinationCode": "…", "setCode": "…" }`.
