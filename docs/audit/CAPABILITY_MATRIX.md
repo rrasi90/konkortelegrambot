@@ -128,16 +128,18 @@
 
 از ۵۸ ردیف این ماتریس، ۲۰ مورد تأییدشده، ۲۵ مورد جزئی، یک مورد مسدود، ۱۱ مورد غایب و یک مورد فقط مستند است. تمرکز اصلی برنامه اجرایی روی پنج غایب بحرانی است: موتور eligibility مرکزی، سطح آزمون در پروفایل، صف آفلاین، برنامه‌ریز تطبیقی و دستیار AI با حاکمیت.
 
-## ۱۳. به‌روزرسانی در انتظار ادغام
+## ۱۳. به‌روزرسانی پس از ادغام در شاخهٔ `integration/aer-phase-0-2`
 
-این بخش وضعیت پایه را تغییر نمی‌دهد؛ فقط کارهای آماده در شاخه‌های پیشنهادی را ثبت می‌کند تا پس از ادغام، ردیف‌های بالا بازبینی شوند.
+ردیف‌های این بخش روی شاخهٔ ادغام با ۹۷۴ تست در ۹۹ فایل سنجیده شده‌اند. `main` دست‌نخورده است، پس تا تأیید صاحب مخزن، وضعیت رسمی پروژه همان بخش‌های ۱ تا ۱۲ است.
 
 | قابلیت | وضعیت پیشنهادی | شاهد |
 |---|---|---|
 | سطح آزمون ارشد یا دکتری در پروفایل | IMPLEMENTED_VERIFIED | ستون `exam_level`، مهاجرت `0030`، واژگان `packages/contracts/src/exam-level.ts` |
 | فیلتر سطح در شبیه‌سازی | IMPLEMENTED_VERIFIED | `exam-simulation.ts` با `evaluateQuestionSet` |
 | فیلتر سطح در صف، شبانه و تشخیص | IMPLEMENTED_VERIFIED | `/api/queue`، `/api/night-quiz` و `/api/diagnostic` با `levelFilter` |
-| کد دلیل استاندارد | IMPLEMENTED_VERIFIED | ۲۱ کد دلیل در `eligibility.ts` |
+| کد دلیل استاندارد | IMPLEMENTED_VERIFIED | ۲۲ کد دلیل در `eligibility.ts` |
+| گیت وضعیت انتشار سؤال | IMPLEMENTED_PARTIAL | قاعدهٔ `content_not_published` با تست؛ هیچ جدول فعلی ستون چرخه عمر نمی‌دهد |
+| نسخه سؤال و زمان ارزیابی در خروجی | IMPLEMENTED_VERIFIED | `questionVersion` و `evaluatedAt` با تست ثابت‌زمان |
 | سیاست نسخه‌دار فعالیت | IMPLEMENTED_VERIFIED | `eligibility-policy-v1` |
 | کش با کلید نسخه‌دار | IMPLEMENTED_PARTIAL | `eligibilityCacheKey` بدون لایهٔ کش مشترک |
 | مسیر bulk و محافظت از دسترسی مستقیم | MISSING | هیچ endpoint مستقیم eligibility ساخته نشد |

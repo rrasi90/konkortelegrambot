@@ -27,6 +27,17 @@
 - پوشش سؤال فصل‌ها با [scripts/content/audit-chapter-questions.mts](scripts/content/audit-chapter-questions.mts) ممیزی شد: ۱۰/۱۰ فصل برای همهٔ کتاب‌ها، صفر فصل خالی ([docs/content-coverage/chapter-question-audit.txt](docs/content-coverage/chapter-question-audit.txt)). تست پوشش جدید: [src/tests/content/chapterQuestionCoverage.test.ts](src/tests/content/chapterQuestionCoverage.test.ts).
 - رفع خرابی محتوایی: فصل‌های «کانال توزیع» بازاریابی به‌اشتباه نمودار توزیع نرمال آماری می‌گرفتند ([TopicDiagramVisualizer.tsx](src/components/TopicDiagramVisualizer.tsx)).
 - باندل مینی‌اپ بازساخته و sync شد؛ محیط زندهٔ تلگرام همچنان باندل قدیمی را سرو می‌کند (بند ۱ بخش ۳).
+
+### به‌روزرسانی ۲ دسامبر ۲۰۲۶ — ادغام شاخه‌ها، موتور صلاحیت و سی مهاجرت
+
+- پنج پی‌آر پیشنهادی (۴۲ تا ۴۶) در شاخهٔ ادغام `integration/aer-phase-0-2` جمع شد. `main` دست‌نخورده است و ادغام به تأیید صاحب مخزن نیاز دارد.
+- خط پایهٔ شاخهٔ ادغام: ۹۷۴ تست در ۹۹ فایل، صفر خطای تایپ، ۳۰ مهاجرت، `audit:exam-bank` سبز با ratchet، `validate:learning` سبز و `check:production` سبز با دو هشدار.
+- موتور صلاحیت سؤال (`packages/learning-engine/src/eligibility.ts`) ساخته شد. صف روزانه، تشخیص، کوییز شبانه و شبیه‌ساز از همان تصمیم تغذیه می‌شوند؛ ۲۲ کد دلیل و سیاست `eligibility-policy-v1`.
+- ستون `exam_level` با مهاجرت `0030` به پروفایل فعال اضافه شد. سطح نامعلوم در آزمون رسمی fail-closed رد می‌شود.
+- بدهی کلید پاسخ در `content/exam-key-evidence/key-debt-baseline.json` ثبت شد: ۴۸۲ کلید دکتری و ۶ نقص منبع، بدون افزایش مجاز.
+- فایل‌های مشتق `question-index.json` و `recurrence.json` بازتولید شدند. شمار رکورد ایندکس از ۲۰۰ به ۶٬۶۸۵ رسید، چون بانک سؤال رشد کرده بود.
+- هنوز باز: گیت سطح مسیرهای تمرین (رجیستری کلید فیلد سطح ندارد)، فیلتر سطح در بستهٔ آفلاین، اعمال `0030` روی Supabase واقعی، `SEC-01-F4/F5`، حفاظت شاخهٔ `main` و فازهای ۴ تا ۱۱ سند مادر.
+- اسناد تازه: پوشهٔ `docs/audit/` با پنج سند پایه و گزارش دروازه ۰، `docs/product/CANDIDATE_EXAM_PROFILE_SPEC.md`، `docs/data/EXAM_STRUCTURE_REGISTRY.md`، `docs/architecture/QUESTION_ELIGIBILITY_ENGINE.md` و `docs/qa/ELIGIBILITY_COVERAGE_MATRIX.md`.
  محیط اجرا: ویندوز (Git Bash)، `core.autocrlf=true`. این خط پایه روی کامیت `abba6c0` ثبت و به `origin/main` push شد. هیچ دیپلوی production انجام نشد: ورکر زنده هنوز باندل قدیمی `index-D8G2k1lT.js` را سرو می‌کند و پیش‌بررسی به‌دلیل دو secret غایب متوقف می‌شود.
 
 ## ۲. کارکردهای موجود (با مرز ادعا)
