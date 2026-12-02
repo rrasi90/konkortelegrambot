@@ -30,8 +30,8 @@
 | `GET /api/diagnostic` | `diagnostic` | دارد؛ همان تابع مشترک | `apps/worker/src/index.ts` |
 | `GET /api/night-quiz` | `night_quiz` | دارد؛ ارزیابی پیش از انتخاب و پیش از بلیت، `meta.eligibility` در پاسخ | `apps/worker/tests/night-quiz-eligibility.test.ts` |
 | `POST /api/exam-simulation/start` | `official_exam` | دارد؛ سطح و سال از پروفایل جلسه | `packages/learning-engine/tests/exam-simulation-year.test.ts` |
-| `POST /api/practice/attempts` | `practice` | دارد برای شناسهٔ دارای رکورد کاتالوگ؛ بقیه بدون فراداده | `apps/worker/tests/practice-eligibility-gate.test.ts` |
-| `POST /api/practice/answer` | `practice` | مصرف بلیت؛ بدون ارزیابی تازه | `apps/worker/tests/practice-eligibility-gate.test.ts` |
+| `POST /api/practice/attempts` | `practice` | دارد برای هر شناسه: کاتالوگ از واقعیت‌های خودش، بقیه از رجیستری canonical؛ رکورد غایب `409 registry_unlisted` و رکورد غیرقابل‌صدور `409 practice_eligibility_blocked` | `apps/worker/tests/practice-eligibility-gate.test.ts`، `apps/worker/tests/practice-registry-gate.test.ts` |
+| `POST /api/practice/answer` | `practice` | ارزیابی تازهٔ رکورد و نسخه پیش از مصرف اتمیک بلیت؛ replay اول پاسخ‌های ثبت‌شده را برمی‌گرداند | `apps/worker/tests/practice-registry-gate.test.ts`، `apps/worker/tests/practice-answer-security.test.ts` |
 | `POST /api/answers` | `practice`، `verification` | بلیت صادرشده از مسیر گیت‌شده؛ ارزیابی تازهٔ نسخه و صلاحیت هنگام پاسخ | `apps/worker/tests/worker.test.ts`، `apps/worker/tests/attempt-adjudication.test.ts` |
 
 ## ۳. مسیرهای بدون گیت (شکاف ثبت‌شده)
@@ -58,6 +58,8 @@
 | `packages/learning-engine/tests/exam-simulation-year.test.ts` | ۷ تست مرز سال و سطح در شبیه‌ساز |
 | `apps/worker/tests/night-quiz-eligibility.test.ts` | ۸ تست کوییز شبانه و عدم صدور بلیت برای سؤال ردشده |
 | `apps/worker/tests/practice-eligibility-gate.test.ts` | ۴ تست بلیت تمرین |
+| `apps/worker/tests/practice-registry-gate.test.ts` | ۱۰ تست دروازهٔ رجیستری canonical: نسخهٔ بلیت، رد سطح، قرنطینه، رکورد غیرقابل‌صدور و نسخهٔ کهنه |
+| `src/tests/exams/canonicalRegistry.test.ts` | ۲۳ تست قرارداد، تازگی، پوشش، شمارش و ratchet بدهی رجیستری |
 | `apps/worker/tests/offline-eligibility.test.ts` | ۶ تست هم‌راستایی سیاست آفلاین و مرکزی |
 | `apps/worker/tests/attempt-adjudication.test.ts` | ۲ تست تغییر نسخه و قرنطینه‌شدن پس از صدور بلیت (AER-10) |
 
