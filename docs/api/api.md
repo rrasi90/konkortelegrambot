@@ -138,7 +138,7 @@ Authorization: Bearer <session_token>
 - فناوری: `common + technology`؛ نگاشت ناقص است.
 - زیرگروه‌های فاقد crosswalk قابل دفاع فعلاً فقط `common` را می‌بینند؛ سامانه Track دیگری را حدس نمی‌زند.
 
-این دامنه در تشخیص، صف، ثبت پاسخ، نقشه، خانه، تحلیل، کوییز شبانه، صدور بلیت بانک کلاینت و شبیه‌ساز اعمال می‌شود. سؤال فاقد نگاشت گره به Track در مسیر بانک کلاینت بلیت نمی‌گیرد؛ ابتدا باید نگاشت مستند شود. مقدار `candidateScope.completeness` ناقص‌بودن پوشش یا shared-only بودن را آشکار می‌کند.
+این دامنه در تشخیص، صف، ثبت پاسخ، نقشه، خانه، تحلیل، کوییز شبانه، صدور بلیت بانک کلاینت و شبیه‌ساز اعمال می‌شود. سؤال فاقد نگاشت گره به Track در مسیر بانک کلاینت بلیت نمی‌گیرد؛ ابتدا باید نگاشت مستند شود. مقدار `candidateScope.completeness` یکی از `mapped`، `partial_mapping` یا `shared_only_pending_mapping` است؛ برای دو مقدار آخر کلاینت باید محدودیت پوشش را نشان دهد و نباید Track خارج از `candidateScope.tracks` را پیشنهاد کند. خود شیء `candidateScope` شامل `tracks`، `source`، `completeness` و `subGroupId` است؛ `source` مشخص می‌کند دامنه از `exam_selection` یا `study_tracks` آمده است.
 
 ### `PUT /api/exam-selection`
 
