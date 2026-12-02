@@ -4,6 +4,8 @@
  * - MemoryStore: برای تست و محیط دمو
  */
 import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
+import { lifecycleFromVerification } from '@ael/engine';
+import { resolveQuestionKeyStatus } from './question-key-status';
 import type {
   KnowledgeNode,
   LearnerSkillState,
@@ -541,7 +543,7 @@ export class SupabaseStore implements DataStore {
       'GET',
       'v_worker_question_access',
       undefined,
-      '?select=id,node_id,exam_year,question_text,options,correct_option,explanation,trap_note,exam_level,content_origin,verification_status,access_type',
+      '?select=id,node_id,exam_year,question_text,options,correct_option,explanation,trap_note,exam_level,content_origin,verification_status,access_type,item_version',
     )) as {
       id: string;
       node_id: string;
@@ -555,6 +557,7 @@ export class SupabaseStore implements DataStore {
       content_origin: string | null;
       verification_status: string | null;
       access_type: string;
+      item_version: string | null;
     }[];
     const questions = rows.map((r): Question => {
       if (r.access_type !== 'practice' && r.access_type !== 'proof') {
@@ -576,6 +579,17 @@ export class SupabaseStore implements DataStore {
         // verification_status خوانده شود وگرنه در پروداکشن همیشه false است.
         isVerified: r.verification_status === 'verified',
         accessType: r.access_type,
+        // نسخه و وضعیت‌ها از ستون‌های canonical خوانده می‌شوند؛ هر کدام غایب باشد
+        // undefined می‌ماند و موتور آن را «اعلام‌نشده» می‌بیند، نه «مجاز».
+        itemVersion: r.item_version ?? undefined,
+        verificationStatus: (r.verification_status ?? undefined) as Question['verificationStatus'],
+        lifecycleStatus: lifecycleFromVerification(r.verification_status) ?? undefined,
+        keyStatus: resolveQuestionKeyStatus({
+          questionId: r.id,
+          correctOption: r.correct_option,
+          optionCount: Array.isArray(r.options) ? r.options.length : 0,
+          verificationStatus: r.verification_status,
+        }),
       };
     });
     this._questionsCache = questions;

@@ -64,6 +64,10 @@ export interface CardFSRSState {
 
 export const QUESTION_CONTENT_ORIGINS = [
   'official_booklet',
+  /** سؤال ردیابی‌شده از دفترچهٔ رسمی که نسخهٔ متنی دقیق آن تأیید نشده است. */
+  'official_traced',
+  /** محتوای تألیفی AEL — بی‌مقطع و بی‌برچسب آزمون. */
+  'authored',
   'textbook_designed',
   'synthetic_demo',
 ] as const;
@@ -89,7 +93,47 @@ export interface Question {
   examLevel?: ExamLevel;
   /** مبدأ محتوا — فقط official_booklet می‌تواند جلسهٔ «ساخته‌شده از دفترچهٔ رسمی» بسازد */
   contentOrigin?: QuestionContentOrigin;
+  /** نسخهٔ محتوایی سؤال؛ پاسخ ثبت‌شده به همان نسخه‌ای گره می‌خورد که داوطلب دیده است. */
+  itemVersion?: string;
+  /** وضعیت چرخهٔ عمر؛ undefined یعنی منبع داده وضعیتی اعلام نکرده است (نه «منتشرشده»). */
+  lifecycleStatus?: QuestionLifecycleStatus;
+  /** وضعیت اعتبار کلید پاسخ؛ مستقل از تأیید محتوا. null یعنی سیگنالی نیست. */
+  keyStatus?: QuestionKeyStatus | null;
+  /** وضعیت تأیید محتوا به‌صورت خام ستون canonical پایگاه داده. */
+  verificationStatus?: VerificationStatus;
+  /** وضعیت بازبینی محتوا؛ محور جدا از چرخهٔ عمر و از کلید. */
+  reviewStatus?: string;
+  /** وضعیت حقوق استفاده از محتوا. */
+  rightsStatus?: string;
+  /** قرنطینه و تعارض، اگر منبع به‌صورت بولی اعلام کرده باشد. */
+  isQuarantined?: boolean;
+  isDisputed?: boolean;
 }
+
+/**
+ * چرخهٔ عمر سؤال در قرارداد یکسان است تا هر مصرف‌کننده یک واژگان بخواند.
+ * `approved` به‌تنهایی مجوز انتشار عمومی نیست؛ فقط `published` سرو می‌شود.
+ */
+export const QUESTION_LIFECYCLE_STATUSES = [
+  'draft',
+  'pending_review',
+  'approved',
+  'published',
+  'quarantined',
+  'revoked',
+  'superseded',
+] as const;
+export type QuestionLifecycleStatus = (typeof QUESTION_LIFECYCLE_STATUSES)[number];
+
+/** وضعیت کلید پاسخ؛ «داشتن correctOption» به‌تنهایی یعنی کلید تأییدشده نیست. */
+export const QUESTION_KEY_STATUSES = [
+  'missing',
+  'unverified',
+  'verified',
+  'invalid',
+  'disputed',
+] as const;
+export type QuestionKeyStatus = (typeof QUESTION_KEY_STATUSES)[number];
 
 /** سؤالی که به کلاینت فرستاده می‌شود — بدون گزینهٔ صحیح، بدون توضیح تشریحی و بدون یادداشت دام */
 export interface PublicQuestion {

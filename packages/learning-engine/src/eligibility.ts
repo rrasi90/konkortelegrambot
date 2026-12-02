@@ -10,7 +10,7 @@
  * اما ارزیابی رسمی هرگز بر حدس ساخته نمی‌شود.
  */
 import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
-import type { Question } from '@ael/contracts';
+import type { Question, QuestionKeyStatus, QuestionLifecycleStatus } from '@ael/contracts';
 
 export { normalizeExamLevel };
 export type { NormalizedExamLevel };
@@ -73,10 +73,10 @@ export interface QuestionEligibilityFacts {
   contentOrigin?: string | null;
   verificationStatus?: string | null;
   reviewStatus?: string | null;
-  lifecycleStatus?: string | null;
+  lifecycleStatus?: QuestionLifecycleStatus | string | null;
   /** denied، restricted، pending_review، licensed، public_domain، unknown */
   rightsStatus?: string | null;
-  keyStatus?: 'verified' | 'unverified' | 'missing' | 'invalid' | 'disputed' | null;
+  keyStatus?: QuestionKeyStatus | null;
   /** نسخه سؤال؛ پاسخ کاربر باید به همان نسخه‌ای گره بخورد که دیده است. */
   questionVersion?: string | null;
   isDisputed?: boolean;
@@ -137,8 +137,21 @@ const LEVEL_AGNOSTIC_ORIGINS = new Set(['authored', 'textbook_designed', 'synthe
 
 const OFFICIAL_ORIGINS = new Set(['official_booklet', 'official_traced']);
 
-/** وضعیت‌های چرخه عمری که نمایش سؤال را مجاز می‌کنند. */
-const PUBLISHED_LIFECYCLE_STATES = new Set(['published', 'approved']);
+/**
+ * فقط `published` مجوز نمایش است. `approved` در این مخزن به معنای تأیید محتوایی
+ * است، نه انتشار عمومی؛ پذیرفتن آن به‌عنوان مجوز، سؤال تأییدنشده را سرو می‌کند.
+ */
+const PUBLISHED_LIFECYCLE_STATES = new Set<string>(['published']);
+
+/** وضعیت‌های بازبینی که نمایش را قطعاً ممنوع می‌کنند. */
+const REJECTED_REVIEW_STATES = new Set(['rejected', 'withdrawn']);
+
+/**
+ * فعالیت‌هایی که کلید تأییدنشده در آن‌ها مجاز نیست. تمرین با هشدار ادامه می‌دهد،
+ * اما ارزیابی رسمی و کوییز شبانه (که سؤال‌های اشتباه را دوباره می‌سنجد) بی‌کلید
+ * تأییدشده سرو نمی‌شوند.
+ */
+const STRICT_KEY_ACTIVITIES = new Set<EligibilityActivity>(['official_exam', 'night_quiz']);
 
 const PRACTICE_ACTIVITIES = new Set<EligibilityActivity>([
   'practice',
@@ -178,16 +191,58 @@ export function eligibilityCacheKey(input: {
  * تصمیم واحد. ترتیب قاعده‌ها یک انتخاب طراحی است: نخست یکپارچگی محتوا، سپس دامنه درس،
  * سپس سطح و سال. نخستین قاعده‌ای که رد کند، تصمیم را قطعی می‌کند.
  */
-/** نگاشت یکسان سؤال مخزن به واقعیت‌های eligibility؛ هر مصرف‌کننده همین را می‌خواند. */
+/**
+ * نگاشت یکسان سؤال مخزن به واقعیت‌های eligibility؛ هر مصرف‌کننده همین را می‌خواند.
+ * Lifecycle، کلید، بازبینی و نسخه هم منتقل می‌شوند تا قواعد روی داده واقعی اجرا شوند،
+ * نه روی چند فیلد محدود. هر فیلد غایب null می‌ماند و «مجاز» تلقی نمی‌شود.
+ */
 export function factsFromQuestion(question: Question): QuestionEligibilityFacts {
-  return {
+  const lifecycleStatus = question.lifecycleStatus ?? lifecycleFromVerification(question.verificationStatus);
+  const facts: QuestionEligibilityFacts = {
     questionId: question.id,
     examLevel: question.examLevel ?? null,
     examYear: question.examYear ?? null,
     nodeId: question.nodeId,
     contentOrigin: question.contentOrigin ?? null,
     accessType: question.accessType ?? null,
+    lifecycleStatus: lifecycleStatus ?? null,
+    keyStatus: question.keyStatus ?? null,
+    reviewStatus: question.reviewStatus ?? null,
+    rightsStatus: question.rightsStatus ?? null,
+    isQuarantined: question.isQuarantined ?? lifecycleStatus === 'quarantined',
+    isDisputed: question.isDisputed ?? false,
+    questionVersion: question.itemVersion ?? null,
   };
+  facts.factsRevision = questionFactsRevision(facts);
+  return facts;
+}
+
+/** نگاشت اعلام‌شدهٔ وضعیت تأیید محتوا به چرخهٔ عمر؛ مقدار ناشناخته map نمی‌شود. */
+export function lifecycleFromVerification(status: string | null | undefined): QuestionLifecycleStatus | null {
+  if (status === 'verified' || status === 'demo') return 'published';
+  if (status === 'quarantined') return 'quarantined';
+  if (status === 'unverified') return 'draft';
+  return null;
+}
+
+/**
+ * اثر انگشت واقعیت‌ها؛ هر تغییری در وضعیت انتشار، کلید، بازبینی، نسخه یا برچسب
+ * آزمون، کلید کش را عوض می‌کند تا تصمیم قدیمی بازاستفاده نشود.
+ */
+export function questionFactsRevision(facts: QuestionEligibilityFacts): string {
+  return [
+    'facts-rev-v1',
+    facts.questionVersion ?? 'no-version',
+    facts.lifecycleStatus ?? 'no-lifecycle',
+    facts.keyStatus ?? 'no-key-status',
+    facts.reviewStatus ?? 'no-review',
+    facts.rightsStatus ?? 'no-rights',
+    facts.isQuarantined ? 'quarantined' : 'not-quarantined',
+    facts.isDisputed ? 'disputed' : 'not-disputed',
+    facts.examLevel ?? 'no-level',
+    facts.examYear == null ? 'no-year' : String(facts.examYear),
+    facts.contentOrigin ?? 'no-origin',
+  ].join('|');
 }
 
 export function evaluateQuestionEligibility(
@@ -215,10 +270,13 @@ export function evaluateQuestionEligibility(
   if (facts.lifecycleStatus && !PUBLISHED_LIFECYCLE_STATES.has(facts.lifecycleStatus)) {
     blocked.push('content_not_published');
   }
+  if (facts.reviewStatus && REJECTED_REVIEW_STATES.has(facts.reviewStatus)) {
+    blocked.push('content_revoked');
+  }
   if (facts.keyStatus === 'missing') blocked.push('answer_key_missing');
   if (facts.keyStatus === 'invalid') blocked.push('answer_key_invalid');
   if (facts.keyStatus === 'unverified') {
-    if (inOfficialExam) blocked.push('answer_key_unverified');
+    if (STRICT_KEY_ACTIVITIES.has(activity)) blocked.push('answer_key_unverified');
     else warnings.push('answer_key_unverified');
   }
 
@@ -275,9 +333,13 @@ export function evaluateQuestionEligibility(
     warnings.push('activity_not_supported');
   }
 
-  // ۶. سال آزمون: فقط وقتی پروفایل بازه صریح می‌دهد.
+  // ۶. سال آزمون: فقط وقتی پروفایل بازه صریح می‌دهد. سال نامعلوم فقط برای محتوای
+  // رسمی رد می‌شود؛ محتوای تألیفی بی‌سال، سالی ادعا نکرده است که ناسازگار باشد.
+  // سال فقط برای محتوای رسمی مرز است: این همان سؤالی است که به‌عنوان سؤال دفترچهٔ
+  // همان سال معرفی می‌شود. محتوای تألیفی به دفترچه نسبت داده نمی‌شود و سالش
+  // برچسب آزمون نیست؛ سال نامعلوم هم فقط در همین حالت رسمی رد می‌شود.
   const allowedYears = profile.allowedExamYears ?? [];
-  if (allowedYears.length > 0 && inOfficialExam) {
+  if (allowedYears.length > 0 && official) {
     if (facts.examYear == null) blocked.push('exam_year_mismatch');
     else if (!allowedYears.includes(facts.examYear)) blocked.push('exam_year_mismatch');
   }

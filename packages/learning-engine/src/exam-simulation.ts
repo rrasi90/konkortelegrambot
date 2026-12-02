@@ -183,6 +183,11 @@ function durationForSection(
 }
 
 export function buildExamSessionPlan(input: BuildExamSessionPlanInput): ExamSessionPlan {
+  // بازهٔ سال همان بازه‌ای است که به مدل ساختار وارد می‌شود؛ سال بیرون از آن یک
+  // خطای ورودی است، نه جلسهٔ خالی یا سال جایگزین.
+  if (!Number.isInteger(input.examYear) || input.examYear < 1390 || input.examYear > 1420) {
+    throw new ExamSimulationError('سال آزمون نامعتبر است؛ بازهٔ مجاز ۱۳۹۰ تا ۱۴۲۰ است.');
+  }
   const path = getExamPath(input.level);
   if (path.serverSimulation !== 'available') {
     throw new ExamSimulationError(
@@ -229,6 +234,10 @@ export function buildExamSessionPlan(input: BuildExamSessionPlanInput): ExamSess
   const eligibilityProfile: EligibilityProfile = {
     profileVersion: buildProfileVersion({ examLevel: input.level, examYear: input.examYear }),
     examLevel: normalizeExamLevel(input.level),
+    // جلسهٔ ارشد ۱۴۰۵ فقط از سؤال همان سال ساخته می‌شود؛ سال نامعلوم برای سؤال
+    // رسمی و سال دیگر برای هیچ سؤالی پذیرفته نیست.
+    examYear: input.examYear,
+    allowedExamYears: [input.examYear],
   };
   // سؤال‌های مسیر اثبات (قرنطینه/بلیت اثبات) پیش از ارزیابی جدا می‌شوند تا
   // شمارش eligibility فقط دربارهٔ سؤال‌های واقعاً نامزد باشد.
