@@ -191,6 +191,12 @@ describe('candidate specialization scope across Worker APIs', () => {
     const ids = body.items.map((item: any) => item.question.id);
     expect(ids).toContain(businessQuestion.id);
     expect(ids).not.toContain(industrialQuestion.id);
+
+    const home = await app.request('/api/home', authed());
+    expect(home.status).toBe(200);
+    const homeBody = (await home.json()) as any;
+    expect(homeBody.today).toEqual({ answered: 1, correct: 0 });
+    expect(homeBody.nightQuiz.wrongCount).toBe(1);
   });
 
   it('answer submission rejects a stale ticket after the candidate subgroup changes', async () => {

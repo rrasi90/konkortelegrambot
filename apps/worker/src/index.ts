@@ -3238,12 +3238,13 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   app.get('/api/home', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);
-    const [stats, nodes, masteryRows, cards, todayAnswers] = await Promise.all([
+    const [stats, nodes, masteryRows, cards, todayAnswers, questions] = await Promise.all([
       ensureStats(user.id),
       store.listNodes(),
       store.listMastery(user.id),
       store.listCards(user.id),
       store.listAnswersSince(user.id, tehranMidnightIso()),
+      store.listQuestions(),
     ]);
     const masteryByNode = new Map(masteryRows.map((m) => [m.nodeId, m.mastery]));
     const candidateScope = await candidateTrackScope(user);
@@ -3252,6 +3253,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     );
     // §8.1: میانگین فقط روی گره‌های «سنجیده‌شده». قبلاً گره‌های بدون شاهد با ۰
     // جمع می‌شدند و درصد پیشرفت نوپا را مصنوعی پایین نشان می‌داد (نقص null-vs-zero).
+    const visibleNodeIds = new Set(visible.map((node) => node.id));
+    const questionNodeById = new Map(questions.map((question) => [question.id, question.nodeId]));
+    const visibleTodayAnswers = todayAnswers.filter((answer) => {
+      const nodeId = questionNodeById.get(answer.questionId);
+      return !!nodeId && visibleNodeIds.has(nodeId);
+    });
     const assessedNodes = visible.filter((n) => masteryByNode.has(n.id));
     const overall = assessedNodes.length > 0
       ? assessedNodes.reduce((sum, n) => sum + (masteryByNode.get(n.id) ?? 0), 0) / assessedNodes.length
@@ -3262,7 +3269,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       const node = nodes.find((n) => n.id === card.nodeId);
       return !!node && isTrackInCandidateScope(node.track, candidateScope);
     }).length;
-    const wrongToday = todayAnswers.filter((a) => !a.isCorrect);
+    const wrongToday = visibleTodayAnswers.filter((a) => !a.isCorrect);
     return c.json({
       user: { displayName: user.displayName, activeTracks: candidateScope.tracks },
       studyTracks: user.activeTracks,
@@ -3280,7 +3287,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         assessedNodes: assessedNodes.length,
         nodes: visible.length,
       },
-      today: { answered: todayAnswers.length, correct: todayAnswers.length - wrongToday.length },
+      today: { answered: visibleTodayAnswers.length, correct: visibleTodayAnswers.length - wrongToday.length },
       reviewDue,
       nightQuiz: {
         available: wrongToday.length > 0,
