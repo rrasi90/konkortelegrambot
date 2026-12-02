@@ -92,7 +92,7 @@
 - کامیت مستندات: `2d6af52`
 - درخت کاری: پیش از push، پاک
 - ریموت: `origin/integration/aer-phase-0-2` همان `2d6af52`؛ push انجام شد
-- CI از راه دور روی اجرای `46872130468`: کار `Typecheck, Unit & Integration Tests` سبز در ۱ دقیقه و ۲۴ ثانیه، کار `Database Migrations & Integrity Tests` سبز در ۱۹ ثانیه
+- اجرای CI از راه دور روی `46872130468`: کار `Typecheck, Unit & Integration Tests` سبز در ۱ دقیقه و ۲۴ ثانیه، کار `Database Migrations & Integrity Tests` سبز در ۱۹ ثانیه
 - شاخهٔ `main` دست‌نخورده ماند؛ هیچ ادغام، دیپلوی یا اجرای مهاجرت روی دیتابیس واقعی انجام نشد
 
 ## ط. وضعیت نهایی
