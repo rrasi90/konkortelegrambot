@@ -97,6 +97,7 @@ async function main(): Promise<void> {
   const banks: Array<[string, string]> = [
     ['konkorData', 'src/data/konkorData.ts'],
     ['yearlyKonkorExams', 'src/data/yearlyKonkorExams.ts'],
+    ['examArchiveSourceVerified', 'src/data/phdResearchAdjudicatedKeys.ts'],
     ['phdExpansionContent', 'src/data/phdExpansionContent.ts'],
     ['referenceBooksRepo', 'src/data/referenceBooksRepo.ts'],
     ['comprehensiveCourseEncyclopedia', 'src/data/comprehensiveCourseEncyclopedia.ts'],

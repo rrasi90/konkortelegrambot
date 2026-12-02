@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-01",
+  "title": "Independent research adjudication of two missing PhD 1399 keys",
+  "policy": "correctOption is zero-based, consistent with exam-phd-docx-keys.json.",
+  "items": [
+    {
+      "id": "q.phd2162.1399.125D.16",
+      "year": 1399,
+      "questionNumber": 16,
+      "correctOption": 2,
+      "correctOptionNumber": 3,
+      "confidence": "high",
+      "sourceType": "independent_econometrics_reference",
+      "sources": [
+        "https://www.sscc.wisc.edu/sscc/pubs/RegDiag-R/model-assumptions.html",
+        "https://people.duke.edu/~rnau/testing.htm",
+        "https://egyankosh.ac.in/bitstream/123456789/78520/1/Unit-4.pdf#page=8"
+      ],
+      "rationale": "در مدل رگرسیون کلاسیک، واریانس خطا باید در مقادیر مختلف X ثابت باشد (همسان‌واریانسی). گزینه سوم می‌گوید واریانس با X تغییر می‌کند؛ این ناهمسان‌واریانسی است و بنابراین گزاره نادرست سؤال است."
+    },
+    {
+      "id": "q.phd2162.1399.125D.17",
+      "year": 1399,
+      "questionNumber": 17,
+      "correctOption": 1,
+      "correctOptionNumber": 2,
+      "confidence": "high",
+      "sourceType": "independent_organization_theory_reference",
+      "sources": [
+        "https://openstax.org/books/introduction-business-2e/pages/7-4-authority-establishing-organizational-relationships",
+        "https://opentextbc.ca/strategicmanagement/chapter/creating-an-organizational-structure/"
+      ],
+      "rationale": "در ساختار ماتریسی، هر کارمند معمولاً به مدیر وظیفه‌ای و مدیر پروژه گزارش می‌دهد؛ بنابراین اصل وحدت فرماندهی نقض می‌شود."
+    }
+  ]
+}

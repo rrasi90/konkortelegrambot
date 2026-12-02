@@ -4,6 +4,7 @@ import { EXAM_ARCHIVE_PERSIAN_QUESTIONS } from './examArchivePersian';
 import { EXAM_ARCHIVE_DERIVED_QUESTIONS } from './examArchiveDerived';
 import { EXAM_ARCHIVE_DOCX_QUESTIONS } from './examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from './phdExamArchiveDocx';
+import { EXAM_QUESTION_QUARANTINE_IDS } from './examQuestionQuarantine';
 
 export type KonkorCourseSectionId =
   | 'english'
@@ -3769,11 +3770,11 @@ const supersededByPhdDocx = (question: YearlyKonkorQuestion): boolean =>
  * docx یکی است و کلید سطح شناسه موجود است.
  */
 export const YEARLY_KONKOR_BASE_QUESTIONS: YearlyKonkorQuestion[] = YEARLY_KONKOR_BASE_ALL.filter(
-  (question) => !supersededByPhdDocx(question),
+  (question) => !supersededByPhdDocx(question) && !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id)),
 );
 
 export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
-  ...EXAM_ARCHIVE_DOCX_QUESTIONS,
-  ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
-  ...YEARLY_KONKOR_BASE_ALL.filter((question) => !supersededByDocx(question) && !supersededByPhdDocx(question)),
+  ...EXAM_ARCHIVE_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
+  ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
+  ...YEARLY_KONKOR_BASE_ALL.filter((question) => !supersededByDocx(question) && !supersededByPhdDocx(question) && !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
 ];
