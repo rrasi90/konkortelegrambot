@@ -41,10 +41,41 @@ function sqlNullable(value) {
 }
 
 // برچسب سطح آزمون و مبدأ محتوا: بستهٔ ساختگی هرگز «دفترچهٔ رسمی» برچسب نمی‌خورد
+// نگاشت سطح دقیقاً همان واژگان packages/contracts/src/exam-level.ts است؛ اگر
+// اینجا ناشناخته باشد، واردات با پیام روشن متوقف می‌شود، نه با خطای CHECK پایگاه داده.
+const EXAM_LEVEL_ALIASES = new Map([
+  ['master', 'master'],
+  ['masters', 'master'],
+  ['arshad', 'master'],
+  ['ارشد', 'master'],
+  ['کارشناسی ارشد', 'master'],
+  ['doctorate', 'doctorate'],
+  ['phd', 'doctorate'],
+  ['ph d', 'doctorate'],
+  ['دکتری', 'doctorate'],
+  ['دکترا', 'doctorate'],
+  ['پی اچ دی', 'doctorate'],
+]);
 const packExamLevel = pack.meta?.examLevel ?? null;
 const packContentOrigin = pack.meta?.contentOrigin ?? (pack.meta?.synthetic ? 'synthetic_demo' : null);
+
+function normalizeExamLevel(value) {
+  if (value === undefined || value === null || value === '') return null;
+  const key = String(value)
+    .replace(/[\u200c\u200e\u200f]/g, '')
+    .trim()
+    .replace(/\./g, '')
+    .replace(/\s+/g, ' ')
+    .toLowerCase();
+  const mapped = EXAM_LEVEL_ALIASES.get(key);
+  if (!mapped) {
+    throw new Error(`برچسب سطح آزمون ناشناخته است: «${String(value)}» — فقط ارشد یا دکتری پذیرفته می‌شود.`);
+  }
+  return mapped;
+}
+
 function questionExamLevel(question) {
-  return question.examLevel ?? packExamLevel;
+  return normalizeExamLevel(question.examLevel ?? packExamLevel);
 }
 function questionContentOrigin(question) {
   return question.contentOrigin ?? packContentOrigin;

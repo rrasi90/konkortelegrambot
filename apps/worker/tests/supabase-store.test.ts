@@ -161,6 +161,35 @@ describe('SupabaseStore — نگاشت درست روی ستون‌های واق�
     expect(selection.examYear).toBe(1406);
   });
 
+  it('سطح آزمون انتخاب را ذخیره و مقدار فارسی را هنگام بازخوانی نرمال می‌کند', async () => {
+    installFetch(() =>
+      jsonResponse([
+        {
+          user_id: 'u-1',
+          exam_year: 1406,
+          sub_group_id: 'mgmt',
+          combination_code: null,
+          set_code: null,
+          exam_level: 'دکتری',
+          is_active: true,
+          selected_at: '2026-11-02T00:00:00Z',
+        },
+      ]),
+    );
+    const store = new SupabaseStore('https://db.test', 'service-key');
+    const saved = await store.saveExamSelection('u-1', {
+      examYear: 1406,
+      subGroupId: 'mgmt',
+      examLevel: 'doctorate',
+    });
+    expect(calls[0]!.body).toMatchObject({ exam_level: 'doctorate' });
+    expect(saved.examLevel).toBe('doctorate');
+
+    calls = [];
+    const active = await store.getActiveExamSelection('u-1');
+    expect(active!.examLevel).toBe('doctorate');
+  });
+
   it('listQuestions وضعیت isVerified را از verification_status می‌سازد (نه همیشه false)', async () => {
     installFetch(() =>
       jsonResponse([
@@ -192,6 +221,34 @@ describe('SupabaseStore — نگاشت درست روی ستون‌های واق�
           verification_status: 'demo',
           access_type: 'practice',
         },
+        {
+          id: 'q-fa',
+          node_id: 'n-3',
+          exam_year: 1404,
+          question_text: 'سؤال با برچسب فارسی',
+          options: ['الف', 'ب'],
+          correct_option: 0,
+          explanation: null,
+          trap_note: null,
+          exam_level: 'دکتری',
+          content_origin: 'official_booklet',
+          verification_status: 'verified',
+          access_type: 'proof',
+        },
+        {
+          id: 'q-bad-level',
+          node_id: 'n-4',
+          exam_year: 1404,
+          question_text: 'سؤال با برچسب ناشناخته',
+          options: ['الف', 'ب'],
+          correct_option: 0,
+          explanation: null,
+          trap_note: null,
+          exam_level: 'mba',
+          content_origin: 'official_booklet',
+          verification_status: 'verified',
+          access_type: 'proof',
+        },
       ]),
     );
     const store = new SupabaseStore('https://db.test', 'service-key');
@@ -200,5 +257,7 @@ describe('SupabaseStore — نگاشت درست روی ستون‌های واق�
     expect(calls[0].url).toContain('v_worker_question_access');
     expect(questions.find((q) => q.id === 'q-verified')).toMatchObject({ isVerified: true, accessType: 'proof' });
     expect(questions.find((q) => q.id === 'q-demo')!.isVerified).toBe(false);
+    expect(questions.find((q) => q.id === 'q-fa')!.examLevel).toBe('doctorate');
+    expect(questions.find((q) => q.id === 'q-bad-level')!.examLevel).toBeUndefined();
   });
 });

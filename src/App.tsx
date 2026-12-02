@@ -49,6 +49,7 @@ import { gradeAnswerOnServer, GradingUnavailableError } from './lib/serverGradin
 import { LessonsLibraryView } from './components/LessonsLibraryView';
 import { PlacementModal } from './components/PlacementModal';
 import { OnboardingModal, OnboardingResult } from './components/OnboardingModal';
+import { syncExamProfile } from './lib/examSelection';
 import { StudyPreferencesView } from './components/StudyPreferencesView';
 import { queueMistakeReview } from './utils/mistakeReview';
 import { countDueMistakeCards } from './utils/reviewToday';
@@ -1401,6 +1402,8 @@ export default function App() {
               selectedMajorBranch: r.track,
               selectedMajorBranches: r.tracks ?? [],
             }));
+            // سطح انتخاب‌شده را به پروفایل سرور هم بفرست؛ خطای شبکه onboarding را نمی‌شکند.
+            void syncExamProfile({ level: r.level, track: r.track, examDate: r.examDate });
           }}
         />
       )}
