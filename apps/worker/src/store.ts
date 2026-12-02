@@ -68,6 +68,8 @@ export interface AttemptTicket {
   userId: string;
   questionId: string;
   attemptType: IssuedAttemptType;
+  /** نسخهٔ سؤال در لحظهٔ صدور بلیت؛ مرجع مقایسه هنگام ثبت پاسخ (AER-10). */
+  itemVersion?: string | null;
   consumedAt: string | null;
   expiresAt: string;
 }
@@ -827,7 +829,7 @@ export class SupabaseStore implements DataStore {
       'GET',
       'attempt_tickets',
       undefined,
-      `?attempt_id=eq.${encodeURIComponent(attemptId)}&user_id=eq.${encodeURIComponent(userId)}&question_id=eq.${encodeURIComponent(questionId)}&select=attempt_id,user_id,question_id,attempt_type,consumed_at,expires_at`,
+      `?attempt_id=eq.${encodeURIComponent(attemptId)}&user_id=eq.${encodeURIComponent(userId)}&question_id=eq.${encodeURIComponent(questionId)}&select=attempt_id,user_id,question_id,attempt_type,item_version,consumed_at,expires_at`,
     )) as Record<string, unknown>[] | null;
     const row = rows?.[0];
     if (!row) return null;
@@ -836,6 +838,7 @@ export class SupabaseStore implements DataStore {
       userId: String(row.user_id),
       questionId: String(row.question_id),
       attemptType: String(row.attempt_type) as IssuedAttemptType,
+      itemVersion: row.item_version == null ? null : String(row.item_version),
       consumedAt: row.consumed_at == null ? null : String(row.consumed_at),
       expiresAt: String(row.expires_at),
     };

@@ -33,6 +33,7 @@ import {
   calculateRetrievability,
   isTrackId,
   questionCardId,
+  evaluateQuestionEligibility,
   evaluateQuestionSet,
   factsFromQuestion,
   isProofQuestion,
@@ -2350,7 +2351,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       if (!qid) continue;
       const attemptId = `att-${crypto.randomUUID()}`;
       attemptIdByCard.set(s.item.card.id, attemptId);
-      tickets.push({ attemptId, questionId: qid, attemptType: s.isProof ? 'proof' : 'practice' });
+      tickets.push({
+        attemptId,
+        questionId: qid,
+        attemptType: s.isProof ? 'proof' : 'practice',
+        itemVersion: s.item.question?.itemVersion,
+      });
     }
     // PR#3 port (aa35200): شکست صدور بلیت باید fail-closed باشد — صف بدون بلیت ثبت‌ناپذیر است
     try {
@@ -2560,6 +2566,51 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'دسترسی این سؤال تغییر کرده است؛ صف را تازه‌سازی کنید.' }, 409);
     }
 
+    // AER-10: نسخه و صلاحیت سؤال در لحظهٔ پاسخ دوباره سنجیده می‌شود. تغییر
+    // نسخه یا وضعیت بین صدور بلیت و ثبت پاسخ، پاسخ را با نسخهٔ دیگری امتیاز
+    // نمی‌دهد و به بازبینی انسانی می‌سپارد.
+    if (ticket.itemVersion && question.itemVersion && ticket.itemVersion !== question.itemVersion) {
+      await auditRejected('content_version_changed');
+      return c.json(
+        {
+          error: 'نسخهٔ این سؤال پس از صدور بلیت تغییر کرده است؛ صف را تازه‌سازی کنید.',
+          code: 'content_version_changed',
+          issuedVersion: ticket.itemVersion,
+          currentVersion: question.itemVersion,
+        },
+        409,
+      );
+    }
+    {
+      const selection = await store.getActiveExamSelection(user.id);
+      const profile: EligibilityProfile = {
+        examLevel: selection?.examLevel ?? null,
+        examYear: selection?.examYear ?? null,
+        allowedExamYears: selection?.examYear ? [selection.examYear] : undefined,
+        profileVersion: buildProfileVersion({
+          examLevel: selection?.examLevel ?? null,
+          examYear: selection?.examYear ?? null,
+        }),
+      };
+      const recheck = evaluateQuestionEligibility(factsFromQuestion(question), profile, {
+        activity: 'practice',
+        surface: 'server_session',
+      });
+      if (recheck.decision !== 'allowed') {
+        await auditRejected('content_eligibility_changed');
+        return c.json(
+          {
+            error: 'وضعیت این سؤال پس از صدور بلیت تغییر کرده است؛ صف را تازه‌سازی کنید.',
+            code: 'content_ineligible',
+            reasons: recheck.reasonCodes,
+            policyVersion: recheck.policyVersion,
+            profileVersion: recheck.profileVersion,
+          },
+          409,
+        );
+      }
+    }
+
     const engineUser = { userId: user.id, activeTracks: user.activeTracks };
     let result;
     try {
@@ -2746,6 +2797,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       attemptId: crypto.randomUUID(),
       questionId,
       attemptType: 'practice' as const,
+      itemVersion: state.questions.get(questionId)?.itemVersion,
     }));
     await store.issueAttemptTickets(user.id, attempts);
     store

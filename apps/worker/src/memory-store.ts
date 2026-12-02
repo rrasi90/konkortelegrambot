@@ -226,6 +226,7 @@ export class MemoryStore implements DataStore {
         userId,
         questionId: t.questionId,
         attemptType: t.attemptType,
+        itemVersion: t.itemVersion,
         expiresAt: Date.now() + 2 * 60 * 60 * 1000,
         consumedAt: null,
       });
@@ -240,6 +241,7 @@ export class MemoryStore implements DataStore {
       userId: ticket.userId,
       questionId: ticket.questionId,
       attemptType: ticket.attemptType as AttemptTicket['attemptType'],
+      itemVersion: ticket.itemVersion ?? null,
       consumedAt: ticket.consumedAt ?? null,
       expiresAt: new Date(ticket.expiresAt).toISOString(),
     };
@@ -253,7 +255,7 @@ export class MemoryStore implements DataStore {
     return true;
   }
 
-  tickets = new Map<string, { userId: string; questionId: string; attemptType: string; expiresAt: number; consumedAt: string | null }>();
+  tickets = new Map<string, { userId: string; questionId: string; attemptType: string; itemVersion?: string; expiresAt: number; consumedAt: string | null }>();
 
   skillStates = new Map<string, LearnerSkillState & { userId: string }>(); // key: userId:skillId
 
