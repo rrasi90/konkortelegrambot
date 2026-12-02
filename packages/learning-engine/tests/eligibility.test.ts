@@ -281,3 +281,36 @@ describe('profile guards', () => {
     expect(base).not.toBe(otherYear);
   });
 });
+
+describe('publication gate and audit fields', () => {
+  it('excludes content whose lifecycle state is not published', () => {
+    const draft = evaluateQuestionEligibility(facts({ lifecycleStatus: 'draft' }), profile(), {
+      activity: 'official_exam',
+    });
+    expect(draft.decision).toBe('excluded');
+    expect(draft.reasonCodes).toContain('content_not_published');
+
+    const published = evaluateQuestionEligibility(facts({ lifecycleStatus: 'published' }), profile(), {
+      activity: 'official_exam',
+    });
+    expect(published.decision).toBe('allowed');
+    expect(published.reasonCodes).not.toContain('content_not_published');
+  });
+
+  it('does not invent a lifecycle state when the source has none', () => {
+    const result = evaluateQuestionEligibility(facts(), profile(), { activity: 'practice' });
+    expect(result.decision).toBe('allowed');
+    expect(result.reasonCodes).not.toContain('content_not_published');
+  });
+
+  it('returns question version, policy version and evaluation time for audit', () => {
+    const result = evaluateQuestionEligibility(facts({ questionVersion: 'q.1@3' }), profile(), {
+      activity: 'official_exam',
+      now: () => '2026-12-02T10:00:00.000Z',
+    });
+    expect(result.questionVersion).toBe('q.1@3');
+    expect(result.evaluatedAt).toBe('2026-12-02T10:00:00.000Z');
+    expect(result.policyVersion).toBe(ELIGIBILITY_POLICY_VERSION);
+    expect(result.profileVersion).toBe(profile().profileVersion);
+  });
+});

@@ -38,6 +38,7 @@ export const ELIGIBILITY_REASON_CODES = [
   'content_quarantined',
   'content_disputed',
   'content_revoked',
+  'content_not_published',
   'answer_key_missing',
   'answer_key_invalid',
   'answer_key_unverified',
@@ -76,6 +77,8 @@ export interface QuestionEligibilityFacts {
   /** denied، restricted، pending_review، licensed، public_domain، unknown */
   rightsStatus?: string | null;
   keyStatus?: 'verified' | 'unverified' | 'missing' | 'invalid' | 'disputed' | null;
+  /** نسخه سؤال؛ پاسخ کاربر باید به همان نسخه‌ای گره بخورد که دیده است. */
+  questionVersion?: string | null;
   isDisputed?: boolean;
   isQuarantined?: boolean;
   accessType?: 'practice' | 'proof' | null;
@@ -100,8 +103,11 @@ export interface EligibilityResult {
   warnings: EligibilityReasonCode[];
   policyVersion: string;
   profileVersion: string;
+  questionVersion: string | null;
   activity: EligibilityActivity;
   surface: EligibilitySurface;
+  /** زمان ارزیابی؛ برای ممیزی و تشخیص تصمیم‌های قدیمی. */
+  evaluatedAt: string;
   cacheKey: string;
 }
 
@@ -110,6 +116,8 @@ export interface EvaluateOptions {
   surface?: EligibilitySurface;
   /** فقط برای جلسه‌ای که باید تماماً از دفترچهٔ رسمی ساخته شود. */
   requireOfficialContent?: boolean;
+  /** منبع زمان؛ در تست‌ها ثابت می‌شود تا خروجی تکرارپذیر بماند. */
+  now?: () => string;
 }
 
 export interface EligibilitySummary {
@@ -128,6 +136,9 @@ export interface EligibilitySummary {
 const LEVEL_AGNOSTIC_ORIGINS = new Set(['authored', 'textbook_designed', 'synthetic_demo']);
 
 const OFFICIAL_ORIGINS = new Set(['official_booklet', 'official_traced']);
+
+/** وضعیت‌های چرخه عمری که نمایش سؤال را مجاز می‌کنند. */
+const PUBLISHED_LIFECYCLE_STATES = new Set(['published', 'approved']);
 
 const PRACTICE_ACTIVITIES = new Set<EligibilityActivity>([
   'practice',
@@ -199,6 +210,11 @@ export function evaluateQuestionEligibility(
   if (facts.isQuarantined || facts.lifecycleStatus === 'quarantined') blocked.push('content_quarantined');
   if (facts.isDisputed || facts.keyStatus === 'disputed' || facts.reviewStatus === 'disputed') blocked.push('content_disputed');
   if (facts.lifecycleStatus === 'revoked' || facts.lifecycleStatus === 'superseded') blocked.push('content_revoked');
+  // وضعیت چرخه عمر فقط وقتی قضاوت می‌شود که منبع آن را اعلام کرده باشد؛ نبود برچسب
+  // به‌تنهایی مجوز انتشار نیست، اما در مخزن فعلی کلید پاسخ جدا کنترل می‌شود.
+  if (facts.lifecycleStatus && !PUBLISHED_LIFECYCLE_STATES.has(facts.lifecycleStatus)) {
+    blocked.push('content_not_published');
+  }
   if (facts.keyStatus === 'missing') blocked.push('answer_key_missing');
   if (facts.keyStatus === 'invalid') blocked.push('answer_key_invalid');
   if (facts.keyStatus === 'unverified') {
@@ -281,8 +297,10 @@ export function evaluateQuestionEligibility(
     warnings,
     policyVersion: ELIGIBILITY_POLICY_VERSION,
     profileVersion: profile.profileVersion,
+    questionVersion: facts.questionVersion ?? null,
     activity,
     surface,
+    evaluatedAt: options.now ? options.now() : new Date().toISOString(),
     cacheKey: eligibilityCacheKey({
       questionId: facts.questionId,
       factsRevision: facts.factsRevision,
