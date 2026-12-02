@@ -2691,6 +2691,40 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (unknown.length > 0) {
       return c.json({ error: 'شناسهٔ سؤال در بانک سمت سرور یافت نشد', unknownCount: unknown.length }, 404);
     }
+    // گیت صلاحیت: شناسه‌ای که در فهرست سؤال سرور رکورد دارد از موتور مرکزی می‌گذرد و
+    // برای سؤال ردشده هیچ بلیتی صادر نمی‌شود. شناسهٔ بانک کلاینت که رکورد کاتالوگ
+    // ندارد فراداده سطح/انتشار ندارد؛ این فاصله در گزارش نهایی صریح ثبت شده است.
+    const state = await loadEngineState(user.id);
+    const selection = await store.getActiveExamSelection(user.id);
+    const catalogFacts = questionIds
+      .map((id) => state.questions.get(id))
+      .filter((q): q is Question => !!q)
+      .map(factsFromQuestion);
+    const practiceEligibility = evaluateQuestionSet(
+      catalogFacts,
+      {
+        examLevel: selection?.examLevel ?? null,
+        profileVersion: buildProfileVersion({
+          examLevel: selection?.examLevel ?? null,
+          examYear: selection?.examYear ?? null,
+        }),
+      },
+      { activity: 'practice', surface: 'server_session' },
+    );
+    const blockedQuestionIds = practiceEligibility.results
+      .filter((result) => result.decision !== 'allowed')
+      .map((result) => result.questionId);
+    if (blockedQuestionIds.length > 0) {
+      return c.json(
+        {
+          error: 'برخی سؤال‌ها با سطح آزمون یا وضعیت انتشار شما نمی‌خوانند؛ بلیتی صادر نشد.',
+          code: 'practice_eligibility_blocked',
+          blockedQuestionIds,
+          summary: practiceEligibility.summary,
+        },
+        409,
+      );
+    }
     const attempts = questionIds.map((questionId) => ({
       attemptId: crypto.randomUUID(),
       questionId,
@@ -2709,6 +2743,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       .catch(() => undefined);
     return c.json({
       attempts: attempts.map((a) => ({ attemptId: a.attemptId, questionId: a.questionId })),
+      eligibility: practiceEligibility.summary,
     });
   });
 
@@ -3043,12 +3078,34 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const questionMap = new Map(questions.map((q) => [q.id, q]));
     const nodeMap = new Map((await store.listNodes()).map((n) => [n.id, n]));
     const wrongIds = [...new Set(todayAnswers.filter((a) => !a.isCorrect).map((a) => a.questionId))];
+    // نامزدها پیش از هر انتخاب و پیش از صدور بلیت از موتور مرکزی می‌گذرند؛
+    // سؤال سطح دیگر، منتشرنشده، قرنطینه یا بی‌کلید تأییدشده وارد کوییز شبانه نمی‌شود.
+    const candidates = wrongIds
+      .map((id) => questionMap.get(id))
+      .filter((q): q is Question => !!q && !isProofQuestion(q));
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileExamLevel = selection?.examLevel ?? null;
+    const eligibilityProfile: EligibilityProfile = {
+      examLevel: profileExamLevel,
+      examYear: selection?.examYear ?? null,
+      // سال پروفایل همان سالی است که داوطلب تمرین می‌کند؛ سؤال رسمی سال دیگر
+      // در کوییز شبانه هم نمی‌نشیند و محتوای تألیفی بی‌سال جایش را حفظ می‌کند.
+      allowedExamYears: selection?.examYear ? [selection.examYear] : undefined,
+      profileVersion: buildProfileVersion({
+        examLevel: profileExamLevel,
+        examYear: selection?.examYear ?? null,
+      }),
+    };
+    const eligibility = evaluateQuestionSet(
+      candidates.map(factsFromQuestion),
+      eligibilityProfile,
+      { activity: 'night_quiz', surface: 'server_session' },
+    );
+    const eligibleQuestionIds = new Set(allowedQuestionIds(eligibility.results));
     // ترتیب سؤال‌ها را می‌شکنیم؛ ترتیب گزینه‌ها ثابت می‌ماند (شناسهٔ گزینه کلید ثبت پاسخ است)
     // Fisher-Yates: مقایسه‌کنندهٔ sort(() => Math.random()-0.5) یکنواخت نیست و
     // ترتیب‌های میانی را ترجیح می‌دهد.
-    const shuffled = wrongIds
-      .map((id) => questionMap.get(id))
-      .filter((q): q is Question => !!q && !isProofQuestion(q));
+    const shuffled = candidates.filter((q) => eligibleQuestionIds.has(q.id));
     for (let i = shuffled.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       const tmp = shuffled[i]!;
@@ -3099,7 +3156,14 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         attemptType: 'verification' as const,
       };
     });
-    return c.json({ items });
+    // روایت قابل ممیزی: چه تصمیمی گرفته شد و چند سؤال کجا حذف شدند.
+    return c.json({
+      items,
+      meta: {
+        levelFilter: { examLevel: profileExamLevel, examYear: selection?.examYear ?? null },
+        eligibility: eligibility.summary,
+      },
+    });
   });
 
   /* ---------- قفل کردن روز پیوسته (Streak Freeze) ---------- */
