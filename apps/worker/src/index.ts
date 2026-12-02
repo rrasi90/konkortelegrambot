@@ -1814,7 +1814,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       (item) => item.attemptId === body.attemptId && item.questionId === body.questionId,
     );
     if (!issuedItem) {
-      return c.json({ error: 'این تلاش جزو پاسخ‌برگ همین جلسه نیست.' }, 409);
+      // قرارداد پیشین این مسیر برای تلاش نامعتبر 400 بود؛ پیام روشن است و
+      // مصرف یا ثبت هیچ چیزی پیش از این بررسی رخ نمی‌دهد.
+      return c.json({ error: 'این تلاش جزو پاسخ‌برگ همین جلسه نیست.' }, 400);
     }
     const question = questions.find((q) => q.id === body.questionId);
     if (!question || isProofQuestion(question)) {
@@ -3069,11 +3071,14 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
 
     const selection = await store.getActiveExamSelection(user.id);
     const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
-    const registryNode = record.nodeId ? nodes.find((node) => node.id === record.nodeId) : undefined;
-    if (!registryNode || !isTrackInCandidateScope(registryNode.track, candidateScope)) {
+    // مانند نسخه، گرهٔ کاتالوگ بر گرهٔ رکورد مقدم است؛ همان گره‌ای که هنگام
+    // صدور بلیت دامنه را تعیین کرد باید هنگام مصرف هم ملاک باشد.
+    const scopedNodeId = catalogQuestion?.nodeId ?? record.nodeId;
+    const scopedNode = scopedNodeId ? nodes.find((node) => node.id === scopedNodeId) : undefined;
+    if (!scopedNode || !isTrackInCandidateScope(scopedNode.track, candidateScope)) {
       return c.json({
         error: 'دامنهٔ محتوای این سؤال با پروفایل فعلی داوطلب سازگار نیست؛ بلیت تازه بگیرید.',
-        code: registryNode ? 'candidate_scope_changed' : 'candidate_scope_unmapped',
+        code: scopedNode ? 'candidate_scope_changed' : 'candidate_scope_unmapped',
       }, 409);
     }
 

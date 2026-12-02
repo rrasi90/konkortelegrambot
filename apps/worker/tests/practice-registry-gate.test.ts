@@ -23,7 +23,10 @@ const ENV = {
 };
 
 const MASTER_EXAM_ID = 'q.k1391.1';
-const DOCTORATE_EXAM_ID = 'q.phd2162.1397.126D.1';
+// این رکورد دکتری گره‌ای در کاتالوگ تست دارد؛ بنابراین از گیت دامنه می‌گذرد و
+// ناسازگاری سطح باید در ارزیابی eligibility دیده شود. رکوردهای بدون نگاشت گره
+// جداگانه با reason=candidate_scope_unmapped پیش از این مرحله بلاک می‌شوند.
+const DOCTORATE_EXAM_ID = 'q.phd2162.1397.126D.17';
 const QUARANTINED_ID = 'q.k1391.62';
 const AUTHORED_ID = 'bus.econ_nazari#conceptCheck';
 
