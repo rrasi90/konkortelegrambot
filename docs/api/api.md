@@ -133,8 +133,8 @@ Authorization: Bearer <session_token>
 
 بدنه: `{ "examYear": 1406, "subGroupId": "…", "combinationCode": "…", "setCode": "…" }`.
 
-- `examYear` عدد صحیح ۱۳۹۰–۱۴۲۰؛ `subGroupId` رشتهٔ غیرخالی حداکثر ۶۴ کاراکتر.
-- `combinationCode` و `setCode` اختیاری‌اند (رشته/عدد تا ۱۶ کاراکتر)؛ مقدار نامعتبر `400`.
+- `examYear` عدد صحیح ۱۳۹۰–۱۴۲۰؛ `subGroupId` رشتهٔ غیرخالی حداکثر ۶۴ کاراکتر و باید در کاتالوگ رسمی زیرگروه‌ها وجود داشته باشد؛ شناسهٔ ناشناخته `400` می‌گیرد.
+- `combinationCode` و `setCode` اختیاری‌اند (رشته/عدد تا ۱۶ کاراکتر)؛ مقدار نامعتبر `400`. کد ترکیب باید در فهرست `combinationCodes` همان زیرگروه باشد و پاسخ رد شامل `allowedCombinationCodes` است.
 - ذخیره‌سازی و ثبت `audit_logs` انجام می‌شود. دومین ثبت برای همان سال، همان ردیف را به‌روز می‌کند (upsert روی قید `(user_id, exam_year)`؛ ممیزی A-03). پاسخ: `{ ok: true, selection }`.
 
 ### `GET /api/exam-structure?level=doctorate&year=1405`

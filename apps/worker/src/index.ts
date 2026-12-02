@@ -1263,6 +1263,14 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (typeof body.subGroupId !== 'string' || body.subGroupId.trim().length === 0 || body.subGroupId.length > 64) {
       return c.json({ error: 'شناسه زیرگروه نامعتبر است' }, 400);
     }
+    const subGroupId = body.subGroupId.trim();
+    // زیرگروه و کد ترکیب باید در کاتالوگ رسمی آزمون وجود داشته باشند؛ شناسهٔ
+    // ناشناخته ذخیره نمی‌شود و ترکیب ناسازگار، پروفایل را به محتوای گرایش دیگر
+    // وصل نمی‌کند.
+    const selectedGroup = getSubGroups().find((group) => group.id === subGroupId);
+    if (!selectedGroup) {
+      return c.json({ error: 'زیرگروه انتخاب‌شده در کاتالوگ آزمون وجود ندارد.' }, 400);
+    }
     const optionalCode = (v: unknown): string | null | 'invalid' => {
       if (v === undefined || v === null || v === '') return null;
       if (typeof v !== 'string' && typeof v !== 'number') return 'invalid';
@@ -1274,6 +1282,15 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (combinationCode === 'invalid' || setCode === 'invalid') {
       return c.json({ error: 'کد ترکیب/مجموعه نامعتبر است' }, 400);
     }
+    if (combinationCode !== null && !selectedGroup.combinationCodes.includes(combinationCode)) {
+      return c.json(
+        {
+          error: 'کد ترکیب انتخاب‌شده با زیرگروه آزمون سازگار نیست.',
+          allowedCombinationCodes: selectedGroup.combinationCodes,
+        },
+        400,
+      );
+    }
     // سطح آزمون بخشی از پروفایل فعال است؛ ارزش نامعلوم ذخیره نمی‌شود.
     let examLevel: NormalizedExamLevel | null = null;
     if (body.examLevel !== undefined && body.examLevel !== null && body.examLevel !== '') {
@@ -1284,7 +1301,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }
     const selection = await store.saveExamSelection(user.id, {
       examYear,
-      subGroupId: body.subGroupId.trim(),
+      subGroupId,
       combinationCode,
       setCode,
       examLevel,
@@ -1295,7 +1312,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         action: 'exam_selection_saved',
         entityType: 'exam_selection',
         entityId: `${examYear}`,
-        details: { examYear, subGroupId: body.subGroupId.trim(), combinationCode, setCode, examLevel },
+        details: { examYear, subGroupId, combinationCode, setCode, examLevel },
         sourceIp: c.req.header('x-forwarded-for') ?? null,
       })
       .catch((e) => console.error('[worker] audit log failed:', e));
