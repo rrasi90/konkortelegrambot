@@ -1,6 +1,7 @@
 import { defaultSeed } from './default-seed';
 /** پیاده‌سازی درون‌حافظه‌ای لایهٔ داده — برای تست و دمو */
 import type { LearnerSkillState, ReviewCard, TrackId, UserNodeMastery } from '@ael/contracts';
+import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
 import type { AttemptTicket, AnswerEvent, AppUser, AuditEventInput, DailyQueueItemRow, DataStore, ExamSelection, MasteryHistoryRow } from './store';
 
 function makeRowId(): string {
@@ -44,9 +45,11 @@ export class MemoryStore implements DataStore {
       // تا جلسهٔ شبیه‌سازی هرگز آن را «سؤال دفترچهٔ رسمی» معرفی نکند.
       const packMeta = (defaultSeed as unknown as { meta?: { synthetic?: boolean } }).meta ?? {};
       const contentOrigin = packMeta.synthetic ? 'synthetic_demo' : 'textbook_designed';
+      // برچسب سطح از دادهٔ خام عبور نمی‌کند؛ «دکتری» فارسی پیش از این به همین
+      // شکل در حافظه می‌ماند و فیلتر شبیه‌سازی هیچ‌وقت آن را با «doctorate» برابر نمی‌دید.
       this.questions = (defaultSeed.questions as unknown as any[]).map((q) => ({
         ...q,
-        examLevel: q.examLevel ?? 'doctorate',
+        examLevel: normalizeExamLevel(q.examLevel),
         contentOrigin: q.contentOrigin ?? contentOrigin,
       }));
     }
@@ -223,6 +226,7 @@ export class MemoryStore implements DataStore {
         userId,
         questionId: t.questionId,
         attemptType: t.attemptType,
+        itemVersion: t.itemVersion,
         expiresAt: Date.now() + 2 * 60 * 60 * 1000,
         consumedAt: null,
       });
@@ -237,6 +241,7 @@ export class MemoryStore implements DataStore {
       userId: ticket.userId,
       questionId: ticket.questionId,
       attemptType: ticket.attemptType as AttemptTicket['attemptType'],
+      itemVersion: ticket.itemVersion ?? null,
       consumedAt: ticket.consumedAt ?? null,
       expiresAt: new Date(ticket.expiresAt).toISOString(),
     };
@@ -250,7 +255,7 @@ export class MemoryStore implements DataStore {
     return true;
   }
 
-  tickets = new Map<string, { userId: string; questionId: string; attemptType: string; expiresAt: number; consumedAt: string | null }>();
+  tickets = new Map<string, { userId: string; questionId: string; attemptType: string; itemVersion?: string; expiresAt: number; consumedAt: string | null }>();
 
   skillStates = new Map<string, LearnerSkillState & { userId: string }>(); // key: userId:skillId
 
@@ -288,12 +293,14 @@ export class MemoryStore implements DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
+    examLevel?: NormalizedExamLevel | null;
   }): Promise<ExamSelection> {
     const selection: ExamSelection = {
       examYear: input.examYear,
       subGroupId: input.subGroupId,
       combinationCode: input.combinationCode ?? null,
       setCode: input.setCode ?? null,
+      examLevel: input.examLevel ?? null,
       selectedAt: new Date().toISOString(),
     };
     // فقط یک انتخاب فعال به ازای سال (معادل constraint یکتا در SQL)

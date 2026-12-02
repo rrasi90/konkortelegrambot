@@ -3,7 +3,7 @@ import { gradeAnswerOnServer } from '../lib/serverGrading';
 import { SectionHeader } from './ui';
 import {
   YEARLY_KONKOR_BOOKLETS,
-  YEARLY_KONKOR_QUESTIONS,
+  MASTER_YEARLY_KONKOR_QUESTIONS,
   KONKOR_COURSE_SECTIONS,
   KonkorCourseSectionId,
   YearlyKonkorQuestion,
@@ -94,7 +94,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   useEffect(() => {
     setIsTimerRunning(false);
     // نسبت زمان به تعداد سؤال‌های واقعی بانک (~۸۰ ثانیه/سؤال) — تایمر تمرینی، نه شبیه‌سازی زمان کل دفترچه
-    const bankCount = YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).length;
+    const bankCount = MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).length;
     setRemainingSeconds(Math.max(5 * 60, bankCount * 80));
   }, [currentBooklet, selectedYear]);
 
@@ -108,7 +108,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
   // سؤالات سال انتخابی به ترتیب دقیق شماره سؤال در دفترچه کنکور
   const yearQuestions = useMemo(() => {
-    return YEARLY_KONKOR_QUESTIONS.filter((q) => {
+    return MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => {
       if (q.examYear !== selectedYear) return false;
       if (selectedSection !== 'all' && q.courseSectionId !== selectedSection) return false;
       return true;
@@ -118,7 +118,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   // تعداد سؤالات موجود در بانک تشریحی برای هر سال (برای نمایش صادقانه پوشش بانک)
   const questionsPerYear = useMemo(() => {
     const map: Record<number, number> = {};
-    for (const q of YEARLY_KONKOR_QUESTIONS) {
+    for (const q of MASTER_YEARLY_KONKOR_QUESTIONS) {
       if (q.isQuarantinedProof) continue;
       map[q.examYear] = (map[q.examYear] ?? 0) + 1;
     }
@@ -127,7 +127,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
   // تمام سؤالات سال انتخابی (بدون فیلتر درس) برای محاسبه کارنامه جامع سال
   const allQuestionsOfSelectedYear = useMemo(() => {
-    return YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).sort(
+    return MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).sort(
       (a, b) => a.bookletQuestionNumber - b.bookletQuestionNumber
     );
   }, [selectedYear]);
@@ -282,7 +282,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
     setActiveQuestionIndex(0);
     setIsTimerRunning(false);
     // نسبت زمان به تعداد سؤال‌های واقعی بانک (~۸۰ ثانیه/سؤال) — تایمر تمرینی، نه شبیه‌سازی زمان کل دفترچه
-    const bankCount = YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).length;
+    const bankCount = MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).length;
     setRemainingSeconds(Math.max(5 * 60, bankCount * 80));
   };
 

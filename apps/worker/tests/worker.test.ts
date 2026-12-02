@@ -1178,22 +1178,22 @@ describe('R-020 — جداول دامنهٔ جدید (exam_selections، audit_lo
       '/api/exam-selection',
       authed(token, {
         method: 'PUT',
-        body: JSON.stringify({ examYear: 1405, subGroupId: 'mgr-1', combinationCode: '3', setCode: '2162' }),
+        body: JSON.stringify({ examYear: 1405, subGroupId: 'industrial', combinationCode: '3', setCode: '2162' }),
       }),
     );
     expect(put.status).toBe(200);
     const got = await json(await app.request('/api/exam-selection', authed(token)));
     expect(got.selection.examYear).toBe(1405);
-    expect(got.selection.subGroupId).toBe('mgr-1');
+    expect(got.selection.subGroupId).toBe('industrial');
     expect(got.selection.combinationCode).toBe('3');
     expect(got.selection.setCode).toBe('2162');
     // PUT دوم همان سال → جایگزین (یک انتخاب فعال به ازای سال)
     await app.request(
       '/api/exam-selection',
-      authed(token, { method: 'PUT', body: JSON.stringify({ examYear: 1405, subGroupId: 'mgr-2' }) }),
+      authed(token, { method: 'PUT', body: JSON.stringify({ examYear: 1405, subGroupId: 'business' }) }),
     );
     const after = await json(await app.request('/api/exam-selection', authed(token)));
-    expect(after.selection.subGroupId).toBe('mgr-2');
+    expect(after.selection.subGroupId).toBe('business');
   });
 
   it('اعتبارسنجی ورودی انتخاب کنکور: سال و زیرگروه نامعتبر رد می‌شوند', async () => {

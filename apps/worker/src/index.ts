@@ -25,17 +25,22 @@ import { cors } from 'hono/cors';
 import {
   DEFAULT_ENGINE_CONFIG,
   ERROR_TYPE_CAUSES,
+  allowedQuestionIds,
   applyAnswer,
   buildDailyQueue,
   buildExamSessionPlan,
+  buildProfileVersion,
   calculateRetrievability,
   isTrackId,
   questionCardId,
+  evaluateQuestionEligibility,
+  evaluateQuestionSet,
+  factsFromQuestion,
   isProofQuestion,
   scoreExamSession,
   statusFromMastery,
 } from '@ael/engine';
-import type { EngineState, ExamSessionPlan, QueueItem } from '@ael/engine';
+import type { EligibilityProfile, EngineState, ExamSessionPlan, QueueItem } from '@ael/engine';
 import type { ReviewCard, TrackId, Question, PublicQuestion } from '@ael/contracts';
 import {
   ENGLISH_SKILLS,
@@ -47,7 +52,10 @@ import {
   getSubGroups,
   isExamLevel,
   LATEST_EXAM_YEAR,
+  normalizeExamLevel,
+  examLevelLabel,
 } from '@ael/contracts';
+import type { NormalizedExamLevel } from '@ael/contracts';
 import { answerLearningQuiz, finishLearningQuiz, learningOverview, startLearningQuiz, startTransferQuiz } from './learning-paths';
 import { learningCourses } from './learning-catalog';
 import { initializeFSRSState, Rating, scheduleNextFSRS } from '@ael/engine';
@@ -1240,7 +1248,13 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const user = await currentUser(c);
     if (!user) return authError(c);
     const body = (await c.req.json().catch(() => null)) as
-      | { examYear?: unknown; subGroupId?: unknown; combinationCode?: unknown; setCode?: unknown }
+      | {
+          examYear?: unknown;
+          subGroupId?: unknown;
+          combinationCode?: unknown;
+          setCode?: unknown;
+          examLevel?: unknown;
+        }
       | null;
     if (!body) return c.json({ error: 'ورودی نامعتبر' }, 400);
     const examYear = Number(body.examYear);
@@ -1249,6 +1263,14 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }
     if (typeof body.subGroupId !== 'string' || body.subGroupId.trim().length === 0 || body.subGroupId.length > 64) {
       return c.json({ error: 'شناسه زیرگروه نامعتبر است' }, 400);
+    }
+    const subGroupId = body.subGroupId.trim();
+    // زیرگروه و کد ترکیب باید در کاتالوگ رسمی آزمون وجود داشته باشند؛ شناسهٔ
+    // ناشناخته ذخیره نمی‌شود و ترکیب ناسازگار، پروفایل را به محتوای گرایش دیگر
+    // وصل نمی‌کند.
+    const selectedGroup = getSubGroups().find((group) => group.id === subGroupId);
+    if (!selectedGroup) {
+      return c.json({ error: 'زیرگروه انتخاب‌شده در کاتالوگ آزمون وجود ندارد.' }, 400);
     }
     const optionalCode = (v: unknown): string | null | 'invalid' => {
       if (v === undefined || v === null || v === '') return null;
@@ -1261,11 +1283,29 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (combinationCode === 'invalid' || setCode === 'invalid') {
       return c.json({ error: 'کد ترکیب/مجموعه نامعتبر است' }, 400);
     }
+    if (combinationCode !== null && !selectedGroup.combinationCodes.includes(combinationCode)) {
+      return c.json(
+        {
+          error: 'کد ترکیب انتخاب‌شده با زیرگروه آزمون سازگار نیست.',
+          allowedCombinationCodes: selectedGroup.combinationCodes,
+        },
+        400,
+      );
+    }
+    // سطح آزمون بخشی از پروفایل فعال است؛ ارزش نامعلوم ذخیره نمی‌شود.
+    let examLevel: NormalizedExamLevel | null = null;
+    if (body.examLevel !== undefined && body.examLevel !== null && body.examLevel !== '') {
+      examLevel = normalizeExamLevel(body.examLevel);
+      if (!examLevel) {
+        return c.json({ error: 'سطح آزمون نامعتبر است؛ «ارشد» یا «دکتری».' }, 400);
+      }
+    }
     const selection = await store.saveExamSelection(user.id, {
       examYear,
-      subGroupId: body.subGroupId.trim(),
+      subGroupId,
       combinationCode,
       setCode,
+      examLevel,
     });
     store
       .logAudit({
@@ -1273,7 +1313,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         action: 'exam_selection_saved',
         entityType: 'exam_selection',
         entityId: `${examYear}`,
-        details: { examYear, subGroupId: body.subGroupId.trim(), combinationCode, setCode },
+        details: { examYear, subGroupId, combinationCode, setCode, examLevel },
         sourceIp: c.req.header('x-forwarded-for') ?? null,
       })
       .catch((e) => console.error('[worker] audit log failed:', e));
@@ -1323,6 +1363,17 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const requested = Number(c.req.query('count') ?? 10);
     const count = Number.isFinite(requested) ? Math.max(1, Math.min(20, Math.floor(requested))) : 10;
     const state = await loadEngineState(user.id);
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileExamLevel = selection?.examLevel ?? null;
+    const eligibility = evaluateQuestionSet(
+      [...state.questions.values()].map(factsFromQuestion),
+      {
+        examLevel: profileExamLevel,
+        profileVersion: buildProfileVersion({ examLevel: profileExamLevel, examYear: selection?.examYear ?? null }),
+      },
+      { activity: 'diagnostic', surface: 'server_session' },
+    );
+    const eligibleQuestionIds = new Set(allowedQuestionIds(eligibility.results));
 
     const allowed = (nodeId: string): boolean => {
       const n = state.nodes.get(nodeId);
@@ -1331,10 +1382,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const seenQuestionIds = new Set(state.cards.map((card) => card.questionId).filter(Boolean));
     // گره‌های ارزیابی‌نشده اول؛ تنوع با گروهبندی بر حسب course
     const unseen = [...state.questions.values()].filter(
-      (q) => allowed(q.nodeId) && !seenQuestionIds.has(q.id) && !isProofQuestion(q),
+      (q) => allowed(q.nodeId) && eligibleQuestionIds.has(q.id) && !seenQuestionIds.has(q.id) && !isProofQuestion(q),
     );
     const seen = [...state.questions.values()].filter(
-      (q) => allowed(q.nodeId) && seenQuestionIds.has(q.id) && !isProofQuestion(q),
+      (q) => allowed(q.nodeId) && eligibleQuestionIds.has(q.id) && seenQuestionIds.has(q.id) && !isProofQuestion(q),
     );
     const diversify = (pool: Question[]): Question[] => {
       const byCourse = new Map<string, Question[]>();
@@ -1407,6 +1458,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       count: picked.length,
       meta: {
         unassessed_node_count: picked.filter((q) => !assessedNodeIds.has(q.nodeId)).length,
+        levelFilter: { examLevel: profileExamLevel, summary: eligibility.summary },
         answer_registration: 'POST /api/answers با attemptId این آیتم‌ها (attemptType=diagnostic)',
         confidence_note:
           'خوداظهاری همراه پاسخ ثبت شود (self-report)؛ به‌تنهایی شاهد تسلط نیست.',
@@ -1477,10 +1529,25 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       scale?: number;
     } | null;
     if (!body) return c.json({ error: 'بدنهٔ درخواست نامعتبر است.' }, 400);
-    if (!isExamLevel(body.level)) {
-      return c.json({ error: 'سطح آزمون نامعتبر است؛ «doctorate» یا «master».' }, 400);
+    // کلاینت ممکن است «دکتری» بفرستد؛ سطح پیش از هر تصمیمی به واژگان قرارداد تبدیل می‌شود.
+    const requestedLevel = normalizeExamLevel(body.level);
+    if (!requestedLevel) {
+      return c.json({ error: 'سطح آزمون نامعتبر است؛ «ارشد» یا «دکتری».' }, 400);
     }
-    const path = getExamPath(body.level);
+    // سطح درخواست با پروفایل فعال تطبیق داده می‌شود؛ جلسهٔ سطح دیگر ساخته نمی‌شود.
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileLevel = selection?.examLevel ?? null;
+    if (profileLevel && profileLevel !== requestedLevel) {
+      return c.json(
+        {
+          error: `سطح پروفایل شما «${examLevelLabel(profileLevel)}» است و جلسهٔ «${examLevelLabel(requestedLevel)}» با آن نمی‌خواند؛ اول سطح پروفایل را درست کنید.`,
+          code: 'exam_level_mismatch',
+          profileExamLevel: profileLevel,
+        },
+        409,
+      );
+    }
+    const path = getExamPath(requestedLevel);
     if (path.serverSimulation !== 'available') {
       return c.json(
         { error: path.serverSimulationReason ?? 'شبیه‌سازی این سطح در سرور فعال نیست.', path },
@@ -1492,12 +1559,32 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'سال آزمون نامعتبر است.' }, 400);
     }
     const subGroupId = String(body.subGroupId ?? '');
+    // نخستین انتخاب صریح سطح، پروفایل ناقص را کامل می‌کند و در audit ثبت می‌شود.
+    if (selection && !profileLevel) {
+      await store.saveExamSelection(user.id, {
+        examYear: selection.examYear,
+        subGroupId: selection.subGroupId,
+        combinationCode: selection.combinationCode,
+        setCode: selection.setCode,
+        examLevel: requestedLevel,
+      });
+      store
+        .logAudit({
+          userId: user.id,
+          action: 'exam_level_inferred',
+          entityType: 'exam_selection',
+          entityId: `${selection.examYear}`,
+          details: { examLevel: requestedLevel, examYear },
+          sourceIp: c.req.header('x-forwarded-for') ?? null,
+        })
+        .catch((e) => console.error('[worker] audit log failed:', e));
+    }
     const state = await loadEngineState(user.id);
 
     let plan: ExamSessionPlan;
     try {
       plan = buildExamSessionPlan({
-        level: body.level,
+        level: requestedLevel,
         examYear,
         subGroupId,
         combinationCode:
@@ -1593,6 +1680,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         sections: plan.sections,
         officiality: plan.contentOfficiality,
         contentOrigins: plan.contentOrigins,
+        contentLevels: plan.contentLevels,
+        eligibility: plan.eligibilitySummary,
+        profileExamLevel: profileLevel ?? requestedLevel,
+        profileLevelSource: profileLevel ? 'profile' : selection ? 'inferred_from_request' : 'none',
       },
       items,
       disclosures: plan.disclosures,
@@ -1988,6 +2079,21 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const state = await loadEngineState(user.id);
     const engineUser = { userId: user.id, activeTracks: user.activeTracks };
     const stats = await ensureStats(user.id);
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileExamLevel = selection?.examLevel ?? null;
+    const eligibilityProfile: EligibilityProfile = {
+      examLevel: profileExamLevel,
+      profileVersion: buildProfileVersion({
+        examLevel: profileExamLevel,
+        examYear: selection?.examYear ?? null,
+      }),
+    };
+    const eligibility = evaluateQuestionSet(
+      [...state.questions.values()].map(factsFromQuestion),
+      eligibilityProfile,
+      { activity: 'practice', surface: 'server_session' },
+    );
+    const eligibleQuestionIds = new Set(allowedQuestionIds(eligibility.results));
 
     // در حالت «در مسیر» (مترو)، سؤال‌های محاسباتی آمار پیش از رتبه‌بندی و limit کنار گذاشته می‌شوند.
     const isConceptualNode = (nodeId: string): boolean =>
@@ -2097,6 +2203,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       if (!card.questionId) return !card.isProof;
       const question = state.questions.get(card.questionId);
       if (!question || question.nodeId !== card.nodeId) return false;
+      if (!eligibleQuestionIds.has(question.id)) return false;
       if (isProofQuestion(question)) return card.isProof === true && canScheduleProof(card.nodeId);
       return !card.isProof;
     };
@@ -2119,6 +2226,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       const freshQuestions = [...state.questions.values()].filter(
         (q) =>
           allowed(q.nodeId) &&
+          eligibleQuestionIds.has(q.id) &&
           !seenQuestionIds.has(q.id) &&
           !isProofQuestion(q) &&
           isConceptualNode(q.nodeId),
@@ -2243,7 +2351,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       if (!qid) continue;
       const attemptId = `att-${crypto.randomUUID()}`;
       attemptIdByCard.set(s.item.card.id, attemptId);
-      tickets.push({ attemptId, questionId: qid, attemptType: s.isProof ? 'proof' : 'practice' });
+      tickets.push({
+        attemptId,
+        questionId: qid,
+        attemptType: s.isProof ? 'proof' : 'practice',
+        itemVersion: s.item.question?.itemVersion,
+      });
     }
     // PR#3 port (aa35200): شکست صدور بلیت باید fail-closed باشد — صف بدون بلیت ثبت‌ناپذیر است
     try {
@@ -2335,6 +2448,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       // §8.5: تفکیک شفاف هزینهٔ زمان — اثبات از بودجه کسر می‌شود، قابل‌هزینه تا سقف باقی‌مانده
       proofMinutes,
       spendableMinutes,
+      // شفافیت سطح: کاربر می‌بیند صف بر چه سطحی فیلتر شده و چند سؤال کنار رفته است.
+      levelFilter: {
+        examLevel: profileExamLevel,
+        policyVersion: eligibility.summary.policyVersion,
+        summary: eligibility.summary,
+      },
     });
   });
 
@@ -2445,6 +2564,51 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (isProofQuestion(question) !== (attemptType === 'proof')) {
       await auditRejected('content_access_changed');
       return c.json({ error: 'دسترسی این سؤال تغییر کرده است؛ صف را تازه‌سازی کنید.' }, 409);
+    }
+
+    // AER-10: نسخه و صلاحیت سؤال در لحظهٔ پاسخ دوباره سنجیده می‌شود. تغییر
+    // نسخه یا وضعیت بین صدور بلیت و ثبت پاسخ، پاسخ را با نسخهٔ دیگری امتیاز
+    // نمی‌دهد و به بازبینی انسانی می‌سپارد.
+    if (ticket.itemVersion && question.itemVersion && ticket.itemVersion !== question.itemVersion) {
+      await auditRejected('content_version_changed');
+      return c.json(
+        {
+          error: 'نسخهٔ این سؤال پس از صدور بلیت تغییر کرده است؛ صف را تازه‌سازی کنید.',
+          code: 'content_version_changed',
+          issuedVersion: ticket.itemVersion,
+          currentVersion: question.itemVersion,
+        },
+        409,
+      );
+    }
+    {
+      const selection = await store.getActiveExamSelection(user.id);
+      const profile: EligibilityProfile = {
+        examLevel: selection?.examLevel ?? null,
+        examYear: selection?.examYear ?? null,
+        allowedExamYears: selection?.examYear ? [selection.examYear] : undefined,
+        profileVersion: buildProfileVersion({
+          examLevel: selection?.examLevel ?? null,
+          examYear: selection?.examYear ?? null,
+        }),
+      };
+      const recheck = evaluateQuestionEligibility(factsFromQuestion(question), profile, {
+        activity: 'practice',
+        surface: 'server_session',
+      });
+      if (recheck.decision !== 'allowed') {
+        await auditRejected('content_eligibility_changed');
+        return c.json(
+          {
+            error: 'وضعیت این سؤال پس از صدور بلیت تغییر کرده است؛ صف را تازه‌سازی کنید.',
+            code: 'content_ineligible',
+            reasons: recheck.reasonCodes,
+            policyVersion: recheck.policyVersion,
+            profileVersion: recheck.profileVersion,
+          },
+          409,
+        );
+      }
     }
 
     const engineUser = { userId: user.id, activeTracks: user.activeTracks };
@@ -2595,10 +2759,45 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (unknown.length > 0) {
       return c.json({ error: 'شناسهٔ سؤال در بانک سمت سرور یافت نشد', unknownCount: unknown.length }, 404);
     }
+    // گیت صلاحیت: شناسه‌ای که در فهرست سؤال سرور رکورد دارد از موتور مرکزی می‌گذرد و
+    // برای سؤال ردشده هیچ بلیتی صادر نمی‌شود. شناسهٔ بانک کلاینت که رکورد کاتالوگ
+    // ندارد فراداده سطح/انتشار ندارد؛ این فاصله در گزارش نهایی صریح ثبت شده است.
+    const state = await loadEngineState(user.id);
+    const selection = await store.getActiveExamSelection(user.id);
+    const catalogFacts = questionIds
+      .map((id) => state.questions.get(id))
+      .filter((q): q is Question => !!q)
+      .map(factsFromQuestion);
+    const practiceEligibility = evaluateQuestionSet(
+      catalogFacts,
+      {
+        examLevel: selection?.examLevel ?? null,
+        profileVersion: buildProfileVersion({
+          examLevel: selection?.examLevel ?? null,
+          examYear: selection?.examYear ?? null,
+        }),
+      },
+      { activity: 'practice', surface: 'server_session' },
+    );
+    const blockedQuestionIds = practiceEligibility.results
+      .filter((result) => result.decision !== 'allowed')
+      .map((result) => result.questionId);
+    if (blockedQuestionIds.length > 0) {
+      return c.json(
+        {
+          error: 'برخی سؤال‌ها با سطح آزمون یا وضعیت انتشار شما نمی‌خوانند؛ بلیتی صادر نشد.',
+          code: 'practice_eligibility_blocked',
+          blockedQuestionIds,
+          summary: practiceEligibility.summary,
+        },
+        409,
+      );
+    }
     const attempts = questionIds.map((questionId) => ({
       attemptId: crypto.randomUUID(),
       questionId,
       attemptType: 'practice' as const,
+      itemVersion: state.questions.get(questionId)?.itemVersion,
     }));
     await store.issueAttemptTickets(user.id, attempts);
     store
@@ -2613,6 +2812,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       .catch(() => undefined);
     return c.json({
       attempts: attempts.map((a) => ({ attemptId: a.attemptId, questionId: a.questionId })),
+      eligibility: practiceEligibility.summary,
     });
   });
 
@@ -2947,12 +3147,34 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const questionMap = new Map(questions.map((q) => [q.id, q]));
     const nodeMap = new Map((await store.listNodes()).map((n) => [n.id, n]));
     const wrongIds = [...new Set(todayAnswers.filter((a) => !a.isCorrect).map((a) => a.questionId))];
+    // نامزدها پیش از هر انتخاب و پیش از صدور بلیت از موتور مرکزی می‌گذرند؛
+    // سؤال سطح دیگر، منتشرنشده، قرنطینه یا بی‌کلید تأییدشده وارد کوییز شبانه نمی‌شود.
+    const candidates = wrongIds
+      .map((id) => questionMap.get(id))
+      .filter((q): q is Question => !!q && !isProofQuestion(q));
+    const selection = await store.getActiveExamSelection(user.id);
+    const profileExamLevel = selection?.examLevel ?? null;
+    const eligibilityProfile: EligibilityProfile = {
+      examLevel: profileExamLevel,
+      examYear: selection?.examYear ?? null,
+      // سال پروفایل همان سالی است که داوطلب تمرین می‌کند؛ سؤال رسمی سال دیگر
+      // در کوییز شبانه هم نمی‌نشیند و محتوای تألیفی بی‌سال جایش را حفظ می‌کند.
+      allowedExamYears: selection?.examYear ? [selection.examYear] : undefined,
+      profileVersion: buildProfileVersion({
+        examLevel: profileExamLevel,
+        examYear: selection?.examYear ?? null,
+      }),
+    };
+    const eligibility = evaluateQuestionSet(
+      candidates.map(factsFromQuestion),
+      eligibilityProfile,
+      { activity: 'night_quiz', surface: 'server_session' },
+    );
+    const eligibleQuestionIds = new Set(allowedQuestionIds(eligibility.results));
     // ترتیب سؤال‌ها را می‌شکنیم؛ ترتیب گزینه‌ها ثابت می‌ماند (شناسهٔ گزینه کلید ثبت پاسخ است)
     // Fisher-Yates: مقایسه‌کنندهٔ sort(() => Math.random()-0.5) یکنواخت نیست و
     // ترتیب‌های میانی را ترجیح می‌دهد.
-    const shuffled = wrongIds
-      .map((id) => questionMap.get(id))
-      .filter((q): q is Question => !!q && !isProofQuestion(q));
+    const shuffled = candidates.filter((q) => eligibleQuestionIds.has(q.id));
     for (let i = shuffled.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       const tmp = shuffled[i]!;
@@ -3003,7 +3225,14 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         attemptType: 'verification' as const,
       };
     });
-    return c.json({ items });
+    // روایت قابل ممیزی: چه تصمیمی گرفته شد و چند سؤال کجا حذف شدند.
+    return c.json({
+      items,
+      meta: {
+        levelFilter: { examLevel: profileExamLevel, examYear: selection?.examYear ?? null },
+        eligibility: eligibility.summary,
+      },
+    });
   });
 
   /* ---------- قفل کردن روز پیوسته (Streak Freeze) ---------- */

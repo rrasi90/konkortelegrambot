@@ -10,7 +10,7 @@
  *
  * اجرا: npm run audit:exam-bank   (کد خروج ۱ یعنی نقض قابل‌اصلاح)
  */
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from '../../src/data/yearlyKonkorExams';
@@ -72,6 +72,35 @@ const conflictIds = new Set(conflicts.conflicts.map((c) => c.id));
 const serverKeys = new Map(CLIENT_BANK_ANSWER_KEYS.map((key) => [key.id, key.correctOption]));
 const violations: string[] = [];
 const notices: string[] = [];
+
+/**
+ * بدهی شناخته‌شدهٔ کلید: شناسه‌هایی که همین حالا کلید سمت سرور ندارند و در
+ * فایل مبنا ثبت شده‌اند. نقض تازه (شناسه‌ای که در مبنا نیست) همیشه CI را
+ * می‌شکند؛ بدهی موجود گزارش می‌شود و در پایش رشد می‌کند، نه پنهان.
+ * بازتولید مبنا فقط با پرچم صریح `--write-baseline` و پس از تأیید مالک.
+ */
+interface KeyDebtBaseline {
+  version: number;
+  generatedAt: string;
+  policy: string;
+  counts: Record<'ارشد' | 'دکتری', number>;
+  missingServerKeys: Record<'ارشد' | 'دکتری', string[]>;
+  sourceConfirmedOptionDefects: string[];
+}
+
+const debtBaselinePath = join(evidenceDir, 'key-debt-baseline.json');
+const writeBaseline = process.argv.includes('--write-baseline');
+const debtBaseline: KeyDebtBaseline | null =
+  !writeBaseline && existsSync(debtBaselinePath)
+    ? (JSON.parse(readFileSync(debtBaselinePath, 'utf8')) as KeyDebtBaseline)
+    : null;
+const baselineMissingKeyIds = new Set([
+  ...(debtBaseline?.missingServerKeys['ارشد'] ?? []),
+  ...(debtBaseline?.missingServerKeys['دکتری'] ?? []),
+]);
+if (!writeBaseline && !debtBaseline) {
+  violations.push('فایل مبنای بدهی کلید وجود ندارد؛ ابتدا با --write-baseline ساخته و بازبینی شود.');
+}
 
 /** نرمال‌سازی متن برای تشخیص تکرار؛ فاصله و نیم‌فاصله یکسان می‌شوند. */
 const normalize = (text: string): string => text.replace(/[\u200c\s]+/g, ' ').trim();
@@ -225,7 +254,10 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
   const key = serverKeys.get(question.id);
   if (key === undefined) {
     missingServerKeysByLevel.get(level)!.push(question.id);
-    violations.push(`کلید سمت سرور ندارد: ${question.id}`);
+    // بدهی ثبت‌شده در مبنا CI را نمی‌شکند؛ کلید تازه‌مفقود، نقض است.
+    if (!baselineMissingKeyIds.has(question.id)) {
+      violations.push(`کلید سمت سرور تازه مفقود شده: ${question.id}`);
+    }
   } else if (!Number.isInteger(key) || key < 0 || key > 3) {
     violations.push(`کلید نامعتبر (${key}): ${question.id}`);
   }
@@ -425,11 +457,53 @@ if (unresolvedSourceConfirmedOptionDefects.length > 0) {
   console.error(`\\n[نقص محتوایی تأییدشده و فاقد سیاست امتیازدهی در DOCX منبع] ${unresolvedSourceConfirmedOptionDefects.length} سؤال: ${unresolvedSourceConfirmedOptionDefects.join('، ')} — تصویر PDF اصلی هنوز بررسی نشده است.`);
 }
 
+const missingKeyIds = [
+  ...(missingServerKeysByLevel.get('ارشد') ?? []),
+  ...(missingServerKeysByLevel.get('دکتری') ?? []),
+];
+const arshadMissing = missingServerKeysByLevel.get('ارشد') ?? [];
+const doctorateMissing = missingServerKeysByLevel.get('دکتری') ?? [];
+const newMissingKeyIds = missingKeyIds.filter((id) => !baselineMissingKeyIds.has(id));
+const resolvedMissingKeyIds = [...baselineMissingKeyIds].filter((id) => !missingKeyIds.includes(id));
+
+if (writeBaseline) {
+  const nonDebtViolations = violations.filter((item) => !item.startsWith('کلید سمت سرور تازه مفقود شده:'));
+  if (nonDebtViolations.length > 0) {
+    console.error(`امتناع از ثبت مبنا: ${nonDebtViolations.length} نقض ساختاری باز است.`);
+    for (const item of nonDebtViolations.slice(0, 20)) console.error(`  - ${item}`);
+    process.exit(1);
+  }
+  const payload: KeyDebtBaseline = {
+    version: 1,
+    generatedAt: new Date().toISOString(),
+    policy:
+      'این فایل بدهی کلید را ثبت می‌کند. هر شناسه‌ای که در این مبنا نیست و کلید ندارد، CI را می‌شکند. ' +
+      'تأمین کلید بدهی را کم می‌کند و بازتولید مبنا فقط با --write-baseline و تأیید مالک انجام می‌شود.',
+    counts: { 'ارشد': arshadMissing.length, 'دکتری': doctorateMissing.length },
+    missingServerKeys: {
+      'ارشد': [...arshadMissing].sort(),
+      'دکتری': [...doctorateMissing].sort(),
+    },
+    sourceConfirmedOptionDefects: [...sourceConfirmedOptionDefects].sort(),
+  };
+  writeFileSync(debtBaselinePath, JSON.stringify(payload, null, 2) + String.fromCharCode(10));
+  console.log(`KEY_DEBT_BASELINE_WRITTEN arshad=${arshadMissing.length} doctorate=${doctorateMissing.length} defects=${sourceConfirmedOptionDefects.length}`);
+  process.exit(0);
+}
+
+console.log(
+  `\nOPEN_KEY_DEBT arshad=${arshadMissing.length} doctorate=${doctorateMissing.length} new=${newMissingKeyIds.length} resolved=${resolvedMissingKeyIds.length}`,
+);
+if (resolvedMissingKeyIds.length > 0) {
+  const sample = resolvedMissingKeyIds.slice(0, 20).join('، ');
+  console.log(`[پیشرفت] کلید تازه تأمین شد: ${sample}${resolvedMissingKeyIds.length > 20 ? '، ...' : ''}`);
+}
+
 if (violations.length > 0 || unresolvedSourceConfirmedOptionDefects.length > 0) {
-  const missingKeyViolations = violations.filter((item) => item.startsWith('کلید سمت سرور ندارد:'));
-  const structuralViolations = violations.filter((item) => !item.startsWith('کلید سمت سرور ندارد:'));
+  const missingKeyViolations = violations.filter((item) => item.startsWith('کلید سمت سرور تازه مفقود شده:'));
+  const structuralViolations = violations.filter((item) => !item.startsWith('کلید سمت سرور تازه مفقود شده:'));
   const totalFailures = violations.length + unresolvedSourceConfirmedOptionDefects.length;
-  console.error(`\\n[خطا] ${totalFailures} مورد (${missingKeyViolations.length} کلید مفقود، ${unresolvedSourceConfirmedOptionDefects.length} نقص مستندشده بدون سیاست امتیازدهی، ${structuralViolations.length} خطای ساختاری/محتوایی دیگر):`);
+  console.error(`\\n[خطا] ${totalFailures} مورد (${missingKeyViolations.length} کلید مفقود، ${sourceConfirmedOptionDefects.length} نقص مستندشده در سند منبع، ${structuralViolations.length} خطای ساختاری/محتوایی دیگر):`);
   for (const violation of structuralViolations) console.error(`  - ${violation}`);
   console.error('  شناسه‌های فاقد کلید فقط در خلاصهٔ مقطع و نمونه‌های بالا نمایش داده شدند.');
   process.exit(1);

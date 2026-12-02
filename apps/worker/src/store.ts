@@ -3,6 +3,9 @@
  * - SupabaseStore: اتصال به Supabase PostgreSQL از طریق REST (کلید سرویس، فقط سمت سرور)
  * - MemoryStore: برای تست و محیط دمو
  */
+import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
+import { lifecycleFromVerification } from '@ael/engine';
+import { resolveQuestionKeyStatus } from './question-key-status';
 import type {
   KnowledgeNode,
   LearnerSkillState,
@@ -65,6 +68,8 @@ export interface AttemptTicket {
   userId: string;
   questionId: string;
   attemptType: IssuedAttemptType;
+  /** نسخهٔ سؤال در لحظهٔ صدور بلیت؛ مرجع مقایسه هنگام ثبت پاسخ (AER-10). */
+  itemVersion?: string | null;
   consumedAt: string | null;
   expiresAt: string;
 }
@@ -75,6 +80,8 @@ export interface ExamSelection {
   subGroupId: string;
   combinationCode: string | null;
   setCode: string | null;
+  /** سطح آزمون هدف؛ null یعنی هنوز انتخاب نشده و ارزیابی رسمی با آن شروع نمی‌شود. */
+  examLevel: NormalizedExamLevel | null;
   selectedAt: string;
 }
 
@@ -231,6 +238,7 @@ export interface DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
+    examLevel?: NormalizedExamLevel | null;
   }): Promise<ExamSelection>;
   getActiveExamSelection(userId: string): Promise<ExamSelection | null>;
 
@@ -537,7 +545,7 @@ export class SupabaseStore implements DataStore {
       'GET',
       'v_worker_question_access',
       undefined,
-      '?select=id,node_id,exam_year,question_text,options,correct_option,explanation,trap_note,exam_level,content_origin,verification_status,access_type',
+      '?select=id,node_id,exam_year,question_text,options,correct_option,explanation,trap_note,exam_level,content_origin,verification_status,access_type,item_version',
     )) as {
       id: string;
       node_id: string;
@@ -551,6 +559,7 @@ export class SupabaseStore implements DataStore {
       content_origin: string | null;
       verification_status: string | null;
       access_type: string;
+      item_version: string | null;
     }[];
     const questions = rows.map((r): Question => {
       if (r.access_type !== 'practice' && r.access_type !== 'proof') {
@@ -565,12 +574,24 @@ export class SupabaseStore implements DataStore {
         correctOption: r.correct_option,
         explanation: r.explanation ?? undefined,
         trapNote: r.trap_note ?? undefined,
-        examLevel: (r.exam_level ?? undefined) as Question['examLevel'],
+        // برچسب خام پایگاه داده ممکن است فارسی یا ناشناخته باشد؛ فقط دو مقدار قرارداد عبور می‌کنند.
+        examLevel: normalizeExamLevel(r.exam_level) ?? undefined,
         contentOrigin: (r.content_origin ?? undefined) as Question['contentOrigin'],
         // MemoryStore مقدار isVerified را از seed نگه می‌دارد؛ اینجا باید از
         // verification_status خوانده شود وگرنه در پروداکشن همیشه false است.
         isVerified: r.verification_status === 'verified',
         accessType: r.access_type,
+        // نسخه و وضعیت‌ها از ستون‌های canonical خوانده می‌شوند؛ هر کدام غایب باشد
+        // undefined می‌ماند و موتور آن را «اعلام‌نشده» می‌بیند، نه «مجاز».
+        itemVersion: r.item_version ?? undefined,
+        verificationStatus: (r.verification_status ?? undefined) as Question['verificationStatus'],
+        lifecycleStatus: lifecycleFromVerification(r.verification_status) ?? undefined,
+        keyStatus: resolveQuestionKeyStatus({
+          questionId: r.id,
+          correctOption: r.correct_option,
+          optionCount: Array.isArray(r.options) ? r.options.length : 0,
+          verificationStatus: r.verification_status,
+        }),
       };
     });
     this._questionsCache = questions;
@@ -808,7 +829,7 @@ export class SupabaseStore implements DataStore {
       'GET',
       'attempt_tickets',
       undefined,
-      `?attempt_id=eq.${encodeURIComponent(attemptId)}&user_id=eq.${encodeURIComponent(userId)}&question_id=eq.${encodeURIComponent(questionId)}&select=attempt_id,user_id,question_id,attempt_type,consumed_at,expires_at`,
+      `?attempt_id=eq.${encodeURIComponent(attemptId)}&user_id=eq.${encodeURIComponent(userId)}&question_id=eq.${encodeURIComponent(questionId)}&select=attempt_id,user_id,question_id,attempt_type,item_version,consumed_at,expires_at`,
     )) as Record<string, unknown>[] | null;
     const row = rows?.[0];
     if (!row) return null;
@@ -817,6 +838,7 @@ export class SupabaseStore implements DataStore {
       userId: String(row.user_id),
       questionId: String(row.question_id),
       attemptType: String(row.attempt_type) as IssuedAttemptType,
+      itemVersion: row.item_version == null ? null : String(row.item_version),
       consumedAt: row.consumed_at == null ? null : String(row.consumed_at),
       expiresAt: String(row.expires_at),
     };
@@ -923,6 +945,7 @@ export class SupabaseStore implements DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
+    examLevel?: NormalizedExamLevel | null;
   }): Promise<ExamSelection> {
     // یکتایی (user_id, exam_year) در 0011 تعریف شده؛ بدون on_conflict، دومین
     // PUT برای همان سال خطای duplicate key می‌داد (MemoryStore با Map.set این
@@ -933,6 +956,7 @@ export class SupabaseStore implements DataStore {
       sub_group_id: input.subGroupId,
       combination_code: input.combinationCode ?? null,
       set_code: input.setCode ?? null,
+      exam_level: input.examLevel ?? null,
       is_active: true,
       selected_at: new Date().toISOString(),
     })) as Record<string, unknown>[] | null;
@@ -942,6 +966,8 @@ export class SupabaseStore implements DataStore {
       subGroupId: String(row.sub_group_id ?? input.subGroupId),
       combinationCode: row.combination_code == null ? input.combinationCode ?? null : String(row.combination_code),
       setCode: row.set_code == null ? input.setCode ?? null : String(row.set_code),
+      // ستون ممکن است در ردیف‌های قدیمی نباشد؛ مقدار ناشناخته null می‌ماند.
+      examLevel: normalizeExamLevel(row.exam_level),
       selectedAt: String(row.selected_at ?? new Date().toISOString()),
     };
   }
@@ -960,6 +986,7 @@ export class SupabaseStore implements DataStore {
       subGroupId: String(row.sub_group_id),
       combinationCode: row.combination_code == null ? null : String(row.combination_code),
       setCode: row.set_code == null ? null : String(row.set_code),
+      examLevel: normalizeExamLevel(row.exam_level),
       selectedAt: String(row.selected_at),
     };
   }

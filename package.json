@@ -35,6 +35,7 @@
     "ael:pdf:convert": "node scripts/exams/convert-pdf-md.mjs",
     "ael:pdf:check": "node scripts/exams/ael-pdf-guard.mjs",
     "audit:exam-bank": "node --import tsx scripts/exams/audit-exam-bank.mts",
+    "evidence:question-key-status": "node scripts/exams/build-question-key-status.mjs",
     "evidence:exam-keys": "node --import tsx scripts/exams/build-exam-key-evidence.mts",
     "import:exam-markdown": "node --import tsx scripts/exams/import-exam-markdown.mts",
     "import:exam-docx": "node --import tsx scripts/exams/import-exam-docx.mts",

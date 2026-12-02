@@ -7,6 +7,9 @@
 | پوشه | کاربرد | مرجع کلیدی |
 |---|---|---|
 | `docs/architecture/` | معماری هدف، مدل جامع آزمون و طراحی موتورها | [TARGET_ARCHITECTURE.md](architecture/TARGET_ARCHITECTURE.md) |
+| `docs/audit/` | خط مبنا، معماری، مدل داده، ماتریس قابلیت و گزارش دروازه‌ها | [GATE_0_REPORT.md](audit/GATE_0_REPORT.md) |
+| `docs/data/` | رجیستری ساختار رسمی آزمون و واژگان داده | [EXAM_STRUCTURE_REGISTRY.md](data/EXAM_STRUCTURE_REGISTRY.md) |
+| `docs/qa/` | ماتریس پوشش صلاحیت و شاهدهای کیفیت | [ELIGIBILITY_COVERAGE_MATRIX.md](qa/ELIGIBILITY_COVERAGE_MATRIX.md) |
 | `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) |
 | `docs/api/` | قرارداد مسیرهای API و احراز هویت ورکر | [api.md](api/api.md) |
 | `docs/product/` | تعریف مسئله و بوم محصول | [product-brief.md](product/product-brief.md) |

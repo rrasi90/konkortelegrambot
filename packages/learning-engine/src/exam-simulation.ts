@@ -22,6 +22,16 @@ import {
   getSubGroupSubjects,
 } from '@ael/contracts';
 
+import {
+  allowedQuestionIds,
+  buildProfileVersion,
+  evaluateQuestionSet,
+  factsFromQuestion,
+  normalizeExamLevel,
+  type EligibilityProfile,
+  type EligibilitySummary,
+} from './eligibility';
+
 export class ExamSimulationError extends Error {}
 
 /** قرنطینهٔ ۱۴۰۴: این سال فقط از مسیر اثبات تسلط باز می‌شود، نه شبیه‌سازی. */
@@ -119,6 +129,8 @@ export interface ExamSessionPlan {
   contentOfficiality: ContentOfficiality;
   contentOrigins: string[];
   contentLevels: string[];
+  /** شمارش تصمیم‌های موتور eligibility برای همین جلسه؛ مبنای حسابرسی است. */
+  eligibilitySummary: EligibilitySummary;
   disclosures: string[];
   warnings: string[];
   ticketRequests: { attemptId: string; questionId: string; attemptType: 'exam_simulation' }[];
@@ -171,6 +183,11 @@ function durationForSection(
 }
 
 export function buildExamSessionPlan(input: BuildExamSessionPlanInput): ExamSessionPlan {
+  // بازهٔ سال همان بازه‌ای است که به مدل ساختار وارد می‌شود؛ سال بیرون از آن یک
+  // خطای ورودی است، نه جلسهٔ خالی یا سال جایگزین.
+  if (!Number.isInteger(input.examYear) || input.examYear < 1390 || input.examYear > 1420) {
+    throw new ExamSimulationError('سال آزمون نامعتبر است؛ بازهٔ مجاز ۱۳۹۰ تا ۱۴۲۰ است.');
+  }
   const path = getExamPath(input.level);
   if (path.serverSimulation !== 'available') {
     throw new ExamSimulationError(
@@ -205,22 +222,34 @@ export function buildExamSessionPlan(input: BuildExamSessionPlanInput): ExamSess
   const disclosures: string[] = [];
   const warnings: string[] = [...getExamStructureWarnings(input.level, input.examYear)];
 
-  // سطح و مبدأ محتوا از خودِ سؤال‌ها خوانده می‌شود؛ ادعای «دفترچهٔ رسمی» بدون برچسب محتوایی ساخته نمی‌شود.
+  // پذیرش سؤال از موتور مرکزی eligibility می‌آید؛ فیلتر محلی این ماژول حذف شد.
+  // سطح نامعلوم در جلسهٔ شبیه‌سازی هرگز به «مجاز» تبدیل نمی‌شود (قاعده fail-closed).
   const origins = new Set<string>();
   const levels = new Set<string>();
-  const eligible = input.questions.filter((q) => {
-    if (isProofQuestion(q)) return false;
-    if (q.examLevel && q.examLevel !== input.level) {
-      levels.add(q.examLevel);
-      return false;
-    }
-    if (!q.examLevel) {
-      levels.add('unlabeled');
-      return true;
-    }
-    origins.add(q.contentOrigin ?? 'unlabeled');
-    return true;
-  });
+  for (const q of input.questions) {
+    if (!q.examLevel) levels.add('unlabeled');
+    else levels.add(normalizeExamLevel(q.examLevel) ?? q.examLevel);
+    if (q.contentOrigin) origins.add(q.contentOrigin);
+  }
+  const eligibilityProfile: EligibilityProfile = {
+    profileVersion: buildProfileVersion({ examLevel: input.level, examYear: input.examYear }),
+    examLevel: normalizeExamLevel(input.level),
+    // جلسهٔ ارشد ۱۴۰۵ فقط از سؤال همان سال ساخته می‌شود؛ سال نامعلوم برای سؤال
+    // رسمی و سال دیگر برای هیچ سؤالی پذیرفته نیست.
+    examYear: input.examYear,
+    allowedExamYears: [input.examYear],
+  };
+  // سؤال‌های مسیر اثبات (قرنطینه/بلیت اثبات) پیش از ارزیابی جدا می‌شوند تا
+  // شمارش eligibility فقط دربارهٔ سؤال‌های واقعاً نامزد باشد.
+  const candidates = input.questions.filter((q) => !isProofQuestion(q));
+  const eligibility = evaluateQuestionSet(
+    candidates.map(factsFromQuestion),
+    eligibilityProfile,
+    { activity: 'official_exam', surface: 'server_session' },
+  );
+  const allowedIds = new Set(allowedQuestionIds(eligibility.results));
+  const eligible = candidates.filter((q) => allowedIds.has(q.id));
+  if (origins.size === 0) origins.add('unlabeled');
 
   const buckets: Record<ExamSectionId, Question[]> = {
     specialization: [],
@@ -391,6 +420,7 @@ export function buildExamSessionPlan(input: BuildExamSessionPlanInput): ExamSess
     answerSheet,
     contentOfficiality,
     contentOrigins: [...origins].sort(),
+    eligibilitySummary: eligibility.summary,
     contentLevels: [...levels].sort(),
     disclosures,
     warnings,

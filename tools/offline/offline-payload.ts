@@ -9,6 +9,11 @@
  */
 
 import type { LearningCourse, LearningQuestion } from '@ael/engine';
+import {
+  evaluateOfflineQuestion,
+  summarizeOfflineEligibility,
+  type OfflineEligibilitySummary,
+} from './offline-eligibility';
 
 // ماژول مجازی که scripts/build-ael-offline.mjs در زمان Build تزریق می‌کند؛
 // امضای آن در ael-offline-source.d.ts اعلام شده است.
@@ -69,8 +74,17 @@ function toPublicCourse(course: unknown): PublicOfflineCourse {
     description: c.description,
     scopeNote: c.scopeNote,
     topics: c.topics.map((topic) => ({ id: topic.id, title: topic.title })),
-    questions: c.questions.map(toPublicQuestion),
+    // گیت صلاحیت آفلاین همان سیاست نسخه‌دار را اجرا می‌کند؛ سؤال ردشده وارد
+    // باندل نمی‌شود، نه اینکه فقط در UI پنهان شود.
+    questions: c.questions.map(toPublicQuestion).filter((question) => evaluateOfflineQuestion(question).allowed),
   };
 }
 
 export const offlineCourses: PublicOfflineCourse[] = offlineSourceCourses.map(toPublicCourse);
+
+/** روایت قابل ممیزی باندل: نسخهٔ سیاست و شمارش تصمیم‌ها در خود باندل ثبت می‌شود. */
+export const offlineEligibilitySummary: OfflineEligibilitySummary = summarizeOfflineEligibility(
+  offlineSourceCourses
+    .flatMap((course) => (course as LearningCourse).questions.map(toPublicQuestion))
+    .map(evaluateOfflineQuestion),
+);
