@@ -53,14 +53,59 @@ export type ExamSectionId = (typeof EXAM_SECTION_IDS)[number];
  * عنوان درسِ رسمی، verification آن needs_check باقی می‌ماند.
  */
 export const SUB_GROUP_TRACK_SCOPES: Record<string, TrackId[]> = {
-  business: ['business', 'common'],
+  // Only mappings with an existing product-track crosswalk are enabled. These
+  // remain partial mappings; the current taxonomy does not cover every subject.
+  business: ['common', 'business', 'strategy'],
+  industrial: ['common', 'industrial'],
+  technology: ['common', 'technology'],
+  // Other management subgroups remain shared-only until a defensible crosswalk
+  // is reviewed and represented in the product taxonomy.
   public: ['common'],
-  industrial: ['industrial', 'common'],
-  media: ['technology', 'common'],
-  technology: ['technology', 'common'],
-  foresight: ['strategy', 'common'],
-  stpolicy: ['strategy', 'common'],
+  media: ['common'],
+  foresight: ['common'],
+  stpolicy: ['common'],
+  financial: ['common'],
+  amad: ['common'],
 };
+
+export interface CandidateExamSelection {
+  examYear: number;
+  subGroupId: string;
+  combinationCode: string | null;
+  setCode: string | null;
+}
+
+export interface CandidateTrackScope {
+  tracks: TrackId[];
+  source: 'exam_selection' | 'study_tracks';
+  completeness: 'mapped' | 'partial_mapping' | 'shared_only_pending_mapping';
+  subGroupId: string | null;
+}
+
+/** One policy function for API filtering and exam-session construction. */
+export function resolveCandidateTrackScope(
+  selection: CandidateExamSelection | null | undefined,
+  fallbackTracks: readonly TrackId[],
+): CandidateTrackScope {
+  if (!selection) {
+    const tracks = [...new Set<TrackId>(['common', ...fallbackTracks])];
+    return { tracks, source: 'study_tracks', completeness: 'mapped', subGroupId: null };
+  }
+
+  const configured = SUB_GROUP_TRACK_SCOPES[selection.subGroupId] ?? ['common'];
+  const tracks = [...new Set<TrackId>(['common', ...configured])];
+  const hasSpecializedMapping = tracks.some((track) => track !== 'common');
+  return {
+    tracks,
+    source: 'exam_selection',
+    completeness: hasSpecializedMapping ? 'partial_mapping' : 'shared_only_pending_mapping',
+    subGroupId: selection.subGroupId,
+  };
+}
+
+export function isTrackInCandidateScope(track: TrackId, scope: CandidateTrackScope): boolean {
+  return scope.tracks.includes(track);
+}
 
 /** مسیرهای درس‌های جداگانهٔ دفترچه بر پایهٔ عنوان درس گرهٔ دانش. */
 export const SECTION_ROUTING_RULES = {
