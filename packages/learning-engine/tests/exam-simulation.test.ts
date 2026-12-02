@@ -3,6 +3,8 @@ import type { KnowledgeNode, Question } from '@ael/contracts';
 import {
   QUARANTINE_HOLDOUT_YEAR,
   SUB_GROUP_TRACK_SCOPES,
+  resolveCandidateTrackScope,
+  isTrackInCandidateScope,
   buildExamSessionPlan,
   scoreExamSession,
   ExamSimulationError,
@@ -138,7 +140,8 @@ describe('§8.7 ساختار رسمی جلسهٔ شبیه‌سازی', () => {
     const plan = buildDoctorate1405();
     const ids = plan.answerSheet.map((s) => s.questionId);
     expect(ids).not.toContain('q-biz-1'); // business در دامنهٔ industrial نیست
-    expect(SUB_GROUP_TRACK_SCOPES.industrial).toEqual(['industrial', 'common']);
+    expect(SUB_GROUP_TRACK_SCOPES.industrial).toEqual(['common', 'industrial']);
+    expect(SUB_GROUP_TRACK_SCOPES.business).toEqual(['common', 'business', 'strategy']);
   });
 
   it('سؤال کارشناسی ارشد هرگز در برگهٔ دکتری نمی‌آید و قرنطینهٔ ۱۴۰۴ باز نمی‌شود', () => {
@@ -505,5 +508,52 @@ describe('§8.7b پذیرش سؤال از موتور eligibility', () => {
     ];
     const plan = buildDoctorate1405(pool);
     expect(plan.answerSheet.map((slot) => slot.questionId)).toContain('q-authored');
+  });
+});
+
+
+describe('candidate subgroup track scope', () => {
+  it('retains user-selected tracks when no official exam selection exists', () => {
+    const fallback = ['industrial', 'technology'] as const;
+    const scope = resolveCandidateTrackScope(null, fallback);
+    expect(scope).toMatchObject({
+      source: 'study_tracks',
+      completeness: 'mapped',
+      subGroupId: null,
+      tracks: ['common', 'industrial', 'technology'],
+    });
+    expect(fallback).toEqual(['industrial', 'technology']);
+  });
+
+  it('uses the partial business crosswalk and does not include industrial or technology tracks', () => {
+    const scope = resolveCandidateTrackScope(
+      { examYear: 1406, subGroupId: 'business', combinationCode: '1', setCode: '2162' },
+      ['industrial'],
+    );
+    expect(scope.completeness).toBe('partial_mapping');
+    expect(scope.tracks).toEqual(['common', 'business', 'strategy']);
+    expect(isTrackInCandidateScope('business', scope)).toBe(true);
+    expect(isTrackInCandidateScope('strategy', scope)).toBe(true);
+    expect(isTrackInCandidateScope('industrial', scope)).toBe(false);
+    expect(isTrackInCandidateScope('technology', scope)).toBe(false);
+  });
+
+  it('fails closed to shared material for a subgroup without a defensible crosswalk', () => {
+    const scope = resolveCandidateTrackScope(
+      { examYear: 1406, subGroupId: 'public', combinationCode: '2', setCode: '2162' },
+      ['business', 'industrial'],
+    );
+    expect(scope.completeness).toBe('shared_only_pending_mapping');
+    expect(scope.tracks).toEqual(['common']);
+    expect(isTrackInCandidateScope('business', scope)).toBe(false);
+  });
+
+  it('does not silently broaden unknown subgroup IDs', () => {
+    const scope = resolveCandidateTrackScope(
+      { examYear: 1406, subGroupId: 'not-a-real-subgroup', combinationCode: null, setCode: null },
+      ['business', 'industrial'],
+    );
+    expect(scope.tracks).toEqual(['common']);
+    expect(scope.completeness).toBe('shared_only_pending_mapping');
   });
 });

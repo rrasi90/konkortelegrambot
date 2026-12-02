@@ -38,6 +38,8 @@ import {
   buildProfileVersion,
   calculateRetrievability,
   isTrackId,
+  isTrackInCandidateScope,
+  resolveCandidateTrackScope,
   questionCardId,
   evaluateQuestionEligibility,
   evaluateQuestionSet,
@@ -204,6 +206,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     // اگر کاربر در لایهٔ داده نباشد (مثلاً ری‌استارت حافظهٔ موقت) نشست باطل است؛
     // کلاینت با ورود خودکار مجدد پروفایل تازه می‌سازد. ساختن پروفایل جعلی اینجا ممنوع است.
     return store.getUser(userId);
+  }
+
+  /** Saved official exam subgroup takes precedence over manual study tracks. */
+  async function candidateTrackScope(user: AppUser) {
+    const selection = await store.getActiveExamSelection(user.id);
+    return resolveCandidateTrackScope(selection, user.activeTracks);
   }
 
   /** Token comparison without leaking the matching prefix through timing. */
@@ -1127,7 +1135,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   app.get('/api/me', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);
-    return c.json({ user });
+    const candidateScope = await candidateTrackScope(user);
+    return c.json({
+      user: { ...user, activeTracks: candidateScope.tracks },
+      studyTracks: user.activeTracks,
+      candidateScope,
+    });
   });
 
   /* ---------- گزارش محتوا و پیام به ادمین از داخل مینی‌اپ ---------- */
@@ -1247,7 +1260,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const user = await currentUser(c);
     if (!user) return authError(c);
     const selection = await store.getActiveExamSelection(user.id);
-    return c.json({ selection });
+    const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
+    return c.json({ selection, candidateScope });
   });
 
   app.put('/api/exam-selection', async (c) => {
@@ -1370,6 +1384,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const count = Number.isFinite(requested) ? Math.max(1, Math.min(20, Math.floor(requested))) : 10;
     const state = await loadEngineState(user.id);
     const selection = await store.getActiveExamSelection(user.id);
+    const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
     const profileExamLevel = selection?.examLevel ?? null;
     const eligibility = evaluateQuestionSet(
       [...state.questions.values()].map(factsFromQuestion),
@@ -1383,7 +1398,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
 
     const allowed = (nodeId: string): boolean => {
       const n = state.nodes.get(nodeId);
-      return !!n && (n.track === 'common' || user.activeTracks.includes(n.track));
+      return !!n && isTrackInCandidateScope(n.track, candidateScope);
     };
     const seenQuestionIds = new Set(state.cards.map((card) => card.questionId).filter(Boolean));
     // گره‌های ارزیابی‌نشده اول؛ تنوع با گروهبندی بر حسب course
@@ -1465,6 +1480,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       meta: {
         unassessed_node_count: picked.filter((q) => !assessedNodeIds.has(q.nodeId)).length,
         levelFilter: { examLevel: profileExamLevel, summary: eligibility.summary },
+        candidateScope,
         answer_registration: 'POST /api/answers با attemptId این آیتم‌ها (attemptType=diagnostic)',
         confidence_note:
           'خوداظهاری همراه پاسخ ثبت شود (self-report)؛ به‌تنهایی شاهد تسلط نیست.',
@@ -1560,11 +1576,55 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         503,
       );
     }
-    const examYear = Number(body.examYear ?? LATEST_EXAM_YEAR);
+    const examYear = Number(body.examYear ?? selection?.examYear ?? LATEST_EXAM_YEAR);
     if (!Number.isInteger(examYear) || examYear < 1390 || examYear > 1420) {
       return c.json({ error: 'سال آزمون نامعتبر است.' }, 400);
     }
-    const subGroupId = String(body.subGroupId ?? '');
+    if (typeof body.subGroupId !== 'string' || body.subGroupId.trim().length === 0) {
+      return c.json({ error: 'زیرگروه آزمون الزامی است.' }, 400);
+    }
+    const subGroupId = body.subGroupId.trim();
+    const selectedGroup = getSubGroups().find((group) => group.id === subGroupId);
+    if (!selectedGroup) {
+      return c.json({ error: 'زیرگروه آزمون در کاتالوگ ثبت نشده است.' }, 400);
+    }
+    if (body.combinationCode !== undefined && typeof body.combinationCode !== 'string') {
+      return c.json({ error: 'کد ترکیب نامعتبر است.' }, 400);
+    }
+    const requestedCombinationCode =
+      typeof body.combinationCode === 'string' && body.combinationCode.trim()
+        ? body.combinationCode.trim()
+        : null;
+    if (requestedCombinationCode !== null && !selectedGroup.combinationCodes.includes(requestedCombinationCode)) {
+      return c.json({
+        error: 'کد ترکیب با زیرگروه انتخاب‌شده سازگار نیست.',
+        allowedCombinationCodes: selectedGroup.combinationCodes,
+      }, 400);
+    }
+    if (
+      selection &&
+      (selection.examYear !== examYear ||
+        selection.subGroupId !== subGroupId ||
+        (selection.combinationCode !== null &&
+          requestedCombinationCode !== null &&
+          selection.combinationCode !== requestedCombinationCode))
+    ) {
+      return c.json({
+        error: 'ترکیب آزمون با پروفایل فعال داوطلب یکسان نیست؛ ابتدا پروفایل آزمون را به‌روزرسانی کنید.',
+        code: 'candidate_selection_mismatch',
+        activeSelection: selection,
+      }, 409);
+    }
+    const effectiveCombinationCode = requestedCombinationCode ?? selection?.combinationCode ?? undefined;
+    const scopeSelection = selection ?? {
+      examYear,
+      subGroupId,
+      combinationCode: effectiveCombinationCode ?? null,
+      setCode: null,
+      examLevel: requestedLevel,
+      selectedAt: new Date().toISOString(),
+    };
+    const candidateScope = resolveCandidateTrackScope(scopeSelection, user.activeTracks);
     // نخستین انتخاب صریح سطح، پروفایل ناقص را کامل می‌کند و در audit ثبت می‌شود.
     if (selection && !profileLevel) {
       await store.saveExamSelection(user.id, {
@@ -1586,6 +1646,13 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         .catch((e) => console.error('[worker] audit log failed:', e));
     }
     const state = await loadEngineState(user.id);
+    const scopedNodes = [...state.nodes.values()].filter((node) =>
+      isTrackInCandidateScope(node.track, candidateScope),
+    );
+    const scopedNodeIds = new Set(scopedNodes.map((node) => node.id));
+    const scopedQuestions = [...state.questions.values()].filter((question) =>
+      scopedNodeIds.has(question.nodeId),
+    );
 
     let plan: ExamSessionPlan;
     try {
@@ -1593,10 +1660,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         level: requestedLevel,
         examYear,
         subGroupId,
-        combinationCode:
-          typeof body.combinationCode === 'string' ? body.combinationCode : undefined,
-        questions: [...state.questions.values()],
-        nodes: [...state.nodes.values()],
+        combinationCode: effectiveCombinationCode,
+        questions: scopedQuestions,
+        nodes: scopedNodes,
         scale: typeof body.scale === 'number' ? body.scale : undefined,
         random: Math.random,
         newAttemptId: () => `att-${crypto.randomUUID()}`,
@@ -1652,7 +1718,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'ثبت جلسهٔ شبیه‌سازی ممکن نشد؛ لطفاً دوباره تلاش کنید.' }, 503);
     }
 
-    const questionById = new Map([...state.questions.values()].map((q) => [q.id, q]));
+    const questionById = new Map(scopedQuestions.map((q) => [q.id, q]));
     const items = plan.answerSheet.map((slot) => {
       const question = questionById.get(slot.questionId);
       return {
@@ -1693,7 +1759,19 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       },
       items,
       disclosures: plan.disclosures,
-      warnings: plan.warnings,
+      warnings: [
+        ...plan.warnings,
+        ...(candidateScope.completeness === 'shared_only_pending_mapping'
+          ? ['نگاشت دقیق این زیرگروه به Trackهای محتوایی هنوز تأیید نشده است؛ فقط هستهٔ مشترک نمایش داده می‌شود و پوشش تخصصی کامل نیست.']
+          : candidateScope.completeness === 'partial_mapping'
+            ? ['نگاشت این زیرگروه ناقص است؛ فقط Trackهای دارای نگاشت فعلی نمایش داده می‌شوند و ممکن است بخشی از مواد تخصصی پوشش نداشته باشد.']
+            : []),
+      ],
+      candidateScope: {
+        subGroupId: candidateScope.subGroupId,
+        tracks: candidateScope.tracks,
+        completeness: candidateScope.completeness,
+      },
       answer_registration: 'POST /api/exam-simulation/answer با attemptId هر آیتم',
     });
   });
@@ -1727,9 +1805,35 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (new Date(session.expiresAt).getTime() <= Date.now()) {
       return c.json({ error: 'زمان این جلسه به پایان رسیده است.' }, 409);
     }
-    const question = (await store.listQuestions()).find((q) => q.id === body.questionId);
+    const [questions, nodes, sessionItems] = await Promise.all([
+      store.listQuestions(),
+      store.listNodes(),
+      store.listExamSimulationItems(session.id),
+    ]);
+    const issuedItem = sessionItems.find(
+      (item) => item.attemptId === body.attemptId && item.questionId === body.questionId,
+    );
+    if (!issuedItem) {
+      // قرارداد پیشین این مسیر برای تلاش نامعتبر 400 بود؛ پیام روشن است و
+      // مصرف یا ثبت هیچ چیزی پیش از این بررسی رخ نمی‌دهد.
+      return c.json({ error: 'این تلاش جزو پاسخ‌برگ همین جلسه نیست.' }, 400);
+    }
+    const question = questions.find((q) => q.id === body.questionId);
     if (!question || isProofQuestion(question)) {
       return c.json({ error: 'این سؤال دیگر در شبیه‌سازی در دسترس نیست.' }, 409);
+    }
+    const sessionScope = resolveCandidateTrackScope({
+      examYear: session.examYear,
+      subGroupId: session.subGroupId,
+      combinationCode: null,
+      setCode: null,
+    }, user.activeTracks);
+    const questionNode = nodes.find((node) => node.id === question.nodeId);
+    if (!questionNode || !isTrackInCandidateScope(questionNode.track, sessionScope)) {
+      return c.json({
+        error: 'این سؤال خارج از دامنهٔ زیرگروه این جلسه است.',
+        code: 'candidate_scope_mismatch',
+      }, 409);
     }
     try {
       await store.recordExamSimulationResponse({
@@ -1919,9 +2023,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       store.listAnswersSince(user.id, since30d),
       store.listMasteryHistorySince(user.id, since7d).catch(() => []),
     ]);
+    const candidateScope = await candidateTrackScope(user);
 
     const visible = [...state.nodes.values()].filter(
-      (n) => n.track === 'common' || user.activeTracks.includes(n.track),
+      (n) => isTrackInCandidateScope(n.track, candidateScope),
     );
     const visibleIds = new Set(visible.map((n) => n.id));
     const questionCountByNode = new Map<string, number>();
@@ -1992,7 +2097,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     errorTypeDistribution['unknown'] = 0;
     errorTypeDistribution['none'] = 0;
     let evidenceBackedSkillCount = 0;
-    const skillStates = [...(state.skillStates?.values() ?? [])];
+    const skillStates = [...(state.skillStates?.values() ?? [])].filter((skillState) => {
+      const nodeId = nodeForSkill(skillState.skillId);
+      return !!nodeId && visibleIds.has(nodeId);
+    });
     for (const skillState of skillStates) {
       if (skillState.evidenceCount > 0) evidenceBackedSkillCount += 1;
       const type = skillState.dominantErrorType;
@@ -2002,7 +2110,11 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }
 
     const allSkillIds = new Set<string>();
-    if (state.skills) for (const skillId of state.skills.keys()) allSkillIds.add(skillId);
+    if (state.skills) {
+      for (const [skillId, skill] of state.skills) {
+        if (visibleIds.has(skill.nodeId)) allSkillIds.add(skillId);
+      }
+    }
     for (const s of skillStates) allSkillIds.add(s.skillId);
     const provenOrMasteredSkills = skillStates.filter(
       (s) => s.coverageStatus === 'proven' || s.coverageStatus === 'mastered',
@@ -2017,7 +2129,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     let masteryDelta = 0;
     const changedNodes = new Set<string>();
     let transitionRows = 0;
-    for (const row of history7d) {
+    const visibleHistory7d = history7d.filter((row) => visibleIds.has(row.nodeId));
+    for (const row of visibleHistory7d) {
       if (row.previousScore === null || !Number.isFinite(row.previousScore) || !Number.isFinite(row.newScore)) continue;
       masteryDelta += row.newScore - row.previousScore;
       changedNodes.add(row.nodeId);
@@ -2026,12 +2139,13 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const learningVelocity7d = {
       masteryDelta: Math.round(masteryDelta * 100) / 100,
       changedNodeCount: changedNodes.size,
-      historyRowCount: history7d.length,
+      historyRowCount: visibleHistory7d.length,
       transitionRowCount: transitionRows,
     };
 
     return c.json({
       generatedAt: new Date(now).toISOString(),
+      candidateScope,
       metrics: {
         assessedNodeCount,
         assessableNodeCount,
@@ -2083,7 +2197,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const requestedBudget = Number(c.req.query('budgetMinutes') ?? 0);
     const budgetMinutes = Number.isFinite(requestedBudget) && requestedBudget > 0 ? requestedBudget : undefined;
     const state = await loadEngineState(user.id);
-    const engineUser = { userId: user.id, activeTracks: user.activeTracks };
+    const candidateScope = await candidateTrackScope(user);
+    const engineUser = { userId: user.id, activeTracks: candidateScope.tracks };
     const stats = await ensureStats(user.id);
     const selection = await store.getActiveExamSelection(user.id);
     const profileExamLevel = selection?.examLevel ?? null;
@@ -2227,7 +2342,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       const seenQuestionIds = new Set(state.cards.map((card) => card.questionId).filter(Boolean));
       const allowed = (nodeId: string): boolean => {
         const n = state.nodes.get(nodeId);
-        return !!n && (n.track === 'common' || user.activeTracks.includes(n.track));
+        return !!n && isTrackInCandidateScope(n.track, candidateScope);
       };
       const freshQuestions = [...state.questions.values()].filter(
         (q) =>
@@ -2270,7 +2385,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       if (st.coverageStatus !== 'needs_proof') continue;
       const meta = (state.skills ?? new Map()).get(st.skillId);
       const node = meta ? state.nodes.get(meta.nodeId) : undefined;
-      if (!node || (node.track !== 'common' && !user.activeTracks.includes(node.track))) continue;
+      if (!node || !isTrackInCandidateScope(node.track, candidateScope)) continue;
       if (!isConceptualNode(node.id)) continue;
       const proofQuestion = [...state.questions.values()].find(
         (q) => q.nodeId === node.id && isProofQuestion(q),
@@ -2459,6 +2574,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         examLevel: profileExamLevel,
         policyVersion: eligibility.summary.policyVersion,
         summary: eligibility.summary,
+        candidateScope,
       },
     });
   });
@@ -2617,7 +2733,16 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       }
     }
 
-    const engineUser = { userId: user.id, activeTracks: user.activeTracks };
+    const candidateScope = await candidateTrackScope(user);
+    const candidateNode = state.nodes.get(question.nodeId);
+    if (!candidateNode || !isTrackInCandidateScope(candidateNode.track, candidateScope)) {
+      await auditRejected('candidate_scope_changed');
+      return c.json({
+        error: 'دامنهٔ محتوای این سؤال با پروفایل فعلی داوطلب سازگار نیست؛ صف را تازه‌سازی کنید.',
+        code: candidateNode ? 'candidate_scope_changed' : 'candidate_scope_unmapped',
+      }, 409);
+    }
+    const engineUser = { userId: user.id, activeTracks: candidateScope.tracks };
     let result;
     try {
       result = applyAnswer(
@@ -2770,11 +2895,20 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     // شناسه/سطح/سال فقط از رکورد خوانده می‌شود و payload کلاینت چنین فیلدهایی ندارد.
     const state = await loadEngineState(user.id);
     const selection = await store.getActiveExamSelection(user.id);
+    const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
     const facts: QuestionEligibilityFacts[] = [];
     const preBlocked: { questionId: string; reason: string }[] = [];
     for (const id of questionIds as string[]) {
       const catalogQuestion = state.questions.get(id);
       if (catalogQuestion) {
+        const node = state.nodes.get(catalogQuestion.nodeId);
+        if (!node || !isTrackInCandidateScope(node.track, candidateScope)) {
+          preBlocked.push({
+            questionId: id,
+            reason: node ? 'candidate_scope_mismatch' : 'candidate_scope_unmapped',
+          });
+          continue;
+        }
         facts.push(factsFromQuestion(catalogQuestion));
         continue;
       }
@@ -2794,6 +2928,14 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         preBlocked.push({
           questionId: id,
           reason: record.blockReason ?? record.ambiguityReason ?? 'registry_not_issuable',
+        });
+        continue;
+      }
+      const registryNode = registryFacts.nodeId ? state.nodes.get(registryFacts.nodeId) : undefined;
+      if (!registryNode || !isTrackInCandidateScope(registryNode.track, candidateScope)) {
+        preBlocked.push({
+          questionId: id,
+          reason: registryNode ? 'candidate_scope_mismatch' : 'candidate_scope_unmapped',
         });
         continue;
       }
@@ -2847,6 +2989,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     return c.json({
       attempts: attempts.map((a) => ({ attemptId: a.attemptId, questionId: a.questionId })),
       eligibility: practiceEligibility.summary,
+      candidateScope,
     });
   });
 
@@ -2913,7 +3056,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }
     // نسخهٔ معتبر همان منبعی است که هنگام صدور بلیت حاکم بود: کاتالوگ سرور مقدم است
     // و شناسهٔ خارج از کاتالوگ به نسخهٔ رکورد canonical تکیه می‌کند.
-    const catalogQuestion = (await store.listQuestions()).find((question) => question.id === body.questionId);
+    const [catalogQuestions, nodes] = await Promise.all([store.listQuestions(), store.listNodes()]);
+    const catalogQuestion = catalogQuestions.find((question) => question.id === body.questionId);
     const currentVersion = catalogQuestion?.itemVersion ?? record.recordVersion;
     if (ticket.itemVersion && ticket.itemVersion !== currentVersion) {
       return c.json(
@@ -2923,6 +3067,19 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         },
         409,
       );
+    }
+
+    const selection = await store.getActiveExamSelection(user.id);
+    const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
+    // مانند نسخه، گرهٔ کاتالوگ بر گرهٔ رکورد مقدم است؛ همان گره‌ای که هنگام
+    // صدور بلیت دامنه را تعیین کرد باید هنگام مصرف هم ملاک باشد.
+    const scopedNodeId = catalogQuestion?.nodeId ?? record.nodeId;
+    const scopedNode = scopedNodeId ? nodes.find((node) => node.id === scopedNodeId) : undefined;
+    if (!scopedNode || !isTrackInCandidateScope(scopedNode.track, candidateScope)) {
+      return c.json({
+        error: 'دامنهٔ محتوای این سؤال با پروفایل فعلی داوطلب سازگار نیست؛ بلیت تازه بگیرید.',
+        code: scopedNode ? 'candidate_scope_changed' : 'candidate_scope_unmapped',
+      }, 409);
     }
 
     // ownership از بلیت سمت سرور — هیچ شناسهٔ کلاینتی مدرک مجوز نیست
@@ -3005,8 +3162,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       const nodeId = nodeForSkill(st.skillId);
       if (nodeId) coverageByNode.set(nodeId, st);
     }
+    const candidateScope = await candidateTrackScope(user);
     const visible = nodes.filter(
-      (n) => n.track === 'common' || user.activeTracks.includes(n.track),
+      (n) => isTrackInCandidateScope(n.track, candidateScope),
     );
     const courses = new Map<
       string,
@@ -3069,6 +3227,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       });
     }
     return c.json({
+      candidateScope,
       courses: [...courses.values()].map((c) => ({
         course: c.course,
         chapters: [...c.chapters.values()],
@@ -3084,19 +3243,27 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   app.get('/api/home', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);
-    const [stats, nodes, masteryRows, cards, todayAnswers] = await Promise.all([
+    const [stats, nodes, masteryRows, cards, todayAnswers, questions] = await Promise.all([
       ensureStats(user.id),
       store.listNodes(),
       store.listMastery(user.id),
       store.listCards(user.id),
       store.listAnswersSince(user.id, tehranMidnightIso()),
+      store.listQuestions(),
     ]);
     const masteryByNode = new Map(masteryRows.map((m) => [m.nodeId, m.mastery]));
+    const candidateScope = await candidateTrackScope(user);
     const visible = nodes.filter(
-      (n) => n.track === 'common' || user.activeTracks.includes(n.track),
+      (n) => isTrackInCandidateScope(n.track, candidateScope),
     );
     // §8.1: میانگین فقط روی گره‌های «سنجیده‌شده». قبلاً گره‌های بدون شاهد با ۰
     // جمع می‌شدند و درصد پیشرفت نوپا را مصنوعی پایین نشان می‌داد (نقص null-vs-zero).
+    const visibleNodeIds = new Set(visible.map((node) => node.id));
+    const questionNodeById = new Map(questions.map((question) => [question.id, question.nodeId]));
+    const visibleTodayAnswers = todayAnswers.filter((answer) => {
+      const nodeId = questionNodeById.get(answer.questionId);
+      return !!nodeId && visibleNodeIds.has(nodeId);
+    });
     const assessedNodes = visible.filter((n) => masteryByNode.has(n.id));
     const overall = assessedNodes.length > 0
       ? assessedNodes.reduce((sum, n) => sum + (masteryByNode.get(n.id) ?? 0), 0) / assessedNodes.length
@@ -3105,11 +3272,13 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const reviewDue = cards.filter((card) => {
       if (new Date(card.dueAt).getTime() > now) return false;
       const node = nodes.find((n) => n.id === card.nodeId);
-      return !!node && (node.track === 'common' || user.activeTracks.includes(node.track));
+      return !!node && isTrackInCandidateScope(node.track, candidateScope);
     }).length;
-    const wrongToday = todayAnswers.filter((a) => !a.isCorrect);
+    const wrongToday = visibleTodayAnswers.filter((a) => !a.isCorrect);
     return c.json({
-      user: { displayName: user.displayName, activeTracks: user.activeTracks },
+      user: { displayName: user.displayName, activeTracks: candidateScope.tracks },
+      studyTracks: user.activeTracks,
+      candidateScope,
       stats: {
         coins: stats.coins,
         streakDays: stats.streakDays,
@@ -3123,7 +3292,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         assessedNodes: assessedNodes.length,
         nodes: visible.length,
       },
-      today: { answered: todayAnswers.length, correct: todayAnswers.length - wrongToday.length },
+      today: { answered: visibleTodayAnswers.length, correct: visibleTodayAnswers.length - wrongToday.length },
       reviewDue,
       nightQuiz: {
         available: wrongToday.length > 0,
@@ -3131,7 +3300,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         // نام سازگار با نسخه‌های قبلی مینی‌اپ
         wrongAnswersCount: wrongToday.length,
       },
-      mentorMessage: mentorMessageFor(stats, overall, todayAnswers.length),
+      mentorMessage: mentorMessageFor(stats, overall, visibleTodayAnswers.length),
     });
   });
 
@@ -3210,19 +3379,28 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   app.get('/api/night-quiz', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);
-    const [todayAnswers, questions] = await Promise.all([
+    const [todayAnswers, questions, nodes] = await Promise.all([
       store.listAnswersSince(user.id, tehranMidnightIso()),
       store.listQuestions(),
+      store.listNodes(),
     ]);
-    const questionMap = new Map(questions.map((q) => [q.id, q]));
-    const nodeMap = new Map((await store.listNodes()).map((n) => [n.id, n]));
+    const nodeMap = new Map(nodes.map((n) => [n.id, n]));
+    const selection = await store.getActiveExamSelection(user.id);
+    const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
+    const questionMap = new Map(
+      questions
+        .filter((question) => {
+          const node = nodeMap.get(question.nodeId);
+          return !!node && isTrackInCandidateScope(node.track, candidateScope);
+        })
+        .map((question) => [question.id, question]),
+    );
     const wrongIds = [...new Set(todayAnswers.filter((a) => !a.isCorrect).map((a) => a.questionId))];
     // نامزدها پیش از هر انتخاب و پیش از صدور بلیت از موتور مرکزی می‌گذرند؛
     // سؤال سطح دیگر، منتشرنشده، قرنطینه یا بی‌کلید تأییدشده وارد کوییز شبانه نمی‌شود.
     const candidates = wrongIds
       .map((id) => questionMap.get(id))
       .filter((q): q is Question => !!q && !isProofQuestion(q));
-    const selection = await store.getActiveExamSelection(user.id);
     const profileExamLevel = selection?.examLevel ?? null;
     const eligibilityProfile: EligibilityProfile = {
       examLevel: profileExamLevel,
@@ -3300,6 +3478,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       items,
       meta: {
         levelFilter: { examLevel: profileExamLevel, examYear: selection?.examYear ?? null },
+        candidateScope,
         eligibility: eligibility.summary,
       },
     });

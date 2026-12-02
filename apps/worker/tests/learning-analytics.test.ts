@@ -214,8 +214,8 @@ describe('§8.10 — داشبورد تحلیلی: ۱۳ شاخص یادگیری �
       timesCorrect: 1,
     });
 
-    store.skillStates.set(`${userId}:sm.rbv`, {
-      skillId: 'sm.rbv',
+    store.skillStates.set(`${userId}:skill.sm.rbv.vrio`, {
+      skillId: 'skill.sm.rbv.vrio',
       proficiencyProbability: 0.6,
       confidence: 0.5,
       evidenceCount: 2,
@@ -225,8 +225,8 @@ describe('§8.10 — داشبورد تحلیلی: ۱۳ شاخص یادگیری �
       coverageStatus: 'proven',
       userId,
     });
-    store.skillStates.set(`${userId}:mb.contingency`, {
-      skillId: 'mb.contingency',
+    store.skillStates.set(`${userId}:skill.mb.contingency.differentiation`, {
+      skillId: 'skill.mb.contingency.differentiation',
       proficiencyProbability: 0.4,
       confidence: 0.2,
       evidenceCount: 0,

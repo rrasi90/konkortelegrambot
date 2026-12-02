@@ -132,12 +132,21 @@ describe('practice ticket eligibility gate', () => {
   });
 
   it('شناسهٔ بانک بدون رکورد کاتالوگ از رجیستری canonical ارزیابی می‌شود', async () => {
-    const unlisted = [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].find(
-      (id) => !store.questions.some((q) => q.id === id),
-    )!;
+    // شناسهٔ نگاشت‌شده انتخاب می‌شود؛ سؤال بدون نگاشت گره/Track طبق سیاست
+    // Candidate Scope پیش از ارزیابی صلاحیت بلیت نمی‌گیرد.
+    const unlisted = 'q.bus.econ.1';
+    expect(store.questions.some((q) => q.id === unlisted)).toBe(false);
     const record = getCanonicalRecord(unlisted);
     expect(record).not.toBeNull();
     expect(record!.status).toBe('authored');
+    expect(record!.nodeId).toBe('bus.econ_nazari');
+    store.nodes.push({
+      id: record!.nodeId!,
+      track: 'common',
+      course: 'تست',
+      chapter: 'تست',
+      topic: 'تست',
+    } as typeof store.nodes[number]);
 
     const res = await requestAttempts([unlisted]);
     expect(res.status).toBe(200);
