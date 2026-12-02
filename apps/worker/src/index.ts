@@ -3295,7 +3295,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         // نام سازگار با نسخه‌های قبلی مینی‌اپ
         wrongAnswersCount: wrongToday.length,
       },
-      mentorMessage: mentorMessageFor(stats, overall, todayAnswers.length),
+      mentorMessage: mentorMessageFor(stats, overall, visibleTodayAnswers.length),
     });
   });
 
