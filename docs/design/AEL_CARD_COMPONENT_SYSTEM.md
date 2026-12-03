@@ -1,114 +1,160 @@
-# AEL Card Component System
+# سیستم کارت AEL
 
-**اصل:** کارت‌ها نباید کپی‌های مستقل با CSS متفاوت باشند. همه از یک Base + توکن مشترک می‌آیند، ولی سایز/Accent/Variant مشخص دارند تا تفاوت بصری لازم حفظ شود (تیپ SaaS-کیت ممنوع — هر کارت یک `radius` ندارد).
+اصل کار ساده است: کارت‌ها کپی‌های مستقل با CSS متفاوت نیستند. همه از یک پایه و توکن مشترک می‌آیند، ولی اندازه، تأکید و گونهٔ مشخص دارند تا تفاوت بصری لازم حفظ شود. هر کارت یک `radius` یا `shadow` دلخواه ندارد.
 
 ---
 
-## 1. توکن‌های پایه کارت
+## ۱. توکن‌های پایه کارت
 
 ```css
 .ael-card {
-  background: var(--surface-primary);
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-card-md); /* 20px */
-  padding: 16px;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.28);
-  min-width: 0; /* ضد Overflow در 320px */
+  background-color: var(--paper-raised);
+  background-image: var(--card-sheen); /* شاین سفید ملایم، نه گرادیان رنگی */
+  border: 1px solid var(--card-outline);
+  border-radius: var(--card-radius); /* ۱۸px */
+  padding: var(--card-pad); /* ۱۶px */
+  box-shadow: var(--card-el-1), var(--card-edge);
+  min-width: 0; /* ضد Overflow در ۳۲۰px */
 }
-.ael-card--lg { border-radius: 24px; padding: 20px; }
-.ael-card--sm { border-radius: 16px; padding: 14px; }
-.ael-card--clickable { cursor: pointer; transition: transform .12s, border-color .18s, background .18s; }
-.ael-card--clickable:hover { border-color: var(--border-active); transform: translateY(-1px); }
-.ael-card--clickable:active { transform: scale(0.98); }
+.ael-card--lg { border-radius: var(--card-radius-sheet); padding: 20px; } /* ۲۲px */
+.ael-card--sm { border-radius: var(--card-radius-sm); padding: var(--card-pad-sm); } /* ۱۲px */
+.ael-card--xs { border-radius: var(--card-radius-xs); } /* ۸px */
+.ael-card--clickable { cursor: pointer; transition: transform .12s, border-color .18s, box-shadow .18s; }
+.ael-card--clickable:hover { border-color: var(--card-outline-hover); transform: translateY(var(--card-lift)); box-shadow: var(--card-el-2), var(--card-edge); }
+.ael-card--clickable:active { transform: scale(0.99); }
 .ael-card--static { cursor: default; } /* کارت غیرتعاملی نباید ظاهر کلیک داشته باشد */
 ```
 
-Accent در سطح کارت از CSS Variable محلی گرفته می‌شود:
+رنگ تأکید در سطح کارت از متغیر محلی می‌آید و فقط از سه خانواده بیرون نمی‌زند: برند فیروزه‌ای، توجه کهربایی و رنگ هویت درس.
+
 ```css
-.ael-card { --accent: var(--accent-teal); }
-.ael-card[data-accent="blue"] { --accent: var(--accent-blue); }
-.ael-card[data-accent="purple"] { --accent: var(--accent-purple); }
-.ael-card[data-accent="green"] { --accent: var(--accent-green); }
-.ael-card[data-accent="amber"] { --accent: var(--accent-amber); }
+.ael-card { --accent: var(--brand); }
+.ael-card[data-accent="attention"] { --accent: var(--attention); }
+[data-subject] .ael-card { --accent: var(--subject-line); }
 ```
 
 ---
 
-## 2. Variantها (هرکدام یک تیپ محسوس)
+## ۲. گونه‌ها (هرکدام یک تیپ محسوس)
 
-### HeroCard (`--lg`, accent از контекст)
-- هدف: مهم‌ترین محتوای روز — **مرور امروز** (`queue.length` گام)
-- ساختار: سطر بالا (لیبل گرایش + چیپ تعداد در سمت مخالف) → `h1` ۲۰px → توضیح کوتاه ۲ خط → سه زیرکارت شیشه‌ای (تست/درسنامه/پیش‌نیاز) → فوتور با دکمهٔ اصلی + دو اقدام ثانویه
-- گرادیان ملایم فیروزه/آبی در پس‌زمینه (`linear-gradient(135deg, teal/10%, blue/8%)`)
-- **تنها کارت با گرادیان برجسته** — بقیه تخت تا سلسله‌مراتب حفظ شود
+### کارت کانونی صفحه (`--lg`)
 
-### ProgressCard (`--md`)
-- هدف: **تسلط کل گراف دانش** (`overallMastery`)
-- ساختار: هدر (عنوان + لینک پیشرفت) → ردیف (رینگ SVG ۸۸px با Percent وسط + گرید ۲ستونهٔ زیرکارت‌ها) → فوتور `dailyQuests` با چک
-- رینگ: `stroke teal`، بک‌گراند `stroke white/8`، انیمیشن ۶۰۰ms
+- هدف: مهم‌ترین محتوای روز، یعنی مرور امروز (`queue.length` گام).
+- ساختار: سطر بالا با لیبل گرایش و چیپ تعداد، سپس `h1` بیست‌پیکسلی، توضیح کوتاه دو خط، سه زیرکارت شیشه‌ای و در پایان دکمهٔ اصلی با دو اقدام ثانویه.
+- پس‌زمینه: `var(--card-sheen-brand)` روی `var(--card-sheen)` با کلاس `.panel-hero`.
+- تنها کارت با شست‌وشوی برند است؛ بقیه فقط شاین سفید دارند تا سلسله‌مراتب حفظ شود.
 
-### MetricCard (`--sm`, جفت در گرید ۲ستونه)
-- هدف: آمار فشرده و قطعی (صحیح/غلط/نزده، درصد خالص)
-- ساختار: آیکن گوشه + لیبل کوچک → عدد بزرگ `۲۸px` → توضیح یک‌خطی
-- حجم متنی کم؛ Metric باید از دور خوانده شود
+### کارت پیشرفت (`--md`)
 
-### FeatureCard (`--md`, کلیک‌پذیر)
-- هدف: میانبر به بخش‌های اصلی (آرشیو کنکور / درخت مهارت / درسنامه‌ها)
-- ساختار: سطر آیکن + لینک متنی، سپس عنوان + توضیح ۲ خطی
-- `hover: translateY(-1px)` + Accent Border، `active: scale(0.98)`
+- هدف: تسلط کل گراف دانش (`overallMastery`).
+- ساختار: هدر با عنوان و لینک پیشرفت، ردیف با رینگ هشتاد‌وهشت‌پیکسلی و گرید دوستونهٔ زیرکارت‌ها، در پایان `dailyQuests` با چک.
+- رینگ: `stroke` فیروزه‌ای، پس‌زمینهٔ `stroke white/8` و انیمیشن ۶۰۰ms.
 
-### CourseCard (`--sm`)
-- هدف: ۸ درس رسمی ضریب‌دار (`SUBJECT_COURSE_DEFINITIONS`)
-- ساختار: نام کوتاه (`shortTitle`) + چیپ ضریب/تعداد تست
-- Accent از `accentColor` همان درس (emerald، indigo، rose، blue، teal، amber، cyan، violet)
+### کارت متریک (`--sm`)
 
-### ActivityCard / EventCard (`--md`, افقی تمام‌عرض)
-- هدف: فعالیت جاری یا رویداد (کوییز شبانه، دفتر خطا)
-- ساختار: آیکن چپ + عنوان + توضیح + chevron راست، در یک خط فشرده
-- کوییز شبانه = `accent-orange`، دفتر خطا = `accent-amber`
+- هدف: آمار فشرده و قطعی (صحیح، غلط، نزده، درصد خالص).
+- ساختار: آیکن گوشه و لیبل کوچک، عدد بزرگ بیست‌وهشت‌پیکسلی و توضیح یک‌خطی.
+- حجم متنی کم است؛ متریک باید از دور خوانده شود.
 
-### HorizontalCard (ریل افقی)
-- همان CourseCard/ActivityCard در ظرف `overflow-x: auto` + `scroll-snap`
-- عرض هر آیتم ~۲۲۰px در موبایل؛ در دسکتاپ به گرید تبدیل می‌شود
+### کارت ویژگی (`--md`، کلیک‌پذیر)
 
-### PracticeCard (گرید ۲ستونه رنگی)
-- هدف: تمرین مهارتی (زبان → `english`، شنیداری/ریدینگ → حالت‌های `studyMode`)
-- پس‌زمینه رنگی مستقیم (نه سطح خنثی) برای تفکیک از کارت‌های اطلاعاتی
+- هدف: میان‌بر به بخش‌های اصلی (آرشیو کنکور، درخت مهارت، درس‌نامه‌ها).
+- ساختار: سطر آیکن و لینک متنی، سپس عنوان و توضیح دو خطی.
+- هاور با `translateY(var(--card-lift))` و حاشیهٔ برند؛ لمس با `scale(0.99)`.
+
+### کارت درس (`--sm`)
+
+- هدف: هشت درس رسمی ضریب‌دار (`SUBJECT_COURSE_DEFINITIONS`).
+- ساختار: نام کوتاه (`shortTitle`) و چیپ ضریب یا تعداد تست.
+- رنگ هویت از `accentColor` همان درس می‌آید و فقط روی نقطه و چیپ می‌نشیند.
+
+### کارت فعالیت یا رویداد (`--md`، افقی تمام‌عرض)
+
+- هدف: فعالیت جاری یا رویداد (کوییز شبانه، دفتر خطا).
+- ساختار: آیکن چپ، عنوان، توضیح و chevron راست در یک خط فشرده.
+- کوییز شبانه از تأکید گرم و دفتر خطا از تأکید کهربایی استفاده می‌کند.
+
+### ریل افقی
+
+- همان کارت درس یا فعالیت در ظرف `overflow-x: auto` با `scroll-snap`.
+- عرض هر آیتم حدود ۲۲۰px در موبایل است و در دسکتاپ به گرید تبدیل می‌شود.
+
+### کارت تمرین (گرید دوستونهٔ رنگی)
+
+- هدف: تمرین مهارتی (زبان، شنیداری، ریدینگ).
+- تفکیک از کارت‌های اطلاعاتی با شست‌وشوی فیروزه‌ای برند (`.panel-hero`) انجام می‌شود، نه با رنگ هویت درس.
 
 ---
 
-## 3. کامپوننت‌های پایه (React — `src/components/ui/`)
+## ۳. کامپوننت‌های پایه (React در `src/components/ui/`)
 
+- پوسته (`AppShell.tsx`): پس‌زمینهٔ صاف و container با عرض ۱۲۴۰px یا ۴۴۰px در قالب TMA.
+- پس‌زمینه صفحه (`PageBackground.tsx`): فقط پس‌زمینه، بدون محتوا.
+- هدر برنامه (`AppHeader.tsx`): برند، ناوبری و ابزارها.
+- هدر بخش (`SectionHeader.tsx`): عنوان بخش، لینک «نمایش همه» و chevron.
+- کارت‌های محتوا (`HeroCard.tsx`، `ProgressCard.tsx`، `MetricCard.tsx`، `FeatureCard.tsx`).
+- کارت‌های فعالیت (`CourseCard.tsx`، `ActivityCard.tsx`، `PracticeCard.tsx`).
+- گرید کارت (`CardGrid.tsx`): دوازده‌ستونه در دسکتاپ و دوستونه در موبایل با `gap` دوازده‌پیکسلی.
+- ریل کارت (`CardCarousel.tsx`): ریل افقی راست‌چین با `snap`.
+- ناوبری پایین (`BottomNavigation.tsx`): شناور و سازگار با `safe-area`.
+
+همه از پایهٔ `AelCard` ارث می‌برند و هیچ‌کدام CSS جدا و ناسازگار ندارند.
+
+---
+
+## ۴. قواعد امتناع (Anti-Pattern)
+
+۱. کارت غیرتعاملی با ظاهر کلیک ممنوع است؛ از `--static` استفاده کن.
+۲. لینک یا دکمهٔ مرده ممنوع است؛ هر `onClick` باید به مسیر واقعی AEL برسد (`onStartDailySession`، `onNavigateTab`، `onSelectSubject`، `onStartPracticeNode`، `onOpenLessonNode` و مانند آن).
+۳. ایموجی به‌جای آیکون طراحی‌شده ممنوع است؛ خانوادهٔ Lucide استفاده می‌شود.
+۴. دادهٔ ساختگی به‌جای دادهٔ واقعی ممنوع است؛ اگر داده نیست، بخش حذف یا فاصله گزارش می‌شود.
+۵. شعاع یا سایهٔ دلخواه برای هر کارت ممنوع است؛ فقط توکن‌های بخش ۱.
+۶. حرکت دائمی یا Parallax سنگین ممنوع است؛ فقط Micro-interaction هدفمند.
+۷. شست‌وشوی رنگ درس در پس‌زمینهٔ ردیف‌ها ممنوع است؛ رنگ درس فقط روی نقطه و خط مویی حاشیه می‌آید.
+
+---
+
+## ۵. راست‌چین و دسترس‌پذیری هر کارت
+
+- همهٔ کارت‌ها `min-width: 0` و `word-break: keep-all` دارند تا متن فارسی نشکند.
+- Focus visible با `outline: 2px solid var(--accent-teal)` و `outline-offset: 2px`.
+- اعداد بزرگ با `tabular-nums` و ارقام فارسی.
+- اندازهٔ لمسی حداقل ۴۴px برای دکمهٔ داخل کارت.
+
+---
+
+## ۶. مقیاس کارت (نسخهٔ ۲۰۲۶)
+
+مقیاس‌ها یک‌جا در `src/styles/design-tokens.css` تعریف شده‌اند و نسخهٔ تیره مقدار جدا دارد. هر کارت فقط از همین توکن‌ها می‌آید و هیچ کارت شعاع یا سایهٔ دستی ندارد.
+
+```css
+:root {
+  --card-radius: 18px;      /* کارت */
+  --card-radius-sm: 12px;   /* زیرکارت و کنترل */
+  --card-radius-xs: 8px;    /* ریز */
+  --card-radius-sheet: 22px;/* شیت و دیالوگ */
+  --card-pad: 16px;
+  --card-pad-sm: 12px;
+  --card-gap: 12px;
+  --card-lift: -2px;
+  --card-el-1: 0 1px 2px;   /* استراحت */
+  --card-el-2: 0 8px 20px;   /* هاور و شیت */
+}
 ```
-AppShell.tsx         — پس‌زمینه گرادیانی + container max-width 1240px / 440px در TMA frame
-PageBackground.tsx   — فقط پس‌زمینه (بدون محتوایی)
-AppHeader.tsx        — برند + ناوبری + ابزارها (همان App.tsx فعلی با توکن جدید)
-SectionHeader.tsx    — عنوان بخش + لینک «نمایش همه» + chevron
-HeroCard.tsx / ProgressCard.tsx / MetricCard.tsx / FeatureCard.tsx
-CourseCard.tsx / ActivityCard.tsx / PracticeCard.tsx
-CardGrid.tsx         — گرید ۱۲ستونه دسکتاپ / ۲ستونه موبایل با gap=12px
-CardCarousel.tsx     — ریل افقی RTL با snap
-BottomNavigation.tsx — شناور، safe-area aware (جایگزین nav فعلی در App.tsx)
+
+در تم تیره ارتفاع با روشنایی سطح بیان می‌شود، چون سایه روی بوم تیره دیده نمی‌شود: سطح استراحت تیره‌تر است، کارت یک پله روشن‌تر و شیت روشن‌تر از کارت.
+
+گرادیان‌ها هم توکن دارند و از سه خانوادهٔ برند فیروزه‌ای، توجه کهربایی و رنگ هویت درس بیرون نمی‌زنند:
+
+```css
+--card-sheen: سفید ۶٪ در تیره و ۹۲٪ در روشن، شاین کاغذی روی هر کارت
+--card-sheen-brand: شست‌وشوی فیروزه‌ای برند، فقط در .panel-hero
+--grad-cta: دکمهٔ اصلی، فیروزه‌ای سه‌مرحله‌ای
+--grad-progress: نوار پیشرفت و step-bar
+--grad-gold: کارت راهنما، FAB و پیل رتبه، فقط برای توجه
+--grad-dock: داک پایین
 ```
 
-همه از `AelCard` Base ارث می‌برند؛ هیچ‌کدام CSS جدا و ناسازگار ندارند.
+کلاس `.panel-hero` تنها جای شست‌وشوی برند است و یک تعریف دارد. ترکیب `.panel-hero.glass-panel` تکراری حذف شده و کلاس مردهٔ `.glass-card-hero` هم پاک شده است.
 
----
-
-## 4. قواعد امتناع (Anti-Pattern)
-
-1. **کارت غیرتعاملی با ظاهر کلیک** — ممنوع؛ از `--static` استفاده کن.
-2. **لینک/دکمهٔ مرده:** هر `onClick` باید به مسیر واقعی AEL برسد (`onStartDailySession`, `onNavigateTab`, `onSelectSubject`, `onStartPracticeNode`, `onOpenLessonNode` و...).
-3. **استفاده از Emoji به‌جای آیکون طراحی‌شده** — ممنوع؛ خانوادهٔ Lucide.
-4. **Mock به‌جای دادهٔ واقعی** — ممنوع؛ اگر داده نیست، بخش حذف یا Gap گزارش می‌شود.
-5. **هر کارت یک `radius`/`shadow` دلخواه** — ممنوع؛ فقط توکن‌های §1.
-6. **حرکت دائمی/Parallax سنگین** — ممنوع؛ فقط Micro-interaction هدفمند.
-
----
-
-## 5. RTL و دسترس‌پذیری هر کارت
-
-- همهٔ کارت‌ها `min-width: 0` + `word-break: keep-all` (ضد شکست متن فارسی)
-- Focus visible: `outline: 2px solid var(--accent-teal); outline-offset: 2px`
-- اعداد بزرگ با `tabular-nums` و ارقام فارسی
-- سایز لمسی حداقل `44px` برای دکمه داخل کارت
+رنگ هویت درس فقط روی نقطهٔ درس و خط مویی حاشیهٔ ردیف می‌آید. پس‌زمینهٔ ردیف‌ها خنثی است و شست‌وشوی رنگی ندارد.
