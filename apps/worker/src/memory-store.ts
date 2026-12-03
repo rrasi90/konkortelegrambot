@@ -1,7 +1,7 @@
 import { defaultSeed } from './default-seed';
 /** پیاده‌سازی درون‌حافظه‌ای لایهٔ داده — برای تست و دمو */
 import type { LearnerSkillState, ReviewCard, TrackId, UserNodeMastery } from '@ael/contracts';
-import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
+import { normalizeExamLevel, type NormalizedExamLevel, type ProfileExamLevel } from '@ael/contracts';
 import type { AttemptTicket, AnswerEvent, AppUser, AuditEventInput, DailyQueueItemRow, DataStore, ExamSelection, MasteryHistoryRow } from './store';
 
 function makeRowId(): string {
@@ -348,7 +348,7 @@ export class MemoryStore implements DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
-    examLevel?: NormalizedExamLevel | null;
+    examLevel?: ProfileExamLevel | null;
   }): Promise<ExamSelection> {
     const selection: ExamSelection = {
       examYear: input.examYear,
@@ -440,6 +440,14 @@ export class MemoryStore implements DataStore {
       this.examSessionItems.push({ sessionId: session.id, ...item });
     }
     return session;
+  }
+
+  async listExamSimulationSessions(userId: string, limit = 20): Promise<import('./store').ExamSimulationSessionRow[]> {
+    const safeLimit = Math.max(1, Math.min(50, Math.round(limit)));
+    return [...this.examSessions.values()]
+      .filter((session) => session.userId === userId)
+      .sort((a, b) => b.startedAt.localeCompare(a.startedAt))
+      .slice(0, safeLimit);
   }
 
   async getExamSimulationSession(userId: string, sessionId: string): Promise<import('./store').ExamSimulationSessionRow | null> {

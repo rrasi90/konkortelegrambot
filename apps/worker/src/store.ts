@@ -3,7 +3,11 @@
  * - SupabaseStore: اتصال به Supabase PostgreSQL از طریق REST (کلید سرویس، فقط سمت سرور)
  * - MemoryStore: برای تست و محیط دمو
  */
-import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
+import {
+  normalizeExamLevel,
+  normalizeProfileExamLevel,
+  type ProfileExamLevel,
+} from '@ael/contracts';
 import { lifecycleFromVerification } from '@ael/engine';
 import { resolveQuestionKeyStatus } from './question-key-status';
 import type {
@@ -81,7 +85,8 @@ export interface ExamSelection {
   combinationCode: string | null;
   setCode: string | null;
   /** سطح آزمون هدف؛ null یعنی هنوز انتخاب نشده و ارزیابی رسمی با آن شروع نمی‌شود. */
-  examLevel: NormalizedExamLevel | null;
+  /** سطح هدف پروفایل؛ ساختار آزمون جدا و دو مقداری می‌ماند. */
+  examLevel: ProfileExamLevel | null;
   selectedAt: string;
 }
 
@@ -267,7 +272,7 @@ export interface DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
-    examLevel?: NormalizedExamLevel | null;
+    examLevel?: ProfileExamLevel | null;
   }): Promise<ExamSelection>;
   getActiveExamSelection(userId: string): Promise<ExamSelection | null>;
 
@@ -299,6 +304,9 @@ export interface DataStore {
   }): Promise<ExamSimulationSessionRow>;
 
   getExamSimulationSession(userId: string, sessionId: string): Promise<ExamSimulationSessionRow | null>;
+
+  /** فهرست جلسه‌های شبیه‌سازی کاربر، تازه‌ترین اول؛ برای «آزمون‌های قبلی» و ادامهٔ جلسه. */
+  listExamSimulationSessions(userId: string, limit?: number): Promise<ExamSimulationSessionRow[]>;
 
   beginExamSimulationSubmission(userId: string, sessionId: string): Promise<ExamSimulationSessionRow>;
 
@@ -1049,7 +1057,7 @@ export class SupabaseStore implements DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
-    examLevel?: NormalizedExamLevel | null;
+    examLevel?: ProfileExamLevel | null;
   }): Promise<ExamSelection> {
     // یکتایی (user_id, exam_year) در 0011 تعریف شده؛ بدون on_conflict، دومین
     // PUT برای همان سال خطای duplicate key می‌داد (MemoryStore با Map.set این
@@ -1071,7 +1079,7 @@ export class SupabaseStore implements DataStore {
       combinationCode: row.combination_code == null ? input.combinationCode ?? null : String(row.combination_code),
       setCode: row.set_code == null ? input.setCode ?? null : String(row.set_code),
       // ستون ممکن است در ردیف‌های قدیمی نباشد؛ مقدار ناشناخته null می‌ماند.
-      examLevel: normalizeExamLevel(row.exam_level),
+      examLevel: normalizeProfileExamLevel(row.exam_level),
       selectedAt: String(row.selected_at ?? new Date().toISOString()),
     };
   }
@@ -1090,7 +1098,7 @@ export class SupabaseStore implements DataStore {
       subGroupId: String(row.sub_group_id),
       combinationCode: row.combination_code == null ? null : String(row.combination_code),
       setCode: row.set_code == null ? null : String(row.set_code),
-      examLevel: normalizeExamLevel(row.exam_level),
+      examLevel: normalizeProfileExamLevel(row.exam_level),
       selectedAt: String(row.selected_at),
     };
   }
@@ -1254,6 +1262,17 @@ export class SupabaseStore implements DataStore {
     )) as Record<string, unknown>[] | null;
     const row = rows?.[0];
     return row ? this.toExamSimulationSession(row) : null;
+  }
+
+  async listExamSimulationSessions(userId: string, limit = 20): Promise<ExamSimulationSessionRow[]> {
+    const safeLimit = Math.max(1, Math.min(50, Math.round(limit)));
+    const rows = (await this.request(
+      'GET',
+      'exam_sessions',
+      undefined,
+      `?user_id=eq.${encodeURIComponent(userId)}&select=*&order=started_at.desc&limit=${safeLimit}`,
+    )) as Record<string, unknown>[] | null;
+    return (rows ?? []).map((row) => this.toExamSimulationSession(row));
   }
 
   async listExamSimulationItems(sessionId: string): Promise<ExamSimulationItemRow[]> {

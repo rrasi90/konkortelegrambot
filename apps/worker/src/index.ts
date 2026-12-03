@@ -61,9 +61,11 @@ import {
   isExamLevel,
   LATEST_EXAM_YEAR,
   normalizeExamLevel,
+  normalizeProfileExamLevel,
+  toStructuralExamLevel,
   examLevelLabel,
 } from '@ael/contracts';
-import type { NormalizedExamLevel } from '@ael/contracts';
+import type { NormalizedExamLevel, ProfileExamLevel } from '@ael/contracts';
 import { answerLearningQuiz, finishLearningQuiz, learningOverview, startLearningQuiz, startTransferQuiz } from './learning-paths';
 import { learningCourses } from './learning-catalog';
 import { initializeFSRSState, Rating, scheduleNextFSRS } from '@ael/engine';
@@ -212,6 +214,40 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   async function candidateTrackScope(user: AppUser) {
     const selection = await store.getActiveExamSelection(user.id);
     return resolveCandidateTrackScope(selection, user.activeTracks);
+  }
+
+  /**
+   * AEL-IA-02 — دامنهٔ یادگیرنده به‌صورت داده.
+   *
+   * سرور دامنه را از پروفایل آزمون و درس‌های فعال می‌سازد و همان را به کلاینت
+   * می‌دهد؛ UI دامنه را دوباره حساب نمی‌کند. حالت «تنظیم‌نشده» صریح برگردانده
+   * می‌شود تا خانه به‌جای کاتالوگ کامل، انتخاب درس را پیشنهاد بدهد.
+   */
+  async function buildLearnerScope(user: AppUser) {
+    const selection = await store.getActiveExamSelection(user.id);
+    const trackScope = resolveCandidateTrackScope(selection, user.activeTracks);
+    const selections = selection?.examLevel && selection?.subGroupId
+      ? await store.listCourseSelections(user.id, selection.examLevel, selection.subGroupId)
+      : await store.listCourseSelections(user.id);
+    const courses = selections.filter((row) => row.isActive).map((row) => row.courseId);
+    const known = new Set(learningCourses.map((course) => course.id));
+    const unmapped = courses.filter((id) => !known.has(id));
+    const completeness = !selection?.examLevel || !selection?.subGroupId
+      ? 'unset'
+      : courses.length === 0
+        ? 'common_only'
+        : unmapped.length > 0
+          ? 'partial_mapping'
+          : 'complete';
+    return {
+      level: selection?.examLevel ?? null,
+      subGroupId: selection?.subGroupId ?? null,
+      examYear: selection?.examYear ?? null,
+      tracks: trackScope.tracks,
+      courses,
+      completeness,
+      source: selection ? 'exam_selection' : 'none',
+    };
   }
 
   /** Token comparison without leaking the matching prefix through timing. */
@@ -1140,6 +1176,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       user: { ...user, activeTracks: candidateScope.tracks },
       studyTracks: user.activeTracks,
       candidateScope,
+      scope: await buildLearnerScope(user),
     });
   });
 
@@ -1313,11 +1350,11 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       );
     }
     // سطح آزمون بخشی از پروفایل فعال است؛ ارزش نامعلوم ذخیره نمی‌شود.
-    let examLevel: NormalizedExamLevel | null = null;
+    let examLevel: ProfileExamLevel | null = null;
     if (body.examLevel !== undefined && body.examLevel !== null && body.examLevel !== '') {
-      examLevel = normalizeExamLevel(body.examLevel);
+      examLevel = normalizeProfileExamLevel(body.examLevel);
       if (!examLevel) {
-        return c.json({ error: 'سطح آزمون نامعتبر است؛ «ارشد» یا «دکتری».' }, 400);
+        return c.json({ error: 'سطح آزمون نامعتبر است؛ «کارشناسی»، «ارشد» یا «دکتری».' }, 400);
       }
     }
     const selection = await store.saveExamSelection(user.id, {
@@ -1360,6 +1397,8 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         unmapped,
         status: unmapped.length === 0 ? 'complete' : 'partial',
       },
+      // همان شیء دامنه‌ای که خانه و پیشرفت نمایش می‌دهند؛ کلاینت محاسبه نمی‌کند.
+      scope: await buildLearnerScope(user),
     });
   });
 
@@ -1386,7 +1425,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }
 
     const current = await store.getActiveExamSelection(user.id);
-    const examLevel = normalizeExamLevel(body.examLevel) ?? current?.examLevel ?? null;
+    const examLevel = normalizeProfileExamLevel(body.examLevel) ?? current?.examLevel ?? null;
     if (!examLevel) {
       return c.json({ error: 'اول سطح آزمون را انتخاب کن', code: 'exam_level_required' }, 409);
     }
@@ -1459,7 +1498,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const state = await loadEngineState(user.id);
     const selection = await store.getActiveExamSelection(user.id);
     const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
-    const profileExamLevel = selection?.examLevel ?? null;
+    const profileExamLevel = toStructuralExamLevel(selection?.examLevel ?? null);
     const eligibility = evaluateQuestionSet(
       [...state.questions.values()].map(factsFromQuestion),
       {
@@ -1632,7 +1671,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }
     // سطح درخواست با پروفایل فعال تطبیق داده می‌شود؛ جلسهٔ سطح دیگر ساخته نمی‌شود.
     const selection = await store.getActiveExamSelection(user.id);
-    const profileLevel = selection?.examLevel ?? null;
+    const profileLevel = toStructuralExamLevel(selection?.examLevel ?? null);
     if (profileLevel && profileLevel !== requestedLevel) {
       return c.json(
         {
@@ -1980,6 +2019,28 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     });
   });
 
+  // AEL-IA-04 — فهرست جلسه‌ها؛ پیش از این فقط خواندن یک شناسه ممکن بود.
+  app.get('/api/exam-simulation', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const sessions = await store.listExamSimulationSessions(user.id, 20);
+    const nowIso = new Date().toISOString();
+    return c.json({
+      sessions: sessions.map((session) => ({
+        id: session.id,
+        level: session.level,
+        examYear: session.examYear,
+        subGroupId: session.subGroupId,
+        bookletCode: session.bookletCode,
+        status: session.status,
+        startedAt: session.startedAt,
+        submittedAt: session.submittedAt,
+        expiresAt: session.expiresAt,
+        resumable: session.status === 'active' && session.expiresAt > nowIso,
+      })),
+    });
+  });
+
   app.get('/api/exam-simulation/:id', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);
@@ -1987,6 +2048,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const session = await store.getExamSimulationSession(user.id, sessionId);
     if (!session) return c.json({ error: 'جلسهٔ شبیه‌سازی پیدا نشد.' }, 404);
     const items = await store.listExamSimulationItems(session.id);
+    const responses = await store.listExamSimulationResponses(session.id);
     const questions = await store.listQuestions();
     const questionById = new Map(questions.filter((q) => !isProofQuestion(q)).map((q) => [q.id, q]));
     const plan = session.plan as ExamSessionPlan | null;
@@ -2020,6 +2082,12 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       }),
       report: session.report,
       disclosures: session.disclosures,
+      // پاسخ‌های ثبت‌شده برای ادامهٔ جلسه؛ کلید فقط در گزارش می‌آید.
+      responses: responses.map((response) => ({
+        questionId: response.questionId,
+        selectedOption: response.selectedOption,
+        isCorrect: response.isCorrect,
+      })),
     });
   });
 
@@ -2275,7 +2343,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const engineUser = { userId: user.id, activeTracks: candidateScope.tracks };
     const stats = await ensureStats(user.id);
     const selection = await store.getActiveExamSelection(user.id);
-    const profileExamLevel = selection?.examLevel ?? null;
+    const profileExamLevel = toStructuralExamLevel(selection?.examLevel ?? null);
     const eligibilityProfile: EligibilityProfile = {
       examLevel: profileExamLevel,
       profileVersion: buildProfileVersion({
@@ -2780,7 +2848,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     {
       const selection = await store.getActiveExamSelection(user.id);
       const profile: EligibilityProfile = {
-        examLevel: selection?.examLevel ?? null,
+        examLevel: toStructuralExamLevel(selection?.examLevel ?? null),
         examYear: selection?.examYear ?? null,
         allowedExamYears: selection?.examYear ? [selection.examYear] : undefined,
         profileVersion: buildProfileVersion({
@@ -3018,9 +3086,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const practiceEligibility = evaluateQuestionSet(
       facts,
       {
-        examLevel: selection?.examLevel ?? null,
+        examLevel: toStructuralExamLevel(selection?.examLevel ?? null),
         profileVersion: buildProfileVersion({
-          examLevel: selection?.examLevel ?? null,
+          examLevel: toStructuralExamLevel(selection?.examLevel ?? null),
           examYear: selection?.examYear ?? null,
         }),
       },
@@ -3475,7 +3543,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const candidates = wrongIds
       .map((id) => questionMap.get(id))
       .filter((q): q is Question => !!q && !isProofQuestion(q));
-    const profileExamLevel = selection?.examLevel ?? null;
+    const profileExamLevel = toStructuralExamLevel(selection?.examLevel ?? null);
     const eligibilityProfile: EligibilityProfile = {
       examLevel: profileExamLevel,
       examYear: selection?.examYear ?? null,

@@ -396,7 +396,7 @@ export const SkillTreeGraph: React.FC<SkillTreeGraphProps> = ({
             'text-max-width': '180px',
             'text-valign': 'center',
             'text-halign': 'center',
-            'font-family': 'Vazirmatn, Tahoma, sans-serif',
+            'font-family': "'Dastkhat FaNum', 'Vazirmatn', Tahoma, sans-serif",
             'font-size': 11,
             'font-weight': 'bold',
             color: 'data(textColor)',

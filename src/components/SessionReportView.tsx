@@ -1,5 +1,7 @@
 import React from 'react';
 import { KnowledgeNode } from '../data/konkorData';
+import { assessTopicIndependence } from '../lib/independentAssessment';
+import { toFaDigits } from '../utils/persianDigits';
 import {
   CheckCircle2,
   XCircle,
@@ -104,7 +106,7 @@ export const SessionReport: React.FC<SessionReportProps> = ({
           <div>
             <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
               <Award className="w-5 h-5 text-blue-500" />
-              <span>کارنامه این جلسه</span>
+              <span>کارنامه این جلسه · ۱. چه شد</span>
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-6">
               {results.length === 0
@@ -180,14 +182,17 @@ export const SessionReport: React.FC<SessionReportProps> = ({
         <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-5 shadow-xs">
           <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
             <AlertTriangle className="w-4 h-4 text-amber-500" />
-            <span>مباحثی که امروز نیاز به ترمیم دارند</span>
+            <span>۲. کجا ضعف دارد · مباحث نیازمند ترمیم</span>
           </h3>
           <p className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
             ترتیب بر اساس تعداد خطا در همین جلسه؛ اول درسنامه را مرور کنید، بعد تست‌های
             همان مبحث را دوباره بزنید.
           </p>
           <div className="mt-3 space-y-2">
-            {weakTopics.slice(0, 6).map((topic) => (
+            {weakTopics.slice(0, 6).map((topic) => {
+              // یک جلسه شاهد تسلط یا ضعف پایدار نیست؛ تا نمونهٔ کافی، «در انتظار شواهد».
+              const assessment = assessTopicIndependence(results, topic.nodeId);
+              return (
               <div
                 key={topic.nodeId}
                 className="flex flex-wrap items-center justify-between gap-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800"
@@ -199,6 +204,11 @@ export const SessionReport: React.FC<SessionReportProps> = ({
                   <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">
                     {topic.course} · {topic.count} خطا
                   </div>
+                  <div className="mt-1 text-[10px] leading-5 text-slate-500 dark:text-slate-400">
+                    {assessment.label}
+                    {assessment.state !== 'insufficient' &&
+                      ` · دقت ${toFaDigits(assessment.accuracyPercent ?? 0)}٪`}
+                  </div>
                 </div>
                 <button
                   type="button"
@@ -209,12 +219,14 @@ export const SessionReport: React.FC<SessionReportProps> = ({
                   درسنامه
                 </button>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       )}
 
       <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-5 shadow-xs flex flex-wrap items-center justify-between gap-3">
+        <h3 className="w-full text-sm font-bold text-slate-900 dark:text-white">۳. قدم بعد چیست</h3>
         <div className="text-xs text-slate-500 dark:text-slate-400">
           {retryQuestionIds.length > 0
             ? `${retryQuestionIds.length} سؤال غلط برای تمرین دوباره آماده است.`

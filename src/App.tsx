@@ -51,6 +51,15 @@ import { PlacementModal } from './components/PlacementModal';
 import { OnboardingModal, OnboardingResult } from './components/OnboardingModal';
 import { syncExamProfile } from './lib/examSelection';
 import { StudyPreferencesView } from './components/StudyPreferencesView';
+import { CourseSelectionCard } from './components/CourseSelectionCard';
+import { loadStudySettings, saveStudySettings } from './utils/studySettings';
+import { TodayDecisionView } from './components/TodayDecisionView';
+import {
+  EMPTY_SCOPE,
+  fetchLearnerScope,
+  readLearnerScopeCache,
+  type LearnerScope,
+} from './lib/learnerScope';
 import { queueMistakeReview } from './utils/mistakeReview';
 import { countDueMistakeCards } from './utils/reviewToday';
 import { toFaDigits } from './utils/persianDigits';
@@ -65,6 +74,10 @@ import { TelegramBotSimulatorModal } from './components/TelegramBotSimulatorModa
 import { YearlyKonkorExamView } from './components/YearlyKonkorExamView';
 import { MistakeNotebookView } from './components/MistakeNotebookView';
 import { SubjectDedicatedHubView } from './components/SubjectDedicatedHubView';
+import { ExamBuilderView } from './components/ExamBuilderView';
+import { StudyPlanCard } from './components/StudyPlanCard';
+import { buildWeeklyPlan } from './lib/studyPlan';
+import { isFlagEnabled } from './lib/flags';
 import { MasteryVelocityChart } from './components/MasteryVelocityChart';
 import { SUBJECT_COURSE_DEFINITIONS, getCourseSectionForNode } from './data/subjectHubMeta';
 import { MASTER_YEARLY_KONKOR_QUESTIONS, KonkorCourseSectionId } from './data/yearlyKonkorExams';
@@ -127,6 +140,13 @@ type ActiveTab =
 
 const LEGACY_PRACTICE_BANK = INITIAL_QUESTION_BANK.filter((question) => !question.isQuarantinedProof);
 
+type QueueCardLike = { cardType: string; isLeech?: boolean; fsrs?: { reps?: number } };
+const REPAIR_CARD_TYPES = new Set(['remedial_lesson', 'trap_note', 'comparison_card', 'diagnostic_probe']);
+const isRepairCard = (card: QueueCardLike): boolean =>
+  card.isLeech === true || REPAIR_CARD_TYPES.has(card.cardType);
+const isFreshCard = (card: QueueCardLike): boolean =>
+  card.cardType === 'question' && Number(card.fsrs?.reps ?? 0) === 0;
+
 export default function App() {
   // بانک داده‌های پویا (قابلیت افزودن زنده مباحث جدید توسط کاربر یا ایجنت هوش مصنوعی)
   const [nodes, setNodes] = useState<KnowledgeNode[]>(INITIAL_KNOWLEDGE_NODES);
@@ -158,6 +178,12 @@ export default function App() {
   const resetDuringHydrationRef = useRef(false);
 
   const [activeTab, setActiveTab] = useState<ActiveTab>('home');
+  // مقصد مبدأ برای بازگشت از جلسه؛ جلسهٔ تمام‌صفحه state مبدأ را پاک نمی‌کند.
+  const originTabRef = useRef<ActiveTab>('home');
+  // دامنهٔ سروری؛ نسخهٔ کش‌شده فقط برای نمایش اولیه است و دوباره محاسبه نمی‌شود.
+  const [learnerScope, setLearnerScope] = useState<LearnerScope>(
+    () => readLearnerScopeCache() ?? EMPTY_SCOPE,
+  );
   const [homeSection, setHomeSection] = useState<'today' | 'simulator' | 'velocity' | 'priorities' | 'settings'>('today');
   const [selectedExamYear, setSelectedExamYear] = useState<number>(1405);
   const [isDark, setIsDark] = useState<boolean>(() => {
@@ -167,7 +193,9 @@ export default function App() {
   });
   const [isSettingsOpen, setIsSettingsOpen] = useState<boolean>(false);
   const settingsDialogRef = useRef<HTMLDialogElement>(null);
-  const [practiceSeg, setPracticeSeg] = useState<'exams' | 'notebook'>('exams');
+  const [practiceSeg, setPracticeSeg] = useState<'exams' | 'notebook' | 'builder'>('exams');
+  // تغییر ظرفیت روزانه باید همین صفحه را دوباره بسازد، وگرنه عدد قدیمی می‌ماند.
+  const [settingsVersion, setSettingsVersion] = useState(0);
   const [toast, setToast] = useState<string | null>(null);
   const [resetArmed, setResetArmed] = useState<boolean>(false);
   const [isPlacementOpen, setIsPlacementOpen] = useState<boolean>(false);
@@ -287,6 +315,18 @@ export default function App() {
       window.removeEventListener('storage', refreshDue);
     };
   }, []);
+
+  // ۳.۵ دامنهٔ یادگیرنده از سرور؛ فقط در مقصدهایی که دامنه نمایش داده می‌شود.
+  useEffect(() => {
+    if (activeTab !== 'home' && activeTab !== 'preferences') return;
+    let cancelled = false;
+    void fetchLearnerScope().then((scope) => {
+      if (!cancelled && scope) setLearnerScope(scope);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [activeTab, onboarding]);
 
   // ۴. همگام‌سازی دکمه بازگشت بومی تلگرام (BackButton) و هشدار خروج در جلسه تست
   useEffect(() => {
@@ -493,9 +533,13 @@ export default function App() {
     }
     setDailyReviewFlow(true);
     setPendingCardReview(dueCards > 0);
+    // بودجهٔ دقیقه در اندازهٔ جلسه اعمال می‌شود؛ پیش از این فقط نمایش داده می‌شد.
+    const perCardSeconds = 90;
+    const allowedByBudget = Math.max(1, Math.floor((budgetMinutes * 60) / perCardSeconds));
+    const budgetedQueue = dailyQueue.slice(0, allowedByBudget);
     // صف جلسه را در لحظه شروع «قفل» می‌کنیم؛ وگرنه با هر پاسخ،
     // اولویت‌ها دوباره محاسبه می‌شوند و کارت زیر دست کاربر عوض می‌شود.
-    setCustomSessionQueue(dailyQueue);
+    setCustomSessionQueue(budgetedQueue);
     setSessionKey((prev) => prev + 1);
     setActiveTab('study');
   };
@@ -613,6 +657,28 @@ export default function App() {
     }
   };
 
+  // شروع جلسه از فهرست سؤالی که آزمون‌ساز یا پاسخ‌برگ انتخاب کرده است.
+  const handleStartCustomQuestions = (selectedQuestions: QuestionItem[]) => {
+    const now = new Date();
+    const queue: ReviewCard[] = selectedQuestions.map((q) => ({
+      id: `custom_session_${q.id}`,
+      nodeId: q.nodeId,
+      cardType: 'question',
+      questionId: q.id,
+      dueAt: now.toISOString(),
+      priorityScore: 94,
+      attemptType: 'practice',
+      fsrs: initFSRS(now),
+    }));
+    if (queue.length === 0) return;
+    setIsNightQuizMode(false);
+    setDailyReviewFlow(false);
+    setPendingCardReview(false);
+    setCustomSessionQueue(queue);
+    setSessionKey((prev) => prev + 1);
+    setActiveTab('study');
+  };
+
   const handleStartCoursePractice = (
     _subjectId: KonkorCourseSectionId,
     selectedQuestions: QuestionItem[]
@@ -706,6 +772,11 @@ export default function App() {
     return 'شب بخیر';
   })();
 
+  useEffect(() => {
+    if (activeTab === 'study' || activeTab === 'flashcards') return;
+    originTabRef.current = activeTab;
+  }, [activeTab]);
+
   const handleShellBack = () => {
     tmaHaptic.impact('light');
     if (activeTab === 'study') {
@@ -716,8 +787,12 @@ export default function App() {
         setDueMistakeCards(countDueMistakeCards());
         setActiveTab('flashcards');
       } else {
-        setActiveTab('home');
+        setActiveTab(originTabRef.current ?? 'home');
       }
+      return;
+    }
+    if (activeTab === 'lessons') {
+      setActiveTab('subject_hub');
       return;
     }
     if (activeTab === 'notebook') {
@@ -737,7 +812,29 @@ export default function App() {
     }
   };
 
-  const budgetMinutes = Math.min(90, Math.max(15, (stats.dailyTargetQuestions || 20) * 3));
+  // بودجهٔ دقیقه از تنظیمات مطالعهٔ همین دستگاه خوانده می‌شود؛ نبود مقدار، تخمین قبلی را نگه می‌دارد.
+  const configuredBudgetMinutes = (() => {
+    void settingsVersion;
+    try {
+      return loadStudySettings().dailyMinutes;
+    } catch {
+      return 0;
+    }
+  })();
+  const budgetMinutes = configuredBudgetMinutes > 0
+    ? configuredBudgetMinutes
+    : Math.min(90, Math.max(15, (stats.dailyTargetQuestions || 20) * 3));
+
+  // برنامهٔ هفته از تاریخ آزمون و ظرفیت روزانه ساخته می‌شود؛ بلوک پیشرفت است، نه مقصد پنجم.
+  const todayIso = (() => {
+    const now = new Date();
+    return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  })();
+  const weeklyPlan = buildWeeklyPlan({
+    todayIso,
+    examDate: onboarding?.examDate ?? null,
+    dailyMinutes: budgetMinutes,
+  });
 
   const renderMistakeNotebook = () => (
     <MistakeNotebookView
@@ -884,9 +981,47 @@ export default function App() {
         )}
 
         {activeTab === 'home' && (
+          <TodayDecisionView
+            examDate={onboarding?.examDate ?? null}
+            scope={learnerScope}
+            dueReview={dailyQueue.filter((card) => !isRepairCard(card) && !isFreshCard(card)).length}
+            fresh={dailyQueue.filter((card) => !isRepairCard(card) && isFreshCard(card)).length}
+            repair={dailyQueue.filter(isRepairCard).length}
+            dailyBudgetMinutes={budgetMinutes}
+            streakDays={stats.streakDays}
+            onStartReview={() =>
+              dueMistakeCards > 0 && dailyQueue.length === 0
+                ? handleStartFlashcardReview()
+                : handleStartDailySession()
+            }
+            onStartPractice={() => setActiveTab('exams')}
+            onStartNightQuiz={handleStartNightQuiz}
+            onSelectCourses={() => setActiveTab('preferences')}
+            onOpenProgress={() => setActiveTab('map')}
+            onChangeScope={() => setIsSettingsOpen(true)}
+          />
+        )}
+
+        {activeTab === 'map' && (
+          <div className="space-y-4">
+          {isFlagEnabled('ia.week_plan') && (
+            <StudyPlanCard
+              plan={weeklyPlan}
+              dailyMinutes={budgetMinutes}
+              onApply={(minutes) => {
+                try {
+                  saveStudySettings({ ...loadStudySettings(), dailyMinutes: minutes });
+                  setSettingsVersion((value) => value + 1);
+                } catch {
+                  // ذخیرهٔ محلی نشد؛ برنامهٔ نمایشی دست‌نخورده می‌ماند.
+                }
+              }}
+            />
+          )}
           <DashboardView
             examDate={onboarding?.examDate ?? null}
             initialSubTab={homeSection}
+            hideTodayTab
             onExamDateChange={(iso) => {
               const next = onboarding ? { ...onboarding, examDate: iso } : null;
               setOnboarding(next);
@@ -954,6 +1089,7 @@ export default function App() {
             }}
             onResetToZeroState={handleResetToZeroState}
           />
+          </div>
         )}
 
         {activeTab === 'study' && (
@@ -1088,6 +1224,20 @@ export default function App() {
 
         {activeTab === 'map' && (
           <div className="space-y-4">
+            {isFlagEnabled('ia.week_plan') && (
+              <StudyPlanCard
+                plan={weeklyPlan}
+                dailyMinutes={budgetMinutes}
+                onApply={(minutes) => {
+                  try {
+                    saveStudySettings({ ...loadStudySettings(), dailyMinutes: minutes });
+                    setSettingsVersion((value) => value + 1);
+                  } catch {
+                    // ذخیرهٔ محلی نشد؛ برنامهٔ نمایشی دست‌نخورده می‌ماند.
+                  }
+                }}
+              />
+            )}
             <div className="grid grid-cols-2 gap-3">
               <div className="glass-panel p-4">
                 <span className="block text-xs text-slate-500 dark:text-slate-400">میانگین تسلط</span>
@@ -1232,6 +1382,7 @@ export default function App() {
             <div className="tab-strip">
               {[
                 { id: 'exams' as const, label: 'آزمون‌های سالانه' },
+                { id: 'builder' as const, label: 'آزمون‌ساز' },
                 {
                   id: 'notebook' as const,
                   label:
@@ -1257,6 +1408,13 @@ export default function App() {
 
             {practiceSeg === 'notebook' ? (
               renderMistakeNotebook()
+            ) : practiceSeg === 'builder' ? (
+              <ExamBuilderView
+                nodes={nodes}
+                questions={questions}
+                onStart={handleStartCustomQuestions}
+                onCancel={() => setPracticeSeg('exams')}
+              />
             ) : (
           <YearlyKonkorExamView
             nodes={nodes}
@@ -1374,6 +1532,9 @@ export default function App() {
                 setActiveTab('lessons');
               }}
               onRecordMistake={(q, opt) => recordAnswerInNotebook(q, opt, false, 'concept_gap')}
+              dependencies={dependencies}
+              nodeStates={nodeStates}
+              onStartNodePractice={(nodeId) => handleStartPracticeNode(nodeId, 'practice')}
             />
           </div>
         )}
@@ -1396,7 +1557,24 @@ export default function App() {
           </Suspense>
         )}
 
-        {activeTab === 'preferences' && <StudyPreferencesView onboarding={onboarding} />}
+        {activeTab === 'preferences' && (
+          <div className="mx-auto max-w-xl space-y-4">
+            <StudyPreferencesView onboarding={onboarding} />
+            <CourseSelectionCard
+              examLevel={
+                onboarding ? (onboarding.level === 'phd' ? 'doctorate' : 'master') : null
+              }
+              subGroupId={
+                onboarding?.track ?? (onboarding?.level === 'phd' ? 'phd_all' : null)
+              }
+              onSaved={() => {
+                void fetchLearnerScope().then((scope) => {
+                  if (scope) setLearnerScope(scope);
+                });
+              }}
+            />
+          </div>
+        )}
       </main>
 
       {/* داک شناور ael: چهار مقصد + اقدام سریع طلایی */}
@@ -1546,31 +1724,6 @@ export default function App() {
                         setActiveTab('flashcards');
                       },
                     },
-                    {
-                      label: 'شبیه‌ساز ربات تلگرام',
-                      icon: Bot,
-                      onClick: () => {
-                        setIsSettingsOpen(false);
-                        setIsBotSimulatorOpen(true);
-                      },
-                    },
-                    {
-                      label: isTmaMobileFrame
-                        ? 'بازگشت به نمای عریض'
-                        : 'پیش‌نمایش قاب موبایل مینی‌اپ',
-                      icon: isTmaMobileFrame ? Monitor : Smartphone,
-                      onClick: () => {
-                        setIsTmaMobileFrame((prev) => !prev);
-                      },
-                    },
-                    {
-                      label: 'مستندات فنی و کد ربات',
-                      icon: FileCode2,
-                      onClick: () => {
-                        setIsSettingsOpen(false);
-                        setActiveTab('patches');
-                      },
-                    },
                   ].map((item) => {
                     const Icon = item.icon;
                     return (
@@ -1589,6 +1742,55 @@ export default function App() {
                     );
                   })}
                 </div>
+
+                {/* ابزار توسعه از مسیر روزمرهٔ داوطلب جدا شد. */}
+                <details className="rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+                  <summary className="min-h-[44px] cursor-pointer text-xs font-bold text-slate-600 dark:text-slate-300">
+                    ابزار توسعه
+                  </summary>
+                  <div className="mt-2 grid grid-cols-1 gap-1.5">
+                    {[
+                      {
+                        label: 'شبیه‌ساز ربات تلگرام',
+                        icon: Bot,
+                        onClick: () => {
+                          setIsSettingsOpen(false);
+                          setIsBotSimulatorOpen(true);
+                        },
+                      },
+                      {
+                        label: isTmaMobileFrame
+                          ? 'بازگشت به نمای عریض'
+                          : 'پیش‌نمایش قاب موبایل مینی‌اپ',
+                        icon: isTmaMobileFrame ? Monitor : Smartphone,
+                        onClick: () => {
+                          setIsTmaMobileFrame((prev) => !prev);
+                        },
+                      },
+                      {
+                        label: 'مستندات فنی و کد ربات',
+                        icon: FileCode2,
+                        onClick: () => {
+                          setIsSettingsOpen(false);
+                          setActiveTab('patches');
+                        },
+                      },
+                    ].map((item) => {
+                      const Icon = item.icon;
+                      return (
+                        <button
+                          key={item.label}
+                          type="button"
+                          onClick={item.onClick}
+                          className="flex min-h-[44px] w-full items-center gap-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper-raised)] p-3 text-right text-xs font-bold text-slate-700 transition-colors hover:border-[var(--card-outline-hover)] dark:text-slate-300 cursor-pointer"
+                        >
+                          <Icon className="h-4 w-4 text-slate-500" aria-hidden="true" />
+                          <span>{item.label}</span>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </details>
               </div>
 
               {!stats.isZeroStateNewUser && (
@@ -1717,7 +1919,7 @@ export default function App() {
       <footer className="hidden md:block border-t border-slate-200/70 dark:border-slate-800/80 py-4 px-4 sm:px-8 mt-12 text-xs text-slate-500 dark:text-slate-400">
         <div className="max-w-[1240px] mx-auto flex flex-wrap items-center justify-between gap-4">
           <span>
-            سامانه یادگیری کنکور ارشد و دکتری مدیریت — بازرگانی، صنعتی، فناوری
+            سامانه یادگیری کنکور ارشد و دکتری مدیریت
           </span>
           <div className="flex items-center gap-4">
             <button

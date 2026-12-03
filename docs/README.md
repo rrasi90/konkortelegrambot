@@ -23,6 +23,16 @@
 | `docs/content-coverage/` | پوشش کتاب‌ها، فصل‌ها و ثبت کدهای آزمون | [BOOKS-COVERAGE.md](content-coverage/BOOKS-COVERAGE.md) |
 | `docs/exam-ocr/` | خروجی OCR دفترچه‌ها برای خط استیجینگ آزمون | — |
 
+## اسناد معماری اطلاعات
+
+- [نقشهٔ حقیقت معماری اطلاعات](audit/IA_TRUTH_MAP_FA.md) — مقصدهای ناوبری، مصرف مسیرهای سرور و تفکیک صف امروز.
+- [دفتر شکاف‌های معماری اطلاعات](audit/IA_GAP_REGISTER_FA.md) — شکاف‌های تأییدشده با شاهد فایل و وضعیت بسته‌شدن.
+- [وضعیت اجرای پلن معماری اطلاعات](audit/IA_EXECUTION_STATUS_FA.md) — تسک‌های بسته، نیمه‌کاره و باز هر فاز با شاهد.
+- [نگاشت deep link مینی‌اپ](audit/IA_DEEPLINK_MAP_FA.md) — پارامترهای تلگرام، مقصد هرکدام و قاعدهٔ بازگشت.
+- [جدول پوشش بانک آزمون](audit/IA_COVERAGE_TABLE_FA.md) — عدد پوشش هر سال از `npm run exam:inventory` و شکاف‌های کلید.
+- [راهنمای پایلوت و بازگشت](audit/IA_PILOT_RUNBOOK_FA.md) — پرچم‌ها، ماتریس دستگاه، انتشار تدریجی و مراحل بازگشت.
+- [پلن اجرای بازچینش معماری اطلاعات](design/AEL_IA_EXECUTION_PLAN_FA.md) — فازها، دروازهٔ کیفیت و برآورد.
+
 ## پوشه‌های متصل به اسکریپت‌ها و تست‌ها
 
 - پوشه‌های `docs/ael-implementation/v2/` و `docs/ael-implementation/v3/` — دفترهای پیگیری و شواهد کنترل‌شده با اسکریپت‌های `v2:*` و تست‌های `src/tests/v2/` و `src/tests/v3/`.

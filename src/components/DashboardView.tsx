@@ -53,6 +53,7 @@ import { KonkorScoreSimulatorCard } from './KonkorScoreSimulatorCard';
 import { AelCard, SectionHeader } from './ui';
 
 interface DashboardViewProps {
+  hideTodayTab?: boolean;
   examDate: string | null;
   initialSubTab?: 'today' | 'simulator' | 'velocity' | 'priorities' | 'settings';
   nodes: KnowledgeNode[];
@@ -138,6 +139,7 @@ function examCountdownLabel(iso: string): string {
 export const DashboardView: React.FC<DashboardViewProps> = ({
   examDate,
   initialSubTab = 'today',
+  hideTodayTab = false,
   nodes,
   stats,
   nodeStates,
@@ -160,7 +162,9 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   onResetToZeroState,
   onExamDateChange,
 }) => {
-  const [activeSubTab, setActiveSubTab] = useState<DashboardSubTab>(initialSubTab);
+  const [activeSubTab, setActiveSubTab] = useState<DashboardSubTab>(
+    hideTodayTab && initialSubTab === 'today' ? 'simulator' : initialSubTab
+  );
   const [shareToast, setShareToast] = useState<string | null>(null);
   const [editExamDate, setEditExamDate] = useState<string>(examDate ?? '');
 
@@ -420,7 +424,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               icon: SlidersHorizontal,
               badge: BRANCH_LABELS[activeBranch].replace('مدیریت ', ''),
             },
-          ].map((tab) => {
+          ].filter((tab) => !(hideTodayTab && tab.id === 'today')).map((tab) => {
             const Icon = tab.icon;
             const isActive = activeSubTab === tab.id;
             return (
@@ -433,9 +437,9 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   tmaHaptic.selection();
                   setActiveSubTab(tab.id);
                 }}
-                className={`px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-2 transition-all cursor-pointer ${
+                className={`min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-2 transition-colors cursor-pointer ${
                   isActive
-                    ? 'bg-blue-600 text-white shadow-sm'
+                    ? 'bg-teal-700 text-white shadow-sm'
                     : 'glass-subcard text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >

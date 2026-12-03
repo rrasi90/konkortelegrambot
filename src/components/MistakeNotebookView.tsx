@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { toFaDigits } from '../utils/persianDigits';
 import { KnowledgeNode } from '../data/konkorData';
 import { MathText } from './MathText';
+import { classifyErrorCause, errorCauseSentence } from '../lib/errorCause';
 import {
   MistakeEntry,
   MISTAKE_ERROR_LABELS,
@@ -152,7 +153,7 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
             ))}
           </select>
 
-          <div className="flex items-center gap-1 overflow-x-auto">
+          <div className="flex flex-wrap items-center gap-1">
             {(
               [
                 { id: 'unresolved', label: 'در انتظار' },
@@ -209,6 +210,13 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
         {visible.map((entry, index) => {
           const isOpen = !!openIds[entry.questionId];
           const node = nodes.find((n) => n.id === entry.nodeId);
+          // علت خطا فقط با شاهد گفته می‌شود؛ نبود شاهد یعنی «نامشخص».
+          const cause = classifyErrorCause({
+            selectedOption: entry.selectedOption,
+            wrongCount: entry.wrongCount,
+            sameNodeErrors: entries.filter((item) => item.nodeId === entry.nodeId).length,
+            explicitReason: entry.errorType,
+          });
           return (
             <div
               key={entry.questionId}
@@ -290,6 +298,16 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
                       : `پاسخ شما: گزینه ${entry.selectedOption + 1} · پاسخ صحیح: گزینه ${
                           entry.correctOption + 1
                         }`}
+                  </div>
+
+                  <div
+                    className={`rounded-[var(--card-radius-xs)] px-2.5 py-2 text-[11px] leading-6 ${
+                      cause.origin === 'unknown'
+                        ? 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
+                        : 'bg-blue-500/10 text-blue-900 dark:text-blue-200'
+                    }`}
+                  >
+                    {errorCauseSentence(cause)}
                   </div>
 
                   <div className="panel-inset space-y-2 p-3.5 text-xs leading-7 text-slate-700 dark:text-slate-300">

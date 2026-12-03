@@ -23,6 +23,7 @@ import {
 } from '../engine/aelEngine';
 import { MathText } from './MathText';
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
+import { getCourseForBookId } from '../lib/topicDiagrams';
 import { LessonDeepDivePanel } from './LessonDeepDivePanel';
 import { getLessonDeepDive, getDeepDiveWordCount } from '../data/lessonDeepDives';
 import { getBookForNode } from '../data/bookChaptersRepo';
@@ -1072,7 +1073,10 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       )}
 
                       {/* نمودار مفهومی وکتوری کم‌حجم */}
-                      <TopicDiagramVisualizer topic={`${ch.chapterTitle} ${ch.keyPointsSummary.join(' ')}`} />
+                      <TopicDiagramVisualizer
+                        courseId={getCourseForBookId(activeBook.id)}
+                        topic={`${ch.chapterTitle} ${ch.keyPointsSummary.join(' ')}`}
+                      />
                     </div>
                   ))}
                 </div>

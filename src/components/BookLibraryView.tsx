@@ -1,4 +1,5 @@
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
+import { getCourseForBookId } from '../lib/topicDiagrams';
 import React, { useEffect, useMemo, useState } from 'react';
 import { gradeAnswerOnServer } from '../lib/serverGrading';
 import {
@@ -540,6 +541,7 @@ export const BookLibraryView: React.FC<BookLibraryViewProps> = ({
 
                     {/* نمودار مفهومی وکتوری فوق‌العاده سبک */}
                     <TopicDiagramVisualizer
+                      courseId={getCourseForBookId(activeBook.id)}
                       nodeId={ch.nodes[0] || ''}
                       topic={`${ch.title} ${ch.points.join(' ')}`}
                     />

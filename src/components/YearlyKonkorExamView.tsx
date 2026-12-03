@@ -15,6 +15,15 @@ import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
 import { queueMistakeReview } from '../utils/mistakeReview';
 import { MISTAKE_ERROR_LABELS, type MistakeErrorType } from '../utils/mistakeNotebook';
 import { toFaDigits } from '../utils/persianDigits';
+import { AnswerSheet } from './AnswerSheet';
+import { isFlagEnabled } from '../lib/flags';
+import { PRACTICE_MODE_LABELS, practiceModeFromView } from '../lib/practiceModes';
+import {
+  EXAM_SESSION_STATUS_LABELS,
+  fetchExamSessionHistory,
+  loadExamSession,
+  type ExamSessionSummary,
+} from '../lib/examSessions';
 import {
   FileText,
   Play,
@@ -30,6 +39,7 @@ import {
   RotateCcw,
   Layers,
   ChevronDown,
+  ChevronLeft,
   ChevronUp,
 } from 'lucide-react';
 
@@ -56,7 +66,9 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   onRecordMistakeReason,
   onOpenLessonNode,
 }) => {
+  const [stage, setStage] = useState<'courses' | 'years' | 'session'>('courses');
   const [selectedYear, setSelectedYear] = useState<number>(initialYear);
+  const [selectedYears, setSelectedYears] = useState<number[]>([initialYear]);
   const [selectedSection, setSelectedSection] = useState<KonkorCourseSectionId | 'all'>('all');
   const [viewMode, setViewMode] = useState<'simulator' | 'descriptive' | 'pdf_split'>('simulator');
   const [userAnswers, setUserAnswers] = useState<Record<string, number | null>>({});
@@ -67,15 +79,50 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   const [gradingNotice, setGradingNotice] = useState<string | null>(null);
   const [reviewNotice, setReviewNotice] = useState<string | null>(null);
   const [mistakeReasonSaved, setMistakeReasonSaved] = useState<MistakeErrorType | null>(null);
+  const [flaggedQuestions, setFlaggedQuestions] = useState<Record<string, boolean>>({});
+  const answerSheetEnabled = isFlagEnabled('ia.answer_sheet');
+  const practiceMode = practiceModeFromView(viewMode);
+  const [historyOpen, setHistoryOpen] = useState(false);
+  const [history, setHistory] = useState<ExamSessionSummary[] | null>(null);
+  const [historyBusy, setHistoryBusy] = useState(false);
+
+  const refreshHistory = async () => {
+    setHistoryBusy(true);
+    const sessions = await fetchExamSessionHistory();
+    setHistory(sessions);
+    setHistoryBusy(false);
+  };
+
+  const resumeSession = async (sessionId: string) => {
+    setHistoryBusy(true);
+    const loaded = await loadExamSession(sessionId);
+    if (loaded) {
+      setSelectedYear(loaded.examYear);
+      setSelectedYears([loaded.examYear]);
+      setSelectedSection('all');
+      setStage('session');
+      setUserAnswers((prev) => ({ ...prev, ...loaded.answers }));
+      setViewMode('simulator');
+      const resumedQuestions = MASTER_YEARLY_KONKOR_QUESTIONS.filter(
+        (question) => question.examYear === loaded.examYear && !question.isQuarantinedProof,
+      ).sort((a, b) => a.bookletQuestionNumber - b.bookletQuestionNumber);
+      const firstOpen = resumedQuestions.findIndex(
+        (question) => loaded.answers[question.id] === undefined,
+      );
+      setActiveQuestionIndex(firstOpen >= 0 ? firstOpen : 0);
+    }
+    setHistoryBusy(false);
+  };
 
   // تایمر شبیه‌ساز جلسه کنکور
   const [isTimerRunning, setIsTimerRunning] = useState<boolean>(false);
-  // تایمر متناسب با تعداد سؤال‌های بانک این سال (~۸۰ ثانیه/سؤال — نسبت واقعی کنکور)، نه زمان کل دفترچهٔ ۲۸۵ سؤالی
+  // زمان رسمی دفترچه از دادهٔ canonical خوانده می‌شود؛ تخمین «۸۰ ثانیه برای هر سؤال» حذف شد.
   const [remainingSeconds, setRemainingSeconds] = useState<number>(150 * 60);
 
   useEffect(() => {
     if (initialYear) {
       setSelectedYear(initialYear);
+      setSelectedYears([initialYear]);
       setActiveQuestionIndex(0);
     }
   }, [initialYear]);
@@ -94,9 +141,8 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
   useEffect(() => {
     setIsTimerRunning(false);
-    // نسبت زمان به تعداد سؤال‌های واقعی بانک (~۸۰ ثانیه/سؤال) — تایمر تمرینی، نه شبیه‌سازی زمان کل دفترچه
-    const bankCount = MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).length;
-    setRemainingSeconds(Math.max(5 * 60, bankCount * 80));
+    // زمان رسمی همان سال؛ اگر بانک ناقص باشد، برچسب «پوشش جزئی» این را صریح می‌گوید.
+    setRemainingSeconds(Math.max(5 * 60, currentBooklet.durationMinutes * 60));
   }, [currentBooklet, selectedYear]);
 
   useEffect(() => {
@@ -110,11 +156,13 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   // سؤالات سال انتخابی به ترتیب دقیق شماره سؤال در دفترچه کنکور
   const yearQuestions = useMemo(() => {
     return MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => {
-      if (q.examYear !== selectedYear) return false;
+      if (!selectedYears.includes(q.examYear)) return false;
       if (selectedSection !== 'all' && q.courseSectionId !== selectedSection) return false;
       return true;
-    }).sort((a, b) => a.bookletQuestionNumber - b.bookletQuestionNumber);
-  }, [selectedYear, selectedSection]);
+    }).sort(
+      (a, b) => b.examYear - a.examYear || a.bookletQuestionNumber - b.bookletQuestionNumber
+    );
+  }, [selectedYears, selectedSection]);
 
   // تعداد سؤالات موجود در بانک تشریحی برای هر سال (برای نمایش صادقانه پوشش بانک)
   const questionsPerYear = useMemo(() => {
@@ -128,12 +176,21 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
   // تمام سؤالات سال انتخابی (بدون فیلتر درس) برای محاسبه کارنامه جامع سال
   const allQuestionsOfSelectedYear = useMemo(() => {
-    return MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).sort(
-      (a, b) => a.bookletQuestionNumber - b.bookletQuestionNumber
+    return MASTER_YEARLY_KONKOR_QUESTIONS.filter(
+      (q) => selectedYears.includes(q.examYear) && !q.isQuarantinedProof
+    ).sort(
+      (a, b) => b.examYear - a.examYear || a.bookletQuestionNumber - b.bookletQuestionNumber
     );
-  }, [selectedYear]);
+  }, [selectedYears]);
 
   // محاسبه کارنامه زنده کنکور برای سال انتخابی (با نمره منفی ۳ به ۱ و ضرایب گرایش)
+  const yearsLabel =
+    selectedYears.length > 1
+      ? selectedYears.map((year) => toFaDigits(year)).join('، ')
+      : toFaDigits(selectedYear);
+  const activeCourseTitle =
+    KONKOR_COURSE_SECTIONS.find((section) => section.id === selectedSection)?.title ?? 'همهٔ درس‌ها';
+
   const examScoreReport = useMemo(() => {
     let totalAnswered = 0;
     let totalCorrect = 0;
@@ -282,9 +339,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
     setReviewNotice(null);
     setActiveQuestionIndex(0);
     setIsTimerRunning(false);
-    // نسبت زمان به تعداد سؤال‌های واقعی بانک (~۸۰ ثانیه/سؤال) — تایمر تمرینی، نه شبیه‌سازی زمان کل دفترچه
-    const bankCount = MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => q.examYear === selectedYear && !q.isQuarantinedProof).length;
-    setRemainingSeconds(Math.max(5 * 60, bankCount * 80));
+    setRemainingSeconds(Math.max(5 * 60, currentBooklet.durationMinutes * 60));
   };
 
   const handleViewYearBookletSummary = () => {
@@ -309,307 +364,194 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
     );
   }
 
+  /* صفحهٔ یکم: انتخاب درس */
+  if (stage === 'courses') {
+    const courseIds = Array.from(
+      new Set(
+        MASTER_YEARLY_KONKOR_QUESTIONS.filter((question) => !question.isQuarantinedProof).map(
+          (question) => question.courseSectionId
+        )
+      )
+    );
+    const courseSections = KONKOR_COURSE_SECTIONS.filter((section) => courseIds.includes(section.id));
+    return (
+      <div className="space-y-4 pb-20">
+        <SectionHeader title="کنکورهای سالانه" accent="var(--ael-accent-blue)" />
+        <p className="text-xs leading-6 text-slate-500 dark:text-slate-400">
+          اول درسی را که می‌خواهی تمرین کنی انتخاب کن؛ بعد سال‌ها را برمی‌داری و تست‌ها می‌آیند.
+        </p>
+        <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+          {courseSections.map((section) => {
+            const count = MASTER_YEARLY_KONKOR_QUESTIONS.filter(
+              (question) =>
+                !question.isQuarantinedProof && question.courseSectionId === section.id
+            ).length;
+            return (
+              <button
+                key={section.id}
+                type="button"
+                data-subject={section.id}
+                onClick={() => {
+                  setSelectedSection(section.id);
+                  setSelectedYears((previous) => (previous.length > 0 ? previous : [selectedYear]));
+                  setStage('years');
+                }}
+                className="group relative overflow-hidden rounded-2xl border border-[var(--card-outline)] bg-gradient-to-l from-[var(--subject-soft)] to-transparent p-4 text-right transition-colors hover:border-[var(--subject-line)]"
+              >
+                <span aria-hidden="true" className="absolute inset-y-0 right-0 w-1 bg-[var(--subject-line)]" />
+                <span className="flex items-center justify-between gap-2">
+                  <span className="min-w-0">
+                    <span className="block text-[11px] font-bold text-[color:var(--subject-text)]">
+                      درس کنکوری
+                    </span>
+                    <span className="mt-0.5 block text-sm font-bold leading-6 text-slate-900 dark:text-white">
+                      {section.title}
+                    </span>
+                    <span className="mt-1 block text-xs tabular-nums text-slate-500 dark:text-slate-400">
+                      {toFaDigits(count)} تست از ۱۵ سال
+                    </span>
+                  </span>
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[var(--subject-soft)] text-[color:var(--subject-text)] transition-transform group-hover:-translate-x-0.5 motion-reduce:group-hover:translate-x-0">
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
+
+  /* صفحهٔ دوم: انتخاب یک یا چند سال برای همان درس */
+  if (stage === 'years') {
+    const sectionTitle =
+      KONKOR_COURSE_SECTIONS.find((section) => section.id === selectedSection)?.title ?? 'همهٔ درس‌ها';
+    const toggleYear = (year: number) =>
+      setSelectedYears((previous) =>
+        previous.includes(year)
+          ? previous.filter((item) => item !== year)
+          : [...previous, year].sort((a, b) => b - a)
+      );
+    return (
+      <div className="space-y-4 pb-20">
+        <SectionHeader title={sectionTitle} accent="var(--ael-accent-blue)" />
+        <button
+          type="button"
+          onClick={() => setStage('courses')}
+          className="min-h-[44px] text-xs font-bold text-teal-700 dark:text-teal-300"
+        >
+          انتخاب درس دیگر
+        </button>
+        <p className="text-xs leading-6 text-slate-500 dark:text-slate-400">
+          یک یا چند سال را انتخاب کن؛ تست‌ها به ترتیب سال و شمارهٔ دفترچه می‌آیند.
+        </p>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          {YEARLY_KONKOR_BOOKLETS.map((booklet) => {
+            const isSelected = selectedYears.includes(booklet.year);
+            const count = MASTER_YEARLY_KONKOR_QUESTIONS.filter(
+              (question) =>
+                !question.isQuarantinedProof &&
+                question.examYear === booklet.year &&
+                (selectedSection === 'all' || question.courseSectionId === selectedSection)
+            ).length;
+            return (
+              <button
+                key={booklet.year}
+                type="button"
+                aria-pressed={isSelected}
+                onClick={() => toggleYear(booklet.year)}
+                className={`min-h-[84px] rounded-2xl border p-3 text-right transition-colors cursor-pointer ${
+                  isSelected
+                    ? 'border-teal-700 bg-teal-700 text-white'
+                    : 'border-[var(--card-outline)] bg-[var(--paper)] text-slate-800 dark:text-slate-200'
+                }`}
+              >
+                <span className="flex items-center justify-between gap-2">
+                  <span className="text-base font-extrabold tabular-nums">{toFaDigits(booklet.year)}</span>
+                  <span
+                    aria-hidden="true"
+                    className={`flex h-5 w-5 items-center justify-center rounded-full border text-[10px] ${
+                      isSelected ? 'border-white bg-white/20' : 'border-slate-300 dark:border-slate-600'
+                    }`}
+                  >
+                    {isSelected ? '✓' : ''}
+                  </span>
+                </span>
+                <span
+                  className={`mt-1 block text-[11px] tabular-nums ${
+                    isSelected ? 'text-white/85' : 'text-slate-500 dark:text-slate-400'
+                  }`}
+                >
+                  {toFaDigits(count)} تست
+                </span>
+              </button>
+            );
+          })}
+        </div>
+        <button
+          type="button"
+          disabled={selectedYears.length === 0}
+          onClick={() => {
+            setViewMode('simulator');
+            setActiveQuestionIndex(0);
+            setStage('session');
+          }}
+          className="cta disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          {selectedYears.length > 0
+            ? `شروع با ${toFaDigits(selectedYears.length)} سال`
+            : 'یک سال را انتخاب کن'}
+        </button>
+        <p className="text-[11px] leading-6 text-slate-500 dark:text-slate-400">
+          تعداد تست‌ها بر اساس بانک تشریحی همین درس در سال‌های انتخاب‌شده است.
+        </p>
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-4 pb-20">
-      <SectionHeader title="آرشیو کنکورها" accent="var(--ael-accent-blue)" />
+      <SectionHeader title="جلسهٔ آزمون" accent="var(--ael-accent-blue)" />
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <button
+            type="button"
+            onClick={() => setStage('years')}
+            className="min-h-[44px] text-xs font-bold text-teal-700 dark:text-teal-300"
+          >
+            بازگشت به انتخاب سال‌ها
+          </button>
+          <span className="rounded-full bg-[var(--subject-soft)] px-2.5 py-1 text-[11px] font-bold text-[color:var(--subject-text)]">
+            {activeCourseTitle} · {yearsLabel}
+          </span>
+        </div>
+        <div className="flex items-center gap-2">
+          <span className="text-xs tabular-nums text-slate-600 dark:text-slate-300" dir="ltr">
+            {String(Math.floor(remainingSeconds / 60)).padStart(2, '0')}:
+            {String(remainingSeconds % 60).padStart(2, '0')}
+          </span>
+          <button
+            type="button"
+            onClick={() => setIsTimerRunning((running) => !running)}
+            className="min-h-[44px] rounded-xl border border-[var(--card-outline)] px-3 text-xs font-bold text-slate-700 dark:text-slate-200"
+          >
+            {isTimerRunning ? 'توقف تایمر' : 'شروع تایمر'}
+          </button>
+        </div>
+      </div>
       {gradingNotice && (
         <div className="p-3 rounded-[var(--card-radius-xs)] bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 text-xs text-amber-800 dark:text-amber-300">
           {gradingNotice}
         </div>
       )}
-      {/* ۱. پنل یکپارچه انتخاب سال (۱۳۹۱ تا ۱۴۰۵)، گرایش و ابزارهای دفترچه */}
-      <div className="panel p-4 sm:p-5 space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <div className="flex flex-wrap items-center gap-2">
-              <h1 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
-                کنکور کارشناسی ارشد مدیریت سال {toFaDigits(selectedYear)}
-              </h1>
-              <span className="px-2 py-0.5 rounded-[var(--card-radius-xs)] bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/30 text-xs font-mono font-bold">
-                کد دفترچه {currentBooklet.bookletCode}
-              </span>
-            </div>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-              {currentBooklet.examDateLabel} · {currentBooklet.totalQuestionsInBooklet} سؤال در دفترچه اصلی
-            </p>
-            <div className="flex flex-wrap items-center gap-1.5 mt-1.5 text-[11px]">
-              <span className="px-2 py-0.5 rounded-[var(--card-radius-xs)] bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 font-bold tabular-nums">
-                بانک تشریحی این سال: {allQuestionsOfSelectedYear.length} سؤال
-              </span>
-              {allQuestionsOfSelectedYear.length < currentBooklet.totalQuestionsInBooklet && (
-                <span className="px-2 py-0.5 rounded-[var(--card-radius-xs)] bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25">
-                  بانک در حال تکمیل است؛ تعداد بالا فقط پوشش فعلی است
-                </span>
-              )}
-            </div>
-          </div>
-
-          {/* انتخاب گرایش برای ضرایب کارنامه */}
-          <div className="flex items-center gap-1 bg-[var(--paper)] p-1 rounded-[var(--card-radius-sm)]">
-            {[
-              { id: 'business', label: 'بازرگانی' },
-              { id: 'industrial', label: 'صنعتی' },
-              { id: 'technology', label: 'تکنولوژی' },
-            ].map((b) => (
-              <button
-                key={b.id}
-                type="button"
-                onClick={() => onChangeBranch(b.id as MajorExamBranch)}
-                className={`px-2.5 py-1 rounded-[var(--card-radius-xs)] text-xs font-bold transition-colors cursor-pointer ${
-                  selectedBranch === b.id
-                    ? 'bg-blue-600 text-white'
-                    : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
-                }`}
-              >
-                {b.label}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        {/* نوار فشرده ۱۵ سال کنکور (۱۳۹۱ تا ۱۴۰۵) */}
-        <div className="grid grid-cols-5 sm:grid-cols-8 lg:grid-cols-15 gap-1.5">
-          {YEARLY_KONKOR_BOOKLETS.map((b) => {
-            const isSelected = b.year === selectedYear;
-            return (
-              <button
-                key={b.year}
-                type="button"
-                onClick={() => {
-                  setSelectedYear(b.year);
-                  setActiveQuestionIndex(0);
-                }}
-                className={`py-2 px-1.5 rounded-[var(--card-radius-sm)] border text-center transition-all cursor-pointer ${
-                  isSelected
-                    ? 'bg-blue-600 text-white border-blue-500 font-bold'
-                    : 'bg-[var(--paper)] border-[var(--card-outline)] text-slate-700 dark:text-slate-300 hover:border-blue-400'
-                }`}
-              >
-                <div className="text-xs font-bold tabular-nums">{toFaDigits(b.year)}</div>
-                <div
-                  className={`text-[9px] font-mono ${
-                    isSelected ? 'text-blue-100' : 'text-slate-400'
-                  }`}
-                >
-                  {b.bookletCode}
-                </div>
-                <div
-                  className={`text-[9px] tabular-nums ${
-                    isSelected ? 'text-blue-100' : 'text-slate-500 dark:text-slate-400'
-                  }`}
-                >
-                  {questionsPerYear[b.year] ?? 0} سؤال
-                </div>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* نوار فیلتر دروس به ترتیب شماره دفترچه */}
-        <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-[var(--card-outline)]">
-          <button
-            type="button"
-            onClick={() => {
-              setSelectedSection('all');
-              setActiveQuestionIndex(0);
-            }}
-            className={`px-3 py-1.5 rounded-[var(--card-radius-sm)] text-xs font-bold transition-colors cursor-pointer ${
-              selectedSection === 'all'
-                ? 'bg-slate-900 text-white dark:bg-white dark:text-slate-900'
-                : 'bg-[var(--paper)] text-slate-600 dark:text-slate-300'
-            }`}
-          >
-            همه دروس ({allQuestionsOfSelectedYear.length})
-          </button>
-
-          {currentBooklet.subjectRanges.map((range) => {
-            const isSelectedSec = selectedSection === range.sectionId;
-            const activeCoeff =
-              selectedBranch === 'business'
-                ? range.coeffBusiness
-                : selectedBranch === 'industrial'
-                ? range.coeffIndustrial
-                : range.coeffTechnology;
-
-            return (
-              <button
-                key={range.sectionId}
-                type="button"
-                onClick={() => {
-                  setSelectedSection(
-                    selectedSection === range.sectionId ? 'all' : range.sectionId
-                  );
-                  setActiveQuestionIndex(0);
-                }}
-                className={`px-2.5 py-1.5 rounded-[var(--card-radius-sm)] border text-xs transition-all cursor-pointer flex items-center gap-1.5 ${
-                  isSelectedSec
-                    ? 'bg-blue-600 text-white border-blue-500 font-bold'
-                    : activeCoeff === 0
-                    ? 'bg-slate-50/50 dark:bg-slate-900/40 border-[var(--card-outline)]/60 text-slate-400'
-                    : 'bg-[var(--paper)] border-[var(--card-outline)] text-slate-700 dark:text-slate-300 hover:border-blue-400'
-                }`}
-              >
-                <span>{range.title}</span>
-                <span
-                  className={`text-[10px] font-mono px-1 rounded ${
-                    isSelectedSec
-                      ? 'bg-white/20 text-white'
-                      : 'bg-slate-200/70 dark:bg-slate-700 text-slate-600 dark:text-slate-300'
-                  }`}
-                >
-                  س{range.fromQuestion}-{range.toQuestion} · ض{activeCoeff}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* نوار وضعیت کارنامه، تایمر آزمون، تغییر حالت نمایش و دانلود PDF */}
-        <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-[var(--card-outline)]">
-          {/* تغییر حالت نمایش */}
-          <div className="flex flex-wrap items-center gap-1.5">
-            {[
-              { id: 'simulator', label: 'شبیه‌ساز تعاملی', icon: Award },
-              { id: 'descriptive', label: 'پاسخنامه تشریحی یکجا', icon: BookOpen },
-              { id: 'pdf_split', label: 'دفترچه PDF اصلی', icon: Eye },
-            ].map((m) => {
-              const Icon = m.icon;
-              return (
-                <button
-                  key={m.id}
-                  type="button"
-                  onClick={() => setViewMode(m.id as any)}
-                  className={`px-3 py-1.5 rounded-[var(--card-radius-sm)] text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer ${
-                    viewMode === m.id
-                      ? 'bg-blue-600 text-white'
-                      : 'bg-[var(--paper)] text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
-                  }`}
-                >
-                  <Icon className="w-3.5 h-3.5" />
-                  <span>{m.label}</span>
-                </button>
-              );
-            })}
-
-            <button
-              type="button"
-              onClick={() => setShowBudgetTable((prev) => !prev)}
-              className="px-2.5 py-1.5 rounded-[var(--card-radius-sm)] bg-[var(--paper)] text-slate-600 dark:text-slate-300 text-xs font-medium flex items-center gap-1 cursor-pointer"
-            >
-              <span>جدول بودجه‌بندی</span>
-              {showBudgetTable ? (
-                <ChevronUp className="w-3.5 h-3.5" />
-              ) : (
-                <ChevronDown className="w-3.5 h-3.5" />
-              )}
-            </button>
-          </div>
-
-          {/* تایمر و اکشن‌های سریع */}
-          <div className="flex flex-wrap items-center gap-2">
-            {/* تایمر شبیه‌ساز کنکور */}
-            <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-slate-200/80 dark:border-slate-700 text-xs">
-              <Clock className="w-3.5 h-3.5 text-blue-500" />
-              <span className="font-mono font-bold tabular-nums text-slate-800 dark:text-slate-200">
-                {formatTimer(remainingSeconds)}
-              </span>
-              <button
-                type="button"
-                onClick={() => setIsTimerRunning((prev) => !prev)}
-                className="p-1 rounded bg-blue-600/15 text-blue-600 dark:text-blue-400 hover:bg-blue-600/25 cursor-pointer"
-                title={isTimerRunning ? 'توقف تایمر' : 'شروع تایمر جلسه کنکور'}
-              >
-                {isTimerRunning ? (
-                  <Pause className="w-3 h-3" />
-                ) : (
-                  <Play className="w-3 h-3 fill-current" />
-                )}
-              </button>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => onStartYearAdaptiveSession(selectedYear, selectedSection)}
-              className="px-3 py-1.5 rounded-[var(--card-radius-sm)] bg-blue-600/10 hover:bg-blue-600/20 text-blue-700 dark:text-blue-300 border border-blue-500/30 text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
-            >
-              <Play className="w-3 h-3 fill-current" />
-              <span>ارسال به مرور تطبیقی</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setViewMode(viewMode === 'pdf_split' ? 'simulator' : 'pdf_split')}
-              className="px-3 py-1.5 rounded-[var(--card-radius-sm)] bg-teal-700 hover:bg-teal-600 text-white text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
-              title="مشاهده نسخه رسمی دفترچه در محیط برنامه"
-            >
-              <FileText className="w-3.5 h-3.5" />
-              <span>{viewMode === 'pdf_split' ? 'بازگشت به سوالات' : `دفترچه رسمی ${selectedYear}`}</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={handleViewYearBookletSummary}
-              className="px-2.5 py-1.5 rounded-[var(--card-radius-sm)] bg-[var(--paper)] hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700 text-xs font-bold flex items-center gap-1 transition-colors cursor-pointer"
-              title="مشاهده پاسخنامه تشریحی و کلید در سامانه"
-            >
-              <FileText className="w-3.5 h-3.5 text-blue-500" />
-              <span className="hidden sm:inline">کلید و پاسخ تشریحی</span>
-            </button>
-          </div>
-        </div>
-
-        {/* جدول بازشونده جزئیات بودجه‌بندی و درصد هر درس */}
-        {showBudgetTable && (
-          <div className="pt-3 border-t border-[var(--card-outline)] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
-            {currentBooklet.subjectRanges.map((range) => {
-              const secStats = examScoreReport.sectionStats[range.sectionId];
-              const activeCoeff =
-                selectedBranch === 'business'
-                  ? range.coeffBusiness
-                  : selectedBranch === 'industrial'
-                  ? range.coeffIndustrial
-                  : range.coeffTechnology;
-
-              return (
-                <div
-                  key={range.sectionId}
-                  className="p-2.5 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] text-xs flex flex-col justify-between"
-                >
-                  <div className="flex items-center justify-between gap-1">
-                    <span className="font-bold text-slate-900 dark:text-white">
-                      {range.title}
-                    </span>
-                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-500/10 text-blue-700 dark:text-blue-300">
-                      ضریب {activeCoeff}
-                    </span>
-                  </div>
-                  <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1 tabular-nums">
-                    سؤال {range.fromQuestion} تا {range.toQuestion} دفترچه ({range.count} تست)
-                  </div>
-                  {secStats && secStats.answered > 0 && (
-                    <div className="mt-1.5 pt-1 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between text-[10px] tabular-nums">
-                      <span className="text-emerald-600 dark:text-emerald-400 font-bold">
-                        {secStats.correct} درست · {secStats.wrong} غلط
-                      </span>
-                      <span className="font-bold text-slate-800 dark:text-slate-200">
-                        {secStats.rawPercent}٪
-                      </span>
-                    </div>
-                  )}
-                </div>
-              );
-            })}
-          </div>
-        )}
-      </div>
-
       {/* نوار خلاصه کارنامه زنده + تخمین فوری رتبه و دانشگاه */}
       <div className="panel px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-xs">
         <div className="flex flex-wrap items-center gap-3 tabular-nums">
           <span className="text-slate-600 dark:text-slate-400">
-            پاسخ‌برگ {selectedYear}:{' '}
+            پاسخ‌برگ {yearsLabel}:{' '}
             <strong className="text-slate-900 dark:text-white">
-              {examScoreReport.totalAnswered} از {examScoreReport.totalQuestions}
+              {examScoreReport.totalAnswered} از {yearQuestions.length}
             </strong>
           </span>
           <span className="text-emerald-600 dark:text-emerald-400 font-bold">
@@ -637,14 +579,48 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
         </div>
       </div>
 
+      {viewMode === 'simulator' && answerSheetEnabled && yearQuestions.length > 0 && (
+        <details className="rounded-2xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+          <summary className="min-h-[44px] cursor-pointer text-xs font-bold text-slate-700 dark:text-slate-200">
+            پاسخ‌برگ کنکور {toFaDigits(selectedYear)} ·{' '}
+            {toFaDigits(Object.values(userAnswers).filter((answer) => answer !== null && answer !== undefined).length)} از{' '}
+            {toFaDigits(yearQuestions.length)} پاسخ‌داده
+          </summary>
+          <div className="pt-3">
+        <AnswerSheet
+          title={`پاسخ‌برگ کنکور ${toFaDigits(selectedYear)}`}
+          questions={yearQuestions.map((question) => ({
+            id: question.id,
+            number: question.bookletQuestionNumber,
+          }))}
+          answers={userAnswers}
+          flags={flaggedQuestions}
+          activeIndex={activeQuestionIndex}
+          onSelect={setActiveQuestionIndex}
+          onToggleFlag={(questionId) =>
+            setFlaggedQuestions((prev) => ({ ...prev, [questionId]: !prev[questionId] }))
+          }
+          revealed={Object.fromEntries(Object.keys(questionReveals).map((id) => [id, true]))}
+          correctOptions={Object.fromEntries(
+            Object.entries(questionReveals).map(([id, reveal]) => [
+              id,
+              (reveal.acceptedCorrectOptions ?? [reveal.correctOption])[0] ?? null,
+            ]),
+          )}
+        />
+          </div>
+        </details>
+      )}
+
       {/* ۲. حالت اول: شبیه‌ساز تعاملی گام‌به‌گام به ترتیب شماره دفترچه */}
       {viewMode === 'simulator' && currentQuestion && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
-          {/* ستون سمت راست: ناوبری شماره‌های دفترچه */}
+          {/* ناوبری قدیمی فقط وقتی پاسخ‌برگ تازه خاموش است؛ دو پاسخ‌برگ هم‌زمان نشان داده نمی‌شود. */}
+          {!answerSheetEnabled && (
           <div className="lg:col-span-4 panel p-4 space-y-3">
             <div className="flex items-center justify-between">
               <h3 className="text-xs font-bold text-slate-900 dark:text-white">
-                پاسخ‌برگ کنکور {selectedYear} (به ترتیب دفترچه)
+                پاسخ‌برگ کنکور {yearsLabel} (به ترتیب دفترچه)
               </h3>
               <span className="text-[11px] text-slate-500 tabular-nums">
                 {yearQuestions.length} سؤال
@@ -697,9 +673,10 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
               })}
             </div>
           </div>
+          )}
 
           {/* ستون سمت چپ: کارت سؤال فعال + منبع دقیق طرح سؤال + پاسخ تشریحی کامل */}
-          <div className="lg:col-span-8 panel p-5 sm:p-6 space-y-5">
+          <div className={`${answerSheetEnabled ? 'lg:col-span-12' : 'lg:col-span-8'} panel p-5 sm:p-6 space-y-5`}>
             {/* نوار شناسنامه سؤال در دفترچه */}
             <div className="flex flex-wrap items-center justify-between gap-2 pb-3.5 border-b border-[var(--card-outline)]">
               <div className="flex flex-wrap items-center gap-2">
@@ -935,6 +912,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
                 {/* نمودار مفهومی وکتوری متناسب با موضوع سوال */}
                 <TopicDiagramVisualizer
+                  courseId={currentQuestion.courseSectionId}
                   nodeId={currentQuestion.nodeId}
                   topic={`${currentQuestion.courseSectionTitle} ${currentQuestion.text} ${currentQuestion.designedFromTextbook}`}
                 />
@@ -1058,6 +1036,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
                   {/* نمودار مفهومی وکتوری کم‌حجم مرتبط با سوال */}
                   <TopicDiagramVisualizer
+                    courseId={q.courseSectionId}
                     nodeId={q.nodeId}
                     topic={`${q.courseSectionTitle} ${q.text} ${q.designedFromTextbook}`}
                   />

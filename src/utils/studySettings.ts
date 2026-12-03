@@ -30,6 +30,8 @@ export interface StudySettings {
   secondaryGoal: SecondaryGoal | null;
   capacity: StudyCapacity;
   weeklyHours: number;
+  /** بودجهٔ دقیقهٔ روزانه؛ برنامه‌ریز و خانه از همین عدد می‌خوانند. */
+  dailyMinutes: number;
   /** سقف کارت هر جلسهٔ مرور؛ صفر یا مقدار نامعتبر به پیش‌فرض برمی‌گردد. */
   reviewCap: number;
   reminder: ReminderSettings;
@@ -50,9 +52,16 @@ export const DEFAULT_STUDY_SETTINGS: StudySettings = {
   secondaryGoal: null,
   capacity: 'normal',
   weeklyHours: 20,
+  dailyMinutes: 45,
   reviewCap: 20,
   reminder: DEFAULT_REMINDER,
 };
+
+export function normalizeDailyMinutes(value: unknown): number {
+  const numeric = Number(value);
+  if (!Number.isFinite(numeric) || numeric <= 0) return DEFAULT_STUDY_SETTINGS.dailyMinutes;
+  return Math.min(720, Math.max(5, Math.round(numeric)));
+}
 
 export const REVIEW_CAP_OPTIONS = [10, 20, 30, 50] as const;
 
@@ -79,6 +88,7 @@ export function loadStudySettings(): StudySettings {
     return {
       ...DEFAULT_STUDY_SETTINGS,
       ...parsed,
+      dailyMinutes: normalizeDailyMinutes(parsed.dailyMinutes),
       reviewCap: normalizeReviewCap(parsed.reviewCap),
       reminder: { ...DEFAULT_REMINDER, ...(parsed.reminder ?? {}) },
     };

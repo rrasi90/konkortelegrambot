@@ -2,9 +2,19 @@
 @import "./styles/design-tokens.css";
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* دستخط (Dastkhat) — نسخهٔ FaNum با عددهای فارسی، مجوز OFL 1.1 */
+@font-face {
+  font-family: 'Dastkhat FaNum';
+  src: url('./assets/fonts/DastkhatFaNum-Variable.woff2') format('woff2-variations'),
+       url('./assets/fonts/DastkhatFaNum-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
-  --font-sans: 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-mono: 'Vazirmatn FD', 'Vazirmatn', ui-monospace, SFMono-Regular, monospace;
+  --font-sans: 'Dastkhat FaNum', 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Dastkhat FaNum', ui-monospace, SFMono-Regular, monospace;
 
   /* Primary: Focus Teal — یک اکسنت اقدام، هم‌خانواده با ael.html */
   --color-blue-50: #e9f7f2;
@@ -61,7 +71,7 @@
   --highlight: #b97d16;
   --focus-ring: rgba(185, 125, 22, 0.75);
 
-  font-family: 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Dastkhat FaNum', 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .dark {
@@ -83,8 +93,7 @@
   select,
   textarea,
   svg text {
-    font-family: 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif !important;
-    font-feature-settings: "ss01";
+    font-family: 'Dastkhat FaNum', 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif !important;
     font-variant-numeric: tabular-nums;
   }
 
@@ -1052,36 +1061,19 @@
   display: none;
 }
 
-/* نوار تب افقی با محو شدن لبه‌ها و اسکرول روان در موبایل */
+/* نوار تب بدون اسکرول افقی: در چند ردیف می‌شکند تا هیچ گزینه‌ای پنهان نماند */
 .tab-strip {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.375rem;
-  overflow-x: auto;
-  scrollbar-width: none;
-  scroll-snap-type: x proximity;
-  padding-bottom: 2px;
   width: 100%;
   max-width: 100%;
-  -webkit-overflow-scrolling: touch;
-}
-
-.tab-strip::-webkit-scrollbar {
-  display: none;
-}
-
-/* محو شدن لبهٔ چپ نوار تب تا کاربر بفهمد تب دیگری هم وجود دارد */
-@media (max-width: 640px) {
-  .tab-strip {
-    mask-image: linear-gradient(to left, #000 calc(100% - 20px), transparent);
-    -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 20px), transparent);
-    padding-inline-end: 1.25rem;
-  }
 }
 
 .tab-strip > * {
-  flex: 0 0 auto;
-  scroll-snap-align: start;
+  flex: 0 1 auto;
+  max-width: 100%;
 }
 
 .reading-surface {

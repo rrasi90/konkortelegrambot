@@ -200,6 +200,20 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
           </div>
         )}
         <label className="field-label">
+          بودجهٔ دقیقهٔ روزانه
+          <input
+            type="number"
+            min={5}
+            max={720}
+            step={5}
+            value={settings.dailyMinutes}
+            onChange={(event) =>
+              update({ dailyMinutes: Math.max(5, Math.min(720, Number(event.target.value) || 5)) })
+            }
+            className="field-input mt-1"
+          />
+        </label>
+        <label className="field-label">
           ظرفیت امروز
           <select
             value={settings.capacity}
