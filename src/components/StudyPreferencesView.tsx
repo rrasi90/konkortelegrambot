@@ -117,18 +117,22 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
 
   return (
     <div className="max-w-xl mx-auto space-y-4 my-4">
-      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+      <div className="panel p-4">
         <h1 className="text-base font-extrabold text-slate-900 dark:text-white">هدف دوم و ظرفیت</h1>
         <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-slate-400">
           هدف اصلی از آنبوردینگ خوانده می‌شود. هدف دوم اختیاری است و فقط وقتی ظرفیت کافی باشد برنامهٔ کامل می‌گیرد.
         </p>
-        <div className="mt-3 rounded-xl bg-slate-50 dark:bg-slate-950 px-3 py-2 text-xs leading-5 text-slate-600 dark:text-slate-300">
-          هدف اصلی: {onboarding ? `${onboarding.level === 'phd' ? 'دکتری' : 'ارشد'} · ${primaryLabel}` : 'هنوز ثبت نشده'}
+        <div className="mt-3 rounded-[var(--card-radius-sm)] bg-[var(--paper)] px-3 py-2 text-xs leading-5 text-slate-600 dark:text-slate-300">
+          هدف اصلی: {onboarding
+            ? onboarding.level === 'phd'
+              ? 'دکتری تخصصی'
+              : `ارشد · ${primaryLabel}`
+            : 'هنوز ثبت نشده'}
           {onboarding?.examDate ? ` · ${onboarding.examDate}` : ''}
         </div>
       </div>
 
-      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-3">
+      <div className="panel p-4 space-y-3">
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
             <Target className="w-4 h-4 text-emerald-600" /> هدف دوم
@@ -136,7 +140,7 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
           <button
             type="button"
             onClick={() => update({ secondaryGoal: secondary ? null : { level: 'arshad', track: 'business', examDate: null, weeklyShare: 30 } })}
-            className={`rounded-full px-3 py-1.5 text-xs font-bold cursor-pointer ${secondary ? 'bg-emerald-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}`}
+            className={`min-h-[44px] rounded-full px-3 text-xs font-bold cursor-pointer ${secondary ? 'bg-[var(--brand)] text-white' : 'bg-[var(--paper)] text-slate-600 dark:text-slate-300'}`}
           >
             {secondary ? 'فعال' : 'خاموش'}
           </button>
@@ -144,18 +148,18 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
         {secondary && (
           <div className="space-y-3">
             <div className="grid grid-cols-2 gap-2">
-              <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+              <label className="field-label">
                 مقطع
                 <select
                   value={secondary.level}
                   onChange={(event) => update({ secondaryGoal: { ...secondary, level: event.target.value as 'arshad' | 'phd' } })}
-                  className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+                  className="field-input mt-1"
                 >
                   <option value="arshad">کارشناسی ارشد</option>
                   <option value="phd">دکتری</option>
                 </select>
               </label>
-              <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+              <label className="field-label">
                 سهم هفتگی: {secondary.weeklyShare}٪
                 <input
                   type="range"
@@ -164,48 +168,48 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
                   step={5}
                   value={secondary.weeklyShare}
                   onChange={(event) => update({ secondaryGoal: { ...secondary, weeklyShare: Number(event.target.value) } })}
-                  className="mt-2 w-full accent-emerald-600"
+                  className="mt-2 w-full accent-[var(--brand)]"
                 />
               </label>
             </div>
             {secondary.level === 'arshad' && (
-              <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+              <label className="field-label">
                 گرایش
                 <select
                   value={secondary.track}
                   onChange={(event) => update({ secondaryGoal: { ...secondary, track: event.target.value } })}
-                  className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+                  className="field-input mt-1"
                 >
                   {ARSHAD_TRACKS.map((track) => <option key={track.id} value={track.id}>{track.title}</option>)}
                 </select>
               </label>
             )}
-            <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+            <label className="field-label">
               تاریخ آزمون هدف دوم (اختیاری)
               <input
                 type="date"
                 value={secondary.examDate ?? ''}
                 onChange={(event) => update({ secondaryGoal: { ...secondary, examDate: event.target.value || null } })}
                 dir="ltr"
-                className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+                className="field-input mt-1"
               />
             </label>
-            <p className="rounded-xl bg-amber-500/10 border border-amber-500/20 px-3 py-2 text-[11px] leading-5 text-amber-700 dark:text-amber-300">
+            <p className="rounded-[var(--card-radius-sm)] bg-amber-500/10 border border-amber-500/20 px-3 py-2 text-[11px] leading-5 text-amber-700 dark:text-amber-300">
               اگر ظرفیت کم باشد، هدف دوم به «حالت نگه‌داری» می‌رود: یک جلسهٔ کوتاه در هفته، نه برنامهٔ کامل.
             </p>
           </div>
         )}
-        <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+        <label className="field-label">
           ظرفیت امروز
           <select
             value={settings.capacity}
             onChange={(event) => update({ capacity: event.target.value as StudyCapacity })}
-            className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+            className="field-input mt-1"
           >
-            {CAPACITY_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label} — {option.hint}</option>)}
+            {CAPACITY_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}، {option.hint}</option>)}
           </select>
         </label>
-        <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+        <label className="field-label">
           ساعت مطالعهٔ هفتگی
           <input
             type="number"
@@ -213,15 +217,15 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
             max={80}
             value={settings.weeklyHours}
             onChange={(event) => update({ weeklyHours: Math.max(2, Math.min(80, Number(event.target.value) || 2)) })}
-            className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+            className="field-input mt-1"
           />
         </label>
-        <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+        <label className="field-label">
           سقف کارت در هر جلسهٔ مرور
           <select
             value={settings.reviewCap}
             onChange={(event) => update({ reviewCap: Number(event.target.value) })}
-            className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+            className="field-input mt-1"
           >
             {REVIEW_CAP_OPTIONS.map((cap) => (
               <option key={cap} value={cap}>{cap} کارت</option>
@@ -230,7 +234,7 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
         </label>
       </div>
 
-      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-3">
+      <div className="panel p-4 space-y-3">
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
             <Bell className="w-4 h-4 text-emerald-600" /> یادآور روزانه
@@ -238,13 +242,13 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
           <button
             type="button"
             onClick={() => updateReminder({ enabled: !settings.reminder.enabled })}
-            className={`rounded-full px-3 py-1.5 text-xs font-bold cursor-pointer ${settings.reminder.enabled ? 'bg-emerald-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}`}
+            className={`min-h-[44px] rounded-full px-3 text-xs font-bold cursor-pointer ${settings.reminder.enabled ? 'bg-[var(--brand)] text-white' : 'bg-[var(--paper)] text-slate-600 dark:text-slate-300'}`}
           >
             {settings.reminder.enabled ? 'روشن' : 'خاموش'}
           </button>
         </div>
         <div className="grid grid-cols-2 gap-2">
-          <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+          <label className="field-label">
             ساعت ارسال
             <input
               type="time"
@@ -252,38 +256,38 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
               value={settings.reminder.timeLocal}
               onChange={(event) => updateReminder({ timeLocal: event.target.value })}
               dir="ltr"
-              className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+              className="field-input mt-1"
             />
           </label>
-          <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+          <label className="field-label">
             منطقهٔ زمانی
             <input
               value={settings.reminder.timezone}
               onChange={(event) => updateReminder({ timezone: event.target.value })}
               dir="ltr"
-              className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+              className="field-input mt-1"
             />
           </label>
         </div>
         <div className="grid grid-cols-2 gap-2">
-          <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+          <label className="field-label">
             شروع سکوت
             <input
               type="time"
               value={settings.reminder.quietStart}
               onChange={(event) => updateReminder({ quietStart: event.target.value })}
               dir="ltr"
-              className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+              className="field-input mt-1"
             />
           </label>
-          <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
+          <label className="field-label">
             پایان سکوت
             <input
               type="time"
               value={settings.reminder.quietEnd}
               onChange={(event) => updateReminder({ quietEnd: event.target.value })}
               dir="ltr"
-              className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
+              className="field-input mt-1"
             />
           </label>
         </div>
@@ -303,7 +307,7 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
                       ? settings.reminder.weekdays.filter((value) => value !== day)
                       : [...settings.reminder.weekdays, day].sort(),
                   })}
-                  className={`rounded-lg px-2.5 py-1.5 text-xs font-bold cursor-pointer ${active ? 'bg-emerald-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-300'}`}
+                  className={`min-h-[44px] rounded-[var(--card-radius-xs)] px-3 text-xs font-bold cursor-pointer ${active ? 'bg-[var(--brand)] text-white' : 'bg-[var(--paper)] text-slate-500 dark:text-slate-300'}`}
                 >
                   {WEEKDAY_LABELS[day]}
                 </button>
@@ -316,7 +320,7 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
             type="button"
             onClick={handleSave}
             disabled={saving}
-            className="flex-1 rounded-xl bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 px-4 py-3 text-sm font-extrabold text-white cursor-pointer"
+            className="cta flex-1 disabled:opacity-50"
           >
             {saving ? 'در حال ذخیره…' : 'ذخیرهٔ تنظیمات'}
           </button>
@@ -324,15 +328,15 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
             type="button"
             onClick={handleTest}
             disabled={testing}
-            className="rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-3 text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer disabled:opacity-50"
+            className="min-h-[48px] rounded-[14px] border border-slate-200 px-4 text-xs font-bold text-slate-700 dark:border-slate-700 dark:text-slate-200 cursor-pointer disabled:opacity-50"
           >
             {testing ? 'ارسال…' : 'پیام آزمایشی'}
           </button>
         </div>
-        {notice && <div className={`rounded-xl border px-3 py-2 text-xs leading-5 ${statusClass(notice.ok)}`}>{notice.text}</div>}
+        {notice && <div className={`rounded-[var(--card-radius-sm)] border px-3 py-2 text-xs leading-5 ${statusClass(notice.ok)}`}>{notice.text}</div>}
       </div>
 
-      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-3">
+      <div className="panel p-4 space-y-3">
         <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
           <MessageSquare className="w-4 h-4 text-emerald-600" /> پیام به ادمین
         </div>
@@ -344,29 +348,29 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
           onChange={(event) => { setMessage(event.target.value); setMessageState('idle'); }}
           rows={3}
           placeholder="پیام کوتاه و مشخص بنویس."
-          className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-sm text-slate-900 dark:text-slate-100"
+          className="field-input"
         />
         <button
           type="button"
           onClick={handleMessage}
           disabled={messageState === 'sending'}
-          className="w-full rounded-xl border border-emerald-600/40 bg-emerald-600/10 px-4 py-2.5 text-xs font-bold text-emerald-700 dark:text-emerald-300 cursor-pointer disabled:opacity-50"
+          className="w-full rounded-[var(--card-radius-sm)] border border-emerald-600/40 bg-emerald-600/10 px-4 py-2.5 text-xs font-bold text-emerald-700 dark:text-emerald-300 cursor-pointer disabled:opacity-50"
         >
           {messageState === 'sending' ? 'در حال ارسال…' : 'ارسال پیام'}
         </button>
         {messageState === 'sent' && (
-          <div className="flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-700 dark:text-emerald-300">
+          <div className="flex items-center gap-2 rounded-[var(--card-radius-sm)] border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-700 dark:text-emerald-300">
             <CheckCircle2 className="w-4 h-4" /> پیام ثبت شد. پاسخ در تلگرام می‌آید.
           </div>
         )}
         {messageState === 'error' && (
-          <div className="rounded-xl border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs text-rose-700 dark:text-rose-300">
+          <div className="rounded-[var(--card-radius-sm)] border border-rose-500/30 bg-rose-500/10 px-3 py-2 text-xs text-rose-700 dark:text-rose-300">
             پیام فرستاده نشد؛ اتصال یا متن را بررسی کن.
           </div>
         )}
       </div>
 
-      <div className="flex items-start gap-2 rounded-xl border border-slate-200 dark:border-slate-800 px-3 py-2 text-[11px] leading-5 text-slate-500 dark:text-slate-400">
+      <div className="flex items-start gap-2 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] px-3 py-2 text-[11px] leading-5 text-slate-500 dark:text-slate-400">
         <CalendarDays className="w-4 h-4 shrink-0 mt-0.5" />
         یادآور حداکثر یک پیام در روز می‌فرستد و در ساعات سکوت ارسال نمی‌کند. خاموش‌کردن فوری است.
       </div>

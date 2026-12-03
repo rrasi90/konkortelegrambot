@@ -1,6 +1,5 @@
 import React, { useState, useMemo } from 'react';
 import { gradeAnswerOnServer } from '../lib/serverGrading';
-import { SectionHeader } from './ui';
 import type { KonkorCourseSectionId } from '../data/yearlyKonkorExams';
 import type { KnowledgeNode, QuestionItem, InteractiveLesson } from '../data/konkorData';
 import {
@@ -19,6 +18,7 @@ import { ChapterCardStudy } from './ChapterCardStudy';
 import { getLessonDeepDive, getDeepDiveWordCount } from '../data/lessonDeepDives';
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
 import { MathText } from './MathText';
+import { toFaDigits } from '../utils/persianDigits';
 import { LessonDeepDivePanel } from './LessonDeepDivePanel';
 import {
   BookOpen,
@@ -49,8 +49,24 @@ interface SubjectDedicatedHubViewProps {
 
 type SubjectSubTab = 'lessons' | 'books' | 'concepts_diagrams' | 'questions';
 
+// گروه‌بندی فهرست مطالعه، هم‌راستا با صفحهٔ مطالعهٔ ael.html
+const STUDY_GROUPS: { title: string; ids: KonkorCourseSectionId[] }[] = [
+  {
+    title: 'دروس مفهومی',
+    ids: ['islamic', 'management_theories', 'marketing', 'human_resources', 'entrepreneurship'],
+  },
+  {
+    title: 'دروس کمی و تحلیلی',
+    ids: ['economics', 'math_stats', 'operations_research', 'production', 'accounting', 'financial_management', 'investment_risk'],
+  },
+  {
+    title: 'دروس عمومی و تخصصی',
+    ids: ['english', 'public_finance', 'transportation', 'business_transportation'],
+  },
+];
+
 export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = ({
-  initialSubjectId = 'islamic',
+  initialSubjectId,
   nodes,
   lessons,
   questions,
@@ -59,7 +75,12 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
   onOpenLesson,
   onRecordMistake,
 }) => {
-  const [selectedSubjectId, setSelectedSubjectId] = useState<KonkorCourseSectionId>(initialSubjectId);
+  const [selectedSubjectId, setSelectedSubjectId] = useState<KonkorCourseSectionId>(
+    initialSubjectId ?? SUBJECT_COURSE_DEFINITIONS[0].id
+  );
+  const [hubView, setHubView] = useState<'list' | 'hub'>(initialSubjectId ? 'hub' : 'list');
+  const [listSearch, setListSearch] = useState('');
+  const [listFilter, setListFilter] = useState<'all' | 'lessons' | 'books'>('all');
   const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; explanation: string; trapNote: string }>>({});
 
   const [activeSubTab, setActiveSubTab] = useState<SubjectSubTab>('books');
@@ -168,61 +189,132 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
   const activeDive = activeNodeId ? getLessonDeepDive(activeNodeId) : null;
   const activeDiveWords = activeDive ? getDeepDiveWordCount(activeDive) : 0;
 
+  const listGroups = useMemo(() => {
+    const query = listSearch.trim();
+    return STUDY_GROUPS.map((group) => ({
+      title: group.title,
+      items: group.ids
+        .map((id) => SUBJECT_COURSE_DEFINITIONS.find((subject) => subject.id === id))
+        .filter((subject): subject is SubjectCourseDefinition => Boolean(subject))
+        .filter((subject) => {
+          if (!query) return true;
+          const book = getBooksForCourseSection(subject.id)[0];
+          return [
+            subject.shortTitle,
+            subject.title,
+            subject.badge,
+            book?.bookTitle ?? '',
+            book?.authors ?? '',
+          ].some((value) => value.includes(query));
+        })
+        .map((subject) => {
+          const book = getBooksForCourseSection(subject.id)[0];
+          return {
+            subject,
+            bookTitle: book?.bookTitle ?? '',
+            chapterCount: book ? getBookChapters(book.id).length : 0,
+          };
+        }),
+    })).filter((group) => group.items.length > 0);
+  }, [listSearch]);
+
+  const openSubject = (subjectId: KonkorCourseSectionId) => {
+    setSelectedSubjectId(subjectId);
+    setActiveNodeId(null);
+    setStudyChapterId(null);
+    setHubView('hub');
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  if (hubView === 'list') {
+    return (
+      <div className="space-y-4 pb-20 w-full min-w-0 overflow-x-hidden">
+        <div className="space-y-2">
+          <label htmlFor="subject-search" className="sr-only">
+            جست‌وجوی درس، مبحث یا کتاب مرجع
+          </label>
+          <input
+            id="subject-search"
+            type="search"
+            className="search-input"
+            placeholder="جست‌وجوی درس، مبحث یا کتاب مرجع…"
+            value={listSearch}
+            onChange={(event) => setListSearch(event.target.value)}
+          />
+          <div className="tab-strip pt-1" role="group" aria-label="فیلتر فهرست مطالعه">
+            {([
+              { id: 'all', label: 'همه دروس' },
+              { id: 'lessons', label: 'درس‌نامه‌ها' },
+              { id: 'books', label: 'کتاب و فلش‌کارت' },
+            ] as const).map((filter) => (
+              <button
+                key={filter.id}
+                type="button"
+                data-active={listFilter === filter.id}
+                onClick={() => setListFilter(filter.id)}
+                className="seg-pill min-h-[40px]"
+              >
+                {filter.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {listGroups.map((group) => (
+          <section key={group.title} className="space-y-2">
+            <div className="flex items-center justify-between px-1">
+              <h2 className="text-sm font-bold text-slate-600 dark:text-slate-300">{group.title}</h2>
+              <span className="text-xs text-slate-500 dark:text-slate-400">
+                {toFaDigits(group.items.length)} درس
+              </span>
+            </div>
+            {group.items.map(({ subject, bookTitle, chapterCount }) => (
+              <button
+                key={subject.id}
+                type="button"
+                data-subject={subject.id}
+                onClick={() => openSubject(subject.id)}
+                className="ael-row-card min-h-[64px]"
+              >
+                <span className="subj-dot" aria-hidden="true" />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-sm font-extrabold text-slate-900 dark:text-white">
+                    {subject.shortTitle}
+                  </span>
+                  <span className="block truncate text-xs text-slate-500 dark:text-slate-400">
+                    {listFilter === 'books' && bookTitle
+                      ? bookTitle
+                      : subject.primaryAuthor.split(' (')[0]}
+                  </span>
+                </span>
+                <span className="flex shrink-0 items-center gap-1 text-xs font-bold text-slate-500 dark:text-slate-400">
+                  {chapterCount > 0 ? `${toFaDigits(chapterCount)} فصل` : 'بدون فصل'}
+                  <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                </span>
+              </button>
+            ))}
+          </section>
+        ))}
+
+        {listGroups.length === 0 && (
+          <p className="pt-8 text-center text-sm text-slate-500 dark:text-slate-400">
+            درسی با این جست‌وجو پیدا نشد.
+          </p>
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-6 pb-20 w-full min-w-0 overflow-x-hidden">
-      <SectionHeader title="مطالعهٔ تفکیکی درس‌به‌درس" accent="var(--ael-accent-purple)" />
-      {/* ۱. نوار هوشمند و ریسپانسیو انتخاب درس (۸ درس رسمی کنکور مدیریت) */}
-      <div className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border border-slate-200/80 dark:border-slate-800 rounded-3xl p-4 sm:p-5 shadow-xs space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <div className="inline-flex items-center gap-1.5 text-[11px] font-bold text-blue-700 dark:text-blue-300 bg-blue-500/10 border border-blue-500/20 px-2.5 py-0.5 rounded-lg mb-1">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>مطالعهٔ تفکیکی و ۳۶۰ درجه درس‌به‌درس</span>
-            </div>
-            <h1 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Layers className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-              <span>درس مورد نظر خود را برای مطالعهٔ جامع انتخاب کنید</span>
-            </h1>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-              با انتخاب هر درس، تمام آموزش‌ها، کتب مرجع، مفاهیم طلایی و تست‌های کنکور (ارشد و دکتری) منحصراً برای همان درس نمایش داده می‌شود.
-            </p>
-          </div>
-          <span className="text-[11px] font-bold px-3 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-            ۸ درس تخصصی کنکور
-          </span>
-        </div>
-
-        {/* لیست افقی و اسکرول‌پذیر ۸ درس */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 pt-1">
-          {SUBJECT_COURSE_DEFINITIONS.map((s) => {
-            const isSelected = s.id === selectedSubjectId;
-            return (
-              <button
-                key={s.id}
-                type="button"
-                onClick={() => {
-                  setSelectedSubjectId(s.id);
-                  setActiveNodeId(null);
-                  setStudyChapterId(null);
-                }}
-                data-subject={s.id}
-                className={`p-2.5 sm:p-3 rounded-xl border text-right transition-transform active:scale-[0.99] motion-reduce:active:scale-100 cursor-pointer flex flex-col justify-between gap-2 ${
-                  isSelected
-                    ? 'bg-[var(--subject-solid)] text-[var(--subject-on-solid)] border-[var(--subject-line)]'
-                    : 'bg-[var(--subject-soft)] text-[color:var(--subject-text)] border-[color:var(--subject-line)] hover:bg-[var(--subject-soft)]'
-                }`}
-              >
-                <div className="text-xs font-bold leading-tight">{s.shortTitle}</div>
-                <div className="flex items-center justify-between text-[10px] pt-1 border-t border-current/15">
-                  <span>{s.questionCountInExam.split(' ')[0]} سؤال</span>
-                  <span className="opacity-80 text-[9px] truncate max-w-[60px]">{s.englishTitle.split(' ')[0]}</span>
-                </div>
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
+      <button
+        type="button"
+        onClick={() => setHubView('list')}
+        className="ael-row-card min-h-[44px] justify-start gap-2 text-xs font-bold text-slate-700 dark:text-slate-200"
+      >
+        <ChevronLeft className="h-4 w-4 rotate-180" aria-hidden="true" />
+        بازگشت به فهرست دروس
+      </button>
       {/* ۲. هدر فشردهٔ درس انتخابی؛ رنگ درس فقط روی نوار و چیپ می‌ماند */}
       <div
         data-subject={currentSubject.id}

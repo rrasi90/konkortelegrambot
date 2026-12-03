@@ -1,54 +1,80 @@
 /* AEL Design Tokens — SINGLE SOURCE OF TRUTH
-   مرجع: docs/design/AEL_VISUAL_LANGUAGE_SPEC.md
+   مرجع: زبان بصری ael.html (تأیید مالک) + docs/design/AEL_VISUAL_LANGUAGE_SPEC.md
    مصرف‌کننده‌ها:
      - React/Vite: از طریق @import در src/index.css
-     - Mini App (static): کپی همگام در apps/miniapp/design-tokens.css
-       (سورس کانویکال همین فایل است؛ در صورت تغییر، کپی مینی‌اپ باید همان شود)
-   قانون: Warm Charcoal دائمی برای Mini App؛ هرگز با prefers-color-scheme روشن نمی‌شود.
+     - Mini App: همان باندل بیلدشده از src (sync:miniapp)
+   قانون: تم تیرهٔ پیش‌فرض Slate سرد است؛ تم روشن Paper گرم.
    اعداد: ارقام فارسی در HTML/JS، نه در این فایل. */
 
 :root {
-  /* Background */
-  --app-bg: #1b1a17;
-  --app-bg-deep: #141312;
+  /* Background — Paper گرم (تم روشن) */
+  --app-bg: #f6f4ee;
+  --app-bg-deep: #ece9e0;
 
-  /* Surfaces (Warm Charcoal ده) */
-  --ael-surface-primary: #262524;
-  --ael-surface-secondary: #2e2d2b;
-  --ael-surface-elevated: #3a3937;
+  /* Surfaces */
+  --ael-surface-primary: #fdfdfb;
+  --ael-surface-secondary: #ece9e0;
+  --ael-surface-elevated: #ffffff;
 
   /* Borders */
-  --ael-border-subtle: rgba(255, 255, 255, 0.07);
-  --ael-border-active: rgba(255, 255, 255, 0.14);
+  --ael-border-subtle: rgba(25, 30, 38, 0.1);
+  --ael-border-active: rgba(25, 30, 38, 0.22);
 
   /* Text */
-  --ael-text-primary: #f4f3f1;
-  --ael-text-secondary: #b1b0b0;
-  --ael-text-muted: #7a7a7c;
+  --ael-text-primary: #191e26;
+  --ael-text-secondary: #525b69;
+  --ael-text-muted: #747d8c;
 
   /* Accents — معنای ثابت:
-     teal = اقدام اصلی / مرور امروز
+     teal = اقدام اصلی / مرور امروز (Focus Teal)
      blue = آزمون
      purple = مرور / FSRS
      green = تسلط / صحیح
-     amber = هشدار / دفتر خطا
+     amber = هشدار / طلای گرم (streak و توجه)
      orange = رویداد / کوییز شبانه */
-  --ael-accent-teal: #36c4bd;
-  --ael-accent-blue: #658ff2;
-  --ael-accent-purple: #9274dc;
-  --ael-accent-green: #55b995;
-  --ael-accent-amber: #d6a45f;
-  --ael-accent-orange: #dc805d;
+  --ael-accent-teal: #0e8a6e;
+  --ael-accent-blue: #2563eb;
+  --ael-accent-purple: #7c3aed;
+  --ael-accent-green: #15803d;
+  --ael-accent-amber: #b0770f;
+  --ael-accent-orange: #c2410c;
 
-  /* Radius (4px Grid) */
-  --radius-card-lg: 24px;
-  --radius-card-md: 20px;
-  --radius-card-sm: 16px;
+  /* Radius (ael.html: کارت ۱۸، کوچک ۱۲، شیت ۲۲، pill) */
+  --radius-card-lg: 22px;
+  --radius-card-md: 18px;
+  --radius-card-sm: 12px;
   --radius-pill: 999px;
 
   /* Elevation — Shadow نرم + Border ظریف + اختلاف روشنایی */
-  --ael-shadow-card: 0 8px 24px rgba(0, 0, 0, 0.28);
-  --ael-shadow-raised: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --ael-shadow-card: 0 1px 2px rgba(25, 30, 38, 0.05);
+  --ael-shadow-raised: 0 12px 32px rgba(25, 30, 38, 0.16);
+
+  /* =========================================================
+     مقیاس کارت (۲۰۲۶) — سه شعاع، یک پدینگ، سه سطح ارتفاع
+     کارت ۱۸ / داخلی ۱۲ / ریز ۸ / شیت ۲۲ / pill
+     ========================================================= */
+  --card-radius: 18px;
+  --card-radius-sm: 12px;
+  --card-radius-xs: 8px;
+  --card-radius-sheet: 22px;
+  --card-pad: 16px;
+  --card-pad-sm: 12px;
+  --card-gap: 12px;
+
+  --card-outline: rgba(25, 30, 38, 0.1);
+  --card-outline-hover: rgba(14, 138, 110, 0.42);
+  --card-el-1: 0 1px 2px rgba(25, 30, 38, 0.05);
+  --card-el-2: 0 8px 20px -14px rgba(25, 30, 38, 0.32);
+  --card-lift: -2px;
+
+  /* گرادیان‌های کارت — فقط از فیروزه‌ای برند و کهربای گرم */
+  --card-sheen: linear-gradient(158deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0) 58%);
+  --card-sheen-brand: linear-gradient(152deg, rgba(14, 138, 110, 0.14), rgba(14, 138, 110, 0) 64%);
+  --card-edge: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  --grad-cta: linear-gradient(145deg, #2bb695, #0e8a6e 58%, #0b6f59);
+  --grad-progress: linear-gradient(90deg, #0e8a6e, #3ec9a7);
+  --grad-dock: linear-gradient(155deg, rgba(253, 253, 251, 0.95), rgba(236, 233, 224, 0.92));
+  --grad-gold: linear-gradient(145deg, #f2d694, #e4b963 58%, #cf9c3c);
 
   /* Typography */
   --ael-font: 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -63,9 +89,50 @@
   --ael-space-8: 32px;
 }
 
+/* تم تیره — Slate سرد (پیش‌فرض مینی‌اپ) */
+.dark {
+  --app-bg: #12151a;
+  --app-bg-deep: #0c0e12;
+
+  --ael-surface-primary: #1b1f27;
+  --ael-surface-secondary: #252a34;
+  --ael-surface-elevated: #303643;
+
+  --ael-border-subtle: rgba(255, 255, 255, 0.08);
+  --ael-border-active: rgba(255, 255, 255, 0.16);
+
+  --ael-text-primary: #e5e9f0;
+  --ael-text-secondary: #a6aebc;
+  --ael-text-muted: #747d8c;
+
+  --ael-accent-teal: #3ec9a7;
+  --ael-accent-blue: #60a5fa;
+  --ael-accent-purple: #a78bfa;
+  --ael-accent-green: #4cc38a;
+  --ael-accent-amber: #e4b963;
+  --ael-accent-orange: #e08a5a;
+
+  --ael-shadow-card: 0 8px 24px rgba(0, 0, 0, 0.3);
+  --ael-shadow-raised: 0 12px 32px rgba(0, 0, 0, 0.45);
+
+  /* در تیره ارتفاع با روشنایی سطح بیان می‌شود، نه سایه */
+  --card-outline: rgba(255, 255, 255, 0.08);
+  --card-outline-hover: rgba(62, 201, 167, 0.42);
+  --card-el-1: 0 1px 0 rgba(255, 255, 255, 0.03);
+  --card-el-2: 0 12px 26px -18px rgba(0, 0, 0, 0.8);
+  --card-sheen: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0) 54%);
+  --card-sheen-brand: linear-gradient(152deg, rgba(62, 201, 167, 0.22), rgba(62, 201, 167, 0) 66%);
+  --card-edge: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --grad-cta: linear-gradient(145deg, #7ce7cd, #3ec9a7 56%, #23ae8d);
+  --grad-progress: linear-gradient(90deg, #23ae8d, #6fe0c6);
+  --grad-dock: linear-gradient(155deg, rgba(37, 42, 52, 0.92), rgba(27, 31, 39, 0.9));
+  --grad-gold: linear-gradient(145deg, #f7e1a8, #e4b963 58%, #d19e3f);
+}
+
 /* ساختار پایه کارت — همه Variantها از این ارث می‌برند */
 .ael-card {
-  background: var(--ael-surface-primary);
+  background-color: var(--ael-surface-primary);
+  background-image: var(--card-sheen);
   border: 1px solid var(--ael-border-subtle);
   border-radius: var(--radius-card-md);
   padding: var(--ael-space-4);

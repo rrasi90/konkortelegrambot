@@ -19,7 +19,7 @@ export const ReviewBookView: React.FC<{
   const [tab, setTab] = useState<ReviewTab>('review');
   return (
     <div>
-      <div className="max-w-xl mx-auto mt-4 flex gap-1 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-1">
+      <div className="panel max-w-xl mx-auto mt-4 flex gap-1 p-1">
         {TABS.map((item) => {
           const Icon = item.icon;
           const active = tab === item.id;
@@ -28,10 +28,10 @@ export const ReviewBookView: React.FC<{
               key={item.id}
               type="button"
               onClick={() => setTab(item.id)}
-              className={`flex flex-1 items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-xs font-bold cursor-pointer transition-colors ${
+              className={`flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-[var(--card-radius-sm)] px-3 text-xs font-bold cursor-pointer transition-colors ${
                 active
-                  ? 'bg-emerald-600 text-white'
-                  : 'text-slate-500 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
+                  ? 'bg-[var(--brand)] text-white'
+                  : 'text-slate-500 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
               }`}
             >
               <Icon className="w-4 h-4" /> {item.label}

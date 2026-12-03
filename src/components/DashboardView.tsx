@@ -44,6 +44,9 @@ import {
   Sparkles,
   Activity,
   Calculator,
+  ChevronLeft,
+  Clock3,
+  Target,
 } from 'lucide-react';
 import { MasteryVelocityChart } from './MasteryVelocityChart';
 import { KonkorScoreSimulatorCard } from './KonkorScoreSimulatorCard';
@@ -51,6 +54,7 @@ import { AelCard, SectionHeader } from './ui';
 
 interface DashboardViewProps {
   examDate: string | null;
+  initialSubTab?: 'today' | 'simulator' | 'velocity' | 'priorities' | 'settings';
   nodes: KnowledgeNode[];
   stats: UserStats;
   nodeStates: Record<string, LearnerSixDState>;
@@ -133,6 +137,7 @@ function examCountdownLabel(iso: string): string {
 
 export const DashboardView: React.FC<DashboardViewProps> = ({
   examDate,
+  initialSubTab = 'today',
   nodes,
   stats,
   nodeStates,
@@ -155,7 +160,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   onResetToZeroState,
   onExamDateChange,
 }) => {
-  const [activeSubTab, setActiveSubTab] = useState<DashboardSubTab>('today');
+  const [activeSubTab, setActiveSubTab] = useState<DashboardSubTab>(initialSubTab);
   const [shareToast, setShareToast] = useState<string | null>(null);
   const [editExamDate, setEditExamDate] = useState<string>(examDate ?? '');
 
@@ -205,6 +210,10 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   const topMultiYearNodes = [...examFrequencyList]
     .sort((a, b) => b.appearanceCount - a.appearanceCount)
     .slice(0, 6);
+  const completedDailyQuests = stats.dailyQuests.filter((quest) => quest.completed).length;
+  const examDaysRemaining = examDate
+    ? Math.ceil((Date.UTC(Number(examDate.slice(0, 4)), Number(examDate.slice(5, 7)) - 1, Number(examDate.slice(8, 10))) - Date.UTC(new Date().getFullYear(), new Date().getMonth(), new Date().getDate())) / 86400000)
+    : null;
 
   const handleShareTelegram = () => {
     shareProgressToTelegramChat({
@@ -219,7 +228,160 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
 
   return (
     <div className="space-y-4">
-      {/* نوار تب‌بندی تمیز میز کار (جلوگیری از شلوغی صفحه اول) */}
+      {activeSubTab === 'today' && (
+        <div className="space-y-3">
+          <section className="mentor-card" aria-label="پیام راهنما">
+            <div className="mentor-mark" aria-hidden="true">A</div>
+            <div className="mentor-bubble">
+              <div className="mentor-head">
+                <span className="mentor-name">همراه AEL <span className="mentor-tag">راهنما</span></span>
+                <span className="text-xs font-bold text-amber-700 dark:text-amber-300">{toFaDigits(Math.min(90, Math.max(15, activeTargetQ * 3)))} دقیقه</span>
+              </div>
+              <p className="mentor-msg">
+                {hasNextStep
+                  ? `${toFaDigits(queue.length + dueMistakeCards)} گام برای امروز آماده است؛ با یک مرور کوتاه شروع کنید.`
+                  : 'مرور امروز کامل است؛ می‌توانید یک آزمون کوتاه برای تثبیت مباحث انجام دهید.'}
+              </p>
+            </div>
+          </section>
+
+          <section className="goal-card" aria-label="هدف آزمون">
+            <div className="min-w-0 flex-1">
+              <div className="flex items-center gap-2">
+                <Target className="h-5 w-5 shrink-0 text-slate-500 dark:text-slate-300" aria-hidden="true" />
+                <div className="min-w-0">
+                  <span className="block text-xs text-slate-500 dark:text-slate-400">هدف شما</span>
+                  <strong className="block truncate text-sm text-slate-900 dark:text-white">
+                    {BRANCH_LABELS[activeBranch]}
+                  </strong>
+                </div>
+              </div>
+              <div className="pbar-track mt-3">
+                <div className="pbar-fill" style={{ width: `${overallMastery}%` }} />
+              </div>
+              <div className="goal-foot">
+                <span>{toFaDigits(masteredOrProvenCount)} از {toFaDigits(nodes.length)} مبحث تثبیت‌شده</span>
+                <span>تسلط {toFaDigits(overallMastery)}٪</span>
+              </div>
+            </div>
+            {examDaysRemaining !== null && (
+              <button
+                type="button"
+                onClick={() => setActiveSubTab('settings')}
+                className="shrink-0 text-left"
+                aria-label="ویرایش تاریخ آزمون"
+              >
+                <strong className="block text-2xl font-extrabold tabular-nums text-slate-700 dark:text-slate-200">
+                  {toFaDigits(Math.abs(examDaysRemaining))}
+                </strong>
+                <span className="text-xs text-slate-500 dark:text-slate-400">
+                  {examDaysRemaining < 0 ? 'روز از آزمون' : 'روز مانده'}
+                </span>
+              </button>
+            )}
+          </section>
+
+          <section className="space-y-2" aria-labelledby="today-title">
+            <div className="flex items-center justify-between px-1">
+              <h2 id="today-title" className="text-sm font-bold text-slate-600 dark:text-slate-300">امروز</h2>
+              <span className="text-xs text-slate-500 dark:text-slate-400">
+                {toFaDigits(completedDailyQuests)} از {toFaDigits(stats.dailyQuests.length)} گام انجام‌شده
+              </span>
+            </div>
+            <div className="glass-panel panel-hero p-4">
+              <div className="flex items-start justify-between gap-3">
+                <div>
+                  <span className="text-xs text-slate-500 dark:text-slate-400">برنامهٔ امروز · متناسب با مسیر شما</span>
+                  <h3 className="mt-1 text-lg font-extrabold text-slate-900 dark:text-white">
+                    {hasNextStep ? `${toFaDigits(queue.length + dueMistakeCards)} مرور و تمرین` : 'مرور امروز کامل شد'}
+                  </h3>
+                </div>
+                <span className="shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+                  {toFaDigits(Math.min(90, Math.max(15, activeTargetQ * 3)))} دقیقه
+                </span>
+              </div>
+              <div className="step-bars mt-4" aria-label={`${completedDailyQuests} گام از ${stats.dailyQuests.length} گام انجام شده`}>
+                {stats.dailyQuests.slice(0, 5).map((quest, index) => (
+                  <span key={quest.id} className="step-bar" data-done={quest.completed} data-current={!quest.completed && stats.dailyQuests.slice(0, index).every((item) => item.completed)} />
+                ))}
+              </div>
+              <p className="mb-4 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                {nextStepReason || 'برای ساختن برنامهٔ شخصی، ابتدا تعیین سطح را انجام دهید.'}
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  tmaHaptic.impact('heavy');
+                  if (hasNextStep) onStartDailySession();
+                  else onStartNightQuiz();
+                }}
+                className="cta focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
+              >
+                {hasNextStep ? 'شروع مرور امروز' : 'شروع آزمون کوتاه'}
+              </button>
+            </div>
+          </section>
+
+          <div className="grid grid-cols-2 gap-3">
+            <button type="button" onClick={onStartFlashcardReview} className="ael-tile min-h-[128px]">
+              <span className="text-xs text-slate-500 dark:text-slate-400">مرور هوشمند</span>
+              <strong className="text-lg text-slate-900 dark:text-white">{toFaDigits(dueMistakeCards)} کارت</strong>
+              <span className="flex items-center justify-between text-xs font-bold text-slate-600 dark:text-slate-300">کارت‌های سررسید <ChevronLeft className="h-4 w-4" aria-hidden="true" /></span>
+            </button>
+            <button type="button" onClick={onStartNightQuiz} className="ael-tile min-h-[128px]">
+              <span className="text-xs text-slate-500 dark:text-slate-400">کوییز شبانه</span>
+              <strong className="text-lg text-slate-900 dark:text-white">۱۰ سؤال</strong>
+              <span className="flex items-center justify-between text-xs font-bold text-slate-600 dark:text-slate-300">تثبیت مباحث <Moon className="h-4 w-4" aria-hidden="true" /></span>
+            </button>
+          </div>
+
+          <section className="space-y-2" aria-label="میانبرهای مطالعه و پیشرفت">
+            <button type="button" onClick={() => onNavigateTab('subject_hub')} className="ael-row-card min-h-[68px]">
+              <BookOpen className="ael-icon-chip" aria-hidden="true" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs text-slate-500 dark:text-slate-400">درسنامه‌ها و کتاب‌های مرجع</span>
+                <strong className="block truncate text-sm text-slate-900 dark:text-white">ادامهٔ مطالعهٔ درس‌به‌درس</strong>
+              </span>
+              <ChevronLeft className="h-5 w-5 text-slate-400" aria-hidden="true" />
+            </button>
+            <button type="button" onClick={() => onNavigateTab('exams')} className="ael-row-card min-h-[68px]">
+              <GraduationCap className="ael-icon-chip" aria-hidden="true" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs text-slate-500 dark:text-slate-400">آزمون‌های سالانه</span>
+                <strong className="block truncate text-sm text-slate-900 dark:text-white">آرشیو و دفتر خطا</strong>
+              </span>
+              <ChevronLeft className="h-5 w-5 text-slate-400" aria-hidden="true" />
+            </button>
+            <button type="button" onClick={() => setActiveSubTab('priorities')} className="ael-row-card min-h-[68px]">
+              <TrendingUp className="ael-icon-chip" aria-hidden="true" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs text-slate-500 dark:text-slate-400">پیشنهاد متناسب با نقاط ضعف</span>
+                <strong className="block truncate text-sm text-slate-900 dark:text-white">اولویت‌های مطالعه</strong>
+              </span>
+              <ChevronLeft className="h-5 w-5 text-slate-400" aria-hidden="true" />
+            </button>
+            <button type="button" onClick={() => setActiveSubTab('velocity')} className="ael-row-card min-h-[68px]">
+              <Activity className="ael-icon-chip" aria-hidden="true" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs text-slate-500 dark:text-slate-400">شواهد واقعی یادگیری</span>
+                <strong className="block truncate text-sm text-slate-900 dark:text-white">روند و سرعت پیشرفت</strong>
+              </span>
+              <ChevronLeft className="h-5 w-5 text-slate-400" aria-hidden="true" />
+            </button>
+            <button type="button" onClick={() => setActiveSubTab('settings')} className="ael-row-card min-h-[68px]">
+              <SlidersHorizontal className="ael-icon-chip" aria-hidden="true" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs text-slate-500 dark:text-slate-400">گرایش، زمان و نوع درس</span>
+                <strong className="block truncate text-sm text-slate-900 dark:text-white">تنظیم مسیر مطالعه</strong>
+              </span>
+              <ChevronLeft className="h-5 w-5 text-slate-400" aria-hidden="true" />
+            </button>
+          </section>
+        </div>
+      )}
+
+      {activeSubTab !== 'today' && (
+      <>
       <div className="bento-card glass-panel p-2.5 sm:p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3 w-full">
         <div className="tab-strip" role="tablist" aria-label="بخش‌های میز کار">
           {[
@@ -336,368 +498,6 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
         </div>
       </div>
 
-      {/* =================================================================== */}
-      {/* تب ۱: برنامه و مرور امروز (صفحه اول خلوت، متمرکز و بدون شلوغی) */}
-      {/* =================================================================== */}
-      {activeSubTab === 'today' && (
-        <>
-          <SectionHeader title="مرور امروز" accent="var(--ael-accent-teal)" actionLabel="نقشه راه" onAction={() => setActiveSubTab('priorities')} />
-          <div className="bento-grid">
-          {/* ۱. کاشی بنتو اصلی شروع مرور تطبیقی امروز (۷ ستون - Glass Hero) */}
-          <div className="bento-span-7 glass-card-hero p-6 text-white flex flex-col justify-between">
-            <div className="space-y-4">
-              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
-                <span>
-                  صف هوشمند امروز · {BRANCH_LABELS[activeBranch]} · {CATEGORY_LABELS[activeCategory]}
-                </span>
-                <span className="px-2.5 py-1 rounded-lg bg-blue-500/20 border border-blue-400/30 font-mono tabular-nums text-blue-300 font-bold">
-                  {queue.length} گام آماده در صف امروز
-                </span>
-              </div>
-
-              <h1 className="text-xl sm:text-2xl font-bold leading-snug text-balance">
-                مرور گام‌به‌گام درسنامه‌ها و تست‌های شناسنامه‌دار کنکور با پاسخ تشریحی کامل
-              </h1>
-
-              <p
-                data-testid="today-next-step-reason"
-                className="text-xs sm:text-sm text-slate-300/90 leading-7"
-              >
-                قدم بعدی از دادهٔ واقعی صف: {nextStepReason || 'هنوز کاری در صف نیست؛ با تعیین سطح شروع کن.'}
-              </p>
-
-              {/* خلاصه ترکیب صف امروز با زیرکارت‌های شیشه‌ای */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 sm:gap-3 pt-1 w-full">
-                <div className="p-3.5 rounded-xl bg-white/8 backdrop-blur-md border border-white/12">
-                  <div className="text-[11px] text-slate-300">تست‌های کنکور</div>
-                  <div className="text-base font-bold mt-0.5 tabular-nums">
-                    {queue.filter((c) => c.cardType === 'question').length} تست
-                  </div>
-                </div>
-                <div className="p-3.5 rounded-xl bg-white/8 backdrop-blur-md border border-white/12">
-                  <div className="text-[11px] text-slate-300">آزمونک نمونهٔ ۱۴۰۴</div>
-                  <div className="text-base font-bold text-amber-400 mt-0.5 tabular-nums">
-                    {queue.filter((c) => c.cardType === 'proof_1404').length} آزمون
-                  </div>
-                </div>
-                <div className="p-3.5 rounded-xl bg-white/8 backdrop-blur-md border border-white/12">
-                  <div className="text-[11px] text-slate-300">درسنامه و پیش‌نیاز</div>
-                  <div className="text-base font-bold text-emerald-400 mt-0.5 tabular-nums">
-                    {probeOrRemedialCards.length} کارت
-                  </div>
-                </div>
-              </div>
-
-              {dueMistakeCards > 0 && (
-                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-300/25 bg-amber-300/10 px-3 py-2.5">
-                  <span className="text-base leading-7 text-amber-100">
-                    {toFaDigits(dueMistakeCards)} کارت خطا هم برای مرور امروز سررسید است.
-                  </span>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      tmaHaptic.impact('light');
-                      onStartFlashcardReview();
-                    }}
-                    className="min-h-[44px] rounded-xl border border-amber-300/40 px-3 py-2 text-sm font-bold text-amber-100 hover:bg-amber-300/15 cursor-pointer"
-                  >
-                    مرور کارت‌های خطا
-                  </button>
-                </div>
-              )}
-            </div>
-
-            <div className="pt-6 mt-6 border-t border-white/12 flex flex-wrap items-center justify-between gap-3">
-              <button
-                type="button"
-                disabled={!hasNextStep}
-                onClick={() => {
-                  tmaHaptic.impact('heavy');
-                  onStartDailySession();
-                }}
-                className="min-h-[44px] px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 disabled:cursor-not-allowed disabled:opacity-45 text-white font-bold text-sm flex items-center gap-2 transition-all shadow-lg shadow-blue-600/25 cursor-pointer"
-              >
-                <Play className="w-4 h-4 fill-current" />
-                <span>{hasNextStep ? 'شروع ۱۰ دقیقه‌ای' : 'صف امروز خالی است'}</span>
-              </button>
-
-              <div className="flex flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => {
-                    tmaHaptic.impact('light');
-                    onOpenPlacementModal();
-                  }}
-                  className="min-h-[40px] px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/18 border border-white/15 backdrop-blur-md text-white text-xs font-medium flex items-center gap-1.5 transition-colors cursor-pointer"
-                >
-                  <Compass className="w-3.5 h-3.5 text-blue-300" />
-                  <span>تعیین سطح (۵ سؤال)</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => {
-                    tmaHaptic.impact('medium');
-                    onStartNightQuiz();
-                  }}
-                  className="min-h-[40px] px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/18 border border-white/15 backdrop-blur-md text-white text-xs font-medium flex items-center gap-1.5 transition-colors cursor-pointer"
-                >
-                  <Moon className="w-3.5 h-3.5 text-amber-300" />
-                  <span>کوییز شبانه</span>
-                </button>
-              </div>
-            </div>
-          </div>
-
-          {/* ۲. کاشی بنتو وضعیت تسلط ۶بعدی و مأموریت‌های روزانه (۵ ستون) */}
-          <div className="bento-span-5 bento-card glass-panel p-6 flex flex-col justify-between">
-            <div className="flex items-center justify-between gap-4 pb-3 border-b border-slate-200/60 dark:border-slate-800/80">
-              <div>
-                <h2 className="text-sm font-bold text-slate-900 dark:text-white">
-                  تسلط کل گراف دانش
-                </h2>
-                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 tabular-nums">
-                  میانگین تسلط در مباحث: {overallMastery}٪
-                </p>
-              </div>
-              <div className="flex items-center gap-2.5">
-                <button
-                  type="button"
-                  onClick={() => setActiveSubTab('simulator')}
-                  className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
-                >
-                  پیشرفت مباحث ←
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setActiveSubTab('velocity')}
-                  className="text-xs font-bold text-emerald-600 dark:text-emerald-400 hover:underline cursor-pointer"
-                >
-                  نمودار ۳۰ روزه ←
-                </button>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-5 my-4">
-              <div className="relative w-22 h-22 shrink-0 flex items-center justify-center">
-                <svg className="w-full h-full -rotate-90" viewBox="0 0 104 104">
-                  <circle
-                    cx="52"
-                    cy="52"
-                    r={ringRadius}
-                    fill="none"
-                    strokeWidth="8"
-                    className="stroke-slate-200/80 dark:stroke-slate-800"
-                  />
-                  <circle
-                    cx="52"
-                    cy="52"
-                    r={ringRadius}
-                    fill="none"
-                    strokeWidth="8"
-                    strokeLinecap="round"
-                    strokeDasharray={ringCircumference}
-                    strokeDashoffset={ringOffset}
-                    className="stroke-blue-600 dark:stroke-blue-400 transition-all duration-500"
-                  />
-                </svg>
-                <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
-                  <span className="text-base font-bold text-slate-900 dark:text-white tabular-nums">
-                    {overallMastery}٪
-                  </span>
-                  <span className="text-[10px] text-slate-500 dark:text-slate-400">تسلط کل</span>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-2 gap-2 flex-1 text-xs">
-                <div className="glass-subcard p-2.5">
-                  <div className="text-[11px] text-slate-500 dark:text-slate-400">تثبیت‌شده</div>
-                  <div className="font-bold text-emerald-600 dark:text-emerald-400 mt-0.5 tabular-nums">
-                    {masteredOrProvenCount} از {nodes.length}
-                  </div>
-                </div>
-                <div className="glass-subcard p-2.5">
-                  <div className="text-[11px] text-slate-500 dark:text-slate-400">درسنامه‌ها</div>
-                  <div className="font-bold text-blue-600 dark:text-blue-400 mt-0.5 tabular-nums">
-                    {stats.lessonsRatedCount} مبحث
-                  </div>
-                </div>
-                <div className="glass-subcard p-2.5 col-span-2 flex items-center justify-between">
-                  <span className="text-slate-500 dark:text-slate-400">صحیح / غلط / نزده:</span>
-                  <span className="font-mono font-bold text-slate-900 dark:text-white tabular-nums">
-                    {stats.correctCount} / {stats.wrongCount} / {stats.skippedCount}
-                  </span>
-                </div>
-                {leechNodesCount > 0 && (
-                  <div className="glass-subcard p-2 col-span-2 flex items-center justify-between text-rose-600 dark:text-rose-400 font-bold">
-                    <span className="flex items-center gap-1">
-                      <AlertOctagon className="w-3.5 h-3.5" />
-                      کارت‌های چغر:
-                    </span>
-                    <span>{leechNodesCount} مبحث</span>
-                  </div>
-                )}
-              </div>
-            </div>
-
-            <AelCard as="div" size="sm" accent="teal" className="pt-3 border-t border-slate-200/60 dark:border-slate-800/80 space-y-1.5" style={{ background: 'transparent', border: 'none', boxShadow: 'none', padding: 0 }}>
-              {stats.dailyQuests.map((q) => (
-                <div
-                  key={q.id}
-                  className="glass-subcard py-1.5 px-3 flex items-center justify-between gap-2 text-xs"
-                >
-                  <div className="flex items-center gap-2 min-w-0">
-                    <CheckCircle2
-                      className={`w-3.5 h-3.5 shrink-0 ${
-                        q.completed ? 'text-emerald-500' : 'text-slate-300 dark:text-slate-600'
-                      }`}
-                    />
-                    <span
-                      className={`truncate ${
-                        q.completed
-                          ? 'line-through text-slate-400 dark:text-slate-500'
-                          : 'text-slate-800 dark:text-slate-200'
-                      }`}
-                    >
-                      {q.title}
-                    </span>
-                  </div>
-                  <span className="font-mono text-[11px] text-slate-500 dark:text-slate-400 shrink-0 tabular-nums">
-                    {q.current}/{q.target}
-                  </span>
-                </div>
-              ))}
-            </AelCard>
-          </div>
-
-          {/* ۳. سه کارت میانبر سریع و مینیمال به بخش‌های اصلی (هر کدام ۴ ستون بنتو) */}
-          <button
-            type="button"
-            onClick={() => onOpenYearlyExam(1405)}
-            className="bento-span-4 bento-card bento-card-interactive glass-panel p-5 text-right flex flex-col justify-between gap-3 cursor-pointer group"
-          >
-            <div className="flex items-center justify-between gap-2">
-              <div className="w-9 h-9 rounded-xl bg-blue-600/15 text-blue-600 dark:text-blue-400 flex items-center justify-center">
-                <GraduationCap className="w-5 h-5" />
-              </div>
-              <span className="text-[11px] font-bold text-blue-600 dark:text-blue-400 group-hover:translate-x-[-2px] transition-transform flex items-center gap-1">
-                <span>ورود به تب کنکورها</span>
-                <ArrowLeft className="w-3.5 h-3.5" />
-              </span>
-            </div>
-            <div>
-              <h3 className="text-sm font-bold text-slate-900 dark:text-white">
-                آرشیو {toPersianDigits(String(YEARLY_KONKOR_BOOKLETS.length))} دوره آزمون کارشناسی ارشد (۱۳۹۱ تا ۱۴۰۵)
-              </h3>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-6">
-                دفترچه‌های رسمی ارشد (کد ۱۱۴۲) با {toPersianDigits(String(arshadCoverage.available))} سؤال
-                از {toPersianDigits(String(arshadCoverage.declared))} سؤال اعلام‌شده ({toPersianDigits(String(arshadCoverage.percent))}٪)
-              </p>
-              <p className="text-[11px] text-amber-700 dark:text-amber-400 mt-1 leading-5 font-medium">
-                آزمون دکتری هنوز دفترچهٔ رسمی ثبت‌شده ندارد.
-              </p>
-            </div>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => onNavigateTab('map')}
-            className="bento-span-4 bento-card bento-card-interactive glass-panel p-5 text-right flex flex-col justify-between gap-3 cursor-pointer group"
-          >
-            <div className="flex items-center justify-between gap-2">
-              <div className="w-9 h-9 rounded-xl bg-emerald-600/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
-                <Network className="w-5 h-5" />
-              </div>
-              <span className="text-[11px] font-bold text-emerald-600 dark:text-emerald-400 group-hover:translate-x-[-2px] transition-transform flex items-center gap-1">
-                <span>ورود به درخت مهارت</span>
-                <ArrowLeft className="w-3.5 h-3.5" />
-              </span>
-            </div>
-            <div>
-              <h3 className="text-sm font-bold text-slate-900 dark:text-white">
-                گراف دانش تعاملی ({nodes.length} مبحث)
-              </h3>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-6">
-                نقشه پیش‌نیازها (FIRe)، وضعیت ۶بعدی یادگیرنده و مرز دانش در Cytoscape.js
-              </p>
-            </div>
-          </button>
-
-          <button
-            type="button"
-            onClick={() => onNavigateTab('lessons')}
-            className="bento-span-4 bento-card bento-card-interactive glass-panel p-5 text-right flex flex-col justify-between gap-3 cursor-pointer group"
-          >
-            <div className="flex items-center justify-between gap-2">
-              <div className="w-9 h-9 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
-                <BookOpen className="w-5 h-5" />
-              </div>
-              <span className="text-[11px] font-bold text-amber-600 dark:text-amber-400 group-hover:translate-x-[-2px] transition-transform flex items-center gap-1">
-                <span>ورود به کتابخانه</span>
-                <ArrowLeft className="w-3.5 h-3.5" />
-              </span>
-            </div>
-            <div>
-              <h3 className="text-sm font-bold text-slate-900 dark:text-white">
-                درسنامه‌ها، کتب مرجع و مجلدات ۱۰۰ صفحه‌ای
-              </h3>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-6">
-                خلاصه فصول کتب مرجع، جدول ضرایب کد ۱۱۴۲ و بانک تست تشریحی ارشد و دکتری
-              </p>
-            </div>
-          </button>
-
-          {/* بخش اختصاصی: مطالعه تفکیکی درس‌به‌درس (۸ درس رسمی کنکور) */}
-          <div className="bento-span-12 bento-card glass-panel p-5 sm:p-6 space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200/60 dark:border-slate-800">
-              <div>
-                <div className="inline-flex items-center gap-1.5 text-[10px] font-bold text-blue-700 dark:text-blue-300 bg-blue-500/10 px-2 py-0.5 rounded-md mb-1">
-                  <Sparkles className="w-3 h-3" />
-                  <span>تفکیک کامل بر اساس نام درس (آموزش + کتاب + تست اختصاصی)</span>
-                </div>
-                <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
-                  مطالعهٔ تفکیکی درس‌به‌درس: ورود مستقیم به درس مورد نظر
-                </h3>
-                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-                  با کلیک بر روی هر درس، فقط آموزش‌ها، فصول کتب مرجع، نکات طلایی ۲+ تکرار و تست‌های همان درس را مطالعه و تمرین کنید.
-                </p>
-              </div>
-              <button
-                type="button"
-                onClick={() => onNavigateTab('subject_hub')}
-                className="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer"
-              >
-                <span>ورود به پیشخوان دروس</span>
-                <ArrowLeft className="w-3.5 h-3.5" />
-              </button>
-            </div>
-
-            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5">
-              {SUBJECT_COURSE_DEFINITIONS.map((subj) => (
-                <button
-                  key={subj.id}
-                  type="button"
-                  onClick={() => {
-                    if (onSelectSubject) onSelectSubject(subj.id);
-                    onNavigateTab('subject_hub');
-                  }}
-                  className="p-3 rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-800/40 hover:border-blue-500 hover:shadow-xs transition-all text-right flex flex-col justify-between gap-2 group cursor-pointer"
-                >
-                  <div className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-blue-600 transition-colors">
-                    {subj.shortTitle}
-                  </div>
-                  <div className="text-[10px] text-slate-500 dark:text-slate-400 font-mono pt-1 border-t border-slate-200/60 dark:border-slate-800">
-                    {subj.questionCountInExam.split(' ')[0]} تست
-                  </div>
-                </button>
-              ))}
-            </div>
-          </div>
-          </div>
-          </>
-      )}
-
-      {/* =================================================================== */}
       {/* تب ۲: پیشرفت مباحث */}
       {/* =================================================================== */}
       {activeSubTab === 'simulator' && (
@@ -1100,6 +900,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             </div>
           </div>
         </div>
+      )}
+      </>
       )}
     </div>
   );

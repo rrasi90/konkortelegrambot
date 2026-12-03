@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { gradeAnswerOnServer } from '../lib/serverGrading';
-import { SectionHeader } from './ui';
 import {
   KnowledgeNode,
   InteractiveLesson,
@@ -276,7 +275,6 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
 
   return (
     <div className="space-y-5">
-      <SectionHeader title="درسنامه‌ها" accent="var(--ael-accent-blue)" />
       {/* نوار ۴ تبی بخش‌بندی تمیز کتابخانه و منابع */}
       <div className="bento-card glass-panel p-3.5 flex flex-wrap items-center justify-between gap-3">
         <div className="tab-strip" role="tablist" aria-label="بخش‌های درسنامه‌ها و منابع">
@@ -316,10 +314,10 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => setLibrarySection(tab.id)}
-                className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                className={`inline-flex min-h-[44px] items-center gap-2 px-3.5 rounded-[var(--card-radius-sm)] text-xs font-bold transition-colors cursor-pointer ${
                   isActive
-                    ? 'bg-blue-600 text-white shadow-xs'
-                    : 'glass-subcard text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
+                    ? 'bg-[var(--brand)] text-white'
+                    : 'bg-[var(--paper)] text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
                 <Icon className="w-3.5 h-3.5 shrink-0" />
@@ -335,13 +333,13 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
             <button
               type="button"
               onClick={() => setLibrarySection('compendium_100p')}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-bold bg-emerald-600 hover:bg-emerald-500 text-white shadow-xs transition-colors cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[var(--card-radius-sm)] text-[11px] font-bold bg-teal-700 hover:bg-teal-600 text-white transition-colors cursor-pointer"
             >
               <BookOpen className="w-3.5 h-3.5" />
               <span>مطالعه دایره‌المعارف ۱۰۰ صفحه‌ای دروس</span>
             </button>
 
-            <div className="flex items-center gap-1 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl">
+            <div className="flex items-center gap-1 p-1 bg-[var(--paper)] rounded-[var(--card-radius-sm)]">
               {[
                 { id: 'all', label: 'همه مقاطع' },
                 { id: 'master', label: 'ارشد' },
@@ -351,9 +349,9 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   key={deg.id}
                   type="button"
                   onClick={() => setDegreeFilter(deg.id as 'all' | 'master' | 'phd')}
-                  className={`px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
+                  className={`px-2.5 py-1 rounded-[var(--card-radius-xs)] text-[11px] font-bold transition-colors cursor-pointer ${
                     degreeFilter === deg.id
-                      ? 'bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-xs'
+                      ? 'bg-[var(--paper-raised)] text-blue-600 dark:text-blue-400'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -411,10 +409,10 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                         key={y}
                         type="button"
                         onClick={() => setExamYear(y)}
-                        className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition-colors cursor-pointer ${
+                        className={`px-2.5 py-1 rounded-[var(--card-radius-xs)] text-[11px] font-bold border transition-colors cursor-pointer ${
                           examYear === y
-                            ? 'bg-emerald-600 text-white border-emerald-600'
-                            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-emerald-400'
+                            ? 'bg-[var(--brand)] text-white border-emerald-600'
+                            : 'bg-[var(--paper-raised)] text-slate-600 dark:text-slate-300 border-[var(--card-outline)] hover:border-emerald-400'
                         }`}
                       >
                         {toPersianDigits(String(y))}
@@ -467,7 +465,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     {warnings.map((w) => (
                       <li
                         key={w}
-                        className="flex items-start gap-2 text-[11px] leading-relaxed text-amber-800 dark:text-amber-300 bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/50 rounded-lg px-2.5 py-1.5"
+                        className="flex items-start gap-2 text-[11px] leading-relaxed text-amber-800 dark:text-amber-300 bg-amber-50/80 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-900/50 rounded-[var(--card-radius-xs)] px-2.5 py-1.5"
                       >
                         <ShieldAlert className="w-3.5 h-3.5 mt-0.5 shrink-0" />
                         <span>{toPersianDigits(w)}</span>
@@ -483,10 +481,10 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                         key={g.id}
                         type="button"
                         onClick={() => setStructureGroupId(g.id)}
-                        className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border transition-colors cursor-pointer ${
+                        className={`px-2.5 py-1 rounded-[var(--card-radius-xs)] text-[11px] font-bold border transition-colors cursor-pointer ${
                           structureGroupId === g.id
                             ? 'bg-slate-900 text-white border-slate-900 dark:bg-white dark:text-slate-900 dark:border-white'
-                            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-slate-400'
+                            : 'bg-[var(--paper-raised)] text-slate-600 dark:text-slate-300 border-[var(--card-outline)] hover:border-slate-400'
                         }`}
                       >
                         {g.title}
@@ -520,7 +518,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     {subjects.map((s) => (
                       <div
                         key={s.id}
-                        className="flex items-center justify-between gap-2 rounded-lg border border-slate-200/70 dark:border-slate-800 bg-white/70 dark:bg-slate-900/60 px-2.5 py-1.5"
+                        className="flex items-center justify-between gap-2 rounded-[var(--card-radius-xs)] border border-[var(--card-outline)] bg-white/70 dark:bg-slate-900/60 px-2.5 py-1.5"
                       >
                         <span className="text-[11px] font-semibold text-slate-800 dark:text-slate-200">
                           {s.title}
@@ -533,7 +531,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   </div>
                 </div>
 
-                <p className="text-[10px] text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-200/60 dark:border-slate-800 pt-2">
+                <p className="text-[10px] text-slate-500 dark:text-slate-400 leading-relaxed border-t border-[var(--card-outline)] pt-2">
                   منبع: {structure.source}
                 </p>
               </div>
@@ -552,17 +550,17 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   key={branchId}
                   type="button"
                   onClick={() => handleSelectBranch(branchId)}
-                  className={`text-right p-4 rounded-2xl border transition-colors cursor-pointer ${
+                  className={`text-right p-4 rounded-[var(--card-radius)] border transition-colors cursor-pointer ${
                     isSelected
                       ? 'bg-blue-50/90 dark:bg-blue-950/50 border-blue-500 dark:border-blue-400'
-                      : 'bg-white/90 dark:bg-slate-900/80 border-slate-200/80 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+                      : 'bg-white/90 dark:bg-slate-900/80 border-[var(--card-outline)] hover:border-slate-300 dark:hover:border-slate-700'
                   }`}
                 >
                   <div className="flex items-center justify-between gap-2 mb-1">
                     <span className="text-sm font-bold text-slate-900 dark:text-white">
                       {meta.title}
                     </span>
-                    <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 shrink-0">
+                    <span className="px-2 py-0.5 rounded-[var(--card-radius-xs)] text-[10px] font-bold bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 shrink-0">
                       {bookCount} بسته مرجع
                     </span>
                   </div>
@@ -572,7 +570,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
                     {meta.subtitle}
                   </p>
-                  <div className="mt-2.5 pt-2 border-t border-slate-200/60 dark:border-slate-800/80 text-[11px] font-medium text-blue-600 dark:text-blue-400">
+                  <div className="mt-2.5 pt-2 border-t border-[var(--card-outline)]/80 text-[11px] font-medium text-blue-600 dark:text-blue-400">
                     {meta.examCoursesSummary}
                   </div>
                   <div className="mt-1.5 text-[10px] font-bold text-amber-700 dark:text-amber-400">
@@ -599,7 +597,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
             <div className="overflow-x-auto">
               <table className="w-full text-right border-collapse text-xs">
                 <thead>
-                  <tr className="bg-slate-100/90 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 border-b border-slate-200 dark:border-slate-700">
+                  <tr className="bg-slate-100/90 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 border-b border-[var(--card-outline)]">
                     <th className="p-2.5 font-bold">نام درس امتحانی (تعداد سؤال)</th>
                     <th
                       className={`p-2.5 font-bold ${
@@ -702,7 +700,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
         <div className="bento-card glass-panel p-5 space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0">
+              <div className="w-9 h-9 rounded-[var(--card-radius-sm)] bg-blue-600 text-white flex items-center justify-center shrink-0">
                 <Layers className="w-5 h-5" />
               </div>
               <div>
@@ -710,7 +708,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   <h3 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
                     مجموعهٔ درسنامه‌ها و تمرین‌های منتخب
                   </h3>
-                  <span className="px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-800 dark:text-amber-300 text-[10px] font-bold">
+                  <span className="px-2 py-0.5 rounded-[var(--card-radius-xs)] bg-amber-500/15 text-amber-800 dark:text-amber-300 text-[10px] font-bold">
                     پوشش کامل دفترچه‌های رسمی تأیید نشده است
                   </span>
                 </div>
@@ -720,7 +718,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
               </div>
             </div>
 
-            <div className="px-3 py-1.5 rounded-xl bg-blue-600/10 border border-blue-500/20 text-blue-700 dark:text-blue-300 text-xs font-bold flex items-center gap-1.5">
+            <div className="px-3 py-1.5 rounded-[var(--card-radius-sm)] bg-blue-600/10 border border-blue-500/20 text-blue-700 dark:text-blue-300 text-xs font-bold flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-blue-500" />
               <span>مطالعه کامل برخط در سامانه</span>
             </div>
@@ -734,9 +732,9 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   key={cat.courseId}
                   type="button"
                   onClick={() => setSelected100PageCourseId(cat.courseId)}
-                  className={`p-3.5 rounded-xl border text-right transition-all cursor-pointer flex flex-col justify-between gap-1.5 ${
+                  className={`p-3.5 rounded-[var(--card-radius-sm)] border text-right transition-all cursor-pointer flex flex-col justify-between gap-1.5 ${
                     isSelected
-                      ? 'bg-blue-600 text-white border-blue-500 shadow-xs'
+                      ? 'bg-blue-600 text-white border-blue-500'
                       : 'glass-subcard text-slate-800 dark:text-slate-200 hover:border-blue-400'
                   }`}
                 >
@@ -762,7 +760,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
               ) ?? CENTRALIZED_100PAGE_COURSE_CATALOG[0];
 
             return (
-              <div className="pt-4 border-t border-slate-200/80 dark:border-slate-800 space-y-5">
+              <div className="pt-4 border-t border-[var(--card-outline)] space-y-5">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
                   {activeCat.comprehensiveSyllabiModules.map((mod) => (
                     <div
@@ -796,7 +794,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     {activeCat.scholarComparisonMatrix.map((row, rIdx) => (
                       <div
                         key={rIdx}
-                        className="p-3.5 rounded-xl bg-amber-500/5 border border-amber-500/25 text-xs space-y-1.5"
+                        className="p-3.5 rounded-[var(--card-radius-sm)] bg-amber-500/5 border border-amber-500/25 text-xs space-y-1.5"
                       >
                         <div className="font-bold text-slate-900 dark:text-white">
                           {row.scholarOrSchool}{' '}
@@ -839,16 +837,16 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   key={branchId}
                   type="button"
                   onClick={() => handleSelectBranch(branchId)}
-                  className={`text-right p-3.5 rounded-2xl border transition-all cursor-pointer ${
+                  className={`text-right p-3.5 rounded-[var(--card-radius)] border transition-all cursor-pointer ${
                     isSelected
-                      ? 'bg-blue-600 text-white border-blue-500 shadow-xs'
+                      ? 'bg-blue-600 text-white border-blue-500'
                       : 'glass-panel text-slate-900 dark:text-white hover:border-blue-400'
                   }`}
                 >
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs sm:text-sm font-bold">{meta.title}</span>
                     <span
-                      className={`px-2 py-0.5 rounded-md text-[10px] font-bold shrink-0 ${
+                      className={`px-2 py-0.5 rounded-[var(--card-radius-xs)] text-[10px] font-bold shrink-0 ${
                         isSelected
                           ? 'bg-white/20 text-white'
                           : 'bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300'
@@ -871,8 +869,8 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
             {/* ستون راست: لیست کتب مرجع گرایش انتخاب‌شده (4 ستون) */}
-            <div className="lg:col-span-4 bg-white/90 dark:bg-slate-900/85 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-4 space-y-3">
-              <div className="pb-2 border-b border-slate-200/70 dark:border-slate-800">
+            <div className="lg:col-span-4 panel p-4 space-y-3">
+              <div className="pb-2 border-b border-[var(--card-outline)]">
                 <h3 className="text-sm font-bold text-slate-900 dark:text-white">
                   کتب مرجع {MANAGEMENT_BRANCH_META[selectedBranch].title}
                 </h3>
@@ -894,15 +892,15 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       key={book.id}
                       type="button"
                       onClick={() => setSelectedBookId(book.id)}
-                      className={`w-full text-right p-3.5 rounded-xl border transition-colors cursor-pointer ${
+                      className={`w-full text-right p-3.5 rounded-[var(--card-radius-sm)] border transition-colors cursor-pointer ${
                         active
                           ? 'bg-blue-50/90 dark:bg-blue-950/60 border-blue-500 dark:border-blue-400'
-                          : 'bg-slate-50/70 dark:bg-slate-800/40 border-slate-200/70 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+                          : 'bg-[var(--paper)] border-[var(--card-outline)] hover:border-slate-300 dark:hover:border-slate-700'
                       }`}
                     >
                       {branchBadge && (
                         <div className="mb-1.5">
-                          <span className="inline-block px-2 py-0.5 rounded-md text-[10px] font-bold bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">
+                          <span className="inline-block px-2 py-0.5 rounded-[var(--card-radius-xs)] text-[10px] font-bold bg-indigo-100 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">
                             {branchBadge}
                           </span>
                         </div>
@@ -919,7 +917,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1.5">
                         مؤلفان: {book.authors}
                       </div>
-                      <div className="mt-2 pt-1.5 border-t border-slate-200/60 dark:border-slate-800/70 space-y-0.5 text-[10px]">
+                      <div className="mt-2 pt-1.5 border-t border-[var(--card-outline)]/70 space-y-0.5 text-[10px]">
                         <div className="text-emerald-700 dark:text-emerald-400 font-medium">
                           • ارشد: {branchMasterCoeff}
                         </div>
@@ -934,25 +932,25 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
             </div>
 
             {/* ستون چپ: شناسنامه کامل کتاب، خلاصه فصول مهم، جزوه نکات طلایی و تست‌های کنکور (8 ستون) */}
-            <div className="lg:col-span-8 bg-white/90 dark:bg-slate-900/85 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-6 space-y-6">
+            <div className="lg:col-span-8 panel p-6 space-y-6">
               {/* شناسنامه کتاب مرجع */}
-              <div className="border-b border-slate-200/80 dark:border-slate-800 pb-4 space-y-3">
+              <div className="border-b border-[var(--card-outline)] pb-4 space-y-3">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-bold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 border border-blue-200/60 dark:border-blue-800/60">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[var(--card-radius-xs)] text-xs font-bold bg-blue-50 dark:bg-blue-950/70 text-blue-700 dark:text-blue-300 border border-blue-200/60 dark:border-blue-800/60">
                       <GraduationCap className="w-4 h-4" />
                       <span>درس: {activeBook.courseName}</span>
                     </span>
                     {(activeBook.branchSpecificMeta?.[selectedBranch]?.orderBadge ||
                       activeBook.courseOrderBadge) && (
-                      <span className="inline-flex items-center px-2.5 py-1 rounded-md text-xs font-bold bg-amber-50 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 border border-amber-200/60 dark:border-amber-800/60">
+                      <span className="inline-flex items-center px-2.5 py-1 rounded-[var(--card-radius-xs)] text-xs font-bold bg-amber-50 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 border border-amber-200/60 dark:border-amber-800/60">
                         {activeBook.branchSpecificMeta?.[selectedBranch]?.orderBadge ||
                           activeBook.courseOrderBadge}
                       </span>
                     )}
                   </div>
                   <div className="flex flex-wrap items-center gap-2">
-                    <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">
+                    <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[var(--card-radius-sm)] text-xs font-bold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">
                       <BookOpen className="w-3.5 h-3.5 text-indigo-500" />
                       <span>مطالعه سرفصل‌ها و تست‌های تشریحی این مرجع</span>
                     </div>
@@ -963,7 +961,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                           setActiveNodeId(activeBook.linkedNodeId!);
                           setLibrarySection('interactive_lessons');
                         }}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[var(--card-radius-sm)] text-xs font-bold bg-teal-700 hover:bg-teal-600 text-white transition-colors cursor-pointer"
                       >
                         <span>ورود به درسنامه تعاملی و تست‌های این مرجع</span>
                         <ArrowLeft className="w-3.5 h-3.5" />
@@ -976,7 +974,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   {activeBook.bookTitle}
                 </h2>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs bg-slate-50 dark:bg-slate-800/50 p-3.5 rounded-xl border border-slate-200/70 dark:border-slate-800">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs bg-[var(--paper)] p-3.5 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)]">
                   <div>
                     <span className="text-slate-400">مؤلفان اصلی: </span>
                     <span className="font-semibold text-slate-800 dark:text-slate-200">
@@ -1021,7 +1019,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   {activeBook.highYieldChapters.map((ch, idx) => (
                     <div
                       key={idx}
-                      className="p-4 rounded-xl bg-slate-50/90 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-800 space-y-2.5"
+                      className="p-4 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] space-y-2.5"
                     >
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <div className="text-xs font-bold text-slate-900 dark:text-white">
@@ -1045,14 +1043,14 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       </ul>
 
                       {ch.formulasOrModels && ch.formulasOrModels.length > 0 && (
-                        <div className="mt-2 pt-2.5 border-t border-slate-200/70 dark:border-slate-700/70 space-y-1.5">
+                        <div className="mt-2 pt-2.5 border-t border-[var(--card-outline)]/70 space-y-1.5">
                           <div className="text-[11px] font-bold text-indigo-600 dark:text-indigo-400">
                             فرمول‌ها و مدل‌های مرجع این فصل:
                           </div>
                           {ch.formulasOrModels.map((fm, fIdx) => (
                             <div
                               key={fIdx}
-                              className="p-2.5 rounded-lg bg-white dark:bg-slate-900 border border-indigo-200/60 dark:border-indigo-900/50 text-xs text-slate-800 dark:text-slate-200"
+                              className="p-2.5 rounded-[var(--card-radius-xs)] bg-[var(--paper-raised)] border border-indigo-200/60 dark:border-indigo-900/50 text-xs text-slate-800 dark:text-slate-200"
                             >
                               <MathText text={fm} />
                             </div>
@@ -1062,7 +1060,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
 
                       {/* هایلایت طلایی برای مباحث و فصل‌های با ۲ بار یا بیشتر تکرار در ۱۵ سال اخیر */}
                       {(ch.examImportance.includes('۲') || ch.examImportance.includes('حیاتی') || ch.examImportance.includes('مهم') || ch.examImportance.includes('تکرار')) && (
-                        <div className="p-2.5 rounded-lg bg-amber-500/10 border border-amber-500/25 space-y-1 text-xs">
+                        <div className="p-2.5 rounded-[var(--card-radius-xs)] bg-amber-500/10 border border-amber-500/25 space-y-1 text-xs">
                           <div className="flex items-center gap-1.5 font-bold text-amber-800 dark:text-amber-300">
                             <Flame className="w-3.5 h-3.5 text-amber-600 fill-current" />
                             <span>سرفصل پرتکرار کنکورهای ۱۵ سال اخیر (۲ بار و بیشتر طرح سوال)</span>
@@ -1081,7 +1079,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
               </div>
 
               {/* بخش ۲: نکات طلایی و دام‌های کنکوری این کتاب */}
-              <div className="p-4 rounded-xl bg-amber-50/70 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-800/60 space-y-2">
+              <div className="p-4 rounded-[var(--card-radius-sm)] bg-amber-50/70 dark:bg-amber-950/25 border border-amber-200/80 dark:border-amber-800/60 space-y-2">
                 <div className="flex items-center gap-2 text-xs font-bold text-amber-900 dark:text-amber-300">
                   <Award className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
                   <span>تقلب‌نامه و نکات طلایی تستی (ویژه مرور سریع شب آزمون ارشد و دکتری)</span>
@@ -1096,7 +1094,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
               </div>
 
               {/* بخش ۳: بانک تست چهارگزینه‌ای و تشریحی کنکور از این کتاب */}
-              <div className="space-y-3 pt-2 border-t border-slate-200/80 dark:border-slate-800">
+              <div className="space-y-3 pt-2 border-t border-[var(--card-outline)]">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <HelpCircle className="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
@@ -1105,13 +1103,13 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     </h3>
                   </div>
 
-                  <div className="flex items-center gap-1 p-1 bg-slate-100 dark:bg-slate-800 rounded-xl">
+                  <div className="flex items-center gap-1 p-1 bg-[var(--paper)] rounded-[var(--card-radius-sm)]">
                     <button
                       type="button"
                       onClick={() => setTestBankViewMode('descriptive')}
-                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
+                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-[var(--card-radius-xs)] text-[11px] font-bold transition-colors cursor-pointer ${
                         testBankViewMode === 'descriptive'
-                          ? 'bg-white dark:bg-slate-900 text-emerald-600 dark:text-emerald-400 shadow-xs'
+                          ? 'bg-[var(--paper-raised)] text-emerald-600 dark:text-emerald-400'
                           : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                       }`}
                     >
@@ -1121,9 +1119,9 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     <button
                       type="button"
                       onClick={() => setTestBankViewMode('interactive')}
-                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
+                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-[var(--card-radius-xs)] text-[11px] font-bold transition-colors cursor-pointer ${
                         testBankViewMode === 'interactive'
-                          ? 'bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-xs'
+                          ? 'bg-[var(--paper-raised)] text-blue-600 dark:text-blue-400'
                           : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                       }`}
                     >
@@ -1141,7 +1139,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     return (
                       <div
                         key={q.id}
-                        className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 space-y-3"
+                        className="p-4 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] space-y-3"
                       >
                         <div className="flex flex-wrap items-center justify-between gap-2 text-[11px]">
                           <div className="flex items-center gap-2">
@@ -1166,7 +1164,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                             const isPicked = chosenIdx === oIdx;
                             const isCorrect = (activeReveal?.correctOption ?? 0)=== oIdx;
                             let btnStyle =
-                              'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-blue-400';
+                              'bg-[var(--paper-raised)] border-[var(--card-outline)] text-slate-700 dark:text-slate-300 hover:border-blue-400';
                             if (isAnswered) {
                               if (isCorrect) {
                                 btnStyle =
@@ -1181,7 +1179,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                                 key={oIdx}
                                 type="button"
                                 onClick={() => handleSampleQuestionAnswer(q.id, oIdx)}
-                                className={`text-right p-2.5 rounded-lg border text-xs transition-colors cursor-pointer ${btnStyle}`}
+                                className={`text-right p-2.5 rounded-[var(--card-radius-xs)] border text-xs transition-colors cursor-pointer ${btnStyle}`}
                               >
                                 <span className="font-bold ml-1.5">{oIdx + 1})</span>
                                 <MathText text={opt} />
@@ -1191,7 +1189,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                         </div>
 
                         {activeReveal ? (
-                          <div className="p-3 rounded-lg bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-700 text-xs space-y-1.5">
+                          <div className="p-3 rounded-[var(--card-radius-xs)] bg-[var(--paper-raised)] border border-slate-200/80 dark:border-slate-700 text-xs space-y-1.5">
                             <div className="font-bold text-emerald-700 dark:text-emerald-400">
                               پاسخ تشریحی کامل (گزینه صحیح: {(activeReveal.correctOption) + 1})
                             </div>
@@ -1204,7 +1202,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                             </div>
                           </div>
                         ) : isAnswered && chosenIdx !== undefined ? (
-                          <div className="p-3 rounded-lg bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs text-slate-500 dark:text-slate-400">
+                          <div className="p-3 rounded-[var(--card-radius-xs)] bg-[var(--paper)] border border-[var(--card-outline)] text-xs text-slate-500 dark:text-slate-400">
                             پاسخ شما ثبت شد؛ تصحیح و پاسخ تشریحی پس از تأیید سمت سرور نمایش داده می‌شود.
                           </div>
                         ) : null}
@@ -1213,7 +1211,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   })}
                 </div>
                 {gradingNotice && (
-                  <div className="mt-3 p-3 rounded-lg bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 text-xs text-amber-800 dark:text-amber-300">
+                  <div className="mt-3 p-3 rounded-[var(--card-radius-xs)] bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 text-xs text-amber-800 dark:text-amber-300">
                     {gradingNotice}
                   </div>
                 )}
@@ -1230,7 +1228,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
             type="button"
             onClick={() => setMobileListOpen((prev) => !prev)}
             aria-expanded={mobileListOpen}
-            className="lg:hidden w-full flex items-center justify-between gap-2 p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-right cursor-pointer"
+            className="lg:hidden w-full flex items-center justify-between gap-2 p-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper-raised)] text-right cursor-pointer"
           >
             <span className="flex items-center gap-2 min-w-0">
               <BookOpen className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
@@ -1250,7 +1248,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           {/* سایدبار فهرست درسنامه‌ها با نشانگر سال‌های تکرار در کنکور (4 ستون) */}
-          <div className={`${mobileListOpen ? 'block' : 'hidden'} lg:block lg:col-span-4 bg-white/90 dark:bg-slate-900/85 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-4 shadow-xs space-y-4`}>
+          <div className={`${mobileListOpen ? 'block' : 'hidden'} lg:block lg:col-span-4 panel p-4 space-y-4`}>
             <div>
               <h2 className="text-base font-bold text-slate-900 dark:text-white">
                 درسنامه‌های گام‌به‌گام و دقیق کنکور
@@ -1268,12 +1266,12 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder="جست‌وجوی مبحث یا منبع (مثلاً سیمپلکس، DEA، چسبرو، شیلینگ، VRIO)..."
-                className="w-full pr-9 pl-3 py-2 text-xs rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white focus:outline-none focus:border-blue-500"
+                className="w-full pr-9 pl-3 py-2 text-xs rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] text-slate-900 dark:text-white focus:outline-none focus:border-blue-500"
               />
             </div>
 
             {/* فیلتر گرایش */}
-            <div className="flex flex-wrap items-center gap-1 p-1 bg-slate-100 dark:bg-slate-800/90 rounded-lg">
+            <div className="flex flex-wrap items-center gap-1 p-1 bg-[var(--paper)]/90 rounded-[var(--card-radius-xs)]">
               {[
                 { id: 'all', label: 'همه' },
                 { id: 'common', label: 'مشترک' },
@@ -1286,9 +1284,9 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   key={tab.id}
                   type="button"
                   onClick={() => setSelectedTrack(tab.id as 'all' | TrackId)}
-                  className={`px-2 py-1 text-[11px] font-medium rounded-md transition-colors cursor-pointer whitespace-nowrap ${
+                  className={`px-2 py-1 text-[11px] font-medium rounded-[var(--card-radius-xs)] transition-colors cursor-pointer whitespace-nowrap ${
                     selectedTrack === tab.id
-                      ? 'bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-xs'
+                      ? 'bg-[var(--paper-raised)] text-slate-900 dark:text-white'
                       : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
                   }`}
                 >
@@ -1314,10 +1312,10 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                         document.getElementById('lesson-reader')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
                       });
                     }}
-                    className={`w-full text-right p-3 rounded-xl border transition-all cursor-pointer ${
+                    className={`w-full text-right p-3 rounded-[var(--card-radius-sm)] border transition-all cursor-pointer ${
                       isSelected
                         ? 'bg-blue-50/90 dark:bg-blue-950/60 border-blue-500 dark:border-blue-400'
-                        : 'bg-slate-50/60 dark:bg-slate-800/40 border-slate-200/70 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700'
+                        : 'bg-slate-50/60 dark:bg-slate-800/40 border-[var(--card-outline)] hover:border-slate-300 dark:hover:border-slate-700'
                     }`}
                   >
                     <div className="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 mb-1">
@@ -1355,11 +1353,11 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
           </div>
 
           {/* محتوای درسنامه انتخاب‌شده (8 ستون) */}
-          <div id="lesson-reader" className="lg:col-span-8 bg-white/90 dark:bg-slate-900/85 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-4 sm:p-6 shadow-xs space-y-6 scroll-mt-20">
+          <div id="lesson-reader" className="lg:col-span-8 panel p-4 sm:p-6 space-y-6 scroll-mt-20">
             {activeLesson ? (
               <>
                 {/* هدر درسنامه + رادار تکرار چندساله در کنکور و منبع دقیق */}
-                <div className="space-y-3 pb-4 border-b border-slate-200/70 dark:border-slate-800">
+                <div className="space-y-3 pb-4 border-b border-[var(--card-outline)]">
                   <div className="flex flex-wrap items-start justify-between gap-4">
                     <div>
                       <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
@@ -1376,7 +1374,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       </h1>
                       {activeDive && (
                         <div className="flex flex-wrap items-center gap-2 mt-2 text-[11px] text-slate-500 dark:text-slate-400">
-                          <span className="px-2 py-0.5 rounded-md bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 font-bold">
+                          <span className="px-2 py-0.5 rounded-[var(--card-radius-xs)] bg-emerald-500/12 text-emerald-700 dark:text-emerald-300 font-bold">
                             درس‌نامهٔ کامل
                           </span>
                           <span className="tabular-nums">
@@ -1392,7 +1390,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       <button
                         type="button"
                         onClick={() => onStartPracticeNode(activeNode.id, 'practice')}
-                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors cursor-pointer shadow-xs"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-[var(--card-radius-sm)] bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors cursor-pointer"
                       >
                         <Play className="w-3.5 h-3.5" />
                         <span>حل تست‌های این مبحث</span>
@@ -1401,7 +1399,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   </div>
 
                   {/* باکس منبع رسمی کتاب و سال‌های تکرار در کنکور */}
-                  <div className="p-3 rounded-xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 space-y-1.5">
+                  <div className="p-3 rounded-[var(--card-radius-sm)] bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/70 dark:border-amber-900/50 space-y-1.5">
                     <div className="flex flex-wrap items-center justify-between gap-2">
                       <div className="flex items-center gap-1.5 text-xs font-bold text-amber-900 dark:text-amber-300">
                         <Flame className="w-4 h-4 text-amber-600 dark:text-amber-400" />
@@ -1432,7 +1430,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 </div>
 
                 {/* خلاصه کلیدی */}
-                <div className="p-4 rounded-xl bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/70 dark:border-blue-900/50">
+                <div className="p-4 rounded-[var(--card-radius-sm)] bg-blue-50/70 dark:bg-blue-950/30 border border-blue-200/70 dark:border-blue-900/50">
                   <div className="flex items-center gap-2 text-xs font-bold text-blue-700 dark:text-blue-300 mb-1.5">
                     <BookOpen className="w-4 h-4" />
                     <span>چکیده مفهومی مبحث</span>
@@ -1447,7 +1445,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 {activeDive ? (
                   <LessonDeepDivePanel dive={activeDive} wordCount={activeDiveWords} />
                 ) : (
-                  <div className="p-4 rounded-xl bg-amber-50/60 dark:bg-amber-950/25 border border-amber-200/70 dark:border-amber-900/50 text-xs text-amber-900 dark:text-amber-200 leading-6">
+                  <div className="p-4 rounded-[var(--card-radius-sm)] bg-amber-50/60 dark:bg-amber-950/25 border border-amber-200/70 dark:border-amber-900/50 text-xs text-amber-900 dark:text-amber-200 leading-6">
                     درس‌نامهٔ عمیق این مبحث در حال تکمیل است؛ فعلاً از گام‌های آموزشی زیر و بانک تست همین صفحه استفاده کنید.
                   </div>
                 )}
@@ -1465,7 +1463,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     {activeLesson.microSteps.map((step) => (
                       <div
                         key={step.stepNumber}
-                        className="p-4 rounded-xl bg-slate-50/90 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-700/80 space-y-2"
+                        className="p-4 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] space-y-2"
                       >
                         <div className="text-xs font-bold text-indigo-600 dark:text-indigo-400">
                           {step.title}
@@ -1500,11 +1498,11 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                                   [idx]: !prev[idx],
                                 }))
                               }
-                              className="text-right p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-emerald-400 transition-all cursor-pointer"
+                              className="text-right p-3.5 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper-raised)] hover:border-emerald-400 transition-all cursor-pointer"
                             >
                               <div className="flex items-center justify-between text-xs font-bold text-slate-900 dark:text-white">
                                 <span>{cd.concept}</span>
-                                <span className="text-[10px] px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500">
+                                <span className="text-[10px] px-2 py-0.5 rounded bg-[var(--paper)] text-slate-500">
                                   {cd.descriptor}
                                 </span>
                               </div>
@@ -1528,7 +1526,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   )}
 
                 {/* دام‌های پرتکرار طراحان کنکور */}
-                <div className="p-4 rounded-xl bg-rose-50/70 dark:bg-rose-950/25 border border-rose-200/70 dark:border-rose-900/50 space-y-2">
+                <div className="p-4 rounded-[var(--card-radius-sm)] bg-rose-50/70 dark:bg-rose-950/25 border border-rose-200/70 dark:border-rose-900/50 space-y-2">
                   <div className="flex items-center gap-2 text-xs font-bold text-rose-700 dark:text-rose-300">
                     <ShieldAlert className="w-4 h-4" />
                     <span>نکات طلایی و دام‌های پرتکرار طراحان کنکور در این مبحث</span>
@@ -1549,9 +1547,9 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       <Scale className="w-4 h-4 text-amber-500" />
                       <span>{relatedComparison.title}</span>
                     </div>
-                    <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+                    <div className="overflow-x-auto rounded-[var(--card-radius-sm)] border border-[var(--card-outline)]">
                       <table className="w-full text-right text-xs">
-                        <thead className="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                        <thead className="bg-[var(--paper)] text-slate-700 dark:text-slate-300">
                           <tr>
                             <th className="p-2.5 font-semibold">معیار تفکیک</th>
                             <th className="p-2.5 font-semibold">مفهوم اول</th>
@@ -1579,7 +1577,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 )}
 
                 {/* ایستگاه بررسی مفهوم (Concept Check) */}
-                <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 space-y-3">
+                <div className="p-4 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)]/80 space-y-3">
                   <div className="text-xs font-bold text-slate-800 dark:text-slate-200">
                     ایستگاه بررسی سریع مفهوم (Concept Check):
                   </div>
@@ -1596,14 +1594,14 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                           key={idx}
                           type="button"
                           onClick={() => handleConceptCheck(activeLesson.nodeId, idx)}
-                          className={`p-3 rounded-xl border text-right text-xs font-medium transition-all cursor-pointer ${
+                          className={`p-3 rounded-[var(--card-radius-sm)] border text-right text-xs font-medium transition-all cursor-pointer ${
                             conceptChoice === null
-                              ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-blue-400 text-slate-800 dark:text-slate-200'
+                              ? 'bg-[var(--paper-raised)] border-[var(--card-outline)] hover:border-blue-400 text-slate-800 dark:text-slate-200'
                               : isRight
                                 ? 'bg-emerald-50 dark:bg-emerald-950/60 border-emerald-500 text-emerald-900 dark:text-emerald-200'
                                 : isPicked
                                   ? 'bg-rose-50 dark:bg-rose-950/60 border-rose-500 text-rose-900 dark:text-rose-200'
-                                  : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 opacity-60'
+                                  : 'bg-[var(--paper-raised)] border-[var(--card-outline)] opacity-60'
                           }`}
                         >
                           <MathText text={opt} />
@@ -1622,7 +1620,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 </div>
 
                 {/* دکمه‌های ۵گانه خودارزیابی درک درسنامه (۱ تا ۵) با آپدیت زنده برنامه درسی */}
-                <div className="p-5 rounded-2xl bg-gradient-to-l from-indigo-50/90 via-blue-50/80 to-slate-50 dark:from-indigo-950/40 dark:via-slate-900 dark:to-slate-900 border-2 border-indigo-200 dark:border-indigo-800/70 space-y-4">
+                <div className="panel panel-hero p-5 space-y-4">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div>
                       <h3 className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
@@ -1634,7 +1632,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       </p>
                     </div>
                     {activeState?.lastLessonSelfRating && (
-                      <span className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-xs font-bold">
+                      <span className="px-2.5 py-1 rounded-[var(--card-radius-xs)] bg-indigo-600 text-white text-xs font-bold">
                         آخرین امتیاز ثبت‌شده: {activeState.lastLessonSelfRating} از ۵
                       </span>
                     )}
@@ -1649,7 +1647,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                           type="button"
                           data-active={isActive}
                           onClick={() => handleRatingClick(item.rating)}
-                          className={`p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-right transition-all cursor-pointer flex flex-col justify-between gap-1.5 ${item.colorClass}`}
+                          className={`p-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper-raised)] text-right transition-all cursor-pointer flex flex-col justify-between gap-1.5 ${item.colorClass}`}
                         >
                           <div className="text-xs font-bold">{item.label}</div>
                           <div
@@ -1667,7 +1665,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   </div>
 
                   {ratingFeedback && (
-                    <div className="p-3.5 rounded-xl bg-emerald-600 text-white text-xs font-medium flex items-center justify-between gap-3 shadow-xs">
+                    <div className="p-3.5 rounded-[var(--card-radius-sm)] bg-[var(--brand)] text-white text-xs font-medium flex items-center justify-between gap-3">
                       <div className="flex items-center gap-2">
                         <CheckCircle2 className="w-4 h-4 shrink-0" />
                         <span>{ratingFeedback}</span>
@@ -1675,7 +1673,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                       <button
                         type="button"
                         onClick={() => onStartPracticeNode(activeNode.id, 'practice')}
-                        className="px-3 py-1.5 rounded-lg bg-white text-emerald-900 font-bold whitespace-nowrap hover:bg-emerald-50 cursor-pointer"
+                        className="px-3 py-1.5 rounded-[var(--card-radius-xs)] bg-white text-emerald-900 font-bold whitespace-nowrap hover:bg-emerald-50 cursor-pointer"
                       >
                         شروع تست‌های مبحث
                       </button>
@@ -1684,7 +1682,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 </div>
 
                 {/* تست‌های این مبحث در کتابخانهٔ کتاب: تست‌ها اینجا پراکنده نمی‌شوند */}
-                <div className="pt-4 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                <div className="pt-4 border-t border-[var(--card-outline)] flex flex-wrap items-center justify-between gap-3">
                   <div className="text-xs text-slate-600 dark:text-slate-300 leading-6">
                     <strong className="text-slate-900 dark:text-white">
                       {questions.filter((q) => q.nodeId === activeNode.id).length.toLocaleString('fa-IR')} تست
@@ -1703,7 +1701,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                             setBookPresetId(book.id);
                             setLibrarySection('books');
                           }}
-                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 dark:bg-slate-700 dark:hover:bg-slate-600 text-white text-[11px] font-bold cursor-pointer"
+                          className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[var(--card-radius-sm)] bg-slate-800 hover:bg-slate-700 dark:bg-slate-700 dark:hover:bg-slate-600 text-white text-[11px] font-bold cursor-pointer"
                         >
                           <Library className="w-3.5 h-3.5" />
                           آموزش و تست‌های کتاب این درس
@@ -1713,7 +1711,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     <button
                       type="button"
                       onClick={() => onStartPracticeNode(activeNode.id, 'practice')}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-[11px] font-bold cursor-pointer"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[var(--card-radius-sm)] bg-blue-600 hover:bg-blue-500 text-white text-[11px] font-bold cursor-pointer"
                     >
                       <Play className="w-3.5 h-3.5" />
                       شروع جلسهٔ تست تطبیقی
@@ -1722,12 +1720,12 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 </div>
 
                 {/* حرکت بین درس‌ها بدون برگشت به فهرست */}
-                <div className="pt-4 border-t border-slate-200 dark:border-slate-800 grid grid-cols-2 gap-3">
+                <div className="pt-4 border-t border-[var(--card-outline)] grid grid-cols-2 gap-3">
                   {prevNode ? (
                     <button
                       type="button"
                       onClick={() => setActiveNodeId(prevNode.id)}
-                      className="text-right p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-400 transition-colors cursor-pointer"
+                      className="text-right p-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper-raised)] hover:border-blue-400 transition-colors cursor-pointer"
                     >
                       <div className="text-[10px] text-slate-500 dark:text-slate-400 mb-0.5">درس قبلی</div>
                       <div className="text-xs font-bold text-slate-900 dark:text-white truncate">
@@ -1741,7 +1739,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                     <button
                       type="button"
                       onClick={() => setActiveNodeId(nextNode.id)}
-                      className="text-left p-3 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-400 transition-colors cursor-pointer"
+                      className="text-left p-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper-raised)] hover:border-blue-400 transition-colors cursor-pointer"
                     >
                       <div className="text-[10px] text-slate-500 dark:text-slate-400 mb-0.5">درس بعدی</div>
                       <div className="text-xs font-bold text-slate-900 dark:text-white truncate">

@@ -86,7 +86,7 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
 
   const body = (
     <div
-      className="fixed inset-0 z-[110] overflow-y-auto bg-[#f6f2e9] text-slate-900 dark:bg-[#100f0d] dark:text-slate-100"
+      className="fixed inset-0 z-[110] overflow-y-auto bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100"
       dir="rtl"
       role="dialog"
       aria-modal="true"
@@ -99,20 +99,20 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
           <button
             type="button"
             onClick={onClose}
-            className="inline-flex min-h-11 items-center gap-1.5 rounded-xl px-2 text-xs font-bold text-slate-600 transition-colors hover:bg-slate-200/60 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
+            className="inline-flex min-h-11 items-center gap-1.5 rounded-[var(--card-radius-sm)] px-2 text-xs font-bold text-slate-600 transition-colors hover:bg-slate-200/60 hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-800 dark:hover:text-white"
           >
             <ArrowRight className="h-4 w-4" />
             بازگشت به فصل‌ها
           </button>
           <div className="flex min-w-0 items-center gap-2">
-            <span className="truncate rounded-lg bg-[var(--subject-soft)] px-2 py-1 text-[10px] font-bold text-[color:var(--subject-text)]">
+            <span className="truncate rounded-[var(--card-radius-xs)] bg-[var(--subject-soft)] px-2 py-1 text-[10px] font-bold text-[color:var(--subject-text)]">
               {subjectTitle}
             </span>
             <button
               type="button"
               onClick={onClose}
               aria-label="بستن کارت‌های فصل"
-              className="inline-flex h-11 w-11 items-center justify-center rounded-xl text-slate-500 hover:bg-slate-200/60 dark:text-slate-400 dark:hover:bg-slate-800"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--card-radius-sm)] text-slate-500 hover:bg-slate-200/60 dark:text-slate-400 dark:hover:bg-slate-800"
             >
               <X className="h-4 w-4" />
             </button>
@@ -143,13 +143,13 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
           </div>
 
           {questions.length === 0 && (
-            <p className="mt-3 rounded-xl border border-amber-500/25 bg-amber-500/8 px-3 py-2 text-[11px] leading-6 text-amber-800 dark:text-amber-200">
+            <p className="mt-3 rounded-[var(--card-radius-sm)] border border-amber-500/25 bg-amber-500/8 px-3 py-2 text-[11px] leading-6 text-amber-800 dark:text-amber-200">
               برای این فصل تست ثبت‌شده‌ای در سامانه نداریم؛ کارت‌ها از نکات تألیفی همین فصل ساخته شده‌اند.
             </p>
           )}
 
           {!card ? (
-            <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-6 text-sm leading-7 text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
+            <div className="mt-6 rounded-[var(--card-radius)] border border-slate-200 bg-white p-6 text-sm leading-7 text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300">
               برای این فصل هنوز کارت مطالعه‌ای ثبت نشده است. به فهرست فصل‌ها برگرد و فصل دیگری را انتخاب کن.
             </div>
           ) : (
@@ -181,12 +181,12 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
                 >
                   <div
                     aria-hidden={flipped}
-                    className="absolute inset-0 flex flex-col overflow-y-auto rounded-2xl border border-slate-200 bg-[#fffdf8] p-5 shadow-sm dark:border-slate-700 dark:bg-[#1d1c19] sm:p-7"
+                    className="absolute inset-0 flex flex-col overflow-y-auto rounded-[var(--card-radius)] border border-slate-200 bg-[#fdfdfb] p-5 shadow-sm dark:border-slate-700 dark:bg-slate-900 sm:p-7"
                     style={{ backfaceVisibility: 'hidden' }}
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span
-                        className={`rounded-lg px-2 py-1 text-[10px] font-bold ${KIND_STYLE[card.kind] ?? KIND_STYLE.point}`}
+                        className={`rounded-[var(--card-radius-xs)] px-2 py-1 text-[10px] font-bold ${KIND_STYLE[card.kind] ?? KIND_STYLE.point}`}
                       >
                         {card.label}
                       </span>
@@ -209,14 +209,14 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
 
                   <div
                     aria-hidden={!flipped}
-                    className="absolute inset-0 flex flex-col overflow-y-auto rounded-2xl border border-[color:var(--subject-line)] bg-[var(--subject-soft)] p-5 shadow-sm dark:bg-[#241f1a] sm:p-7"
+                    className="absolute inset-0 flex flex-col overflow-y-auto rounded-[var(--card-radius)] border border-[color:var(--subject-line)] bg-[var(--subject-soft)] p-5 shadow-sm dark:bg-[#241f1a] sm:p-7"
                     style={{
                       backfaceVisibility: 'hidden',
                       transform: 'rotateY(180deg)',
                     }}
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1 rounded-lg bg-black/10 px-2 py-1 text-[10px] font-bold text-slate-700 dark:bg-white/10 dark:text-slate-200">
+                      <span className="inline-flex items-center gap-1 rounded-[var(--card-radius-xs)] bg-black/10 px-2 py-1 text-[10px] font-bold text-slate-700 dark:bg-white/10 dark:text-slate-200">
                         <Sparkles className="h-3 w-3" />
                         پاسخ
                       </span>
@@ -226,7 +226,7 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
                       <MathText text={card.back} />
                     </div>
                     {card.hint && (
-                      <p className="mb-2 rounded-lg bg-amber-500/10 px-2.5 py-1.5 text-[11px] leading-6 text-amber-800 dark:text-amber-200">
+                      <p className="mb-2 rounded-[var(--card-radius-xs)] bg-amber-500/10 px-2.5 py-1.5 text-[11px] leading-6 text-amber-800 dark:text-amber-200">
                         راهنما: {card.hint}
                       </p>
                     )}
@@ -237,7 +237,7 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
                           event.stopPropagation();
                           onOpenQuestions();
                         }}
-                        className="min-h-11 rounded-xl border border-[color:var(--subject-line)] px-3 text-xs font-bold text-[color:var(--subject-text)] hover:bg-black/5 dark:hover:bg-white/5"
+                        className="min-h-11 rounded-[var(--card-radius-sm)] border border-[color:var(--subject-line)] px-3 text-xs font-bold text-[color:var(--subject-text)] hover:bg-black/5 dark:hover:bg-white/5"
                       >
                         رفتن به بانک تست همین فصل
                       </button>
@@ -252,14 +252,14 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
                   onClick={goPrevious}
                   disabled={index === 0}
                   aria-label="کارت قبلی"
-                  className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-600 disabled:opacity-30 dark:border-slate-700 dark:text-slate-300"
+                  className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--card-radius-sm)] border border-slate-200 text-slate-600 disabled:opacity-30 dark:border-slate-700 dark:text-slate-300"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>
                 <button
                   type="button"
                   onClick={() => setFlipped((value) => !value)}
-                  className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl px-3 text-xs font-extrabold transition-transform active:scale-[0.99] motion-reduce:active:scale-100"
+                  className="inline-flex min-h-11 flex-1 items-center justify-center rounded-[var(--card-radius-sm)] px-3 text-xs font-extrabold transition-transform active:scale-[0.99] motion-reduce:active:scale-100"
                   style={{
                     backgroundColor: 'var(--subject-solid)',
                     color: 'var(--subject-on-solid)',
@@ -271,7 +271,7 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
                   <button
                     type="button"
                     onClick={onClose}
-                    className="inline-flex min-h-11 items-center justify-center rounded-xl border border-slate-200 px-3 text-xs font-bold text-slate-700 dark:border-slate-700 dark:text-slate-200"
+                    className="inline-flex min-h-11 items-center justify-center rounded-[var(--card-radius-sm)] border border-slate-200 px-3 text-xs font-bold text-slate-700 dark:border-slate-700 dark:text-slate-200"
                   >
                     پایان فصل
                   </button>
@@ -280,7 +280,7 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
                     type="button"
                     onClick={goNext}
                     aria-label="کارت بعدی"
-                    className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-slate-200 text-slate-700 dark:border-slate-700 dark:text-slate-200"
+                    className="inline-flex h-11 w-11 items-center justify-center rounded-[var(--card-radius-sm)] border border-slate-200 text-slate-700 dark:border-slate-700 dark:text-slate-200"
                   >
                     <ChevronLeft className="h-4 w-4" />
                   </button>
