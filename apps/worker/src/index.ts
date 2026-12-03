@@ -1340,6 +1340,80 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     return c.json({ ok: true, selection });
   });
 
+  // AEL-IA-01 — دامنهٔ درس کاربر؛ منبع حقیقت انتخاب درس در سرور
+  app.get('/api/course-selections', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const selection = await store.getActiveExamSelection(user.id);
+    const selections = selection?.examLevel && selection?.subGroupId
+      ? await store.listCourseSelections(user.id, selection.examLevel, selection.subGroupId)
+      : await store.listCourseSelections(user.id);
+    const known = new Set(learningCourses.map((course) => course.id));
+    const unmapped = selections
+      .filter((row) => row.isActive && !known.has(row.courseId))
+      .map((row) => row.courseId);
+    return c.json({
+      selections,
+      active: selections.filter((row) => row.isActive).map((row) => row.courseId),
+      catalog: {
+        knownCourseIds: [...known],
+        unmapped,
+        status: unmapped.length === 0 ? 'complete' : 'partial',
+      },
+    });
+  });
+
+  app.put('/api/course-selections', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const body = (await c.req.json().catch(() => null)) as
+      | { courseIds?: unknown; examLevel?: unknown; subGroupId?: unknown }
+      | null;
+    if (!body || !Array.isArray(body.courseIds)) {
+      return c.json({ error: 'فهرست درس‌ها لازم است' }, 400);
+    }
+    if (body.courseIds.length > 50) {
+      return c.json({ error: 'تعداد درس‌ها بیش از حد مجاز است' }, 400);
+    }
+    const courseIds: string[] = [];
+    for (const raw of body.courseIds) {
+      if (typeof raw !== 'string') return c.json({ error: 'شناسهٔ درس نامعتبر است' }, 400);
+      const id = raw.trim();
+      if (!/^[A-Za-z0-9_-]{1,64}$/.test(id)) {
+        return c.json({ error: `شناسهٔ درس نامعتبر: ${id}` }, 400);
+      }
+      if (!courseIds.includes(id)) courseIds.push(id);
+    }
+
+    const current = await store.getActiveExamSelection(user.id);
+    const examLevel = normalizeExamLevel(body.examLevel) ?? current?.examLevel ?? null;
+    if (!examLevel) {
+      return c.json({ error: 'اول سطح آزمون را انتخاب کن', code: 'exam_level_required' }, 409);
+    }
+    const requestedSubGroup =
+      typeof body.subGroupId === 'string' && body.subGroupId.trim().length > 0
+        ? body.subGroupId.trim()
+        : null;
+    const subGroupId = requestedSubGroup ?? current?.subGroupId ?? null;
+    if (!subGroupId) {
+      return c.json({ error: 'اول زیرگروه آزمون را انتخاب کن', code: 'sub_group_required' }, 409);
+    }
+    if (!getSubGroups().some((group) => group.id === subGroupId)) {
+      return c.json({ error: 'زیرگروه انتخاب‌شده در کاتالوگ آزمون وجود ندارد.' }, 400);
+    }
+
+    const selections = await store.replaceCourseSelections(user.id, {
+      examLevel,
+      subGroupId,
+      courseIds,
+    });
+    return c.json({
+      ok: true,
+      selections,
+      active: selections.filter((row) => row.isActive).map((row) => row.courseId),
+    });
+  });
+
   app.put('/api/tracks', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);

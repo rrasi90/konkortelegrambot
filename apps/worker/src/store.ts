@@ -125,6 +125,21 @@ export interface DailyQueueItemRow {
   priority?: number | null;
 }
 
+/**
+ * انتخاب درس کاربر برای یک مسیر هدف.
+ * ردیف غیرفعال حذف نمی‌شود تا تاریخچه و mastery با تغییر دامنه از بین نرود.
+ */
+export interface CourseSelectionRow {
+  userId: string;
+  examLevel: string;
+  subGroupId: string;
+  courseId: string;
+  isActive: boolean;
+  priority: number;
+  selectedAt: string;
+  deactivatedAt: string | null;
+}
+
 /* ---------- §8.7 — جلسهٔ شبیه‌سازی آزمون ---------- */
 
 export type ExamSimulationSessionStatus = 'active' | 'submitted' | 'scored';
@@ -169,6 +184,20 @@ export interface DataStore {
   getUserByTelegramUsername?(username: string): Promise<AppUser | null>;
   createUser(input: { telegramUserId?: number; telegramUsername?: string; displayName?: string }): Promise<AppUser>;
   setActiveTracks(userId: string, tracks: TrackId[]): Promise<void>;
+
+  listCourseSelections(
+    userId: string,
+    examLevel?: string,
+    subGroupId?: string,
+  ): Promise<CourseSelectionRow[]>;
+  /**
+   * دامنهٔ درس را برای یک مسیر هدف جایگزین می‌کند.
+   * ردیف حذف‌شده غیرفعال می‌شود، نه پاک؛ افزودن دوباره همان ردیف را فعال می‌کند.
+   */
+  replaceCourseSelections(
+    userId: string,
+    input: { examLevel: string; subGroupId: string; courseIds: string[] },
+  ): Promise<CourseSelectionRow[]>;
 
   getStats(userId: string): Promise<UserStats | null>;
   upsertStats(stats: UserStats): Promise<void>;
@@ -456,6 +485,81 @@ export class SupabaseStore implements DataStore {
       `app_users?id=eq.${userId}`,
       { active_tracks: tracks },
     );
+  }
+
+  private toCourseSelection(row: Record<string, unknown>): CourseSelectionRow {
+    return {
+      userId: String(row.user_id),
+      examLevel: String(row.exam_level),
+      subGroupId: String(row.sub_group_id),
+      courseId: String(row.course_id),
+      isActive: row.is_active === true,
+      priority: Number(row.priority ?? 0),
+      selectedAt: String(row.selected_at ?? new Date().toISOString()),
+      deactivatedAt: row.deactivated_at === null || row.deactivated_at === undefined
+        ? null
+        : String(row.deactivated_at),
+    };
+  }
+
+  async listCourseSelections(
+    userId: string,
+    examLevel?: string,
+    subGroupId?: string,
+  ): Promise<CourseSelectionRow[]> {
+    const filters = [
+      `user_id=eq.${userId}`,
+      'select=*',
+      'order=priority.asc,selected_at.asc',
+    ];
+    if (examLevel) filters.push(`exam_level=eq.${examLevel}`);
+    if (subGroupId) filters.push(`sub_group_id=eq.${subGroupId}`);
+    const rows = (await this.request(
+      'GET',
+      'learning_course_selections',
+      undefined,
+      `?${filters.join('&')}`,
+    )) as Record<string, unknown>[] | null;
+    return (rows ?? []).map((row) => this.toCourseSelection(row));
+  }
+
+  async replaceCourseSelections(
+    userId: string,
+    input: { examLevel: string; subGroupId: string; courseIds: string[] },
+  ): Promise<CourseSelectionRow[]> {
+    const current = await this.listCourseSelections(userId, input.examLevel, input.subGroupId);
+    const incoming = new Set(input.courseIds);
+
+    if (input.courseIds.length > 0) {
+      await this.request(
+        'POST',
+        'learning_course_selections',
+        input.courseIds.map((courseId, index) => ({
+          user_id: userId,
+          exam_level: input.examLevel,
+          sub_group_id: input.subGroupId,
+          course_id: courseId,
+          is_active: true,
+          priority: index,
+          deactivated_at: null,
+        })),
+        '?on_conflict=user_id,exam_level,sub_group_id,course_id',
+      );
+    }
+
+    const removed = current
+      .filter((row) => row.isActive && !incoming.has(row.courseId))
+      .map((row) => row.courseId);
+    if (removed.length > 0) {
+      await this.request(
+        'PATCH',
+        `learning_course_selections?user_id=eq.${userId}&exam_level=eq.${input.examLevel}` +
+          `&sub_group_id=eq.${input.subGroupId}&course_id=in.(${removed.join(',')})`,
+        { is_active: false, deactivated_at: new Date().toISOString() },
+      );
+    }
+
+    return this.listCourseSelections(userId, input.examLevel, input.subGroupId);
   }
 
   async getStats(userId: string): Promise<UserStats | null> {

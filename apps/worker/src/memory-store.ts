@@ -104,6 +104,61 @@ export class MemoryStore implements DataStore {
     if (user) user.activeTracks = tracks;
   }
 
+  courseSelections = new Map<string, import('./store').CourseSelectionRow[]>();
+
+  async listCourseSelections(
+    userId: string,
+    examLevel?: string,
+    subGroupId?: string,
+  ): Promise<import('./store').CourseSelectionRow[]> {
+    const rows = this.courseSelections.get(userId) ?? [];
+    return rows
+      .filter((row) => (!examLevel || row.examLevel === examLevel) && (!subGroupId || row.subGroupId === subGroupId))
+      .map((row) => ({ ...row }));
+  }
+
+  async replaceCourseSelections(
+    userId: string,
+    input: { examLevel: string; subGroupId: string; courseIds: string[] },
+  ): Promise<import('./store').CourseSelectionRow[]> {
+    const now = new Date().toISOString();
+    const existing = this.courseSelections.get(userId) ?? [];
+    const incoming = new Set(input.courseIds);
+    const next = existing.map((row) => {
+      if (row.examLevel !== input.examLevel || row.subGroupId !== input.subGroupId) return row;
+      if (incoming.has(row.courseId)) return { ...row, isActive: true, deactivatedAt: null };
+      return row.isActive ? { ...row, isActive: false, deactivatedAt: now } : row;
+    });
+
+    input.courseIds.forEach((courseId, index) => {
+      const found = next.find(
+        (row) =>
+          row.courseId === courseId &&
+          row.examLevel === input.examLevel &&
+          row.subGroupId === input.subGroupId,
+      );
+      if (found) {
+        found.isActive = true;
+        found.deactivatedAt = null;
+        found.priority = index;
+        return;
+      }
+      next.push({
+        userId,
+        examLevel: input.examLevel,
+        subGroupId: input.subGroupId,
+        courseId,
+        isActive: true,
+        priority: index,
+        selectedAt: now,
+        deactivatedAt: null,
+      });
+    });
+
+    this.courseSelections.set(userId, next);
+    return this.listCourseSelections(userId, input.examLevel, input.subGroupId);
+  }
+
   stats = new Map<string, import('./store').UserStats>();
 
   async getStats(userId: string): Promise<import('./store').UserStats | null> {
