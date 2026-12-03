@@ -148,6 +148,36 @@ describe('Phase 7 — Feedback (F-01..F-06)', () => {
     expect((await get.json() as { reminder: { timezone: string } }).reminder.timezone).toBe('Asia/Tehran');
   });
 
+  it('F-09: ادمین گزارش‌های محتوا را می‌بیند و کاربر عادی 403 می‌گیرد', async () => {
+    const login = await app.request('/api/auth/telegram', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ initData: await buildInitData(777) }),
+    });
+    const adminToken = ((await login.json()) as { token: string }).token;
+    await store.createFeedbackThread({
+      userId: null, telegramUserId: 701, chatId: 701, category: 'content_issue',
+      body: 'گزارش محتوا\nنوع: question\nشناسه: q-42\nدلیل: غلط علمی',
+      relatedEntityType: 'question', relatedEntityId: 'q-42',
+    });
+
+    const res = await app.request('/api/admin/content-reports', {
+      headers: { Authorization: `Bearer ${adminToken}` },
+    });
+    expect(res.status).toBe(200);
+    const body = await res.json() as { reports: Array<{ contentId: string | null; contentType: string | null }> };
+    expect(body.reports.some((report) => report.contentId === 'q-42' && report.contentType === 'question')).toBe(true);
+
+    const outsider = await app.request('/api/auth/telegram', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ initData: await buildInitData(702) }),
+    });
+    const outsiderToken = ((await outsider.json()) as { token: string }).token;
+    const denied = await app.request('/api/admin/content-reports', {
+      headers: { Authorization: `Bearer ${outsiderToken}` },
+    });
+    expect(denied.status).toBe(403);
+  });
+
   it('F-06: نقش بدون مجوز reply → 403', async () => {
     const auditor = await adminStore.upsertAdminUser({ telegramUserId: 778, username: null, displayName: 'Auditor' });
     await adminStore.grantRole(auditor.id, 'AUDITOR_READONLY', null, 'x');

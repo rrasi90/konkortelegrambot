@@ -11,6 +11,7 @@ import {
 import { KnowledgeNode, InteractiveLesson } from '../data/konkorData';
 import { MajorExamBranch } from '../engine/aelEngine';
 import { MathText } from './MathText';
+import { ContentReportButton } from './ContentReportButton';
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
 import { queueMistakeReview } from '../utils/mistakeReview';
 import { MISTAKE_ERROR_LABELS, type MistakeErrorType } from '../utils/mistakeNotebook';
@@ -826,6 +827,8 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                     ? 'پنهان کردن پاسخ تشریحی'
                     : 'نمایش کلید و پاسخ تشریحی'}
                 </button>
+
+                <ContentReportButton contentType="question" contentId={currentQuestion.id} />
 
                 {userAnswers[currentQuestion.id] !== undefined && (
                   <button

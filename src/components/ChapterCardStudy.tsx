@@ -13,6 +13,7 @@ import type { BookChapter } from '../data/bookChaptersTypes';
 import type { QuestionItem } from '../data/konkorData';
 import { buildChapterStudyCards } from '../data/chapterFlashcards';
 import { MathText } from './MathText';
+import { ContentReportButton } from './ContentReportButton';
 
 interface ChapterCardStudyProps {
   chapter: BookChapter;
@@ -230,6 +231,11 @@ export const ChapterCardStudy: React.FC<ChapterCardStudyProps> = ({
                         راهنما: {card.hint}
                       </p>
                     )}
+                    <ContentReportButton
+                      contentType="lesson"
+                      contentId={`${chapter.id}:${card.id}`}
+                      label="گزارش اشکال این کارت درس"
+                    />
                     {card.kind === 'question' && onOpenQuestions && (
                       <button
                         type="button"

@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { gradeAnswerOnServer } from '../lib/serverGrading';
 import type { KonkorCourseSectionId } from '../data/yearlyKonkorExams';
 import type { KnowledgeNode, QuestionItem, InteractiveLesson, NodeDependency } from '../data/konkorData';
@@ -22,6 +22,7 @@ import { getLessonDeepDive, getDeepDiveWordCount } from '../data/lessonDeepDives
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
 import { resolveTagDiagrams } from '../lib/topicDiagrams';
 import { MathText } from './MathText';
+import { ContentReportButton } from './ContentReportButton';
 import { toFaDigits } from '../utils/persianDigits';
 import { LessonDeepDivePanel } from './LessonDeepDivePanel';
 import {
@@ -79,6 +80,15 @@ const STUDY_GROUPS: { title: string; ids: KonkorCourseSectionId[] }[] = [
   },
 ];
 
+function shuffleQuestions<T>(items: T[]): T[] {
+  const copy = [...items];
+  for (let index = copy.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [copy[index], copy[swapIndex]] = [copy[swapIndex], copy[index]];
+  }
+  return copy;
+}
+
 export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = ({
   initialSubjectId,
   nodes,
@@ -104,6 +114,7 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
 
   // AEL-IA-03 — ورود از مسیر فصل، نه از کتاب؛ درس‌نامه خانهٔ پیش‌فرض مطالعه است.
   const [activeSubTab, setActiveSubTab] = useState<SubjectSubTab>('lessons');
+  const [randomQuestionId, setRandomQuestionId] = useState<string | null>(null);
   const [selectedDegreeFilter, setSelectedDegreeFilter] = useState<'all' | 'ارشد' | 'دکتری'>('all');
   const [selectedYearFilter, setSelectedYearFilter] = useState<number | 'all'>('all');
   const [activeNodeId, setActiveNodeId] = useState<string | null>(null);
@@ -161,6 +172,30 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
       return true;
     });
   }, [allSubjectQuestions, selectedDegreeFilter, selectedYearFilter]);
+
+  const bankQuestion =
+    filteredQuestions.find((question) => question.id === randomQuestionId) ??
+    filteredQuestions[0] ??
+    null;
+
+  const pickRandomQuestion = () => {
+    if (filteredQuestions.length === 0) return;
+    if (filteredQuestions.length === 1) {
+      setRandomQuestionId(filteredQuestions[0].id);
+      return;
+    }
+    let candidate = bankQuestion;
+    while (!candidate || candidate.id === bankQuestion?.id) {
+      candidate = filteredQuestions[Math.floor(Math.random() * filteredQuestions.length)];
+    }
+    setRandomQuestionId(candidate.id);
+  };
+
+  // هر بار ورود به بانک یا تغییر فیلترها، یک تست تصادفی می‌آید.
+  useEffect(() => {
+    if (activeSubTab !== 'questions' || filteredQuestions.length === 0) return;
+    setRandomQuestionId(filteredQuestions[Math.floor(Math.random() * filteredQuestions.length)].id);
+  }, [activeSubTab, filteredQuestions]);
 
   // سال‌های موجود در سوالات این درس
   const availableYears = useMemo(() => {
@@ -885,7 +920,10 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
               onClick={() =>
                 onStartCoursePractice(
                   currentSubject.id,
-                  filteredQuestions.slice(0, sessionCap === 'all' ? undefined : sessionCap),
+                  shuffleQuestions(filteredQuestions).slice(
+                    0,
+                    sessionCap === 'all' ? undefined : sessionCap,
+                  ),
                 )
               }
               className="cta disabled:cursor-not-allowed disabled:opacity-50"
@@ -944,14 +982,31 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
             </div>
           </div>
 
-          {/* لیست سوالات شناسنامه‌دار */}
+          {/* تست تصادفی — یک سؤال در هر نوبت، به‌جای فهرست بلند */}
+          <div className="panel flex flex-wrap items-center justify-between gap-2 p-3.5">
+            <div className="min-w-0">
+              <div className="text-xs font-bold text-slate-800 dark:text-slate-200">تست تصادفی این درس</div>
+              <div className="text-[11px] tabular-nums text-slate-500 dark:text-slate-400">
+                یک تست از {toFaDigits(filteredQuestions.length)} تست انتخاب شده است.
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={pickRandomQuestion}
+              disabled={filteredQuestions.length === 0}
+              className="min-h-[44px] rounded-xl border border-[var(--brand)] px-3 text-xs font-bold text-[var(--brand)] disabled:opacity-50"
+            >
+              تست تصادفی دیگر
+            </button>
+          </div>
+
           <div className="space-y-4">
             {filteredQuestions.length === 0 ? (
               <div className="p-8 text-center text-xs text-slate-500">
                 سؤالی با فیلترهای انتخابی یافت نشد.
               </div>
             ) : (
-              filteredQuestions.map((q, qIndex) => {
+              bankQuestion && [bankQuestion].map((q, qIndex) => {
                 const isRevealed = revealedAnswers[q.id];
                 const selectedOpt = userAnswers[q.id];
                 const isAnswered = selectedOpt !== undefined;
@@ -1062,6 +1117,7 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
                       >
                         {isRevealed ? 'پنهان‌سازی پاسخ تشریحی' : 'نمایش کلید و پاسخ تشریحی مستخرج از کتاب'}
                       </button>
+                      <ContentReportButton contentType="question" contentId={q.id} />
                     </div>
 
                     {/* پاسخ تشریحی و دام طراح */}

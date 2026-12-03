@@ -929,6 +929,42 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     return c.json({ threads });
   });
 
+  // گزارش‌های محتوای کاربران برای ادمین تلگرامی (بدون نیاز به توکن پنل)
+  app.get('/api/admin/content-reports', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    if (!adminStore || typeof user.telegramUserId !== 'number') {
+      return c.json({ error: 'دسترسی مدیریت مجاز نیست' }, 403);
+    }
+    const adminUser = await adminStore
+      .getAdminUserByTelegramId(user.telegramUserId)
+      .catch(() => null);
+    if (!adminUser || !adminUser.isActive) return c.json({ error: 'دسترسی مدیریت مجاز نیست' }, 403);
+    const roles = await adminStore.listUserRoles(adminUser.id);
+    if (!hasPermission(roles, 'user:read_limited') && !hasPermission(roles, 'feedback:read')) {
+      return c.json({ error: 'دسترسی مدیریت مجاز نیست' }, 403);
+    }
+    const feedback = store as {
+      listFeedbackThreads?: (input: { status: string | null; limit: number }) => Promise<Array<Record<string, unknown>>>;
+    };
+    if (typeof feedback.listFeedbackThreads !== 'function') {
+      return c.json({ error: 'لایهٔ فیدبک در دسترس نیست.' }, 503);
+    }
+    const threads = await feedback.listFeedbackThreads({ status: null, limit: 200 });
+    const reports = threads
+      .filter((thread) => thread.category === 'content_issue' || thread.category === 'question_report')
+      .map((thread) => ({
+        id: String(thread.id ?? ''),
+        category: String(thread.category ?? ''),
+        body: String(thread.body ?? ''),
+        status: String(thread.status ?? 'open'),
+        createdAt: String(thread.created_at ?? thread.createdAt ?? ''),
+        contentType: thread.related_entity_type ? String(thread.related_entity_type) : null,
+        contentId: thread.related_entity_id ? String(thread.related_entity_id) : null,
+      }));
+    return c.json({ reports });
+  });
+
   app.get('/api/panel/feedback/:id/messages', async (c) => {
     const identity = await adminIdentify(c);
     if (!identity) return Response.json({ error: 'نشست مدیریتی معتبر نیست.' }, { status: 401 });

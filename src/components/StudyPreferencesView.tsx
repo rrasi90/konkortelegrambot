@@ -11,6 +11,7 @@ import {
   type StudySettings,
 } from '../utils/studySettings';
 import { loadReminderRemote, saveReminderRemote, sendAdminMessage, sendTestReminder } from '../lib/feedbackApi';
+import { AdminContentReportsView } from './AdminContentReportsView';
 
 const ARSHAD_TRACKS: Array<{ id: OnboardTrack; title: string }> = [
   { id: 'business', title: 'مدیریت بازرگانی' },
@@ -383,6 +384,8 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
           </div>
         )}
       </div>
+
+      <AdminContentReportsView />
 
       <div className="flex items-start gap-2 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] px-3 py-2 text-[11px] leading-5 text-slate-500 dark:text-slate-400">
         <CalendarDays className="w-4 h-4 shrink-0 mt-0.5" />
