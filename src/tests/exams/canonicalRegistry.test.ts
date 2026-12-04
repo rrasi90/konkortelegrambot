@@ -93,11 +93,11 @@ describe('canonical registry file', () => {
     expect(registry.counts.byStatus).toEqual({
       verified: 5761,
       partial: 50,
-      authored: 374,
+      authored: 377,
       blocked: 28,
       unknown: 0,
     });
-    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1359, unknown: 374 });
+    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1359, unknown: 377 });
   });
 
   it('هر رکورد نسخهٔ یکتا و معتبر دارد', () => {
@@ -176,7 +176,7 @@ describe('quarantine stays blocked', () => {
 describe('authored rows are practice-only and level-free', () => {
   it('فقط بانک‌های تألیفی، بدون مقطع و سال', () => {
     const authored = registry.records.filter((record) => record.status === 'authored');
-    expect(authored).toHaveLength(374);
+    expect(authored).toHaveLength(377);
     for (const record of authored) {
       expect(record.usagePolicy).toBe('practice_only');
       expect(record.examLevel).toBeNull();

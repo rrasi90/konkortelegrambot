@@ -20,6 +20,30 @@ async function readSql(directory) {
   })));
 }
 
+/**
+ * Supabase-compatible surface that migrations legitimately depend on.
+ *
+ * Migration 0031 has a foreign key to auth.users and policies calling auth.uid().
+ * In production those exist in Supabase; the embedded test database starts empty,
+ * so the harness recreates just enough schema and the claim-reading auth.uid()
+ * instead of deleting the real referential integrity from the migration.
+ */
+async function bootstrapSupabaseEnvironment(db) {
+  await db.exec(`
+    create schema if not exists auth;
+    create table if not exists auth.users (
+      id uuid primary key default gen_random_uuid(),
+      email text,
+      created_at timestamptz not null default now()
+    );
+    -- Same shape as the raw-PostgreSQL shim in 0001_init.sql: the uid comes from
+    -- the ael.uid session setting, which is how RLS isolation is exercised here.
+    create or replace function auth.uid() returns uuid
+      language sql stable
+      as $$ select nullif(current_setting('ael.uid', true), '')::uuid $$;
+  `);
+}
+
 async function applyMigrations(db, files) {
   await db.exec(`
     create schema if not exists ael_test_meta;
@@ -80,6 +104,7 @@ let restored;
 try {
   const { rows: [version] } = await db.query('select version()');
   console.log(version.version);
+  await bootstrapSupabaseEnvironment(db);
   assert.equal(await applyMigrations(db, migrations), migrations.length);
   for (const seed of seeds) await db.exec(seed.text);
   console.log(`FRESH_PASS migrations=${migrations.length} seeds=${seeds.length}`);
@@ -104,6 +129,47 @@ try {
   `);
   assert.equal(atomicity.clean, true);
   console.log('LEDGER_CHECKSUM_AND_ATOMICITY_CONTROLS_PASS');
+
+  // تاریخچهٔ انتخاب درس نباید با غیرفعال‌کردن یا فعال‌کردن دوباره از دست برود.
+  await db.exec('begin');
+  try {
+    const userId = '11111111-1111-1111-1111-111111111111';
+    await db.query('insert into auth.users (id) values ($1)', [userId]);
+    const { rows: [first] } = await db.query(
+      `insert into public.learning_course_selections (user_id, exam_level, sub_group_id, course_id)
+       values ($1, 'master', '1142', 'financial_management')
+       returning id, selected_at, is_active`,
+      [userId],
+    );
+    await db.query(
+      `update public.learning_course_selections
+          set is_active = false, deactivated_at = now()
+        where user_id = $1 and course_id = 'financial_management'`,
+      [userId],
+    );
+    const { rows: [reactivated] } = await db.query(
+      `insert into public.learning_course_selections (user_id, exam_level, sub_group_id, course_id)
+       values ($1, 'master', '1142', 'financial_management')
+       on conflict (user_id, exam_level, sub_group_id, course_id)
+       do update set is_active = true, deactivated_at = null
+       returning id, selected_at, is_active`,
+      [userId],
+    );
+    assert.equal(reactivated.id, first.id);
+    assert.equal(
+      new Date(reactivated.selected_at).toISOString(),
+      new Date(first.selected_at).toISOString(),
+    );
+    assert.equal(reactivated.is_active, true);
+    const { rows: [keeping] } = await db.query(
+      'select count(*)::int as rows from public.learning_course_selections where user_id = $1',
+      [userId],
+    );
+    assert.equal(keeping.rows, 1);
+    console.log('COURSE_SELECTION_HISTORY_PASS deactivate_reactivate_keeps_row');
+  } finally {
+    await db.exec('rollback');
+  }
 
   await db.exec('begin');
   try {

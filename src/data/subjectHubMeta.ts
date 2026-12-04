@@ -396,9 +396,20 @@ export function getCourseSectionForNode(node: KnowledgeNode): CourseSectionResol
   if (c.includes('تولید') || nid.startsWith('pom.') || nid.includes('eoq')) return 'production';
 
   // نگاشت‌های صریح درس‌های تازه؛ پیشوند نود مبناست، نه حدس متنی.
-  if (nid.startsWith('mb.') || c.includes('تئوری') || c.includes('مبانی سازمان')) return 'management_theories';
+  // `sm.` مدیریت استراتژیک است و در همین هاب «تئوری‌های مدیریت» خوانده می‌شود؛
+  // پیش‌تر جا افتاده بود و کتاب دیوید/پورتر/مینتزبرگ را بی‌بخش می‌گذاشت.
+  if (
+    nid.startsWith('mb.') ||
+    nid.startsWith('sm.') ||
+    c.includes('تئوری') ||
+    c.includes('مبانی سازمان')
+  ) {
+    return 'management_theories';
+  }
   if (nid.startsWith('hr.')) return 'human_resources';
-  if (nid.startsWith('inno.ent_')) return 'entrepreneurship';
+  // تمام نودهای نوآوری، نه فقط `inno.ent_`؛ کتاب چسبرو/روتوِل با
+  // `inno.open_rd_transfer` بی‌بخش مانده بود.
+  if (nid.startsWith('inno.')) return 'entrepreneurship';
   if (nid.startsWith('fin.fm_')) return 'financial_management';
   if (nid.startsWith('fin.inv_')) return 'investment_risk';
   if (nid.startsWith('fin.acc_')) return 'accounting';

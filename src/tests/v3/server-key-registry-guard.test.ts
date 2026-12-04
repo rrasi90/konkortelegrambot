@@ -42,20 +42,20 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     }
   });
 
-  it('۳. پوشش رجیستری: ۶٬۲۱۳ کلید واقعی + ۲ canary؛ منابع و شمارش هر بانک باید دقیق باشد و شناسهٔ تکراری/بی‌شناسه ممنوع است', () => {
+  it('۳. پوشش رجیستری: ۶٬۲۱۶ کلید واقعی + ۲ canary؛ منابع و شمارش هر بانک باید دقیق باشد و شناسهٔ تکراری/بی‌شناسه ممنوع است', () => {
     const real = CLIENT_BANK_ANSWER_KEYS.filter((k) => !k.id.startsWith('sec.'));
     // شمارش به تفکیک بانک (با اجرای import:exam-docx / import:exam-phd-docx و keys:sync بازتولید می‌شود):
     // از ۱۴۰۵/۰۹ دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۵) و دفترچه‌های دکتری (هستهٔ ۲۱۶۲
     // سال‌های ۱۳۹۷ تا ۱۴۰۲، ۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲ و چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴)
     // از فایل‌های Word مالک وارد شده‌اند؛ شناسه‌های قدیمی هم‌ارز بازنشسته و کلید رسمی‌شان
     // منتقل شده است. کلیدهای استنباطی ۱۴۰۵ با کلید رسمی docx جایگزین شده‌اند.
-    // konkorData ۳۵۶ + referenceBooksRepo ۲۷ + yearlyKonkorExams ۴۰ (زبان دکتری ۱۴۰۵)
+    // konkorData ۳۵۹ + referenceBooksRepo ۲۷ + yearlyKonkorExams ۴۰ (زبان دکتری ۱۴۰۵)
     // + examArchiveDocx ۴٬۴۱۶ + examArchivePhdDocx ۱٬۳۰۸ (۱٬۲۸۳ کلید DOCX
     //   و ۲۵ پاسخ‌نامهٔ میزبانی‌شدهٔ دکتری ۱۴۰۴، 950A)
     // + examArchivePersian ۱ + examArchiveConfirmed ۱۰
     // + examArchiveSourceVerified ۲۵ (منابع ثالثِ مدعی تطبیق با کلید سنجش)
     // + examArchiveDerived ۲ کلید داوری مستقل + ۲ کلید دکتریِ پژوهش‌شده = ۶٬۲۱۳
-    expect(real.length).toBe(6213);
+    expect(real.length).toBe(6216);
     const conceptChecks = real.filter((k) => k.id.endsWith('#conceptCheck'));
     expect(conceptChecks.length).toBe(25);
     const ids = new Set(real.map((k) => k.id));
