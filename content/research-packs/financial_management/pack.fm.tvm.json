@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "packId": "pack.fm.tvm",
+  "title": "ارزش زمانی پول و معیارهای بودجه‌بندی سرمایه",
+  "courseSectionId": "financial_management",
+  "contentOrigin": "research_based",
+  "rightsStatus": "original_summary",
+  "taxonomyVersion": "2026.12.1",
+  "generatedAt": "2026-12-04",
+  "status": "pilot_draft",
+  "note": "این بسته از تحقیق مستقل روی منابع کتابی ساخته شده و خلاصهٔ آن به متن کتاب خاصی نسبت داده نمی‌شود. هیچ صفحه‌ای ادعا نشده است؛ locator در سطح فصل و بخش است. بسته هنوز به کاتالوگ و موتور یادگیری وصل نشده و فقط مراحل تولید و اعتبارسنجی را گذرانده است.",
+  "scope": {
+    "topics": ["tvm", "npv", "irr", "payback", "annuity", "perpetuity"],
+    "questionOrigin": "استخراج موضوع از سؤال‌های بخش مدیریت مالی؛ نگاشت فصل ادعا نمی‌شود."
+  },
+  "sources": [
+    {
+      "id": "src.brealey2023",
+      "type": "textbook",
+      "title": "Principles of Corporate Finance",
+      "authors": ["Richard A. Brealey", "Stewart C. Myers", "Franklin Allen"],
+      "publisher": "McGraw Hill",
+      "year": 2023,
+      "locator": { "kind": "chapter", "value": "2", "section": "2-1" },
+      "topics": ["ارزش فعلی", "نرخ تنزیل", "هزینهٔ فرصت سرمایه", "سرمایه‌گذاری چنددوره‌ای"],
+      "access": "verified_table_of_contents_and_excerpt",
+      "rights": "citation_only",
+      "claimScope": "تعریف ارزش فعلی، نرخ تنزیل و هزینهٔ فرصت سرمایه"
+    },
+    {
+      "id": "src.brealey2023-npv",
+      "type": "textbook",
+      "title": "Principles of Corporate Finance",
+      "authors": ["Richard A. Brealey", "Stewart C. Myers", "Franklin Allen"],
+      "publisher": "McGraw Hill",
+      "year": 2023,
+      "locator": { "kind": "chapter", "value": "5" },
+      "topics": ["NPV", "معیارهای جایگزین سرمایه‌گذاری"],
+      "access": "verified_table_of_contents",
+      "rights": "citation_only",
+      "claimScope": "قاعدهٔ پذیرش NPV و مقایسه با معیارهای جایگزین"
+    },
+    {
+      "id": "src.ross2022",
+      "type": "textbook",
+      "title": "Fundamentals of Corporate Finance",
+      "authors": ["Stephen A. Ross", "Randolph W. Westerfield", "Bradford D. Jordan"],
+      "publisher": "McGraw Hill",
+      "year": 2022,
+      "edition": "13th edition",
+      "isbn": "9781265553609",
+      "locator": { "kind": "chapter", "value": "5" },
+      "topics": ["ارزش آتی", "ارزش فعلی", "جریان نقدی چنددوره‌ای"],
+      "access": "verified_table_of_contents",
+      "rights": "citation_only",
+      "claimScope": "زبان سادهٔ ارزش زمانی پول و مثال محاسبه"
+    },
+    {
+      "id": "src.ross2022-npv",
+      "type": "textbook",
+      "title": "Fundamentals of Corporate Finance",
+      "authors": ["Stephen A. Ross", "Randolph W. Westerfield", "Bradford D. Jordan"],
+      "publisher": "McGraw Hill",
+      "year": 2022,
+      "edition": "13th edition",
+      "isbn": "9781265553609",
+      "locator": { "kind": "chapter", "value": "9" },
+      "topics": ["NPV", "IRR", "دورهٔ بازگشت"],
+      "access": "verified_table_of_contents",
+      "rights": "citation_only",
+      "claimScope": "مقایسهٔ NPV، IRR و دورهٔ بازگشت"
+    },
+    {
+      "id": "src.novo-fa.pending",
+      "type": "textbook_translation",
+      "title": "مدیریت مالی (نوو)",
+      "authors": ["ریچارد بریلی", "استوارت مایرز"],
+      "translators": ["علی جهانخانی", "علی پارسائیان"],
+      "publisher": "—",
+      "year": null,
+      "locator": { "kind": "unknown", "value": null },
+      "topics": ["ارزش زمانی پول", "بودجه‌بندی سرمایه‌ای"],
+      "access": "awaiting_source",
+      "rights": "pending_review",
+      "claimScope": "هیچ ادعایی به این منبع استناد نشده است؛ فقط نامزد منبع فارسی است."
+    }
+  ],
+  "knowledgeUnits": [
+    {
+      "id": "ku.fm.tvm.fv",
+      "type": "formula",
+      "title": "ارزش آتی یک مبلغ",
+      "statement": "مبلغی که امروز سرمایه‌گذاری می‌شود با نرخ مرکب r در n دوره به PV×(1+r)^n می‌رسد؛ رشد مرکب یعنی سود هر دوره روی اصل و سود دوره‌های قبل محاسبه شود.",
+      "formula": "FV = PV × (1 + r)^n",
+      "variables": ["PV مبلغ امروز", "r نرخ هر دوره", "n تعداد دوره"],
+      "evidenceIds": ["src.brealey2023", "src.ross2022"],
+      "skill": "محاسبه",
+      "level": "L2",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.pv",
+      "type": "definition",
+      "title": "ارزش فعلی یک جریان نقدی آینده",
+      "statement": "ارزش فعلی، مبلغ امروز معادلی است که با نرخ تنزیل به همان جریان نقدی آینده می‌رسد؛ تنزیل معکوس مرکب‌سازی است.",
+      "formula": "PV = C_t / (1 + r)^t",
+      "variables": ["C_t جریان نقدی دورهٔ t", "r نرخ تنزیل", "t فاصلهٔ زمانی"],
+      "evidenceIds": ["src.brealey2023", "src.ross2022"],
+      "skill": "محاسبه",
+      "level": "L1",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.discount-rate",
+      "type": "principle",
+      "title": "نرخ تنزیل همان هزینهٔ فرصت سرمایه است",
+      "statement": "نرخ تنزیل بازده ازدست‌رفتهٔ سرمایه‌گذاری با ریسک مشابه است؛ انتخاب نرخ دلبخواه، نتیجهٔ NPV را بی‌معنا می‌کند.",
+      "evidenceIds": ["src.brealey2023"],
+      "skill": "تحلیل",
+      "level": "L2",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.npv",
+      "type": "rule",
+      "title": "قاعدهٔ ارزش فعلی خالص",
+      "statement": "ارزش فعلی همهٔ جریان‌های ورودی منهای هزینهٔ اولیه، NPV است؛ پروژهٔ مستقل با NPV مثبت ارزش شرکت را بالا می‌برد و پذیرفته می‌شود.",
+      "formula": "NPV = −C0 + Σ C_t / (1 + r)^t",
+      "variables": ["C0 سرمایه‌گذاری اولیه", "C_t جریان نقدی دورهٔ t", "r نرخ تنزیل"],
+      "evidenceIds": ["src.brealey2023-npv", "src.ross2022-npv"],
+      "skill": "تصمیم‌گیری",
+      "level": "L2",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.perpetuity",
+      "type": "formula",
+      "title": "ارزش فعلی مستمری دائمی",
+      "statement": "جریان نقدی ثابت و بی‌پایان با شروع از دورهٔ بعد، ارزش فعلی C/r دارد.",
+      "formula": "PV = C / r",
+      "variables": ["C جریان نقدی هر دوره", "r نرخ تنزیل"],
+      "evidenceIds": ["src.brealey2023"],
+      "skill": "محاسبه",
+      "level": "L1",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.growing-perpetuity",
+      "type": "formula",
+      "title": "مستمری دائمی رشدکننده",
+      "statement": "اگر جریان نقدی هر دوره با نرخ g رشد کند و r بزرگ‌تر از g باشد، ارزش فعلی C1/(r−g) است؛ برابری یا بیشترشدن g از r فرمول را بی‌معنا می‌کند.",
+      "formula": "PV = C1 / (r − g), r > g",
+      "variables": ["C1 جریان دورهٔ اول", "r نرخ تنزیل", "g نرخ رشد پایدار"],
+      "evidenceIds": ["src.brealey2023"],
+      "skill": "تشخیص شرط اعتبار",
+      "level": "L3",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.annuity",
+      "type": "formula",
+      "title": "ارزش فعلی اقساط مساوی",
+      "statement": "جریان ثابت C برای n دوره، ارزش فعلی C×[1−(1+r)^−n]/r دارد؛ این فرمول تفاضل دو مستمری دائمی است.",
+      "formula": "PV = C × [1 − (1 + r)^−n] / r",
+      "variables": ["C قسط هر دوره", "r نرخ هر دوره", "n تعداد اقساط"],
+      "evidenceIds": ["src.brealey2023", "src.ross2022"],
+      "skill": "محاسبه",
+      "level": "L2",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.irr",
+      "type": "definition",
+      "title": "نرخ بازده داخلی",
+      "statement": "IRR نرخ تنزیلی است که NPV را صفر می‌کند. برای پروژهٔ مستقل با جریان متعارف، IRR بزرگ‌تر از هزینهٔ سرمایه یعنی NPV مثبت.",
+      "formula": "0 = −C0 + Σ C_t / (1 + IRR)^t",
+      "variables": ["C0 سرمایه‌گذاری اولیه", "C_t جریان دورهٔ t"],
+      "evidenceIds": ["src.brealey2023-npv", "src.ross2022-npv"],
+      "skill": "محاسبه و تفسیر",
+      "level": "L2",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.irr-npv-conflict",
+      "type": "comparison",
+      "title": "تعارض IRR و NPV در پروژه‌های ناسازگار",
+      "statement": "وقتی پروژه‌ها ناسازگارند یا مقیاس و زمان‌بندی جریان‌ها تفاوت دارد، رتبه‌بندی IRR می‌تواند با NPV ناسازگار شود. معیار تصمیم در ایجاد ارزش، NPV است؛ IRR فقط نرخ بازده را توصیف می‌کند.",
+      "evidenceIds": ["src.brealey2023-npv", "src.ross2022-npv"],
+      "skill": "تحلیل و مقایسه",
+      "level": "L3",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.payback",
+      "type": "comparison",
+      "title": "محدودیت دورهٔ بازگشت",
+      "statement": "دورهٔ بازگشت می‌گوید سرمایه چند دوره برمی‌گردد، اما ارزش زمانی پول و جریان‌های پس از نقطهٔ سربه‌سر را نادیده می‌گیرد؛ نسخهٔ تنزیل‌شده فقط نقص اول را رفع می‌کند.",
+      "evidenceIds": ["src.ross2022-npv"],
+      "skill": "تشخیص محدودیت",
+      "level": "L3",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    },
+    {
+      "id": "ku.fm.tvm.real-nominal",
+      "type": "relation",
+      "title": "نرخ اسمی، نرخ حقیقی و تورم",
+      "statement": "رابطهٔ فیشر: (1+نرخ اسمی)=(1+نرخ حقیقی)×(1+تورم). جریان اسمی را با نرخ اسمی و جریان حقیقی را با نرخ حقیقی تنزیل کنید؛ ترکیب ناهم‌جنس نتیجهٔ غلط می‌دهد.",
+      "formula": "(1 + r_nom) = (1 + r_real) × (1 + π)",
+      "variables": ["r_nom نرخ اسمی", "r_real نرخ حقیقی", "π نرخ تورم"],
+      "evidenceIds": ["src.brealey2023"],
+      "skill": "تشخیص خطا",
+      "level": "L3",
+      "validity": { "kind": "stable" },
+      "status": "draft"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card.fm.tvm.1",
+      "unitId": "ku.fm.tvm.pv",
+      "layer": "L1",
+      "front": "ارزش فعلی جریان نقدی دورهٔ t با نرخ r چه فرمولی دارد؟",
+      "back": "PV = C_t ÷ (1 + r)^t؛ تنزیل، معکوس مرکب‌سازی است.",
+      "tags": ["financial_management", "tvm", "formula"],
+      "evidenceIds": ["src.brealey2023"]
+    },
+    {
+      "id": "card.fm.tvm.2",
+      "unitId": "ku.fm.tvm.fv",
+      "layer": "L1",
+      "front": "ارزش آتی یک مبلغ با نرخ مرکب چگونه محاسبه می‌شود؟",
+      "back": "FV = PV × (1 + r)^n؛ سود هر دوره روی اصل و سود انباشته محاسبه می‌شود.",
+      "tags": ["financial_management", "tvm", "formula"],
+      "evidenceIds": ["src.ross2022"]
+    },
+    {
+      "id": "card.fm.tvm.3",
+      "unitId": "ku.fm.tvm.perpetuity",
+      "layer": "L1",
+      "front": "ارزش فعلی مستمری دائمی ثابت با جریان C و نرخ r چقدر است؟",
+      "back": "PV = C ÷ r، به شرط شروع جریان از دورهٔ بعد.",
+      "tags": ["financial_management", "tvm", "formula"],
+      "evidenceIds": ["src.brealey2023"]
+    },
+    {
+      "id": "card.fm.tvm.4",
+      "unitId": "ku.fm.tvm.npv",
+      "layer": "L2",
+      "front": "قاعدهٔ تصمیم NPV برای یک پروژهٔ مستقل چیست و چرا؟",
+      "back": "اگر NPV مثبت باشد بپذیر؛ چون ارزش فعلی منافع از هزینهٔ اولیه بیشتر است و ارزش شرکت را بالا می‌برد.",
+      "tags": ["financial_management", "npv", "decision"],
+      "evidenceIds": ["src.brealey2023-npv", "src.ross2022-npv"]
+    },
+    {
+      "id": "card.fm.tvm.5",
+      "unitId": "ku.fm.tvm.discount-rate",
+      "layer": "L2",
+      "front": "نرخ تنزیل در بودجه‌بندی سرمایه‌ای چه معنایی دارد؟",
+      "back": "بازده ازدست‌رفتهٔ سرمایه‌گذاری با ریسک مشابه؛ همان هزینهٔ فرصت سرمایه.",
+      "tags": ["financial_management", "npv", "concept"],
+      "evidenceIds": ["src.brealey2023"]
+    },
+    {
+      "id": "card.fm.tvm.6",
+      "unitId": "ku.fm.tvm.annuity",
+      "layer": "L2",
+      "front": "ارزش فعلی n قسط مساوی C با نرخ r چگونه به دست می‌آید؟",
+      "back": "PV = C × [1 − (1 + r)^−n] ÷ r؛ تفاضل ارزش دو مستمری دائمی است.",
+      "tags": ["financial_management", "tvm", "formula"],
+      "evidenceIds": ["src.brealey2023", "src.ross2022"]
+    },
+    {
+      "id": "card.fm.tvm.7",
+      "unitId": "ku.fm.tvm.irr",
+      "layer": "L2",
+      "front": "IRR چه نرخی است و شرط پذیرش پروژه با آن چیست؟",
+      "back": "نرخی که NPV را صفر می‌کند؛ برای پروژهٔ مستقل با جریان متعارف، IRR بزرگ‌تر از هزینهٔ سرمایه یعنی NPV مثبت.",
+      "tags": ["financial_management", "irr", "concept"],
+      "evidenceIds": ["src.brealey2023-npv", "src.ross2022-npv"]
+    },
+    {
+      "id": "card.fm.tvm.8",
+      "unitId": "ku.fm.tvm.irr-npv-conflict",
+      "layer": "L3",
+      "front": "دو پروژهٔ ناسازگار با مقیاس متفاوت دارند؛ چرا رتبه‌بندی IRR ممکن است با NPV ناسازگار شود؟",
+      "back": "IRR نرخ بازده نسبی را نشان می‌دهد و مقیاس ارزش ایجادشده را نمی‌بیند؛ در تعارض، NPV معیار تصمیم است.",
+      "tags": ["financial_management", "npv", "irr", "boundary"],
+      "evidenceIds": ["src.brealey2023-npv", "src.ross2022-npv"]
+    },
+    {
+      "id": "card.fm.tvm.9",
+      "unitId": "ku.fm.tvm.payback",
+      "layer": "L3",
+      "front": "دورهٔ بازگشت تنزیل‌شده کدام نقص دورهٔ بازگشت ساده را رفع می‌کند و کدام را نه؟",
+      "back": "ارزش زمانی پول را لحاظ می‌کند، اما همچنان جریان‌های پس از نقطهٔ بازگشت را نادیده می‌گیرد.",
+      "tags": ["financial_management", "payback", "boundary"],
+      "evidenceIds": ["src.ross2022-npv"]
+    },
+    {
+      "id": "card.fm.tvm.10",
+      "unitId": "ku.fm.tvm.real-nominal",
+      "layer": "L3",
+      "front": "جریان نقدی اسمی و نرخ تنزیل حقیقی را با هم به کار ببریم چه خطایی رخ می‌دهد؟",
+      "back": "واحدها ناهمگن می‌شوند و NPV جهت غلط می‌گیرد؛ جریان اسمی با نرخ اسمی و جریان حقیقی با نرخ حقیقی تنزیل می‌شود.",
+      "tags": ["financial_management", "tvm", "misconception"],
+      "evidenceIds": ["src.brealey2023"]
+    }
+  ]
+}

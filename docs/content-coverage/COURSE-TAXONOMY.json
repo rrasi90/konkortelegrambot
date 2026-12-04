@@ -1,0 +1,4522 @@
+{
+  "schemaVersion": 1,
+  "taxonomyVersion": "2026.12.1",
+  "generatedAt": "2026-12-04",
+  "generator": "scripts/content/build-course-taxonomy.mts",
+  "note": "درس، موضوع، مفهوم و تگ چهار لایهٔ متفاوت‌اند. مفهوم بدون تعریف مستقل draft است و نباید verified گزارش شود.",
+  "programId": "program.master_management_1142",
+  "summary": {
+    "courses": 16,
+    "topics": 140,
+    "concepts": 40,
+    "verified": 148,
+    "draft": 48
+  },
+  "integrity": {
+    "duplicateIds": [],
+    "aliasCollisions": [],
+    "missingParent": []
+  },
+  "nodes": [
+    {
+      "id": "course.english",
+      "kind": "course",
+      "canonicalTitle": "زبان عمومی و تخصصی (انگلیسی)",
+      "aliases": [
+        "زبان انگلیسی",
+        "زبان عمومی و تخصصی مدیریت (انگلیسی)"
+      ],
+      "englishTerms": [
+        "General & Specialized English for Management"
+      ],
+      "definition": "درس زبان انگلیسی با ۳۰ سؤال (سؤالات ۱ تا ۳۰ دفترچه ارشد).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:english"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.islamic",
+      "kind": "course",
+      "canonicalTitle": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "aliases": [
+        "مدیریت اسلامی"
+      ],
+      "englishTerms": [
+        "Islamic Management Principles"
+      ],
+      "definition": "درس مدیریت اسلامی با ۱۵ سؤال (سؤالات ۳۱ تا ۴۵ دفترچه ارشد).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:islamic"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.math_stats",
+      "kind": "course",
+      "canonicalTitle": "ریاضی و آمار",
+      "aliases": [
+        "ریاضیات عمومی و آمار و کاربرد آن در مدیریت"
+      ],
+      "englishTerms": [
+        "Mathematics & Statistics for Management"
+      ],
+      "definition": "درس ریاضی و آمار با ۲۰ سؤال (۱۰ تست ریاضی + ۱۰ تست آمار، سؤالات ۴۶ تا ۶۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:math_stats"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.management_theories",
+      "kind": "course",
+      "canonicalTitle": "تئوری‌های مدیریت",
+      "aliases": [
+        "تئوری‌های مدیریت (مبانی سازمان، رفتار سازمانی و تئوری سازمان)"
+      ],
+      "englishTerms": [
+        "Management Theories & Organizational Behavior"
+      ],
+      "definition": "درس تئوری‌های مدیریت با ۲۵ سؤال در آزمون ارشد ۱۴۰۵ (سؤالات ۶۱ تا ۸۵ دفترچه).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:management_theories"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.economics",
+      "kind": "course",
+      "canonicalTitle": "اقتصاد خرد و کلان",
+      "aliases": [],
+      "englishTerms": [
+        "Microeconomics & Macroeconomics"
+      ],
+      "definition": "درس اقتصاد خرد و کلان با ۲۰ سؤال (۱۰ تست خرد + ۱۰ تست کلان، سؤالات ۹۶ تا ۱۱۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:economics"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.public_finance",
+      "kind": "course",
+      "canonicalTitle": "مالیه عمومی و بودجه",
+      "aliases": [
+        "مالیه عمومی"
+      ],
+      "englishTerms": [
+        "Public Finance & Budgeting"
+      ],
+      "definition": "درس مالیه عمومی با ۱۵ سؤال (سؤالات ۱۰۶ تا ۱۲۰ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.pubfin_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:public_finance",
+        "node:bus.pubfin_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.human_resources",
+      "kind": "course",
+      "canonicalTitle": "مدیریت منابع انسانی",
+      "aliases": [
+        "منابع انسانی"
+      ],
+      "englishTerms": [
+        "Human Resource Management"
+      ],
+      "definition": "درس منابع انسانی با ۱۵ سؤال (سؤالات ۱۲۱ تا ۱۳۵ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.hr_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:human_resources",
+        "node:bus.hr_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.operations_research",
+      "kind": "course",
+      "canonicalTitle": "تحقیق در عملیات",
+      "aliases": [
+        "تحقیق در عملیات (پژوهش عملیاتی)"
+      ],
+      "englishTerms": [
+        "Operations Research & Linear Programming"
+      ],
+      "definition": "درس تحقیق در عملیات با ۱۵ سؤال (سؤالات ۱۴۶ تا ۱۶۰ دفترچه ارشد).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:operations_research"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.financial_management",
+      "kind": "course",
+      "canonicalTitle": "مدیریت مالی",
+      "aliases": [],
+      "englishTerms": [
+        "Financial Management"
+      ],
+      "definition": "درس مدیریت مالی با ۱۵ سؤال (سؤالات ۱۵۱ تا ۱۶۵ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.finmgmt_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:financial_management",
+        "node:bus.finmgmt_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.production",
+      "kind": "course",
+      "canonicalTitle": "مدیریت تولید",
+      "aliases": [
+        "مدیریت تولید و عملیات"
+      ],
+      "englishTerms": [
+        "Production & Operations Management"
+      ],
+      "definition": "درس مدیریت تولید با ۱۵ سؤال (سؤالات ۱۷۶ تا ۱۹۰ دفترچه ارشد صنعتی و فناوری).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:production"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.marketing",
+      "kind": "course",
+      "canonicalTitle": "بازاریابی",
+      "aliases": [
+        "مدیریت بازاریابی"
+      ],
+      "englishTerms": [
+        "Marketing Management"
+      ],
+      "definition": "درس بازاریابی با ۱۵ سؤال (سؤالات ۱۹۱ تا ۲۰۵ دفترچه ارشد بازرگانی).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:marketing"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.investment_risk",
+      "kind": "course",
+      "canonicalTitle": "مدیریت سرمایه‌گذاری و ریسک",
+      "aliases": [
+        "سرمایه‌گذاری و ریسک"
+      ],
+      "englishTerms": [
+        "Investment & Risk Management"
+      ],
+      "definition": "درس سرمایه‌گذاری و ریسک با ۱۵ سؤال (سؤالات ۱۹۶ تا ۲۱۰ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.invrisk_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:investment_risk",
+        "node:bus.invrisk_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.entrepreneurship",
+      "kind": "course",
+      "canonicalTitle": "مبانی کارآفرینی",
+      "aliases": [
+        "کارآفرینی"
+      ],
+      "englishTerms": [
+        "Entrepreneurship Fundamentals"
+      ],
+      "definition": "درس کارآفرینی با ۱۵ سؤال (سؤالات ۲۱۱ تا ۲۲۵ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.entrep_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:entrepreneurship",
+        "node:bus.entrep_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.accounting",
+      "kind": "course",
+      "canonicalTitle": "حسابداری مالی و صنعتی",
+      "aliases": [
+        "حسابداری"
+      ],
+      "englishTerms": [
+        "Financial & Cost Accounting"
+      ],
+      "definition": "درس حسابداری با ۱۵ سؤال (سؤالات ۲۲۶ تا ۲۴۰ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.accounting_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:accounting",
+        "node:bus.accounting_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.transportation",
+      "kind": "course",
+      "canonicalTitle": "دانش حمل‌ونقل",
+      "aliases": [
+        "حمل‌ونقل"
+      ],
+      "englishTerms": [
+        "Transportation Knowledge"
+      ],
+      "definition": "درس حمل‌ونقل با ۱۵ سؤال (سؤالات ۲۴۱ تا ۲۵۵ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.transport_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:transportation",
+        "node:bus.transport_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "course.business_transportation",
+      "kind": "course",
+      "canonicalTitle": "دانش مدیریت بازرگانی و حمل‌ونقل",
+      "aliases": [
+        "بازرگانی و حمل‌ونقل"
+      ],
+      "englishTerms": [
+        "Commercial & Transport Management Knowledge"
+      ],
+      "definition": "درس بازرگانی و حمل‌ونقل با ۳۰ سؤال (سؤالات ۲۵۶ تا ۲۸۵ دفترچهٔ ۱۴۰۵).",
+      "parentIds": [
+        "program.master_management_1142"
+      ],
+      "relatedIds": [
+        "concept.bus.commerce_transport_hub"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "section:business_transportation",
+        "node:bus.commerce_transport_hub"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.1",
+      "kind": "topic",
+      "canonicalTitle": "مفاهیم پایه، فلسفه‌های پنج‌گانه و هشت حالت تقاضا",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مفاهیم پایه، فلسفه‌های پنج‌گانه و هشت حالت تقاضا» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.plc"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.1",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.2",
+      "kind": "topic",
+      "canonicalTitle": "محیط بازاریابی، نظام اطلاعات و تحقیقات بازار",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «محیط بازاریابی، نظام اطلاعات و تحقیقات بازار» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.plc"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.2",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.3",
+      "kind": "topic",
+      "canonicalTitle": "رفتار مصرف‌کننده و رفتار خرید سازمانی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «رفتار مصرف‌کننده و رفتار خرید سازمانی» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.consumer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.3",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.4",
+      "kind": "topic",
+      "canonicalTitle": "بخش‌بندی، هدف‌گذاری و جایگاه‌یابی (STP)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «بخش‌بندی، هدف‌گذاری و جایگاه‌یابی (STP)» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.brand",
+        "concept.mkt.consumer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.4",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.5",
+      "kind": "topic",
+      "canonicalTitle": "مدیریت محصول، برند و توسعهٔ محصول جدید",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدیریت محصول، برند و توسعهٔ محصول جدید» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.brand"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.5",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.6",
+      "kind": "topic",
+      "canonicalTitle": "چرخهٔ عمر محصول و استراتژی‌های هر مرحله",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «چرخهٔ عمر محصول و استراتژی‌های هر مرحله» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.plc"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.6",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.7",
+      "kind": "topic",
+      "canonicalTitle": "قیمت‌گذاری: روش‌ها، کشش و ترفندهای روانی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «قیمت‌گذاری: روش‌ها، کشش و ترفندهای روانی» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.plc"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.7",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.8",
+      "kind": "topic",
+      "canonicalTitle": "کانال توزیع، خرده‌فروشی و عمده‌فروشی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «کانال توزیع، خرده‌فروشی و عمده‌فروشی» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.plc"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.8",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.9",
+      "kind": "topic",
+      "canonicalTitle": "ارتباطات بازاریابی یکپارچه (IMC) و ترویج",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ارتباطات بازاریابی یکپارچه (IMC) و ترویج» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.consumer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.9",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.kotler.10",
+      "kind": "topic",
+      "canonicalTitle": "بازاریابی خدمات، رابطه‌مند و دیجیتال",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «بازاریابی خدمات، رابطه‌مند و دیجیتال» از کتاب book.bus.kotler_jalilian.",
+      "parentIds": [
+        "course.marketing"
+      ],
+      "relatedIds": [
+        "concept.mkt.plc"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.kotler.10",
+        "book:book.bus.kotler_jalilian"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.1",
+      "kind": "topic",
+      "canonicalTitle": "واژگان پرتکرار متون مدیریت (کونتز، استونر، رابینز)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «واژگان پرتکرار متون مدیریت (کونتز، استونر، رابینز)» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.1",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.2",
+      "kind": "topic",
+      "canonicalTitle": "هم‌آیندها (Collocations) و اصطلاحات ثابت",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «هم‌آیندها (Collocations) و اصطلاحات ثابت» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.2",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.3",
+      "kind": "topic",
+      "canonicalTitle": "زمان‌ها و تطابق فاعل و فعل",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «زمان‌ها و تطابق فاعل و فعل» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.3",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.4",
+      "kind": "topic",
+      "canonicalTitle": "وارونگی و ساختارهای تأکیدی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «وارونگی و ساختارهای تأکیدی» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.4",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.5",
+      "kind": "topic",
+      "canonicalTitle": "جملات شرطی و وجه التزامی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «جملات شرطی و وجه التزامی» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.5",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.6",
+      "kind": "topic",
+      "canonicalTitle": "معلوم، مجهول و نقل قول",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «معلوم، مجهول و نقل قول» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.6",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.7",
+      "kind": "topic",
+      "canonicalTitle": "کلوز تست: تکنیک و حذف گزینه",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «کلوز تست: تکنیک و حذف گزینه» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.7",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.8",
+      "kind": "topic",
+      "canonicalTitle": "درک مطلب: سؤال جزئیات و استنباط",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «درک مطلب: سؤال جزئیات و استنباط» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.8",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.9",
+      "kind": "topic",
+      "canonicalTitle": "درک مطلب: ایدهٔ اصلی، عنوان و نگرش نویسنده",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «درک مطلب: ایدهٔ اصلی، عنوان و نگرش نویسنده» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.9",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.eng.10",
+      "kind": "topic",
+      "canonicalTitle": "مدیریت زمان و ترتیب پاسخ‌دهی در آزمون زبان",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدیریت زمان و ترتیب پاسخ‌دهی در آزمون زبان» از کتاب book.bus.english_eshraghi.",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [
+        "concept.bus.english_eshraghi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.eng.10",
+        "book:book.bus.english_eshraghi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.1",
+      "kind": "topic",
+      "canonicalTitle": "مکاتب مدیریت: کلاسیک تا اقتضایی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مکاتب مدیریت: کلاسیک تا اقتضایی» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.structure",
+        "concept.mb.contingency"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.1",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.2",
+      "kind": "topic",
+      "canonicalTitle": "نقش‌های managerial مینتزبرگ و مهارت‌های مدیریتی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «نقش‌های managerial مینتزبرگ و مهارت‌های مدیریتی» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.structure"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.2",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.3",
+      "kind": "topic",
+      "canonicalTitle": "برنامه‌ریزی، تصمیم‌گیری و مدل‌های آن",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «برنامه‌ریزی، تصمیم‌گیری و مدل‌های آن» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.decision"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.3",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.4",
+      "kind": "topic",
+      "canonicalTitle": "ساختار سازمانی: پیچیدگی، رسمیت و تمرکز",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ساختار سازمانی: پیچیدگی، رسمیت و تمرکز» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.structure"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.4",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.5",
+      "kind": "topic",
+      "canonicalTitle": "محیط، فناوری و ساختار: دیدگاه اقتضایی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «محیط، فناوری و ساختار: دیدگاه اقتضایی» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.contingency"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.5",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.6",
+      "kind": "topic",
+      "canonicalTitle": "فرهنگ سازمانی: شاین، دنیسون و اوچی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «فرهنگ سازمانی: شاین، دنیسون و اوچی» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.culture"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.6",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.7",
+      "kind": "topic",
+      "canonicalTitle": "انگیزش: نظریه‌های محتوایی و فرایندی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «انگیزش: نظریه‌های محتوایی و فرایندی» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.ob_motivation"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.7",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.8",
+      "kind": "topic",
+      "canonicalTitle": "رهبری: اقتضایی تا تحول‌آفرین",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «رهبری: اقتضایی تا تحول‌آفرین» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.leadership"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.8",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.9",
+      "kind": "topic",
+      "canonicalTitle": "گروه‌ها، تیم‌ها، ارتباطات و تعارض",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «گروه‌ها، تیم‌ها، ارتباطات و تعارض» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.culture"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.9",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.th.10",
+      "kind": "topic",
+      "canonicalTitle": "کنترل، بوروکراسی و چرخهٔ حیات سازمان",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «کنترل، بوروکراسی و چرخهٔ حیات سازمان» از کتاب book.bus.robbins_daft.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.mb.structure"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.th.10",
+        "book:book.bus.robbins_daft"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.1",
+      "kind": "topic",
+      "canonicalTitle": "عرضه، تقاضا و تعادل بازار",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «عرضه، تقاضا و تعادل بازار» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.1",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.2",
+      "kind": "topic",
+      "canonicalTitle": "کشش‌های قیمتی، درآمدی و تقاطعی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «کشش‌های قیمتی، درآمدی و تقاطعی» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.2",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.3",
+      "kind": "topic",
+      "canonicalTitle": "رفتار مصرف‌کننده: مطلوبیت، اثر جانشینی و درآمدی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «رفتار مصرف‌کننده: مطلوبیت، اثر جانشینی و درآمدی» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.3",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.4",
+      "kind": "topic",
+      "canonicalTitle": "تولید و هزینه در کوتاه‌مدت و بلندمدت",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تولید و هزینه در کوتاه‌مدت و بلندمدت» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.4",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.5",
+      "kind": "topic",
+      "canonicalTitle": "ساختار بازار: رقابت کامل و انحصار",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ساختار بازار: رقابت کامل و انحصار» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.5",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.6",
+      "kind": "topic",
+      "canonicalTitle": "رقابت انحصاری، انحصار چندجانبه و نظریهٔ بازی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «رقابت انحصاری، انحصار چندجانبه و نظریهٔ بازی» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.6",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.7",
+      "kind": "topic",
+      "canonicalTitle": "حسابداری ملی و تعادل کینزی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «حسابداری ملی و تعادل کینزی» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.7",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.8",
+      "kind": "topic",
+      "canonicalTitle": "پول، مدل IS-LM و سیاست‌های اقتصادی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «پول، مدل IS-LM و سیاست‌های اقتصادی» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.8",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.9",
+      "kind": "topic",
+      "canonicalTitle": "AD-AS، تورم، بیکاری و منحنی فیلیپس",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «AD-AS، تورم، بیکاری و منحنی فیلیپس» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.9",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.econ.10",
+      "kind": "topic",
+      "canonicalTitle": "نظریه‌های مصرف، سرمایه‌گذاری و مکاتب کلان",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «نظریه‌های مصرف، سرمایه‌گذاری و مکاتب کلان» از کتاب book.bus.econ_nazari.",
+      "parentIds": [
+        "course.economics"
+      ],
+      "relatedIds": [
+        "concept.bus.econ_nazari"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.econ.10",
+        "book:book.bus.econ_nazari"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.1",
+      "kind": "topic",
+      "canonicalTitle": "تابع، دامنه و برد، انواع توابع",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تابع، دامنه و برد، انواع توابع» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.bus.math_stats_ranjbaran_tourani"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.1",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.2",
+      "kind": "topic",
+      "canonicalTitle": "حد و پیوستگی و رفع ابهام",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «حد و پیوستگی و رفع ابهام» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.bus.math_stats_ranjbaran_tourani"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.2",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.3",
+      "kind": "topic",
+      "canonicalTitle": "مشتق و کاربرد اقتصادی آن",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مشتق و کاربرد اقتصادی آن» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.bus.math_stats_ranjbaran_tourani"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.3",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.4",
+      "kind": "topic",
+      "canonicalTitle": "انتگرال و کاربرد آن",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «انتگرال و کاربرد آن» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.bus.math_stats_ranjbaran_tourani"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.4",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.5",
+      "kind": "topic",
+      "canonicalTitle": "ماتریس، دترمینان و دستگاه معادلات",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ماتریس، دترمینان و دستگاه معادلات» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.bus.math_stats_ranjbaran_tourani"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.5",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.6",
+      "kind": "topic",
+      "canonicalTitle": "آمار توصیفی: مرکزی، پراکندگی و شکل توزیع",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «آمار توصیفی: مرکزی، پراکندگی و شکل توزیع» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.stats.scales"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.6",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.7",
+      "kind": "topic",
+      "canonicalTitle": "احتمال، احتمال شرطی و قضیهٔ بیز",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «احتمال، احتمال شرطی و قضیهٔ بیز» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.bus.math_stats_ranjbaran_tourani"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.7",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.8",
+      "kind": "topic",
+      "canonicalTitle": "توزیع‌های گسسته و پیوسته",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «توزیع‌های گسسته و پیوسته» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.bus.math_stats_ranjbaran_tourani"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.8",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.9",
+      "kind": "topic",
+      "canonicalTitle": "برآورد، فاصلهٔ اطمینان و آزمون فرض",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «برآورد، فاصلهٔ اطمینان و آزمون فرض» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.stats.regression"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.9",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.math.10",
+      "kind": "topic",
+      "canonicalTitle": "ANOVA، خی‌دو و رگرسیون",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ANOVA، خی‌دو و رگرسیون» از کتاب book.bus.math_stats_ranjbaran_tourani.",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [
+        "concept.stats.anova",
+        "concept.stats.regression"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.math.10",
+        "book:book.bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.1",
+      "kind": "topic",
+      "canonicalTitle": "مفهوم‌شناسی مدیریت اسلامی و مبانی آن",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مفهوم‌شناسی مدیریت اسلامی و مبانی آن» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.1",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.2",
+      "kind": "topic",
+      "canonicalTitle": "انسان‌شناسی و نظام ارزش‌ها",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «انسان‌شناسی و نظام ارزش‌ها» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.2",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.3",
+      "kind": "topic",
+      "canonicalTitle": "برنامه‌ریزی و تصمیم‌گیری در مدیریت اسلامی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «برنامه‌ریزی و تصمیم‌گیری در مدیریت اسلامی» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.3",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.4",
+      "kind": "topic",
+      "canonicalTitle": "سازماندهی: تقسیم کار، وحدت فرماندهی و اخوت",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «سازماندهی: تقسیم کار، وحدت فرماندهی و اخوت» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.4",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.5",
+      "kind": "topic",
+      "canonicalTitle": "مدیریت منابع انسانی اسلامی و شایسته‌سالاری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدیریت منابع انسانی اسلامی و شایسته‌سالاری» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.5",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.6",
+      "kind": "topic",
+      "canonicalTitle": "انگیزش: مادی و معنوی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «انگیزش: مادی و معنوی» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.6",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.7",
+      "kind": "topic",
+      "canonicalTitle": "رهبری در مدیریت اسلامی و سیرهٔ علوی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «رهبری در مدیریت اسلامی و سیرهٔ علوی» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.7",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.8",
+      "kind": "topic",
+      "canonicalTitle": "کنترل و نظارت: درونی و بیرونی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «کنترل و نظارت: درونی و بیرونی» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.8",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.9",
+      "kind": "topic",
+      "canonicalTitle": "عدالت، اخلاق و مسئولیت اجتماعی سازمان",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «عدالت، اخلاق و مسئولیت اجتماعی سازمان» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.9",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.isl.10",
+      "kind": "topic",
+      "canonicalTitle": "مدیریت اسلامی در مقایسه با مکاتب",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدیریت اسلامی در مقایسه با مکاتب» از کتاب book.bus.islamic_moghimi.",
+      "parentIds": [
+        "course.islamic"
+      ],
+      "relatedIds": [
+        "concept.bus.islamic_moghimi"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.isl.10",
+        "book:book.bus.islamic_moghimi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.1",
+      "kind": "topic",
+      "canonicalTitle": "مدل‌سازی برنامه‌ریزی خطی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدل‌سازی برنامه‌ریزی خطی» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.1",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.2",
+      "kind": "topic",
+      "canonicalTitle": "حل ترسیمی و حالات خاص جواب",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «حل ترسیمی و حالات خاص جواب» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.2",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.3",
+      "kind": "topic",
+      "canonicalTitle": "روش سیمپلکس: بیشینه، کمینه و متغیرهای مصنوعی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «روش سیمپلکس: بیشینه، کمینه و متغیرهای مصنوعی» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.3",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.4",
+      "kind": "topic",
+      "canonicalTitle": "دوگان و قضیهٔ مکمل‌های متوازن",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «دوگان و قضیهٔ مکمل‌های متوازن» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.4",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.5",
+      "kind": "topic",
+      "canonicalTitle": "تحلیل حساسیت",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تحلیل حساسیت» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.5",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.6",
+      "kind": "topic",
+      "canonicalTitle": "مسئلهٔ حمل‌ونقل و تخصیص",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مسئلهٔ حمل‌ونقل و تخصیص» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.6",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.7",
+      "kind": "topic",
+      "canonicalTitle": "مدیریت پروژه: CPM و PERT",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدیریت پروژه: CPM و PERT» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.7",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.8",
+      "kind": "topic",
+      "canonicalTitle": "برنامه‌ریزی عدد صحیح و آرمانی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «برنامه‌ریزی عدد صحیح و آرمانی» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.8",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.9",
+      "kind": "topic",
+      "canonicalTitle": "تئوری صف",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تئوری صف» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.9",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.or.10",
+      "kind": "topic",
+      "canonicalTitle": "شبیه‌سازی و تصمیم چندمعیاره",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «شبیه‌سازی و تصمیم چندمعیاره» از کتاب book.bus.or_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.or.10",
+        "book:book.bus.or_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.1",
+      "kind": "topic",
+      "canonicalTitle": "ماهیت، سطوح و مدل مدیریت استراتژیک",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ماهیت، سطوح و مدل مدیریت استراتژیک» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.rbv"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.1",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.2",
+      "kind": "topic",
+      "canonicalTitle": "مکاتب ده‌گانه مینتزبرگ",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مکاتب ده‌گانه مینتزبرگ» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.rbv"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.2",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.3",
+      "kind": "topic",
+      "canonicalTitle": "تحلیل محیط: PEST و پنج نیروی پورتر",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تحلیل محیط: PEST و پنج نیروی پورتر» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.value_chain"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.3",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.4",
+      "kind": "topic",
+      "canonicalTitle": "تحلیل درونی: RBV، VRIO و شایستگی محوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تحلیل درونی: RBV، VRIO و شایستگی محوری» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.rbv"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.4",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.5",
+      "kind": "topic",
+      "canonicalTitle": "زنجیرهٔ ارزش و نظام ارزش",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «زنجیرهٔ ارزش و نظام ارزش» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.value_chain"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.5",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.6",
+      "kind": "topic",
+      "canonicalTitle": "استراتژی‌های عمومی پورتر",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «استراتژی‌های عمومی پورتر» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.value_chain"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.6",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.7",
+      "kind": "topic",
+      "canonicalTitle": "ماتریس‌های سبد: BCG، GE، IE، SPACE و QSPM",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ماتریس‌های سبد: BCG، GE، IE، SPACE و QSPM» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.portfolio"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.7",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.8",
+      "kind": "topic",
+      "canonicalTitle": "استراتژی سطح شرکت: تنوع، ادغام و واگذاری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «استراتژی سطح شرکت: تنوع، ادغام و واگذاری» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.portfolio"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.8",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.9",
+      "kind": "topic",
+      "canonicalTitle": "استراتژی بین‌الملل و مشارکت‌ها",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «استراتژی بین‌الملل و مشارکت‌ها» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.portfolio"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.9",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.str.10",
+      "kind": "topic",
+      "canonicalTitle": "اجرا، ارزیابی و کارت امتیازی متوازن",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «اجرا، ارزیابی و کارت امتیازی متوازن» از کتاب book.bus.david_porter_mintzberg.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.sm.dynamic"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.str.10",
+        "book:book.bus.david_porter_mintzberg"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.1",
+      "kind": "topic",
+      "canonicalTitle": "مدل‌سازی و تبدیل به فرم استاندارد",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدل‌سازی و تبدیل به فرم استاندارد» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.1",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.2",
+      "kind": "topic",
+      "canonicalTitle": "سیمپلکس، تباهی و انواع جواب",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «سیمپلکس، تباهی و انواع جواب» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.2",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.3",
+      "kind": "topic",
+      "canonicalTitle": "دوگان و مکملیت",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «دوگان و مکملیت» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.3",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.4",
+      "kind": "topic",
+      "canonicalTitle": "تحلیل حساسیت و قیمت سایه",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تحلیل حساسیت و قیمت سایه» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.or_simplex_duality"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.4",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.5",
+      "kind": "topic",
+      "canonicalTitle": "مسئلهٔ حمل‌ونقل",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مسئلهٔ حمل‌ونقل» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.5",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.6",
+      "kind": "topic",
+      "canonicalTitle": "مسئلهٔ تخصیص و روش مجارستانی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مسئلهٔ تخصیص و روش مجارستانی» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.6",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.7",
+      "kind": "topic",
+      "canonicalTitle": "مدل‌های شبکه: کوتاه‌ترین مسیر و جریان",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدل‌های شبکه: کوتاه‌ترین مسیر و جریان» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.7",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.8",
+      "kind": "topic",
+      "canonicalTitle": "برنامه‌ریزی عدد صحیح",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «برنامه‌ریزی عدد صحیح» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.8",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.9",
+      "kind": "topic",
+      "canonicalTitle": "تئوری صف",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تئوری صف» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.9",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.meh.10",
+      "kind": "topic",
+      "canonicalTitle": "تصمیم چندمعیاره و DEA",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «تصمیم چندمعیاره و DEA» از کتاب book.ind.or_mehregan_fadavi.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.meh.10",
+        "book:book.ind.or_mehregan_fadavi"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.1",
+      "kind": "topic",
+      "canonicalTitle": "پیش‌بینی تقاضا",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «پیش‌بینی تقاضا» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.1",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.2",
+      "kind": "topic",
+      "canonicalTitle": "مدل‌های موجودی: EOQ و EPQ",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدل‌های موجودی: EOQ و EPQ» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.2",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.3",
+      "kind": "topic",
+      "canonicalTitle": "موجودی با عدم قطعیت: ROP و موجودی ایمنی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «موجودی با عدم قطعیت: ROP و موجودی ایمنی» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.3",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.4",
+      "kind": "topic",
+      "canonicalTitle": "MRP، MRPII و ERP",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «MRP، MRPII و ERP» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.4",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.5",
+      "kind": "topic",
+      "canonicalTitle": "زمان‌بندی تولید و الگوریتم جانسون",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «زمان‌بندی تولید و الگوریتم جانسون» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.5",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.6",
+      "kind": "topic",
+      "canonicalTitle": "کنترل کیفیت آماری: Cp و Cpk",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «کنترل کیفیت آماری: Cp و Cpk» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.6",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.7",
+      "kind": "topic",
+      "canonicalTitle": "طراحی کار و مطالعهٔ زمان",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «طراحی کار و مطالعهٔ زمان» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.7",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.8",
+      "kind": "topic",
+      "canonicalTitle": "چیدمان، ظرفیت و برنامه‌ریزی تجمیعی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «چیدمان، ظرفیت و برنامه‌ریزی تجمیعی» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.8",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.9",
+      "kind": "topic",
+      "canonicalTitle": "زنجیرهٔ تأمین و اثر شلاقی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «زنجیرهٔ تأمین و اثر شلاقی» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [
+        "concept.ind.pom_eoq_mrp"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.9",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.pom.10",
+      "kind": "topic",
+      "canonicalTitle": "مدیریت پروژه: CPM و PERT",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدیریت پروژه: CPM و PERT» از کتاب book.ind.pom_mottaghi_jafarnejad.",
+      "parentIds": [
+        "course.production"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.pom.10",
+        "book:book.ind.pom_mottaghi_jafarnejad"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.1",
+      "kind": "topic",
+      "canonicalTitle": "فرایند تحلیل سلسله‌مراتبی (AHP)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «فرایند تحلیل سلسله‌مراتبی (AHP)» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.1",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.2",
+      "kind": "topic",
+      "canonicalTitle": "TOPSIS و روش‌های فاصله‌ای",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «TOPSIS و روش‌های فاصله‌ای» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.2",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.3",
+      "kind": "topic",
+      "canonicalTitle": "SAW، ELECTRE و VIKOR",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «SAW، ELECTRE و VIKOR» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.3",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.4",
+      "kind": "topic",
+      "canonicalTitle": "برنامه‌ریزی آرمانی (Goal Programming)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «برنامه‌ریزی آرمانی (Goal Programming)» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.4",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.5",
+      "kind": "topic",
+      "canonicalTitle": "DEA: مدل CCR",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «DEA: مدل CCR» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.5",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.6",
+      "kind": "topic",
+      "canonicalTitle": "DEA: مدل BCC و کارایی مقیاس",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «DEA: مدل BCC و کارایی مقیاس» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.6",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.7",
+      "kind": "topic",
+      "canonicalTitle": "مدل‌های پیشرفتهٔ DEA",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدل‌های پیشرفتهٔ DEA» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.7",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.8",
+      "kind": "topic",
+      "canonicalTitle": "صف M/M/1",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «صف M/M/1» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.8",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.9",
+      "kind": "topic",
+      "canonicalTitle": "صف چندکاناله و اقتصاد ظرفیت",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «صف چندکاناله و اقتصاد ظرفیت» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.9",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.mcdm.10",
+      "kind": "topic",
+      "canonicalTitle": "شبیه‌سازی و کاربردهای تصمیم",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «شبیه‌سازی و کاربردهای تصمیم» از کتاب book.ind.mcdm_dea_queue.",
+      "parentIds": [
+        "course.operations_research"
+      ],
+      "relatedIds": [
+        "concept.ind.mcdm_dea_queue"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.mcdm.10",
+        "book:book.ind.mcdm_dea_queue"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.1",
+      "kind": "topic",
+      "canonicalTitle": "اهمیت نوآوری فناورانه و انواع آن",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «اهمیت نوآوری فناورانه و انواع آن» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.s_curve"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.1",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.2",
+      "kind": "topic",
+      "canonicalTitle": "منحنی S فناوری و طرح غالب",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «منحنی S فناوری و طرح غالب» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.s_curve"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.2",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.3",
+      "kind": "topic",
+      "canonicalTitle": "زمان‌بندی ورود به بازار",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «زمان‌بندی ورود به بازار» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.s_curve"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.3",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.4",
+      "kind": "topic",
+      "canonicalTitle": "انتخاب و مدیریت پروژه‌های R&D",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «انتخاب و مدیریت پروژه‌های R&D» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.4",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.5",
+      "kind": "topic",
+      "canonicalTitle": "همکاری، اتحاد و شبکه‌های نوآوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «همکاری، اتحاد و شبکه‌های نوآوری» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.5",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.6",
+      "kind": "topic",
+      "canonicalTitle": "حفاظت از نوآوری و ارزش appropriation",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «حفاظت از نوآوری و ارزش appropriation» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.6",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.7",
+      "kind": "topic",
+      "canonicalTitle": "سازماندهی برای نوآوری و سازمان دوپهلو",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «سازماندهی برای نوآوری و سازمان دوپهلو» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.ambidextrous"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.7",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.8",
+      "kind": "topic",
+      "canonicalTitle": "استراتژی فناوری و سبد فناوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «استراتژی فناوری و سبد فناوری» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.8",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.9",
+      "kind": "topic",
+      "canonicalTitle": "استانداردها، شبکه‌ها و اثر خارجی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «استانداردها، شبکه‌ها و اثر خارجی» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.s_curve"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.9",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.sch.10",
+      "kind": "topic",
+      "canonicalTitle": "نوآوری در مدل کسب‌وکار و بازار",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «نوآوری در مدل کسب‌وکار و بازار» از کتاب book.tech.schilling.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.sch.10",
+        "book:book.tech.schilling"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.1",
+      "kind": "topic",
+      "canonicalTitle": "فضای چهاربعدی نوآوری (4P)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «فضای چهاربعدی نوآوری (4P)» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.1",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.2",
+      "kind": "topic",
+      "canonicalTitle": "فرایند مدیریت نوآوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «فرایند مدیریت نوآوری» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.2",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.3",
+      "kind": "topic",
+      "canonicalTitle": "استراتژی نوآوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «استراتژی نوآوری» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.3",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.4",
+      "kind": "topic",
+      "canonicalTitle": "سازماندهی نوآوری و تیم‌ها",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «سازماندهی نوآوری و تیم‌ها» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.ambidextrous"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.4",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.5",
+      "kind": "topic",
+      "canonicalTitle": "مدیریت R&D و پروژه‌های توسعه",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدیریت R&D و پروژه‌های توسعه» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.5",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.6",
+      "kind": "topic",
+      "canonicalTitle": "خلق و انتقال دانش",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «خلق و انتقال دانش» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.6",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.7",
+      "kind": "topic",
+      "canonicalTitle": "طبقه‌بندی استراتژیک فناوری (ADL)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «طبقه‌بندی استراتژیک فناوری (ADL)» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.7",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.8",
+      "kind": "topic",
+      "canonicalTitle": "اطلس فناوری و اجزای چهارگانه",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «اطلس فناوری و اجزای چهارگانه» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.8",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.9",
+      "kind": "topic",
+      "canonicalTitle": "چرخهٔ عمر فناوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «چرخهٔ عمر فناوری» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.s_curve"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.9",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.tidd.10",
+      "kind": "topic",
+      "canonicalTitle": "ارزیابی و انتخاب فناوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ارزیابی و انتخاب فناوری» از کتاب book.tech.tidd_khalil.",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.tidd.10",
+        "book:book.tech.tidd_khalil"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.1",
+      "kind": "topic",
+      "canonicalTitle": "از نوآوری بسته به نوآوری باز",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «از نوآوری بسته به نوآوری باز» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.1",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.2",
+      "kind": "topic",
+      "canonicalTitle": "قیف نوآوری باز و خطاهای کاذب",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «قیف نوآوری باز و خطاهای کاذب» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.2",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.3",
+      "kind": "topic",
+      "canonicalTitle": "ظرفیت جذب و توان جذب دانش بیرونی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «ظرفیت جذب و توان جذب دانش بیرونی» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.3",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.4",
+      "kind": "topic",
+      "canonicalTitle": "مدل‌های کسب‌وکار باز",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «مدل‌های کسب‌وکار باز» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.4",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.5",
+      "kind": "topic",
+      "canonicalTitle": "نسل‌های پنج‌گانهٔ مدیریت R&D (روث‌ول)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «نسل‌های پنج‌گانهٔ مدیریت R&D (روث‌ول)» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.5",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.6",
+      "kind": "topic",
+      "canonicalTitle": "قراردادهای انتقال فناوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «قراردادهای انتقال فناوری» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.6",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.7",
+      "kind": "topic",
+      "canonicalTitle": "سطح آمادگی فناوری (TRL)",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «سطح آمادگی فناوری (TRL)» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.7",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.8",
+      "kind": "topic",
+      "canonicalTitle": "سیاست علم و فناوری و نظام ملی نوآوری",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «سیاست علم و فناوری و نظام ملی نوآوری» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.tidd_4p"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.8",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.9",
+      "kind": "topic",
+      "canonicalTitle": "اسپین‌آف، استارتاپ و سرمایه‌گذاری شرکتی",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «اسپین‌آف، استارتاپ و سرمایه‌گذاری شرکتی» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.9",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "topic.ch.op.10",
+      "kind": "topic",
+      "canonicalTitle": "موانع انتقال فناوری و ارزیابی موفقیت",
+      "aliases": [],
+      "englishTerms": [],
+      "definition": "موضوع فصل «موانع انتقال فناوری و ارزیابی موفقیت» از کتاب book.tech.chesbrough_rothwell_transfer.",
+      "parentIds": [
+        "course.entrepreneurship"
+      ],
+      "relatedIds": [
+        "concept.inno.open_rd_transfer"
+      ],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "chapter:ch.op.10",
+        "book:book.tech.chesbrough_rothwell_transfer"
+      ],
+      "status": "verified",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mb.structure",
+      "kind": "concept",
+      "canonicalTitle": "ساختارهای مکانیکی و ارگانیک (برنز و استاکر)",
+      "aliases": [
+        "ابعاد ساختاری و طراحی سازمان"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.th.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mb.structure"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.sm.value_chain",
+      "kind": "concept",
+      "canonicalTitle": "زنجیره ارزش مایکل پورتر و تحلیل پیوندها",
+      "aliases": [
+        "تحلیل درون‌سازمانی و زنجیره ارزش"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.str.3"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:sm.value_chain"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.stats.scales",
+      "kind": "concept",
+      "canonicalTitle": "مقیاس‌های چهارگانه استیونز (اسمی، رتبه‌ای، فاصله‌ای، نسبتی)",
+      "aliases": [
+        "مبانی اندازه‌گیری و شاخص‌های توصیفی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.math.6"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:stats.scales"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.inno.s_curve",
+      "kind": "concept",
+      "canonicalTitle": "منحنی S فناوری (ریچارد فاستر) و ناپیوستگی فناورانه",
+      "aliases": [
+        "پویایی و چرخه عمر فناوری"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.sch.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:inno.s_curve"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mb.contingency",
+      "kind": "concept",
+      "canonicalTitle": "مدل تفکیک-یکپارچگی لارنس و لورش و فناوری جوآن وودوارد",
+      "aliases": [
+        "تئوری‌های اقتضایی فناوری و محیط"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.th.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mb.contingency"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.sm.rbv",
+      "kind": "concept",
+      "canonicalTitle": "دیدگاه مبتنی بر منابع (RBV) و چارچوب VRIO جی بارنی",
+      "aliases": [
+        "مکتب مبتنی بر منابع و قابلیت‌ها"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.str.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:sm.rbv"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.stats.anova",
+      "kind": "concept",
+      "canonicalTitle": "تحلیل واریانس یک‌طرفه و دوطرفه (One-Way & Two-Way ANOVA)",
+      "aliases": [
+        "آزمون‌های پارامتریک مقایسه چند جامعه"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.math.10"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:stats.anova"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mkt.plc",
+      "kind": "concept",
+      "canonicalTitle": "چرخه عمر محصول (PLC) و استراتژی‌های چهارگانه معرفی و بلوغ کاتلر",
+      "aliases": [
+        "استراتژی‌های چرخه عمر محصول"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.kotler.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mkt.plc"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mb.culture",
+      "kind": "concept",
+      "canonicalTitle": "لایه‌های سه‌گانه فرهنگ ادگار شاین و مدل چهاربعدی دنیسون",
+      "aliases": [
+        "فرهنگ سازمانی و ارزش‌های رقابتی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.th.6"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mb.culture"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mb.decision",
+      "kind": "concept",
+      "canonicalTitle": "عقلانیت محدود سایمون، تصمیم‌گیری رضایت‌بخش و مدل‌های تصمیم",
+      "aliases": [
+        "تصمیم‌گیری سازمانی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.th.3"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mb.decision"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mb.ob_motivation",
+      "kind": "concept",
+      "canonicalTitle": "نظریه‌های محتوایی و فرایندی انگیزش: مازلو، هرزبرگ، وروم، آدامز و هدف‌گذاری",
+      "aliases": [
+        "رفتار سازمانی و انگیزش"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.th.7"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mb.ob_motivation"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mb.leadership",
+      "kind": "concept",
+      "canonicalTitle": "رهبری اقتضایی فیدلر، هرسی-بلانچارد و مسیر-هدف؛ رهبری تحول‌آفرین",
+      "aliases": [
+        "رهبری سازمانی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.th.8"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mb.leadership"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.sm.portfolio",
+      "kind": "concept",
+      "canonicalTitle": "ماتریس‌های پورتفولیو (BCG، GE-McKinsey و ماتریس SPACE)",
+      "aliases": [
+        "استراتژی‌های سطح شرکت و تحلیل پورتفولیو"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.str.7"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:sm.portfolio"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.stats.regression",
+      "kind": "concept",
+      "canonicalTitle": "رگرسیون خطی چندگانه، ضریب تعیین تعدیل‌شده و فروض گوس-مارکوف",
+      "aliases": [
+        "مدل‌سازی خطی و اقتصادسنجی پایه"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.math.9"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:stats.regression"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mkt.brand",
+      "kind": "concept",
+      "canonicalTitle": "مدل ارزش ویژه برند مبتنی بر مشتری (هرم CBBE کلر و مدل ۵بعدی آکر)",
+      "aliases": [
+        "مدیریت استراتژیک برند"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.kotler.4"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mkt.brand"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.inno.ambidextrous",
+      "kind": "concept",
+      "canonicalTitle": "سازمان‌های دوپهلو (Ambidextrous: تعادل بهره‌برداری و اکتشاف)",
+      "aliases": [
+        "معماری سازمان‌های نوآور و یادگیرنده"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.sch.7"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:inno.ambidextrous"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.sm.dynamic",
+      "kind": "concept",
+      "canonicalTitle": "قابلیت‌های پویا (Dynamic Capabilities: حس‌گری، تسخیر و بازآرایی تیس)",
+      "aliases": [
+        "پارادایم‌های نوین مزیت رقابتی در محیط متلاطم"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.str.10"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:sm.dynamic"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.rm.validity",
+      "kind": "concept",
+      "canonicalTitle": "روایی سازه (همگرا و واگرا - ماتریس فورنل و لارکر و بارهای عاملی)",
+      "aliases": [
+        "سنجش، مقیاس‌سازی و مدل‌سازی معادلات ساختاری"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:rm.validity"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mkt.consumer",
+      "kind": "concept",
+      "canonicalTitle": "مدل احتمال بسط ذهن (ELM پتی و کاچیوپو: مسیر مرکزی و پیرامونی)",
+      "aliases": [
+        "رفتار مصرف‌کننده و تغییر نگرش"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.kotler.3"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mkt.consumer"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.ind.or_simplex_duality",
+      "kind": "concept",
+      "canonicalTitle": "فرم ماتریسی سیمپلکس، قضایای دوگان (Duality) و مکمل‌های متوازن",
+      "aliases": [
+        "سیمپلکس، تئوری دوگان و تحلیل حساسیت"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.or.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:ind.or_simplex_duality"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.ind.pom_eoq_mrp",
+      "kind": "concept",
+      "canonicalTitle": "مدل‌های موجودی EOQ/EPQ، برنامه‌ریزی نیاز مواد (MRP) و توانمندی فرآیند (Cp, Cpk)",
+      "aliases": [
+        "مدیریت موجودی، MRP و کنترل کیفیت آماری"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.pom.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:ind.pom_eoq_mrp"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.inno.tidd_4p",
+      "kind": "concept",
+      "canonicalTitle": "مدل ۴ بعدی نوآوری (4P تید و بسانت)، طبقه‌بندی فناوری ADL و اطلس فناوری (طاهر خلیل)",
+      "aliases": [
+        "فضای نوآوری تید و بسانت و مدیریت تکنولوژی خلیل"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.sch.4"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:inno.tidd_4p"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.ind.mcdm_dea_queue",
+      "kind": "concept",
+      "canonicalTitle": "روش‌های AHP و TOPSIS، مدل‌های CCR/BCC در DEA و سیستم صف مارکوفی (M/M/1)",
+      "aliases": [
+        "تصمیم‌گیری چندمعیاره (MCDM)، تحلیل پوششی داده‌ها (DEA) و تئوری صف"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.or.6"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:ind.mcdm_dea_queue"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.inno.open_rd_transfer",
+      "kind": "concept",
+      "canonicalTitle": "نوآوری باز (چسبرو)، ۵ نسل R&D (روث‌ول)، ظرفیت جذب (کوهن-لوینتال) و انتقال فناوری",
+      "aliases": [
+        "نوآوری باز چسبرو، نسل‌های R&D روث‌ول و قراردادهای انتقال تکنولوژی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.sch.5"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:inno.open_rd_transfer"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.bus.english_eshraghi",
+      "kind": "concept",
+      "canonicalTitle": "اصطلاحات طلایی مدیریت و بازاریابی، گرامر تستی وارونگی (Inversion) و درک مطلب تحلیلی",
+      "aliases": [
+        "واژگان تخصصی مدیریت و تکنیک‌های درک مطلب (اشراقی / زیر ذره‌بین)"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.eng.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:bus.english_eshraghi"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.bus.econ_nazari",
+      "kind": "concept",
+      "canonicalTitle": "کشش‌های تقاضا، حداکثرسازی سود ($MR=MC$)، مدل IS-LM، اثر برون‌رانی و منحنی فیلیپس",
+      "aliases": [
+        "کشش‌ها، ساختارهای بازار و تعادل کلان IS-LM و AD-AS (دکتر محسن نظری)"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.econ.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:bus.econ_nazari"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.bus.math_stats_ranjbaran_tourani",
+      "kind": "concept",
+      "canonicalTitle": "حد و پیوستگی، بهینه‌سازی چندمتغیره، ویژه مقدارها و قضیه احتمال کامل و بیز",
+      "aliases": [
+        "دامنه، حد، مشتق و ماتریس (رنجبران) + احتمال بیز و توزیع‌ها (طورانی)"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.math.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:bus.math_stats_ranjbaran_tourani"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.bus.islamic_moghimi",
+      "kind": "concept",
+      "canonicalTitle": "سطوح ارزش‌ها، فرمان امام علی (ع) به مالک اشتر، مدل انگیزشی اسلامی و نظارت درونی (تقوا)",
+      "aliases": [
+        "نظام ارزش‌ها، برنامه‌ریزی، انگیزش و کنترل اسلامی (دکتر سید محمد مقیمی)"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "topic.ch.isl.1"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:bus.islamic_moghimi"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.pa.public_theories",
+      "kind": "concept",
+      "canonicalTitle": "از بوروکراسی وبر تا مدیریت دولتی جدید (NPM هود) و حکمروایی خوب",
+      "aliases": [
+        "تحول حکمروایی عمومی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:pa.public_theories"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.pa.policy_theories",
+      "kind": "concept",
+      "canonicalTitle": "مدل عقلایی، افزایشی‌گری لیندبلوم، جریان‌های کینگدون و ادوات خط‌مشی",
+      "aliases": [
+        "چرخه و مدل‌های خط‌مشی عمومی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:pa.policy_theories"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mis.sims_advanced",
+      "kind": "concept",
+      "canonicalTitle": "سلسله‌مراتب TPS/MIS/DSS/ESS، SDLC، هوش تجاری و انبار داده",
+      "aliases": [
+        "معماری سیستم‌های سازمانی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mis.sims_advanced"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.mis.knowledge_mgmt",
+      "kind": "concept",
+      "canonicalTitle": "مدل SECI نوناکی-تاکه‌اوچی، نردبان DIKW و اجتماعات عمل Wenger",
+      "aliases": [
+        "چرخه و تبدیل دانش سازمانی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:mis.knowledge_mgmt"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.fin.risk_investment",
+      "kind": "concept",
+      "canonicalTitle": "تنوع‌بخشی مارکویتز، CAPM شارپ، بتا و WACC",
+      "aliases": [
+        "ریسک-بازده و پرتفوی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:fin.risk_investment"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.fin.markets_institutions",
+      "kind": "concept",
+      "canonicalTitle": "بازار اولیه/ثانویه، کارایی بازار سه‌گانه فاما و نقش نهادهای مالی",
+      "aliases": [
+        "ساختار بازار سرمایه"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.management_theories"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:fin.markets_institutions"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.rm.research_design",
+      "kind": "concept",
+      "canonicalTitle": "طرح‌های تجربی/شبه‌تجربی، نمونه‌گیری احتمالی و غیراحتمالی، خطای نوع I/II و توان آزمون",
+      "aliases": [
+        "طرح تحقیق و نمونه‌گیری"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:rm.research_design"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.rm.reliability_forms",
+      "kind": "concept",
+      "canonicalTitle": "پایایی همسانی درونی (آلفای کرونباخ)، بازآزمایی، فرم‌های موازی و روایی محتوایی CVR لوشه",
+      "aliases": [
+        "سنجش و پایایی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:rm.reliability_forms"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.hr.ob_leadership",
+      "kind": "concept",
+      "canonicalTitle": "مدل اقتضایی فیدلر، مسیر-هدف هاوس، رهبری تحول‌آفرین برنز و بس",
+      "aliases": [
+        "تئوری‌های رهبری"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.human_resources"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:hr.ob_leadership"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.hr.practices_hrm",
+      "kind": "concept",
+      "canonicalTitle": "چرخه جذب-انتخاب-آموزش، ارزیابی عملکرد ۳۶۰ درجه و مدل نقش‌های چهارگانه اولریچ",
+      "aliases": [
+        "کارکردهای منابع انسانی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.human_resources"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:hr.practices_hrm"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.lang.phd_readings",
+      "kind": "concept",
+      "canonicalTitle": "هم‌نشینی‌های اکادمیک مدیریت (governance، benchmarking، stewardship) و درک متن پژوهشی",
+      "aliases": [
+        "متون تخصصی مدیریت و واژگان کلیدی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.english"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:lang.phd_readings"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    },
+    {
+      "id": "concept.stats.nonparametric",
+      "kind": "concept",
+      "canonicalTitle": "کای‌دو استقلال، من-ویتنی/کروسکال-والیس، کولموگروف-اسمیرنوف و لِوان",
+      "aliases": [
+        "آمار استنباطی کاربردی"
+      ],
+      "englishTerms": [],
+      "definition": "",
+      "parentIds": [
+        "course.math_stats"
+      ],
+      "relatedIds": [],
+      "scope": [
+        "master.1142"
+      ],
+      "sourceEvidenceIds": [
+        "node:stats.nonparametric"
+      ],
+      "status": "draft",
+      "taxonomyVersion": "2026.12.1"
+    }
+  ]
+}

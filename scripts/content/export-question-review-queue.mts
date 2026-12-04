@@ -12,6 +12,10 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { BOOK_CHAPTERS } from '../../src/data/bookChaptersRepo';
+import { REFERENCE_BOOKS_DATABASE } from '../../src/data/referenceBooksRepo';
+import { KNOWLEDGE_NODES } from '../../src/data/konkorData';
+import { getCourseSectionForNode } from '../../src/data/subjectHubMeta';
 
 interface MapRecord {
   questionId: string;
@@ -31,7 +35,47 @@ interface MapRecord {
   unmappedReason: string | null;
 }
 
+/**
+ * صف واحد «مبهم» برای تصمیم‌گیری کافی نیست. هر ردیف یک علت اصلی می‌گیرد تا
+ * ممیز بداند دنبال چه شاهدی است؛ علت‌های فرعی در پاورقی می‌مانند و کار تکراری نمی‌سازند.
+ */
+type QueueType =
+  | 'cross_section_conflict'
+  | 'missing_section'
+  | 'chapter_missing'
+  | 'no_chapter_for_course'
+  | 'multi_candidate'
+  | 'metadata_incomplete';
+
 const MAP_PATH = 'docs/content-coverage/QUESTION-CHAPTER-MAP.json';
+
+const sectionByBook = new Map<string, string>();
+for (const book of REFERENCE_BOOKS_DATABASE) {
+  if (!book.linkedNodeId) continue;
+  const node = KNOWLEDGE_NODES.find((candidate) => candidate.id === book.linkedNodeId);
+  if (!node) continue;
+  const section = getCourseSectionForNode(node);
+  if (section !== 'unmapped') sectionByBook.set(book.id, section);
+}
+const sectionOfChapter = new Map<string, string>();
+for (const [bookId, chapters] of Object.entries(BOOK_CHAPTERS)) {
+  const section = sectionByBook.get(bookId);
+  if (!section) continue;
+  for (const chapter of chapters) sectionOfChapter.set(chapter.id, section);
+}
+
+const classifyQueue = (record: MapRecord): QueueType => {
+  if (record.attachKind === 'explicit_reference' && record.courseSectionId !== 'unmapped') {
+    if (record.primaryChapterId && sectionOfChapter.get(record.primaryChapterId) !== record.courseSectionId) {
+      return 'cross_section_conflict';
+    }
+  }
+  if (record.courseSectionId === 'unmapped') return 'missing_section';
+  if (record.unmappedReason === 'chapter_missing') return 'chapter_missing';
+  if (record.unmappedReason === 'no_chapter_for_node') return 'no_chapter_for_course';
+  if (record.mappingStatus === 'ambiguous') return 'multi_candidate';
+  return 'metadata_incomplete';
+};
 
 const args = process.argv.slice(2);
 const flag = (name: string): string | null => {
@@ -41,6 +85,7 @@ const flag = (name: string): string | null => {
 
 const statusFilter = flag('--status') ?? 'pending';
 const sectionFilter = flag('--section');
+const queueFilter = flag('--queue');
 const outDir = flag('--out') ?? 'docs/content-coverage';
 const limit = Number(flag('--limit') ?? '0');
 
@@ -59,6 +104,7 @@ let rows = map.records.filter((record) =>
       : record.mappingStatus === statusFilter
 );
 if (sectionFilter) rows = rows.filter((record) => record.courseSectionId === sectionFilter);
+if (queueFilter) rows = rows.filter((record) => classifyQueue(record) === queueFilter);
 if (limit > 0) rows = rows.slice(0, limit);
 
 const escapeCsv = (value: unknown): string => {
@@ -75,6 +121,7 @@ const header = [
   'nodeId',
   'mappingStatus',
   'attachKind',
+  'queueType',
   'candidateChapterIds',
   'evidence',
 ];
@@ -90,6 +137,7 @@ for (const record of rows) {
       record.relatedNodeIds[0] ?? '',
       record.mappingStatus,
       record.attachKind,
+      classifyQueue(record),
       record.candidateChapterIds.join('|'),
       record.evidence,
     ]
@@ -99,11 +147,16 @@ for (const record of rows) {
 }
 
 const bySection = new Map<string, { ambiguous: number; unmapped: number }>();
+const byQueue = new Map<QueueType, MapRecord[]>();
 for (const record of rows) {
   const bucket = bySection.get(record.courseSectionId) ?? { ambiguous: 0, unmapped: 0 };
   if (record.mappingStatus === 'ambiguous') bucket.ambiguous += 1;
   if (record.mappingStatus === 'unmapped') bucket.unmapped += 1;
   bySection.set(record.courseSectionId, bucket);
+  const queue = classifyQueue(record);
+  const list = byQueue.get(queue) ?? [];
+  list.push(record);
+  byQueue.set(queue, list);
 }
 
 fs.mkdirSync(outDir, { recursive: true });
@@ -118,10 +171,12 @@ fs.writeFileSync(
       filter: { status: statusFilter, section: sectionFilter ?? 'all' },
       total: rows.length,
       bySection: Object.fromEntries([...bySection.entries()].sort((a, b) => b[1].ambiguous + b[1].unmapped - (a[1].ambiguous + a[1].unmapped))),
+      byQueue: Object.fromEntries([...byQueue.entries()].map(([queue, list]) => [queue, list.length])),
       rows: rows.map((record) => ({
         questionId: record.questionId,
         courseSectionId: record.courseSectionId,
         mappingStatus: record.mappingStatus,
+        queueType: classifyQueue(record),
         candidateChapterIds: record.candidateChapterIds,
         evidence: record.evidence,
       })),
@@ -132,4 +187,51 @@ fs.writeFileSync(
   'utf8'
 );
 
-console.log(`review queue written | rows: ${rows.length} | status: ${statusFilter} | section: ${sectionFilter ?? 'all'} | out: ${outDir}`);
+// یک فایل جدا برای هر صف، تا ممیز برای هر نوع مسئله راهنمای خودش را داشته باشد.
+const queueCsv = (queue: QueueType, list: MapRecord[]): void => {
+  const queueLines = [header.join(',')];
+  for (const record of list) {
+    queueLines.push(
+      [
+        record.questionId,
+        record.courseSectionId,
+        record.examLevel ?? '',
+        record.examYear ?? '',
+        record.bookletCode ?? '',
+        record.relatedNodeIds[0] ?? '',
+        record.mappingStatus,
+        record.attachKind,
+        classifyQueue(record),
+        record.candidateChapterIds.join('|'),
+        record.evidence,
+      ]
+        .map(escapeCsv)
+        .join(',')
+    );
+  }
+  fs.writeFileSync(path.join(outDir, `QUESTION-REVIEW-QUEUE.${queue}.csv`), `\ufeff${queueLines.join('\r\n')}\r\n`, 'utf8');
+};
+for (const [queue, list] of byQueue.entries()) queueCsv(queue, list);
+
+fs.writeFileSync(
+  path.join(outDir, 'QUESTION-REVIEW-QUEUES.json'),
+  `${JSON.stringify(
+    {
+      generatedAt: map.generatedAt,
+      total: rows.length,
+      note: 'هر ردیف یک علت اصلی دارد. صف مبهم تک‌تایی جایگزین این تفکیک نیست.',
+      queues: Object.fromEntries([...byQueue.entries()].map(([queue, list]) => [queue, list.length])),
+    },
+    null,
+    2
+  )}\n`,
+  'utf8'
+);
+
+console.log(
+  `review queue written | rows: ${rows.length} | status: ${statusFilter} | section: ${sectionFilter ?? 'all'} | queues: ${
+    Object.entries(Object.fromEntries([...byQueue.entries()].map(([queue, list]) => [queue, list.length])))
+      .map(([queue, count]) => `${queue}=${count}`)
+      .join(' ')
+  } | out: ${outDir}`
+);
