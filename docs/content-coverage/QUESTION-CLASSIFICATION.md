@@ -8,18 +8,45 @@
 
 | وضعیت | تعداد | سهم |
 |---|---:|---:|
-| تأییدشده با شاهد | ۲۴۷ | ۴٫۰٪ |
+| تأییدشده با شاهد | ۲۵۰ | ۴٫۱٪ |
 | بازبینی‌شده | ۰ | ۰٫۰٪ |
-| مبهم، چند فصل کاندید | ۳٬۲۳۱ | ۵۲٫۷٪ |
-| بدون نگاشت | ۲٬۶۵۵ | ۴۳٫۳٪ |
-| **جمع** | **۶٬۱۳۳** | **۱۰۰٪** |
+| مبهم، چند فصل کاندید | ۳٬۲۲۲ | ۵۲٫۵٪ |
+| بدون نگاشت | ۲٬۶۶۴ | ۴۳٫۴٪ |
+| **جمع** | **۶٬۱۳۶** | **۱۰۰٪** |
 
 ## ۲. دلیل بی‌نگاشتی
 
 | دلیل | تعداد |
 |---|---:|
-| بخش آزمون دارد، فصل مصوب ندارد | ۲٬۲۳۶ |
+| بخش آزمون دارد، فصل مصوب ندارد | ۲٬۲۴۵ |
 | نه بخش آزمون دارد و نه فصل | ۴۱۹ |
+
+## ۲.۵ انواع اتصال
+
+درصد پذیرش «فصل بدون سؤال» تنها کافی نیست؛ این جدول نشان می‌دهد هر اتصال از کدام مسیر آمده است.
+
+| نوع اتصال | تعداد |
+|---|---:|
+| ارجاع صریح فصل در خود سؤال | ۲۳۴ |
+| نود یکتا، یک فصل کاندید | ۱۶ |
+| تصمیم بازبینی انسانی | ۰ |
+| نود چندفصلی، بدون حدس | ۳٬۲۲۲ |
+| بدون اتصال | ۲٬۶۶۴ |
+
+## ۲.۶ کیفیت متادیتا
+
+هر ردیف عددی دارد که نشان می‌دهد کدام فیلد از منبع بازیابی نشده است. هیچ‌کدام حدس زده نشده.
+
+| سنجه | تعداد |
+|---|---:|
+| بدون مقطع آزمون | ۲۹۸ |
+| بدون سال آزمون | ۲۳۴ |
+| بدون کد دفترچه | ۱٬۶۷۲ |
+| بدون بخش آزمون | ۴۱۹ |
+| اتصال بدون شناسهٔ کتاب | ۰ |
+| ارجاع صریح خارج از بخش سؤال | ۶ |
+| ردیف بازبینی‌شدهٔ انسانی | ۰ |
+| تصمیم بازبینی ردشده | ۰ |
 
 ## ۳. شانزده بخش آزمون
 
@@ -28,20 +55,20 @@
 | زبان عمومی و تخصصی | ۵۸۳ | ۲۴ | ۵۵۳ | ۶ |
 | اصول و مبانی مدیریت از دیدگاه اسلام | ۳۳۶ | ۲۱ | ۳۱۱ | ۴ |
 | ریاضی و آمار | ۵۴۱ | ۲۴ | ۵۰۵ | ۱۲ |
-| تئوری‌های مدیریت | ۶۷۷ | ۶۶ | ۶۱۱ | ۰ |
+| تئوری‌های مدیریت | ۶۸۴ | ۶۷ | ۶۱۷ | ۰ |
 | اقتصاد خرد و کلان | ۳۲۳ | ۹ | ۳۰۳ | ۱۱ |
 | مالیه عمومی و بودجه | ۲۳۵ | ۰ | ۰ | ۲۳۵ |
 | مدیریت منابع انسانی | ۱۸۴ | ۰ | ۰ | ۱۸۴ |
 | تحقیق در عملیات | ۲۸۵ | ۳۹ | ۲۴۶ | ۰ |
 | مدیریت مالی | ۲۳۵ | ۰ | ۰ | ۲۳۵ |
-| مدیریت تولید | ۲۸۸ | ۲۷ | ۲۴۰ | ۲۱ |
-| بازاریابی | ۴۷۵ | ۱۵ | ۴۵۴ | ۶ |
+| مدیریت تولید | ۲۸۸ | ۲۷ | ۲۳۶ | ۲۵ |
+| بازاریابی | ۴۷۵ | ۱۵ | ۴۴۹ | ۱۱ |
 | مدیریت سرمایه‌گذاری و ریسک | ۲۳۵ | ۰ | ۰ | ۲۳۵ |
-| مبانی کارآفرینی | ۴۱۸ | ۰ | ۰ | ۴۱۸ |
+| مبانی کارآفرینی | ۴۴۴ | ۲۴ | ۲ | ۴۱۸ |
 | حسابداری مالی و صنعتی | ۲۸۴ | ۰ | ۰ | ۲۸۴ |
 | دانش حمل‌ونقل | ۱۹۵ | ۰ | ۰ | ۱۹۵ |
 | دانش بازرگانی و حمل‌ونقل | ۳۹۰ | ۰ | ۰ | ۳۹۰ |
-| بدون بخش آزمون | ۴۴۹ | ۲۲ | ۸ | ۴۱۹ |
+| بدون بخش آزمون | ۴۱۹ | ۰ | ۰ | ۴۱۹ |
 
 ## ۴. مقطع و سال
 
@@ -49,7 +76,7 @@
 |---|---:|
 | ارشد | ۴٬۴۶۴ |
 | دکتری | ۱٬۳۷۴ |
-| نامشخص | ۲۹۵ |
+| نامشخص | ۲۹۸ |
 
 | سال آزمون | تعداد |
 |---|---:|
@@ -68,7 +95,7 @@
 | ۱٬۴۰۳ | ۵۲۱ |
 | ۱٬۴۰۴ | ۵۲۰ |
 | ۱٬۴۰۵ | ۳۵۵ |
-| بدون سال (تألیفی یا ثبت‌نشده) | ۲۳۱ |
+| بدون سال (تألیفی یا ثبت‌نشده) | ۲۳۴ |
 
 ## ۵. فراوانی فصل‌های موجود
 
@@ -98,34 +125,35 @@
 | book.bus.islamic_moghimi | ch.isl.5 | مدیریت منابع انسانی اسلامی و شایسته‌سالاری | ۳ | ۳۱۱ |
 | book.bus.islamic_moghimi | ch.isl.6 | انگیزش: مادی و معنوی | ۳ | ۳۱۱ |
 | book.bus.islamic_moghimi | ch.isl.7 | رهبری در مدیریت اسلامی و سیرهٔ علوی | ۳ | ۳۱۱ |
-| book.bus.kotler_jalilian | ch.kotler.1 | مفاهیم پایه، فلسفه‌های پنج‌گانه و هشت حالت تقاضا | ۳ | ۴۴۲ |
-| book.bus.kotler_jalilian | ch.kotler.10 | بازاریابی خدمات، رابطه‌مند و دیجیتال | ۳ | ۴۴۲ |
-| book.bus.kotler_jalilian | ch.kotler.2 | محیط بازاریابی، نظام اطلاعات و تحقیقات بازار | ۳ | ۴۴۲ |
-| book.bus.kotler_jalilian | ch.kotler.8 | کانال توزیع، خرده‌فروشی و عمده‌فروشی | ۳ | ۴۴۲ |
+| book.bus.kotler_jalilian | ch.kotler.1 | مفاهیم پایه، فلسفه‌های پنج‌گانه و هشت حالت تقاضا | ۳ | ۴۴۱ |
+| book.bus.kotler_jalilian | ch.kotler.10 | بازاریابی خدمات، رابطه‌مند و دیجیتال | ۳ | ۴۴۱ |
+| book.bus.kotler_jalilian | ch.kotler.2 | محیط بازاریابی، نظام اطلاعات و تحقیقات بازار | ۳ | ۴۴۱ |
+| book.bus.kotler_jalilian | ch.kotler.8 | کانال توزیع، خرده‌فروشی و عمده‌فروشی | ۳ | ۴۴۱ |
 | book.bus.kotler_jalilian | ch.kotler.9 | ارتباطات بازاریابی یکپارچه (IMC) و ترویج | ۳ | ۲ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.10 | ANOVA، خی‌دو و رگرسیون | ۳ | ۳ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.3 | مشتق و کاربرد اقتصادی آن | ۳ | ۵۰۲ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.4 | انتگرال و کاربرد آن | ۳ | ۵۰۲ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.8 | توزیع‌های گسسته و پیوسته | ۳ | ۵۰۲ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.9 | برآورد، فاصلهٔ اطمینان و آزمون فرض | ۳ | ۳ |
-| book.ind.mcdm_dea_queue | ch.mcdm.1 | فرایند تحلیل سلسله‌مراتبی (AHP) | ۳ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.10 | شبیه‌سازی و کاربردهای تصمیم | ۳ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.3 | SAW، ELECTRE و VIKOR | ۳ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.5 | DEA: مدل CCR | ۳ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.6 | DEA: مدل BCC و کارایی مقیاس | ۳ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.7 | مدل‌های پیشرفتهٔ DEA | ۳ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.9 | صف چندکاناله و اقتصاد ظرفیت | ۳ | ۵ |
+| book.ind.mcdm_dea_queue | ch.mcdm.1 | فرایند تحلیل سلسله‌مراتبی (AHP) | ۳ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.10 | شبیه‌سازی و کاربردهای تصمیم | ۳ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.3 | SAW، ELECTRE و VIKOR | ۳ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.5 | DEA: مدل CCR | ۳ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.6 | DEA: مدل BCC و کارایی مقیاس | ۳ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.7 | مدل‌های پیشرفتهٔ DEA | ۳ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.9 | صف چندکاناله و اقتصاد ظرفیت | ۳ | ۴ |
 | book.ind.or_mehregan_fadavi | ch.meh.1 | مدل‌سازی و تبدیل به فرم استاندارد | ۳ | ۲۴۲ |
 | book.ind.or_mehregan_fadavi | ch.meh.7 | مدل‌های شبکه: کوتاه‌ترین مسیر و جریان | ۳ | ۰ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.10 | موانع انتقال فناوری و ارزیابی موفقیت | ۳ | ۳ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.4 | مدل‌های کسب‌وکار باز | ۳ | ۳ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.5 | نسل‌های پنج‌گانهٔ مدیریت R&D (روث‌ول) | ۳ | ۳ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.6 | قراردادهای انتقال فناوری | ۳ | ۳ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.9 | اسپین‌آف، استارتاپ و سرمایه‌گذاری شرکتی | ۳ | ۳ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.10 | موانع انتقال فناوری و ارزیابی موفقیت | ۳ | ۲ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.4 | مدل‌های کسب‌وکار باز | ۳ | ۲ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.5 | نسل‌های پنج‌گانهٔ مدیریت R&D (روث‌ول) | ۳ | ۲ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.6 | قراردادهای انتقال فناوری | ۳ | ۲ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.7 | سطح آمادگی فناوری (TRL) | ۳ | ۲ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.9 | اسپین‌آف، استارتاپ و سرمایه‌گذاری شرکتی | ۳ | ۲ |
 | book.bus.or_fadavi | ch.or.2 | حل ترسیمی و حالات خاص جواب | ۳ | ۲۴۲ |
 | book.bus.or_fadavi | ch.or.5 | تحلیل حساسیت | ۳ | ۲۴۲ |
 | book.bus.or_fadavi | ch.or.7 | مدیریت پروژه: CPM و PERT | ۳ | ۰ |
-| book.bus.or_fadavi | ch.or.8 | برنامه‌ریزی عدد صحیح و آرمانی | ۳ | ۵ |
+| book.bus.or_fadavi | ch.or.8 | برنامه‌ریزی عدد صحیح و آرمانی | ۳ | ۴ |
 | book.ind.pom_mottaghi_jafarnejad | ch.pom.10 | مدیریت پروژه: CPM و PERT | ۳ | ۰ |
 | book.ind.pom_mottaghi_jafarnejad | ch.pom.2 | مدل‌های موجودی: EOQ و EPQ | ۳ | ۲۳۶ |
 | book.ind.pom_mottaghi_jafarnejad | ch.pom.3 | موجودی با عدم قطعیت: ROP و موجودی ایمنی | ۳ | ۲۳۶ |
@@ -135,16 +163,16 @@
 | book.ind.pom_mottaghi_jafarnejad | ch.pom.7 | طراحی کار و مطالعهٔ زمان | ۳ | ۲۳۶ |
 | book.ind.pom_mottaghi_jafarnejad | ch.pom.8 | چیدمان، ظرفیت و برنامه‌ریزی تجمیعی | ۳ | ۲۳۶ |
 | book.ind.pom_mottaghi_jafarnejad | ch.pom.9 | زنجیرهٔ تأمین و اثر شلاقی | ۳ | ۲۳۶ |
-| book.tech.schilling | ch.sch.3 | زمان‌بندی ورود به بازار | ۳ | ۲ |
-| book.tech.schilling | ch.sch.5 | همکاری، اتحاد و شبکه‌های نوآوری | ۳ | ۳ |
+| book.tech.schilling | ch.sch.3 | زمان‌بندی ورود به بازار | ۳ | ۱ |
+| book.tech.schilling | ch.sch.5 | همکاری، اتحاد و شبکه‌های نوآوری | ۳ | ۰ |
 | book.tech.schilling | ch.sch.6 | حفاظت از نوآوری و ارزش appropriation | ۳ | ۳ |
-| book.tech.schilling | ch.sch.9 | استانداردها، شبکه‌ها و اثر خارجی | ۳ | ۲ |
-| book.bus.david_porter_mintzberg | ch.str.1 | ماهیت، سطوح و مدل مدیریت استراتژیک | ۳ | ۳ |
-| book.bus.david_porter_mintzberg | ch.str.2 | مکاتب ده‌گانه مینتزبرگ | ۳ | ۳ |
+| book.tech.schilling | ch.sch.9 | استانداردها، شبکه‌ها و اثر خارجی | ۳ | ۱ |
+| book.bus.david_porter_mintzberg | ch.str.1 | ماهیت، سطوح و مدل مدیریت استراتژیک | ۳ | ۲ |
+| book.bus.david_porter_mintzberg | ch.str.2 | مکاتب ده‌گانه مینتزبرگ | ۳ | ۲ |
 | book.bus.david_porter_mintzberg | ch.str.3 | تحلیل محیط: PEST و پنج نیروی پورتر | ۳ | ۲ |
 | book.bus.david_porter_mintzberg | ch.str.6 | استراتژی‌های عمومی پورتر | ۳ | ۲ |
-| book.bus.david_porter_mintzberg | ch.str.8 | استراتژی سطح شرکت: تنوع، ادغام و واگذاری | ۳ | ۷ |
-| book.bus.david_porter_mintzberg | ch.str.9 | استراتژی بین‌الملل و مشارکت‌ها | ۳ | ۷ |
+| book.bus.david_porter_mintzberg | ch.str.8 | استراتژی سطح شرکت: تنوع، ادغام و واگذاری | ۳ | ۳ |
+| book.bus.david_porter_mintzberg | ch.str.9 | استراتژی بین‌الملل و مشارکت‌ها | ۳ | ۳ |
 | book.bus.robbins_daft | ch.th.1 | مکاتب مدیریت: کلاسیک تا اقتضایی | ۳ | ۶۰۰ |
 | book.bus.robbins_daft | ch.th.2 | نقش‌های managerial مینتزبرگ و مهارت‌های مدیریتی | ۳ | ۵۹۰ |
 | book.bus.robbins_daft | ch.th.4 | ساختار سازمانی: پیچیدگی، رسمیت و تمرکز | ۳ | ۵۹۰ |
@@ -152,7 +180,7 @@
 | book.bus.robbins_daft | ch.th.9 | گروه‌ها، تیم‌ها، ارتباطات و تعارض | ۳ | ۴ |
 | book.tech.tidd_khalil | ch.tidd.2 | فرایند مدیریت نوآوری | ۳ | ۳ |
 | book.tech.tidd_khalil | ch.tidd.5 | مدیریت R&D و پروژه‌های توسعه | ۳ | ۳ |
-| book.tech.tidd_khalil | ch.tidd.6 | خلق و انتقال دانش | ۳ | ۳ |
+| book.tech.tidd_khalil | ch.tidd.6 | خلق و انتقال دانش | ۳ | ۰ |
 | book.tech.tidd_khalil | ch.tidd.7 | طبقه‌بندی استراتژیک فناوری (ADL) | ۳ | ۳ |
 | book.tech.tidd_khalil | ch.tidd.8 | اطلس فناوری و اجزای چهارگانه | ۳ | ۳ |
 | book.bus.david_porter_mintzberg | ch.str.10 | اجرا، ارزیابی و کارت امتیازی متوازن | ۱ | ۰ |
@@ -171,51 +199,50 @@
 | book.bus.kotler_jalilian | ch.kotler.3 | رفتار مصرف‌کننده و رفتار خرید سازمانی | ۰ | ۲ |
 | book.bus.kotler_jalilian | ch.kotler.4 | بخش‌بندی، هدف‌گذاری و جایگاه‌یابی (STP) | ۰ | ۸ |
 | book.bus.kotler_jalilian | ch.kotler.5 | مدیریت محصول، برند و توسعهٔ محصول جدید | ۰ | ۶ |
-| book.bus.kotler_jalilian | ch.kotler.6 | چرخهٔ عمر محصول و استراتژی‌های هر مرحله | ۰ | ۴۴۲ |
-| book.bus.kotler_jalilian | ch.kotler.7 | قیمت‌گذاری: روش‌ها، کشش و ترفندهای روانی | ۰ | ۴۴۲ |
+| book.bus.kotler_jalilian | ch.kotler.6 | چرخهٔ عمر محصول و استراتژی‌های هر مرحله | ۰ | ۴۴۱ |
+| book.bus.kotler_jalilian | ch.kotler.7 | قیمت‌گذاری: روش‌ها، کشش و ترفندهای روانی | ۰ | ۴۴۱ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.1 | تابع، دامنه و برد، انواع توابع | ۰ | ۵۰۲ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.2 | حد و پیوستگی و رفع ابهام | ۰ | ۵۰۲ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.5 | ماتریس، دترمینان و دستگاه معادلات | ۰ | ۵۰۲ |
 | book.bus.math_stats_ranjbaran_tourani | ch.math.7 | احتمال، احتمال شرطی و قضیهٔ بیز | ۰ | ۵۰۲ |
-| book.ind.mcdm_dea_queue | ch.mcdm.2 | TOPSIS و روش‌های فاصله‌ای | ۰ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.4 | برنامه‌ریزی آرمانی (Goal Programming) | ۰ | ۵ |
-| book.ind.mcdm_dea_queue | ch.mcdm.8 | صف M/M/1 | ۰ | ۵ |
-| book.ind.or_mehregan_fadavi | ch.meh.10 | تصمیم چندمعیاره و DEA | ۰ | ۵ |
+| book.ind.mcdm_dea_queue | ch.mcdm.2 | TOPSIS و روش‌های فاصله‌ای | ۰ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.4 | برنامه‌ریزی آرمانی (Goal Programming) | ۰ | ۴ |
+| book.ind.mcdm_dea_queue | ch.mcdm.8 | صف M/M/1 | ۰ | ۴ |
+| book.ind.or_mehregan_fadavi | ch.meh.10 | تصمیم چندمعیاره و DEA | ۰ | ۴ |
 | book.ind.or_mehregan_fadavi | ch.meh.2 | سیمپلکس، تباهی و انواع جواب | ۰ | ۲۴۲ |
 | book.ind.or_mehregan_fadavi | ch.meh.3 | دوگان و مکملیت | ۰ | ۲۴۲ |
 | book.ind.or_mehregan_fadavi | ch.meh.4 | تحلیل حساسیت و قیمت سایه | ۰ | ۲۴۲ |
-| book.ind.or_mehregan_fadavi | ch.meh.5 | مسئلهٔ حمل‌ونقل | ۰ | ۵ |
-| book.ind.or_mehregan_fadavi | ch.meh.6 | مسئلهٔ تخصیص و روش مجارستانی | ۰ | ۵ |
+| book.ind.or_mehregan_fadavi | ch.meh.5 | مسئلهٔ حمل‌ونقل | ۰ | ۴ |
+| book.ind.or_mehregan_fadavi | ch.meh.6 | مسئلهٔ تخصیص و روش مجارستانی | ۰ | ۴ |
 | book.ind.or_mehregan_fadavi | ch.meh.8 | برنامه‌ریزی عدد صحیح | ۰ | ۰ |
-| book.ind.or_mehregan_fadavi | ch.meh.9 | تئوری صف | ۰ | ۵ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.1 | از نوآوری بسته به نوآوری باز | ۰ | ۳ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.2 | قیف نوآوری باز و خطاهای کاذب | ۰ | ۳ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.3 | ظرفیت جذب و توان جذب دانش بیرونی | ۰ | ۳ |
-| book.tech.chesbrough_rothwell_transfer | ch.op.7 | سطح آمادگی فناوری (TRL) | ۰ | ۳ |
+| book.ind.or_mehregan_fadavi | ch.meh.9 | تئوری صف | ۰ | ۴ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.1 | از نوآوری بسته به نوآوری باز | ۰ | ۲ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.2 | قیف نوآوری باز و خطاهای کاذب | ۰ | ۲ |
+| book.tech.chesbrough_rothwell_transfer | ch.op.3 | ظرفیت جذب و توان جذب دانش بیرونی | ۰ | ۲ |
 | book.tech.chesbrough_rothwell_transfer | ch.op.8 | سیاست علم و فناوری و نظام ملی نوآوری | ۰ | ۰ |
 | book.bus.or_fadavi | ch.or.1 | مدل‌سازی برنامه‌ریزی خطی | ۰ | ۲۴۲ |
-| book.bus.or_fadavi | ch.or.10 | شبیه‌سازی و تصمیم چندمعیاره | ۰ | ۵ |
+| book.bus.or_fadavi | ch.or.10 | شبیه‌سازی و تصمیم چندمعیاره | ۰ | ۴ |
 | book.bus.or_fadavi | ch.or.3 | روش سیمپلکس: بیشینه، کمینه و متغیرهای مصنوعی | ۰ | ۲۴۲ |
 | book.bus.or_fadavi | ch.or.4 | دوگان و قضیهٔ مکمل‌های متوازن | ۰ | ۲۴۲ |
-| book.bus.or_fadavi | ch.or.6 | مسئلهٔ حمل‌ونقل و تخصیص | ۰ | ۵ |
-| book.bus.or_fadavi | ch.or.9 | تئوری صف | ۰ | ۵ |
+| book.bus.or_fadavi | ch.or.6 | مسئلهٔ حمل‌ونقل و تخصیص | ۰ | ۴ |
+| book.bus.or_fadavi | ch.or.9 | تئوری صف | ۰ | ۴ |
 | book.ind.pom_mottaghi_jafarnejad | ch.pom.1 | پیش‌بینی تقاضا | ۰ | ۲۳۶ |
-| book.tech.schilling | ch.sch.1 | اهمیت نوآوری فناورانه و انواع آن | ۰ | ۲ |
-| book.tech.schilling | ch.sch.10 | نوآوری در مدل کسب‌وکار و بازار | ۰ | ۳ |
-| book.tech.schilling | ch.sch.2 | منحنی S فناوری و طرح غالب | ۰ | ۲ |
+| book.tech.schilling | ch.sch.1 | اهمیت نوآوری فناورانه و انواع آن | ۰ | ۱ |
+| book.tech.schilling | ch.sch.10 | نوآوری در مدل کسب‌وکار و بازار | ۰ | ۰ |
+| book.tech.schilling | ch.sch.2 | منحنی S فناوری و طرح غالب | ۰ | ۱ |
 | book.tech.schilling | ch.sch.4 | انتخاب و مدیریت پروژه‌های R&D | ۰ | ۳ |
 | book.tech.schilling | ch.sch.7 | سازماندهی برای نوآوری و سازمان دوپهلو | ۰ | ۲ |
 | book.tech.schilling | ch.sch.8 | استراتژی فناوری و سبد فناوری | ۰ | ۳ |
-| book.bus.david_porter_mintzberg | ch.str.4 | تحلیل درونی: RBV، VRIO و شایستگی محوری | ۰ | ۳ |
+| book.bus.david_porter_mintzberg | ch.str.4 | تحلیل درونی: RBV، VRIO و شایستگی محوری | ۰ | ۲ |
 | book.bus.david_porter_mintzberg | ch.str.5 | زنجیرهٔ ارزش و نظام ارزش | ۰ | ۲ |
-| book.bus.david_porter_mintzberg | ch.str.7 | ماتریس‌های سبد: BCG، GE، IE، SPACE و QSPM | ۰ | ۷ |
+| book.bus.david_porter_mintzberg | ch.str.7 | ماتریس‌های سبد: BCG، GE، IE، SPACE و QSPM | ۰ | ۳ |
 | book.bus.robbins_daft | ch.th.10 | کنترل، بوروکراسی و چرخهٔ حیات سازمان | ۰ | ۵۹۰ |
 | book.bus.robbins_daft | ch.th.5 | محیط، فناوری و ساختار: دیدگاه اقتضایی | ۰ | ۱۰ |
 | book.tech.tidd_khalil | ch.tidd.1 | فضای چهاربعدی نوآوری (4P) | ۰ | ۳ |
-| book.tech.tidd_khalil | ch.tidd.10 | ارزیابی و انتخاب فناوری | ۰ | ۳ |
+| book.tech.tidd_khalil | ch.tidd.10 | ارزیابی و انتخاب فناوری | ۰ | ۰ |
 | book.tech.tidd_khalil | ch.tidd.3 | استراتژی نوآوری | ۰ | ۳ |
 | book.tech.tidd_khalil | ch.tidd.4 | سازماندهی نوآوری و تیم‌ها | ۰ | ۲ |
-| book.tech.tidd_khalil | ch.tidd.9 | چرخهٔ عمر فناوری | ۰ | ۲ |
+| book.tech.tidd_khalil | ch.tidd.9 | چرخهٔ عمر فناوری | ۰ | ۱ |
 
 ## ۶. گره‌های مبهم
 
@@ -226,24 +253,24 @@
 | mb.structure | ۵۹۰ |
 | bus.english_eshraghi | ۵۵۳ |
 | bus.math_stats_ranjbaran_tourani | ۵۰۲ |
-| mkt.plc | ۴۴۲ |
+| mkt.plc | ۴۴۱ |
 | bus.islamic_moghimi | ۳۱۱ |
 | bus.econ_nazari | ۳۰۳ |
 | ind.or_simplex_duality | ۲۴۲ |
 | ind.pom_eoq_mrp | ۲۳۶ |
 | mb.contingency | ۱۰ |
-| sm.portfolio | ۷ |
 | mkt.brand | ۶ |
-| ind.mcdm_dea_queue | ۵ |
 | mb.culture | ۴ |
-| sm.rbv | ۳ |
+| ind.mcdm_dea_queue | ۴ |
+| sm.portfolio | ۳ |
 | stats.regression | ۳ |
 | inno.tidd_4p | ۳ |
-| inno.open_rd_transfer | ۳ |
 | sm.value_chain | ۲ |
+| sm.rbv | ۲ |
 | mkt.consumer | ۲ |
-| inno.s_curve | ۲ |
 | inno.ambidextrous | ۲ |
+| inno.open_rd_transfer | ۲ |
+| inno.s_curve | ۱ |
 
 ## ۷. چرا نیمی از سؤال‌ها مبهم‌اند
 
@@ -257,7 +284,7 @@
 
 | کد دفترچه | سؤال |
 |---|---:|
-| بدون دفترچه | ۱٬۶۶۹ |
+| بدون دفترچه | ۱٬۶۷۲ |
 | 103A | ۶۰۹ |
 | 716C | ۵۸۹ |
 | 103D | ۳۱۵ |

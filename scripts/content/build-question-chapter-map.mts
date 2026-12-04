@@ -27,6 +27,19 @@ import { getCourseSectionForNode, getCourseSectionForQuestion } from '../../src/
 
 type MappingStatus = 'verified' | 'reviewed' | 'ambiguous' | 'unmapped';
 type UnmappedReason = 'no_section' | 'no_chapter_for_node' | 'chapter_missing' | null;
+/**
+ * نوع اتصال، مستقل از وضعیت:بازبینی‌شده‌ها از تصمیم انسانی می‌آیند و بقیه
+ * سه مسیر ساختاری دارند. گزارش باید این چهار مسیر را جدا بشمارد.
+ */
+type AttachKind = 'explicit_reference' | 'unique_node' | 'ambiguous_candidates' | 'human_review' | 'none';
+
+interface ReviewDecision {
+  questionId: string;
+  primaryChapterId: string;
+  reviewer: string;
+  reviewedAt: string;
+  note?: string;
+}
 
 interface RegistryRecord {
   questionId: string;
@@ -48,8 +61,10 @@ interface MapRecord {
   relatedNodeIds: string[];
   candidateChapterIds: string[];
   mappingStatus: MappingStatus;
+  attachKind: AttachKind;
   evidence: string;
-  reviewer: null;
+  reviewer: string | null;
+  reviewedAt: string | null;
   unmappedReason: UnmappedReason;
 }
 
@@ -93,6 +108,7 @@ for (const [bookId, chapters] of Object.entries(BOOK_CHAPTERS)) {
  * وگرنه یک نود مشترک بین دو کتاب همهٔ سؤال‌ها را «مبهم» می‌کند.
  */
 const booksBySection = new Map<string, string[]>();
+const sectionByBook = new Map<string, string>();
 for (const book of REFERENCE_BOOKS_DATABASE) {
   if (!book.linkedNodeId) continue;
   const node = KNOWLEDGE_NODES.find((candidate) => candidate.id === book.linkedNodeId);
@@ -102,6 +118,35 @@ for (const book of REFERENCE_BOOKS_DATABASE) {
   const list = booksBySection.get(section) ?? [];
   list.push(book.id);
   booksBySection.set(section, list);
+  sectionByBook.set(book.id, section);
+}
+
+/** کتاب مالک هر فصل؛ برای اعتبارسنجی تصمیم بازبین لازم است. */
+const bookOfChapter = new Map<string, string>();
+for (const [bookId, chapters] of Object.entries(BOOK_CHAPTERS)) {
+  for (const chapter of chapters) bookOfChapter.set(chapter.id, bookId);
+}
+
+/**
+ * تصمیم‌های بازبینی انسانی. فایل خالی هم معتبر است؛ خروجی ابزار همیشه
+ * `reviewer: null` نمی‌ماند و پس از ثبت تصمیم، وضعیت `reviewed` می‌شود.
+ */
+const DECISIONS_PATH = 'docs/content-coverage/question-review-decisions.json';
+const decisions: ReviewDecision[] = fs.existsSync(DECISIONS_PATH)
+  ? ((JSON.parse(fs.readFileSync(DECISIONS_PATH, 'utf8')) as { decisions?: ReviewDecision[] }).decisions ?? [])
+  : [];
+const decisionByQuestion = new Map<string, ReviewDecision>();
+const rejectedDecisions: { questionId: string; reason: string }[] = [];
+for (const decision of decisions) {
+  if (!decision?.questionId || !decision?.primaryChapterId) {
+    rejectedDecisions.push({ questionId: String(decision?.questionId ?? '—'), reason: 'شناسهٔ سؤال یا فصل خالی است' });
+    continue;
+  }
+  if (decisionByQuestion.has(decision.questionId)) {
+    rejectedDecisions.push({ questionId: decision.questionId, reason: 'تصمیم تکراری؛ تصمیم دوم نادیده گرفته شد' });
+    continue;
+  }
+  decisionByQuestion.set(decision.questionId, decision);
 }
 
 const registryPath = 'apps/worker/src/data/canonical-question-registry.json';
@@ -121,13 +166,18 @@ for (const question of questions) {
   );
   const ownBooks = new Set(booksBySection.get(section) ?? []);
   const sameSection = allForNode.filter((candidate) => ownBooks.has(candidate.bookId));
-  // اگر کتاب بخش هیچ فصلی با این نود نداشت، استخر کتابخانهٔ همان نود بررسی می‌شود.
-  const candidates = sameSection.length > 0 ? sameSection : allForNode;
+  // قاعدهٔ سخت: نگاشت فصل فقط داخل کتاب‌های همان بخش آزمون انجام می‌شود.
+  // fallback قبلی در نبود فصل هم‌بخش، از کتاب یک درس دیگر استفاده می‌کرد و سؤال
+  // یک درس را به فصل درس دیگر می‌چسباند؛ همان انتساب میان‌درسی که اصل دوم پلن
+  // منع کرده است. کاندیدهای بخش دیگر فقط شمرده می‌شوند، نه استفاده.
+  const foreignCandidateCount = allForNode.length - sameSection.length;
+  const candidates = sameSection;
 
   let primaryChapterId: string | null = null;
   let bookId: string | null = null;
   let mappingStatus: MappingStatus = 'unmapped';
   let evidence = '';
+  let attachKind: AttachKind = 'none';
   let unmappedReason: UnmappedReason = null;
 
   if (question.referenceChapterId) {
@@ -138,7 +188,12 @@ for (const question of questions) {
           chapters.some((chapter) => chapter.id === question.referenceChapterId)
         )?.[0] ?? null;
       mappingStatus = 'verified';
-      evidence = 'ارجاع صریح فصل در خود سؤال';
+      attachKind = 'explicit_reference';
+      const ownerSection = sectionByBook.get(bookId ?? '');
+      evidence =
+        ownerSection && ownerSection !== section
+          ? `ارجاع صریح فصل در خود سؤال؛ هشدار: کتاب فصل در بخش ${ownerSection} است`
+          : 'ارجاع صریح فصل در خود سؤال';
     } else {
       unmappedReason = 'chapter_missing';
       evidence = `ارجاع صریح به فصل ناموجود: ${question.referenceChapterId}`;
@@ -147,9 +202,11 @@ for (const question of questions) {
     primaryChapterId = candidates[0].chapterId;
     bookId = candidates[0].bookId;
     mappingStatus = 'verified';
+    attachKind = 'unique_node';
     evidence = `نود یکتا: ${question.nodeId}`;
   } else if (candidates.length > 1) {
     mappingStatus = 'ambiguous';
+    attachKind = 'ambiguous_candidates';
     const shown = candidates.slice(0, 8).map((candidate) => candidate.chapterId).join('، ');
     evidence = `نود در ${NUMBER(candidates.length)} فصل مشترک است: ${shown}${
       candidates.length > 8 ? ' و بیشتر' : ''
@@ -159,7 +216,44 @@ for (const question of questions) {
     evidence = 'نه بخش آزمون دارد و نه فصل مرجع';
   } else {
     unmappedReason = 'no_chapter_for_node';
-    evidence = `بخش ${section} هنوز فصل مصوب ندارد (نود: ${question.nodeId})`;
+    evidence = `بخش ${section} هنوز فصل مصوب ندارد (نود: ${question.nodeId})${
+      foreignCandidateCount > 0
+        ? `؛ ${NUMBER(foreignCandidateCount)} کاندید از کتاب بخش دیگر نادیده گرفته شد`
+        : ''
+    }`;
+  }
+
+  let reviewer: string | null = null;
+  let reviewedAt: string | null = null;
+  const decision = decisionByQuestion.get(question.id);
+  if (decision) {
+    decisionByQuestion.delete(question.id);
+    const chapterBook = bookOfChapter.get(decision.primaryChapterId) ?? null;
+    const isExplicitReference = question.referenceChapterId === decision.primaryChapterId;
+    const inOwnSection = chapterBook !== null && ownBooks.has(chapterBook);
+    if (!chapterExists.has(decision.primaryChapterId)) {
+      rejectedDecisions.push({ questionId: question.id, reason: 'فصل تصمیم‌شده وجود ندارد' });
+    } else if (!inOwnSection && !isExplicitReference) {
+      rejectedDecisions.push({
+        questionId: question.id,
+        reason: `فصل ${decision.primaryChapterId} به بخش دیگری تعلق دارد`,
+      });
+    } else if (
+      typeof decision.reviewer !== 'string' ||
+      decision.reviewer.trim().length < 2 ||
+      !/^\d{4}-\d{2}-\d{2}$/.test(String(decision.reviewedAt))
+    ) {
+      rejectedDecisions.push({ questionId: question.id, reason: 'نام ممیز یا تاریخ بازبینی نامعتبر است' });
+    } else {
+      primaryChapterId = decision.primaryChapterId;
+      bookId = chapterBook;
+      mappingStatus = 'reviewed';
+      attachKind = 'human_review';
+      unmappedReason = null;
+      reviewer = decision.reviewer.trim();
+      reviewedAt = decision.reviewedAt;
+      evidence = `بازبینی انسانی ${reviewer}: ${decision.note?.trim() || 'تصمیم ثبت‌شده'}`;
+    }
   }
 
   records.push({
@@ -174,8 +268,10 @@ for (const question of questions) {
     relatedNodeIds,
     candidateChapterIds: candidates.map((candidate) => candidate.chapterId),
     mappingStatus,
+    attachKind,
     evidence,
-    reviewer: null,
+    reviewer,
+    reviewedAt,
     unmappedReason,
   });
 }
@@ -208,6 +304,26 @@ const unknownYear = records.filter((record) => record.examYear === null).length;
 const unmappedReasons = countBy(
   records.filter((record) => record.unmappedReason !== null).map((record) => record.unmappedReason as string)
 );
+const attachCounts = countBy(records.map((record) => record.attachKind));
+for (const leftoverId of decisionByQuestion.keys()) {
+  rejectedDecisions.push({ questionId: leftoverId, reason: 'این شناسه در بانک سؤال نیست' });
+}
+const metadataQuality = {
+  missingExamLevel: records.filter((record) => record.examLevel === null).length,
+  missingExamYear: records.filter((record) => record.examYear === null).length,
+  missingBooklet: records.filter((record) => record.bookletCode === null).length,
+  missingSection: records.filter((record) => record.courseSectionId === 'unmapped').length,
+  verifiedWithoutBook: records.filter((record) => record.primaryChapterId !== null && record.bookId === null).length,
+  referenceOutsideSection: records.filter(
+    (record) =>
+      record.attachKind === 'explicit_reference' &&
+      record.bookId !== null &&
+      sectionByBook.get(record.bookId) !== undefined &&
+      sectionByBook.get(record.bookId) !== record.courseSectionId
+  ).length,
+  reviewedRows: records.filter((record) => record.mappingStatus === 'reviewed').length,
+  rejectedDecisions: rejectedDecisions.length,
+};
 
 const chapterFrequency = new Map<string, { bookId: string; title: string; verified: number; ambiguous: number }>();
 for (const [bookName, chapters] of Object.entries(BOOK_CHAPTERS)) {
@@ -245,12 +361,17 @@ fs.writeFileSync(
         'relatedNodeIds',
         'candidateChapterIds',
         'mappingStatus',
+        'attachKind',
         'evidence',
         'reviewer',
+        'reviewedAt',
         'unmappedReason',
       ],
       statusCounts: Object.fromEntries(statusCounts),
+      attachCounts: Object.fromEntries(attachCounts),
       unmappedReasons: Object.fromEntries(unmappedReasons),
+      metadataQuality,
+      rejectedDecisions,
       records,
     },
     null,
@@ -302,6 +423,52 @@ for (const [reason, value] of unmappedReasons) {
   lines.push(`| ${reasonTitle[reason] ?? reason} | ${NUMBER(value)} |`);
 }
 lines.push('');
+
+const attachTitle: Record<string, string> = {
+  explicit_reference: 'ارجاع صریح فصل در خود سؤال',
+  unique_node: 'نود یکتا، یک فصل کاندید',
+  ambiguous_candidates: 'نود چندفصلی، بدون حدس',
+  human_review: 'تصمیم بازبینی انسانی',
+  none: 'بدون اتصال',
+};
+lines.push(
+  '## ۲.۵ انواع اتصال',
+  '',
+  'درصد پذیرش «فصل بدون سؤال» تنها کافی نیست؛ این جدول نشان می‌دهد هر اتصال از کدام مسیر آمده است.',
+  '',
+  '| نوع اتصال | تعداد |',
+  '|---|---:|'
+);
+for (const kind of ['explicit_reference', 'unique_node', 'human_review', 'ambiguous_candidates', 'none'] as const) {
+  lines.push(`| ${attachTitle[kind]} | ${NUMBER(attachCounts.get(kind) ?? 0)} |`);
+}
+lines.push('');
+
+lines.push(
+  '## ۲.۶ کیفیت متادیتا',
+  '',
+  'هر ردیف عددی دارد که نشان می‌دهد کدام فیلد از منبع بازیابی نشده است. هیچ‌کدام حدس زده نشده.',
+  '',
+  '| سنجه | تعداد |',
+  '|---|---:|',
+  `| بدون مقطع آزمون | ${NUMBER(metadataQuality.missingExamLevel)} |`,
+  `| بدون سال آزمون | ${NUMBER(metadataQuality.missingExamYear)} |`,
+  `| بدون کد دفترچه | ${NUMBER(metadataQuality.missingBooklet)} |`,
+  `| بدون بخش آزمون | ${NUMBER(metadataQuality.missingSection)} |`,
+  `| اتصال بدون شناسهٔ کتاب | ${NUMBER(metadataQuality.verifiedWithoutBook)} |`,
+  `| ارجاع صریح خارج از بخش سؤال | ${NUMBER(metadataQuality.referenceOutsideSection)} |`,
+  `| ردیف بازبینی‌شدهٔ انسانی | ${NUMBER(metadataQuality.reviewedRows)} |`,
+  `| تصمیم بازبینی ردشده | ${NUMBER(metadataQuality.rejectedDecisions)} |`,
+  ''
+);
+
+if (rejectedDecisions.length > 0) {
+  lines.push('### تصمیم‌های ردشده', '', '| سؤال | دلیل |', '|---|---|');
+  for (const rejected of rejectedDecisions.slice(0, 40)) {
+    lines.push(`| ${rejected.questionId} | ${rejected.reason} |`);
+  }
+  lines.push('');
+}
 
 lines.push('## ۳. شانزده بخش آزمون', '', '| بخش | کل | تأییدشده | مبهم | بدون نگاشت |', '|---|---:|---:|---:|---:|');
 for (const section of SECTIONS) {
