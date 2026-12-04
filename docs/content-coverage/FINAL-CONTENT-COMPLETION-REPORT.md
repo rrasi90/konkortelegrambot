@@ -85,7 +85,7 @@
 | Branch | `execution/content-completion-end-to-end` |
 | Commitهای این مأموریت | `13a0e55`، `0ac944c`، `d909f28` و کامیت همین گزارش |
 | PR | [#۵۳](https://github.com/rrasi90/konkortelegrambot/pull/53) |
-| CI | پس از ارسال گزارش بررسی و در PR ثبت شد |
+| CI | پاس: هر دو کار (Typecheck/Unit/Integration و Database Migrations) روی run `47432972535` سبز شدند |
 | Merge | انجام نشد؛ طبق سیاست مخزن به تأیید و گیت‌های اجباری نیاز دارد |
 | Release Candidate | کاتالوگ و بسته‌ها تغییر نکردند؛ چون محتوای تازه‌ای برای انتشار ساخته نشد، RC محتوایی معنا نداشت |
 
