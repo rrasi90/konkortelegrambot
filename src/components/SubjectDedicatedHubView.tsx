@@ -199,7 +199,10 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
 
   // سال‌های موجود در سوالات این درس
   const availableYears = useMemo(() => {
-    const years = new Set(allSubjectQuestions.map((q) => q.examYear).filter(Boolean));
+    const years = new Set<number>();
+    for (const q of allSubjectQuestions) {
+      if (typeof q.examYear === 'number') years.add(q.examYear);
+    }
     return Array.from(years).sort((a, b) => b - a);
   }, [allSubjectQuestions]);
 
@@ -1037,7 +1040,7 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
                           }`}
                         >
                           {isAuthoredQuestion(q)
-                            ? `تست تألیفی فصل (${q.examYear})`
+                            ? 'تست تألیفی فصل'
                             : isPhd
                               ? `کنکور دکتری تخصصی (${q.examYear})`
                               : `کنکور کارشناسی ارشد (${q.examYear})`}

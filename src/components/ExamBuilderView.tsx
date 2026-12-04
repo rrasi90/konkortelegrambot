@@ -51,12 +51,16 @@ export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
     () =>
       questions
         .filter((question) => !question.isQuarantinedProof)
-        .map((question) => ({
-          id: question.id,
-          nodeId: question.nodeId,
-          courseSectionId: getCourseSectionForQuestion(question, nodes),
-          expectedTimeMs: question.expectedTimeMs,
-        })),
+        .map((question) => {
+          const sectionId = getCourseSectionForQuestion(question, nodes);
+          return {
+            id: question.id,
+            nodeId: question.nodeId,
+            // سؤال بدون نگاشت در هیچ فیلتر درسی پیشنهاد نمی‌شود.
+            courseSectionId: sectionId === 'unmapped' ? undefined : sectionId,
+            expectedTimeMs: question.expectedTimeMs,
+          };
+        }),
     [questions, nodes],
   );
 

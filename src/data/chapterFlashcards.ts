@@ -212,7 +212,7 @@ export const buildChapterStudyCards = (
       // تست تألیفی فصل نباید خودش را «کنکور سال X» معرفی کند (قاعدهٔ صداقت منبع).
       source: isAuthoredQuestion(question)
         ? `تألیف هم‌سطح آزمون${question.courseSectionTitle ? ` · ${question.courseSectionTitle}` : ''}`
-        : `کنکور ${fa(question.examYear)}${question.courseSectionTitle ? ` · ${question.courseSectionTitle}` : ''}`,
+        : `${question.examYear ? `کنکور ${fa(question.examYear)}` : 'تمرین مرتبط'}${question.courseSectionTitle ? ` · ${question.courseSectionTitle}` : ''}`,
       questionId: question.id,
     });
   });

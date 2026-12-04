@@ -106,7 +106,7 @@ const QuestionCard: React.FC<{
     <div className="glass-subcard p-4 space-y-3 text-xs">
       <div className="flex flex-wrap items-center justify-between gap-2 text-[10px] text-slate-500 dark:text-slate-400">
         <span className="font-bold text-slate-700 dark:text-slate-300">
-          کنکور {fa(q.examYear)} · {q.courseSectionTitle ?? 'مدیریت'}
+          {q.examYear ? `کنکور ${fa(q.examYear)}` : 'تألیف هم‌سطح'} · {q.courseSectionTitle ?? 'مدیریت'}
         </span>
         <span>{q.designedFromTextbook ?? q.sourceReference ?? 'بانک سامانه'}</span>
       </div>

@@ -236,7 +236,7 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
     numberSeen.add(tuple);
 
     if (level === 'ارشد') {
-      const booklet = bookletByYear.get(question.examYear);
+      const booklet = typeof question.examYear === 'number' ? bookletByYear.get(question.examYear) : undefined;
       if (booklet && (number < 1 || number > booklet.totalQuestionsInBooklet)) {
         violations.push(`شمارهٔ بیرون از بازهٔ دفترچهٔ ${question.examYear}: ${question.id} (#${number})`);
       }
@@ -310,6 +310,7 @@ const unverified = conflicts.conflicts.filter((conflict) => conflict.verdict ===
 const doctorateEnglish = new Map<number, number>();
 for (const question of YEARLY_KONKOR_QUESTIONS) {
   if (!isDoctorateQuestion(question) || question.courseSectionId !== 'english') continue;
+  if (typeof question.examYear !== 'number') continue;
   doctorateEnglish.set(question.examYear, (doctorateEnglish.get(question.examYear) ?? 0) + 1);
 }
 for (const [year, count] of [...doctorateEnglish].sort((a, b) => a[0] - b[0])) {
@@ -335,6 +336,7 @@ const englishFailures: string[] = [];
 const yearsWithoutOcr = new Set<number>();
 for (const question of YEARLY_KONKOR_QUESTIONS) {
   if (isDoctorateQuestion(question) || question.courseSectionId !== 'english') continue;
+  if (typeof question.examYear !== 'number') continue;
   const ocr = bookletOcr(question.examYear);
   if (!ocr) {
     yearsWithoutOcr.add(question.examYear);

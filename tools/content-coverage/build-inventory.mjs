@@ -33,6 +33,8 @@ const chapterMdDir = path.join(ROOT, 'book-chapters');
 fs.mkdirSync(chapterMdDir, { recursive: true });
 
 const DATE = '2026-11-15';
+/** حداقل نکته برای سنجهٔ کیفیت آموزشی، جدا از پوشش ساختاری. */
+const PEDAGOGICAL_POINT_MINIMUM = 6;
 let mdFilesCreated = 0;
 
 /** flashcards متصل به نودهای یک فصل */
@@ -139,6 +141,7 @@ for (const book of REFERENCE_BOOKS_DATABASE) {
       examCount: ch.examCount,
       nodes: ch.nodes,
       points: ch.points?.length ?? 0,
+      pointsSixPlus: (ch.points?.length ?? 0) >= PEDAGOGICAL_POINT_MINIMUM,
       formulas: ch.formulas?.length ?? 0,
       flashcards: chCards.length,
       questions: chQs.length,
@@ -156,6 +159,7 @@ for (const book of REFERENCE_BOOKS_DATABASE) {
     totals: {
       chapters: chapters.length,
       withPoints: perChapter.filter((c) => c.points > 0).length,
+      withSixPoints: perChapter.filter((c) => c.pointsSixPlus).length,
       withFormulas: perChapter.filter((c) => c.formulas > 0).length,
       withCards: perChapter.filter((c) => c.flashcards > 0).length,
       withQuestions: perChapter.filter((c) => c.questions > 0).length,
@@ -169,11 +173,11 @@ for (const book of REFERENCE_BOOKS_DATABASE) {
 const covLines = [
   '# 📚 پوشش کامل کتاب‌های مرجع AEL', '',
   `**تاریخ:** ${DATE} · **SHA مبنا:** \`97a1f2a0\` · یک فایل .md برای هر فصل هر کتاب در [\`book-chapters/\`](./book-chapters/) تولید شده است.`, '',
-  '| کتاب | درس | فصل | نکات دارد | فرمول دارد | فلش‌کارت دارد | سؤال دارد | md فصل‌ها |',
-  '|---|---|---:|---:|---:|---:|---:|---|',
+  '| کتاب | درس | فصل | نکات دارد | نکات ۶+ | فرمول دارد | فلش‌کارت دارد | سؤال دارد | md فصل‌ها |',
+  '|---|---|---:|---:|---:|---:|---:|---:|---|',
 ];
 for (const b of booksCoverage) {
-  covLines.push(`| ${b.title} | ${b.courseName} | ${b.totals.chapters} | ${b.totals.withPoints} | ${b.totals.withFormulas} | ${b.totals.withCards} | ${b.totals.withQuestions} | ${b.chapters.length ? '✅' : '❌'} |`);
+  covLines.push(`| ${b.title} | ${b.courseName} | ${b.totals.chapters} | ${b.totals.withPoints} | ${b.totals.withSixPoints} | ${b.totals.withFormulas} | ${b.totals.withCards} | ${b.totals.withQuestions} | ${b.chapters.length ? '✅' : '❌'} |`);
 }
 covLines.push('');
 covLines.push('## 📖 دانشنامهٔ جامع (supplements)');

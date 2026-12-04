@@ -39,7 +39,8 @@ const authored = (
 ): QuestionItem => ({
   id: `${AUTHORED_QUESTION_PREFIX}${id}`,
   nodeId: overrides.nodeId,
-  examYear: 1405,
+  // سؤال تألیفی سال آزمون رسمی ندارد. ثبت ۱۴۰۵ آن را در فیلتر سال و آمار رسمی
+  // جا می‌زد؛ رجیستری سرور همین سؤال‌ها را با examYear: null نگه می‌دارد.
   sourceReference: ARSHAD_SOURCE,
   referenceChapterId: overrides.referenceChapterId,
   courseSectionId: overrides.courseSectionId,

@@ -699,9 +699,9 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 <span className="px-2.5 py-0.5 rounded-md bg-blue-600/10 text-blue-700 dark:text-blue-300 font-bold tabular-nums">
                   سؤال {question.bookletQuestionNumber} دفترچه کنکور {question.examYear}
                 </span>
-              ) : (
+              ) : question.examYear ? (
                 <span>کنکور {question.examYear}</span>
-              )}
+              ) : null}
               {question.courseSectionTitle && (
                 <>
                   <span aria-hidden="true">·</span>

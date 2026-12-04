@@ -658,8 +658,8 @@ export function analyzeMultiYearExamFrequency(
   for (const node of nodes) {
     // ترکیب سال‌های ثبت‌شده روی گره + سال‌های سؤالات موجود در بانک سؤال
     const qYears = questions
-      .filter((q) => q.nodeId === node.id && q.examYear)
-      .map((q) => q.examYear);
+      .map((q) => (q.nodeId === node.id ? q.examYear : undefined))
+      .filter((year): year is number => typeof year === 'number');
     const mergedYears = Array.from(
       new Set([...(node.examYearsAppeared || []), ...qYears])
     ).sort((a, b) => a - b);

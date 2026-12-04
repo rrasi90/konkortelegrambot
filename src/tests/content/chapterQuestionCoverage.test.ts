@@ -34,7 +34,7 @@ describe('پوشش سؤال فصل‌ها', () => {
   ];
   // بخش درسی هر کتاب از گرهٔ پیوند آن گرفته می‌شود (نه از تطابق متنی
   // getBooksForCourseSection که کتاب‌های هم‌خانواده را قاطی می‌کند).
-  const sectionByBookId = new Map<string, KonkorCourseSectionId>();
+  const sectionByBookId = new Map<string, KonkorCourseSectionId | 'unmapped'>();
   for (const book of REFERENCE_BOOKS_DATABASE) {
     if (!book.linkedNodeId) continue;
     const node = KNOWLEDGE_NODES.find((n) => n.id === book.linkedNodeId);
@@ -54,7 +54,8 @@ describe('پوشش سؤال فصل‌ها', () => {
     const book = REFERENCE_BOOKS_DATABASE.find((b) => b.id === bookId);
     const sectionId = sectionByBookId.get(bookId);
     // کتاب‌های فناوری که به بخش درسی نگاشت نشده‌اند، از استخر نمای کتابخانه می‌گیرند
-    const pool = sectionId ? (subjectQuestionsBySection.get(sectionId) ?? []) : practiceBank;
+    const mapped = sectionId && sectionId !== 'unmapped';
+    const pool = mapped ? (subjectQuestionsBySection.get(sectionId) ?? []) : practiceBank;
     const ownNodes = new Set<string>(chapters.flatMap((ch) => ch.nodes));
     if (book?.linkedNodeId) ownNodes.add(book.linkedNodeId);
     const chapterIds = new Set(chapters.map(({ id }) => id));

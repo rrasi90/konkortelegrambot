@@ -116,7 +116,11 @@ export interface InteractiveLesson {
 export interface QuestionItem {
   id: string;
   nodeId: string;
-  examYear: number;
+  /**
+   * سال آزمون رسمی. سؤال تألیفی سال رسمی ندارد و این فیلد برایش تعریف نمی‌شود؛
+   * رجیستری سرور همان رکورد را با examYear: null نگه می‌دارد.
+   */
+  examYear?: number;
   sourceReference?: string;
   bookletQuestionNumber?: number;
   courseSectionId?: string;

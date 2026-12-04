@@ -45,10 +45,12 @@ const bookletCodeByYear = new Map<number, string>(
 
 // YEARLY_KONKOR_BOOKLETS documents the arshad (set 1142) booklet series only;
 // PhD items must never inherit an arshad control code from the year map.
-function resolveBookletCode(q: { examYear: number; sourceReference?: string }, tier: Tier): string | null {
+function resolveBookletCode(q: { examYear?: number; sourceReference?: string }, tier: Tier): string | null {
   const explicit = (q.sourceReference ?? '').match(/کد\s*([0-9]{3}[A-Z])/);
   if (explicit) return explicit[1];
   if (tier === 'official_traced_phd' || tier === 'quarantine') return null;
+  // سؤال تألیفی سال آزمون ندارد، پس کد دفترچه هم ندارد.
+  if (typeof q.examYear !== 'number') return null;
   return bookletCodeByYear.get(q.examYear) ?? null;
 }
 

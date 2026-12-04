@@ -338,9 +338,19 @@ export const SUBJECT_COURSE_DEFINITIONS: SubjectCourseDefinition[] = [
 ];
 
 /**
+ * نتیجهٔ تشخیص بخش درسی.
+ *
+ * `unmapped` یک حالت رسمی است، نه خطا: داده‌ای که هیچ نگاشتی ندارد باید
+ * «طبقه‌بندی‌نشده» بماند. پیش از این، مسیر پایانی هر دو تابع به
+ * «تئوری‌های مدیریت» برمی‌گشت و سؤال ناشناخته را بی‌صدا به آمار آن درس
+ * اضافه می‌کرد.
+ */
+export type CourseSectionResolution = KonkorCourseSectionId | 'unmapped';
+
+/**
  * تشخیص هوشمند بخش درسی یک گره دانش
  */
-export function getCourseSectionForNode(node: KnowledgeNode): KonkorCourseSectionId {
+export function getCourseSectionForNode(node: KnowledgeNode): CourseSectionResolution {
   const nid = node.id.toLowerCase();
   const c = node.course.toLowerCase();
   const t = node.topic.toLowerCase();
@@ -385,7 +395,19 @@ export function getCourseSectionForNode(node: KnowledgeNode): KonkorCourseSectio
   }
   if (c.includes('تولید') || nid.startsWith('pom.') || nid.includes('eoq')) return 'production';
 
-  return 'management_theories';
+  // نگاشت‌های صریح درس‌های تازه؛ پیشوند نود مبناست، نه حدس متنی.
+  if (nid.startsWith('mb.') || c.includes('تئوری') || c.includes('مبانی سازمان')) return 'management_theories';
+  if (nid.startsWith('hr.')) return 'human_resources';
+  if (nid.startsWith('inno.ent_')) return 'entrepreneurship';
+  if (nid.startsWith('fin.fm_')) return 'financial_management';
+  if (nid.startsWith('fin.inv_')) return 'investment_risk';
+  if (nid.startsWith('fin.acc_')) return 'accounting';
+  if (nid.startsWith('fin.pf_')) return 'public_finance';
+  if (nid.startsWith('ops.tr_')) return 'transportation';
+  if (nid.startsWith('bus.ct_')) return 'business_transportation';
+
+  // دادهٔ ناشناخته دیگر به هیچ درسی منتسب نمی‌شود.
+  return 'unmapped';
 }
 
 /**
@@ -394,7 +416,7 @@ export function getCourseSectionForNode(node: KnowledgeNode): KonkorCourseSectio
 export function getCourseSectionForQuestion(
   q: QuestionItem,
   nodes: KnowledgeNode[]
-): KonkorCourseSectionId {
+): CourseSectionResolution {
   if (q.courseSectionId) {
     const valid: KonkorCourseSectionId[] = [
       'english',
@@ -444,8 +466,13 @@ export function getCourseSectionForQuestion(
     return 'operations_research';
   if (textBlob.includes('تولید') || textBlob.includes('متقی') || textBlob.includes('جعفرنژاد') || textBlob.includes('موجودی'))
     return 'production';
+  if (textBlob.includes('منابع انسانی')) return 'human_resources';
+  if (textBlob.includes('کارآفرینی')) return 'entrepreneurship';
+  if (textBlob.includes('حسابداری')) return 'accounting';
+  if (textBlob.includes('مالیه')) return 'public_finance';
 
-  return 'management_theories';
+  // سؤال بدون شاهد کافی، «بدون نگاشت» است؛ نه عضو یک درس دیگر.
+  return 'unmapped';
 }
 
 /**

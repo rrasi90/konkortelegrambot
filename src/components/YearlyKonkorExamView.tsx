@@ -157,11 +157,11 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   // سؤالات سال انتخابی به ترتیب دقیق شماره سؤال در دفترچه کنکور
   const yearQuestions = useMemo(() => {
     return MASTER_YEARLY_KONKOR_QUESTIONS.filter((q) => {
-      if (!selectedYears.includes(q.examYear)) return false;
+      if (typeof q.examYear !== 'number' || !selectedYears.includes(q.examYear)) return false;
       if (selectedSection !== 'all' && q.courseSectionId !== selectedSection) return false;
       return true;
     }).sort(
-      (a, b) => b.examYear - a.examYear || a.bookletQuestionNumber - b.bookletQuestionNumber
+      (a, b) => (b.examYear ?? 0) - (a.examYear ?? 0) || a.bookletQuestionNumber - b.bookletQuestionNumber
     );
   }, [selectedYears, selectedSection]);
 
@@ -169,7 +169,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   const questionsPerYear = useMemo(() => {
     const map: Record<number, number> = {};
     for (const q of MASTER_YEARLY_KONKOR_QUESTIONS) {
-      if (q.isQuarantinedProof) continue;
+      if (q.isQuarantinedProof || typeof q.examYear !== 'number') continue;
       map[q.examYear] = (map[q.examYear] ?? 0) + 1;
     }
     return map;
@@ -178,9 +178,9 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   // تمام سؤالات سال انتخابی (بدون فیلتر درس) برای محاسبه کارنامه جامع سال
   const allQuestionsOfSelectedYear = useMemo(() => {
     return MASTER_YEARLY_KONKOR_QUESTIONS.filter(
-      (q) => selectedYears.includes(q.examYear) && !q.isQuarantinedProof
+      (q) => typeof q.examYear === 'number' && selectedYears.includes(q.examYear) && !q.isQuarantinedProof
     ).sort(
-      (a, b) => b.examYear - a.examYear || a.bookletQuestionNumber - b.bookletQuestionNumber
+      (a, b) => (b.examYear ?? 0) - (a.examYear ?? 0) || a.bookletQuestionNumber - b.bookletQuestionNumber
     );
   }, [selectedYears]);
 

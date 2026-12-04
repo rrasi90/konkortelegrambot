@@ -83,7 +83,7 @@ describe('بانک سؤال آزمون‌ها', () => {
       if (seen.has(tuple)) problems.push(`تکرار ${tuple}`);
       seen.add(tuple);
 
-      const booklet = bookletByYear.get(question.examYear);
+      const booklet = typeof question.examYear === 'number' ? bookletByYear.get(question.examYear) : undefined;
       if (level === 'ارشد' && booklet && question.bookletQuestionNumber > booklet.totalQuestionsInBooklet) {
         problems.push(`${question.id} خارج از بازهٔ ${question.examYear}`);
       }
