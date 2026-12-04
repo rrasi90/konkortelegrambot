@@ -18,6 +18,7 @@
     "bot": "node scripts/qa/telegram-bot-service.mjs",
     "build:worker": "npm run --prefix apps/worker build",
     "validate:content": "node scripts/content/validate-content.mjs --all",
+    "audit:question-map": "node --import tsx scripts/content/build-question-chapter-map.mts",
     "test": "vitest run",
     "validate:phase1": "node scripts/content/validate-phase-1-foundation.mjs",
     "audit:client-bundle": "node --import tsx scripts/build/audit-client-bundle.ts",
