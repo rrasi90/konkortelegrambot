@@ -63,7 +63,7 @@
 
 ## استقرار
 
-- **worker:** `wrangler deploy` (پوشهٔ `apps/worker`)؛ متغیرهای محیطی در `.env.example`.
+- **worker:** `wrangler deploy` (پوشهٔ `apps/worker`)؛ متغیرهای محیطی فرانت‌اند در `.env.example`؛ متغیرهای Worker در `apps/worker/.dev.vars.example`.
 - **دیتابیس:** اعمال `supabase/migrations` سپس بذرها.
 - **مینی‌اپ:** فایل‌های ایستا؛ در استقرار Cloudflare از binding سایز `assets` سرو می‌شوند؛ برای دامنهٔ تلگرام به HTTPS عمومی نیاز است.
 

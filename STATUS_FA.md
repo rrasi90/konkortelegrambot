@@ -11,15 +11,16 @@
 
 | کنترل | فرمان | نتیجه |
 |---|---|---|
-| تست‌ها | `npm test` | ✅ ۸۵۱ تست در ۸۸ فایل |
+| تست‌ها | `npm test` | ✅ ۱۱۷۵ تست در ۱۲۴ فایل (سبز؛ اعداد زنده در [docs/status/METRICS_FA.md](docs/status/METRICS_FA.md)) |
 | تایپ | `npm run typecheck` | ✅ صفر خطا |
 | محتوای یادگیری | `npm run validate:learning` | ✅ مالی ۸ مبحث/۲۴ سؤال، آمار ۳ مبحث/۸ سؤال، گسترش دکتری ۱۲ مبحث/۲۹ سؤال؛ ۲۰۰ شناسه و ۵ منبع بررسی شد (۵ فایل منبع در این checkout نیست) |
 | فایل آفلاین | `npm run build:offline` | ✅ تولید `tools/offline/AEL_OFFLINE.html` بدون کلید تصحیح |
 | اسکن دارایی | `npm run audit:miniapp` | ✅ بدون کلید جاسازی‌شده |
-| دیتابیس | `npm run test:db` | ✅ ۲۹ مهاجرت + ۲ seed، replay ledger، کنترل‌های یکپارچگی و بازیابی/پشتیبان |
-| پیش‌بررسی production | `npm run check:production` | ⛔ متوقف؛ نبود `SUPABASE_URL` و `SUPABASE_SERVICE_ROLE_KEY`؛ هشدار `0029`، `APP_URL` و `ALLOW_DEMO_AUTH` |
+| دیتابیس | `npm run test:db` | ✅ ۳۲ مهاجرت + ۲ seed، replay ledger، کنترل‌های یکپارچگی و بازیابی/پشتیبان |
+| پیش‌بررسی production | `npm run check:production` / `npm run check:preflight` | مهاجرت‌ها تا `0032` به‌صورت داینامیک بررسی می‌شوند؛ secretهای الزامی شامل `TELEGRAM_WEBHOOK_SECRET`؛ بررسی binding نرخ؛ در `--offline` بدون شبکه. نبود secret در حالت آنلاین خطا می‌دهد |
+| تایپ سخت‌گیرانه | `npm run typecheck:strict` | ✅ صفر خطا (`strict` + `noImplicitOverride`) |
 
-مهاجرت‌ها از `0001_init.sql` تا `0029_reminder_preferences.sql` ادامه دارند.
+مهاجرت‌ها از `0001_init.sql` تا `0032_exam_selection_bachelor.sql` ادامه دارند.
 
 ### به‌روزرسانی ۱۴ نوامبر ۲۰۲۶ (بعدازظهر) — «هیچ فصل بدون سؤال»
 
@@ -34,9 +35,9 @@
 - خط پایهٔ شاخهٔ ادغام: ۹۷۴ تست در ۹۹ فایل، صفر خطای تایپ، ۳۰ مهاجرت، `audit:exam-bank` سبز با ratchet، `validate:learning` سبز و `check:production` سبز با دو هشدار.
 - موتور صلاحیت سؤال (`packages/learning-engine/src/eligibility.ts`) ساخته شد. صف روزانه، تشخیص، کوییز شبانه و شبیه‌ساز از همان تصمیم تغذیه می‌شوند؛ ۲۲ کد دلیل و سیاست `eligibility-policy-v1`.
 - ستون `exam_level` با مهاجرت `0030` به پروفایل فعال اضافه شد. سطح نامعلوم در آزمون رسمی fail-closed رد می‌شود.
-- بدهی کلید پاسخ در `content/exam-key-evidence/key-debt-baseline.json` ثبت شد: ۴۸۲ کلید دکتری و ۶ نقص منبع، بدون افزایش مجاز.
+- بدهی کلید پاسخ در `content/exam-key-evidence/key-debt-baseline.json` ثبت شد (ratchet؛ بازنویسی فقط با تأیید مالک). ممیزی زنده `npm run audit:exam-bank` گزارش می‌دهد: بدهی باز **صفر**، `new=0`، `resolved=482`. خلاصه در [docs/status/METRICS_FA.md](docs/status/METRICS_FA.md).
 - فایل‌های مشتق `question-index.json` و `recurrence.json` بازتولید شدند. شمار رکورد ایندکس از ۲۰۰ به ۶٬۶۸۵ رسید، چون بانک سؤال رشد کرده بود.
-- هنوز باز: گیت سطح مسیرهای تمرین (رجیستری کلید فیلد سطح ندارد)، فیلتر سطح در بستهٔ آفلاین، اعمال `0030` روی Supabase واقعی، `SEC-01-F4/F5`، حفاظت شاخهٔ `main` و فازهای ۴ تا ۱۱ سند مادر.
+- هنوز باز: گیت سطح مسیرهای تمرین (رجیستری کلید فیلد سطح ندارد)، فیلتر سطح در بستهٔ آفلاین، اعمال `0030` روی Supabase واقعی، لغو فوری نشست (فاز ۲)، حفاظت شاخهٔ `main` و فازهای ۴ تا ۱۱ سند مادر.
 - اسناد تازه: پوشهٔ `docs/audit/` با پنج سند پایه و گزارش دروازه ۰، `docs/product/CANDIDATE_EXAM_PROFILE_SPEC.md`، `docs/data/EXAM_STRUCTURE_REGISTRY.md`، `docs/architecture/QUESTION_ELIGIBILITY_ENGINE.md` و `docs/qa/ELIGIBILITY_COVERAGE_MATRIX.md`.
  محیط اجرا: ویندوز (Git Bash)، `core.autocrlf=true`. این خط پایه روی کامیت `abba6c0` ثبت و به `origin/main` push شد. هیچ دیپلوی production انجام نشد: ورکر زنده هنوز باندل قدیمی `index-D8G2k1lT.js` را سرو می‌کند و پیش‌بررسی به‌دلیل دو secret غایب متوقف می‌شود.
 
@@ -69,9 +70,9 @@
 
 ## ۳. موارد باز (مسدودکننده‌های مهم)
 
-1. **انتشار production:** `npm run check:production` با دو خطا متوقف می‌شود: نبود `SUPABASE_URL` و `SUPABASE_SERVICE_ROLE_KEY`. `ALLOW_DEMO_AUTH` باید روی ورکر مقصد `false` شود و `APP_URL` تنظیم شود. ورکر زنده در ۱۴ نوامبر ۲۰۲۶ باندل قدیمی `index-D8G2k1lT.js` را سرو می‌کند؛ بنابراین کد و مینی‌اپ تازه هنوز روی production نیستند.
-2. **مهاجرت `0029_reminder_preferences.sql`:** روی Supabase واقعی اعمال نشده است. `test:db` فقط ۲۹ مهاجرت را روی PGlite از صفر تأیید می‌کند، نه روی دیتابیس مقصد.
-3. **امنیت باز (SEC-01-F4/F5):** توکن نشست انقضا/لغو ندارد و محدودسازی نرخ در حافظه و per-isolate است. اصلاحات fail-closed قبلی (F1/F2/F3/F6) در کد هست، اما اعمال روی مقصد جدا است.
+1. **انتشار production:** `npm run check:production` با دو خطا متوقف می‌شود: نبود `SUPABASE_URL` و `SUPABASE_SERVICE_ROLE_KEY` (و سایر secretهای الزامی از جمله `TELEGRAM_WEBHOOK_SECRET`). `ALLOW_DEMO_AUTH` باید روی ورکر مقصد `false` شود و `APP_URL` تنظیم شود. ورکر زنده در ۱۴ نوامبر ۲۰۲۶ باندل قدیمی `index-D8G2k1lT.js` را سرو می‌کند؛ بنابراین کد و مینی‌اپ تازه هنوز روی production نیستند.
+2. **مهاجرت‌ها تا `0032_exam_selection_bachelor.sql`:** روی Supabase واقعی اعمال نشده‌اند. `test:db` فقط ۳۲ مهاجرت را روی PGlite از صفر تأیید می‌کند، نه روی دیتابیس مقصد.
+3. **امنیت:** توکن نشست `v1.userId.expMs.sig` با انقضای ۲۴ ساعته است (فاز ۱)؛ لغو فوری تک‌توکن به فاز ۲ موکول شده. محدودسازی نرخ با binding کلادفلر روی لبه و کلید IP/کاربر است (نه `Authorization`). اصلاحات fail-closed قبلی (F1/F2/F3/F6) در کد هست، اما اعمال روی مقصد جدا است.
 4. **حلقهٔ مرور، ادامهٔ باز:** ورود APKG، همگام‌سازی خودکار/سروری کارت‌ها، آزمایشگاه ۱۰۰ ترکیب و حالت‌های تصویری/تطبیق جفت‌ها/تشخیص تله پیاده نشده‌اند. بازطراحی بصری چهار مقصد هم به تأیید صریح مالک نیاز دارد.
 5. **پنل و گردش‌کار محتوا:** پنل ادمین/صف بازبینی، رابط تصحیح تشریحی، اعلان اختیاری، همگام‌سازی آفلاین/آنلاین و صفحهٔ آزمون چنددرسی ساخته نشده‌اند؛ موتور یا طرح بعضی از این‌ها آماده است.
 6. **یکپارچه‌سازی معماری:** R-009 (۱۶ مصرف‌کنندهٔ موتور قدیمی و اختلاف parity) و R-025 (دو منبع حقیقت React/CloudStorage و Worker/Supabase) باز است.
@@ -85,7 +86,8 @@
 |---|---|---|
 | QA-01-F1 | چک‌های `--check` با `core.autocrlf=true` ویندوز به‌دلیل اختلاف CRLF/LF غلط شکست می‌خوردند | رفع شد: نرمال‌سازی EOL در [scripts/content/extract-learning-recurrence.mjs](scripts/content/extract-learning-recurrence.mjs) و [scripts/content/build-question-index.mjs](scripts/content/build-question-index.mjs) |
 | SEC-01-F1/F2/F3/F6 | دریبل demo وابسته به ENVIRONMENT، سقوط به MemoryStore، CORS wildcard، پذیرش auth_date آینده | **رفع شد در کد (SEC-02):** fail-closed پیش‌فرض + بستن دمو در production + فهرست سفید CORS + رد آینده؛ اعمال روی مقصد باقی است |
-| SEC-01-F4/F5 | توکن نشست بدون انقضا، محدودسازی نرخ per-isolate | باز — بستهٔ جدا |
+| SEC-01-F4 | توکن نشست بدون انقضا | **رفع شد در کد:** `v1.userId.expMs.sig` با انقضای ۲۴ ساعته؛ لغو فوری تک‌توکن در فاز ۲ |
+| SEC-01-F5 | محدودسازی نرخ per-isolate و کلید `Authorization` | **رفع شد در کد:** binding کلادفلر روی لبه؛ کلید IP (`CF-Connecting-IP`) برای auth/webhook و شناسهٔ کاربر برای نوشتن؛ fail-closed در production |
 | R-009/R-025 | اختلاف موتور React/Worker و دو منبع حقیقت learner store | باز — در جریان مهاجرت |
 | R-036 | افشای کلید پاسخ در باندل عمومی React | **بسته شد (۲۰۲۶-۱۱-۱۱)**؛ `audit:miniapp` و `audit:client-bundle` بدون کلید عبور می‌کنند و استثنای audit حذف شده است |
 | BUILD-SYNC | `sync:miniapp` چانک‌های پویا را کپی نمی‌کرد و audit فقط `index-*` را می‌پذیرفت | رفع شد: همهٔ JS/CSS ساخته‌شده کپی و stale prune می‌شوند؛ audit چانک هش‌شده را می‌پذیرد |

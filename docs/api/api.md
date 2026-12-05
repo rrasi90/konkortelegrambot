@@ -222,7 +222,7 @@ Authorization: Bearer <session_token>
   "productionGuardsActive": true,
   "demoAuthEnabled": false,
   "secretsConfigured": { "sessionSecret": true, "supabaseUrl": true, "supabaseServiceRoleKey": true, "telegramBotToken": true, "telegramWebhookSecret": true, "adminApiToken": true },
-  "rateLimitScope": "per-isolate-in-memory",
+  "rateLimitScope": "cloudflare-binding",
   "warnings": ["…"]
 }
 ```
