@@ -3,7 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { lazy, Suspense, useState, useEffect, useMemo, useRef } from 'react';
+import React, { Suspense, useState, useEffect, useMemo, useRef } from 'react';
+import { lazyWithRetry } from './lib/lazyWithRetry';
 import {
   createZeroStateEngine,
   hydrateAndReconcileSavedState,
@@ -116,9 +117,9 @@ import {
   FileCode2,
 } from 'lucide-react';
 
-const SkillTreeGraph = lazy(() => import('./components/SkillTreeGraph').then((module) => ({ default: module.SkillTreeGraph })));
-const ReviewBookView = lazy(() => import('./components/ReviewBookView').then((module) => ({ default: module.ReviewBookView })));
-const CodePatchesView = lazy(() => import('./components/CodePatchesView').then((module) => ({ default: module.CodePatchesView })));
+const SkillTreeGraph = lazyWithRetry(() => import('./components/SkillTreeGraph').then((module) => ({ default: module.SkillTreeGraph })), 'SkillTreeGraph');
+const ReviewBookView = lazyWithRetry(() => import('./components/ReviewBookView').then((module) => ({ default: module.ReviewBookView })), 'ReviewBookView');
+const CodePatchesView = lazyWithRetry(() => import('./components/CodePatchesView').then((module) => ({ default: module.CodePatchesView })), 'CodePatchesView');
 
 const ViewLoading: React.FC = () => (
   <div className="py-16 text-center text-sm text-slate-500 dark:text-slate-400" role="status">
