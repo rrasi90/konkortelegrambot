@@ -1,0 +1,25 @@
+# Cloudflare Worker — متغیرهای محلی. در `apps/worker/.dev.vars` کپی کنید.
+# `.dev.vars` در gitignore است. هیچ secret واقعی اینجا نگذارید.
+
+ENVIRONMENT=development
+
+# امضای نشست (حداقل ۱۶ کاراکتر؛ در production حداقل ۳۲ پیشنهاد می‌شود)
+SESSION_SECRET=change-me-locally-min-32-chars-0000000000
+
+# Supabase (در production الزامی؛ در dev می‌توان خالی گذاشت → MemoryStore)
+SUPABASE_URL=
+SUPABASE_SERVICE_ROLE_KEY=
+
+# تلگرام
+TELEGRAM_BOT_TOKEN=
+TELEGRAM_WEBHOOK_SECRET=
+
+# مدیریت
+ADMIN_API_TOKEN=
+ADMIN_ENTRY_CODE=
+
+# URL عمومی اپ برای لینک‌ها
+APP_URL=http://127.0.0.1:3000
+
+# ورود دمو بدون امضا، فقط dev/تست، در production ممنوع
+ALLOW_DEMO_AUTH=true
