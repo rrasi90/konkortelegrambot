@@ -72,6 +72,8 @@ import { initializeFSRSState, Rating, scheduleNextFSRS } from '@ael/engine';
 import type { LearningCourse } from '@ael/engine';
 import { FormativeQuizError } from '@ael/engine';
 import { issueSessionToken, verifySessionToken, verifyTelegramInitData } from './auth';
+import { InMemoryRateLimiter, RATE_LIMITS, clientIp, hashKey } from './rate-limit';
+import type { CloudflareRateLimit, RouteClass } from './rate-limit';
 import type { AppUser, DataStore, ReminderPreference, UserStats } from './store';
 import { MemoryStore } from './memory-store';
 import { SupabaseStore } from './store';
@@ -100,6 +102,10 @@ export interface Env {
   ADMIN_ENTRY_CODE?: string;
   APP_URL?: string;
   ALLOW_DEMO_AUTH?: string;
+  /** Cloudflare Rate Limiting bindings (ratelimits در wrangler) */
+  AUTH_RATE_LIMITER?: import('./rate-limit').CloudflareRateLimit;
+  WRITE_RATE_LIMITER?: import('./rate-limit').CloudflareRateLimit;
+  WEBHOOK_RATE_LIMITER?: import('./rate-limit').CloudflareRateLimit;
 }
 
 type AppContext = Context<{ Variables: { store: DataStore; secret: string; allowDemoAuth: boolean } }>;
@@ -121,6 +127,8 @@ export interface CreateAppOptions {
   store?: DataStore;
   /** برای تست: شمارندهٔ مستقل محدودکنندهٔ نرخ */
   rateLimits?: Map<string, { count: number; resetAt: number }>;
+  /** برای تست/تزریق: یک limiter واحد برای همهٔ کلاس‌ها (جای binding کلادفلر) */
+  rateLimiter?: import('./rate-limit').CloudflareRateLimit;
   /** AEL-202: لایهٔ دادهٔ RBAC مدیریتی (پیش‌فرض: Supabase یا حافظهٔ موقت در dev) */
   adminStore?: AdminStore;
 }
@@ -174,6 +182,16 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     }
     if (env.ALLOW_DEMO_AUTH === 'true') {
       throw new Error('SECURITY VIOLATION: ALLOW_DEMO_AUTH must not be enabled in production.');
+    }
+    const hasRateLimitBinding = Boolean(
+      env.AUTH_RATE_LIMITER ||
+      env.WRITE_RATE_LIMITER ||
+      env.WEBHOOK_RATE_LIMITER ||
+      options.rateLimiter ||
+      options.rateLimits,
+    );
+    if (!hasRateLimitBinding) {
+      throw new Error('CONFIG ERROR: Rate limiting binding is required in production.');
     }
   }
   const secret = env.SESSION_SECRET || 'dev-secret';
@@ -498,7 +516,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         supabaseServiceRoleKey: Boolean(env.SUPABASE_SERVICE_ROLE_KEY),
       },
       // محدودیت مستندشدهٔ A-27: شمارندهٔ نرخ در هر isolate مستقل است
-      rateLimitScope: 'per-isolate-in-memory',
+      rateLimitScope,
       warnings,
     });
   });
@@ -512,64 +530,63 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   // شمارندهٔ مشترک است و تست‌ها با options.rateLimits یک Map مستقل تزریق می‌کنند.
   const rateLimits = options.rateLimits ?? globalRateLimits;
   const RATE_WINDOW_MS = 60_000;
-  const RATE_MAX = 30;
+  /** binding کلادفلر یا یک limiter تزریق‌شده؛ در نبودِ هر دو، fallback حافظه‌ای per-isolate */
+  const injectedLimiter = options.rateLimiter ?? null;
+  const bindingFor = (routeClass: RouteClass): CloudflareRateLimit | null => {
+    if (injectedLimiter) return injectedLimiter;
+    if (routeClass === 'auth') return env.AUTH_RATE_LIMITER ?? null;
+    if (routeClass === 'webhook') return env.WEBHOOK_RATE_LIMITER ?? null;
+    return env.WRITE_RATE_LIMITER ?? null;
+  };
+  const rateLimitScope: 'cloudflare-binding' | 'in-memory-fallback' =
+    injectedLimiter || env.AUTH_RATE_LIMITER || env.WRITE_RATE_LIMITER || env.WEBHOOK_RATE_LIMITER
+      ? 'cloudflare-binding'
+      : 'in-memory-fallback';
 
-  /** اثر انگشت کوتاه کلید محدودکننده؛ خودِ کلید (توکن/IP) به کلاینت نشت نمی‌کند */
-  async function keyFingerprint(key: string): Promise<string> {
-    const bytes = new TextEncoder().encode(key);
-    const digest = await crypto.subtle.digest('SHA-256', bytes);
-    return Array.from(new Uint8Array(digest).slice(0, 4))
-      .map((b) => b.toString(16).padStart(2, '0'))
-      .join('');
-  }
+  async function rateLimit(c: AppContext, next: () => Promise<void>, routeClass: RouteClass): Promise<Response | void> {
+    const limit = RATE_LIMITS[routeClass];
+    const headers = c.req.raw.headers;
+    const ipKey = `${routeClass === 'webhook' ? 'webhook' : routeClass}:ip:${await hashKey(clientIp(headers, isProduction))}`;
 
-  function rateLimit(c:any,next:()=>Promise<void>){
-    const key = (c.req.header('authorization')||c.req.header('x-forwarded-for')||'anon') as string;
-    const now = Date.now();
-    // پاک‌سازی دوره‌ای: در پروداکشن شمارنده سطح isolate است و بدون این،
-    // کلیدهای seen (هر IP/توکن) بی‌نهایت انباشته می‌شدند.
-    if (rateLimits.size > 1000) {
-      for (const [k, v] of rateLimits) if (now > v.resetAt) rateLimits.delete(k);
+    let key: string;
+    if (routeClass === 'write') {
+      // کلید پایدار کاربر؛ توکن قابل چرخاندن کلید را عوض نمی‌کند. توکن نامعتبر → کلید IP
+      const auth = headers.get('authorization');
+      const userId = auth?.startsWith('Bearer ') ? await verifySessionToken(auth.slice(7), secret) : null;
+      key = userId ? `user:${userId}:write` : `ip:${await hashKey(clientIp(headers, isProduction))}:write`;
+    } else {
+      key = ipKey;
     }
-    let entry = rateLimits.get(key);
-    if(!entry || now>entry.resetAt){ entry = {count:1,resetAt:now+RATE_WINDOW_MS}; rateLimits.set(key,entry); }
-    else if(entry.count>=RATE_MAX){
-      // ۴۲۹ با هدرهای صریح (نه c.header بعد از ساخت پاسخ) تا در همهٔ runtimeها دیده شوند
+
+    const binding = bindingFor(routeClass);
+    let success: boolean;
+    if (binding) {
+      ({ success } = await binding.limit({ key }).catch(() => ({ success: true })));
+    } else {
+      const mem = new InMemoryRateLimiter(rateLimits, limit, RATE_WINDOW_MS);
+      ({ success } = await mem.limit({ key }));
+    }
+
+    if (!success) {
       return c.json(
-        { error: 'درخواست بیش از حد مجاز' },
-        {
-          status: 429,
-          headers: {
-            'X-RateLimit-Limit': String(RATE_MAX),
-            'X-RateLimit-Remaining': '0',
-            'X-RateLimit-Window-Ms': String(RATE_WINDOW_MS),
-          },
-        },
+        { error: 'درخواست‌ها زیاد شده است. یک دقیقه بعد دوباره تلاش کنید.' },
+        { status: 429, headers: { 'Retry-After': '60', 'Cache-Control': 'no-store' } },
       );
     }
-    else entry.count++;
-    // مشاهده‌پذیری (A-26): بدون این سرها نمی‌توان تشخیص داد که در پروداکشن
-    // شمارنده واقعاً بین درخواست‌ها share می‌شود یا هر درخواست به isolate تازه می‌افتد.
-    c.header('X-RateLimit-Limit', String(RATE_MAX));
-    c.header('X-RateLimit-Remaining', String(Math.max(0, RATE_MAX - entry.count)));
-    c.header('X-RateLimit-Window-Ms', String(RATE_WINDOW_MS));
-    return keyFingerprint(key).then((fp) => {
-      c.header('X-RateLimit-Key', fp);
-      return next();
-    });
+    await next();
   }
   // R-010: محدودکنندهٔ نرخ روی مسیرهای احراز هویت و ثبت پاسخ (قبلاً تعریف‌شده ولی متصل‌نشده بود)
-  app.use('/api/auth/*', (c, next) => rateLimit(c, next));
-  app.use('/api/answers', (c, next) => rateLimit(c, next));
-  app.use('/api/self-report', (c, next) => rateLimit(c, next));
-  app.use('/api/telegram/webhook*', (c, next) => rateLimit(c, next));
+  app.use('/api/auth/*', (c, next) => rateLimit(c, next, 'auth'));
+  app.use('/api/answers', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/self-report', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/telegram/webhook*', (c, next) => rateLimit(c, next, 'webhook'));
   // صدور بلیت/صف هم مصرف‌محور است؛ بدون این پوشش یک کاربر می‌تواند بی‌نهایت
   // تلاش جدید برای سؤالات قبلی بگیرد و سکه/تسلط دوباره بسازد.
-  app.use('/api/night-quiz', (c, next) => rateLimit(c, next));
-  app.use('/api/diagnostic', (c, next) => rateLimit(c, next));
-  app.use('/api/exam-simulation*', (c, next) => rateLimit(c, next));
-  app.use('/api/reminders*', (c, next) => rateLimit(c, next));
-  app.use('/api/feedback', (c, next) => rateLimit(c, next));
+  app.use('/api/night-quiz', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/diagnostic', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/exam-simulation*', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/reminders*', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/feedback', (c, next) => rateLimit(c, next, 'write'));
 
   // AEL-509 (AT-AEL-18): منبع حقیقت Runtime کاتالوگ = Release فعال DB.
   // Legacy static فقط تا پیش از انتشار اولین Release باقی است (ADR-003) و برچسب legacy دارد.
@@ -604,7 +621,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     return c.json({ ...learningOverview(courses), catalogSource });
   });
 
-  app.use('/api/learning-quiz/*', (c, next) => rateLimit(c, next));
+  app.use('/api/learning-quiz/*', (c, next) => rateLimit(c, next, 'write'));
   const learningActions = { start: startLearningQuiz, answer: answerLearningQuiz, finish: finishLearningQuiz, transfer: startTransferQuiz } as const;
   for (const action of ['start', 'answer', 'finish', 'transfer'] as const) {
     app.post(`/api/learning-quiz/${action}`, async (c) => {
@@ -3046,9 +3063,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
    * بلیت می‌گیرد، پاسخ می‌فرستد و نتیجهٔ مجاز همان سؤال را پس از submit می‌گیرد.
    * قواعد: ownership از بلیت سرور، مصرف بلیت قبل از بازگشت نتیجه، idempotent بودن
    * replay از روی AnswerEvent، و افشای کلید فقط برای همان سؤال همان داوطلب. */
-  app.use('/api/practice/attempts', (c, next) => rateLimit(c, next));
-  app.use('/api/practice/answer', (c, next) => rateLimit(c, next));
-  app.use('/api/practice/result', (c, next) => rateLimit(c, next));
+  app.use('/api/practice/attempts', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/practice/answer', (c, next) => rateLimit(c, next, 'write'));
+  app.use('/api/practice/result', (c, next) => rateLimit(c, next, 'write'));
 
   app.post('/api/practice/attempts', async (c) => {
     const user = await currentUser(c);

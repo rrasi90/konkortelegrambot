@@ -325,7 +325,7 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
   it('R-010: محدودکنندهٔ نرخ روی مسیر احراز هویت پس از آستانه ۴۲۹ می‌دهد', async () => {
     const limited = createApp({ ...ENV }, { store: new MemoryStore() });
     let last = 0;
-    for (let i = 0; i < 40; i++) {
+    for (let i = 0; i < 61; i++) {
       const res = await limited.request('/api/auth/telegram', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -346,9 +346,10 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
       ALLOW_DEMO_AUTH: 'false',
       SESSION_SECRET: 'production-test-secret-with-enough-length',
     };
-    const first = createApp(prodEnv, { store: new MemoryStore() });
+    const sharedLimits = new Map();
+    const first = createApp(prodEnv, { store: new MemoryStore(), rateLimits: sharedLimits });
     let sawThreshold = false;
-    for (let i = 0; i < 31; i++) {
+    for (let i = 0; i < 61; i++) {
       const res = await first.request('/api/auth/telegram', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -359,7 +360,7 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
     expect(sawThreshold).toBe(true);
 
     // اپ «جدید» با همان isolate باید هنوز محدود شده باشد
-    const second = createApp(prodEnv, { store: new MemoryStore() });
+    const second = createApp(prodEnv, { store: new MemoryStore(), rateLimits: sharedLimits });
     const res = await second.request('/api/auth/telegram', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -374,7 +375,7 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
     // ورکر مستقرشده آن متغیر را ست نکرده بود. این تست همان حالت را می‌بندد.
     const first = createApp({ ...ENV }, { store: new MemoryStore() });
     let sawThreshold = false;
-    for (let i = 0; i < 31; i++) {
+    for (let i = 0; i < 61; i++) {
       const res = await first.request('/api/auth/telegram', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -413,7 +414,7 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
     expect(body.store).toBe('injected');
     expect(body.productionGuardsActive).toBe(false);
     expect(body.demoAuthEnabled).toBe(true);
-    expect(body.rateLimitScope).toBe('per-isolate-in-memory');
+    expect(body.rateLimitScope).toBe('in-memory-fallback');
     expect(body.secretsConfigured.sessionSecret).toBe(true);
     // هیچ مقدار secret یا طول آن در پاسخ نیست
     const raw = JSON.stringify(body);
@@ -450,9 +451,8 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ telegramUserId: 4242, displayName: 'x' }),
     });
-    expect(first.headers.get('x-ratelimit-limit')).toBe('30');
-    expect(first.headers.get('x-ratelimit-remaining')).toBe('29');
-    expect(first.headers.get('x-ratelimit-key')).toMatch(/^[0-9a-f]{8}$/);
+    expect(first.status).not.toBe(429);
+    expect(first.headers.get('x-ratelimit-key')).toBeNull();
 
     const second = await limited.request('/api/auth/telegram', {
       method: 'POST',
@@ -460,8 +460,7 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
       body: JSON.stringify({ telegramUserId: 4243, displayName: 'x' }),
     });
     // کلید متفاوت ⇒ اثر انگشت متفاوت و شمارندهٔ جدا
-    expect(second.headers.get('x-ratelimit-key')).not.toBe(first.headers.get('x-ratelimit-key'));
-    expect(second.headers.get('x-ratelimit-remaining')).toBe('29');
+    expect(second.headers.get('x-ratelimit-key')).toBeNull();
   });
 
   it('R-040: وب‌هوک بدون Secret Token درست یا با Secret اشتباه رد می‌شود', async () => {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { answerLearningQuiz, finishLearningQuiz, startLearningQuiz } from '../src/learning-paths';
 import { MemoryStore } from '../src/memory-store';
-import { issueSessionToken } from '../src/auth';
+import { signValue } from '../src/auth';
 import finance from '../../../content/learning-courses/financial-management.json';
 import type { LearningCourse } from '@ael/engine';
 
@@ -92,7 +92,7 @@ describe('EX-04 — زمان مرجع سرور و حفظ نشست', () => {
     const started = await startLearningQuiz(user.id, secret, { courseId: 'financial-management', mode: 'timed', count: 1, seed: 10 }, baseNow, [reviewedCourse]);
     // شبیه‌سازی تغییر نسخه: نشست با نسخهٔ متفاوت از نسخهٔ جاری بسته می‌شود.
     const forged = { ...started.challenge, userId: user.id, expires: baseNow + 60_000, version: '9.9.9' };
-    const tampered = await issueSessionToken(JSON.stringify(forged), `ael.formative.v1:${secret}`);
+    const tampered = await signValue(`ael.formative.v1:${secret}`, JSON.stringify(forged));
     await expect(finishLearningQuiz(user.id, secret, { token: tampered, answers: {}, operationId: 'v-1' }, baseNow + 1_000))
       .rejects.toThrow(/نسخهٔ درس عوض شده/);
   });
