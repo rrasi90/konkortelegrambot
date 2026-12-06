@@ -39,7 +39,7 @@ jobs:
       - run: npm run ael:pdf:check  # AEL-313: no PDF may enter commits
       - run: npx tsx scripts/qa/engine-parity-harness.mts
       - run: npm run validate:content
-      - run: npm run audit:exam-bank  # banک سؤال و کلید بانک باید سالم باشد
+      - run: npm run audit:exam-bank  # بانک سؤال و کلید بانک باید سالم باشد
       - run: npm run audit:canonical-registry  # AER-04: رجیستری canonical باید تمیز و بدون تکرار باشد
       - run: npm run validate:learning
       - run: npm run metrics:check
