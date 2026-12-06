@@ -53,7 +53,7 @@ export function resolveCandidateTrackScope(
   return {
     tracks: ['common', ...mapped],
     source: 'exam_selection',
-    completeness: 'mapped',
+    completeness: 'partial_mapping',
     subGroupId: selection.subGroupId,
   };
 }
