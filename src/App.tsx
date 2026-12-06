@@ -54,6 +54,7 @@ import { syncExamProfile } from './lib/examSelection';
 import { StudyPreferencesView } from './components/StudyPreferencesView';
 import { CourseSelectionCard } from './components/CourseSelectionCard';
 import { loadStudySettings, saveStudySettings } from './utils/studySettings';
+import { saveReminderRemote } from './lib/feedbackApi';
 import { TodayDecisionView } from './components/TodayDecisionView';
 import {
   EMPTY_SCOPE,
@@ -1913,6 +1914,24 @@ export default function App() {
               window.localStorage.setItem('ael.onboarding', JSON.stringify(r));
             } catch {
               /* ذخیرهٔ onboarding نباید تجربه را بشکند */
+            }
+            // ساعت یادآور از onboarding به تنظیمات محلی و سرور می‌رود؛ خطای شبکه
+            // ثبت‌نام را نمی‌شکند و کاربر بعداً از تنظیمات هم می‌تواند عوضش کند.
+            if (r.reminder) {
+              const current = loadStudySettings();
+              const reminder = {
+                ...current.reminder,
+                enabled: r.reminder.enabled,
+                timeLocal: r.reminder.timeLocal,
+                timezone:
+                  current.reminder.timezone ||
+                  Intl.DateTimeFormat().resolvedOptions().timeZone ||
+                  'Asia/Tehran',
+              };
+              saveStudySettings({ ...current, reminder });
+              void saveReminderRemote(reminder).catch(() => {
+                /* یادآور سروری اختیاری است؛ مقدار محلی ذخیره شده است */
+              });
             }
             // کارشناسی مسیر مطالعه است، نه آزمون: گرایش/سطح آزمونی برایش ساخته نمی‌شود
             // تا eligibility و آمار آزمون جعلی نشود. تاریخ مطالعه در onboarding می‌ماند.
