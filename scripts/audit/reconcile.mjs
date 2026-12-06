@@ -108,8 +108,7 @@ const debtOrphan = debtIds.filter((id) => !registryIds.has(id));
 
 const keyStatus = await readJson('apps/worker/src/data/question-key-status.json', {});
 
-/* ------------------------------------------- content/questions bank inventory */
-const bankDir = join(root, 'content', 'questions');
+/* ------------------------------------------- content/questions bank inventory */const bankDir = join(root, 'content', 'questions');
 const bankFiles = existsSync(bankDir) ? (await readdir(bankDir)).filter((f) => f.endsWith('.json')) : [];
 const banks = [];
 const bankQuestions = [];
@@ -121,6 +120,28 @@ for (const name of bankFiles) {
   for (const row of rows) bankQuestions.push({ ...row, __file: name });
 }
 const bankById = new Map(bankQuestions.filter((q) => q.id).map((q) => [q.id, q]));
+
+/* ------------------------------------------- served client key registry */
+// The registry that /api/practice/answer actually reads is generated TS, not a JSON
+// file. The manifest next to it is written by the same generator, but it has drifted
+// before (the registry gained keys without a manifest refresh), so both are measured
+// here instead of trusting totalKeys.
+const clientRegistryRel = 'apps/worker/src/data/client-bank-keys.server.ts';
+const clientRegistrySource = await readFile(join(root, clientRegistryRel), 'utf8').catch(() => '');
+const clientRegistryEntries = [...clientRegistrySource.matchAll(
+  /\{ id: "([^"]+)", bank: "([^"]+)", correctOption: (\d+)/g,
+)].map((m) => ({ id: m[1], bank: m[2], correctOption: Number(m[3]) }));
+const clientRegistryIds = new Set(clientRegistryEntries.map((e) => e.id));
+const clientRegistryByBank = countBy(clientRegistryEntries, (e) => e.bank);
+const clientManifest = await readJson('apps/worker/src/data/client-bank-keys.manifest.json', {});
+const manifestPerBank = clientManifest.perBank ?? {};
+const manifestPerBankDelta = Object.fromEntries(
+  [...new Set([...Object.keys(clientRegistryByBank), ...Object.keys(manifestPerBank)])]
+    .map((bank) => [bank, (clientRegistryByBank[bank] ?? 0) - (manifestPerBank[bank] ?? 0)])
+    .filter(([, delta]) => delta !== 0),
+);
+const manifestTotalKeys = typeof clientManifest.totalKeys === 'number' ? clientManifest.totalKeys : null;
+const bankWithServedKey = bankQuestions.filter((q) => q.id && clientRegistryIds.has(q.id)).length;
 
 /* key index contract: correctOption must index an existing option */
 let keyOutOfRange = 0;
@@ -151,6 +172,14 @@ const taxonomyById = new Map(taxonomyNodes.filter((n) => n.id).map((n) => [n.id,
 const taxonomyDuplicateIds = duplicateValues(taxonomyNodes.map((n) => n.id).filter(Boolean));
 
 const booksCoverage = await readJson('docs/content-coverage/BOOKS-COVERAGE.json', {});
+const bookRoots = Array.isArray(booksCoverage)
+  ? booksCoverage
+  : Object.values(booksCoverage ?? {}).filter((b) => b && typeof b === 'object' && Array.isArray(b.chapters));
+const bookChapters = bookRoots.flatMap((book) =>
+  book.chapters.map((chapter) => ({ bookId: book.bookId ?? null, ...chapter })),
+);
+const chaptersWithoutFlashcards = bookChapters.filter((c) => !Number(c.flashcards));
+const chaptersWithoutQuestions = bookChapters.filter((c) => !Number(c.questions));
 
 /* -------------------------------------------------------------- review queue */
 const reviewQueue = await readJson('docs/content-coverage/QUESTION-REVIEW-QUEUE.json', null);
@@ -210,6 +239,8 @@ const report = {
     derivedOnlyIds: [...derivedKey].filter((id) => !officialKey.has(id)).length,
     duplicateWithinFile: duplicateKeyIds,
     keyWithoutBankQuestion: keyWithoutQuestion,
+    bankQuestionsWithServedKey: bankWithServedKey,
+    bankQuestionsWithoutServedKey: bankQuestions.length - bankWithServedKey,
     keyOutOfRange,
     keyOutOfRangeSample,
     keyStatusCounts: keyStatus.counts ?? null,
@@ -221,6 +252,19 @@ const report = {
       orphanNotInRegistry: debtOrphan.length,
       orphanSample: debtOrphan.slice(0, 10),
     },
+  },
+  clientKeyRegistry: {
+    path: clientRegistryRel,
+    entries: clientRegistryEntries.length,
+    uniqueIds: clientRegistryIds.size,
+    byBank: clientRegistryByBank,
+    manifest: {
+      totalKeys: manifestTotalKeys,
+      totalDelta: manifestTotalKeys === null ? null : clientRegistryEntries.length - manifestTotalKeys,
+      perBankDelta: manifestPerBankDelta,
+    },
+    bankQuestionsWithServedKey: bankWithServedKey,
+    bankQuestionsWithoutServedKey: bankQuestions.length - bankWithServedKey,
   },
   banks: {
     files: banks,
@@ -239,8 +283,14 @@ const report = {
     parentMissing: taxonomyNodes.filter((n) => n.parentId && !taxonomyById.has(n.parentId)).length,
   },
   booksCoverage: {
-    keys: Object.keys(booksCoverage ?? {}),
-    counts: booksCoverage?.counts ?? booksCoverage?.summary ?? null,
+    books: bookRoots.length,
+    chapters: bookChapters.length,
+    chaptersWithoutFlashcards: chaptersWithoutFlashcards.length,
+    chaptersWithoutFlashcardsIds: chaptersWithoutFlashcards.map((c) => c.id).filter(Boolean),
+    chaptersWithoutQuestions: chaptersWithoutQuestions.length,
+    chaptersWithoutQuestionsIds: chaptersWithoutQuestions.map((c) => c.id).filter(Boolean),
+    flashcardsTotal: bookChapters.reduce((sum, c) => sum + Number(c.flashcards ?? 0), 0),
+    questionsTotal: bookChapters.reduce((sum, c) => sum + Number(c.questions ?? 0), 0),
   },
   reviewQueue: {
     total: reviewQueueRows.length,
@@ -268,6 +318,12 @@ if (report.invariants.humanReviewWithoutReviewer > 0) hardFailures.push(`review 
 /* soft observations printed for the human report */
 if (report.reconciliation.registryOnlyCount > 0)
   warn('DQ-01', `registry→map has ${report.reconciliation.registryOnlyCount} rows missing from the map`);
+if (manifestTotalKeys !== null && manifestTotalKeys !== report.clientKeyRegistry.entries)
+  warn(
+    'KEY-04',
+    `client key manifest says ${manifestTotalKeys} keys but the registry has ${report.clientKeyRegistry.entries} ` +
+      `(delta ${JSON.stringify(report.clientKeyRegistry.manifest.perBankDelta)}); regenerate the manifest before trusting it`,
+  );
 if (report.answerKeys.debt.open > 0)
   warn('KEY-01', `key-debt baseline still has ${report.answerKeys.debt.open} open ids`);
 if (report.answerKeys.debt.orphanNotInRegistry > 0)

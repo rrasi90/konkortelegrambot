@@ -5,11 +5,12 @@
  *   node scripts/audit/db-inventory-live.mjs           # write docs/audit/db-inventory-live.json
  *   node scripts/audit/db-inventory-live.mjs --print   # stdout only
  *
- * Why this exists next to db-inventory.mjs:
+ * Why a text grep is not enough:
  *   Several migrations enable RLS inside a `foreach ... execute format(...)` loop
  *   (0019, 0020, 0021, 0022, 0023, 0024, 0025, 0026, 0028, 0029). A text parser that
  *   only greps `alter table ... enable row level security` therefore *under-counts*
- *   coverage and would overstate the "tables without RLS" figure.
+ *   coverage and overstates the "tables without RLS" figure (it reported 98; the
+ *   measured value is 8).
  *
  * This script applies every migration to an isolated in-memory PostgreSQL (PGlite),
  * then reads pg_class.relrowsecurity and pg_policies. Nothing touches a live project:
@@ -58,15 +59,21 @@ try {
     order by c.relname
   `);
   const { rows: policyRows } = await db.query(`
-    select tablename, policyname, cmd, roles::text as roles
+    select tablename, policyname, cmd, roles::text as roles, qual, with_check
     from pg_policies where schemaname = 'public'
     order by tablename, policyname
   `);
   const { rows: funcRows } = await db.query(`
-    select p.proname as name, p.prosecdef as security_definer
+    select p.proname as name,
+           p.prosecdef as security_definer,
+           pg_get_function_identity_arguments(p.oid) as args,
+           coalesce(p.proconfig, array[]::text[]) as config,
+           has_function_privilege('anon', p.oid, 'EXECUTE') as anon_exec,
+           has_function_privilege('authenticated', p.oid, 'EXECUTE') as authenticated_exec,
+           has_function_privilege('service_role', p.oid, 'EXECUTE') as service_role_exec
     from pg_proc p
     join pg_namespace n on n.oid = p.pronamespace
-    where n.nspname = 'public'
+    where n.nspname = 'public' and p.prokind = 'f'
     order by p.proname
   `);
   const { rows: grantRows } = await db.query(`
@@ -79,7 +86,13 @@ try {
   const policiesByTable = new Map();
   for (const p of policyRows) {
     if (!policiesByTable.has(p.tablename)) policiesByTable.set(p.tablename, []);
-    policiesByTable.get(p.tablename).push({ name: p.policyname, cmd: p.cmd, roles: p.roles });
+    policiesByTable.get(p.tablename).push({
+      name: p.policyname,
+      cmd: p.cmd,
+      roles: p.roles,
+      qual: p.qual,
+      withCheck: p.with_check,
+    });
   }
 
   const tables = rlsRows.map((t) => ({
@@ -111,11 +124,31 @@ try {
     policies: {
       total: policyRows.length,
       byTable: Object.fromEntries([...policiesByTable].map(([k, v]) => [k, v.length])),
+      details: policyRows.map((p) => ({
+        table: p.tablename,
+        name: p.policyname,
+        cmd: p.cmd,
+        roles: p.roles,
+        qual: p.qual,
+        withCheck: p.with_check,
+      })),
     },
     functions: {
       total: funcRows.length,
-      securityDefiner: funcRows.filter((f) => f.security_definer).map((f) => f.name),
+      securityDefiner: funcRows
+        .filter((f) => f.security_definer)
+        .map((f) => ({
+          name: f.name,
+          args: f.args,
+          anonExecute: f.anon_exec,
+          authenticatedExecute: f.authenticated_exec,
+          serviceRoleExecute: f.service_role_exec,
+          searchPathSet: (f.config ?? []).some((c) => String(c).startsWith('search_path=')),
+        })),
     },
+    publicPolicies: policyRows
+      .filter((p) => p.qual === 'true' && /(^|\{)(anon|public)(\}|,)/.test(p.roles ?? ''))
+      .map((p) => `${p.tablename}.${p.policyname}`),
     grants: {
       total: grantRows.length,
       anon: anonGrants.length,
@@ -150,6 +183,8 @@ if (mode === 'print') {
         policies: report.policies.total,
         rlsWithoutPolicy: report.tables.rlsWithoutPolicy.length,
         securityDefinerFunctions: report.functions.securityDefiner.length,
+        securityDefinerOpenToAnon: report.functions.securityDefiner.filter((f) => f.anonExecute).length,
+        securityDefinerWithoutSearchPath: report.functions.securityDefiner.filter((f) => !f.searchPathSet).length,
         anonGrantedTables: report.grants.anonTables.length,
       },
       null,

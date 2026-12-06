@@ -4,7 +4,7 @@
 - **تاریخ:** ۲۰۲۶-۱۲-۰۶
 - **SHA مبنا:** `f33e0f2`
 - **وضعیت کلی:** `PASS_WITH_EVIDENCE` برای اندازه‌گیری، `PARTIAL` برای داوری امنیتی هر جدول
-- **روش:** اعمال همهٔ ۳۳ مهاجرت روی PostgreSQL درون‌حافظه‌ای (PGlite) و خواندن `pg_class`، `pg_policies`، `pg_proc` و `information_schema.role_table_grants`
+- **روش:** اعمال همهٔ ۳۴ مهاجرت روی PostgreSQL درون‌حافظه‌ای (PGlite) و خواندن `pg_class`، `pg_policies`، `pg_proc` و `information_schema.role_table_grants`
 
 این سند از اسکیمای واقعی ساخته شده است، نه از جست‌وجوی متنی. دلیلش در بند ۱ آمده است.
 
@@ -52,16 +52,20 @@ end loop;
 
 ## ۵. مسیر عمومی خواندن
 
-سیاست‌های `using (true)` روی این جدول‌ها اجرا می‌شوند و برای `anon` باز هستند:
+سیاست‌های `using (true)` روی این جدول‌ها اجرا می‌شوند:
 
-`knowledge_nodes`، `node_dependencies`، `trap_cards`، `skills`، `question_skill_mappings`، `learning_assets`، `exam_packs`، `exam_pack_questions`، `published_snapshots`.
+`knowledge_nodes`، `node_dependencies`، `question_skill_mappings`، `skills`، `trap_cards`، `published_snapshots`.
 
-این‌ها دادهٔ مرجع یا محتوای آموزشی‌اند. `published_snapshots` فقط ردیف منتشرشده را می‌دهد و `exam_packs` و `exam_pack_questions` هم شرط انتشار دارند.
+اما سیاست به‌تنهایی دسترسی نمی‌دهد؛ مجوز جدول هم لازم است. از این شش جدول، پنج جدول مجوز `anon` دارند و `published_snapshots` ندارد. بنابراین مسیر خواندن عمومی واقعی این‌هاست: `knowledge_nodes`، `node_dependencies`، `question_skill_mappings`، `skills`، `trap_cards`.
+
+جدول‌های `exam_packs` و `learning_assets` هم مجوز `anon` دارند، اما سیاستشان `using (true)` نیست و شرط انتشار یا تأیید دارد. جدول `exam_pack_questions` سیاست عمومی دارد ولی مجوز `anon` ندارد. جدول‌های `answer_events`، `app_users`، `daily_plan`، `review_cards` و `user_node_mastery` مجوز `anon` دارند، ولی سیاستشان `auth.uid() = user_id` است؛ برای `anon` مقدار `auth.uid()` تهی است، پس ردیفی برنمی‌گردد.
 
 دو نکتهٔ قابل ثبت:
 
 ۱. ستون `trap_cards.content` برای `anon` خواندنی است. این ستون یادداشت دام است، نه کلید پاسخ. اگر مالک بخواهد حتی یادداشت دام هم عمومی نباشد، سیاست باید به `authenticated` محدود شود. این تغییر نیازمند تأیید است و در این شاخه انجام نشد.
 ۲. جدول `questions` هیچ مجوزی به `anon` یا `authenticated` نمی‌دهد. کلید پاسخ از این مسیر قابل خواندن نیست. نمای `v_public_questions` فقط `id`، `node_id`، `exam_year`، `question_text`، `options`، `exam_pack_id` و `item_version` را expose می‌کند و `correct_option` و `explanation` را ندارد. این مرز امنیتی اصلی است و درست کار می‌کند.
+
+با این حال یک ریسک نهفته باقی است: جدول `questions` سیاست `read_questions` برای نقش `public` دارد و شرط آن فقط `verification_status in ('verified','demo')` است، بدون محدودکردن ستون. امروز چون مجوز جدولی وجود ندارد این سیاست بی‌اثر است؛ اگر روزی یک مهاجرت `grant select on questions` اضافه کند، ستون‌های `correct_option`، `explanation` و `trap_note` عمومی می‌شوند. آزمون `public-questions.test.sql` اکنون نبود مجوز جدول را صریح control می‌کند تا این شکاف دوباره باز نشود. حذف یا محدودکردن خود سیاست یک تغییر امنیتی است و در این شاخه انجام نشد (`AER-P1-06`، `DEFER`).
 
 ## ۶. توابع `SECURITY DEFINER`
 
@@ -77,7 +81,16 @@ end loop;
 | `finalize_exam_simulation_submission` | نهایی‌سازی شبیه‌سازی |
 | `admin_has_permission` | بررسی مجوز ادمین |
 
-همهٔ این توابع `set search_path = public` دارند و `execute` آن‌ها از `public`، `anon` و `authenticated` گرفته شده است. این کنترل در مهاجرت‌های مربوطه تکرار شده است.
+اندازه‌گیری از `pg_proc` و `has_function_privilege` روی اسکیمای ساخته‌شده (پس از مهاجرت `0034`) نشان می‌دهد هر ۹ تابع `SECURITY DEFINER` این ویژگی‌ها را دارند:
+
+| کنترل | نتیجه |
+|---|---|
+| اجرا برای `anon` | صفر از ۹ |
+| اجرا برای `service_role` | ۹ از ۹ |
+| اجرا برای `authenticated` | فقط `submit_learning_answer_secure` |
+| `search_path` صریح | ۹ از ۹ |
+
+تابع `submit_learning_answer_secure` عمداً برای learner واردشده باز است؛ بقیه فقط از Worker با `service_role` صدا زده می‌شوند. ابزار `db-inventory-live.mjs` این چهار ستون را برای هر تابع در `functions.securityDefiner` ثبت می‌کند.
 
 استثنا در وضعیت پیش از این شاخه: دو تابع `submit_learning_answer_secure` و `admin_has_permission` بدون `revoke` ساخته شده بودند. در PostgreSQL یک تابع تازه به‌طور پیش‌فرض برای `PUBLIC` قابل اجراست، پس `anon` می‌توانست هر دو را از مسیر `/rpc/` صدا بزند. مهاجرت `0034_function_execute_least_privilege.sql` این شکاف را می‌بندد:
 
@@ -97,6 +110,7 @@ end loop;
 | `AER-P1-03` | کم | `trap_cards` برای `anon` خواندنی است | `DEFER` |
 | `AER-P1-04` | — | جدول `questions` و کلید پاسخ از مسیر عمومی بسته است | `PASS_WITH_EVIDENCE` |
 | `AER-P1-05` | بالا | دو تابع `SECURITY DEFINER` بدون `revoke` برای `PUBLIC` باز بودند | `PASS_WITH_EVIDENCE` با مهاجرت `0034` |
+| `AER-P1-06` | متوسط | سیاست `read_questions` روی جدول `questions` برای نقش `public` است و ستون‌های کلید را محدود نمی‌کند؛ فقط نبود `grant select` جلوی نشت را گرفته است | `DEFER` + آزمون کنترل مجوز |
 
 ## ۸. بازتولید
 
@@ -105,4 +119,4 @@ node scripts/audit/db-inventory-live.mjs --print
 npm run test:db
 ```
 
-فرمان `npm run test:db` همین مهاجرت‌ها را روی PGlite اعمال می‌کند و کنترل‌های یکپارچگی، بازپخش دفتر مهاجرت و بازیابی پشتیبان را می‌سنجد. خروجی این شاخه: `FRESH_PASS migrations=33 seeds=2` و `BACKUP_RESTORE_PASS`.
+فرمان `npm run test:db` همین مهاجرت‌ها را روی PGlite اعمال می‌کند و کنترل‌های یکپارچگی، بازپخش دفتر مهاجرت و بازیابی پشتیبان را می‌سنجد. خروجی این شاخه: `FRESH_PASS migrations=34 seeds=2`، `INTEGRITY_PASS function-privileges.test.sql` و `BACKUP_RESTORE_PASS`.
