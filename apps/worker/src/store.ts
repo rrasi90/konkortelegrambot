@@ -252,6 +252,20 @@ export interface DataStore {
    */
   consumeAttemptTicket(userId: string, attemptId: string, questionId: string): Promise<boolean>;
 
+  /**
+   * AER-P0-01: atomic consume-ticket + insert-answer for the client question bank.
+   * Must be a single transaction: a consumed ticket with no answer event is data loss.
+   * Replays an existing (user, attempt) answer instead of inserting a duplicate.
+   */
+  submitPracticeAnswerAtomic(input: {
+    userId: string;
+    attemptId: string;
+    questionId: string;
+    selectedOption: number;
+    isCorrect: boolean;
+    rippleReport: unknown;
+  }): Promise<{ replay: boolean; wasCorrect: boolean }>;
+
   /** وضعیت شش‌بعدی مهارت‌های کاربر (learner_skill_states) */
   getSkillStates(userId: string): Promise<LearnerSkillState[]>;
   /** ثبت وضعیت شش‌بعدی یک مهارت */
@@ -969,6 +983,32 @@ export class SupabaseStore implements DataStore {
     // راستی‌آزمایی مصرف (PATCH فیلترشده فقط ردیف مصرف‌نشده را تغییر می‌دهد)
     const after = await this.getAttemptTicket(userId, attemptId, questionId);
     return !!after?.consumedAt;
+  }
+
+  /**
+   * AER-P0-01 atomic path. The RPC locks the ticket, inserts the answer and consumes
+   * the ticket in one transaction. A thrown error means nothing was committed.
+   */
+  async submitPracticeAnswerAtomic(input: {
+    userId: string;
+    attemptId: string;
+    questionId: string;
+    selectedOption: number;
+    isCorrect: boolean;
+    rippleReport: unknown;
+  }): Promise<{ replay: boolean; wasCorrect: boolean }> {
+    const result = (await this.request('POST', 'rpc/submit_practice_answer_secure', {
+      p_user_id: input.userId,
+      p_attempt_id: input.attemptId,
+      p_question_id: input.questionId,
+      p_selected_option: input.selectedOption,
+      p_is_correct: input.isCorrect,
+      p_ripple_report: input.rippleReport,
+    })) as { replay?: boolean; wasCorrect?: boolean } | null;
+    return {
+      replay: result?.replay === true,
+      wasCorrect: result?.wasCorrect === true,
+    };
   }
 
   async getSkillStates(userId: string): Promise<LearnerSkillState[]> {
