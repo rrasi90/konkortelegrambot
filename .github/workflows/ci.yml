@@ -51,15 +51,17 @@ jobs:
       - name: Validate Wrangler bundle without deploying
         run: npx --yes wrangler deploy --dry-run --config apps/worker/wrangler.jsonc
       - name: Data-quality reconciliation audit
-        run: node scripts/audit/reconcile.mjs
+        run: npm run audit:data
+      - name: Database / RLS inventory (measured)
+        run: npm run audit:db
       - name: Upload reconciliation report
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: data-quality-audit
           path: |
-            docs/audit/RECONCILIATION_REPORT.md
-            docs/audit/DATASET_INVENTORY.json
+            docs/audit/data-quality-report.json
+            docs/audit/db-inventory-live.json
           retention-days: 30
           if-no-files-found: warn
 

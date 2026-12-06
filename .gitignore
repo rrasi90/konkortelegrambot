@@ -26,6 +26,11 @@ apps/worker/.dev.vars
 /.ael-work/
 __pycache__/
 
+# Generated audit snapshots — rebuilt by `npm run audit:data` / `npm run audit:db`
+# and uploaded as CI artifacts. Not committed so the tree stays clean.
+docs/audit/data-quality-report.json
+docs/audit/db-inventory-live.json
+
 # Anki import raw data — 60MB+ deck files; only generated src/data output is committed
 /anki/
 /anki-extracted/

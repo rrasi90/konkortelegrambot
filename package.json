@@ -66,7 +66,10 @@
     "audit:canonical-registry": "node --import tsx scripts/exams/audit-canonical-registry.mts",
     "check:preflight": "node scripts/build/preflight-production.mjs --offline",
     "metrics:write": "node scripts/qa/collect-metrics.mjs --write",
-    "metrics:check": "node scripts/qa/collect-metrics.mjs --check"
+    "metrics:check": "node scripts/qa/collect-metrics.mjs --check",
+    "audit:data": "node scripts/audit/reconcile.mjs",
+    "audit:data:check": "node scripts/audit/reconcile.mjs --check",
+    "audit:db": "node scripts/audit/db-inventory-live.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

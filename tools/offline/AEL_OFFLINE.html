@@ -38,7 +38,8 @@ main{max-width:760px;margin:auto;padding:18px clamp(12px,4vw,30px) 40px}
 </head>
 <body>
 <main id="offline-root" aria-label="مطالعهٔ آفلاین — بدون تصحیح"></main>
-<script>(() => {
+<script>"use strict";
+(() => {
   // tools/offline/offline-eligibility.ts
   var OFFLINE_ELIGIBILITY_POLICY = "eligibility-policy-v1";
   var REJECTED_REVIEW_STATES = /* @__PURE__ */ new Set(["rejected", "withdrawn"]);
