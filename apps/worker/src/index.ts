@@ -1371,13 +1371,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (!Number.isInteger(examYear) || examYear < 1390 || examYear > 1420) {
       return c.json({ error: 'سال کنکور نامعتبر است (1390–1420)' }, 400);
     }
-    if (typeof body.subGroupId !== 'string' || body.subGroupId.trim().length === 0 || body.subGroupId.length > 64) {
+    if (typeof body.subGroupId !== 'string' || subGroupId.length === 0 || body.subGroupId.length > 64) {
       return c.json({ error: 'شناسه زیرگروه نامعتبر است' }, 400);
     }
     const subGroupId = body.subGroupId.trim();
-    // زیرگروه و کد ترکیب باید در کاتالوگ رسمی آزمون وجود داشته باشند؛ شناسهٔ
-    // ناشناخته ذخیره نمی‌شود و ترکیب ناسازگار، پروفایل را به محتوای گرایش دیگر
-    // وصل نمی‌کند.
     const selectedGroup = getSubGroups().find((group) => group.id === subGroupId);
     if (!selectedGroup) {
       return c.json({ error: 'زیرگروه انتخاب‌شده در کاتالوگ آزمون وجود ندارد.' }, 400);
@@ -1394,28 +1391,16 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       return c.json({ error: 'کد ترکیب/مجموعه نامعتبر است' }, 400);
     }
     if (combinationCode !== null && !selectedGroup.combinationCodes.includes(combinationCode)) {
-      return c.json(
-        {
-          error: 'کد ترکیب انتخاب‌شده با زیرگروه آزمون سازگار نیست.',
-          allowedCombinationCodes: selectedGroup.combinationCodes,
-        },
-        400,
-      );
-    }
-    // سطح آزمون بخشی از پروفایل فعال است؛ ارزش نامعلوم ذخیره نمی‌شود.
-    let examLevel: ProfileExamLevel | null = null;
-    if (body.examLevel !== undefined && body.examLevel !== null && body.examLevel !== '') {
-      examLevel = normalizeProfileExamLevel(body.examLevel);
-      if (!examLevel) {
-        return c.json({ error: 'سطح آزمون نامعتبر است؛ «کارشناسی»، «ارشد» یا «دکتری».' }, 400);
-      }
+      return c.json({
+        error: 'کد ترکیب انتخاب‌شده با زیرگروه آزمون سازگار نیست.',
+        allowedCombinationCodes: selectedGroup.combinationCodes,
+      }, 400);
     }
     const selection = await store.saveExamSelection(user.id, {
       examYear,
-      subGroupId,
+      subGroupId: subGroupId,
       combinationCode,
       setCode,
-      examLevel,
     });
     store
       .logAudit({
@@ -1423,11 +1408,579 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         action: 'exam_selection_saved',
         entityType: 'exam_selection',
         entityId: `${examYear}`,
-        details: { examYear, subGroupId, combinationCode, setCode, examLevel },
+        details: { examYear, subGroupId: subGroupId, combinationCode, setCode },
         sourceIp: c.req.header('x-forwarded-for') ?? null,
       })
       .catch((e) => console.error('[worker] audit log failed:', e));
     return c.json({ ok: true, selection });
+  });
+
+  app.put('/api/tracks', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const body = (await c.req.json()) as { tracks?: unknown };
+    if (!Array.isArray(body.tracks)) return c.json({ error: 'tracks نامعتبر' }, 400);
+    // آرایهٔ بی‌حد (مثلاً ۱۰۰٬۰۰۰ عنصر) نباید مستقیم ذخیره شود؛ سقف کار و
+    // سپس حذف تکرارها، نتیجه را خودبه‌خود به اندازهٔ قرارداد محدود می‌کند.
+    if (body.tracks.length > 50) {
+      return c.json({ error: 'فهرست گرایش‌ها بیش از حد بلند است' }, 400);
+    }
+    const tracks: TrackId[] = [];
+    for (const t of body.tracks) {
+      if (!isTrackId(t)) return c.json({ error: `گرایش نامعتبر: ${String(t)}` }, 400);
+      if (!tracks.includes(t)) tracks.push(t);
+    }
+    if (!tracks.includes('common')) tracks.unshift('common');
+    await store.setActiveTracks(user.id, tracks);
+    return c.json({ ok: true, tracks });
+  });
+
+  app.get('/api/tracks', async (c) => {
+    // V3-Hardening B8: فهرست trackها فقط از کاتالوگ واقعی می‌آید — بدون fallback
+    // ثابت مدیریت‌محور. کاتالوگ خالی = پاسخ صریح catalog_not_available، نه تزریق
+    // رشتهٔ فرضی از یک فهرست hardcoded.
+    const packs = await store.listPacks().catch(() => []);
+    if (packs.length === 0) {
+      return c.json({ tracks: [], packs: [], catalog_not_available: true });
+    }
+    const tracks = new Set<TrackId>(['common']);
+    for (const p of packs) for (const t of p.tracks) tracks.add(t);
+    return c.json({ tracks: [...tracks], packs });
+  });
+
+  // ---------- §8.1 آزمون تشخیصی (Phase 4) ----------
+  // وضعیت اولیهٔ کاربر جدید UNKNOWN است؛ این مسیر شواهد تشخیصی جمع می‌کند.
+  // خروجی: initial_skill_estimate (از state پس از ثبت پاسخ‌ها), evidence_count,
+  // confidence, knowledge_gaps, unknown_topics, strengths, weaknesses, recommended_next_actions
+  app.get('/api/diagnostic', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const requested = Number(c.req.query('count') ?? 10);
+    const count = Number.isFinite(requested) ? Math.max(1, Math.min(20, Math.floor(requested))) : 10;
+    const state = await loadEngineState(user.id);
+    const candidateScope = await candidateTrackScope(user);
+
+    const allowed = (nodeId: string): boolean => {
+      const n = state.nodes.get(nodeId);
+      return !!n && isTrackInCandidateScope(n.track, candidateScope);
+    };
+    const seenQuestionIds = new Set(state.cards.map((card) => card.questionId).filter(Boolean));
+    // گره‌های ارزیابی‌نشده اول؛ تنوع با گروهبندی بر حسب course
+    const unseen = [...state.questions.values()].filter(
+      (q) => allowed(q.nodeId) && !seenQuestionIds.has(q.id) && !isProofQuestion(q),
+    );
+    const seen = [...state.questions.values()].filter(
+      (q) => allowed(q.nodeId) && seenQuestionIds.has(q.id) && !isProofQuestion(q),
+    );
+    const diversify = (pool: Question[]): Question[] => {
+      const byCourse = new Map<string, Question[]>();
+      for (const q of pool) {
+        const key = state.nodes.get(q.nodeId)?.course ?? 'unknown';
+        const list = byCourse.get(key);
+        if (list) list.push(q);
+        else byCourse.set(key, [q]);
+      }
+      const queues = [...byCourse.values()];
+      const out: Question[] = [];
+      while (out.length < count && queues.some((list) => list.length > 0)) {
+        for (const list of queues) {
+          if (out.length >= count) break;
+          const next = list.shift();
+          if (next) out.push(next);
+        }
+      }
+      return out;
+    };
+    const picked = [...diversify(unseen), ...diversify(seen)].slice(0, count);
+    if (picked.length === 0) {
+      return c.json({ error: 'برای سنجش تشخیصی سؤال قابل‌دسترس نیست؛ گرایش‌ها را بررسی کنید.' }, 409);
+    }
+
+    const tickets = picked.map((q) => ({
+      attemptId: `att-${crypto.randomUUID()}`,
+      questionId: q.id,
+      attemptType: 'diagnostic' as const,
+    }));
+    // fail-closed: بدون بلیت، پاسخ ثبت‌ناپذیر است
+    try {
+      await store.issueAttemptTickets(user.id, tickets);
+    } catch (error) {
+      console.error('[worker] failed to issue diagnostic attempt tickets:', error);
+      return c.json({ error: 'آزمون تشخیصی آماده نشد؛ لطفاً دوباره تلاش کنید.' }, 503);
+    }
+
+    store
+      .insertDailyQueueItems(
+        user.id,
+        tehranMidnightIso().slice(0, 10),
+        tickets.map((t, idx) => ({
+          attemptId: t.attemptId,
+          questionId: t.questionId,
+          nodeId: picked[idx]!.nodeId,
+          reason: 'diagnostic' as const,
+          priority: null,
+        })),
+      )
+      .catch((e) => console.error('[worker] daily_queue_items diagnostic persist failed:', e));
+
+    const assessedNodeIds = new Set<string>();
+    state.mastery.forEach((_v, nodeId) => assessedNodeIds.add(nodeId));
+    const items = picked.map((q, idx) => {
+      const node = state.nodes.get(q.nodeId);
+      return {
+        question: toPublicQuestion(q),
+        course: node?.course,
+        chapter: node?.chapter,
+        topic: node?.topic,
+        attemptId: tickets[idx]!.attemptId,
+        attemptType: 'diagnostic' as const,
+        masteryBefore: assessedNodeIds.has(q.nodeId) ? state.mastery.get(q.nodeId) ?? null : null,
+        assessmentState: assessedNodeIds.has(q.nodeId) ? 'assessed' : ('unknown' as const),
+      };
+    });
+    return c.json({
+      items,
+      count: picked.length,
+      meta: {
+        unassessed_node_count: picked.filter((q) => !assessedNodeIds.has(q.nodeId)).length,
+        answer_registration: 'POST /api/answers با attemptId این آیتم‌ها (attemptType=diagnostic)',
+        confidence_note:
+          'خوداظهاری همراه پاسخ ثبت شود (self-report)؛ به‌تنهایی شاهد تسلط نیست.',
+      },
+    });
+  });
+
+  /* ---------- §8.7 — ساختار رسمی آزمون و شبیه‌سازی ---------- */
+
+  app.get('/api/exam-structure', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const levelParam = c.req.query('level') ?? 'doctorate';
+    if (!isExamLevel(levelParam)) {
+      return c.json({ error: 'سطح آزمون نامعتبر است؛ «doctorate» یا «master».' }, 400);
+    }
+    const path = getExamPath(levelParam);
+    const yearParam = c.req.query('year');
+    const examYear = yearParam === undefined ? LATEST_EXAM_YEAR : Number(yearParam);
+    if (!Number.isInteger(examYear) || examYear < 1390 || examYear > 1420) {
+      return c.json({ error: 'سال آزمون نامعتبر است.' }, 400);
+    }
+    const subGroups = getSubGroups().map((g) => ({
+      id: g.id,
+      title: g.title,
+      verification: g.verification,
+      combinationCodes: g.combinationCodes,
+      subjects: getSubGroupSubjects(g.id),
+    }));
+
+    if (path.serverSimulation !== 'available') {
+      // صادقانه: ساختار سالانهٔ این سطح در سرور ثبت نشده و ادعا نمی‌شود
+      return c.json({
+        path,
+        available: false,
+        structure: null,
+        reason: path.serverSimulationReason,
+        subGroups,
+      });
+    }
+
+    const structure = getExamStructure(levelParam, examYear);
+    return c.json({
+      path,
+      available: true,
+      structure,
+      warnings: getExamStructureWarnings(levelParam, examYear),
+      subGroups,
+      combinations: subGroups.flatMap((g) =>
+        g.combinationCodes.map((code) => ({
+          combinationCode: code,
+          subGroupId: g.id,
+          titles: getCombination(code)?.titles ?? [],
+          verification: getCombination(code)?.verification ?? 'needs_check',
+        })),
+      ),
+    });
+  });
+
+  app.post('/api/exam-simulation/start', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const body = (await c.req.json().catch(() => null)) as {
+      level?: string;
+      examYear?: number;
+      subGroupId?: string;
+      combinationCode?: string;
+      scale?: number;
+    } | null;
+    if (!body) return c.json({ error: 'بدنهٔ درخواست نامعتبر است.' }, 400);
+    if (!isExamLevel(body.level)) {
+      return c.json({ error: 'سطح آزمون نامعتبر است؛ «doctorate» یا «master».' }, 400);
+    }
+    const path = getExamPath(body.level);
+    if (path.serverSimulation !== 'available') {
+      return c.json(
+        { error: path.serverSimulationReason ?? 'شبیه‌سازی این سطح در سرور فعال نیست.', path },
+        503,
+      );
+    }
+    const examYear = Number(body.examYear ?? LATEST_EXAM_YEAR);
+    if (!Number.isInteger(examYear) || examYear < 1390 || examYear > 1420) {
+      return c.json({ error: 'سال آزمون نامعتبر است.' }, 400);
+    }
+    const subGroupId = String(body.subGroupId ?? '');
+    const savedSelection = await store.getActiveExamSelection(user.id);
+    if (
+      savedSelection &&
+      (savedSelection.examYear !== examYear ||
+        savedSelection.subGroupId !== subGroupId ||
+        (savedSelection.combinationCode !== null &&
+          savedSelection.combinationCode !== (body.combinationCode ?? null)))
+    ) {
+      return c.json({
+        error: 'ترکیب آزمون با پروفایل فعال داوطلب یکسان نیست؛ ابتدا پروفایل آزمون را به‌روزرسانی کنید.',
+        activeSelection: savedSelection,
+      }, 409);
+    }
+    const requestedSelection = savedSelection ?? {
+      examYear,
+      subGroupId,
+      combinationCode: typeof body.combinationCode === 'string' ? body.combinationCode : null,
+      setCode: null,
+      selectedAt: new Date().toISOString(),
+    };
+    const candidateScope = resolveCandidateTrackScope(requestedSelection, user.activeTracks);
+    const state = await loadEngineState(user.id);
+    const scopedNodes = [...state.nodes.values()].filter((node) =>
+      isTrackInCandidateScope(node.track, candidateScope),
+    );
+    const scopedNodeIds = new Set(scopedNodes.map((node) => node.id));
+    const scopedQuestions = [...state.questions.values()].filter((question) =>
+      scopedNodeIds.has(question.nodeId),
+    );
+
+    let plan: ExamSessionPlan;
+    try {
+      plan = buildExamSessionPlan({
+        level: body.level,
+        examYear,
+        subGroupId,
+        combinationCode:
+          typeof body.combinationCode === 'string' ? body.combinationCode : undefined,
+        questions: scopedQuestions,
+        nodes: scopedNodes,
+        scale: typeof body.scale === 'number' ? body.scale : undefined,
+        random: Math.random,
+        newAttemptId: () => `att-${crypto.randomUUID()}`,
+      });
+    } catch (err) {
+      const message = err instanceof Error ? err.message : 'ساخت جلسهٔ شبیه‌سازی ممکن نشد.';
+      return c.json({ error: message }, 400);
+    }
+    if (plan.answerSheet.length === 0) {
+      return c.json(
+        {
+          error: 'برای این سال و گرایش، سؤال قابل‌استفاده‌ای در مخزن سرور نیست.',
+          disclosures: plan.disclosures,
+        },
+        409,
+      );
+    }
+
+    // fail-closed: بدون بلیت تک‌مصرف، پاسخ ثبت‌ناپذیر است
+    try {
+      await store.issueAttemptTickets(
+        user.id,
+        plan.ticketRequests.map((t) => ({ ...t, attemptType: 'exam_simulation' as const })),
+      );
+    } catch (error) {
+      console.error('[worker] failed to issue exam simulation tickets:', error);
+      return c.json({ error: 'جلسهٔ شبیه‌سازی آماده نشد؛ لطفاً دوباره تلاش کنید.' }, 503);
+    }
+
+    const expiresAt = new Date(
+      Date.now() + (plan.durationMinutes ?? 180) * 60_000,
+    ).toISOString();
+    let session;
+    try {
+      session = await store.createExamSimulationSession({
+        userId: user.id,
+        level: plan.level,
+        examYear: plan.examYear,
+        subGroupId: plan.subGroupId,
+        bookletCode: plan.bookletCode,
+        plan,
+        disclosures: plan.disclosures,
+        expiresAt,
+        items: plan.answerSheet.map((slot) => ({
+          questionId: slot.questionId,
+          sectionId: slot.sectionId,
+          questionNumber: slot.questionNumber,
+          attemptId: slot.attemptId,
+        })),
+      });
+    } catch (error) {
+      console.error('[worker] failed to persist exam simulation session:', error);
+      return c.json({ error: 'ثبت جلسهٔ شبیه‌سازی ممکن نشد؛ لطفاً دوباره تلاش کنید.' }, 503);
+    }
+
+    const questionById = new Map(scopedQuestions.map((q) => [q.id, q]));
+    const items = plan.answerSheet.map((slot) => {
+      const question = questionById.get(slot.questionId);
+      return {
+        questionNumber: slot.questionNumber,
+        sectionId: slot.sectionId,
+        attemptId: slot.attemptId,
+        question: question ? toPublicQuestion(question) : null,
+      };
+    });
+
+    return c.json({
+      session: {
+        id: session.id,
+        level: plan.level,
+        examYear: plan.examYear,
+        subGroupId: plan.subGroupId,
+        combinationCode: plan.combinationCode,
+        subjects: plan.subjects,
+        subjectAllocation: plan.subjectAllocation,
+        bookletCode: plan.bookletCode,
+        pathTitle: plan.pathTitle,
+        status: session.status,
+        startedAt: session.startedAt,
+        expiresAt: session.expiresAt,
+        durationMinutes: plan.durationMinutes,
+        timingVerified: plan.timingVerified,
+        officialTotalQuestions: plan.officialTotalQuestions,
+        allocatedTotalQuestions: plan.allocatedTotalQuestions,
+        coverageRatio: plan.coverageRatio,
+        negativeMarkingRatio: plan.negativeMarkingRatio,
+        sections: plan.sections,
+        officiality: plan.contentOfficiality,
+        contentOrigins: plan.contentOrigins,
+      },
+      items,
+      disclosures: plan.disclosures,
+      warnings: [
+        ...plan.warnings,
+        ...(candidateScope.completeness === 'shared_only_pending_mapping'
+          ? ['نگاشت دقیق این زیرگروه به مسیرهای محتوایی هنوز تکمیل نشده است؛ فقط سؤال‌های هستهٔ مشترک مجازند و پوشش تخصصی این جلسه کامل نیست.']
+          : candidateScope.completeness === 'partial_mapping'
+            ? ['نگاشت این زیرگروه به Trackهای موجود ناقص است؛ فقط دروس دارای نگاشت فعلی نمایش داده می‌شوند و برخی مواد تخصصی ممکن است هنوز پوشش نداشته باشند.']
+            : []),
+      ],
+      candidateScope: {
+        subGroupId: candidateScope.subGroupId,
+        tracks: candidateScope.tracks,
+        completeness: candidateScope.completeness,
+      },
+      answer_registration: 'POST /api/exam-simulation/answer با attemptId هر آیتم',
+    });
+  });
+
+  app.post('/api/exam-simulation/answer', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const body = (await c.req.json().catch(() => null)) as {
+      sessionId?: string;
+      attemptId?: string;
+      questionId?: string;
+      selectedOption?: number;
+      responseTimeMs?: number;
+    } | null;
+    if (!body?.sessionId || !body.attemptId || !body.questionId) {
+      return c.json({ error: 'شناسهٔ جلسه، تلاش و سؤال الزامی است.' }, 400);
+    }
+    if (!Number.isInteger(body.selectedOption)) {
+      return c.json({ error: 'گزینهٔ انتخابی نامعتبر است.' }, 400);
+    }
+    // همان سقف /api/answers: ورودی زمان پاسخ نباید بی‌حد یا منفی ذخیره شود
+    const responseTimeMs =
+      typeof body.responseTimeMs === 'number' && Number.isFinite(body.responseTimeMs) && body.responseTimeMs >= 0
+        ? Math.min(Math.round(body.responseTimeMs), 30 * 60_000)
+        : null;
+    const session = await store.getExamSimulationSession(user.id, body.sessionId);
+    if (!session) return c.json({ error: 'جلسهٔ شبیه‌سازی پیدا نشد.' }, 404);
+    if (session.status !== 'active') {
+      return c.json({ error: 'این جلسه دیگر فعال نیست.' }, 409);
+    }
+    if (new Date(session.expiresAt).getTime() <= Date.now()) {
+      return c.json({ error: 'زمان این جلسه به پایان رسیده است.' }, 409);
+    }
+    const question = (await store.listQuestions()).find((q) => q.id === body.questionId);
+    if (!question || isProofQuestion(question)) {
+      return c.json({ error: 'این سؤال دیگر در شبیه‌سازی در دسترس نیست.' }, 409);
+    }
+    try {
+      await store.recordExamSimulationResponse({
+        userId: user.id,
+        sessionId: session.id,
+        attemptId: body.attemptId,
+        questionId: body.questionId,
+        selectedOption: body.selectedOption as number,
+        responseTimeMs,
+      });
+    } catch (err) {
+      const raw = err instanceof Error ? err.message : '';
+      const conflict =
+        raw.includes('already consumed') ||
+        raw.includes('already answered') ||
+        raw.includes('not active');
+      // متن خام store (SQL/PostgREST) به کلاینت نشت نمی‌کند
+      const message = conflict
+        ? 'این تلاش یا جلسه دیگر قابل استفاده نیست.'
+        : /outside the question options|invalid|does not exist/i.test(raw)
+          ? 'دادهٔ این پاسخ پذیرفته نشد.'
+          : 'ثبت پاسخ ممکن نشد.';
+      return c.json({ error: message }, conflict ? 409 : 400);
+    }
+    // درستی پاسخ عمداً اعلام نمی‌شود — رفتار آزمون رسمی
+    return c.json({ recorded: true });
+  });
+
+  app.post('/api/exam-simulation/submit', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const body = (await c.req.json().catch(() => null)) as { sessionId?: string } | null;
+    if (!body?.sessionId) return c.json({ error: 'شناسهٔ جلسه الزامی است.' }, 400);
+    let session = await store.getExamSimulationSession(user.id, body.sessionId);
+    if (!session) return c.json({ error: 'جلسهٔ شبیه‌سازی پیدا نشد.' }, 404);
+    if (session.status === 'scored' && session.report) {
+      return c.json({ report: session.report, already_scored: true });
+    }
+    try {
+      session = await store.beginExamSimulationSubmission(user.id, session.id);
+    } catch {
+      return c.json({ error: 'ثبت نهایی جلسه ممکن نشد. دوباره تلاش کنید.' }, 503);
+    }
+    if (session.status === 'scored' && session.report) {
+      return c.json({ report: session.report, already_scored: true });
+    }
+    const plan = session.plan as ExamSessionPlan | null;
+    if (!plan) return c.json({ error: 'برنامهٔ جلسه بازتولید نشد.' }, 500);
+
+    const [items, responses, questions] = await Promise.all([
+      store.listExamSimulationItems(session.id),
+      store.listExamSimulationResponses(session.id),
+      store.listQuestions(),
+    ]);
+    const eligibleQuestions = questions.filter((question) => !isProofQuestion(question));
+    const eligibleIds = new Set(eligibleQuestions.map((question) => question.id));
+    if (items.some((item) => !eligibleIds.has(item.questionId))) {
+      return c.json({ error: 'دسترسی سؤال‌های جلسه تغییر کرده است؛ یک جلسهٔ تازه شروع کنید.' }, 409);
+    }
+    const report = scoreExamSession(
+      plan,
+      eligibleQuestions,
+      responses.map((r) => ({ questionId: r.questionId, selectedOption: r.selectedOption })),
+    );
+    const storedReport = await store.submitExamSimulationSession(user.id, session.id, report);
+    return c.json({
+      report: storedReport,
+      answered: responses.length,
+      total: items.length,
+    });
+  });
+
+  app.get('/api/exam-simulation/:id', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const sessionId = c.req.param('id');
+    const session = await store.getExamSimulationSession(user.id, sessionId);
+    if (!session) return c.json({ error: 'جلسهٔ شبیه‌سازی پیدا نشد.' }, 404);
+    const items = await store.listExamSimulationItems(session.id);
+    const questions = await store.listQuestions();
+    const questionById = new Map(questions.filter((q) => !isProofQuestion(q)).map((q) => [q.id, q]));
+    const plan = session.plan as ExamSessionPlan | null;
+    return c.json({
+      session: {
+        id: session.id,
+        level: session.level,
+        examYear: session.examYear,
+        subGroupId: session.subGroupId,
+        combinationCode: plan?.combinationCode ?? null,
+        subjects: plan?.subjects ?? [],
+        subjectAllocation: plan?.subjectAllocation ?? 'pooled',
+        bookletCode: session.bookletCode,
+        pathTitle: plan?.pathTitle ?? null,
+        status: session.status,
+        startedAt: session.startedAt,
+        expiresAt: session.expiresAt,
+        submittedAt: session.submittedAt,
+        officiality: plan?.contentOfficiality ?? null,
+        coverageRatio: plan?.coverageRatio ?? null,
+        negativeMarkingRatio: plan?.negativeMarkingRatio ?? null,
+      },
+      items: items.map((item) => {
+        const question = questionById.get(item.questionId);
+        return {
+          questionNumber: item.questionNumber,
+          sectionId: item.sectionId,
+          attemptId: item.attemptId,
+          question: question ? toPublicQuestion(question) : null,
+        };
+      }),
+      report: session.report,
+      disclosures: session.disclosures,
+    });
+  });
+
+  /* ---------- §8.8 — ماژول زبان انگلیسی: ۱۰ مهارت مستقل، نه فهرست لغت ---------- */
+
+  app.get('/api/english/skills', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const state = await loadEngineState(user.id);
+
+    // سؤال‌های سال ۱۴۰۴ قرنطینه‌اند و در هیچ سنجش عملیاتی شمرده نمی‌شوند
+    const questionCountByNode = new Map<string, number>();
+    for (const q of state.questions.values()) {
+      if (isProofQuestion(q)) continue;
+      questionCountByNode.set(q.nodeId, (questionCountByNode.get(q.nodeId) ?? 0) + 1);
+    }
+
+    const skills = ENGLISH_SKILLS.map((skill) => {
+      const questionCount = questionCountByNode.get(skill.nodeId) ?? 0;
+      const nodePresent = state.nodes.has(skill.nodeId);
+      const mastery = state.mastery.get(skill.nodeId);
+      const skillState = state.skillStates?.get(skill.id);
+      // سنجش فقط با شاهد واقعی: mastery فقط برای گرهٔ دیده‌شده، وگرنه null (UNKNOWN)
+      const assessed = mastery !== undefined || skillState !== undefined;
+      return {
+        id: skill.id,
+        nodeId: skill.nodeId,
+        bucket: skill.bucket,
+        title: skill.title,
+        description: skill.description,
+        prerequisiteIds: skill.prerequisiteIds,
+        verification: skill.verification,
+        nodePresent,
+        questionCount,
+        assessed,
+        mastery: assessed ? mastery ?? null : null,
+        evidenceCount: skillState?.evidenceCount ?? null,
+        coverageStatus: skillState?.coverageStatus ?? null,
+      };
+    });
+
+    const englishQuestionCount = skills.reduce((sum, s) => sum + s.questionCount, 0);
+    const contentGap = skills.filter((s) => s.questionCount === 0).map((s) => s.id);
+    const assessableSkillCount = skills.filter((s) => s.questionCount > 0).length;
+
+    return c.json({
+      skills,
+      skillCount: skills.length,
+      englishQuestionCount,
+      assessableSkillCount,
+      contentGap,
+      // عملیاتی فقط وقتی هر ۱۰ مهارت سؤال برچسب‌خورده داشته باشند
+      operational: contentGap.length === 0,
+      masterySource: 'پاسخ‌های واقعی به سؤال‌های زبان؛ خوداظهاری به‌تنهایی تسلط نمی‌سازد.',
+      taxonomy: {
+        status: 'proposed_curriculum_pending_sme',
+        note:
+          'تاکسونومی ۱۰ مهارت، پیشنهاد برنامهٔ درسی است و جایگاه رسمی سؤال/ضریب از آن استخراج نمی‌شود؛ تا تأیید کارشناس موضوع و افزودن متن/سؤال برچسب‌خورده، شکاف محتوا صریح گزارش می‌شود.',
+      },
+    });
   });
 
   // AEL-IA-01 — دامنهٔ درس کاربر؛ منبع حقیقت انتخاب درس در سرور
