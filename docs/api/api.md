@@ -36,6 +36,21 @@ Authorization: Bearer <session_token>
 
 گرایش‌های موجود بر اساس پک‌های نصب‌شده (و `packs`).
 
+### دامنهٔ محتوای داوطلب (Candidate Exam Scope)
+
+اگر داوطلب `exam-selection` فعال داشته باشد، پروفایل آزمون بر Trackهای دستی مقدم است و دامنهٔ مجاز در تمام مسیرهای صف، تشخیص، نقشه، تحلیل، ثبت پاسخ و شبیه‌ساز اعمال می‌شود. در نبود پروفایل آزمون، رفتار قبلی `activeTracks` حفظ می‌شود.
+
+نگاشت‌های فعلی که در taxonomy محتوای محصول قابل دفاع‌اند:
+- `business` ← `common + business + strategy` (نگاشت ناقص؛ برخی مواد رفتار سازمانی/خط‌مشی در Track مستقل ندارند)
+- `industrial` ← `common + industrial` (نگاشت ناقص؛ همهٔ حوزه‌های زنجیره تأمین/استراتژی صنعتی هنوز نماینده ندارند)
+- `technology` ← `common + technology` (نگاشت ناقص؛ همهٔ حوزه‌های انتقال فناوری/کارآفرینی مستقل نشده‌اند)
+
+برای زیرگروه‌های فاقد crosswalk قابل دفاع (از جمله public، media، foresight، stpolicy، financial و amad)، سامانه fail-closed عمل می‌کند و فعلاً فقط هستهٔ مشترک را مجاز می‌داند. زیرگروه‌های business، industrial و technology نیز فقط بخشی از دروس را در Trackهای فعلی پوشش می‌دهند. API این تفاوت را با `candidateScope.completeness = partial_mapping` یا `shared_only_pending_mapping` افشا می‌کند؛ بنابراین نباید پوشش کامل آن گرایش‌ها ادعا شود. محتوای سایر گرایش‌ها به‌جای پرکردن مصنوعی این شکاف نمایش داده نمی‌شود.
+
+`GET /api/me` و `GET /api/exam-selection` دامنهٔ مؤثر را در `candidateScope` برمی‌گردانند. فهرست `user.activeTracks` در پاسخ `/api/me`، دامنهٔ مؤثر است و Trackهای دستی در `studyTracks` حفظ می‌شوند.
+
+**محدودیت سطح:** انتخاب ذخیره‌شدهٔ فعلی فقط مدل زیرگروه مدیریت را پوشش می‌دهد. شبیه‌سازی سروری ارشد همچنان `content_gap` است؛ این تغییر آن را به‌اشتباه فعال نمی‌کند.
+
 ### `GET /api/queue?limit=10`
 
 صف امروز: کارت‌های سررسیدشدهٔ گرایش‌های فعال؛ در صورت کمبود، کارت تازه برای سؤال‌های دیده‌نشده ساخته می‌شود.
@@ -129,23 +144,12 @@ Authorization: Bearer <session_token>
 
 انتخاب فعال کنکور داوطلب (`exam_selections`) یا `null`.
 
-### دامنهٔ تخصصی داوطلب (Candidate Scope)
-
-پروفایل فعال زیرگروه بر Trackهای دستی مطالعه مقدم است. `GET /api/me` و `GET /api/exam-selection` مقدار `candidateScope` و فهرست `studyTracks` را برای حفظ ترجیحات دستی برمی‌گردانند. در نبود پروفایل آزمون، دامنه از Trackهای دستی به‌علاوهٔ هستهٔ مشترک ساخته می‌شود.
-
-- بازرگانی: `common + business + strategy`؛ نگاشت ناقص است.
-- صنعتی: `common + industrial`؛ نگاشت ناقص است.
-- فناوری: `common + technology`؛ نگاشت ناقص است.
-- زیرگروه‌های فاقد crosswalk قابل دفاع فعلاً فقط `common` را می‌بینند؛ سامانه Track دیگری را حدس نمی‌زند.
-
-این دامنه در تشخیص، صف، ثبت پاسخ، نقشه، خانه، تحلیل، کوییز شبانه، صدور بلیت بانک کلاینت و شبیه‌ساز اعمال می‌شود. سؤال فاقد نگاشت گره به Track در مسیر بانک کلاینت بلیت نمی‌گیرد؛ ابتدا باید نگاشت مستند شود. مقدار `candidateScope.completeness` یکی از `mapped`، `partial_mapping` یا `shared_only_pending_mapping` است؛ برای دو مقدار آخر کلاینت باید محدودیت پوشش را نشان دهد و نباید Track خارج از `candidateScope.tracks` را پیشنهاد کند. خود شیء `candidateScope` شامل `tracks`، `source`، `completeness` و `subGroupId` است؛ `source` مشخص می‌کند دامنه از `exam_selection` یا `study_tracks` آمده است.
-
 ### `PUT /api/exam-selection`
 
 بدنه: `{ "examYear": 1406, "subGroupId": "…", "combinationCode": "…", "setCode": "…" }`.
 
-- `examYear` عدد صحیح ۱۳۹۰–۱۴۲۰؛ `subGroupId` رشتهٔ غیرخالی حداکثر ۶۴ کاراکتر و باید در کاتالوگ رسمی زیرگروه‌ها وجود داشته باشد؛ شناسهٔ ناشناخته `400` می‌گیرد.
-- `combinationCode` و `setCode` اختیاری‌اند (رشته/عدد تا ۱۶ کاراکتر)؛ مقدار نامعتبر `400`. کد ترکیب باید در فهرست `combinationCodes` همان زیرگروه باشد و پاسخ رد شامل `allowedCombinationCodes` است.
+- `examYear` عدد صحیح ۱۳۹۰–۱۴۲۰؛ `subGroupId` رشتهٔ غیرخالی حداکثر ۶۴ کاراکتر.
+- `combinationCode` و `setCode` اختیاری‌اند (رشته/عدد تا ۱۶ کاراکتر)؛ مقدار نامعتبر `400`.
 - ذخیره‌سازی و ثبت `audit_logs` انجام می‌شود. دومین ثبت برای همان سال، همان ردیف را به‌روز می‌کند (upsert روی قید `(user_id, exam_year)`؛ ممیزی A-03). پاسخ: `{ ok: true, selection }`.
 
 ### `GET /api/exam-structure?level=doctorate&year=1405`
@@ -222,7 +226,7 @@ Authorization: Bearer <session_token>
   "productionGuardsActive": true,
   "demoAuthEnabled": false,
   "secretsConfigured": { "sessionSecret": true, "supabaseUrl": true, "supabaseServiceRoleKey": true, "telegramBotToken": true, "telegramWebhookSecret": true, "adminApiToken": true },
-  "rateLimitScope": "cloudflare-binding",
+  "rateLimitScope": "per-isolate-in-memory",
   "warnings": ["…"]
 }
 ```
