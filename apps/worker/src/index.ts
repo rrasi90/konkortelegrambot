@@ -1371,7 +1371,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (!Number.isInteger(examYear) || examYear < 1390 || examYear > 1420) {
       return c.json({ error: 'سال کنکور نامعتبر است (1390–1420)' }, 400);
     }
-    if (typeof body.subGroupId !== 'string' || subGroupId.length === 0 || body.subGroupId.length > 64) {
+    if (typeof body.subGroupId !== 'string' || body.subGroupId.trim().length === 0 || body.subGroupId.length > 64) {
       return c.json({ error: 'شناسه زیرگروه نامعتبر است' }, 400);
     }
     const subGroupId = body.subGroupId.trim();
