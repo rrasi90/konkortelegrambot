@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
-import { GraduationCap, CalendarDays, ArrowLeft, Sparkles, CheckSquare, Square, ChevronRight } from 'lucide-react';
+import { GraduationCap, CalendarDays, ArrowLeft, Sparkles, CheckSquare, Square, ChevronRight, Bell } from 'lucide-react';
 import { jalaliToIso, gregorianToJalaliFromIso, formatJalaliFa } from '../utils/jalali';
+import { isValidTime } from '../utils/studySettings';
 
 /**
  * OnboardingModal — جریان سطح‌محور (طبق درخواست: اول مقطع، بعد گرایش، نه همه با هم)
  * گام ۱: مقطع — کارشناسی ارشد، دکتری تخصصی یا کارشناسی (مسیر مطالعه)
  * گام ۲: گرایش — ارشد: چندانتخابی گرایش‌های ارشد؛ دکتری: phd_all (شامل پیش‌نیاز ارشد)
  * گام ۳: تاریخ آزمون (اختیاری) — شمارش معکوس
+ * گام ۴: ساعت یادآور روزانهٔ ربات (همین مقدار در تنظیمات قابل تغییر است)
  */
 
 export type OnboardTrack =
@@ -21,6 +23,8 @@ export interface OnboardingResult {
   tracks: OnboardTrack[];
   examDate: string | null;
   level: OnboardLevel;
+  /** ساعت یادآور روزانه که بعداً از تنظیمات هم قابل تغییر است. */
+  reminder?: { enabled: boolean; timeLocal: string };
 }
 
 const ARSHAD_TRACKS: Array<{ id: OnboardTrack; title: string; hint: string }> = [
@@ -36,7 +40,7 @@ const ARSHAD_TRACKS: Array<{ id: OnboardTrack; title: string; hint: string }> = 
 ];
 
 export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => void }> = ({ onComplete }) => {
-  const [step, setStep] = useState<1 | 2 | 3>(1);
+  const [step, setStep] = useState<1 | 2 | 3 | 4>(1);
   const [level, setLevel] = useState<OnboardLevel | null>(null);
   const [selected, setSelected] = useState<Set<OnboardTrack>>(new Set());
   const [examDate, setExamDate] = useState<string>('');
@@ -44,6 +48,9 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
   const [jalaliMonth, setJalaliMonth] = useState<string>('');
   const [jalaliDay, setJalaliDay] = useState<string>('');
   const [jalaliError, setJalaliError] = useState<string>('');
+  const [reminderEnabled, setReminderEnabled] = useState<boolean>(true);
+  const [reminderTime, setReminderTime] = useState<string>('21:00');
+  const [reminderError, setReminderError] = useState<string>('');
   const applyJalali = () => {
     const jy = Number(jalaliYear), jm = Number(jalaliMonth), jd = Number(jalaliDay);
     const iso = jalaliToIso(jy, jm, jd);
@@ -80,6 +87,20 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
           : [];
   const primary: OnboardTrack = tracks[0] ?? 'business';
 
+  const finish = () => {
+    if (!isValidTime(reminderTime)) {
+      setReminderError('ساعت را به شکل ساعت و دقیقه انتخاب کنید.');
+      return;
+    }
+    onComplete({
+      track: primary,
+      tracks,
+      examDate: examDate || null,
+      level: level ?? 'arshad',
+      reminder: { enabled: reminderEnabled, timeLocal: reminderTime },
+    });
+  };
+
   const levelButton = (l: OnboardLevel, title: string, hint: string) => (
     <button
       key={l}
@@ -111,9 +132,10 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
             {step === 1 && 'مقطع هدف شما چیست؟'}
             {step === 2 && 'گرایش‌های هدف — چند انتخاب مجاز است'}
             {step === 3 && 'تاریخ آزمون (اختیاری — قابل تغییر بعداً)'}
+            {step === 4 && 'ساعت یادآوری روزانه'}
           </h2>
           <div className="flex gap-1.5 mt-3" dir="ltr">
-            {[1, 2, 3].map((s) => (
+            {[1, 2, 3, 4].map((s) => (
               <div
                 key={s}
                 className={`h-1 rounded-full flex-1 transition-all ${s <= step ? 'bg-blue-500' : 'bg-slate-700'}`}
@@ -291,7 +313,63 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
               </button>
               <button
                 type="button"
-                onClick={() => onComplete({ track: primary, tracks, examDate: examDate || null, level: level ?? 'arshad' })}
+                onClick={() => setStep(4)}
+                className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-extrabold cursor-pointer shadow-lg shadow-blue-600/20"
+              >
+                ادامه
+                <ArrowLeft className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        )}
+
+        {step === 4 && (
+          <div className="p-5 space-y-4">
+            <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
+              <Bell className="w-4 h-4 text-blue-400" />
+              یادآوری روزانهٔ ربات
+            </div>
+            <p className="text-xs text-slate-400 leading-5">
+              هر روز در ساعتی که انتخاب می‌کنید، ربات تلگرام یک پیام یادآور برای مطالعه می‌فرستد. همین ساعت را بعداً از تنظیمات هم می‌توانید عوض کنید.
+            </p>
+            <label className="block text-xs font-bold text-slate-300">
+              ساعت یادآوری
+              <input
+                type="time"
+                step={900}
+                aria-label="ساعت یادآوری"
+                value={reminderTime}
+                onChange={(event) => {
+                  setReminderTime(event.target.value);
+                  setReminderError('');
+                }}
+                dir="ltr"
+                className="mt-1 w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2.5 text-slate-100 text-sm"
+              />
+            </label>
+            <button
+              type="button"
+              onClick={() => setReminderEnabled((value) => !value)}
+              className={`min-h-[44px] w-full rounded-xl border px-3 text-xs font-bold cursor-pointer ${
+                reminderEnabled
+                  ? 'border-blue-500 bg-blue-600/20 text-white'
+                  : 'border-slate-700 bg-slate-800/60 text-slate-300'
+              }`}
+            >
+              {reminderEnabled ? 'یادآور روزانه روشن است' : 'یادآور روزانه خاموش است'}
+            </button>
+            {reminderError && <p className="text-xs text-red-400">{reminderError}</p>}
+            <div className="flex items-center justify-between gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setStep(3)}
+                className="px-3 py-2 rounded-xl text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+              >
+                تغییر تاریخ آزمون
+              </button>
+              <button
+                type="button"
+                onClick={finish}
                 className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-extrabold cursor-pointer shadow-lg shadow-blue-600/20"
               >
                 شروع کنیم
