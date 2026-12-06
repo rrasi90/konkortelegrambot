@@ -48,3 +48,56 @@ describe('preflight checks (pure)', () => {
     expect(keys).toEqual(['FOO', 'BAR', 'BAZ']);
   });
 });
+
+describe('preflight checks (edge inputs)', () => {
+  it('treats an empty migration list as ok with no latest migration', () => {
+    const r = checkMigrations([]);
+    expect(r.ok).toBe(true);
+    expect(r.latest).toBeNull();
+    expect(r.count).toBe(0);
+    expect(r.applied).toEqual([]);
+  });
+
+  it('accepts a single contiguous migration', () => {
+    const r = checkMigrations(['0001_init.sql']);
+    expect(r.ok).toBe(true);
+    expect(r.latest).toBe('0001_init.sql');
+    expect(r.count).toBe(1);
+  });
+
+  it('flags a chain that does not start at 0001', () => {
+    const r = checkMigrations(['0002_a.sql', '0003_b.sql']);
+    expect(r.ok).toBe(false);
+    expect(r.errors.join(' ')).toMatch(/gap/);
+  });
+
+  it('rejects empty, uppercase-extension and null-like names without throwing', () => {
+    const r = checkMigrations(['', '0001_INIT.SQL', '0002_a.sql ']);
+    expect(r.ok).toBe(false);
+    expect(r.errors).toHaveLength(3);
+    expect(r.errors.every((e) => e.startsWith('invalid migration filename'))).toBe(true);
+  });
+
+  it('returns an empty list for empty asset html and empty env text', () => {
+    expect(extractAssetRefs('')).toEqual([]);
+    expect(assertsEmptyAssets()).toBe(true);
+    expect(parseEnvExample('')).toEqual([]);
+    expect(parseEnvExample('\n\n   \n')).toEqual([]);
+  });
+
+  it('extracts every assets/ reference present in the html (regex contract)', () => {
+    // extractAssetRefs is a deliberately simple regex: any `assets/<name>` occurrence
+    // counts. This pins the current contract so a future change is visible in the diff.
+    const html = '<div>assets/not-a-ref</div><script src="/assets/app-1.js"></script>';
+    expect(extractAssetRefs(html)).toEqual(['assets/not-a-ref', 'assets/app-1.js']);
+  });
+
+  it('reports every required secret when nothing is present', () => {
+    expect(missingSecrets([])).toEqual(REQUIRED_SECRETS);
+  });
+});
+
+/** helper kept tiny and local: proves empty asset sets compare equal. */
+function assertsEmptyAssets(): boolean {
+  return assetsMatch('', '');
+}

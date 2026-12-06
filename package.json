@@ -1,7 +1,7 @@
 {
-  "name": "react-example",
+  "name": "ael-konkor-telegram-bot",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "workspaces": [
     "packages/*",
@@ -12,8 +12,8 @@
     "build": "vite build",
     "preview": "vite preview --outDir dist",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit",
     "typecheck": "tsc --noEmit",
+    "typecheck:strict": "tsc -p packages/contracts/tsconfig.json --noEmit && tsc -p packages/utils/tsconfig.json --noEmit",
     "extract:konkor": "tsx scripts/exams/extractAndSyncKonkorSources.ts",
     "bot": "node scripts/qa/telegram-bot-service.mjs",
     "build:worker": "npm run --prefix apps/worker build",
@@ -64,7 +64,6 @@
     "import:exam-persian": "node --import tsx scripts/exams/import-exam-persian.mts",
     "build:canonical-registry": "node --import tsx scripts/exams/build-canonical-registry.mts",
     "audit:canonical-registry": "node --import tsx scripts/exams/audit-canonical-registry.mts",
-    "typecheck:strict": "tsc --noEmit",
     "check:preflight": "node scripts/build/preflight-production.mjs --offline",
     "metrics:write": "node scripts/qa/collect-metrics.mjs --write",
     "metrics:check": "node scripts/qa/collect-metrics.mjs --check"

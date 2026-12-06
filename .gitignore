@@ -1,5 +1,8 @@
 node_modules/
-build/
+# Root build output only. `scripts/build/` holds tracked tooling (preflight helper,
+# bundle audits, build scripts) and must never be ignored — a bare `build/` rule
+# silently excluded scripts/build/preflight-checks.mjs and broke CI typecheck.
+/build/
 dist/
 dist-legacy/
 coverage/
