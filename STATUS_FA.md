@@ -7,6 +7,15 @@
 
 این سند پاسخ می‌دهد: «الان چه چیزی کار می‌کند، مدرک چیست و چه چیزی باز است؟» هر ادعا باید مسیر و تاریخ داشته باشد. «موجود» یعنی اثر قابلیت یا گزارش آزمون محلی، نه تأیید علمی یا کاربر واقعی.
 
+## ۰. به‌روزرسانی ۶ دسامبر ۲۰۲۶ — ممیزی داده و اصلاح متریک بدهی کلید
+
+- شاخهٔ بازبینی `audit/data-engineering-remediation-20261206` روی `f33e0f2` ساخته شد. گزارش کامل در `docs/audit/SYSTEM_STATE_FA.md`، `docs/audit/ANSWER_KEY_AUDIT_FA.md` و `docs/audit/RELEASE_READINESS_FA.md` است.
+- ادعای «بدهی کلید باز صفر، `resolved=482`» در بند ۳۸ این سند و در `docs/content-coverage/EXAM_COVERAGE_MATRIX.md` اندازه‌گیری نبود. ابزار `npm run audit:exam-bank` هر شناسهٔ مبنا را که در بانک فعلی نبود «حل‌شده» می‌شمرد. عدد واقعی: مبنا ۴۸۲، بدهی باز ۴۸۰، حل‌شده ۲. این ۴۸۰ سؤال در `content/questions/bank-official_traced_phd.json` هستند اما کلید سرور و ردیف رجیستری canonical ندارند.
+- ابزار `scripts/qa/collect-metrics.mjs` اصلاح شد تا بدهی باز را از مقایسهٔ مبنا با فایل‌های کلید محاسبه کند. `docs/status/METRICS_FA.md` بازتولید شد: ۳۴ مهاجرت، ۱۲۵ فایل تست، بدهی باز ۴۸۰.
+- عدد «۹۸ جدول بدون RLS» نیز نادرست بود؛ شمارش متنی، RLSهای داخل حلقهٔ `foreach ... execute format(...)` را نمی‌دید. اندازه‌گیری از اسکیمای واقعی: ۱۲۴ جدول، ۱۱۶ با RLS، ۸ بدون RLS. ابزار: `npm run audit:db`.
+- مسیر `POST /api/practice/answer` اتمیک شد (مهاجرت `0033`). دو تابع `SECURITY DEFINER` که برای `PUBLIC` باز بودند با مهاجرت `0034` محدود شدند. شاهد: `npm test` با ۱۱۹۲ تست و `npm run test:db` با ۳۴ مهاجرت.
+- استقرار تولید انجام نشد. حکم انتشار: `NO_GO` تا پاک‌سازی حقوق محتوا و تصمیم مالک دربارهٔ ۴۸۰ کلید دکتری.
+
 ## ۱. خط پایهٔ راستی‌آزمایی‌شده (اجرای ۱۴ نوامبر ۲۰۲۶)
 
 | کنترل | فرمان | نتیجه |
@@ -35,7 +44,7 @@
 - خط پایهٔ شاخهٔ ادغام: ۹۷۴ تست در ۹۹ فایل، صفر خطای تایپ، ۳۰ مهاجرت، `audit:exam-bank` سبز با ratchet، `validate:learning` سبز و `check:production` سبز با دو هشدار.
 - موتور صلاحیت سؤال (`packages/learning-engine/src/eligibility.ts`) ساخته شد. صف روزانه، تشخیص، کوییز شبانه و شبیه‌ساز از همان تصمیم تغذیه می‌شوند؛ ۲۲ کد دلیل و سیاست `eligibility-policy-v1`.
 - ستون `exam_level` با مهاجرت `0030` به پروفایل فعال اضافه شد. سطح نامعلوم در آزمون رسمی fail-closed رد می‌شود.
-- بدهی کلید پاسخ در `content/exam-key-evidence/key-debt-baseline.json` ثبت شد (ratchet؛ بازنویسی فقط با تأیید مالک). ممیزی زنده `npm run audit:exam-bank` گزارش می‌دهد: بدهی باز **صفر**، `new=0`، `resolved=482`. خلاصه در [docs/status/METRICS_FA.md](docs/status/METRICS_FA.md).
+- بدهی کلید پاسخ در `content/exam-key-evidence/key-debt-baseline.json` ثبت شد (ratchet؛ بازنویسی فقط با تأیید مالک). ممیزی زنده `npm run audit:exam-bank` گزارش می‌دهد: بدهی باز **صفر**، `new=0`، `resolved=482`. خلاصه در [docs/status/METRICS_FA.md](docs/status/METRICS_FA.md). **تصحیح ۶ دسامبر ۲۰۲۶:** این عدد اندازه‌گیری نبود؛ ابزار، شناسه‌های غایب از بانک را «حل‌شده» می‌شمرد. عدد واقعی در `docs/audit/ANSWER_KEY_AUDIT_FA.md` بند ۳ آمده است: مبنا ۴۸۲، بدهی باز ۴۸۰، حل‌شده ۲.
 - فایل‌های مشتق `question-index.json` و `recurrence.json` بازتولید شدند. شمار رکورد ایندکس از ۲۰۰ به ۶٬۶۸۵ رسید، چون بانک سؤال رشد کرده بود.
 - هنوز باز: گیت سطح مسیرهای تمرین (رجیستری کلید فیلد سطح ندارد)، فیلتر سطح در بستهٔ آفلاین، اعمال `0030` روی Supabase واقعی، لغو فوری نشست (فاز ۲)، حفاظت شاخهٔ `main` و فازهای ۴ تا ۱۱ سند مادر.
 - اسناد تازه: پوشهٔ `docs/audit/` با پنج سند پایه و گزارش دروازه ۰، `docs/product/CANDIDATE_EXAM_PROFILE_SPEC.md`، `docs/data/EXAM_STRUCTURE_REGISTRY.md`، `docs/architecture/QUESTION_ELIGIBILITY_ENGINE.md` و `docs/qa/ELIGIBILITY_COVERAGE_MATRIX.md`.

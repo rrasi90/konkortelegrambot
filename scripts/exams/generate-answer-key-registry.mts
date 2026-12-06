@@ -8,7 +8,7 @@
  * کلاینت import نمی‌شود — پایهٔ تحویل server-only (R-025 گام ۱).
  *
  * خروجی شامل مقادیر Canary است که در تست SEC-010 برای اثبات عدم‌ورود به Bundle
- * به‌کار می‌روند. اجرا: node --import tsx scripts/generate-answer-key-registry.mts
+ * به‌کار می‌روند. اجرا: node --import tsx scripts/exams/generate-answer-key-registry.mts
  */
 import * as fs from 'node:fs';
 import * as path from 'node:path';
@@ -178,8 +178,16 @@ async function main(): Promise<void> {
       keys: Record<string, { correctOption: number; examYear: number; bookletQuestionNumber: number; source: string }>;
     };
     for (const [id, entry] of Object.entries(archive.keys)) {
-      if (keys.has(id)) {
-        throw new Error(`کلید تکراری برای سؤال واردشده: ${id}`);
+      const existing = keys.get(id);
+      if (existing) {
+        // The registry already carries this key (historical or newly extracted).
+        // Identical answers are a no-op; a conflicting answer is a real defect.
+        if (existing.correctOption !== entry.correctOption) {
+          throw new Error(
+            `کلید متناقض برای ${id}: رجیستری=${existing.correctOption} آرشیو=${entry.correctOption}`,
+          );
+        }
+        continue;
       }
       keys.set(id, {
         id,

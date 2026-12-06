@@ -4,6 +4,17 @@ on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    # weekly supply-chain + integrity sweep (Mondays 03:00 UTC)
+    - cron: '0 3 * * 1'
+
+# Least privilege: CI only reads the repository. No job here pushes or comments.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   quality:
@@ -28,8 +39,8 @@ jobs:
       - run: npm run ael:pdf:check  # AEL-313: no PDF may enter commits
       - run: npx tsx scripts/qa/engine-parity-harness.mts
       - run: npm run validate:content
-      - run: npm run audit:exam-bank  # پوشش، ساختار و تطبیق کلید بانک سؤال آزمون‌ها
-      - run: npm run audit:canonical-registry  # AER-04: رجیستری canonical باید تازه و بی‌بدهی جدید باشد
+      - run: npm run audit:exam-bank  # بانک سؤال و کلید بانک باید سالم باشد
+      - run: npm run audit:canonical-registry  # AER-04: رجیستری canonical باید تمیز و بدون تکرار باشد
       - run: npm run validate:learning
       - run: npm run metrics:check
       - run: npm run check:preflight
@@ -39,12 +50,29 @@ jobs:
       - run: npm run audit:offline  # R-036/m4 §3.5: offline output must contain zero keys
       - name: Validate Wrangler bundle without deploying
         run: npx --yes wrangler deploy --dry-run --config apps/worker/wrangler.jsonc
+      - name: Data-quality reconciliation audit
+        run: npm run audit:data
+      - name: Database / RLS inventory (measured)
+        run: npm run audit:db
+      - name: Upload reconciliation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: data-quality-audit
+          path: |
+            docs/audit/data-quality-report.json
+            docs/audit/db-inventory-live.json
+          retention-days: 30
+          if-no-files-found: warn
 
   database:
     name: Database Migrations & Integrity Tests
     runs-on: ubuntu-latest
     services:
       postgres:
+        # TODO(blocked): pin to a digest (postgres:16-alpine@sha256:...). Resolving the
+        # digest requires registry network access that the remediation environment did
+        # not have. Tracked in docs/audit/OPEN_BLOCKERS.md (BLOCKED_EXTERNAL).
         image: postgres:16-alpine
         env:
           POSTGRES_USER: ael
@@ -63,3 +91,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: bash supabase/tests/run.sh
+
+  security:
+    name: Dependency & Supply Chain
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Gate: any CRITICAL production-dependency vulnerability fails the job.
+      # High/moderate findings are recorded in the artifact for triage, never hidden.
+      - name: Audit production dependencies (critical gate)
+        run: node scripts/qa/audit-gate.mjs
+      - name: Record full dependency audit
+        run: npm audit --json > npm-audit-all.json || true
+      - name: Upload dependency audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: npm-audit
+          path: npm-audit-*.json
+          retention-days: 30
+          if-no-files-found: warn

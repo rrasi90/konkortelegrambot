@@ -310,6 +310,53 @@ export class MemoryStore implements DataStore {
     return true;
   }
 
+  /**
+   * AER-P0-01: mirrors the SQL RPC. The body is synchronous, so the Node event loop
+   * cannot interleave two submits between the checks and the mutations — the ticket
+   * is consumed if and only if the answer event is stored.
+   */
+  async submitPracticeAnswerAtomic(input: {
+    userId: string;
+    attemptId: string;
+    questionId: string;
+    selectedOption: number;
+    isCorrect: boolean;
+    rippleReport: unknown;
+  }): Promise<{ replay: boolean; wasCorrect: boolean }> {
+    const existing = this.answers.find(
+      (a) => a.userId === input.userId && a.attemptId === input.attemptId,
+    );
+    if (existing) {
+      if (existing.questionId !== input.questionId) {
+        throw new Error('Attempt ID already registered for a different question');
+      }
+      if (existing.selectedOption !== input.selectedOption) {
+        throw new Error('Attempt already answered with a different option');
+      }
+      return { replay: true, wasCorrect: existing.isCorrect };
+    }
+
+    const ticket = this.tickets.get(input.attemptId);
+    if (!ticket || ticket.userId !== input.userId || ticket.questionId !== input.questionId) {
+      throw new Error('Attempt ticket not found');
+    }
+    if (ticket.consumedAt) throw new Error('Attempt ticket already consumed');
+    if (ticket.expiresAt <= Date.now()) throw new Error('Attempt ticket expired');
+
+    ticket.consumedAt = new Date().toISOString();
+    this.answers.push({
+      id: crypto.randomUUID(),
+      userId: input.userId,
+      questionId: input.questionId,
+      selectedOption: input.selectedOption,
+      isCorrect: input.isCorrect,
+      attemptId: input.attemptId,
+      answeredAt: new Date().toISOString(),
+      rippleReport: input.rippleReport,
+    });
+    return { replay: false, wasCorrect: input.isCorrect };
+  }
+
   tickets = new Map<string, { userId: string; questionId: string; attemptType: string; itemVersion?: string; expiresAt: number; consumedAt: string | null }>();
 
   skillStates = new Map<string, LearnerSkillState & { userId: string }>(); // key: userId:skillId

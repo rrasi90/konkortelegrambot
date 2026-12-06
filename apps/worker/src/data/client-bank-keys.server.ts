@@ -1,7 +1,7 @@
 /**
  * SERVER-ONLY — این فایل هرگز نباید به Bundle کلاینت import شود (R-036/R-025).
  *
- * تولیدشده توسط scripts/generate-answer-key-registry.mts در 2026-11-09T22:47:12.293Z
+ * تولیدشده توسط scripts/generate-answer-key-registry.mts در 2026-12-06T10:18:15.758Z
  * منبع حقیقت کلیدها همان بانک‌های src/data است؛ این فایل فقط کلید را نگه می‌دارد.
  * Canaryها برای تست SEC-010 (اسکن Bundle) به‌صورت ثابت تولید می‌شوند.
  *
@@ -174,260 +174,189 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "stats.anova#conceptCheck", bank: "konkorData", correctOption: 0, explanation: "درجه آزادی بین‌گروهی $k - 1 = 4 - 1 = 3$ و درجه آزادی درون‌گروهی $n - k = 24 - 4 = 20$ است.", trapNote: "" },
   { id: "stats.regression#conceptCheck", bank: "konkorData", correctOption: 0, explanation: "طبق رابطه $DW \\approx 2(1 - \\rho)$، با قرار دادن $\\rho = 0.8$ مقدار $DW \\approx 2(0.2) = 0.4$ به دست می‌آید.", trapNote: "" },
   { id: "stats.scales#conceptCheck", bank: "konkorData", correctOption: 0, explanation: "نسبت گرفتن و تقسیم بر میانگین نیازمند صفر مطلق است که تنها در مقیاس نسبتی وجود دارد.", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * تست‌های تألیفی فصل‌ها (q.auth.*) — «هیچ فصل بدون سؤال».
-   * این مدخل‌ها به‌صورت دستی به رجیستری اضافه شده‌اند؛ کلید آن‌ها هرگز در
-   * بانک کلاینت (src/data/chapterAuthoredQuestions.ts) نبوده است، پس
-   * بازتولید با generate-answer-key-registry.mts این مدخل‌ها را از دست
-   * نمی‌دهد ولی این بلوک را مرتب نمی‌کند. جایگاه گزینهٔ صحیح با جای‌گردی
-   * قطعی بر پایهٔ شناسه (scripts/rotate-authored-options.mts) پراکنده شده است.
-   * ------------------------------------------------------------------ */
-
-  // بازاریابی — فصل ۱
   { id: "q.auth.kotler.1.1", bank: "konkorData", correctOption: 2, explanation: "تقاضای نامنظم (فصلی) با بازاریابی هم‌زمان‌سازی یا تعادل‌بخشی زمانی پاسخ می‌گیرد؛ تثبیتی برای تقاضای کامل، تبدیلی برای تقاضای منفی و ضدّی برای تقاضای ناسالم است.", trapNote: "جفت‌کردن استراتژی با حالت تقاضای اشتباه، دام پرتکرار کنکور است." },
   { id: "q.auth.kotler.1.2", bank: "konkorData", correctOption: 3, explanation: "بازاریابی کل‌نگر چهار جزء دارد: رابطه‌مند، یکپارچه، درونی و عملکردی/اجتماعی. STP و 4P ساختارهای دیگر بازاریابی‌اند، نه اجزای این مفهوم.", trapNote: "" },
   { id: "q.auth.kotler.1.3", bank: "konkorData", correctOption: 0, explanation: "لویت «نزدیک‌بینی بازاریابی» را در فلسفهٔ تولید تعریف می‌کند: عشق به محصول، نیاز واقعی بازار را پنهان می‌کند.", trapNote: "فلسفهٔ محصول هم خطر مشابه دارد اما خطای کلاسیک لویت به فلسفهٔ تولید گره خورده است." },
-  // بازاریابی — فصل ۸
   { id: "q.auth.kotler.8.1", bank: "konkorData", correctOption: 1, explanation: "کانال سطح صفر یعنی فروش مستقیم تولیدکننده به مصرف‌کنندهٔ نهایی بدون هیچ واسطه؛ خرده‌فروش در سطح ۱ و خرده‌فروش + عمده‌فروش در سطح ۲ است.", trapNote: "شمارش سطح کانال بر پایهٔ تعداد واسطه‌هاست، نه تعداد فروش‌ها." },
   { id: "q.auth.kotler.8.2", bank: "konkorData", correctOption: 2, explanation: "کارکردهای کانال توزیع عبارت‌اند از: مذاکره، توزیع فیزیکی، تأمین مالی و پذیرش ریسک. گزینه‌های دیگر فهرست STP، ابزارهای ترویج و فعالیت‌های تولیدی‌اند.", trapNote: "" },
   { id: "q.auth.kotler.8.3", bank: "konkorData", correctOption: 3, explanation: "تمرکز ترویج بر مصرف‌کنندهٔ نهایی برای کشف سفارش از واسطه‌ها، استراتژی کششی است؛ فشاری یعنی فشار بر واسطه‌ها برای انبار و پخش محصول.", trapNote: "جهت جریان ترویج را با جهت جریان محصول اشتباه نگیرید." },
-  // بازاریابی — فصل ۹
   { id: "q.auth.kotler.9.1", bank: "konkorData", correctOption: 2, explanation: "تبلیغات برای آگاهی‌سازی گسترده و هم‌زمان مناسب است اما کنترل کم بر پیام دارد؛ فروش شخصی کنترل بالا با گسترهٔ کم دارد.", trapNote: "" },
   { id: "q.auth.kotler.9.2", bank: "konkorData", correctOption: 3, explanation: "روش هدف و وظیفه: تعریف هدف ترویجی ← تعیین وظایف لازم ← برآورد هزینهٔ وظایف. درصد فروش، رقابتی و مازاد روش‌های دیگر بودجه‌بندی‌اند.", trapNote: "" },
   { id: "q.auth.kotler.9.3", bank: "konkorData", correctOption: 0, explanation: "AIDA ترتیب توجه (Attention)، علاقه (Interest)، تمایل (Desire) و اقدام (Action) است.", trapNote: "" },
-  // بازاریابی — فصل ۱۰
   { id: "q.auth.kotler.10.1", bank: "konkorData", correctOption: 2, explanation: "تفکیک‌ناپذیری یعنی تولید و مصرف خدمت هم‌زمان رخ می‌دهند. تغییرپذیری = نوسان کیفیت، فناپذیری = نبود انبارش، ناملموسی = دیده‌نشدن خدمت.", trapNote: "چهار ویژگی خدمات را با تعریف یک‌به‌یک وصل کنید، نه با حافظهٔ عمومی." },
   { id: "q.auth.kotler.10.2", bank: "konkorData", correctOption: 3, explanation: "شکاف ۱ فاصلهٔ میان انتظار واقعی مشتری و درک مدیریت از آن انتظار است؛ شکاف ۵ فاصلهٔ میان خدمت ادراک‌شده و مورد انتظار مشتری است.", trapNote: "" },
   { id: "q.auth.kotler.10.3", bank: "konkorData", correctOption: 0, explanation: "CLV مجموع حاشیهٔ سود یک مشتری در کل طول رابطه منهای هزینهٔ جذب و نگهداشت اوست؛ فرمول کتاب: $CLV \\approx$ (حاشیه × عمر) − هزینهٔ جذب.", trapNote: "" },
-  // زبان — فصل ۲
   { id: "q.auth.eng.2.1", bank: "konkorData", correctOption: 0, explanation: "ترکیب ثابت درست «meet a deadline» است؛ «catch»، «win» و «succeed» با deadline هم‌نشینی ندارند.", trapNote: "گزینه‌های هم‌معنا با حرف اضافه یا فعل متفاوت، شایع‌ترین دام زبان تخصصی است." },
   { id: "q.auth.eng.2.2", bank: "konkorData", correctOption: 1, explanation: "«phase out» یعنی حذف تدریجی؛ «roll out» گسترش، «scale up» مقیاس‌دادن و «break even» سربه‌سر شدن است.", trapNote: "" },
   { id: "q.auth.eng.2.3", bank: "konkorData", correctOption: 2, explanation: "«bear the cost» به معنای متقبل شدن و بر عهده گرفتن هزینه است، نه معنای لفظی حمل.", trapNote: "" },
-  // زبان — فصل ۳
   { id: "q.auth.eng.3.1", bank: "konkorData", correctOption: 1, explanation: "قید «since» با حال کامل می‌آید: «has expanded». حال استمراری با currently/at present و گذشتهٔ کامل با by the time هم‌نشین است.", trapNote: "انتخاب زمان از قیدهای کلیدی را با حفظ‌کردن شکل فعل اشتباه نگیرید." },
   { id: "q.auth.eng.3.2", bank: "konkorData", correctOption: 2, explanation: "«the number of» مفرد می‌گیرد و «a number of» جمع؛ همچنین در «neither … nor» فعل با نزدیک‌ترین فاعل تطبیق می‌یابد، پس «the CEO was informed» درست است.", trapNote: "" },
   { id: "q.auth.eng.3.3", bank: "konkorData", correctOption: 3, explanation: "در ساختار «neither … nor» فعل مطابق فاعل نزدیک‌تر به خود (دومین فاعل) صرف می‌شود.", trapNote: "" },
-  // زبان — فصل ۴
   { id: "q.auth.eng.4.1", bank: "konkorData", correctOption: 2, explanation: "شروع جمله با قید منفی «Rarely» وارونگی را الزامی می‌کند: کمکی پیش از فاعل، «has the market seen». پس از وارونگی، فعل اصلی به شکل پایه برمی‌گردد.", trapNote: "دوگانه‌کردن وارونگی و تغییر زمان فعل اصلی، دام رایج است." },
   { id: "q.auth.eng.4.2", bank: "konkorData", correctOption: 3, explanation: "ساختار ثابت «No sooner … than» است؛ «when» و «that» جای «than» را نمی‌گیرند.", trapNote: "" },
   { id: "q.auth.eng.4.3", bank: "konkorData", correctOption: 0, explanation: "شکل درست: «Not only did they miss the deadline, but they also lost the client.» — کمکی «did» پیش از فاعل و فعل اصلی در شکل پایه می‌آید.", trapNote: "" },
-  // زبان — فصل ۶
   { id: "q.auth.eng.6.1", bank: "konkorData", correctOption: 0, explanation: "در انگلیسی آکادمیک «data» جمع «datum» است و فعل جمع می‌گیرد: «The data were collected».", trapNote: "در انگلیسی عمومی حالت مفرد رایج است اما متن آکادمیک کنکور جمع را می‌پذیرد." },
   { id: "q.auth.eng.6.2", bank: "konkorData", correctOption: 1, explanation: "در نقل قول غیرمستقیم زمان فعل یک پله به عقب می‌رود و قید زمان هم تغییر می‌کند: «she was busy that day».", trapNote: "جابه‌جایی هم‌زمان فعل و قید زمان را فراموش نکنید." },
   { id: "q.auth.eng.6.3", bank: "konkorData", correctOption: 2, explanation: "افعال گزارشی مانند claim، argue و suggest ساختار «that-clause» می‌پذیرند: «The authors claim that…».", trapNote: "" },
-  // زبان — فصل ۷
   { id: "q.auth.eng.7.1", bank: "konkorData", correctOption: 1, explanation: "گام اول کلوز، خواندن کل پاراگراف برای تشخیص موضوع است؛ بعد نوع کلمهٔ هر جای خالی و سپس حذف گزینه.", trapNote: "پر کردن جای خالی‌ها پیش از خواندن متن، خطای ترتیب است." },
   { id: "q.auth.eng.7.2", bank: "konkorData", correctOption: 2, explanation: "نوع کلمهٔ لازم از جایگاه دستوری جای خالی در جمله تعیین می‌شود: اسم، فعل، صفت یا حرف اضافه.", trapNote: "" },
   { id: "q.auth.eng.7.3", bank: "konkorData", correctOption: 3, explanation: "شایع‌ترین دام، گزینه‌های هم‌معنا با حرف اضافهٔ متفاوت است؛ هم‌نشینی واژه‌ها را بسنجید.", trapNote: "" },
-  // زبان — فصل ۹
   { id: "q.auth.eng.9.1", bank: "konkorData", correctOption: 3, explanation: "عنوان خوب کل متن را می‌پوشاند؛ عنوانی که فقط یک جزئیات را بازتاب دهد حذف می‌شود.", trapNote: "گزینهٔ «فقط یک جزئیات» در سؤال عنوان، دام ثابت است." },
   { id: "q.auth.eng.9.2", bank: "konkorData", correctOption: 0, explanation: "ایدهٔ اصلی معمولاً در جملهٔ اول یا آخر پاراگراف قرار دارد.", trapNote: "" },
   { id: "q.auth.eng.9.3", bank: "konkorData", correctOption: 1, explanation: "قیدهای ارزشی مانند «unfortunately» نگرش منفی نویسنده را نشان می‌دهند؛ «surprisingly» تعجب و «arguably» تردید می‌رسانند.", trapNote: "" },
-  // تئوری‌های مدیریت — فصل ۱
   { id: "q.auth.th.1.1", bank: "konkorData", correctOption: 1, explanation: "بوروکراسی وبر بر اقتدار قانونی-عقلایی بنا شده است؛ اقتدار سنتی بر سنت و کاریزماتیک بر ویژگی‌های شخصی رهبر استوار است.", trapNote: "سه نوع اقتدار وبر را با ویژگی‌های بوروکراسی قاطی نکنید." },
   { id: "q.auth.th.1.2", bank: "konkorData", correctOption: 2, explanation: "ترتیب تاریخی: کلاسیک ← نئوکلاسیک (هاثورن و روابط انسانی) ← کمی ← سیستمی ← اقتضایی.", trapNote: "جایگاه مکتب کمی میان نئوکلاسیک و سیستمی، دام پرتکرار است." },
   { id: "q.auth.th.1.3", bank: "konkorData", correctOption: 3, explanation: "ویژگی‌های بوروکراسی وبر: تقسیم کار، سلسله‌مراتب، قواعد مکتوب و غیرشخصی بودن.", trapNote: "" },
-  // تئوری‌های مدیریت — فصل ۳
   { id: "q.auth.th.3.1", bank: "konkorData", correctOption: 3, explanation: "سایمون عقلانیت انسان را محدود می‌داند و مدیر به‌جای بهینه‌یابی، گزینهٔ رضایت‌بخش را انتخاب می‌کند؛ این پایهٔ مدل رفتاری (اداری) است.", trapNote: "«رضایت‌بخشی» (satisficing) را با «بهینه‌یابی» مدل عقلایی اشتباه نگیرید." },
   { id: "q.auth.th.3.2", bank: "konkorData", correctOption: 0, explanation: "MBO یعنی هدف‌گذاری مشترک مدیر و کارمند و سنجش عملکرد بر اساس همان اهداف؛ مدیریت بر پایهٔ استثنا و سناریو ابزارهای دیگر برنامه‌ریزی‌اند.", trapNote: "" },
   { id: "q.auth.th.3.3", bank: "konkorData", correctOption: 1, explanation: "نخستین گام مدل عقلایی، شناخت و تعریف مسئله است؛ سپس معیارها، وزن‌دهی، تولید و انتخاب گزینه و اجرا.", trapNote: "" },
-  // تئوری‌های مدیریت — فصل ۴
   { id: "q.auth.th.4.1", bank: "konkorData", correctOption: 0, explanation: "سه بُعد ساختار از دید رابینز: پیچیدگی، رسمیت و تمرکز. اندازه، فناوری و محیط عوامل اقتضایی‌اند، نه ابعاد ساختار.", trapNote: "" },
   { id: "q.auth.th.4.2", bank: "konkorData", correctOption: 1, explanation: "در ادهوکراسی مینتزبرگ مکانیزم غالب هماهنگی متقابل است؛ نظارت مستقیم ساختار ساده و استانداردسازی کار ماشین‌بنیاد را می‌سازد.", trapNote: "مکانیزم غالب هر پیکربندی را با مکانیزم‌های حاشیه‌ای اشتباه نگیرید." },
   { id: "q.auth.th.4.3", bank: "konkorData", correctOption: 2, explanation: "تفکیک افقی یعنی تقسیم کار در سطح وظایف و تخصص‌ها؛ عمودی یعنی تفکیک قدرت در سطوح سلسله‌مراتب و فضایی یعنی پراکندگی جغرافیایی.", trapNote: "" },
-  // تئوری‌های مدیریت — فصل ۶
   { id: "q.auth.th.6.1", bank: "konkorData", correctOption: 2, explanation: "سه سطح شاین: مصنوعات (مشاهده‌پذیر)، ارزش‌های حمایت‌شده و فرض‌های بنیادین (ناخودآگاه).", trapNote: "" },
   { id: "q.auth.th.6.2", bank: "konkorData", correctOption: 3, explanation: "فرض‌های بنیادین ناخودآگاه و تغییرناپذیرترین لایه‌اند؛ مصنوعات و ارزش‌های اعلام‌شده آسان‌تر تغییر می‌کنند.", trapNote: "سطح عمیق‌تر فرهنگ، دشوارتر برای تغییر است." },
   { id: "q.auth.th.6.3", bank: "konkorData", correctOption: 0, explanation: "چارچوب ارزش‌های رقابتی چهار فرهنگ دارد: قبیله‌ای، ادهوکراسی، بازاری و سلسله‌مراتبی.", trapNote: "" },
-  // تئوری‌های مدیریت — فصل ۷
   { id: "q.auth.th.7.1", bank: "konkorData", correctOption: 3, explanation: "حقوق و شرایط کاری عوامل بهداشتی‌اند: نارضایتی را می‌کاهند اما رضایت و انگیزهٔ واقعی نمی‌سازند؛ انگیزاننده‌ها پیشرفت، قدردانی و مسئولیت‌اند.", trapNote: "نکتهٔ کنکوری هرزبرگ: رضایت و نارضایتی دو پیوستار جدا هستند، نه دو سر یک پیوستار." },
   { id: "q.auth.th.7.2", bank: "konkorData", correctOption: 0, explanation: "آدامز مقایسهٔ نسبت «داده/ستانده» فرد با نسبت دیگران را هستهٔ انگیزش می‌داند؛ بی‌برابری به کاهش یا افزایش تلاش می‌انجامد.", trapNote: "" },
   { id: "q.auth.th.7.3", bank: "konkorData", correctOption: 1, explanation: "مؤلفه‌های وروم: انتظار (تلاش به عملکرد)، وسیله (عملکرد به پاداش) و ارزش (جذابیت پاداش).", trapNote: "" },
-  // تئوری‌های مدیریت — فصل ۸
   { id: "q.auth.th.8.1", bank: "konkorData", correctOption: 0, explanation: "هرسی و بلانچارد سبک رهبری را بر پایهٔ بلوغ (آمادگی) پیرو تعیین می‌کنند: دستوری، مشورتی، مشارکتی و تفویضی.", trapNote: "" },
   { id: "q.auth.th.8.2", bank: "konkorData", correctOption: 1, explanation: "رهبری تعاملی بر تبادل پاداش در برابر عملکرد تکیه دارد؛ تحول‌آفرین با چشم‌انداز و انگیزش فراتر از منافع فردی عمل می‌کند.", trapNote: "تفکیک بس و آوولیو بین دو سبک، سؤال پرتکرار است." },
   { id: "q.auth.th.8.3", bank: "konkorData", correctOption: 2, explanation: "کنترل موقعیتی فیدلر از سه عنصر ساخته می‌شود: روابط رهبر-عضو، ساختار وظیفه و قدرت جایگاه.", trapNote: "" },
-  // تئوری‌های مدیریت — فصل ۹
   { id: "q.auth.th.9.1", bank: "konkorData", correctOption: 1, explanation: "ترتیب تاکمن: تشکیل، طوفانی، هنجارسازی، اجرا و در پایان انحلال.", trapNote: "جای‌به‌جایی مراحل طوفانی و هنجارسازی دام رایج است." },
   { id: "q.auth.th.9.2", bank: "konkorData", correctOption: 2, explanation: "همکاری راه‌حل برد-برد با تمرکز بر منافع هر دو طرف است؛ سازش راه‌حل میانه، رقابت برد-باخت و اجتناب باخت-باخت است.", trapNote: "" },
   { id: "q.auth.th.9.3", bank: "konkorData", correctOption: 3, explanation: "شبکهٔ غیررسمی مکمل ارتباط رسمی و مسیر سریع انتقال اطلاعات است؛ کنترل کامل آن ممکن نیست و شایعه بخشی از طبیعت آن است.", trapNote: "" },
-  // اقتصاد — فصل ۱
   { id: "q.auth.econ.1.1", bank: "konkorData", correctOption: 2, explanation: "درآمد مصرف‌کننده عامل تعیین‌کنندهٔ تقاضاست و منحنی را جابه‌جا می‌کند؛ تغییر قیمت خود کالا فقط حرکت روی منحنی است.", trapNote: "تفکیک «حرکت روی منحنی» و «جابه‌جایی منحنی» پرتکرارترین دام این فصل است." },
   { id: "q.auth.econ.1.2", bank: "konkorData", correctOption: 3, explanation: "سقف قیمت زیر تعادل مقدار تقاضا را بالا و عرضه را پایین می‌برد: کمبود و صف.", trapNote: "سقف قیمت فقط زیر تعادل اثر می‌گذارد؛ کف قیمت فقط بالای تعادل." },
   { id: "q.auth.econ.1.3", bank: "konkorData", correctOption: 0, explanation: "کف قیمت بالای تعادل عرضه را افزایش و تقاضا را کاهش می‌دهد: مازاد عرضه؛ نمونهٔ کلاسیک، حداقل دستمزد است.", trapNote: "" },
-  // اقتصاد — فصل ۶
   { id: "q.auth.econ.6.1", bank: "konkorData", correctOption: 3, explanation: "در رقابت انحصاری منحنی تقاضای شیب‌دار بنگاه در سمت چپ حداقل میانگین هزینه با AC مماس می‌شود؛ همین فاصله ظرفیت مازاد می‌سازد.", trapNote: "" },
   { id: "q.auth.econ.6.2", bank: "konkorData", correctOption: 0, explanation: "منحنی تقاضای شکسته یعنی رقبا با کاهش قیمت همراهی می‌کنند اما با افزایش قیمت نه؛ نتیجه، قیمت رقیب و سقف شدید درآمد از کاهش قیمت است.", trapNote: "جهت همراهی رقبا در دو نیمهٔ منحنی را معکوس نگفته باشید." },
   { id: "q.auth.econ.6.3", bank: "konkorData", correctOption: 1, explanation: "تعادل نش یعنی هیچ بازیگری با انحراف یک‌طرفه از استراتژی خود بهبودی نمی‌یابد؛ برخلاف نتیجهٔ همکاری کامل، سود بازیگران می‌تواند صفر نباشد.", trapNote: "" },
-  // اقتصاد — فصل ۹
   { id: "q.auth.econ.9.1", bank: "konkorData", correctOption: 2, explanation: "شوک منفی عرضه، AS را به چپ می‌برد: قیمت بالا و تولید پایین هم‌زمان، یعنی رکود تورمی.", trapNote: "شوک تقاضا و شوک عرضه پیامدهای معکوس بر قیمت و تولید دارند." },
   { id: "q.auth.econ.9.2", bank: "konkorData", correctOption: 3, explanation: "فیلیپس بلندمدت عمودی در نرخ طبیعی بیکاری است؛ بنا بر انتظارات عقلایی، بده‌بستان تورم-بیکاری در بلندمدت از بین می‌رود.", trapNote: "" },
   { id: "q.auth.econ.9.3", bank: "konkorData", correctOption: 0, explanation: "بیکاری ادواری از افت تقاضای کل در دورهٔ رکود می‌آید؛ اصطکاکی از جست‌وجوی شغل و ساختاری از ناهماهنگی مهارت‌ها.", trapNote: "" },
-  // ریاضی و آمار — فصل ۳
   { id: "q.auth.math.3.1", bank: "konkorData", correctOption: 1, explanation: "سود بیشینه در شرط مرتبهٔ اول $\\pi' = MR - MC = 0$ یعنی $MR = MC$ و با آزمون مرتبهٔ دوم تأیید می‌شود؛ $MR = 0$ فقط بیشینهٔ درآمد است.", trapNote: "بیشینهٔ درآمد و بیشینهٔ سود نقطهٔ یکسانی ندارند." },
   { id: "q.auth.math.3.2", bank: "konkorData", correctOption: 2, explanation: "قانون تقاضا رابطهٔ معکوس قیمت و مقدار را می‌دهد، پس $dQ/dP < 0$ و کشش قیمتی برای کالای معمولی منفی است.", trapNote: "" },
   { id: "q.auth.math.3.3", bank: "konkorData", correctOption: 3, explanation: "مشتق لگاریتمی برای توابعی که متغیر هم در پایه و هم در توان دارند (مانند $y = x^x$) کاربرد اصلی دارد.", trapNote: "" },
-  // ریاضی و آمار — فصل ۴
   { id: "q.auth.math.4.1", bank: "konkorData", correctOption: 2, explanation: "هزینهٔ کل، انتگرال نامعین هزینهٔ نهایی است و ثابت انتگرال‌گیری با هزینهٔ ثابت تعیین می‌شود.", trapNote: "فراموش کردن ثابت هزینهٔ ثابت، خطای رایج است." },
   { id: "q.auth.math.4.2", bank: "konkorData", correctOption: 3, explanation: "مازاد مصرف‌کننده سطح زیر منحنی تقاضا تا قیمت بازار منابر پرداخت واقعی مصرف‌کننده است.", trapNote: "" },
   { id: "q.auth.math.4.3", bank: "konkorData", correctOption: 0, explanation: "قاعدهٔ توان انتگرال: $\\int x^n dx = x^{n+1}/(n+1) + C$ برای $n \\neq -1$؛ حالت استثنا $n = -1$ به $\\ln|x|$ می‌رسد.", trapNote: "استثنای $n = -1$ را با قاعدهٔ توان اشتباه نگیرید." },
-  // ریاضی و آمار — فصل ۸
   { id: "q.auth.math.8.1", bank: "konkorData", correctOption: 2, explanation: "پواسون تعداد رخداد در واحد زمان با نرخ ثابت را مدل می‌کند؛ دوجمله‌ای تعداد موفقیت در تعداد ثابت آزمایش است.", trapNote: "معیار انتخاب: نرخ رخداد ← پواسون، تعداد آزمایش ثابت ← دوجمله‌ای." },
   { id: "q.auth.math.8.2", bank: "konkorData", correctOption: 3, explanation: "دوجمله‌ای سه شرط دارد: تعداد آزمایش ثابت، دو حالت بودن هر آزمایش و استقلال با احتمال موفقیت ثابت.", trapNote: "" },
   { id: "q.auth.math.8.3", bank: "konkorData", correctOption: 0, explanation: "استانداردسازی $Z = (X - \\mu)/\\sigma$ هر توزیع نرمال را به نرمال استاندارد می‌برد تا از جدول Z استفاده شود.", trapNote: "" },
-  // مدیریت اسلامی — فصل ۲
   { id: "q.auth.isl.2.1", bank: "konkorData", correctOption: 2, explanation: "سه لایهٔ نظام ارزش‌ها: اعتقادی (بنیاد)، اخلاقی (میانجی) و رفتاری (خروجی عملی).", trapNote: "" },
   { id: "q.auth.isl.2.2", bank: "konkorData", correctOption: 3, explanation: "نیت مبنای ارزش‌گذاری عمل است؛ «اعمال به نیت‌هاست» یعنی ارزش هر رفتار از نیت فاعل می‌آید، نه فقط از ظاهر آن.", trapNote: "" },
   { id: "q.auth.isl.2.3", bank: "konkorData", correctOption: 0, explanation: "انسان دو بعدی یعنی نظام انگیزش و کنترل باید هم نیازهای مادی و هم نیازهای معنوی را پوشش دهد؛ حذف یکی از دو بعد، الگو را ناقص می‌کند.", trapNote: "" },
-  // مدیریت اسلامی — فصل ۳
   { id: "q.auth.isl.3.1", bank: "konkorData", correctOption: 3, explanation: "الگوی قرآنی «وشاورهم فی الامر، فاذا عزمت فتوکل» یعنی مشورت انجام می‌شود اما عزم و مسئولیت تصمیم نهایی با مدیر است و سپس توکل.", trapNote: "مشورت جایگزین مسئولیت مدیر نمی‌شود؛ دام سؤال‌های کنکور همین است." },
   { id: "q.auth.isl.3.2", bank: "konkorData", correctOption: 0, explanation: "برنامه‌ریزی اسلامی بر سه پایه استوار است: شناخت واقعیت، هدف‌گذاری ارزشی و مشورت.", trapNote: "" },
   { id: "q.auth.isl.3.3", bank: "konkorData", correctOption: 1, explanation: "توکل پس از تدبیر و تلاش معنا دارد و جایگزین برنامه‌ریزی نیست؛ توکل بدون تدبیر، تفویض مسئولیت به سرنوشت است.", trapNote: "" },
-  // مدیریت اسلامی — فصل ۴
   { id: "q.auth.isl.4.1", bank: "konkorData", correctOption: 0, explanation: "«تکلیف به قدر وسع» یعنی مسئولیت هر فرد متناسب با توان او تعیین می‌شود؛ بار مساوی یا سلیقه‌ای ناعادلانه است.", trapNote: "" },
   { id: "q.auth.isl.4.2", bank: "konkorData", correctOption: 1, explanation: "سپردن مسئولیت بر اصل شایستگی و امانت‌داری استوار است؛ قدمت، رابطه یا قرعه ملاک نیستند.", trapNote: "" },
   { id: "q.auth.isl.4.3", bank: "konkorData", correctOption: 2, explanation: "وحدت فرماندهی با پرهیز از تضاد مراجع دستور هم‌سو است و در بستر اخوت و پرهیز از تکبر مدیریتی معنا می‌یابد، نه استبداد و نه حذف سلسله‌مراتب.", trapNote: "" },
-  // مدیریت اسلامی — فصل ۵
   { id: "q.auth.isl.5.1", bank: "konkorData", correctOption: 1, explanation: "سیرهٔ علوی گزینش کارگزار را بر صلاحیت علمی و اخلاقی (اقوی و امین) بنا می‌کند.", trapNote: "دو رکن قدرت و امانت را با یکدیگر جایگزین نکنید." },
   { id: "q.auth.isl.5.2", bank: "konkorData", correctOption: 2, explanation: "مزد پیش از کار اضطراب معیشت کارگزار را از بین می‌برد و تمرکز و اثربخشی او را بالا می‌برد؛ این توصیهٔ عملی نامهٔ مالک اشتر است.", trapNote: "" },
   { id: "q.auth.isl.5.3", bank: "konkorData", correctOption: 3, explanation: "تکلیف مالایطاق یعنی سپردن کاری فراتر از توان فرد و در الگوی اسلامی ممنوع است؛ افزایش تدریجی بار آموزشی با آن فرق دارد.", trapNote: "" },
-  // مدیریت اسلامی — فصل ۶
   { id: "q.auth.isl.6.1", bank: "konkorData", correctOption: 2, explanation: "انگیزش اسلامی ترکیبی است: پاداش مادی مشروع در کنار انگیزهٔ معنوی مانند رضایت الهی و پاداش اخروی.", trapNote: "تک‌بعدی دیدن انگیزش (فقط مادی یا فقط معنوی) نقد اصلی الگوی اسلامی است." },
   { id: "q.auth.isl.6.2", bank: "konkorData", correctOption: 3, explanation: "نقد اصلی این است که نظریه‌های صرفاً مادی، بعد معنوی و دو بعدی بودن انسان را نادیده می‌گیرند.", trapNote: "" },
   { id: "q.auth.isl.6.3", bank: "konkorData", correctOption: 0, explanation: "رهبر با الگو بودن عملی و پرورش انگیزهٔ معنوی، در کنار جبران خدمات عادلانه، انگیزه می‌سازد؛ پاداش صرف جدولی کافی نیست.", trapNote: "" },
-  // مدیریت اسلامی — فصل ۷
   { id: "q.auth.isl.7.1", bank: "konkorData", correctOption: 3, explanation: "صفات رهبر در مدیریت اسلامی: عدالت، تقوا، علم، شجاعت و رفق و مدارا.", trapNote: "" },
   { id: "q.auth.isl.7.2", bank: "konkorData", correctOption: 0, explanation: "نامهٔ مالک اشتر بر انتخاب کارگزار شایسته، نظارت مستمر بر او، رفق به رعیت و پرهیز از استبداد در رأی تأکید دارد.", trapNote: "این نامه سند اصلی سؤال‌های سیرهٔ علوی در کنکور است." },
   { id: "q.auth.isl.7.3", bank: "konkorData", correctOption: 1, explanation: "رهبری خدمتگزار محورش خدمت به رعیت و پاسخگویی است؛ رهبری قدرت‌محور منفعت و حفظ اقتدار شخصی را می‌جوید.", trapNote: "" },
-  // تحقیق در عملیات — فصل ۲
   { id: "q.auth.or.2.1", bank: "konkorData", correctOption: 3, explanation: "اگر خط هم‌مقدار موازی با یک ضلع ناحیهٔ شدنی باشد، همهٔ نقاط آن ضلع بهینه‌اند: جواب بهینهٔ چندگانه. باز بودن ناحیه در جهت بهبود یعنی جواب نامحدود و نابرآورده‌شدن قیود یعنی ناشدنی.", trapNote: "سه حالت خاص «چندگانه، نامحدود، ناشدنی» را با نشانهٔ ترسیمی هرکدام جدا نگه دارید." },
   { id: "q.auth.or.2.2", bank: "konkorData", correctOption: 0, explanation: "جواب نامحدود یعنی ناحیهٔ شدنی در جهت بهبود تابع هدف باز است و مقدار بهینه بدون کران بالا می‌رود.", trapNote: "" },
   { id: "q.auth.or.2.3", bank: "konkorData", correctOption: 1, explanation: "قید غیرفعال در جواب بهینه مازاد دارد و قیمت سایهٔ آن صفر است؛ افزایش سمت راست آن مقدار بهینه را تغییر نمی‌دهد.", trapNote: "" },
-  // تحقیق در عملیات — فصل ۵
   { id: "q.auth.or.5.1", bank: "konkorData", correctOption: 2, explanation: "در بازهٔ مجاز تغییر ضریب تابع هدف یک متغیر پایه، جواب بهینه (ترکیب متغیرهای پایه) ثابت می‌ماند و فقط مقدار بهینه تغییر می‌کند.", trapNote: "بیرون از بازه، جواب پایه عوض می‌شود و بازمحاسبهٔ کامل لازم است." },
   { id: "q.auth.or.5.2", bank: "konkorData", correctOption: 3, explanation: "هزینهٔ کاهش‌یافتهٔ متغیر غیرپایه می‌گوید ورود یک واحد از آن تابع هدف را چقدر تغییر می‌دهد؛ تا وقتی مثبت است، ورود صرفه ندارد.", trapNote: "" },
   { id: "q.auth.or.5.3", bank: "konkorData", correctOption: 0, explanation: "تغییر سمت راست بیرون از بازهٔ مجاز، پایهٔ جواب را می‌شکند و بازمحاسبهٔ کامل (دومرحله‌ای یا M بزرگ) لازم است؛ تغییر متناسب فقط درون بازه معتبر است.", trapNote: "" },
-  // تحقیق در عملیات — فصل ۷
   { id: "q.auth.or.7.1", bank: "konkorData", correctOption: 0, explanation: "در $t_e = (a + 4m + b)/6$ برآورد محتمل وزن ۴ دارد و خوش‌بینانه و بدبینانه هرکدام وزن ۱.", trapNote: "" },
   { id: "q.auth.or.7.2", bank: "konkorData", correctOption: 1, explanation: "مسیر بحرانی طولانی‌ترین مسیر شبکه از مبدأ به مقصد است و همهٔ فعالیت‌هایش شناوری صفر دارند.", trapNote: "مسیر بحرانی با «کوتاه‌ترین مسیر دایکسترا» اشتباه گرفته می‌شود." },
   { id: "q.auth.or.7.3", bank: "konkorData", correctOption: 2, explanation: "شناوری کل صفر یعنی هیچ حاشیهٔ تأخیری نیست؛ هر روز تأخیر در آن فعالیت، کل پروژه را به همان اندازه عقب می‌اندازد.", trapNote: "" },
-  // تحقیق در عملیات — فصل ۸
   { id: "q.auth.or.8.1", bank: "konkorData", correctOption: 1, explanation: "متغیر صفر-یک برای تصمیم «انجام بده یا نکن» است؛ انتخاب پروژه، احداث کارخانه و محدودیت‌های منطقی اگر-آنگاه با آن مدل می‌شود.", trapNote: "" },
   { id: "q.auth.or.8.2", bank: "konkorData", correctOption: 2, explanation: "در برنامه‌ریزی آرمانی به‌جای بهینه‌سازی یک هدف، مجموع انحراف‌های وزنی از آرمان‌ها کمینه می‌شود؛ اولویت‌بندی اهداف در تابع هدف می‌آید.", trapNote: "GP اهداف را حذف نمی‌کند؛ فاصلهٔ رسیدن به آن‌ها را کمینه می‌کند." },
   { id: "q.auth.or.8.3", bank: "konkorData", correctOption: 3, explanation: "گرد کردن جواب LP ممکن است نشدنی یا غیربهینه باشد؛ روش‌های صحیح شاخه و کران یا برش گوموری‌اند.", trapNote: "" },
-  // تحقیق در عملیات — مهرگان فصل ۱
   { id: "q.auth.meh.1.1", bank: "konkorData", correctOption: 3, explanation: "قید «≥» با کم و کسر متغیر مازاد و افزودن متغیر مصنوعی به تساوی می‌رسد؛ قید «≤» فقط متغیر کمبود مثبت لازم دارد.", trapNote: "تفکیک متغیر کمبود، مازاد و مصنوعی بر پایهٔ جهت قید، پرتکرار است." },
   { id: "q.auth.meh.1.2", bank: "konkorData", correctOption: 0, explanation: "متغیر آزاد به تفاضل دو متغیر نامنفی تبدیل می‌شود: $x = x^+ - x^-$ با $x^+, x^- \\ge 0$.", trapNote: "" },
   { id: "q.auth.meh.1.3", bank: "konkorData", correctOption: 1, explanation: "متغیر کمبود جزء سود نیست و با ضریب صفر در تابع هدف بیشینه وارد می‌شود.", trapNote: "" },
-  // تحقیق در عملیات — مهرگان فصل ۷
   { id: "q.auth.meh.7.1", bank: "konkorData", correctOption: 1, explanation: "دایکسترا کوتاه‌ترین مسیر را با وزن‌های غیرمنفی حل می‌کند؛ وزن منفی الگوریتم را می‌شکند.", trapNote: "شرط غیرمنفی بودن وزن‌ها در دایکسترا شرط کنکوری است." },
   { id: "q.auth.meh.7.2", bank: "konkorData", correctOption: 2, explanation: "فورد-فولکرسون بیشینه جریان را با افزودن مسیرهای افزایشی تا ناپدید شدن مسیر از مبدأ به مقصد می‌یابد.", trapNote: "" },
   { id: "q.auth.meh.7.3", bank: "konkorData", correctOption: 3, explanation: "کروسکال یال‌ها را به ترتیب وزن صعودی بررسی و انتخاب می‌کند مگر یال دور بسازد؛ پریم با رشد درخت از یک گره کار می‌کند.", trapNote: "تفاوت کروسکال (مرتب‌سازی یال) و پریم (رشد از گره) سؤال پرتکرار است." },
-  // تولید و عملیات — فصل ۲
   { id: "q.auth.pom.2.1", bank: "konkorData", correctOption: 2, explanation: "در $Q^* = \\sqrt{2DS/H}$ نماد D تقاضای سالانه، S هزینهٔ هر بار سفارش و H هزینهٔ نگهداری هر واحد در سال است.", trapNote: "جابه‌جایی D و H در فرمول، خطای محاسباتی رایج است." },
   { id: "q.auth.pom.2.2", bank: "konkorData", correctOption: 3, explanation: "در EOQ بهینه، هزینهٔ سالانهٔ سفارش‌دهی و هزینهٔ سالانهٔ نگهداری برابر می‌شوند و منحنی‌ها در نقطهٔ $Q^*$ یکدیگر را قطع می‌کنند.", trapNote: "" },
   { id: "q.auth.pom.2.3", bank: "konkorData", correctOption: 0, explanation: "EPQ تولید هم‌زمان با مصرف را با عامل $(1 - d/p)$ در مخرج وارد می‌کند؛ نتیجه، اندازهٔ لات بزرگ‌تر از EOQ است.", trapNote: "" },
-  // تولید و عملیات — فصل ۳
   { id: "q.auth.pom.3.1", bank: "konkorData", correctOption: 3, explanation: "ROP بر پایهٔ تقاضای میانگین در طول زمان تأمین به‌علاوهٔ موجودی ایمنی تعیین می‌شود؛ در نقطهٔ رسیدن موجودی به ROP سفارش جدید ثبت می‌شود.", trapNote: "" },
   { id: "q.auth.pom.3.2", bank: "konkorData", correctOption: 0, explanation: "جزء $z\\sigma_d\\sqrt{L}$ موجودی ایمنی برای پوشش نوسان تقاضا در طول زمان تأمین است.", trapNote: "" },
   { id: "q.auth.pom.3.3", bank: "konkorData", correctOption: 1, explanation: "سطح خدمت بالاتر یعنی z بزرگ‌تر (۱٫۲۸ به ۲٫۳۳) و موجودی ایمنی و هزینهٔ نگهداری بیشتر.", trapNote: "" },
-  // تولید و عملیات — فصل ۴
   { id: "q.auth.pom.4.1", bank: "konkorData", correctOption: 0, explanation: "سه ورودی MRP: فهرست مواد (BOM)، وضعیت و سوابق موجودی و برنامهٔ تولید اصلی (MPS).", trapNote: "" },
   { id: "q.auth.pom.4.2", bank: "konkorData", correctOption: 1, explanation: "تقاضای وابسته از BOM و برنامهٔ محصول نهایی مشتق می‌شود؛ تقاضای مستقل با پیش‌بینی آماری برآورد می‌شود.", trapNote: "تفکیک تقاضای مستقل و وابسته سؤال پرتکرار MRP است." },
   { id: "q.auth.pom.4.3", bank: "konkorData", correctOption: 2, explanation: "در سیاست L4L مقدار سفارش هر دوره دقیقاً برابر نیاز خالص همان دوره است؛ هزینهٔ راه‌اندازی بالا و موجودی انبار حداقل می‌ماند.", trapNote: "" },
-  // تولید و عملیات — فصل ۵
   { id: "q.auth.pom.5.1", bank: "konkorData", correctOption: 1, explanation: "EDD (زمان تحویل زودتر اول) حداکثر و میانگین تأخیر نسبت به زمان تحویل را هدف می‌گیرد.", trapNote: "EDD میانگین جریان کار را کمینه نمی‌کند؛ آن کار SPT است." },
   { id: "q.auth.pom.5.2", bank: "konkorData", correctOption: 2, explanation: "SPT میانگین جریان کار (زمان سپری‌شده در سیستم) را کمینه می‌کند و کارهای کوتاه سریع‌تر از سیستم خارج می‌شوند.", trapNote: "" },
   { id: "q.auth.pom.5.3", bank: "konkorData", correctOption: 3, explanation: "در الگوریتم جانسون کم‌ترین زمان پردازش اگر روی ماشین دوم باشد، آن کار در انتهای توالی قرار می‌گیرد؛ روی ماشین اول در ابتدای توالی.", trapNote: "" },
-  // تولید و عملیات — فصل ۶
   { id: "q.auth.pom.6.1", bank: "konkorData", correctOption: 2, explanation: "$C_p$ فقط پراکندگی را نسبت به دامنهٔ مشخصات می‌سنجد؛ $C_{pk}$ با $\\min(USL-\\mu, \\mu-LSL)/3\\sigma$ مرکزیت را هم وارد می‌کند.", trapNote: "برای فرایند غیرمتمرکز $C_{pk} < C_p$ است." },
   { id: "q.auth.pom.6.2", bank: "konkorData", correctOption: 3, explanation: "$C_p = 1$ یعنی پراکندگی فرایند ($6\\sigma$) دقیقاً برابر دامنهٔ مشخصات است؛ هیچ فضا برای نوسان مرکزیت باقی نمی‌ماند.", trapNote: "" },
   { id: "q.auth.pom.6.3", bank: "konkorData", correctOption: 0, explanation: "خطای نوع اول هشدار اصلاح وقتی فرایند در واقع تحت کنترل است؛ خطای دوم ادامهٔ فرایند معیوب بدون هشدار است.", trapNote: "" },
-  // تولید و عملیات — فصل ۹
   { id: "q.auth.pom.9.1", bank: "konkorData", correctOption: 1, explanation: "اثر شلاقی یعنی نوسان تقاضا هرچه به بالادست زنجیره نزدیک‌تر می‌شویم تشدید می‌شود؛ تولیدکننده نوسان شدیدتری از خرده‌فروش می‌بیند.", trapNote: "جهت اثر (پایین‌دست به بالادست) را معکوس نگفته باشید." },
   { id: "q.auth.pom.9.2", bank: "konkorData", correctOption: 2, explanation: "چهار علت شلاقی: پیش‌بینی بر پایهٔ سفارش‌ها، دسته‌بندی سفارش، نوسان قیمت و رفتار بازی/حجم‌دادن به سفارش. گزینهٔ دیگر فهرست راه‌حل‌هاست نه علت‌ها.", trapNote: "" },
   { id: "q.auth.pom.9.3", bank: "konkorData", correctOption: 3, explanation: "در VMI تصمیم سطح و زمان موجودی از خرده‌فروش به تأمین‌کننده منتقل می‌شود و اثر شلاقی را می‌کاهد.", trapNote: "" },
-  // تولید و عملیات — فصل ۱۰
   { id: "q.auth.pom.10.1", bank: "konkorData", correctOption: 1, explanation: "CPM با زمان‌های قطعی کار می‌کند و PERT با سه برآورد خوش‌بینانه، محتمل و بدبینانه زمان را احتمالی می‌بیند.", trapNote: "" },
   { id: "q.auth.pom.10.2", bank: "konkorData", correctOption: 2, explanation: "فشرده‌سازی کم‌هزینه بر فعالیت بحرانی با کمترین نسبت هزینهٔ فشرده‌سازی به کاهش زمان انجام می‌شود.", trapNote: "فقط فعالیت‌های مسیر بحرانی فشرده می‌شوند." },
   { id: "q.auth.pom.10.3", bank: "konkorData", correctOption: 3, explanation: "واریانس زمان فعالیت در PERT برابر $\\sigma^2 = ((b-a)/6)^2$ است و زمان مورد انتظار $t_e = (a+4m+b)/6$.", trapNote: "" },
-  // MCDM — فصل ۳
   { id: "q.auth.mcdm.3.1", bank: "konkorData", correctOption: 0, explanation: "SAW ساده‌ترین روش جبرانی است: نرمال‌سازی نمره‌ها و جمع وزنی خطی آن‌ها.", trapNote: "" },
   { id: "q.auth.mcdm.3.2", bank: "konkorData", correctOption: 1, explanation: "ELECTRE روش غیرجبرانی بر پایهٔ روابط برتری با آستانه‌های توافق و ناسازگاری است؛ جابه‌جایی بین معیارها را مجاز نمی‌داند.", trapNote: "جبرانی بودن SAW و غیرجبرانی بودن ELECTRE دام مفهومی این فصل است." },
   { id: "q.auth.mcdm.3.3", bank: "konkorData", correctOption: 2, explanation: "شاخص سازش VIKOR گزینه را بر پایهٔ بیشینه‌سازی «فایدهٔ گروه» و کمینه‌سازی «پشیمانی فردی» با نزدیکی به جواب ایده‌آل رتبه‌بندی می‌کند.", trapNote: "" },
-  // MCDM — فصل ۵
   { id: "q.auth.mcdm.5.1", bank: "konkorData", correctOption: 2, explanation: "مدل CCR فرض بازده ثابت به مقیاس دارد؛ BCC بازده متغیر به مقیاس را می‌پذیرد.", trapNote: "CCR و BCC را با جهت بازده اشتباه نگیرید؛ تفاوت فقط در فرض مقیاس است." },
   { id: "q.auth.mcdm.5.2", bank: "konkorData", correctOption: 3, explanation: "نمرهٔ ۱ یعنی واحد روی مرز کارایی قرار دارد و در مقایسهٔ نسبی با واحدهای همتا کاراست؛ این ادعا دربارهٔ برتری مطلق همه‌جانبه نیست.", trapNote: "" },
   { id: "q.auth.mcdm.5.3", bank: "konkorData", correctOption: 0, explanation: "در مدل پایهٔ DEA وزن‌ها آزادند و مدل برای هر DMU بهترین مجموعهٔ وزن ممکن را انتخاب می‌کند تا نمرهٔ آن بیشینه شود.", trapNote: "" },
-  // MCDM — فصل ۹
   { id: "q.auth.mcdm.9.1", bank: "konkorData", correctOption: 2, explanation: "در M/M/c بهره‌برداری برابر $\\rho = \\lambda/(c\\mu)$ است؛ ظرفیت کل سیستم c برابر نرخ خدمت تک‌کانال است.", trapNote: "شرط پایداری: $\\rho < 1$." },
   { id: "q.auth.mcdm.9.2", bank: "konkorData", correctOption: 3, explanation: "تجمیع صف‌ها از مرگ مشتری پشت صف پر و بیکارماندن ناهمسان کانال‌ها جلوگیری می‌کند و زمان انتظار متوسط را می‌کاهد.", trapNote: "" },
   { id: "q.auth.mcdm.9.3", bank: "konkorData", correctOption: 0, explanation: "تصمیم ظرفیت، کمینه‌سازی مجموع هزینهٔ انتظار مشتری و هزینهٔ تأمین ظرفیت است؛ بهره‌برداری ۱ انتظار را بی‌نهایت می‌کند.", trapNote: "" },
-  // R&D تید — فصل ۵
   { id: "q.auth.tidd.5.1", bank: "konkorData", correctOption: 2, explanation: "تحقیق (R) هدفش تولید دانش جدید است و توسعه (D) هدفش تبدیل دانش به محصول و فرایند؛ مرز خروجی‌ها این دو را جدا می‌کند.", trapNote: "" },
   { id: "q.auth.tidd.5.2", bank: "konkorData", correctOption: 3, explanation: "تصمیم ادامه/توقف در نقاط راهبردی (دروازه‌های مرحله‌ای) با ارزیابی پیشرفت، هزینه و بلوغ فنی گرفته می‌شود؛ ارزیابی صرفاً در پایان، دیر است.", trapNote: "" },
   { id: "q.auth.tidd.5.3", bank: "konkorData", correctOption: 0, explanation: "پرتفوی R&D تعادل افق زمانی، ریسک و تمایل اکتشاف در برابر بهره‌برداری را مدیریت می‌کند؛ قاعدهٔ رایج ۷۰-۲۰-۱۰ است.", trapNote: "" },
-  // اسپین‌آف — فصل ۹
   { id: "q.auth.op.9.1", bank: "konkorData", correctOption: 0, explanation: "اسپین‌آف مسیر ارزش‌گیری از فناوری یا ایده‌ای است که بیرون از هستهٔ کسب‌وکار مادر زندگی می‌کند؛ درون هسته نگه‌داشتنش ارزش را نمی‌سازد.", trapNote: "" },
   { id: "q.auth.op.9.2", bank: "konkorData", correctOption: 1, explanation: "مدل‌های مشارکت با استارتاپ: شتاب‌دهندهٔ شرکتی، سرمایه‌گذاری خطرپذیر شرکتی (CVC) و پیش‌آمادگاه؛ خرید کامل فقط یکی از حالت‌های انتهاست.", trapNote: "" },
   { id: "q.auth.op.9.3", bank: "konkorData", correctOption: 2, explanation: "سرمایه‌گذار خطرپذیر بیش از همه به کیفیت تیم بنیان‌گذار، اندازه و رشد بازار و تمایز فناوری وزن می‌دهد؛ دفتر و وسایل اداری ملاک نیست.", trapNote: "" },
-  // چسبرو — فصل ۷: سطح آمادگی فناوری (TRL)
   { id: "q.auth.op.7.1", bank: "konkorData", correctOption: 1, explanation: "شکاف مرگبار در بازهٔ TRL ۴ تا ۷ است: از نمونهٔ آزمایشگاهی و نمایش در محیط شبه‌عملیاتی تا نمایش نمونهٔ اولیه در محیط عملیاتی؛ همان بازه‌ای که تأمین مالی و شریک صنعتی کمیاب می‌شود.", trapNote: "TRL ۱ تا ۳ پیش از نمونهٔ اولیه است و TRL ۸ و ۹ پس از عبور از شکاف قرار دارند." },
   { id: "q.auth.op.7.2", bank: "konkorData", correctOption: 0, explanation: "TRL ۹ یعنی سیستم واقعی در محیط عملیاتی اثبات شده است؛ TRL ۶ نمایش نمونهٔ اولیه در محیط مرتبط و TRL ۷ نمایش نمونهٔ اولیه در محیط عملیاتی است.", trapNote: "نمایش در محیط واقعی (TRL ۷) با اثبات سیستم واقعی در محیط عملیاتی (TRL ۹) یکی نیست." },
   { id: "q.auth.op.7.3", bank: "konkorData", correctOption: 1, explanation: "ابزارهای عبور از شکاف در این فصل: پایلوت صنعتی، همکاری با دانشگاه و سرمایه‌گذاری خطرپذیر؛ هر سه ریسک فنی و مالی بازهٔ ۴ تا ۷ را تقسیم می‌کنند.", trapNote: "کاهش قیمت و تبلیغات مربوط به مرحلهٔ تجاری‌سازی است، نه عبور از شکاف فنی." },
-  // استراتژی عمومی — فصل ۶
   { id: "q.auth.str.6.1", bank: "konkorData", correctOption: 3, explanation: "سه استراتژی عمومی پورتر: رهبری هزینه، تمایز و تمرکز (به شکل هزینه‌ای یا تمایزی).", trapNote: "" },
   { id: "q.auth.str.6.2", bank: "konkorData", correctOption: 0, explanation: "گیر افتادن در میانه یعنی نه هزینهٔ کم رهبر، نه تمایز پذیرفته‌شده؛ بنگاه میان دو استراتژی، حاشیهٔ سود پایینی می‌ماند.", trapNote: "دستیابی هم‌زمان و پایدار به هزینه و تمایز، استثنایی است و معنای گیر افتادن در میانه نیست." },
   { id: "q.auth.str.6.3", bank: "konkorData", correctOption: 1, explanation: "هر دو استراتژی تمرکز در بازار باریک عمل می‌کنند؛ تمرکز هزینه‌ای کمترین هزینه را در آن بخش می‌جوید و تمرکز تمایزی تمایز متناسب با همان بخش می‌سازد.", trapNote: "" },
-  // تولید و عملیات — فصل ۷
   { id: "q.auth.pom.7.1", bank: "konkorData", correctOption: 3, explanation: "زمان استاندارد = زمان مشاهده‌شده × ضریب عملکرد + افزودنی‌های مجاز (شخصی و خستگی).", trapNote: "" },
   { id: "q.auth.pom.7.2", bank: "konkorData", correctOption: 0, explanation: "اول مطالعهٔ روش تا روش بهینه شود؛ زمان‌سنجی روی روش غیربهینه معنا ندارد.", trapNote: "ترتیب روش-سپس-زمان، نکتهٔ کنکوری این فصل است." },
   { id: "q.auth.pom.7.3", bank: "konkorData", correctOption: 1, explanation: "نمودار انسان-ماشین زمان‌های بیکاری دو طرف را نشان می‌دهد تا کارها ترکیب و اتلاف حذف شود.", trapNote: "" },
-  // MCDM — فصل ۶
   { id: "q.auth.mcdm.6.1", bank: "konkorData", correctOption: 3, explanation: "BCC بازده متغیر به مقیاس می‌پذیرد و مجموع وزن‌ها به یک می‌رسد (مرز محدب)؛ CCR بازده ثابت با مرز مخروطی دارد.", trapNote: "به یاد داشته باشید: BCC یعنی بازده متغیر، CCR یعنی بازده ثابت." },
   { id: "q.auth.mcdm.6.2", bank: "konkorData", correctOption: 0, explanation: "کارایی مقیاس نسبت کارایی CCR به کارایی BCC است: $SE = \\theta_{CCR}/\\theta_{BCC}$ و همیشه $\\le 1$.", trapNote: "کسر وارونه نشود؛ چون $\\theta_{CCR} \\le \\theta_{BCC}$ است." },
   { id: "q.auth.mcdm.6.3", bank: "konkorData", correctOption: 1, explanation: "کارا در BCC و ناکارا در CCR یعنی کارایی فنی خالص خوب است اما اندازهٔ واحد نابجا است: ناکارایی مقیاس، نه ناکارایی مدیریتی.", trapNote: "" },
-  // MCDM — فصل ۷
   { id: "q.auth.mcdm.7.1", bank: "konkorData", correctOption: 0, explanation: "ابرکارایی نمرهٔ واحدهای کارای مدل پایه را با حذف خود واحد از مرجع، بالاتر از ۱ محاسبه و رتبه‌بندی ممکن می‌کند.", trapNote: "" },
   { id: "q.auth.mcdm.7.2", bank: "konkorData", correctOption: 1, explanation: "SBM ناکارایی را با متغیرهای کمبود و فاصله در همهٔ ورودی و خروجی‌ها مستقیم می‌سنجد و شعاعی نیست.", trapNote: "" },
   { id: "q.auth.mcdm.7.3", bank: "konkorData", correctOption: 2, explanation: "نمره‌های DEA به تعداد واحدها و متغیرها حساس‌اند؛ قاعدهٔ تجربی پوشش (تعداد کافی DMU نسبت به مجموع ورودی و خروجی) را کنترل کنید.", trapNote: "" },
-  // MCDM — فصل ۱۰
   { id: "q.auth.mcdm.10.1", bank: "konkorData", correctOption: 2, explanation: "مونت‌کارلو با تولید اعداد تصادفی از توزیع‌ها و تکرار زیاد، توزیع خروجی سیستم را برآورد می‌کند.", trapNote: "" },
   { id: "q.auth.mcdm.10.2", bank: "konkorData", correctOption: 3, explanation: "اعتبارسنجی یعنی مقایسهٔ خروجی مدل با رفتار واقعی سیستم؛ مدل نامعتبر تصمیم‌گیری را گمراه می‌کند.", trapNote: "" },
   { id: "q.auth.mcdm.10.3", bank: "konkorData", correctOption: 0, explanation: "وقتی نمرهٔ معیارها تصادفی و نامطمئن است، شبیه‌سازی توزیع رتبه‌ها را می‌دهد و MCDM بر روی آن تصمیم می‌گیرد.", trapNote: "" },
-  // شیلینگ — فصل ۹
   { id: "q.auth.sch.9.1", bank: "konkorData", correctOption: 3, explanation: "اتحادهای صنعتی مکمل‌ها و ذی‌نفعان را حول فناوری جمع می‌کنند تا جرم بحرانی شکل گیرد و استاندارد آن فناوری برسد.", trapNote: "" },
   { id: "q.auth.sch.9.2", bank: "konkorData", correctOption: 0, explanation: "اثر شبکه بازخورد مثبت است: کاربر بیشتر ← ارزش بیشتر برای هر کاربر ← پذیرش سریع‌تر.", trapNote: "اثر شبکه را با صرفه‌جویی مقیاس تولید اشتباه نگیرید." },
   { id: "q.auth.sch.9.3", bank: "konkorData", correctOption: 1, explanation: "بدون مکمل‌های کلیدی، ارزش کل اکوسیستم کامل نمی‌شود و پذیرش فناوری کند می‌ماند؛ نقش مکمل‌ها در همهٔ مراحل چرخه است.", trapNote: "" },
-  // تید — فصل ۲
   { id: "q.auth.tidd.2.1", bank: "konkorData", correctOption: 3, explanation: "فرایند تید و بسانت چهار مرحله دارد: جست‌وجو، انتخاب، اجرا و ارزش‌گیری، با یادگیری بازخوردی میان آن‌ها.", trapNote: "" },
   { id: "q.auth.tidd.2.2", bank: "konkorData", correctOption: 0, explanation: "قیف نوآوری ایده‌ها را مرحله‌به‌مرحله غربال می‌کند و در هر دروازه، معیارهای عبور تعیین می‌کنند کدام ایده ادامه می‌یابد.", trapNote: "" },
   { id: "q.auth.tidd.2.3", bank: "konkorData", correctOption: 1, explanation: "یادگیری بازخوردی یعنی نتایج هر مرحله، جست‌وجو و انتخاب مرحلهٔ بعد را اصلاح می‌کند؛ فرایند نوآوری حلقه‌ای است نه خطی یک‌طرفه.", trapNote: "" },
-  // پوشش نمای کتابخانه — بازاریابی فصل ۲
   { id: "q.auth.kotler.2.1", bank: "konkorData", correctOption: 3, explanation: "محیط خرد شامل تأمین‌کننده، واسطه‌ها، مشتری، رقیب و مخاطبان عمومی است؛ نیروهای کلان در PESTEL می‌آیند.", trapNote: "" },
   { id: "q.auth.kotler.2.2", bank: "konkorData", correctOption: 0, explanation: "ترتیب کلاسیک فرایند تحقیقات: تعریف مسئله، طرح تحقیق، جمع‌آوری داده، تحلیل و گزارش.", trapNote: "جابه‌جا کردن تحلیل و جمع‌آوری داده، دام رایج است." },
   { id: "q.auth.kotler.2.3", bank: "konkorData", correctOption: 1, explanation: "دادهٔ ثانویه از پیش برای هدف دیگری گردآوری شده و از منابع موجود گرفته می‌شود؛ دادهٔ اولیه مخصوص همین مسئله است.", trapNote: "" },
-  // زبان فصل ۱ و ۸
   { id: "q.auth.eng.1.1", bank: "konkorData", correctOption: 3, explanation: "«allocate» یعنی تخصیص دادن منابع یا بودجه؛ «delegate» تفویض اختیار و «retain» نگه‌داشتن است.", trapNote: "تفکیک allocate و delegate از پرتکرارهای زبان تخصصی است." },
   { id: "q.auth.eng.1.2", bank: "konkorData", correctOption: 0, explanation: "«mitigate the risk» یعنی کاهش و کمرنگ کردن اثر خطر؛ انتقال خطر «transfer» است.", trapNote: "" },
   { id: "q.auth.eng.1.3", bank: "konkorData", correctOption: 1, explanation: "«leverage» یعنی بهره‌برداری هوشمندانه از توانایی‌ها و منابع موجود برای دستاورد بیشتر.", trapNote: "" },
   { id: "q.auth.eng.8.1", bank: "konkorData", correctOption: 2, explanation: "پاسخ سؤال جزئیات باید عیناً در متن باشد؛ با اسکن کلیدواژه‌های سؤال در متن یافته می‌شود.", trapNote: "پاسخ‌دادن از دانش عمومی، خطای رایج است." },
   { id: "q.auth.eng.8.2", bank: "konkorData", correctOption: 3, explanation: "استنباط از دو یا سه جملهٔ مرتبط به دست می‌آید، نه از یک جزئیات تنها.", trapNote: "" },
   { id: "q.auth.eng.8.3", bank: "konkorData", correctOption: 0, explanation: "قیدهای بیش‌تعمیم مانند always و never معمولاً نشانهٔ گزینهٔ غلط‌اند؛ متن نادر است که چنین ادعای مطلقی داشته باشد.", trapNote: "" },
-  // تئوری‌های مدیریت فصل ۲
   { id: "q.auth.th.2.1", bank: "konkorData", correctOption: 2, explanation: "ده نقش مینتزبرگ در سه دستهٔ اطلاعاتی، میان‌فردی و تصمیمی قرار می‌گیرند.", trapNote: "سه دستهٔ نقش‌ها را با سه مهارت کتز اشتباه نگیرید." },
   { id: "q.auth.th.2.2", bank: "konkorData", correctOption: 3, explanation: "مطابق کتز: مهارت فنی در سطوح پایین و مهارت ادراکی در سطوح بالا مهم‌تر است؛ مهارت انسانی در همهٔ سطوح لازم است.", trapNote: "" },
   { id: "q.auth.th.2.3", bank: "konkorData", correctOption: 0, explanation: "نقش نمادین جزو نقش‌های میان‌فردی است، در کنار رهبر و رابط.", trapNote: "" },
-  // ریاضی و آمار فصل ۹
   { id: "q.auth.math.9.1", bank: "konkorData", correctOption: 3, explanation: "خطای استاندارد با جذر حجم نمونه کاهش می‌یابد؛ نمونهٔ بزرگ‌تر دقت بیشتر می‌دهد.", trapNote: "" },
   { id: "q.auth.math.9.2", bank: "konkorData", correctOption: 0, explanation: "خطای نوع اول: رد کردن فرض صفر در حالی که درست است؛ خطای نوع دوم پذیرفتن فرض صفر غلط است.", trapNote: "ترتیب α و β را جابه‌جا نکنید." },
   { id: "q.auth.math.9.3", bank: "konkorData", correctOption: 1, explanation: "p-value احتمال مشاهدهٔ داده‌ای به این شدت متضاد با فرض صفر به‌شرط درستی فرض صفر است؛ نه احتمال درستی فرض‌ها.", trapNote: "تفسیر p به‌عنوان احتمال درستی فرض صفر، شایع‌ترین دام است." },
-  // مدیریت اسلامی فصل ۱۰
   { id: "q.auth.isl.10.1", bank: "konkorData", correctOption: 1, explanation: "چهار محور مقایسه: نگاه به انسان، هدف سازمان، مبنای انگیزش و ابزار کنترل.", trapNote: "" },
   { id: "q.auth.isl.10.2", bank: "konkorData", correctOption: 2, explanation: "دام‌های نسبت‌دهی: خودکنترلی را انحصاراً به مکتب اسلامی نسبت دادن یا پاداش صرفاً مادی را به مدیریت اسلامی.", trapNote: "" },
   { id: "q.auth.isl.10.3", bank: "konkorData", correctOption: 3, explanation: "مبنای انگیزش اسلامی ترکیبی است: پاداش مادی مشروع با انگیزهٔ معنوی رضایت الهی و پاداش اخروی.", trapNote: "" },
-  // استراتژی فصل‌های ۱، ۲، ۳، ۸، ۹
   { id: "q.auth.str.1.1", bank: "konkorData", correctOption: 2, explanation: "سطوح استراتژی: شرکتی (در چه کسب‌وکارهایی باشیم)، کسب‌وکار (چگونه رقابت کنیم) و وظیفه‌ای (هر تابع چگونه پشتیبانی کند).", trapNote: "" },
   { id: "q.auth.str.1.2", bank: "konkorData", correctOption: 3, explanation: "مدل جامع دیوید سه فاز دارد: تدوین، اجرا و ارزیابی استراتژی.", trapNote: "" },
   { id: "q.auth.str.1.3", bank: "konkorData", correctOption: 0, explanation: "استراتژی مسیر بلندمدت و کلان است؛ تاکتیک اقدام کوتاه‌مدت در خدمت اجرای همان مسیر.", trapNote: "" },
@@ -443,15 +372,12 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.auth.str.9.1", bank: "konkorData", correctOption: 2, explanation: "فراملی = فشار هزینه بالا + فشار محلی بالا؛ جهانی = هزینه بالا/محلی پایین؛ چندملیتی = هزینه پایین/محلی بالا.", trapNote: "خانهٔ فراملی پرتلاش‌ترین خانهٔ ماتریس است." },
   { id: "q.auth.str.9.2", bank: "konkorData", correctOption: 3, explanation: "حالت‌های ورود: صادرات، لایسنس، سرمایه‌گذاری مشترک، نمایندگی و سرمایه‌گذاری مستقیم.", trapNote: "" },
   { id: "q.auth.str.9.3", bank: "konkorData", correctOption: 0, explanation: "انگیزه‌ها: دسترسی به بازار و منابع، صرفه‌جویی هزینه و کاهش ریسک تمرکز روی یک بازار.", trapNote: "" },
-  // تولید و عملیات فصل ۸
   { id: "q.auth.pom.8.1", bank: "konkorData", correctOption: 0, explanation: "انواع چیدمان: محصولی (خط)، فرایندی (کارگاهی)، سلولی و ثابت؛ معیار انتخاب از تنوع و حجم تولید می‌آید.", trapNote: "" },
   { id: "q.auth.pom.8.2", bank: "konkorData", correctOption: 1, explanation: "گلوگاه ایستگاه کم‌ظرفیت‌ترین حلقه است و ظرفیت مؤثر کل سیستم را تعیین می‌کند.", trapNote: "" },
   { id: "q.auth.pom.8.3", bank: "konkorData", correctOption: 2, explanation: "سه استراتژی تجمیعی: تعقیبی (نیروی کار متغیر)، سطحی (موجودی و کمبود متغیر) و ترکیبی از هر دو.", trapNote: "" },
-  // MCDM فصل ۱
   { id: "q.auth.mcdm.1.1", bank: "konkorData", correctOption: 2, explanation: "مقایسه‌های زوجی AHP با مقیاس ساعتی ۱ تا ۹ (اهمیتی یکسان تا مطلق) انجام می‌شود.", trapNote: "" },
   { id: "q.auth.mcdm.1.2", bank: "konkorData", correctOption: 3, explanation: "نرخ ناسازگاری $CR = CI/RI$ باید کمتر از ۰٫۱ باشد؛ در غیر این صورت داوری‌ها باید بازبینی شوند.", trapNote: "شرط را با CI اشتباه نگیرید." },
   { id: "q.auth.mcdm.1.3", bank: "konkorData", correctOption: 0, explanation: "وزن‌ها از بردار ویژهٔ اصلی ماتریس مقایسه‌های زوجی استخراج می‌شوند.", trapNote: "" },
-  // شیلینگ فصل‌های ۳، ۵، ۶
   { id: "q.auth.sch.3.1", bank: "konkorData", correctOption: 1, explanation: "مزیت‌های پیشگام: اثر یادگیری، قفل‌شدن مشتری و اثر شبکه؛ ریسک پیشگام عدم قطعیت بازار و فناوری است.", trapNote: "" },
   { id: "q.auth.sch.3.2", bank: "konkorData", correctOption: 2, explanation: "پیشگام ریسک عدم قطعیت بالا و هزینهٔ آموزش بازار را می‌پذیرد؛ پیرو این هزینه‌ها را نمی‌پردازد.", trapNote: "" },
   { id: "q.auth.sch.3.3", bank: "konkorData", correctOption: 3, explanation: "زمان ورود با بلوغ فناوری، آمادگی بازار و توان مکمل‌ها سنجیده می‌شود؛ ورود زودهنگام در بازار نابالغ شکست می‌خورد.", trapNote: "" },
@@ -461,7 +387,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.auth.sch.6.1", bank: "konkorData", correctOption: 0, explanation: "ابزارهای ارزش‌گیری: پتنت، کپی‌رایت، علامت تجاری، راز تجاری و زمان پیشرو بودن.", trapNote: "" },
   { id: "q.auth.sch.6.2", bank: "konkorData", correctOption: 1, explanation: "در دارو هزینهٔ کشف بالا و بازتولید آسان است و فرمول در آزمایش‌های بالینی لو می‌رود؛ پتنت قوی‌ترین محافظ است.", trapNote: "" },
   { id: "q.auth.sch.6.3", bank: "konkorData", correctOption: 2, explanation: "دارایی‌های مکمل برنده‌زنی و قدرت چانه‌زنی در تقسیم ارزش نوآوری را تعیین می‌کنند (تیس).", trapNote: "" },
-  // تید فصل‌های ۶، ۷، ۸
   { id: "q.auth.tidd.6.1", bank: "konkorData", correctOption: 3, explanation: "SECI نوناکا: اجتماعی‌سازی (ضمنی به ضمنی)، برونی‌سازی (ضمنی به صریح)، ترکیب (صریح به صریح) و درونی‌سازی (صریح به ضمنی).", trapNote: "ترتیب و جهت هر فاز را با یکدیگر قاطی نکنید." },
   { id: "q.auth.tidd.6.2", bank: "konkorData", correctOption: 0, explanation: "دانش ضمنی در تجربه و مهارت نشسته و مستندسازی‌اش دشوار است؛ دانش صریح قابل نوشتن و انتقال آسان دارد.", trapNote: "" },
   { id: "q.auth.tidd.6.3", bank: "konkorData", correctOption: 1, explanation: "ظرفیت جذب (کوهن و لوینتال) سه گام دارد: شناسایی، همسان‌سازی و بهره‌برداری از دانش بیرونی.", trapNote: "" },
@@ -471,7 +396,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.auth.tidd.8.1", bank: "konkorData", correctOption: 1, explanation: "اجزای اطلس فناوری: در حال ظهور، سرآمد، کلیدی و پایه؛ چیدمان بر همان محورهای اهمیت و بلوغ.", trapNote: "اجزای اطلس را با حوزه‌های 4P تید اشتباه نگیرید." },
   { id: "q.auth.tidd.8.2", bank: "konkorData", correctOption: 2, explanation: "فناوری در گذر زمان میان اجزا جابه‌جا می‌شود و سبد R&D باید با این حرکت بازتنظیم شود.", trapNote: "" },
   { id: "q.auth.tidd.8.3", bank: "konkorData", correctOption: 3, explanation: "فناوری سرآمد، پیشرفته‌ترین فناوری در اختیار سازمان است که مزیت رقابتی امروز را می‌سازد.", trapNote: "" },
-  // چسبرو فصل‌های ۴، ۵، ۶، ۱۰
   { id: "q.auth.op.4.1", bank: "konkorData", correctOption: 3, explanation: "سازوکارهای ارزش‌گیری باز: پلتفرم و API، اسپین‌آف/اسپین‌این و سرمایه‌گذاری شرکتی (CVC).", trapNote: "" },
   { id: "q.auth.op.4.2", bank: "konkorData", correctOption: 0, explanation: "معیار انتخاب سازوکار، نزدیکی موضوع به شایستگی محوری است؛ هرچه دورتر، بیشتر برون‌سپاری و مشارکت.", trapNote: "" },
   { id: "q.auth.op.4.3", bank: "konkorData", correctOption: 1, explanation: "اسپین‌این یعنی بازگرداندن دانش پرورده بیرون به درون سازمان؛ اسپین‌آف جداسازی واحد به شرکت مستقل است.", trapNote: "جهت جریان دانش در اسپین‌این و اسپین‌آف معکوس‌اند." },
@@ -524,161 +448,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd1405.38", bank: "yearlyKonkorExams", correctOption: 0, explanation: "متن مأموریت اولیهٔ هابل و سال بهره‌برداری جیمز وب را نمی‌گوید؛ اما تغییر احتمالی دانش (II) صریح است.", trapNote: "" },
   { id: "q.phd1405.39", bank: "yearlyKonkorExams", correctOption: 2, explanation: "ناتاراجان: «No data has broken the universe» ولی «interesting potential tensions» — برآورد محتاطانه‌تر.", trapNote: "" },
   { id: "q.phd1405.40", bank: "yearlyKonkorExams", correctOption: 1, explanation: "جملهٔ حذفی خلاصهٔ مدل استاندارد است و درست پیش از «But JWST's initial results ...» در جایگاه [۲] می‌نشیند.", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌های انگلیسی ارشد که از متن دفترچه وارد شده‌اند (`src/data/examArchiveImported.ts`).
-   * کلید این سؤال‌ها از شاهد کلید رسمی بازیابی‌شده آمده است و متن سؤال هرگز
-   * کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
   { id: "q.k1401.286", bank: "examArchivePersian", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 286 (official-key:1401:286).", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
   { id: "q.k1391.10", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 10 (docx-key-table+official-evidence-agree).", trapNote: "" },
   { id: "q.k1391.100", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 100 (official-evidence).", trapNote: "" },
   { id: "q.k1391.101", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 101 (official-evidence).", trapNote: "" },
@@ -4673,13 +4443,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1404.97", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 97 (official-evidence).", trapNote: "" },
   { id: "q.k1404.98", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 98 (official-evidence).", trapNote: "" },
   { id: "q.k1404.99", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 99 (official-evidence).", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
   { id: "q.k1396.196", bank: "examArchiveConfirmed", correctOption: 3, explanation: "کلید پاسخنامهٔ رسمی، تأییدشده با استنتاج مستقل. برند فروشگاه، نام خودِ خرده‌فروش روی کالا است؛ پس از منظر استراتژی نام‌گذاری در طبقهٔ نام واسطه‌های توزیع (عمده‌فروش/خرده‌فروش) قرار می‌گیرد. نام واحد یا مختلف ناظر به برندهای تولیدکننده است، نه برند فروشگاه؛ «مختلط» هم ترکیب نام سازنده و نام خود کالا/خط است.", trapNote: "گزینهٔ 1: نام واحد یعنی یک نام برای کل سبد کالاهای تولیدکننده؛ اینجا نام متعلق به فروشگاه است. گزینهٔ 2: مختلط به کارگیری هم‌زمان نام خانوادگی + نام انفرادی محصول است که ربطی به برند فروشگاه ندارد. گزینهٔ 3: «مختلف برای محصولات مختلف» باز در چارچوب نام‌های تولیدکننده تعریف می‌شود." },
   { id: "q.k1396.308", bank: "examArchiveConfirmed", correctOption: 2, explanation: "کلید پاسخنامهٔ رسمی، تأییدشده با استنتاج مستقل. از مقایسهٔ درونی گزینه‌ها: گزینه ۳ چهار بُعد «محل مناسب، زمان مناسب، هزینه بهینه، کیفیت» را با هم دارد و سایر گزینه‌ها زیرمجموعهٔ یک‌بُعدی‌اند (حمل نقطه‌به‌نقطه، بُعد نظامی، یا صرفاً دریا/خشکی). کامل‌ترین تداعی‌کننده مفهوم لجستیک همان گزینه چندبُعدی است.", trapNote: "گزینهٔ 1: فقط جابه‌جایی فیزیکی را می‌گوید و زمان/هزینه/کیفیت را ندارد. گزینهٔ 2: تعریف نظامی و محدود به نیرو است و کلیت لجستیک تجاری را پوشش نمی‌دهد. گزینهٔ 4: تنها تناوب دریا/خشکی را توصیف می‌کند و مدیریت جریان کالا نیست." },
   { id: "q.k1398.162", bank: "examArchiveConfirmed", correctOption: 0, explanation: "کلید پاسخنامهٔ رسمی، تأییدشده با استنتاج مستقل. درصد تغییر EPS = درجهٔ ترکیبی اهرم (DTL) × درصد تغییر فروش، و DTL = DFL × DOL. با خوانش اعداد جدول به صورت اعشاری: شرکت A سه × ۱٫۶ = ۴٫۸ و شرکت B چهار × ۱٫۲ = ۴٫۸؛ پس با افزایش ۵ درصدی فروش، EPS هر دو شرکت ۲۴ درصد بالا می‌رود و افزایش درصدی برابر است.", trapNote: "گزینهٔ 2: اگرچه اهرم مالی A بزرگ‌تر است، ولی DOL کوچک‌ترش تعادل را برقرار می‌کند و برتری حاصل نمی‌شود. گزینهٔ 3: به همان دلیل، B نیز برتری درصدی ندارد؛ حاصل‌ضرب‌ها برابرند. گزینهٔ 4: اثر درصدی فقط به DTL وابسته است، نه به سطح دلاری EPS." },
@@ -4690,89 +4453,68 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1404.227", bank: "examArchiveConfirmed", correctOption: 1, explanation: "کلید پاسخنامهٔ رسمی، تأییدشده با استنتاج مستقل. با معادلهٔ دارایی = بدهی + سرمایه پیش می‌رویم: دریافت وجه نقد بابت خدمات انجام‌شده وجه نقد (دارایی) را بالا می‌برد و درآمد شناسایی می‌کند؛ درآمد در پایان دوره به سود انباشته می‌رود و سرمایه را افزایش می‌دهد. هیچ بدهی‌ای درگیر این رویداد نیست.", trapNote: "گزینهٔ 1: درآمد افزایش می‌یابد نه کاهش، و بدهی هم درگیر نیست. گزینهٔ 3: درآمد بالا می‌رود درست است، اما دارایی (وجه نقد) کم نمی‌شود بلکه زیاد می‌شود. گزینهٔ 4: بدهی در این رویداد هیچ تغییری نمی‌کند؛ دریافت وجه بابت خدمت انجام‌شده بدهی ایجاد یا تسویه نمی‌کند." },
   { id: "q.k1404.235", bank: "examArchiveConfirmed", correctOption: 0, explanation: "کلید پاسخنامهٔ رسمی، تأییدشده با استنتاج مستقل. قید پرسش «بدون کسب هیچ‌گونه منفعتی» است. هزینه و بهای تمام‌شده هر دو در تعریف خود «در ازای منفعت» را دارند (بهای تمام‌شده بهای کالایی است که بعداً فروش می‌رود، هزینه در برابر درآمد دوره مصرف می‌شود) و درآمد هم اصلاً خروج منبع نیست؛ پس خروج بی‌منبع همان زیان است.", trapNote: "گزینهٔ 2: هزینه در برابر درآمد دوره مصرف می‌شود، یعنی با انتظار منفعت؛ قید «بی‌منفعت» آن را حذف می‌کند. گزینهٔ 3: درآمد افزایش منبع است نه از دست رفتن آن. گزینهٔ 4: بهای تمام‌شده بهای کسب‌شدهٔ دارایی است و بعداً به منفعت تبدیل می‌شود." },
   { id: "q.k1404.238", bank: "examArchiveConfirmed", correctOption: 2, explanation: "کلید پاسخنامهٔ رسمی، تأییدشده با استنتاج مستقل. محاسبه: Δدارایی = Δبدهی + Δسرمایه. داده‌ها: Δدارایی = −۹۰ و Δسرمایه = −۳۶ (میلیون ریال). پس Δبدهی = −۹۰ + ۳۶ = −۵۴، یعنی ۵۴ میلیون ریال کاهش.", trapNote: "گزینهٔ 1: این رقم فقط کاهش سرمایه است و بدهی را جدا نکرده است. گزینهٔ 2: علامت غلط دارد؛ برای آنکه دارایی ۹۰ کم شود و سرمایه ۳۶، بدهی هم باید کم شود نه زیاد. گزینهٔ 4: از جمع دو عدد با علامت غلط ساخته شده و با معادله نمی‌خواند." },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-  { id: "q.k1391.164", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 164 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1391.164", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. حل x=f(x) و شرط دامنه، ریشه مجاز 1+√2/2 را می‌دهد.", trapNote: "" },
   { id: "q.k1391.169", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 169 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1391.182", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 182 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1391.182", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. تابع داخل لگاریتم همگن درجه ۱ است؛ با اویلر، مجموع مشتق‌های وزنی برابر ۱.", trapNote: "" },
   { id: "q.k1391.184", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 184 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1391.186", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 186 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1391.186", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. میانگین هارمونیک وزنی 13/(2/20+5/25+6/30)=26.", trapNote: "" },
   { id: "q.k1391.199", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 199 (docx-key-table-vs-evidence-registered).", trapNote: "" },
   { id: "q.k1391.202", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 202 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1391.204", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 204 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1391.223", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 223 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1391.28", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 28 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1391.61", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 61 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1391.204", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. حرکت رو به بالا روی مسیر توسعه با تولید و هزینه کل بیشتر همراه است.", trapNote: "" },
+  { id: "q.k1391.223", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. تعداد کانبان=1000×0.20×1.2/35≈6.86؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1391.28", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. متن بر سنجش اهمیت جزئیات در نسبت با هدف نهایی تأکید می‌کند؛ گزینه ۱.", trapNote: "" },
+  { id: "q.k1391.61", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. حل دو محدودیت در نقطه تقاطع x1=18/5 و x2=7/5؛ تابع هدف 320.", trapNote: "" },
   { id: "q.k1391.62", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 62 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1391.67", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 67 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1392.176", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 176 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1392.204", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 204 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1391.67", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. قیمت سایه‌ای 3/2؛ افزایش RHS به میزان 2 مقدار هدف را 3 واحد بالا می‌برد.", trapNote: "" },
+  { id: "q.k1392.176", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. برد تابع [0,√24] و گزینه تقریبی [0,5] است؛ گزینه ۲.", trapNote: "" },
+  { id: "q.k1392.204", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. در رقابت کامل P=AR=MR؛ گزینه ۱.", trapNote: "" },
   { id: "q.k1392.236", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 236 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1392.49", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 49 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1392.50", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 50 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1392.49", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. ظرفیت واکنش به فشارهای اجتماعی، social responsiveness است؛ گزینه ۳.", trapNote: "" },
+  { id: "q.k1392.50", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. انتقال دانش ضمنی به ضمنی در SECI، اجتماعی‌سازی است؛ گزینه ۳.", trapNote: "" },
   { id: "q.k1392.58", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 58 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1392.59", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 59 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1392.59", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. در کمینه‌سازی حمل‌ونقل، عرضه اضافی با مقصد مجازی صفرهزینه، هزینه بهینه را افزایش نمی‌دهد.", trapNote: "" },
   { id: "q.k1392.77", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 77 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.183", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 183 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.185", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 185 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.200", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 200 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.210", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 210 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.47", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 47 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1393.183", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. کمربند ایمنی و کیسه هوا کالاهای سودمند/سلامت‌افزا هستند؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1393.185", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. سیم‌کارت ارزان با هزینه مصرف بالا، captive-product pricing؛ گزینه ۱.", trapNote: "" },
+  { id: "q.k1393.200", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. آلفای جنسن در CAPM برای دارایی درست‌قیمت‌گذاری‌شده صفر است.", trapNote: "" },
+  { id: "q.k1393.210", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. رویکرد رفتاری گارتنر بر فرایند ایجاد سازمان جدید تمرکز دارد؛ گزینه ۳.", trapNote: "" },
+  { id: "q.k1393.47", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. حد عبارت برابر e^(−3) است؛ گزینه ۱.", trapNote: "" },
   { id: "q.k1393.48", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 48 (docx-key-table-vs-evidence-registered).", trapNote: "" },
   { id: "q.k1393.50", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 50 (docx-key-table-vs-evidence-registered).", trapNote: "" },
   { id: "q.k1393.58", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 58 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.59", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 59 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.7", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 7 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.73", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 73 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.75", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 75 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1393.8", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 8 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1394.182", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 182 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1393.59", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. گرادیان سطح در نقطه (1,1,0) برابر (2,2,1) است؛ گزینه ۱.", trapNote: "" },
+  { id: "q.k1393.7", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. extolling the virtues یعنی ستایش محاسن؛ گزینه ۳.", trapNote: "" },
+  { id: "q.k1393.73", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. «مرزهای فازی» صفت ائتلاف‌هاست: عضویت سیال و موقت؛ سطح ائتلافی، گزینه ۴.", trapNote: "" },
+  { id: "q.k1393.75", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. انتظارات ناسازگار از دو نقش متفاوت، تعارض بین‌نقشی است؛ گزینه ۳.", trapNote: "" },
+  { id: "q.k1393.8", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. ترکیب درست has aroused such controversy است؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1394.182", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. جایگاه‌یابی لوکس با قیمت‌گذاری مبتنی بر ارزش ادراک‌شده سازگار است؛ گزینه ۲.", trapNote: "" },
   { id: "q.k1394.78", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 78 (docx-key-table-vs-evidence-registered).", trapNote: "" },
   { id: "q.k1394.79", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 79 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1398.1", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 1 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1398.194", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 194 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1399.178", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 178 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1399.197", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 197 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1400.181", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 181 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1398.1", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. enigma به معنی معما/راز است؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1398.194", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. وقتی منابع برای دفاع از همه حوزه‌ها کافی نیست، contraction defense مناسب است؛ گزینه ۳.", trapNote: "" },
+  { id: "q.k1399.178", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. قاعده کوتاه‌ترین زمان پردازش، کار ۱۲ ساعته را نخست قرار می‌دهد؛ گزینه ۱.", trapNote: "" },
+  { id: "q.k1399.197", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. هدف‌گیری یک خوشه با درآمد بالا و نگرش مثبت، الگوی ترجیح خوشه‌ای متمرکز است؛ گزینه ۳.", trapNote: "" },
+  { id: "q.k1400.181", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. نیاز C در مسیر X→A→D برابر 200 واحد است؛ دریافت هفته ۶ و آزادسازی سفارش هفته ۴؛ گزینه ۳.", trapNote: "" },
   { id: "q.k1400.54", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 54 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1400.55", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 55 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1401.151", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 151 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1401.166", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 166 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1400.55", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. میانگین هارمونیک≤هندسی≤حسابی؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1401.151", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. پیوت x2 با نسبت مجاز 5، مقدار جدید Z=5 می‌دهد؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1401.166", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. با قیمت انتشار 1.2 برابر اسمی و هزینه انتشار 5٪، هزینه سرمایه حدود 14٪ است؛ گزینه ۴.", trapNote: "" },
   { id: "q.k1401.56", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 56 (docx-key-table-vs-evidence-registered).", trapNote: "" },
   { id: "q.k1401.61", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 61 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1402.220", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 220 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1403.179", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 179 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1403.204", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 204 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1403.28", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 28 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1403.55", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 55 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1403.67", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 67 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.176", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 176 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.191", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 191 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.215", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 215 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.26", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 26 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.31", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 31 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.52", bank: "examArchiveDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 52 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.60", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 60 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-  { id: "q.k1404.62", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 62 (docx-key-table-vs-evidence-registered).", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
+  { id: "q.k1402.220", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. مکاتب: نئوکلاسیک، اتریشی و شومپیتری؛ گزینه ۲.", trapNote: "" },
+  { id: "q.k1403.179", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. نقطه سفارش=(9000/360)×90+150=2400؛ گزینه ۲.", trapNote: "" },
+  { id: "q.k1403.204", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. β=0.8×30/20=1.2 و بازده=20%+1.2×10%=32%؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1403.28", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. پاسخ تشریحی همین سؤال «سطح‌بندی فعالیت‌های حکومتی» را تأیید می‌کند؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1403.55", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. E(X|Y=3)=2.75؛ گزینه ۳.", trapNote: "" },
+  { id: "q.k1403.67", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. همانندسازی با هویت سازمانی، کنترل فرهنگی/هنجاری را توجیه می‌کند؛ گزینه ۲.", trapNote: "" },
+  { id: "q.k1404.176", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. پایایی سری 0.25 کمترین است؛ گزینه ۱.", trapNote: "" },
+  { id: "q.k1404.191", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. پیش‌بینی رفتار مشتری با متغیرهای توضیحی با رگرسیون انجام می‌شود؛ گزینه ۲.", trapNote: "" },
+  { id: "q.k1404.215", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. هزینه‌های تبلیغ، فروش، حقوق و موجودی با مرحله رشد کسب‌وکار سازگار است؛ گزینه ۱.", trapNote: "" },
+  { id: "q.k1404.26", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. مضمون به غرور/جاه‌طلبی و مقام‌خواهی اشاره دارد؛ گزینه ۳، اما انتساب لفظی نقل‌قول هنوز نیازمند مقابله است.", trapNote: "" },
+  { id: "q.k1404.31", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. پاسخ تشریحی سؤال، مصلحت تابع عقلانیت جمعی را گزینه ۲ می‌داند.", trapNote: "" },
+  { id: "q.k1404.52", bank: "examArchiveDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. Q4=24−(7.2+4+5)=7.8؛ گزینه ۱.", trapNote: "" },
+  { id: "q.k1404.60", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. با Xnew=−2Xold، شیب جدید −4 است؛ گزینه ۴.", trapNote: "" },
+  { id: "q.k1404.62", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. در سلسله‌مراتب بولدینگ، سطح حیوان؛ گزینه ۲.", trapNote: "" },
   { id: "q.k1391.1", bank: "examArchiveDocx", correctOption: 0, explanation: "واژه reserved به معنای «کم‌حرف، محتاط و درون‌گرا» است که دقیقاً هم‌راستا با صفت shy (خجالتی) در ابتدای جمله است و در تقابل با confident adult (بزرگسال بااعتمادبه‌نفس) در پایان جمله قرار می‌گیرد.", trapNote: "گزینه ۲ (self-assured به معنای مطمئن به خود) متضاد shy است؛ در حالی که جای خالی صفت مکمل برای shy پیش از تغییر شخصیت فرد است." },
   { id: "q.k1391.167", bank: "examArchiveDocx", correctOption: 2, explanation: "این حد از نوع ابهام $1^\\infty$ است. طبق قاعده استاندارد $\\lim_{x \\to 0} (1 + u)^v = e^{\\lim (u \\cdot v)}$ داریم:\n$L = e^{\\lim_{x \\to 0} (x \\ln 2) \\times \\frac{3}{x}} = e^{3 \\ln 2} = e^{\\ln(2^3)} = 2^3 = 8$.\nنکته جالب کنکوری: دقیقاً همین سؤال عیناً در سؤال ۱۶۳ کنکور ارشد ۱۳۹۲ نیز تکرار شده است!", trapNote: "دام طراح: فراموش کردن پایه $e$ و انتخاب $\\ln 8$ به جای $e^{\\ln 8} = 8$." },
   { id: "q.k1391.201", bank: "examArchiveDocx", correctOption: 1, explanation: "کشش قیمتی تقاطعی تقاضا ($E_{xy} = \\frac{\\%\\Delta Q_x}{\\%\\Delta P_y}$) نحوه واکنش تقاضای کالای $x$ به تغییر قیمت کالای $y$ را می‌سنجد. اگر $E_{xy} > 0$ باشد، با افزایش قیمت $y$ تقاضای $x$ افزایش می‌یابد، پس دو کالا «جانشین (Substitutes)» هستند. اگر $E_{xy} < 0$ باشد، دو کالا «مکمل (Complements)» هستند.", trapNote: "کشش تقاطعی برای تشخیص «جانشین / مکمل» است؛ در حالی که کشش درآمدی ($E_I$) برای تشخیص «نرمال / پست» به کار می‌رود." },
@@ -4790,13 +4532,13 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1392.31", bank: "examArchiveDocx", correctOption: 1, explanation: "در چارچوب سه‌بعدی سرمایه اجتماعی ناهاپیت و گوشال (۱۹۹۸)، شاخص‌های «اعتماد (Trust)»، «هنجارهای همکاری»، «تعهدات متقابل» و «هویت‌یابی» در زیرمجموعه «بُعد رابطه‌ای (Relational Dimension)» قرار می‌گیرند.", trapNote: "پیوندهای شبکه = بعد ساختاری؛ زبان و دیدگاه مشترک = بعد شناختی؛ اعتماد و هنجارها = بعد رابطه‌ای." },
   { id: "q.k1392.35", bank: "examArchiveDocx", correctOption: 3, explanation: "طبق مدل ۵ مرحله‌ای چرخه حیات سازمان لری گراینر (Greiner):\n۱) رشد از طریق خلاقیت $\\rightarrow$ بحران رهبری\n۲) رشد از طریق هدایت $\\rightarrow$ بحران استقلال (خودمختاری)\n۳) رشد از طریق تفویض اختیار $\\rightarrow$ بحران کنترل\n۴) رشد از طریق هماهنگی (تنظیم خط‌مشی‌ها، سیستم‌های رسمی، دستورالعمل‌ها و بخشنامه‌ها) $\\rightarrow$ «بحران تشریفات زاید اداری (کاغذبازی / Red Tape Crisis)»\n۵) رشد از طریق همکاری.", trapNote: "ترتیب ۵ بحران گراینر (رهبری $\\rightarrow$ استقلال $\\rightarrow$ کنترل $\\rightarrow$ کاغذبازی/تشریفات زاید $\\rightarrow$ فرسودگی روانی) یکی از پرتکرارترین سؤالات کنکور مدیریت است!" },
   { id: "q.k1392.47", bank: "examArchiveDocx", correctOption: 1, explanation: "بر اساس «اصل پیتر (Peter Principle)» که توسط لورنس پیتر مطرح شد، در یک سلسله‌مراتب سازمانی هر کارمند بر اساس عملکرد خوب در شغل فعلی به رده بالاتر ارتقا می‌یابد تا سرانجام به پستی برسد که برای آن فاقد صلاحیت است (سطح بی‌کفایتی) و در همان پست باقی می‌ماند.", trapNote: "تفکیک اصل پیتر (ارتقا تا رسیدن به سطح بی‌کفایتی) از قانون پارکینسون (هر کاری به اندازه زمانی که برای آن تخصیص داده شده کش می‌آید و تعداد مرئوسان بی‌ربط به حجم کار افزایش می‌یابد)." },
-  { id: "q.k1392.48", bank: "examArchiveDocx", correctOption: 3, explanation: "در مدل رهبری موقعیتی هرسی و بلانچارد: ۱) وظیفه قوی + رابطه ضعیف = آمرانه/دستوری ($S_1: \\text{Telling}$)، ۲) وظیفه قوی + رابطه قوی = متقاعدکننده/توجیهی ($S_2: \\text{Selling}$)، ۳) وظیفه ضعیف + رابطه قوی = مشارکتی ($S_3: \\text{Participating}$)، ۴) وظیفه ضعیف + رابطه ضعیف = تفویضی ($S_4: \\text{Delegating}$).", trapNote: "وظیفه بالا + رابطه بالا = سبک متقاعدکننده (Selling) که برای پیروان سطح بلوغ $M_2$ (ناتوان اما مشتاق) به کار می‌رود." },
+  { id: "q.k1392.48", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. در هرسی–بلانچارد، وظیفه بالا/رابطه بالا=S2 متقاعدکننده؛ گزینه ۴.", trapNote: "وظیفه بالا + رابطه بالا = سبک متقاعدکننده (Selling) که برای پیروان سطح بلوغ $M_2$ (ناتوان اما مشتاق) به کار می‌رود." },
   { id: "q.k1392.76", bank: "examArchiveDocx", correctOption: 1, explanation: "مسئله تخصیص حالت خاصی از مسئله حمل‌ونقل متوازن با $m = n$ مبدأ و $n$ مقصد است که در آن تمام مقادیر عرضه و تقاضا برابر ۱ هستند ($a_i = b_j = 1$). کل تعداد متغیرهای پایه در جدول حمل‌ونقل برابر $m + n - 1 = 2n - 1$ است. از آنجا که در هر سطر و ستون دقیقاً یک متغیر مقدار ۱ می‌گیرد، تنها $n$ متغیر پایه مقدار ۱ دارند و مابقی یعنی $(2n - 1) - n = n - 1$ متغیر پایه مقدار صفر (تباهیده) خواهند داشت.", trapNote: "کل متغیرهای پایه = $2n-1$؛ متغیرهای پایه با مقدار یک = $n$؛ متغیرهای پایه تباهیده (مقدار صفر) = $n-1$." },
   { id: "q.k1393.134", bank: "examArchiveDocx", correctOption: 0, explanation: "ابتدا بررسی می‌کنیم آیا با افزایش $\\Delta b_1 = +5$ و $\\Delta b_2 = +5$ پایه فعلی موجه باقی می‌ماند یا خیر:\n$b_{new} = b_{old} + B^{-1} \\Delta b = \\begin{bmatrix} 5/2 \\\\ 15/4 \\end{bmatrix} + \\begin{bmatrix} 1/4 & -1/4 \\\\ -1/8 & 5/8 \\end{bmatrix} \\begin{bmatrix} 5 \\\\ 5 \\end{bmatrix} = \\begin{bmatrix} 5/2 + 0 \\\\ 15/4 + 20/8 \\end{bmatrix} > 0$.\nچون پایه فعلی موجه می‌ماند، تغییر تابع هدف مستقیماً از ضرب قیمت‌های سایه‌ای ($y_1^* = \\frac{1}{2}, y_2^* = \\frac{7}{2}$) در تغییرات منابع محاسبه می‌شود:\n$\\Delta Z = y_1^* \\Delta b_1 + y_2^* \\Delta b_2 = \\frac{1}{2}(5) + \\frac{7}{2}(5) = \\frac{8}{2} \\times 5 = 20$ واحد افزایش.", trapNote: "جمع دو قیمت سایه‌ای ($\\frac{1}{2} + \\frac{7}{2} = 4$) ضرب در افزایش مشترک ۵ واحد، مستقیماً $4 \\times 5 = 20$ واحد افزایش در تابع هدف ایجاد می‌کند." },
   { id: "q.k1393.168", bank: "examArchiveDocx", correctOption: 2, explanation: "پارامترهای مدل ويلسون (EOQ) عبارت‌اند از:\n• تقاضای سالانه: $D = 10,000$\n• هزینه هر بار سفارش‌دهی: $S = 100$ دلار\n• هزینه نگهداری هر واحد در سال: $H = i \\times P = 0.10 \\times 20 = 2$ دلار.\nبنابراین مقدار سفارش اقتصادی برابر است با:\n$Q^* = \\sqrt{\\frac{2DS}{H}} = \\sqrt{\\frac{2 \\times 10,000 \\times 100}{2}} = \\sqrt{1,000,000} = 1,000$ واحد.", trapNote: "دقت کنید در این سؤال عبارت «تعداد سفارش بهینه» با توجه به گزینه‌ها (۵۰۰، ۸۰۰، ۱۰۰۰، ۲۰۰۰) به معنای «حجم/اندازه هر بار سفارش بهینه ($Q^* = 1000$)» به کار رفته است." },
   { id: "q.k1393.181", bank: "examArchiveDocx", correctOption: 3, explanation: "در ماتریس گروه مشاوران بوستون (BCG):\n• سهم نسبی بازار زیاد + نرخ رشد بازار زیاد = ستاره‌ها (Stars)\n• سهم نسبی بازار زیاد + نرخ رشد بازار کم = گاوهای شیرده / نقدینگی‌زا (Cash Cows)\n• سهم نسبی بازار کم + نرخ رشد بازار زیاد = علامت سؤال (Question Marks)\n• سهم نسبی بازار کم + نرخ رشد بازار کم = سگ‌ها (Dogs).", trapNote: "سهم بازار بالا در بازاری که رشدش کم شده و به بلوغ رسیده، نیازی به سرمایه‌گذاری سنگین ندارد و وجه نقد مازاد تولید می‌کند $\\leftarrow$ گاو شیرده." },
   { id: "q.k1393.34", bank: "examArchiveDocx", correctOption: 2, explanation: "طبق نامساوی چبیشف، حداقل $(1 - \\frac{1}{k^2})$ از داده‌ها در بازه $(\\mu - k\\sigma, \\mu + k\\sigma)$ قرار دارند.\nداریم: $1 - \\frac{1}{k^2} = 0.36 \\Rightarrow \\frac{1}{k^2} = 0.64 \\Rightarrow \\frac{1}{k} = 0.8 \\Rightarrow k = \\frac{10}{8} = 1.25$.\nچون واریانس $\\sigma^2 = 16$ است، انحراف معیار برابر $\\sigma = 4$ و شعاع بازه برابر $k\\sigma = 1.25 \\times 4 = 5$ است.\nبنابراین بازه مورد نظر برابر است با: $(71 - 5, 71 + 5) = (66, 76)$.", trapNote: "دقت کنید در صورت سؤال «واریانس ۱۶» داده شده است، بنابراین باید جذر آن ($\\sigma = 4$) را در $k = 1.25$ ضرب کنید، نه ۱۶ را!" },
-  { id: "q.k1393.69", bank: "examArchiveDocx", correctOption: 3, explanation: "طبق الگوی مینتزبرگ، «بوروکراسی ماشینی (Machine Bureaucracy)» دارای ویژگی‌های تخصص‌گرایی و تقسیم کار بسیار بالا (تکرارپذیر)، رسمیت و قوانین مکتوب بسیار زیاد، دوایر وظیفه‌ای بزرگ و تمرکز بالا در تصمیم‌گیری است.", trapNote: "بوروکراسی حرفه‌ای دارای «عدم تمرکز» بالاست، در حالی که بوروکراسی ماشینی دارای «تمرکز بالا و رسمیت بالا» است." },
+  { id: "q.k1393.69", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. تقسیم کار زیاد، رسمیت و تمرکز اختیارات مشخصه بوروکراسی ماشینی است.", trapNote: "بوروکراسی حرفه‌ای دارای «عدم تمرکز» بالاست، در حالی که بوروکراسی ماشینی دارای «تمرکز بالا و رسمیت بالا» است." },
   { id: "q.k1393.81", bank: "examArchiveDocx", correctOption: 1, explanation: "بر اساس قاعده طلایی هندسی در کتاب اقتصاد خرد دکتر نظری: هر منحنی عرضه خطی که از «مبدأ مختصات» عبور کند ($Q = bP$ با عرض از مبدأ صفر)، در تمام نقاط و در هر قیمتی دارای کشش قیمتی عرضه دقیقاً برابر با «یک ($E_s = 1$)» است:\n$E_s = \\frac{dQ}{dP} \\cdot \\frac{P}{Q} = 2 \\times \\frac{15}{2 \\times 15} = 1$.", trapNote: "عدد قیمت ۱۵ یک داده انحرافی است؛ هر خط راست گذرنده از مبدأ با شیب مثبت، کشش عرضه‌اش همواره برابر ۱ است!" },
   { id: "q.k1394.128", bank: "examArchiveDocx", correctOption: 0, explanation: "فرمایش امیرالمؤمنین علی (ع) در نهج‌البلاغه (نامه ۲۷ به محمد بن ابی‌بکر: آسِ بَینَهُم فِی اللَّحظَةِ وَ النَّظرَةِ) ناظر بر مساوات در ابراز محبت، توجه عاطفی، نگاه و تکریم شخصیتی مراجعان و کارکنان است که در ادبیات مدیریت اسلامی تحت عنوان «عدالت احساسی / عاطفی (در زیرمجموعه عدالت مراوده‌ای)» طبقه‌بندی می‌شود.", trapNote: "مساوات در نگاه و لبخند و توجه قلبی مدیر = عدالت احساسی." },
   { id: "q.k1394.173", bank: "examArchiveDocx", correctOption: 0, explanation: "اصطلاح SMED مخفف Single-Minute Exchange of Die (تعویض قالب در دقایق تک‌رقمی، یعنی کمتر از ۱۰ دقیقه) است که توسط «شینگئو شینگو» در سیستم تولید تویوتا (TPS) ابداع شد تا با تفکیک تنظیمات داخلی و خارجی، زمان آماده‌سازی ($S$) به شدت کاهش یابد و تولید در انباشت‌های بسیار کوچک اقتصادی شود.", trapNote: "Single-Minute در SMED به معنای «یک دقیقه» نیست، بلکه به معنای «دقایق تک‌رقمی (۱ تا ۹ دقیقه، یعنی کمتر از ۱۰ دقیقه)» است!" },
@@ -4822,7 +4564,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1398.110", bank: "examArchiveDocx", correctOption: 1, explanation: "از رابطه $\\Delta Y = k_{BB} \\cdot \\Delta G$ داریم: وقتی $\\Delta G = \\Delta T = 2$ است و افزایش درآمد ملی کمتر از ۲ واحد است ($\\Delta Y < 2$)، آنگاه ضریب فزاینده بودجه متوازن $k_{BB} = \\frac{\\Delta Y}{\\Delta G} < \\frac{2}{2} = 1$ (کمتر از یک) است. این حالت زمانی رخ می‌دهد که در اقتصاد مالیات تبعی ($t > 0$) یا واردات تبعی ($m > 0$) وجود داشته باشد که باعث می‌شود $k_{BB} = \\frac{1-b}{1-b(1-t)+m} < 1$ شود.", trapNote: "بدون مالیات تبعی ضریب بودجه متوازن دقیقاً ۱ است؛ با حضور مالیات تبعی یا واردات تبعی، ضریب بودجه متوازن «کمتر از یک» می‌شود." },
   { id: "q.k1398.177", bank: "examArchiveDocx", correctOption: 1, explanation: "۱) نرخ ورود هواپیماها: $\\lambda = 20$ فروند در ساعت.\n۲) زمان هر خدمت‌دهی: ۲ دقیقه و ۲۴ ثانیه برابر است با $2 + \\frac{24}{60} = 2.4$ دقیقه. بنابراین نرخ خدمت‌دهی در هر ساعت (۶۰ دقیقه) برابر است با: $\\mu = \\frac{60}{2.4} = 25$ فروند در ساعت.\n۳) ضریب بهره‌برداری (اشتغال باند): $\\rho = \\frac{\\lambda}{\\mu} = \\frac{20}{25} = 0.80$ (۸۰ درصد).\n۴) درصد بیکاری باند فرودگاه: $P_0 = 1 - \\rho = 1 - 0.80 = 0.20$ (۲۰ درصد).\nنکته مهم: همین سؤال با اعداد مشابه در کنکور ۱۴۰۳ (سؤال ۱۷۷) و ۱۴۰۱ نیز تکرار شده است!", trapNote: "تبدیل دقیق «۲ دقیقه و ۲۴ ثانیه» به دقیقه ($2.4$ دقیقه) کلید حل سؤال است: $\\frac{60}{2.4} = 25$." },
   { id: "q.k1398.83", bank: "examArchiveDocx", correctOption: 1, explanation: "در چارچوب کارت امتیازی متوازن (BSC) کاپلان و نورتون، منظر «فرآیندهای داخلی کسب‌وکار (Internal Business Processes)» به این سؤال پاسخ می‌دهد که: «برای جلب رضایت سهامداران (منظر مالی) و مشتریان (منظر مشتری)، سازمان باید در کدام فرآیندهای زنجیره ارزش داخلی به سرآمدی و برتری دست یابد؟»؛ بنابراین معطوف به رضایت ذی‌نفعان اصلی (مشتریان و سهامداران) است.", trapNote: "چهار منظر BSC کاپلان و نورتون: ۱) مالی، ۲) مشتری، ۳) فرآیندهای داخلی، ۴) رشد و یادگیری." },
-  { id: "q.k1399.198", bank: "examArchiveDocx", correctOption: 1, explanation: "در ادبیات بازاریابی کاتلر و کلر (و مدل آکر)، «ارزش ویژه برند (Brand Equity)» اثر افتراقی آگاهی از برند بر واکنش مصرف‌کننده به بازاریابی آن برند است که هسته مرکزی آن تمایل مشتری به وفاداری به برند و پرداخت قیمت اضافه است.", trapNote: "تفکیک ارزش ویژه برند (Brand Equity — وفاداری به برند) از ارزش طول عمر مشتری (CLV — ارزش فعلی خالص جریان سودهای آتی مشتری)." },
+  { id: "q.k1399.198", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. وفاداری برند از ابعاد اصلی ارزش ویژه برند است؛ گزینه ۲.", trapNote: "تفکیک ارزش ویژه برند (Brand Equity — وفاداری به برند) از ارزش طول عمر مشتری (CLV — ارزش فعلی خالص جریان سودهای آتی مشتری)." },
   { id: "q.k1399.55", bank: "examArchiveDocx", correctOption: 0, explanation: "فرمول حجم نمونه برای برآورد میانگین جامعه نرمال عبارت است از:\n$n = \\left(\\frac{Z_{\\alpha/2} \\cdot \\sigma}{d}\\right)^2 = \\left(\\frac{1.96 \\times 1}{0.1}\\right)^2 = (19.6)^2 = 384.16 \\approx 384$.", trapNote: "عدد معروف $1.96^2 = 3.8416$ را به خاطر بسپارید که در مسائل تعیین حجم نمونه کوکران همواره به اعداد ۳۸۴ یا ۹۶ ختم می‌شود." },
   { id: "q.k1399.76", bank: "examArchiveDocx", correctOption: 2, explanation: "در بوروکراسی ماشینی (Machine Bureaucracy)، چون هماهنگی از طریق «استانداردسازی فرآیندهای کار» انجام می‌شود، تحلیل‌گران مطالعه کار، مهندسان صنایع و برنامه‌ریزان که تشکیل‌دهنده «ستاد فنی (Technostructure)» هستند، بیشترین قدرت و نقش کلیدی را ایفا می‌کنند.", trapNote: "ستاد فنی = بوروکراسی ماشینی؛ هسته عملیاتی = بوروکراسی حرفه‌ای؛ رأس استراتژیک = ساختار ساده؛ خط میانی = ساختار بخشی؛ ستاد پشتیبانی = ادهوکراسی." },
   { id: "q.k1399.77", bank: "examArchiveDocx", correctOption: 3, explanation: "دانشگاه‌ها، بیمارستان‌ها، مؤسسات حسابرسی و دفاتر وکالت که هسته عملیاتی آن‌ها از متخصصان آموزش‌دیده با آزادی عمل بالا تشکیل شده است، مصداق کلاسیک «بوروکراسی حرفه‌ای (Professional Bureaucracy)» هستند.", trapNote: "سؤال ۷۶ و ۷۷ کنکور ۱۳۹۹ هر دو پشت سر هم از ۵ پیکربندی مینتزبرگ طرح شده‌اند!" },
@@ -4849,21 +4591,14 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1404.53", bank: "examArchiveDocx", correctOption: 0, explanation: "در توزیع چوله به راست (چولگی مثبت)، میانگین حسابی ($\\bar{x}$) بزرگ‌تر از میانه ($M_e$) و میانه بزرگ‌تر از نما ($\\text{Mod}$) است. همچنین میانگین حسابی همواره بزرگ‌تر از میانگین هندسی ($\\bar{x}_G$) است؛ بنابراین رابطه کامل به صورت $\\bar{x} > \\bar{x}_G > M_e > \\text{Mod}$ برقرار است.", trapNote: "مقایسه کنید با سؤال ۴۹ کنکور ۱۴۰۲؛ این مفهوم تقریباً هر دو سال یک‌بار در کنکور ارشد مدیریت تکرار می‌شود!" },
   { id: "q.k1404.66", bank: "examArchiveDocx", correctOption: 0, explanation: "در نظریه دوعاملی فردریک هرزبرگ، عوامل به دو دسته تقسیم می‌شوند: ۱) عوامل بهداشتی یا نگهدارنده (مانند حقوق، امنیت شغلی، شرایط فیزیکی کار و خط‌مشی شرکت) که «نبودشان باعث نارضایتی شغلی می‌شود، اما وجودشان صرفاً نارضایتی را برطرف کرده و انگیزش درونی فوق‌العاده‌ای ایجاد نمی‌کند»؛ ۲) عوامل انگیزشی (مانند ماهیت کار، پیشرفت، مسئولیت و قدردانی) که وجودشان رضایت و انگیزش ایجاد می‌کند.", trapNote: "عوامل بهداشتی هرزبرگ از جنس پیشگیری از نارضایتی هستند (از نارضایتی به بی‌تفاوتی)، نه ایجاد انگیزش!" },
   { id: "q.k1404.94", bank: "examArchiveDocx", correctOption: 3, explanation: "از رابطه $ATC = AFC + AVC$ داریم:\n$AVC = ATC - AFC = 10 - 3 = 7$.\nدر بازار رقابت کامل در کوتاه‌مدت، بنگاه تا زمانی که قیمت بازار ($P$) حداقل برابر هزینه متغیر متوسط ($AVC = 7$) باشد به تولید ادامه می‌دهد و به محض اینکه قیمت «کمتر از ۷ ($P < \\min AVC = 7$)» شود، تولید را تعطیل می‌کند.", trapNote: "نقطه سربه‌سر برابر $ATC = 10$ است، اما نقطه تعطیل کوتاه‌مدت برابر $AVC = ATC - AFC = 10 - 3 = 7$ است!" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
   { id: "q.phd2162.1403.620C.1", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 1 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.10", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 10 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.11", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 11 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.12", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 12 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.13", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 13 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.14", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 14 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.10", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. آماره کای‌دو برای 60/40 در برابر 50/50 برابر 4 است؛ گزینه ۲.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.11", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. نظریه ساخت‌یابی گیدنز کنشگران و بازتولید ساختار اجتماعی را توضیح می‌دهد؛ گزینه ۱.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.12", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. غربال اطلاعات برای شناسایی روندهای نوظهور، پویش محیطی است؛ گزینه ۲.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.13", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. سبقت رقبا و انحراف از برنامه هر دو از نشانه‌های مستقیم مسئله‌یابی‌اند؛ گزینه ۳.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.14", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. پراکندگی جغرافیایی بازآرایی درونی و interlocking directorates پیوند بیرونی است؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1403.620C.15", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 15 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.16", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 16 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.16", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. گروه‌های خودگردان از رویکرد سیستم‌های اجتماعی–فنی‌اند؛ گزینه ۳.", trapNote: "" },
   { id: "q.phd2162.1403.620C.161", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 161 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.162", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 162 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.163", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 163 (phd-docx-key-table).", trapNote: "" },
@@ -4873,7 +4608,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.167", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 167 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.168", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 168 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.169", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 169 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.17", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 17 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.17", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. کارایی با بلوغ و کارآفرینی با شکل‌گیری سازمان متناظر است؛ گزینه ۲.", trapNote: "" },
   { id: "q.phd2162.1403.620C.170", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 170 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.171", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 171 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.172", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 172 (phd-docx-key-table).", trapNote: "" },
@@ -4884,7 +4619,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.177", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 177 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.178", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 178 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.179", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 179 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.18", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 18 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.18", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. اثر تعیین حداقل رفتار پذیرفتنی از الگوی گولدنر است؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1403.620C.180", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 180 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.181", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 181 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.182", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 182 (phd-docx-key-table).", trapNote: "" },
@@ -4907,7 +4642,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.198", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 198 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.199", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 199 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.2", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 2 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.20", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 20 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.20", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. برنامه‌ریزی برای شرایط نو و پاسخ‌های مناسب، برنامه‌ریزی اقتضایی است؛ گزینه ۱.", trapNote: "" },
   { id: "q.phd2162.1403.620C.200", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 200 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.201", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 201 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.202", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 202 (phd-docx-key-table).", trapNote: "" },
@@ -4918,7 +4653,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.207", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 207 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.208", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 208 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.209", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 209 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.21", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 21 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.21", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. سبک‌های تحلیلی و مفهومی تحمل ابهام بالا دارند؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1403.620C.210", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 210 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.211", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 211 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.212", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 212 (phd-docx-key-table).", trapNote: "" },
@@ -4929,7 +4664,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.217", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 217 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.218", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 218 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.219", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 219 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.22", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 22 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.22", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. نقشه ذی‌نفعان بر محور قدرت و علاقه/توجه استوار است؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1403.620C.220", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 220 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.221", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 221 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.222", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 222 (phd-docx-key-table).", trapNote: "" },
@@ -4940,7 +4675,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.227", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 227 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.228", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 228 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.229", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 229 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.23", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 23 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.23", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. هماهنگ‌کننده، پایشگر و سازمان‌دهنده نقش‌های مدل فرایند داخلی‌اند؛ گزینه ۱.", trapNote: "" },
   { id: "q.phd2162.1403.620C.230", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 230 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.231", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 231 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.232", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 232 (phd-docx-key-table).", trapNote: "" },
@@ -4951,24 +4686,24 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.237", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 237 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.238", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 238 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.239", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 239 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.24", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 24 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.24", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. ترکیب پروژه و وظیفه، ساختار ماتریسی است؛ گزینه ۲.", trapNote: "" },
   { id: "q.phd2162.1403.620C.240", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 240 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.25", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 25 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.25", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. ارزیابی، تفسیر، فهم و بهره‌گیری از دانش، ظرفیت جذب است؛ گزینه ۱.", trapNote: "" },
   { id: "q.phd2162.1403.620C.26", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 26 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.27", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 27 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.28", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 28 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.29", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 29 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.28", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. رهبری الهام‌بخش در مدیریت روابط و انطباق‌پذیری در خودمدیریتی قرار می‌گیرد؛ گزینه ۴.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.29", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. اخلاص و تقوا سازوکار درونی هم‌راستایی هدف فردی و سازمانی است؛ گزینه ۲.", trapNote: "" },
   { id: "q.phd2162.1403.620C.3", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 3 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.30", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 30 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.30", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. عجله ممدوح با بهره‌برداری به‌موقع از فرصت و دفع تهدید پیوند دارد؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1403.620C.31", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 31 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.32", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 32 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.33", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 33 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.32", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. در طبقه‌بندی اصطلاحی سؤال، نیت خدمت و انگیزه کافی با رفتار حرگونه متناظر است؛ گزینه ۱.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.33", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. منطقةالفراغ، حوزه فاقد حکم الزام‌آور اولیه است نه خلأ مطلق حکم؛ گزینه ۳.", trapNote: "" },
   { id: "q.phd2162.1403.620C.34", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 34 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.35", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 35 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.36", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 36 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.35", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. هدایت حاصل از تقوا و مجاهدت در این تقسیم‌بندی هدایت خاص/پاداشی است؛ گزینه ۴.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.36", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. توبه‌پذیری و بخشش امکان بازسازی روانی پس از خطا را فراهم می‌کند؛ گزینه ۲.", trapNote: "" },
   { id: "q.phd2162.1403.620C.37", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 37 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.38", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 38 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.39", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 39 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.38", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. انتصاب عتاب بن اسید و اسامه بن زید نشان‌دهنده تقدم شایستگی بر ارشدیت سنی است؛ گزینه ۱.", trapNote: "" },
+  { id: "q.phd2162.1403.620C.39", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. اجتهاد علمی، دوساحتی بودن انسان، قرآن‌پژوهی/سیره‌پژوهی و تبادل علمی متوازن؛ گزینه ۳.", trapNote: "" },
   { id: "q.phd2162.1403.620C.4", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 4 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.40", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 40 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.41", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 41 (phd-docx-key-table).", trapNote: "" },
@@ -5082,13 +4817,13 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.750C.8", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 8 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.750C.9", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 9 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.1", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 1 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.10", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 10 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.10", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. r≈0.657، با گردکردن 0.67؛ گزینه ۳.", trapNote: "" },
   { id: "q.phd2162.1404.820A.11", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 11 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.12", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 12 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.12", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. مفاهیم اصلی بوم‌شناسی جمعیت: محیط، جمعیت، تکامل و بقا؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1404.820A.13", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 13 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.14", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 14 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.15", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 15 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.16", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 16 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.14", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. نظریه نهادی مشروعیت اجتماعی را منبع مهم سازمان می‌شمارد؛ گزینه ۱.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.15", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. مدیریت دانش در منظر رشد و یادگیری BSC قرار می‌گیرد؛ گزینه ۳.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.16", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. روابط باز و اتکا به جلسات گروهی مشخصه سبک رفتاری تصمیم‌گیری است؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1404.820A.161", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 161 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.162", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 162 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.163", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 163 (phd-docx-key-table).", trapNote: "" },
@@ -5098,7 +4833,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.820A.167", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 167 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.168", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 168 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.169", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 169 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.17", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 17 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.17", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. افراط در قواعد به جابه‌جایی هدف می‌انجامد؛ گزینه ۳.", trapNote: "" },
   { id: "q.phd2162.1404.820A.170", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 170 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.171", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 171 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.172", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 172 (phd-docx-key-table).", trapNote: "" },
@@ -5109,7 +4844,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.820A.177", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 177 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.178", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 178 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.179", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 179 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.18", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 18 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.18", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. مهارکننده آشوب از نقش‌های تصمیم‌گیری مینتزبرگ است؛ گزینه ۲.", trapNote: "" },
   { id: "q.phd2162.1404.820A.180", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 180 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.181", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 181 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.182", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 182 (phd-docx-key-table).", trapNote: "" },
@@ -5120,7 +4855,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.820A.187", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 187 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.188", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 188 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.189", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 189 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.19", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 19 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.19", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. کارایی، بهره‌وری و تبعیت از هدف مشخص با رویکرد عقلایی هم‌خوان است؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1404.820A.190", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 190 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.191", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 191 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.192", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 192 (phd-docx-key-table).", trapNote: "" },
@@ -5143,9 +4878,9 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.820A.207", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 207 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.208", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 208 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.209", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 209 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.21", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 21 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.21", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. در مدل اوهایو، ساختاردهی بالا و ملاحظه انسانی بالا؛ گزینه ۳.", trapNote: "" },
   { id: "q.phd2162.1404.820A.210", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 210 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.211", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 211 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.211", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. فرصت در دیدگاه کشف، امکان بهره‌گیری از منابع برای هدف/محصول تازه است؛ گزینه ۳.", trapNote: "" },
   { id: "q.phd2162.1404.820A.212", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 212 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.213", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 213 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.214", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 214 (phd-docx-key-table).", trapNote: "" },
@@ -5165,7 +4900,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.820A.227", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 227 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.228", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 228 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.229", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 229 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.23", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 23 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.23", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. ظهور گروه مدیریت جدید در مرحله رشد، تفکیک سازمانی را بیشتر می‌کند؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1404.820A.230", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 230 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.231", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 231 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.232", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 232 (phd-docx-key-table).", trapNote: "" },
@@ -5176,25 +4911,25 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.820A.237", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 237 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.238", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 238 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.239", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 239 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.24", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 24 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.24", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. تنوع محصول/خدمت با ساختار بخشی تناسب دارد؛ گزینه ۱.", trapNote: "" },
   { id: "q.phd2162.1404.820A.240", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 240 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.25", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 25 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.26", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 26 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.27", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 27 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.28", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 28 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.29", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 29 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.3", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 3 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.30", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 30 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.27", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. عدم‌اطمینان و پیچیدگی محیطی هر دو بالا → نیاز به تفکیک بیشتر؛ گزینه ۳.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.28", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. تعریف Mayer–Davis–Schoorman از اعتماد، آمادگی آسیب‌پذیری مستقل از نظارت/کنترل است؛ گزینه ۱.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.29", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. گزینه ۳ با تدریج و لحاظ آمادگی عمومی در صدور احکام حکومتی سازگارتر است؛ گزینه‌های دیگر مطلق/ناسازگارند.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.3", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. 0.5p+0.4(1−p)=0.46 پس p=0.6؛ گزینه ۴.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.30", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. در حکمت صدرایی، گذار به مرتبه مثالی از مسیر کمال نفس و حرکت جوهری تبیین می‌شود؛ گزینه ۲.", trapNote: "" },
   { id: "q.phd2162.1404.820A.31", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 31 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.32", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 32 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.32", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. انحصار حق قانون‌گذاری به خداوند در این تقسیم‌بندی به توحید افعالی نسبت داده می‌شود؛ گزینه ۴.", trapNote: "" },
   { id: "q.phd2162.1404.820A.33", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 33 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.34", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 34 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.35", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 35 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.36", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 36 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.37", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 37 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.38", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 38 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.39", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 39 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.4", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 4 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.34", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. در فلسفه سیاسی فارابی، تعاون و یاری متقابل پایه پیوند اجتماعی است؛ گزینه ۳.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.35", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. تشخیص رجحان به داوری عقل در کنار اجتهاد فقیه نیاز دارد؛ گزینه ۲.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.36", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. فعالیت، قطع طمع و پرهیز از اسباب حرام بعد رفتاری توکل‌اند؛ گزینه ۴.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.37", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. فقدان اصالت و نقش واقعی تجربه، تحقق عملی مدل اجتهادی–تجربی را مخدوش می‌کند؛ گزینه ۴.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.38", bank: "examArchivePhdDocx", correctOption: 0, explanation: "Independent adjudication 2026-12-01: option 1. تبعیت از اکثریت به جای خردمندان در صورت سؤال عارضه پوپولیستی است؛ گزینه ۱.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.39", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. شخصیت‌دهی و به حساب آوردن افراد، احترام و اعتمادبه‌نفس را تقویت می‌کند؛ گزینه ۲.", trapNote: "" },
+  { id: "q.phd2162.1404.820A.4", bank: "examArchivePhdDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. با جایگذاری انتخاب‌ها مستقل‌اند؛ احتمال عدد بزرگ‌تر از 5 برابر 5/10 است؛ گزینه ۲.", trapNote: "" },
   { id: "q.phd2162.1404.820A.40", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 40 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.41", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 41 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.42", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 42 (phd-docx-key-table).", trapNote: "" },
@@ -5238,9 +4973,9 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.820A.77", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 77 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.78", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 78 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1404.820A.79", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 79 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.8", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 8 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.8", bank: "examArchivePhdDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. کاهش α فاصله اطمینان را عریض‌تر می‌کند؛ پس گزاره گزینه ۳ نادرست است.", trapNote: "" },
   { id: "q.phd2162.1404.820A.80", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 80 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1404.820A.9", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 9 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1404.820A.9", bank: "examArchivePhdDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. حد پایین نسبت در آزمون یک‌طرفه حدود 0.522 است؛ بنابراین p<0.52، گزینه ۴.", trapNote: "" },
   { id: "q.phd2169.1397.133E.1", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 1 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2169.1397.133E.10", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 10 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2169.1397.133E.11", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 11 (phd-docx-key-table).", trapNote: "" },
@@ -5631,34 +5366,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2169.1402.332F.70", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 70 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2169.1402.332F.8", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 8 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2169.1402.332F.9", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 9 (phd-docx-key-table).", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
   { id: "q.phd2162.1404.920A.1", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 1 (carried-registry-key:q.phd1404.1).", trapNote: "" },
   { id: "q.phd2162.1404.920A.10", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 10 (carried-registry-key:q.phd1404.10).", trapNote: "" },
   { id: "q.phd2162.1404.920A.11", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 11 (carried-registry-key:q.phd1404.11).", trapNote: "" },
@@ -5699,20 +5406,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.920A.7", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 7 (carried-registry-key:q.phd1404.7).", trapNote: "" },
   { id: "q.phd2162.1404.920A.8", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 8 (carried-registry-key:q.phd1404.8).", trapNote: "" },
   { id: "q.phd2162.1404.920A.9", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 9 (carried-registry-key:q.phd1404.9).", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
   { id: "q.k1405.1", bank: "examArchiveDocx", correctOption: 1, explanation: "عبارت a good source of information به معنای «یک منبع معتبر/خوب برای اطلاعات» است. جمله بیان می‌کند که اینستاگرام منبع مناسبی برای اطلاعات پزشکی و سلامت نیست.", trapNote: "هم‌نشینی استاندارد: source of information (منبع اطلاعات)." },
   { id: "q.k1405.10", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 10 (docx-key-table).", trapNote: "" },
   { id: "q.k1405.100", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 100 (docx-key-table).", trapNote: "" },
@@ -5997,13 +5690,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1405.97", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 97 (docx-key-table).", trapNote: "" },
   { id: "q.k1405.98", bank: "examArchiveDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 98 (docx-key-table).", trapNote: "" },
   { id: "q.k1405.99", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 99 (docx-key-table).", trapNote: "" },
-
-  /* ------------------------------------------------------------------
-   * سؤال‌هایی که از دفترچه‌های رسمی وارد شده‌اند (`src/data/examArchiveImported.ts`
-   * و `src/data/examArchivePersian.ts`). کلید این سؤال‌ها از شاهد کلید رسمی
-   * بازیابی‌شده آمده است و متن سؤال هرگز کلید را در بانک کلاینت نگه نمی‌دارد (R-036).
-   * این بلوک با scripts/add-exam-archive-keys.mts اضافه شده است.
-   * ------------------------------------------------------------------ */
   { id: "q.phd2162.1397.126D.1", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 1 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1397.126D.10", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 10 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1397.126D.11", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 11 (phd-docx-key-table).", trapNote: "" },
@@ -6472,7 +6158,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1402.325A.70", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 70 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1402.325A.8", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 8 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1402.325A.9", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 9 (phd-docx-key-table).", trapNote: "" },
-  // پاسخ‌نامهٔ منتشرشدهٔ ۱۴۰۴، استعداد تحصیلی 950A (نسخهٔ میزبانی‌شده؛ منبع در phd-answer-key-sources.json).
   { id: "q.phd2162.1404.950A.1", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ دکتری مدیریت ۱۴۰۴، دفترچهٔ استعداد تحصیلی کد 950A، سؤال 1؛ منبع phd-1404-950A-published-key-mirror.", trapNote: "" },
   { id: "q.phd2162.1404.950A.10", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ دکتری مدیریت ۱۴۰۴، دفترچهٔ استعداد تحصیلی کد 950A، سؤال 10؛ منبع phd-1404-950A-published-key-mirror.", trapNote: "" },
   { id: "q.phd2162.1404.950A.11", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ دکتری مدیریت ۱۴۰۴، دفترچهٔ استعداد تحصیلی کد 950A، سؤال 11؛ منبع phd-1404-950A-published-key-mirror.", trapNote: "" },
@@ -6498,7 +6183,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1404.950A.7", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ دکتری مدیریت ۱۴۰۴، دفترچهٔ استعداد تحصیلی کد 950A، سؤال 7؛ منبع phd-1404-950A-published-key-mirror.", trapNote: "" },
   { id: "q.phd2162.1404.950A.8", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ دکتری مدیریت ۱۴۰۴، دفترچهٔ استعداد تحصیلی کد 950A، سؤال 8؛ منبع phd-1404-950A-published-key-mirror.", trapNote: "" },
   { id: "q.phd2162.1404.950A.9", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید از نسخهٔ میزبانی‌شدهٔ پاسخ‌نامهٔ منتشرشده؛ دکتری مدیریت ۱۴۰۴، دفترچهٔ استعداد تحصیلی کد 950A، سؤال 9؛ منبع phd-1404-950A-published-key-mirror.", trapNote: "" },
-  // پاسخ‌های منبع ثالثِ مدعی تطبیق با کلید رسمی سنجش؛ شواهد تفصیلی در master-answer-key-sources.json.
   { id: "q.k1400.226", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "پاسخ سؤال 226 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgent-0085-sociological-entrepreneurship-approaches", trapNote: "" },
   { id: "q.k1400.227", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "پاسخ سؤال 227 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgent-0086-entrepreneurial-independence-self-employ", trapNote: "" },
   { id: "q.k1400.228", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "پاسخ سؤال 228 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgent-0087-venture-growth-strategy-reconfiguration", trapNote: "" },
@@ -6514,19 +6198,16 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1400.238", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "پاسخ سؤال 238 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgacc-0078-partnership-general-reserve-partners-dec", trapNote: "" },
   { id: "q.k1400.239", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "پاسخ سؤال 239 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgacc-0079-supervision-cost-step-behaviour", trapNote: "" },
   { id: "q.k1400.240", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "پاسخ سؤال 240 از صفحهٔ سؤال KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgacc-0080-subscribed-common-stock-paid-plus-unpaid", trapNote: "" },
-  // پاسخ‌های ثالث ارشد ۱۴۰۲ (سؤالات ۲۲۶ تا ۲۳۰)؛ شواهد در master-answer-key-sources.json.
   { id: "q.k1402.226", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 226. https://konkurstudy.ir/questions/mgacc-0046-conversion-cost-direct-labour-plus-overh", trapNote: "" },
   { id: "q.k1402.227", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 227. https://konkurstudy.ir/questions/mgacc-0047-variable-cost-consumed-materials", trapNote: "" },
   { id: "q.k1402.228", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 228. https://konkurstudy.ir/questions/mgacc-0048-inventory-shortage-credit-materials-cont", trapNote: "" },
   { id: "q.k1402.229", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 229. https://konkurstudy.ir/questions/mgacc-0049-recover-direct-labour-prime-conversion-t", trapNote: "" },
   { id: "q.k1402.230", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "کلید از صفحهٔ پاسخ تشریحی ثالث؛ ادعای تطبیق با کلید رسمی سنجش؛ ارشد مدیریت ۱۴۰۲، دفترچهٔ 818C، سؤال 230. https://konkurstudy.ir/questions/mgacc-0050-electricity-mixed-cost-fixed-plus-variab", trapNote: "" },
-  // پنج پاسخ تکمیل‌شدهٔ ارشد ۱۴۰۲: سه منبع ثالثِ مدعی تطبیق، دو داوری مستقل.
   { id: "q.k1402.256", bank: "examArchiveDerived", correctOption: 0, explanation: "کلید استنباطی — بدون پاسخنامهٔ رسمی؛ داوری علمی مستقل. گزینهٔ ۱، PERT. این روش عدم‌اطمینان مدت فعالیت را با برآورد خوش‌بینانه، محتمل‌ترین و بدبینانه مدل می‌کند؛ نمودار گانت فقط زمان‌بندی را نمایش می‌دهد. یک صفحهٔ ثالث کلید اولیهٔ گزینهٔ ۴ را نقل کرده، اما همان تحلیل و منابع معتبر مدیریت پروژه گزینهٔ ۱ را تأیید می‌کنند.", trapNote: "" },
   { id: "q.k1402.257", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "گزینهٔ ۳، مدیران عملیاتی؛ تصمیم‌های روزمره و برنامه‌ریزی‌شده بیشتر در وضعیت اطمینان قرار می‌گیرند. منبع ثالث: https://konkurstudy.ir/questions/mgthr-0151-operating-managers-decisions-under-certa", trapNote: "" },
   { id: "q.k1402.258", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "گزینهٔ ۴؛ چند شیوهٔ حمل تحت یک قرارداد واحد. منبع ثالث: https://konkurstudy.ir/questions/mgtrn-0070-multimodal-single-contract-versus-interm", trapNote: "" },
   { id: "q.k1402.259", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "گزینهٔ ۱، رویه (Procedure)؛ رویه توالی و جریان عملیات/اقدام‌ها را تعیین می‌کند. منبع ثالث: https://konkurstudy.ir/questions/mgthr-0152-procedure-sequence-versus-policy-and-met", trapNote: "" },
   { id: "q.k1402.260", bank: "examArchiveDerived", correctOption: 1, explanation: "کلید استنباطی — بدون پاسخنامهٔ رسمی؛ داوری علمی مستقل بر مبنای تعریف صریح کتاب اصول مدیریت علی رضائیان: تفکر سببی/علّی بر شکل دادن حوادث و دستاوردهای آتی به‌جای سپردن مسائل به حوادث آینده تأکید دارد؛ گزینهٔ ۲.", trapNote: "" },
-  // پانزده پاسخ ثالثِ سؤال‌به‌سؤال ارشد ۱۴۰۰؛ ناشر مدعی تطبیق با کلید رسمی سنجش است.
   { id: "q.k1400.255", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "پاسخ منبع‌محور سؤال 255 ارشد مدیریت ۱۴۰۰، دفترچه 716C: فرمول ۰/۹×LBD: سقف مجاز مقدار بار در انبار پایین کشتی. صفحهٔ اختصاصی KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgtrn-0091-bulk-cargo-lower-hold-mass-limit-09-lbd", trapNote: "" },
   { id: "q.k1400.256", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "پاسخ منبع‌محور سؤال 256 ارشد مدیریت ۱۴۰۰، دفترچه 716C: تونل ریلی زیر دریا: سیکان (Seikan). صفحهٔ اختصاصی KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgctm-0043-seikan-longest-total-rail-tunnel-with-un", trapNote: "" },
   { id: "q.k1400.257", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "پاسخ منبع‌محور سؤال 257 ارشد مدیریت ۱۴۰۰، دفترچه 716C: کنترل حد اشتعال فضای تانکر: استفاده از گاز خنثی. صفحهٔ اختصاصی KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgtrn-0092-oil-tanker-inert-gas-flammability-contro", trapNote: "" },
@@ -6542,13 +6223,11 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1400.270", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "پاسخ منبع‌محور سؤال 270 ارشد مدیریت ۱۴۰۰، دفترچه 716C: توانایی کار با دیگران: مهارت انسانی. صفحهٔ اختصاصی KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgthr-0244-katz-human-skill-working-with-others", trapNote: "" },
   { id: "q.k1400.286", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "پاسخ منبع‌محور سؤال 286 ارشد مدیریت ۱۴۰۰، دفترچه 716C: اثر خرده‌سیستم بودن سازمان در جامعه: نظام ارزشی حاکم بر سازمان. صفحهٔ اختصاصی KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgthr-0252-organization-subsystem-societal-value-in", trapNote: "" },
   { id: "q.k1400.290", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "پاسخ منبع‌محور سؤال 290 ارشد مدیریت ۱۴۰۰، دفترچه 716C: وابستگی واحد به واحد پیشین: همبستگی ترتیبی. صفحهٔ اختصاصی KonkurStudy؛ ناشر مدعی تطبیق با کلید رسمی سنجش است. URL: https://konkurstudy.ir/questions/mgthr-0254-thompson-sequential-interdependence-prev", trapNote: "" },
-  // پنج پاسخ اضافی ۱۴۰۰/۱۴۰۵ با تطبیق سؤال‌به‌سؤال یا سؤال متناظر بین سال‌ها.
   { id: "q.k1400.285", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "کلید منبع‌محور سؤال q.k1400.285؛ متن سؤال با سؤال ۲۴۲ ارشد ۱۴۰۵ یکسان است؛ پاسخ صفحهٔ آن آزمون ۴۱ و ۳۲ درصد را می‌دهد. در دفترچهٔ ۱۴۰۰ این جفت در گزینهٔ ۲ قرار دارد. منبع: https://konkurstudy.ir/questions/mgtrn-0002-suez-canal-percentage-distance-saving-by", trapNote: "" },
   { id: "q.k1400.288", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "کلید منبع‌محور سؤال q.k1400.288؛ پاسخ صفحهٔ اختصاصی سؤال ۲۸۸: گزینهٔ ۲، ارتباط شفاهی. منبع: https://konkurstudy.ir/questions/mgthr-0253-organization-manual-cost-preference-oral", trapNote: "" },
   { id: "q.k1400.289", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "کلید منبع‌محور سؤال q.k1400.289؛ متن سؤال با سؤال ۲۴۵ ارشد ۱۴۰۵ یکسان است؛ پاسخ صفحهٔ آزمون ۱۴۰۵ «حمل‌ونقل در انقلاب صنعتی» است که در دفترچهٔ ۱۴۰۰ گزینهٔ ۳ است. منبع: https://konkurstudy.ir/questions/mgtrn-0005-rail-transport-industrial-revolution-era", trapNote: "" },
   { id: "q.k1400.291", bank: "examArchiveSourceVerified", correctOption: 3, explanation: "کلید منبع‌محور سؤال q.k1400.291؛ پاسخ صفحهٔ اختصاصی سؤال ۲۹۱: گزینهٔ ۴، ظهور سیستم‌های حمل‌ونقل مدرن. منبع: https://konkurstudy.ir/questions/mgctm-0054-suez-panama-emergence-modern-transport-s", trapNote: "" },
   { id: "q.k1405.244", bank: "examArchiveSourceVerified", correctOption: 0, explanation: "کلید منبع‌محور سؤال q.k1405.244؛ پاسخ صفحهٔ اختصاصی سؤال ۲۴۴: گزینهٔ ۱، ظهور سیستم‌های حمل‌ونقل مدرن. منبع: https://konkurstudy.ir/questions/mgtrn-0004-transport-history-eras-suez-panama-canal", trapNote: "" },
-  // هفت کلید استنباطی مستقل ارشد ۱۴۰۰؛ استدلال و منابع در derived-keys.json.
   { id: "q.k1400.261", bank: "examArchiveDerived", correctOption: 2, explanation: "کلید استنباطی — بدون پاسخ‌نامهٔ رسمی؛ داوری علمی مستقل. زاویهٔ بین سطح افق و شیب تودهٔ کالای فله‌ایِ دانه‌ای و روان «زاویهٔ سکون» (Angle of Repose) است. تعریف IMSBC Code دقیقاً همین هندسه را بیان می‌کند؛ گزینهٔ ۳.", trapNote: "گزینهٔ ۱: Angle of List زاویهٔ تمایل کشتی است. گزینهٔ ۲: Angle of Heel زاویهٔ کج‌شدن کشتی است. گزینهٔ ۴: Angle of Flooding به شرایط آب‌گرفتگی مربوط است." },
   { id: "q.k1400.263", bank: "examArchiveDerived", correctOption: 0, explanation: "کلید استنباطی — بدون پاسخ‌نامهٔ رسمی؛ داوری علمی مستقل. برچسب «NON-FLAMMABLE NON-TOXIC GAS» به گازهای کلاس ۲، تقسیم ۲٫۲ اشاره دارد. در گزینه‌های سؤال، کلاس اصلی ۲ خواسته شده است؛ گزینهٔ ۱.", trapNote: "گزینهٔ ۲: Class 3 برای مایعات قابل اشتعال است. گزینهٔ ۳: Class 4 برای جامدات قابل اشتعال و خطرات مشابه است. گزینهٔ ۴: Class 5 برای مواد اکسیدکننده و پراکسیدهای آلی است." },
   { id: "q.k1400.269", bank: "examArchiveDerived", correctOption: 2, explanation: "کلید استنباطی — بدون پاسخ‌نامهٔ رسمی؛ داوری علمی مستقل. در چارچوب پنج موج تاریخی توسعهٔ حمل‌ونقل، موج پنجم با «فرودگاه‌ها و کشتی‌های کانتینری» تعریف شده است. منبع تخصصی The Geography of Transport Systems موج پنجم را صریحاً airports and containerships می‌نامد؛ گزینهٔ ۳.", trapNote: "گزینهٔ ۱: بزرگراه‌ها موج چهارم‌اند. گزینهٔ ۲: کشتی‌های بادبانی به موج نخست تعلق دارند. گزینهٔ ۴: راه‌آهن و کشتی‌های بخار به موج‌های پیشین مربوط‌اند." },
@@ -6556,7 +6235,6 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1400.292", bank: "examArchiveDerived", correctOption: 1, explanation: "کلید استنباطی — بدون پاسخ‌نامهٔ رسمی؛ داوری علمی مستقل. مدیریت علمی تیلور بر مطالعه، استانداردسازی و بهبود روش کار برای افزایش کارایی و بهره‌وری متمرکز است. در صورت سؤال، نزدیک‌ترین و مستقیم‌ترین مفهوم «کارآیی سازمانی» است؛ گزینهٔ ۲.", trapNote: "گزینهٔ ۱: اثربخشی بر تحقق اهداف تمرکز دارد، نه هدف مستقیم مطالعهٔ روش کار. گزینهٔ ۳: بهره‌وری پیامد عملکردی مهم است، اما اصطلاح محوری در صورت‌بندی کلاسیک نظریه کارآیی روش کار است. گزینهٔ ۴: نگرش سازمانی موضوع اصلی مدیریت علمی نیست." },
   { id: "q.k1400.294", bank: "examArchiveDerived", correctOption: 3, explanation: "کلید استنباطی — بدون پاسخ‌نامهٔ رسمی؛ داوری علمی مستقل. فلسفهٔ برنامه‌ریزی با نگاه به آینده و تبدیل نیت/هدف به مسیر و اقدام مشخص پیوند دارد. گزینهٔ «تعهد به عمل و تفکر آینده‌نگر» این دو مؤلفه را در کنار هم بیان می‌کند؛ گزینهٔ ۴.", trapNote: "گزینهٔ ۱: قانون‌مداری و تفکر منطقی به قواعد تصمیم‌گیری اشاره دارد، نه ماهیت کامل برنامه‌ریزی. گزینهٔ ۲: دستورالعمل‌ها ابزار اجرایی‌اند، نه فلسفهٔ برنامه‌ریزی. گزینهٔ ۳: ساختارشکنی و تحول تعریف ذاتی برنامه‌ریزی نیست." },
   { id: "q.k1400.295", bank: "examArchiveDerived", correctOption: 3, explanation: "کلید استنباطی — بدون پاسخ‌نامهٔ رسمی؛ داوری علمی مستقل. در بازاریابی، تقاضای منفی زمانی است که مصرف‌کنندگان محصول را دوست ندارند و حتی حاضرند برای اجتناب از خرید آن هزینه کنند. در میان گزینه‌ها، «تقاضای معکوس» تنها گزینه‌ای است که به این وضعیتِ جهت‌گیری منفی بازار اشاره می‌کند؛ گزینهٔ ۴.", trapNote: "گزینهٔ ۱: پذیرش محصول بیانگر تقاضای مثبت/کامل است. گزینهٔ ۲: برگشت موجودی از انبار، تعریف وضعیت تقاضای بازار نیست. گزینهٔ ۳: تقاضای بیش از حد overfull demand است، نه negative demand." },
-  // پاسخ سؤال ۲۹۳ ارشد ۱۴۰۰ با تطبیق سؤال عیناً متناظر ارشد ۱۴۰۴ و نگاشت ترتیب گزینه‌ها.
   { id: "q.k1400.293", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "پاسخ با تطبیق سؤال عیناً متناظر در ارشد ۱۴۰۴، سؤال ۲۴۶: «سلب مالکیت از مالکین خصوصی». در دفترچهٔ ۱۴۰۴ پاسخ گزینهٔ ۳ است؛ پس از تطبیق ترتیب متفاوت گزینه‌ها در دفترچهٔ ۱۴۰۰، پاسخ این سؤال گزینهٔ ۲ می‌شود. منبع: https://konkurstudy.ir/questions/mgtrn-0022-road-infrastructure-land-acquisition-cos", trapNote: "" },
   { id: "q.phd2162.1399.125D.16", bank: "examArchiveSourceVerified", correctOption: 2, explanation: "در رگرسیون کلاسیک، واریانس خطا باید برای مقادیر مختلف X ثابت باشد؛ تغییر واریانس با X ناهمسان‌واریانسی و فرض کلاسیک را نقض می‌کند.", trapNote: "با صفر بودن امید ریاضی خطا و استقلال خطاها اشتباه نشود." },
   { id: "q.phd2162.1399.125D.17", bank: "examArchiveSourceVerified", correctOption: 1, explanation: "در ساختار ماتریسی، فرد معمولاً به مدیر وظیفه‌ای و مدیر پروژه گزارش می‌دهد؛ بنابراین وحدت فرماندهی نقض می‌شود.", trapNote: "دوگانه بودن خط گزارش‌دهی را با دامنه نظارت اشتباه نگیرید." },

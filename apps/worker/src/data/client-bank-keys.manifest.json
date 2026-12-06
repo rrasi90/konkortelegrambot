@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-01T00:00:00.000Z",
+  "generatedAt": "2026-12-06T10:18:15.772Z",
   "registryPath": "apps/worker/src/data/client-bank-keys.server.ts",
-  "registrySha256": "1a937ec909c34e08e79e6fa7385d6bd669e0a6f83fd7756154bda7391aa1ee67",
-  "totalKeys": 6213,
+  "registrySha256": "974bcbf30d3d4558e5dfeede57bfaaae898fc7ec75297f1e0f02c7642f5fb4f5",
+  "totalKeys": 6218,
   "perBank": {
-    "konkorData": 356,
+    "konkorData": 359,
     "referenceBooksRepo": 27,
     "security-canary": 2,
     "yearlyKonkorExams": 40,
     "examArchivePersian": 1,
-    "examArchiveDerived": 9,
     "examArchiveDocx": 4416,
     "examArchiveConfirmed": 10,
     "examArchivePhdDocx": 1308,
-    "examArchiveSourceVerified": 44
+    "examArchiveSourceVerified": 46,
+    "examArchiveDerived": 9
   },
   "canaryIds": [
     "sec.canary.correct.0001",
@@ -27,6 +27,10 @@
     {
       "bank": "yearlyKonkorExams",
       "sourcePath": "src/data/yearlyKonkorExams.ts"
+    },
+    {
+      "bank": "examArchiveSourceVerified",
+      "sourcePath": "src/data/phdResearchAdjudicatedKeys.ts"
     },
     {
       "bank": "phdExpansionContent",
@@ -44,6 +48,5 @@
       "bank": "bookChaptersRepo",
       "sourcePath": "src/data/bookChaptersRepo.ts"
     }
-  ],
-  "adjudicationSource": "content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json"
+  ]
 }

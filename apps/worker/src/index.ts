@@ -3214,6 +3214,13 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       if (existing.questionId !== body.questionId) {
         return c.json({ error: 'شناسهٔ تلاش قبلاً برای سؤال دیگری ثبت شده است' }, 400);
       }
+      // AER-P0-01: پاسخ متفاوت برای همان تلاش پذیرفته نمی‌شود؛ فقط همان پاسخ ثبت‌شده.
+      if (existing.selectedOption !== body.selectedOption) {
+        return c.json(
+          { error: 'این تلاش قبلاً با گزینهٔ دیگری ثبت شده است.', code: 'attempt_answer_mismatch' },
+          409,
+        );
+      }
       return c.json({
         questionId: body.questionId,
         submitted: true,
@@ -3277,31 +3284,65 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       }, 409);
     }
 
-    // ownership از بلیت سمت سرور — هیچ شناسهٔ کلاینتی مدرک مجوز نیست
-    const consumed = await store.consumeAttemptTicket(user.id, body.attemptId, body.questionId);
-    if (!consumed) {
-      return c.json({ error: 'بلیت این تلاش نامعتبر، مصرف‌شده یا منقضی است.' }, 403);
-    }
-
+    // AER-P0-01: مصرف بلیت و ثبت پاسخ در یک تراکنش انجام می‌شود؛ اگر این فراخوانی
+    // خطا بدهد هیچ‌چیز commit نشده است، پس بلیت هنوز معتبر است و تلاش دوباره بی‌خطر است.
     const acceptedCorrectOptions = acceptedCorrectOptionsForQuestion(body.questionId, key.correctOption);
-    const wasCorrect = acceptedCorrectOptions.includes(body.selectedOption);
-    await store.insertAnswerEvent({
-      id: crypto.randomUUID(),
-      userId: user.id,
-      questionId: body.questionId,
-      selectedOption: body.selectedOption,
-      isCorrect: wasCorrect,
-      attemptId: body.attemptId,
-      answeredAt: new Date().toISOString(),
-      rippleReport: null,
-    });
+    let wasCorrect = acceptedCorrectOptions.includes(body.selectedOption);
+    let isReplay = false;
+    try {
+      const atomic = await store.submitPracticeAnswerAtomic({
+        userId: user.id,
+        attemptId: body.attemptId,
+        questionId: body.questionId,
+        selectedOption: body.selectedOption,
+        isCorrect: wasCorrect,
+        rippleReport: null,
+      });
+      // برای replay، نتیجهٔ ثبت‌شده مرجع است، نه محاسبهٔ تازه.
+      wasCorrect = atomic.wasCorrect;
+      isReplay = atomic.replay;
+    } catch (err) {
+      const message = err instanceof Error ? err.message : String(err);
+      if (/already answered with a different option/i.test(message)) {
+        return c.json(
+          { error: 'این تلاش قبلاً با گزینهٔ دیگری ثبت شده است.', code: 'attempt_answer_mismatch' },
+          409,
+        );
+      }
+      if (/already registered for a different question/i.test(message)) {
+        return c.json({ error: 'شناسهٔ تلاش قبلاً برای سؤال دیگری ثبت شده است' }, 400);
+      }
+      if (/already consumed|duplicate key/i.test(message)) {
+        // مسابقهٔ هم‌زمان: طرف دیگر همین تلاش را پیش از ما commit کرده است.
+        const recorded = await store.findAnswerByAttempt(user.id, body.attemptId);
+        if (recorded && recorded.questionId === body.questionId) {
+          return c.json({
+            questionId: body.questionId,
+            submitted: true,
+            wasCorrect: recorded.isCorrect,
+            correctOption: key.correctOption,
+            acceptedCorrectOptions,
+            explanation: key.explanation,
+            trapNote: key.trapNote,
+            keySource: key.bank === 'examArchiveDerived' ? 'derived' : 'official',
+            replay: true,
+          });
+        }
+        return c.json({ error: 'این تلاش هم‌زمان مصرف شد؛ صف را تازه‌سازی کنید.' }, 409);
+      }
+      if (/not found|question mismatch|belongs to another user|expired/i.test(message)) {
+        return c.json({ error: 'بلیت این تلاش نامعتبر، مصرف‌شده یا منقضی است.' }, 403);
+      }
+      // هیچ پاسخ داخلی DB به کلاینت نمی‌رسد؛ پیام عمومی + 503 برای retry.
+      return c.json({ error: 'ثبت پاسخ موقتاً ناموفق بود؛ دوباره تلاش کنید.' }, 503);
+    }
     store
       .logAudit({
         userId: user.id,
         action: 'practice_answer_recorded',
         entityType: 'answer_event',
         entityId: body.questionId,
-        details: { attemptId: body.attemptId, path: '/api/practice/answer' },
+        details: { attemptId: body.attemptId, path: '/api/practice/answer', replay: isReplay },
         sourceIp: c.req.header('x-forwarded-for') ?? null,
       })
       .catch(() => undefined);
@@ -3316,7 +3357,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       explanation: key.explanation,
       trapNote: key.trapNote,
       keySource: key.bank === 'examArchiveDerived' ? 'derived' : 'official',
-      replay: false,
+      replay: isReplay,
     });
   });
 

@@ -48,17 +48,37 @@ const testFileCount = await countFiles(join(root, 'src', 'tests'), (p) => /\.tes
   + await countFiles(join(root, 'apps'), (p) => /\.test\.tsx?$/.test(p) && /tests/.test(p))
   + await countFiles(join(root, 'packages'), (p) => /\.test\.tsx?$/.test(p) && /tests/.test(p));
 
-let keyDebt = { open: 'n/a', resolved: 'n/a' };
+/**
+ * Key-debt metrics are MEASURED, never asserted.
+ *
+ * The previous version hard-coded `open: 0`; the document therefore claimed zero open
+ * debt while hundreds of baseline ids had no server key. The value is now derived by
+ * comparing the baseline list with the keys actually present in the server key files.
+ */
+let keyDebt = { baseline: 'n/a', open: 'n/a', resolved: 'n/a' };
 try {
   const baseline = await readJson(join(root, 'content', 'exam-key-evidence', 'key-debt-baseline.json'));
-  const counts = baseline.counts ?? {};
+  const baselineIds = Object.values(baseline.missingServerKeys ?? {}).flat();
+  const dataDir = join(root, 'apps', 'worker', 'src', 'data');
+  const keyIds = new Set();
+  if (existsSync(dataDir)) {
+    for (const name of await readdir(dataDir)) {
+      if (!/^exam-.*\.json$/.test(name)) continue;
+      const file = await readJson(join(dataDir, name));
+      for (const id of Object.keys(file.keys ?? {})) keyIds.add(id);
+    }
+  }
+  const open = baselineIds.filter((id) => !keyIds.has(id)).length;
   keyDebt = {
-    open: 0,
-    resolved: (counts['ارشد'] ?? counts.arshad ?? 0) + (counts['دکتری'] ?? counts.doctorate ?? 0),
+    baseline: baselineIds.length,
+    open,
+    resolved: baselineIds.length - open,
   };
 } catch { /* ignore */ }
 
 const today = 'متریک زندهٔ مخزن (بدون timestamp برای مقایسهٔ پایدار CI)';
+/** Persian digits, per docs/AGENTS.md: Persian prose uses ۰-۹ even when generated. */
+const fa = (value) => String(value).replace(/\d/g, (d) => '۰۱۲۳۴۵۶۷۸۹'[Number(d)]);
 const lines = [
   '# متریک‌های زندهٔ پروژه AEL',
   '',
@@ -76,14 +96,15 @@ const lines = [
   '',
   '| متریک | مقدار | تعریف |',
   '|---|---:|---|',
-  `| سؤال ارشد (master) | ${byLevel.master} | رکورد با examLevel=master در رجیستری |`,
-  `| سؤال دکتری (doctorate) | ${byLevel.doctorate} | رکورد با examLevel=doctorate در رجیستری |`,
-  `| رکورد تألیفی | ${byLevel.authored} | رکورد بدون examLevel |`,
-  `| کل رجیستری | ${records.length} | مجموع سه ردیف بالا |`,
-  `| مهاجرت‌ها | ${migrations.length} | فایل‌های SQL با الگوی ۴ رقم + زیرخط؛ آخرین: ${migrations[migrations.length - 1] ?? '—'} |`,
-  `| فایل‌های تست | ${testFileCount} | شمار فایل‌های تست، نه تعداد assertionها |`,
-  `| بدهی کلید باز | ${keyDebt.open} | از ممیزی بانک سؤال؛ هدف صفر |`,
-  `| بدهی کلید حل‌شده | ${keyDebt.resolved} | در مبنا ثبت‌شده؛ بازنویسی فقط با تأیید مالک |`,
+  `| سؤال ارشد (master) | ${fa(byLevel.master)} | رکورد با examLevel=master در رجیستری |`,
+  `| سؤال دکتری (doctorate) | ${fa(byLevel.doctorate)} | رکورد با examLevel=doctorate در رجیستری |`,
+  `| رکورد تألیفی | ${fa(byLevel.authored)} | رکورد بدون examLevel |`,
+  `| کل رجیستری | ${fa(records.length)} | مجموع سه ردیف بالا |`,
+  `| مهاجرت‌ها | ${fa(migrations.length)} | فایل‌های SQL با الگوی ۴ رقم + زیرخط؛ آخرین: ${migrations[migrations.length - 1] ?? '—'} |`,
+  `| فایل‌های تست | ${fa(testFileCount)} | شمار فایل‌های تست، نه تعداد assertionها |`,
+  `| بدهی کلید مبنا | ${fa(keyDebt.baseline)} | شمار شناسه‌های ثبت‌شده در \`key-debt-baseline.json\` |`,
+  `| بدهی کلید باز | ${fa(keyDebt.open)} | شناسه‌های مبنا که هنوز هیچ کلیدی در فایل‌های سرور ندارند |`,
+  `| بدهی کلید حل‌شده | ${fa(keyDebt.resolved)} | شناسه‌های مبنا که اکنون کلید دارند |`,
   '',
   '## پوشش ارشد (ارشد ۱۱۴۲)',
   '',

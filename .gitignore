@@ -1,5 +1,8 @@
 node_modules/
-build/
+# Root build output only. `scripts/build/` holds tracked tooling (preflight helper,
+# bundle audits, build scripts) and must never be ignored — a bare `build/` rule
+# silently excluded scripts/build/preflight-checks.mjs and broke CI typecheck.
+/build/
 dist/
 dist-legacy/
 coverage/
@@ -22,6 +25,11 @@ apps/worker/.dev.vars
 # AEL-313: local PDF processing state (registry, MinerU cache, quarantine)
 /.ael-work/
 __pycache__/
+
+# Generated audit snapshots — rebuilt by `npm run audit:data` / `npm run audit:db`
+# and uploaded as CI artifacts. Not committed so the tree stays clean.
+docs/audit/data-quality-report.json
+docs/audit/db-inventory-live.json
 
 # Anki import raw data — 60MB+ deck files; only generated src/data output is committed
 /anki/
