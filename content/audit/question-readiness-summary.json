@@ -1,0 +1,865 @@
+{
+  "answerConcepts": {
+    "official": 5839,
+    "unknown": 480,
+    "unverified": 377
+  },
+  "blockers": {
+    "answer_key_unknown": 480,
+    "answer_key_unverified": 377,
+    "blocked_pending_legal_review": 6216,
+    "content_quarantined": 28,
+    "key_disputed": 65,
+    "knowledge_node_missing": 560,
+    "official_answer_non_primary_source": 78,
+    "official_exam_content_disputed": 65,
+    "official_exam_content_not_published": 28,
+    "official_exam_content_quarantined": 28,
+    "official_exam_mapping_missing": 560,
+    "official_exam_profile_level_unknown": 857,
+    "practice_content_disputed": 65,
+    "practice_content_not_published": 28,
+    "practice_content_quarantined": 28,
+    "registry_blocked": 28,
+    "registry_missing": 480,
+    "rights_unknown": 480,
+    "source_confirmed_option_defect": 6,
+    "source_locator_missing": 934,
+    "source_reference_missing": 885,
+    "usage_policy_none": 28
+  },
+  "eligibility": {
+    "clientBundle": {
+      "allowed": 857,
+      "excluded": 5839
+    },
+    "officialExam": {
+      "allowed": 5762,
+      "excluded": 609,
+      "unknown": 325
+    },
+    "practice": {
+      "allowed": 6619,
+      "excluded": 77
+    }
+  },
+  "examExclusionReasons": {
+    "content_disputed": 65,
+    "content_not_published": 28,
+    "content_quarantined": 28,
+    "mapping_missing": 560,
+    "profile_level_unknown": 857
+  },
+  "generatedAt": "2026-12-04T21:45:25.033Z",
+  "inputs": {
+    "bank": {
+      "files": [
+        {
+          "count": 4731,
+          "file": "bank-official_traced_arshad.json"
+        },
+        {
+          "count": 1893,
+          "file": "bank-official_traced_phd.json"
+        },
+        {
+          "count": 17,
+          "file": "bank-quarantine.json"
+        }
+      ],
+      "total": 6641,
+      "uniqueIds": 6641
+    },
+    "chapterMap": {
+      "byStatus": {
+        "ambiguous": 3222,
+        "unmapped": 2664,
+        "verified": 250
+      },
+      "path": "docs/content-coverage/QUESTION-CHAPTER-MAP.json",
+      "total": 6136
+    },
+    "clientKeyRegistry": {
+      "entries": 6218,
+      "path": "apps/worker/src/data/client-bank-keys.server.ts",
+      "uniqueIds": 6218
+    },
+    "keyFiles": [
+      {
+        "count": 19,
+        "file": "exam-archive-keys.json",
+        "kind": "official"
+      },
+      {
+        "count": 10,
+        "file": "exam-confirmed-keys.json",
+        "kind": "official"
+      },
+      {
+        "count": 32,
+        "file": "exam-derived-keys.json",
+        "kind": "derived"
+      },
+      {
+        "count": 0,
+        "file": "exam-docx-key-tables.json",
+        "kind": "official"
+      },
+      {
+        "count": 4479,
+        "file": "exam-docx-keys.json",
+        "kind": "official"
+      },
+      {
+        "count": 646,
+        "file": "exam-persian-keys.json",
+        "kind": "official"
+      },
+      {
+        "count": 123,
+        "file": "exam-phd-docx-carried.json",
+        "kind": "official"
+      },
+      {
+        "count": 1310,
+        "file": "exam-phd-docx-keys.json",
+        "kind": "official"
+      },
+      {
+        "count": 74,
+        "file": "exam-phd-docx-retired.json",
+        "kind": "retired"
+      },
+      {
+        "count": 44,
+        "file": "exam-source-verified-keys.json",
+        "kind": "official"
+      }
+    ],
+    "registry": {
+      "path": "apps/worker/src/data/canonical-question-registry.json",
+      "schema": "canonical-question-registry-v1",
+      "total": 6216
+    }
+  },
+  "keyDebt": {
+    "baselineTotal": 482,
+    "open": 480,
+    "openWithoutQuestion": 0,
+    "openWithoutRegistry": 480,
+    "orphansOutsideQuestionGrain": 74
+  },
+  "keyIndexStatus": {
+    "missing": 480,
+    "options_not_in_bank": 55,
+    "valid": 6161
+  },
+  "orphans": {
+    "bySource": {
+      "exam-phd-docx-carried.json": 74
+    },
+    "canaryIds": [
+      "sec.canary.correct.0001",
+      "sec.canary.option.0002"
+    ],
+    "entries": [
+      {
+        "id": "q.phd1403.10",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.10",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.11",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.11",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.12",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.12",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.13",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.13",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.14",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.14",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.15",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.15",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.16",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.16",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.17",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.17",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.18",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.18",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.19",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.19",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.20",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.20",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.21",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.21",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.210",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.210",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.22",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.22",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.23",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.23",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.24",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.24",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.25",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.25",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.26",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.26",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.27",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.27",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.28",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.28",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.29",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.29",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.30",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.30",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.31",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.31",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.32",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.32",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.33",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.33",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.34",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.34",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.35",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.35",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.36",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.36",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.37",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.37",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.38",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.38",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.39",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.39",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.40",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.40",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1403.9",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1403.9",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.1",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.1",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.10",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.10",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.11",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.11",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.12",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.12",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.13",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.13",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.14",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.14",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.15",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.15",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.16",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.16",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.17",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.17",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.18",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.18",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.19",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.19",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.2",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.2",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.20",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.20",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.21",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.21",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.211",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.211",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.22",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.22",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.23",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.23",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.24",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.24",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.25",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.25",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.26",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.26",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.27",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.27",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.28",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.28",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.29",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.29",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.3",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.3",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.30",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.30",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.31",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.31",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.32",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.32",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.33",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.33",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.34",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.34",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.35",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.35",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.36",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.36",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.37",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.37",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.38",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.38",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.39",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.39",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.4",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.4",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.40",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.40",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.5",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.5",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.6",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.6",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.7",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.7",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.8",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.8",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      },
+      {
+        "id": "q.phd1404.9",
+        "key": "orphan:exam-phd-docx-carried.json:q.phd1404.9",
+        "kind": "official_key",
+        "source": "exam-phd-docx-carried.json"
+      }
+    ],
+    "total": 74
+  },
+  "practiceExclusionReasons": {
+    "content_disputed": 65,
+    "content_not_published": 28,
+    "content_quarantined": 28
+  },
+  "releaseGate": {
+    "decision": "blocked",
+    "gates": [
+      {
+        "id": "G1_registry_integrity",
+        "label": "ساختار و یگانگی رجیستری canonical",
+        "measured": 0,
+        "query": "validateCanonicalRegistry(registry) + duplicate questionId check",
+        "status": "pass",
+        "threshold": 0,
+        "unit": "خطا"
+      },
+      {
+        "id": "G2_registry_coverage",
+        "label": "هر سؤال بانک دارای رکورد canonical",
+        "measured": 480,
+        "query": "content/questions/*.json ids − canonical registry ids",
+        "status": "fail",
+        "threshold": 0,
+        "unit": "سؤال بدون رکورد"
+      },
+      {
+        "id": "G3_answer_key_integrity",
+        "label": "کلید با شاهد و اندیس معتبر",
+        "measured": 607,
+        "query": "keyIndexStatus + answer.issues over all rows",
+        "status": "fail",
+        "threshold": 0,
+        "unit": "سؤال"
+      },
+      {
+        "id": "G4_rights",
+        "label": "حقوق انتشار تأییدشده",
+        "measured": 6696,
+        "query": "rightsStatus from canonical records",
+        "status": "blocked_pending_legal_review",
+        "threshold": 0,
+        "unit": "سؤال بدون حقوق روشن"
+      },
+      {
+        "id": "G5_mapping",
+        "label": "نگاشت درس/فصل تأییدشده",
+        "measured": 6446,
+        "query": "nodeId + QUESTION-CHAPTER-MAP.mappingStatus",
+        "status": "fail",
+        "threshold": 0,
+        "unit": "سؤال بدون نگاشت کامل"
+      },
+      {
+        "id": "G6_practice_serving",
+        "label": "صلاحیت واقعی برای سرو تمرین",
+        "measured": 77,
+        "query": "evaluateQuestionEligibility(activity=practice, surface=server_session)",
+        "status": "fail",
+        "threshold": 0,
+        "unit": "سؤال غیرقابل‌سرو"
+      },
+      {
+        "id": "G7_exam_serving",
+        "label": "صلاحیت واقعی برای آزمون رسمی",
+        "measured": 934,
+        "query": "evaluateQuestionEligibility(activity=official_exam, surface=server_session)",
+        "status": "fail",
+        "threshold": 0,
+        "unit": "سؤال غیرقابل‌سرو"
+      },
+      {
+        "id": "G8_client_bundle",
+        "label": "عدم افشای سؤال دارای حقوق نامعلوم در باندل کلاینت",
+        "measured": 5839,
+        "query": "clientKey presence × evaluateQuestionEligibility(surface=client_bundle)",
+        "status": "fail",
+        "threshold": 0,
+        "unit": "سؤال"
+      },
+      {
+        "id": "G9_route_contract",
+        "label": "قرارداد مسیر واقعی تمرین و شبیه‌سازی",
+        "measured": 0,
+        "query": "static route and security-order checks over apps/worker/src/index.ts",
+        "status": "pass",
+        "threshold": 0,
+        "unit": "کنترل ناموفق"
+      }
+    ]
+  },
+  "releaseStatus": {
+    "blocked": 563,
+    "pending_review": 5808,
+    "unknown": 325
+  },
+  "rights": {
+    "blocked_pending_legal_review": 6216,
+    "unknown": 480
+  },
+  "rightsStatus": {
+    "null": 480,
+    "pending_review": 6216
+  },
+  "rightsVocabulary": {
+    "contract": [
+      "unknown",
+      "restricted",
+      "licensed",
+      "original_ael"
+    ],
+    "observed": [
+      "pending_review"
+    ],
+    "unrecognized": []
+  },
+  "routes": {
+    "checks": [
+      {
+        "id": "practice_attempts_route",
+        "ok": true
+      },
+      {
+        "id": "practice_attempts_eligibility",
+        "ok": true
+      },
+      {
+        "id": "practice_answer_route",
+        "ok": true
+      },
+      {
+        "id": "practice_answer_ticket_before_key",
+        "ok": true
+      },
+      {
+        "id": "practice_answer_atomic",
+        "ok": true
+      },
+      {
+        "id": "practice_result_ownership",
+        "ok": true
+      },
+      {
+        "id": "exam_simulation_routes",
+        "ok": true
+      }
+    ],
+    "failed": []
+  },
+  "samples": {
+    "bankOnly": [
+      "q.phd2162.1403.620C.100",
+      "q.phd2162.1403.620C.101",
+      "q.phd2162.1403.620C.102",
+      "q.phd2162.1403.620C.103",
+      "q.phd2162.1403.620C.104",
+      "q.phd2162.1403.620C.105",
+      "q.phd2162.1403.620C.106",
+      "q.phd2162.1403.620C.107",
+      "q.phd2162.1403.620C.108",
+      "q.phd2162.1403.620C.109",
+      "q.phd2162.1403.620C.110",
+      "q.phd2162.1403.620C.111",
+      "q.phd2162.1403.620C.112",
+      "q.phd2162.1403.620C.113",
+      "q.phd2162.1403.620C.114",
+      "q.phd2162.1403.620C.115",
+      "q.phd2162.1403.620C.116",
+      "q.phd2162.1403.620C.117",
+      "q.phd2162.1403.620C.118",
+      "q.phd2162.1403.620C.119"
+    ],
+    "blocked": [
+      "q.k1391.164",
+      "q.k1391.169",
+      "q.k1391.182",
+      "q.k1391.184",
+      "q.k1391.186",
+      "q.k1391.199",
+      "q.k1391.202",
+      "q.k1391.204",
+      "q.k1391.223",
+      "q.k1391.28",
+      "q.k1391.61",
+      "q.k1391.62",
+      "q.k1391.67",
+      "q.k1392.176",
+      "q.k1392.204",
+      "q.k1392.236",
+      "q.k1392.264",
+      "q.k1392.272",
+      "q.k1392.274",
+      "q.k1392.48"
+    ],
+    "keyOrphans": [
+      "orphan:exam-phd-docx-carried.json:q.phd1403.10",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.11",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.12",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.13",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.14",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.15",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.16",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.17",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.18",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.19",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.20",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.21",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.210",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.22",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.23",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.24",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.25",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.26",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.27",
+      "orphan:exam-phd-docx-carried.json:q.phd1403.28"
+    ],
+    "registryOnly": [
+      "bus.econ_nazari#conceptCheck",
+      "bus.english_eshraghi#conceptCheck",
+      "bus.islamic_moghimi#conceptCheck",
+      "bus.math_stats_ranjbaran_tourani#conceptCheck",
+      "ind.mcdm_dea_queue#conceptCheck",
+      "ind.or_simplex_duality#conceptCheck",
+      "ind.pom_eoq_mrp#conceptCheck",
+      "inno.ambidextrous#conceptCheck",
+      "inno.open_rd_transfer#conceptCheck",
+      "inno.s_curve#conceptCheck",
+      "inno.tidd_4p#conceptCheck",
+      "mb.contingency#conceptCheck",
+      "mb.culture#conceptCheck",
+      "mb.structure#conceptCheck",
+      "mkt.brand#conceptCheck",
+      "mkt.consumer#conceptCheck",
+      "mkt.plc#conceptCheck",
+      "q.auth.op.7.1",
+      "q.auth.op.7.2",
+      "q.auth.op.7.3"
+    ]
+  },
+  "schema": "question-readiness-audit-v1",
+  "source": "scripts/audit/question-readiness.mjs",
+  "totals": {
+    "auditedQuestions": 6696,
+    "bank": 6641,
+    "bankOnly": 480,
+    "canaries": 2,
+    "clientKeys": 6218,
+    "exceptions": 6696,
+    "keyOrphans": 74,
+    "registry": 6216,
+    "registryOnly": 55
+  }
+}
