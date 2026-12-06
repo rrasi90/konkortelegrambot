@@ -1,8 +1,13 @@
 import React from 'react';
+import type { KonkorCourseSectionId } from '../data/yearlyKonkorExams';
+import { resolveTopicDiagram, type TopicDiagramId } from '../lib/topicDiagrams';
 
 interface TopicDiagramVisualizerProps {
   nodeId?: string;
   topic?: string;
+  courseId?: KonkorCourseSectionId;
+  /** نمودار صریح؛ وقتی والد خودش مالکیت درس را تعیین کرده است. */
+  diagramId?: TopicDiagramId;
   className?: string;
 }
 
@@ -13,12 +18,100 @@ interface TopicDiagramVisualizerProps {
 export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   nodeId = '',
   topic = '',
+  courseId,
+  diagramId,
   className = '',
 }) => {
-  const norm = (nodeId + ' ' + topic).toLowerCase();
+  // نمودار فقط از درس مالک خودش انتخاب می‌شود؛ نگاه کنید به `src/lib/topicDiagrams.ts`.
+  const diagram = diagramId ?? resolveTopicDiagram({ courseId, nodeId, topic });
+  if (!diagram) return null;
+
+  // ۰. وظایف مدیریت اسلامی بر پایهٔ مبانی ارزشی
+  if (diagram === 'islamic_functions') {
+    return (
+      <div className={`p-4 rounded-2xl glass-subcard border border-emerald-500/20 space-y-2 ${className}`}>
+        <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
+          <span>نمودار مفهومی: وظایف مدیریت اسلامی بر پایهٔ مبانی ارزشی</span>
+          <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-normal">مدیریت اسلامی مقیمی</span>
+        </div>
+        <div className="w-full overflow-x-auto py-1">
+          <svg viewBox="0 0 560 230" className="w-full min-w-[420px] h-auto select-none">
+            <rect x="120" y="8" width="320" height="38" rx="8" fill="#0d9488" fillOpacity="0.16" stroke="#0d9488" strokeWidth="1.5" />
+            <text x="280" y="26" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-teal-900 dark:text-teal-200">مدیریت اسلامی</text>
+            <text x="280" y="40" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">هدف: تعالی انسان و آبادانی با امانت‌داری</text>
+
+            <g stroke="#0d9488" strokeWidth="1.5">
+              <line x1="183" y1="46" x2="80" y2="82" />
+              <line x1="246" y1="46" x2="215" y2="82" />
+              <line x1="314" y1="46" x2="345" y2="82" />
+              <line x1="377" y1="46" x2="480" y2="82" />
+            </g>
+
+            <rect x="20" y="82" width="120" height="72" rx="6" fill="#10b981" fillOpacity="0.14" stroke="#10b981" strokeWidth="1.5" />
+            <text x="80" y="104" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-emerald-900 dark:text-emerald-200">برنامه‌ریزی</text>
+            <text x="80" y="122" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">مشورت، هدف‌گذاری ارزشی</text>
+            <text x="80" y="138" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">توکل در کنار تدبیر</text>
+
+            <rect x="155" y="82" width="120" height="72" rx="6" fill="#10b981" fillOpacity="0.14" stroke="#10b981" strokeWidth="1.5" />
+            <text x="215" y="104" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-emerald-900 dark:text-emerald-200">سازماندهی</text>
+            <text x="215" y="122" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">تقسیم کار و وحدت فرماندهی</text>
+            <text x="215" y="138" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">امانت در سپردن مسئولیت</text>
+
+            <rect x="290" y="82" width="120" height="72" rx="6" fill="#10b981" fillOpacity="0.14" stroke="#10b981" strokeWidth="1.5" />
+            <text x="350" y="104" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-emerald-900 dark:text-emerald-200">انگیزش و رهبری</text>
+            <text x="350" y="122" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">پاداش مادی و اخروی</text>
+            <text x="350" y="138" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">الگوی عملی، رفق و مدارا</text>
+
+            <rect x="425" y="82" width="120" height="72" rx="6" fill="#10b981" fillOpacity="0.14" stroke="#10b981" strokeWidth="1.5" />
+            <text x="485" y="104" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-emerald-900 dark:text-emerald-200">نظارت و کنترل</text>
+            <text x="485" y="122" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">نظارت درونی و بیرونی</text>
+            <text x="485" y="138" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">عدالت در ارزیابی</text>
+
+            <rect x="20" y="176" width="525" height="42" rx="6" fill="#f59e0b" fillOpacity="0.12" stroke="#f59e0b" strokeWidth="1.5" />
+            <text x="282" y="194" textAnchor="middle" fill="currentColor" className="text-[10px] font-bold text-amber-900 dark:text-amber-200">مبانی ارزشی: توحید، کرامت انسان، امانت و عدالت</text>
+            <text x="282" y="209" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">هر وظیفه با همین مبانی سنجیده می‌شود، نه فقط با بهره‌وری</text>
+          </svg>
+        </div>
+      </div>
+    );
+  }
+
+  // ۰. دو لایهٔ نظارت در مدیریت اسلامی
+  if (diagram === 'islamic_control') {
+    return (
+      <div className={`p-4 rounded-2xl glass-subcard border border-emerald-500/20 space-y-2 ${className}`}>
+        <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
+          <span>نمودار مفهومی: نظارت درونی و بیرونی در مدیریت اسلامی</span>
+          <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-normal">کنترل اسلامی</span>
+        </div>
+        <div className="w-full overflow-x-auto py-1">
+          <svg viewBox="0 0 560 200" className="w-full min-w-[420px] h-auto select-none">
+            <rect x="300" y="20" width="240" height="120" rx="8" fill="#10b981" fillOpacity="0.14" stroke="#10b981" strokeWidth="1.5" />
+            <text x="420" y="42" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-emerald-900 dark:text-emerald-200">نظارت درونی</text>
+            <text x="420" y="64" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-600 dark:text-slate-300">تقوا و محاسبهٔ نفس</text>
+            <text x="420" y="84" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-600 dark:text-slate-300">وجدان کاری و حیا</text>
+            <text x="420" y="104" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-600 dark:text-slate-300">خودکنترلی پیش از برخورد</text>
+            <text x="420" y="126" textAnchor="middle" fill="currentColor" className="text-[9px] text-emerald-700 dark:text-emerald-300 font-bold">پایهٔ کنترل در مدیریت اسلامی</text>
+
+            <rect x="20" y="20" width="240" height="120" rx="8" fill="#0d9488" fillOpacity="0.12" stroke="#0d9488" strokeWidth="1.5" />
+            <text x="140" y="42" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-teal-900 dark:text-teal-200">نظارت بیرونی</text>
+            <text x="140" y="66" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-600 dark:text-slate-300">سازمانی: گزارش، بازرسی، حسابرسی</text>
+            <text x="140" y="88" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-600 dark:text-slate-300">همگانی: امر به معروف و نهی از منکر</text>
+            <text x="140" y="110" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-600 dark:text-slate-300">قضایی: دادخواهی و احقاق حق</text>
+
+            <line x1="262" y1="80" x2="296" y2="80" stroke="#f59e0b" strokeWidth="2" />
+            <text x="280" y="160" textAnchor="middle" fill="currentColor" className="text-[9px] text-amber-700 dark:text-amber-300 font-bold">درونی مقدم است</text>
+
+            <rect x="20" y="168" width="520" height="24" rx="6" fill="#f59e0b" fillOpacity="0.12" stroke="#f59e0b" strokeWidth="1.5" />
+            <text x="280" y="184" textAnchor="middle" fill="currentColor" className="text-[9px] text-amber-900 dark:text-amber-200">دام کنکوری: نظارت اسلامی فقط بیرونی نیست؛ تقوا و محاسبهٔ نفس ستون اصلی است.</text>
+          </svg>
+        </div>
+      </div>
+    );
+  }
 
   // ۱. زنجیره ارزش مایکل پورتر
-  if (norm.includes('value_chain') || norm.includes('ارزش') || norm.includes('پورتر')) {
+  if (diagram === 'value_chain') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-blue-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -73,7 +166,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۲. مدل پنج نیروی رقابتی مایکل پورتر
-  if (norm.includes('five_forces') || norm.includes('نیروی رقابتی') || norm.includes('صنعت')) {
+  if (diagram === 'five_forces') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-rose-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -117,7 +210,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۳. ماتریس رشد-سهم بوستون (BCG Matrix)
-  if (norm.includes('bcg') || norm.includes('بوستون')) {
+  if (diagram === 'bcg') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-emerald-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -161,7 +254,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۴. ماتریس توسعه محصول-بازار ایگور آنسوف (Ansoff Matrix)
-  if (norm.includes('ansoff') || norm.includes('آنسوف')) {
+  if (diagram === 'ansoff') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-indigo-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -200,16 +293,8 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
     );
   }
 
-  // ۵. توزیع نرمال آمار و احتمال (Gaussian Normal Distribution)
-  // دام محتوایی: «کانال توزیع» و «توزیع فیزیکی» بازاریابی‌اند، نه آمار؛
-  // این نمودار فقط برای موضوع‌های آماری رندر می‌شود.
-  const isStatsNormal =
-    norm.includes('normal') ||
-    norm.includes('stats') ||
-    norm.includes('نرمال') ||
-    norm.includes('احتمال') ||
-    (norm.includes('توزیع') && !norm.includes('کانال') && !norm.includes('فیزیکی'));
-  if (isStatsNormal) {
+  // ۵. توزیع نرمال آمار و احتمال؛ فقط در درس ریاضی و آمار رندر می‌شود.
+  if (diagram === 'normal') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-teal-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -251,7 +336,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۶. هرم سلسله‌مراتب نیازهای مازلو (Maslow's Hierarchy of Needs)
-  if (norm.includes('maslow') || norm.includes('مازلو') || norm.includes('انگیزش') || norm.includes('نیاز')) {
+  if (diagram === 'maslow') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-amber-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -287,7 +372,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۷. بخش‌های پنج‌گانه ساختار سازمان مینتزبرگ (Mintzberg's 5 Organizational Parts)
-  if (norm.includes('mintzberg') || norm.includes('مینتزبرگ') || norm.includes('ساختار سازمانی') || norm.includes('پنج‌گانه')) {
+  if (diagram === 'mintzberg') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-indigo-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -324,7 +409,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۸. آمیخته بازاریابی (Marketing 4P Mix)
-  if (norm.includes('4p') || norm.includes('marketing_mix') || norm.includes('بازاریابی') || norm.includes('کاتلر')) {
+  if (diagram === 'marketing_mix') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-rose-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -359,7 +444,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۹. شبکه رهبری بلیک و موتون (Blake & Mouton's Managerial Grid)
-  if (norm.includes('grid') || norm.includes('بلیک') || norm.includes('موتون') || norm.includes('رهبری')) {
+  if (diagram === 'managerial_grid') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-teal-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">
@@ -404,7 +489,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
   }
 
   // ۱۰. مدل مقدار اقتصادی سفارش EOQ (Economic Order Quantity)
-  if (norm.includes('eoq') || norm.includes('موجودی') || norm.includes('سفارش') || norm.includes('تولید')) {
+  if (diagram === 'eoq') {
     return (
       <div className={`p-4 rounded-2xl glass-subcard border border-cyan-500/20 space-y-2 ${className}`}>
         <div className="flex items-center justify-between text-xs font-bold text-slate-800 dark:text-slate-200">

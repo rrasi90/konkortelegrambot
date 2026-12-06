@@ -7,7 +7,7 @@ import {
   isAuthoredQuestion,
 } from '../../data/chapterAuthoredQuestions';
 import { INITIAL_QUESTION_BANK, KNOWLEDGE_NODES, mergeQuestionsUnique, type QuestionItem } from '../../data/konkorData';
-import { YEARLY_KONKOR_QUESTIONS } from '../../data/yearlyKonkorExams';
+import { KONKOR_COURSE_SECTIONS, YEARLY_KONKOR_QUESTIONS } from '../../data/yearlyKonkorExams';
 import { findBestChapterForQuestion } from '../../data/chapterFlashcards';
 import { getCourseSectionForNode, getCourseSectionForQuestion } from '../../data/subjectHubMeta';
 import type { KonkorCourseSectionId } from '../../data/yearlyKonkorExams';
@@ -22,19 +22,13 @@ describe('پوشش سؤال فصل‌ها', () => {
   const allQuestions = mergeQuestionsUnique(INITIAL_QUESTION_BANK, YEARLY_KONKOR_QUESTIONS);
   const practiceBank = INITIAL_QUESTION_BANK.filter((q) => !q.isQuarantinedProof);
 
-  const SECTION_IDS: KonkorCourseSectionId[] = [
-    'english',
-    'islamic',
-    'math_stats',
-    'management_theories',
-    'economics',
-    'operations_research',
-    'production',
-    'marketing',
-  ];
+  // فهرست از مدل رسمی گرفته می‌شود، نه از هشت درس دست‌نویس. با فهرست قدیمی،
+  // کتابی که بخشش تازه نگاشت شده بود (کارآفرینی/نوآوری) استخر خالی می‌گرفت
+  // و فصل‌هایش بی‌دلیل «بدون سؤال» شمرده می‌شد.
+  const SECTION_IDS: KonkorCourseSectionId[] = KONKOR_COURSE_SECTIONS.map((section) => section.id);
   // بخش درسی هر کتاب از گرهٔ پیوند آن گرفته می‌شود (نه از تطابق متنی
   // getBooksForCourseSection که کتاب‌های هم‌خانواده را قاطی می‌کند).
-  const sectionByBookId = new Map<string, KonkorCourseSectionId>();
+  const sectionByBookId = new Map<string, KonkorCourseSectionId | 'unmapped'>();
   for (const book of REFERENCE_BOOKS_DATABASE) {
     if (!book.linkedNodeId) continue;
     const node = KNOWLEDGE_NODES.find((n) => n.id === book.linkedNodeId);
@@ -54,7 +48,8 @@ describe('پوشش سؤال فصل‌ها', () => {
     const book = REFERENCE_BOOKS_DATABASE.find((b) => b.id === bookId);
     const sectionId = sectionByBookId.get(bookId);
     // کتاب‌های فناوری که به بخش درسی نگاشت نشده‌اند، از استخر نمای کتابخانه می‌گیرند
-    const pool = sectionId ? (subjectQuestionsBySection.get(sectionId) ?? []) : practiceBank;
+    const mapped = sectionId && sectionId !== 'unmapped';
+    const pool = mapped ? (subjectQuestionsBySection.get(sectionId) ?? []) : practiceBank;
     const ownNodes = new Set<string>(chapters.flatMap((ch) => ch.nodes));
     if (book?.linkedNodeId) ownNodes.add(book.linkedNodeId);
     const chapterIds = new Set(chapters.map(({ id }) => id));

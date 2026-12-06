@@ -3,7 +3,7 @@ import type { LearningCourse, QuizChallenge, QuizInput } from '@ael/engine';
 import { learningCourses } from './learning-catalog';
 import recurrence from '../../../content/learning-evidence/recurrence.json';
 import questionIndex from '../../../content/learning-evidence/question-index.json';
-import { issueSessionToken, verifySessionToken } from './auth';
+import { signValue, verifyValue } from './auth';
 
 // Registry for authored pilot packs. Generated/client assets never import this module.
 const courses = learningCourses;
@@ -60,7 +60,7 @@ export async function startLearningQuiz(userId: string, secret: string, input: Q
   };
   return {
     challenge, questions,
-    token: await issueSessionToken(JSON.stringify(signed), secretForQuiz(secret)),
+    token: await signValue(secretForQuiz(secret), JSON.stringify(signed)),
   };
 }
 
@@ -82,7 +82,7 @@ export async function startTransferQuiz(userId: string, secret: string, input: {
   const signed: SignedChallenge = { ...challenge, userId, expires: now + lifetime };
   return {
     challenge, questions,
-    token: await issueSessionToken(JSON.stringify(signed), secretForQuiz(secret)),
+    token: await signValue(secretForQuiz(secret), JSON.stringify(signed)),
     transferOf: input.questionId,
   };
 }
@@ -100,7 +100,7 @@ async function readChallenge(userId: string, secret: string, token: unknown, now
   if (typeof token !== 'string' || token.length > 4000) {
     throw new FormativeQuizError('شناسهٔ جلسه معتبر نیست.');
   }
-  const payload = await verifySessionToken(token, secretForQuiz(secret));
+  const payload = await verifyValue(token, secretForQuiz(secret));
   if (!payload) throw new FormativeQuizError('امضای جلسه معتبر نیست.');
   const challenge = JSON.parse(payload) as SignedChallenge;
   if (challenge.userId !== userId) throw new FormativeQuizError('این جلسه متعلق به این کاربر نیست.');

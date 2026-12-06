@@ -248,19 +248,25 @@ export const BookFlipStudyView: React.FC = () => {
         <span className="font-bold text-slate-600 dark:text-slate-300">فصل {chapter.number}</span>
       </div>
 
-      {/* انتخابگر فصل */}
-      <div className="flex gap-1 overflow-x-auto pb-1 no-scrollbar">
-        {chapters.map((ch, i) => (
-          <button key={ch.id} type="button"
-            onClick={() => { setChapterIdx(i); setCardIdx(0); setFlipped(false); }}
-            className={`shrink-0 px-3 py-1.5 rounded-lg text-[11px] font-bold cursor-pointer transition-all border ${
-              i === chapterIdx ? 'bg-blue-600 text-white border-blue-600'
-                : doneChapters[bookId + '#' + ch.id] ? 'bg-emerald-500/10 text-emerald-600 border-emerald-500/30'
-                : 'bg-slate-100 dark:bg-slate-800 text-slate-500 border-slate-200 dark:border-slate-700'
-            }`}>
-            {ch.number}{doneChapters[bookId + '#' + ch.id] ? ' ✓' : ''}
-          </button>
-        ))}
+      {/* انتخابگر فصل به شکل شبکهٔ کارت، بدون اسکرول افقی */}
+      <div className="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-10 gap-1.5">
+        {chapters.map((ch, i) => {
+          const isDone = Boolean(doneChapters[bookId + '#' + ch.id]);
+          return (
+            <button key={ch.id} type="button"
+              aria-label={`فصل ${ch.number}${isDone ? '، خوانده‌شده' : ''}`}
+              aria-pressed={i === chapterIdx}
+              onClick={() => { setChapterIdx(i); setCardIdx(0); setFlipped(false); }}
+              className={`min-h-[44px] rounded-lg text-xs font-bold cursor-pointer transition-colors border flex items-center justify-center gap-1 ${
+                i === chapterIdx ? 'bg-teal-700 text-white border-teal-700'
+                  : isDone ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/30'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-[var(--card-outline)]'
+              }`}>
+              <span>{ch.number}</span>
+              {isDone && <span aria-hidden="true">✓</span>}
+            </button>
+          );
+        })}
       </div>
 
       <div className="flex items-center justify-between text-xs">

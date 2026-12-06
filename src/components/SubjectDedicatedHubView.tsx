@@ -1,8 +1,10 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { gradeAnswerOnServer } from '../lib/serverGrading';
-import { SectionHeader } from './ui';
 import type { KonkorCourseSectionId } from '../data/yearlyKonkorExams';
-import type { KnowledgeNode, QuestionItem, InteractiveLesson } from '../data/konkorData';
+import type { KnowledgeNode, QuestionItem, InteractiveLesson, NodeDependency } from '../data/konkorData';
+import type { LearnerSixDState } from '../engine/aelEngine';
+import { StudyPathView } from './StudyPathView';
+import { isFlagEnabled } from '../lib/flags';
 import {
   SUBJECT_COURSE_DEFINITIONS,
   SubjectCourseDefinition,
@@ -18,7 +20,10 @@ import { ChapterContentBadge } from './ChapterLearningUnit';
 import { ChapterCardStudy } from './ChapterCardStudy';
 import { getLessonDeepDive, getDeepDiveWordCount } from '../data/lessonDeepDives';
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
+import { resolveTagDiagrams } from '../lib/topicDiagrams';
 import { MathText } from './MathText';
+import { ContentReportButton } from './ContentReportButton';
+import { toFaDigits } from '../utils/persianDigits';
 import { LessonDeepDivePanel } from './LessonDeepDivePanel';
 import {
   BookOpen,
@@ -36,6 +41,13 @@ import {
   Eye,
 } from 'lucide-react';
 
+/** عنوان کوتاه یک بخش؛ متن کامل نکته در صفحهٔ همان بخش می‌آید. */
+const sectionTitleFor = (point: string): string => {
+  const firstClause = point.split('؛')[0].split(':')[0].replace(/^[-•\s]+/, '').trim();
+  const words = firstClause.split(/\s+/).slice(0, 6).join(' ');
+  return words.length > 46 ? `${words.slice(0, 46)}…` : words;
+};
+
 interface SubjectDedicatedHubViewProps {
   initialSubjectId?: KonkorCourseSectionId;
   nodes: KnowledgeNode[];
@@ -45,12 +57,40 @@ interface SubjectDedicatedHubViewProps {
   onStartCoursePractice: (subjectId: KonkorCourseSectionId, selectedQuestions: QuestionItem[]) => void;
   onOpenLesson: (nodeId: string) => void;
   onRecordMistake?: (q: QuestionItem, selectedOption: number) => void;
+  dependencies?: NodeDependency[];
+  nodeStates?: Record<string, LearnerSixDState>;
+  onStartNodePractice?: (nodeId: string) => void;
 }
 
 type SubjectSubTab = 'lessons' | 'books' | 'concepts_diagrams' | 'questions';
 
+// گروه‌بندی فهرست مطالعه، هم‌راستا با صفحهٔ مطالعهٔ ael.html
+const STUDY_GROUPS: { title: string; ids: KonkorCourseSectionId[] }[] = [
+  {
+    title: 'دروس مفهومی',
+    ids: ['islamic', 'management_theories', 'marketing', 'human_resources', 'entrepreneurship'],
+  },
+  {
+    title: 'دروس کمی و تحلیلی',
+    ids: ['economics', 'math_stats', 'operations_research', 'production', 'accounting', 'financial_management', 'investment_risk'],
+  },
+  {
+    title: 'دروس عمومی و تخصصی',
+    ids: ['english', 'public_finance', 'transportation', 'business_transportation'],
+  },
+];
+
+function shuffleQuestions<T>(items: T[]): T[] {
+  const copy = [...items];
+  for (let index = copy.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [copy[index], copy[swapIndex]] = [copy[swapIndex], copy[index]];
+  }
+  return copy;
+}
+
 export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = ({
-  initialSubjectId = 'islamic',
+  initialSubjectId,
   nodes,
   lessons,
   questions,
@@ -58,15 +98,29 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
   onStartCoursePractice,
   onOpenLesson,
   onRecordMistake,
+  dependencies = [],
+  nodeStates = {},
+  onStartNodePractice,
 }) => {
-  const [selectedSubjectId, setSelectedSubjectId] = useState<KonkorCourseSectionId>(initialSubjectId);
+  const [selectedSubjectId, setSelectedSubjectId] = useState<KonkorCourseSectionId>(
+    initialSubjectId ?? SUBJECT_COURSE_DEFINITIONS[0].id
+  );
+  const [hubView, setHubView] = useState<'list' | 'hub'>(initialSubjectId ? 'hub' : 'list');
+  const [listSearch, setListSearch] = useState('');
+  const [listFilter, setListFilter] = useState<'all' | 'lessons' | 'books'>('all');
+  // سقف جلسهٔ درس: ۳۰ یا ۶۰ یا همه؛ پیش‌نمایش تعداد پیش از شروع دیده می‌شود.
+  const [sessionCap, setSessionCap] = useState<30 | 60 | 'all'>(30);
   const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; explanation: string; trapNote: string }>>({});
 
-  const [activeSubTab, setActiveSubTab] = useState<SubjectSubTab>('books');
+  // AEL-IA-03 — ورود از مسیر فصل، نه از کتاب؛ درس‌نامه خانهٔ پیش‌فرض مطالعه است.
+  const [activeSubTab, setActiveSubTab] = useState<SubjectSubTab>('lessons');
+  const [randomQuestionId, setRandomQuestionId] = useState<string | null>(null);
   const [selectedDegreeFilter, setSelectedDegreeFilter] = useState<'all' | 'ارشد' | 'دکتری'>('all');
   const [selectedYearFilter, setSelectedYearFilter] = useState<number | 'all'>('all');
   const [activeNodeId, setActiveNodeId] = useState<string | null>(null);
   const [studyChapterId, setStudyChapterId] = useState<string | null>(null);
+  const [pathChapterId, setPathChapterId] = useState<string | null>(null);
+  const [pathSectionIndex, setPathSectionIndex] = useState<number | null>(null);
   const [userAnswers, setUserAnswers] = useState<Record<string, number>>({});
   const [revealedAnswers, setRevealedAnswers] = useState<Record<string, boolean>>({});
 
@@ -119,9 +173,36 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
     });
   }, [allSubjectQuestions, selectedDegreeFilter, selectedYearFilter]);
 
+  const bankQuestion =
+    filteredQuestions.find((question) => question.id === randomQuestionId) ??
+    filteredQuestions[0] ??
+    null;
+
+  const pickRandomQuestion = () => {
+    if (filteredQuestions.length === 0) return;
+    if (filteredQuestions.length === 1) {
+      setRandomQuestionId(filteredQuestions[0].id);
+      return;
+    }
+    let candidate = bankQuestion;
+    while (!candidate || candidate.id === bankQuestion?.id) {
+      candidate = filteredQuestions[Math.floor(Math.random() * filteredQuestions.length)];
+    }
+    setRandomQuestionId(candidate.id);
+  };
+
+  // هر بار ورود به بانک یا تغییر فیلترها، یک تست تصادفی می‌آید.
+  useEffect(() => {
+    if (activeSubTab !== 'questions' || filteredQuestions.length === 0) return;
+    setRandomQuestionId(filteredQuestions[Math.floor(Math.random() * filteredQuestions.length)].id);
+  }, [activeSubTab, filteredQuestions]);
+
   // سال‌های موجود در سوالات این درس
   const availableYears = useMemo(() => {
-    const years = new Set(allSubjectQuestions.map((q) => q.examYear).filter(Boolean));
+    const years = new Set<number>();
+    for (const q of allSubjectQuestions) {
+      if (typeof q.examYear === 'number') years.add(q.examYear);
+    }
     return Array.from(years).sort((a, b) => b - a);
   }, [allSubjectQuestions]);
 
@@ -164,65 +245,137 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
     return map;
   }, [activeBook, activeBookChapters, allSubjectQuestions]);
   const studyChapter = activeBookChapters.find((chapter) => chapter.id === studyChapterId) ?? null;
+  const pathChapter = activeBookChapters.find((chapter) => chapter.id === pathChapterId) ?? null;
 
   const activeDive = activeNodeId ? getLessonDeepDive(activeNodeId) : null;
   const activeDiveWords = activeDive ? getDeepDiveWordCount(activeDive) : 0;
 
+  const listGroups = useMemo(() => {
+    const query = listSearch.trim();
+    return STUDY_GROUPS.map((group) => ({
+      title: group.title,
+      items: group.ids
+        .map((id) => SUBJECT_COURSE_DEFINITIONS.find((subject) => subject.id === id))
+        .filter((subject): subject is SubjectCourseDefinition => Boolean(subject))
+        .filter((subject) => {
+          if (!query) return true;
+          const book = getBooksForCourseSection(subject.id)[0];
+          return [
+            subject.shortTitle,
+            subject.title,
+            subject.badge,
+            book?.bookTitle ?? '',
+            book?.authors ?? '',
+          ].some((value) => value.includes(query));
+        })
+        .map((subject) => {
+          const book = getBooksForCourseSection(subject.id)[0];
+          return {
+            subject,
+            bookTitle: book?.bookTitle ?? '',
+            chapterCount: book ? getBookChapters(book.id).length : 0,
+          };
+        }),
+    })).filter((group) => group.items.length > 0);
+  }, [listSearch]);
+
+  const openSubject = (subjectId: KonkorCourseSectionId) => {
+    setSelectedSubjectId(subjectId);
+    setActiveNodeId(null);
+    setStudyChapterId(null);
+    setHubView('hub');
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0, behavior: 'auto' });
+  };
+
+  if (hubView === 'list') {
+    return (
+      <div className="space-y-4 pb-20 w-full min-w-0 overflow-x-hidden">
+        <div className="space-y-2">
+          <label htmlFor="subject-search" className="sr-only">
+            جست‌وجوی درس، مبحث یا کتاب مرجع
+          </label>
+          <input
+            id="subject-search"
+            type="search"
+            className="search-input"
+            placeholder="جست‌وجوی درس، مبحث یا کتاب مرجع…"
+            value={listSearch}
+            onChange={(event) => setListSearch(event.target.value)}
+          />
+          <div className="tab-strip pt-1" role="group" aria-label="فیلتر فهرست مطالعه">
+            {([
+              { id: 'all', label: 'همه دروس' },
+              { id: 'lessons', label: 'درس‌نامه‌ها' },
+              { id: 'books', label: 'کتاب و فلش‌کارت' },
+            ] as const).map((filter) => (
+              <button
+                key={filter.id}
+                type="button"
+                data-active={listFilter === filter.id}
+                onClick={() => setListFilter(filter.id)}
+                className="seg-pill min-h-[40px]"
+              >
+                {filter.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {listGroups.map((group) => (
+          <section key={group.title} className="space-y-2">
+            <div className="flex items-center justify-between px-1">
+              <h2 className="text-sm font-bold text-slate-600 dark:text-slate-300">{group.title}</h2>
+              <span className="text-xs text-slate-500 dark:text-slate-400">
+                {toFaDigits(group.items.length)} درس
+              </span>
+            </div>
+            {group.items.map(({ subject, bookTitle, chapterCount }) => (
+              <button
+                key={subject.id}
+                type="button"
+                data-subject={subject.id}
+                onClick={() => openSubject(subject.id)}
+                className="ael-row-card min-h-[64px]"
+              >
+                <span className="subj-dot" aria-hidden="true" />
+                <span className="min-w-0 flex-1">
+                  <span className="block truncate text-sm font-extrabold text-slate-900 dark:text-white">
+                    {subject.shortTitle}
+                  </span>
+                  <span className="block truncate text-xs text-slate-500 dark:text-slate-400">
+                    {listFilter === 'books' && bookTitle
+                      ? bookTitle
+                      : subject.primaryAuthor.split(' (')[0]}
+                  </span>
+                </span>
+                <span className="flex shrink-0 items-center gap-1 text-xs font-bold text-slate-500 dark:text-slate-400">
+                  {chapterCount > 0 ? `${toFaDigits(chapterCount)} فصل` : 'بدون فصل'}
+                  <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                </span>
+              </button>
+            ))}
+          </section>
+        ))}
+
+        {listGroups.length === 0 && (
+          <p className="pt-8 text-center text-sm text-slate-500 dark:text-slate-400">
+            درسی با این جست‌وجو پیدا نشد.
+          </p>
+        )}
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-6 pb-20 w-full min-w-0 overflow-x-hidden">
-      <SectionHeader title="مطالعهٔ تفکیکی درس‌به‌درس" accent="var(--ael-accent-purple)" />
-      {/* ۱. نوار هوشمند و ریسپانسیو انتخاب درس (۸ درس رسمی کنکور مدیریت) */}
-      <div className="bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border border-slate-200/80 dark:border-slate-800 rounded-3xl p-4 sm:p-5 shadow-xs space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <div>
-            <div className="inline-flex items-center gap-1.5 text-[11px] font-bold text-blue-700 dark:text-blue-300 bg-blue-500/10 border border-blue-500/20 px-2.5 py-0.5 rounded-lg mb-1">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>مطالعهٔ تفکیکی و ۳۶۰ درجه درس‌به‌درس</span>
-            </div>
-            <h1 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Layers className="w-5 h-5 text-blue-600 dark:text-blue-400" />
-              <span>درس مورد نظر خود را برای مطالعهٔ جامع انتخاب کنید</span>
-            </h1>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
-              با انتخاب هر درس، تمام آموزش‌ها، کتب مرجع، مفاهیم طلایی و تست‌های کنکور (ارشد و دکتری) منحصراً برای همان درس نمایش داده می‌شود.
-            </p>
-          </div>
-          <span className="text-[11px] font-bold px-3 py-1 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
-            ۸ درس تخصصی کنکور
-          </span>
-        </div>
-
-        {/* لیست افقی و اسکرول‌پذیر ۸ درس */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2 pt-1">
-          {SUBJECT_COURSE_DEFINITIONS.map((s) => {
-            const isSelected = s.id === selectedSubjectId;
-            return (
-              <button
-                key={s.id}
-                type="button"
-                onClick={() => {
-                  setSelectedSubjectId(s.id);
-                  setActiveNodeId(null);
-                  setStudyChapterId(null);
-                }}
-                data-subject={s.id}
-                className={`p-2.5 sm:p-3 rounded-xl border text-right transition-transform active:scale-[0.99] motion-reduce:active:scale-100 cursor-pointer flex flex-col justify-between gap-2 ${
-                  isSelected
-                    ? 'bg-[var(--subject-solid)] text-[var(--subject-on-solid)] border-[var(--subject-line)]'
-                    : 'bg-[var(--subject-soft)] text-[color:var(--subject-text)] border-[color:var(--subject-line)] hover:bg-[var(--subject-soft)]'
-                }`}
-              >
-                <div className="text-xs font-bold leading-tight">{s.shortTitle}</div>
-                <div className="flex items-center justify-between text-[10px] pt-1 border-t border-current/15">
-                  <span>{s.questionCountInExam.split(' ')[0]} سؤال</span>
-                  <span className="opacity-80 text-[9px] truncate max-w-[60px]">{s.englishTitle.split(' ')[0]}</span>
-                </div>
-              </button>
-            );
-          })}
-        </div>
-      </div>
-
+      <button
+        type="button"
+        onClick={() => setHubView('list')}
+        className="ael-row-card min-h-[44px] justify-start gap-2 text-xs font-bold text-slate-700 dark:text-slate-200"
+      >
+        <ChevronLeft className="h-4 w-4 rotate-180" aria-hidden="true" />
+        بازگشت به فهرست دروس
+      </button>
       {/* ۲. هدر فشردهٔ درس انتخابی؛ رنگ درس فقط روی نوار و چیپ می‌ماند */}
       <div
         data-subject={currentSubject.id}
@@ -275,13 +428,22 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
         </div>
       </div>
 
-      {/* ۳. زبانه زیربخش‌های ۴گانه اختصاصی همین درس */}
-      <div className="flex items-center gap-2 overflow-x-auto pb-1 border-b border-slate-200/80 dark:border-slate-800">
+      {/* ۳. زیربخش‌های چهارگانهٔ همین درس، به شکل کارت بدون اسکرول افقی */}
+      <div
+        className="grid grid-cols-2 lg:grid-cols-4 gap-2"
+        role="tablist"
+        aria-label="بخش‌های این درس"
+      >
         {[
-          { id: 'books', label: 'کتب و فصول مرجع', icon: BookOpen },
-          { id: 'lessons', label: 'آموزش و درس‌نامه‌ها', icon: Layers },
-          { id: 'concepts_diagrams', label: 'مفاهیم طلایی و نمودارها', icon: Sparkles },
-          { id: 'questions', label: `بانک تست کنکور (${allSubjectQuestions.length})`, icon: HelpCircle },
+          { id: 'lessons', label: 'مسیر فصل و درس‌نامه', hint: 'فصل به فصل با درس‌نامهٔ هر مبحث', icon: Layers },
+          { id: 'books', label: 'کتب و فصول مرجع', hint: 'کتاب منبع و فصول پرتکرار', icon: BookOpen },
+          { id: 'concepts_diagrams', label: 'مفاهیم و نمودارها', hint: 'فرمول و نمودار مفهومی', icon: Sparkles },
+          {
+            id: 'questions',
+            label: 'بانک تست',
+            hint: `${allSubjectQuestions.length.toLocaleString('fa-IR')} تست شناسنامه‌دار`,
+            icon: HelpCircle,
+          },
         ].map((tab) => {
           const Icon = tab.icon;
           const isActive = activeSubTab === tab.id;
@@ -289,15 +451,22 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
             <button
               key={tab.id}
               type="button"
+              role="tab"
+              aria-selected={isActive}
               onClick={() => setActiveSubTab(tab.id as SubjectSubTab)}
-              className={`px-4 py-2.5 rounded-2xl text-xs font-bold flex items-center gap-2 transition-all whitespace-nowrap cursor-pointer ${
+              className={`min-h-[76px] rounded-2xl border p-3 text-right flex flex-col items-start gap-1 transition-colors cursor-pointer ${
                 isActive
-                  ? 'bg-blue-600 text-white shadow-xs'
-                  : 'bg-slate-100 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
+                  ? 'bg-teal-700 text-white border-teal-700'
+                  : 'bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-200 border-[var(--card-outline)] hover:border-teal-500/50'
               }`}
             >
-              <Icon className="w-4 h-4" />
-              <span>{tab.label}</span>
+              <span className="flex items-center gap-1.5 text-xs font-bold">
+                <Icon className={`w-4 h-4 shrink-0 ${isActive ? 'text-white' : 'text-teal-600 dark:text-teal-400'}`} />
+                <span>{tab.label}</span>
+              </span>
+              <span className={`text-[11px] leading-5 ${isActive ? 'text-white/80' : 'text-slate-500 dark:text-slate-400'}`}>
+                {tab.hint}
+              </span>
             </button>
           );
         })}
@@ -394,7 +563,217 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
 
       {/* تب ۲: آموزش و درس‌نامه‌ها */}
       {activeSubTab === 'lessons' && (
-        <div className="space-y-4">
+        <div className="space-y-4" data-subject={selectedSubjectId}>
+          {/* مسیر سه‌گامی درس: فصل، بعد بخش‌های فصل، بعد متن همان بخش. */}
+          {!pathChapter && (
+            <section className="space-y-2.5" aria-label="فصل‌های درس">
+              <div className="flex items-end justify-between gap-2">
+                <div className="space-y-0.5">
+                  <h3 className="text-sm font-bold text-slate-900 dark:text-white">فصل‌ها</h3>
+                  <p className="text-xs leading-6 text-slate-500 dark:text-slate-400">
+                    یک فصل را انتخاب کن تا بخش‌های همان فصل باز شود.
+                  </p>
+                </div>
+                <span className="shrink-0 text-[11px] tabular-nums text-slate-500 dark:text-slate-400">
+                  {toFaDigits(activeBookChapters.length)} فصل
+                </span>
+              </div>
+              <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                {activeBookChapters.map((chapter) => {
+                  const questionCount = chapterQuestionsById.get(chapter.id)?.length ?? 0;
+                  return (
+                    <button
+                      key={chapter.id}
+                      type="button"
+                      onClick={() => {
+                        setPathChapterId(chapter.id);
+                        setPathSectionIndex(null);
+                      }}
+                      className="group relative min-h-[96px] overflow-hidden cursor-pointer rounded-2xl border border-[var(--card-outline)] bg-gradient-to-l from-[var(--subject-soft)] to-transparent p-3.5 text-right transition-colors hover:border-[var(--subject-line)]"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="absolute inset-x-0 top-0 h-1 bg-gradient-to-l from-[var(--subject-line)] via-[var(--subject-line)] to-transparent"
+                      />
+                      <div className="flex items-start justify-between gap-2">
+                        <div className="flex min-w-0 items-start gap-2.5" dir="rtl">
+                          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[var(--subject-soft)] text-sm font-bold text-[color:var(--subject-text)]">
+                            {chapter.number}
+                          </span>
+                          <div className="min-w-0 space-y-1 text-right">
+                            <div className="text-sm font-bold leading-6 text-slate-900 dark:text-white">
+                              {chapter.title}
+                            </div>
+                            <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs leading-5 text-slate-500 dark:text-slate-400">
+                              <span className="rounded-md bg-[var(--subject-soft)] px-1.5 py-0.5 text-[color:var(--subject-text)]">
+                                {toFaDigits(chapter.points.length)} بخش
+                              </span>
+                              <span>{toFaDigits(chapter.examCount)} سؤال ارشد</span>
+                              {questionCount > 0 && <span>{toFaDigits(questionCount)} تست</span>}
+                            </div>
+                          </div>
+                        </div>
+                        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[var(--subject-soft)] text-[color:var(--subject-text)] transition-transform group-hover:-translate-x-0.5 motion-reduce:group-hover:translate-x-0">
+                          <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                        </span>
+                      </div>
+                    </button>
+                  );
+                })}
+              </div>
+            </section>
+          )}
+
+          {pathChapter && pathSectionIndex === null && (
+            <section className="space-y-3" aria-label={`بخش‌های فصل ${pathChapter.number}`}>
+              <button
+                type="button"
+                onClick={() => setPathChapterId(null)}
+                className="min-h-[44px] text-xs font-bold text-teal-700 dark:text-teal-300"
+              >
+                همهٔ فصل‌ها
+              </button>
+              <div className="rounded-2xl border border-[var(--card-outline)] bg-gradient-to-l from-[var(--subject-soft)] to-transparent p-4">
+                <span className="text-[11px] font-bold text-[color:var(--subject-text)]">فصل {pathChapter.number}</span>
+                <h3 className="mt-1 text-base font-bold leading-7 text-slate-900 dark:text-white">{pathChapter.title}</h3>
+                <p className="mt-1 text-xs leading-6 text-slate-500 dark:text-slate-400">
+                  {toFaDigits(pathChapter.points.length)} بخش · {toFaDigits(pathChapter.examCount)} سؤال ارشد
+                </p>
+              </div>
+              <div className="grid grid-cols-1 gap-2">
+                {pathChapter.points.map((point, index) => (
+                  <button
+                    key={`${pathChapter.id}-section-${index}`}
+                    type="button"
+                    onClick={() => setPathSectionIndex(index)}
+                    className="flex min-h-[64px] cursor-pointer items-center justify-between gap-3 rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] px-3.5 py-3 text-right transition-colors hover:border-[var(--subject-line)]"
+                  >
+                    <span className="flex min-w-0 items-center gap-2.5" dir="rtl">
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--subject-soft)] text-[11px] font-bold text-[color:var(--subject-text)]">
+                        {toFaDigits(index + 1)}
+                      </span>
+                      <span className="text-right text-sm font-bold leading-6 text-slate-800 dark:text-slate-200">
+                        {sectionTitleFor(point)}
+                      </span>
+                    </span>
+                    <ChevronLeft className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
+                  </button>
+                ))}
+                {(pathChapter.formulas?.length ?? 0) > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setPathSectionIndex(pathChapter.points.length)}
+                    className="flex min-h-[64px] cursor-pointer items-center justify-between gap-3 rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] px-3.5 py-3 text-right transition-colors hover:border-[var(--subject-line)]"
+                  >
+                    <span className="flex min-w-0 items-center gap-2.5" dir="rtl">
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-[var(--subject-soft)] text-[11px] font-bold text-[color:var(--subject-text)]">∑</span>
+                      <span className="text-right text-sm font-bold leading-6 text-slate-800 dark:text-slate-200">
+                        فرمول‌ها و مدل‌های این فصل
+                      </span>
+                    </span>
+                    <ChevronLeft className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
+                  </button>
+                )}
+              </div>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                <button
+                  type="button"
+                  onClick={() => setStudyChapterId(pathChapter.id)}
+                  className="min-h-[44px] rounded-xl border border-[var(--card-outline)] bg-white px-3 text-xs font-bold text-slate-800 transition-colors hover:border-[var(--subject-line)] dark:bg-slate-900 dark:text-slate-200"
+                >
+                  درس‌نامهٔ کامل و کارت‌های مطالعه
+                </button>
+                <button
+                  type="button"
+                  disabled={(chapterQuestionsById.get(pathChapter.id)?.length ?? 0) === 0}
+                  onClick={() =>
+                    onStartCoursePractice(currentSubject.id, chapterQuestionsById.get(pathChapter.id) ?? [])
+                  }
+                  className="min-h-[44px] rounded-xl bg-teal-700 px-3 text-xs font-bold text-white transition-colors hover:bg-teal-600 disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  تمرین این فصل
+                </button>
+              </div>
+            </section>
+          )}
+
+          {pathChapter && pathSectionIndex !== null && (
+            <section className="space-y-3" aria-label="متن بخش">
+              <button
+                type="button"
+                onClick={() => setPathSectionIndex(null)}
+                className="min-h-[44px] text-xs font-bold text-teal-700 dark:text-teal-300"
+              >
+                بخش‌های فصل {pathChapter.number}
+              </button>
+              <div className="rounded-2xl border border-[var(--card-outline)] bg-[var(--paper-raised)] p-4 space-y-3">
+                <span className="text-[11px] font-bold text-[color:var(--subject-text)]">
+                  فصل {pathChapter.number}
+                  {pathSectionIndex < pathChapter.points.length
+                    ? ` · بخش ${toFaDigits(pathSectionIndex + 1)}`
+                    : ' · فرمول‌ها'}
+                </span>
+                <h3 className="text-lg font-bold leading-8 text-slate-900 dark:text-white">
+                  {pathSectionIndex < pathChapter.points.length
+                    ? sectionTitleFor(pathChapter.points[pathSectionIndex])
+                    : 'فرمول‌ها و مدل‌های این فصل'}
+                </h3>
+                {pathSectionIndex < pathChapter.points.length ? (
+                  <p className="text-base leading-8 text-slate-700 dark:text-slate-200">
+                    <MathText text={pathChapter.points[pathSectionIndex]} />
+                  </p>
+                ) : (
+                  <ul className="space-y-2">
+                    {(pathChapter.formulas ?? []).map((formula, index) => (
+                      <li
+                        key={index}
+                        className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] px-3 py-2 text-sm leading-7"
+                      >
+                        <MathText text={formula} />
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                <button
+                  type="button"
+                  onClick={() => setStudyChapterId(pathChapter.id)}
+                  className="min-h-[44px] rounded-xl border border-[var(--card-outline)] bg-white px-3 text-xs font-bold text-slate-800 transition-colors hover:border-[var(--subject-line)] dark:bg-slate-900 dark:text-slate-200"
+                >
+                  درس‌نامهٔ کامل و کارت‌های این فصل
+                </button>
+                <button
+                  type="button"
+                  disabled={(chapterQuestionsById.get(pathChapter.id)?.length ?? 0) === 0}
+                  onClick={() =>
+                    onStartCoursePractice(currentSubject.id, chapterQuestionsById.get(pathChapter.id) ?? [])
+                  }
+                  className="min-h-[44px] rounded-xl bg-teal-700 px-3 text-xs font-bold text-white transition-colors hover:bg-teal-600 disabled:cursor-not-allowed disabled:opacity-50"
+                >
+                  تمرین همین فصل
+                </button>
+              </div>
+            </section>
+          )}
+
+          <details className="rounded-2xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+            <summary className="min-h-[44px] cursor-pointer text-xs font-bold text-slate-700 dark:text-slate-200">
+              درس‌نامه‌های تفصیلی و مسیر مهارت (اختیاری)
+            </summary>
+            <div className="space-y-4 pt-3">
+          {isFlagEnabled('ia.study_path') && (
+            <StudyPathView
+              nodes={subjectNodes}
+              lessons={lessons}
+              dependencies={dependencies}
+              nodeStates={nodeStates}
+              onStartPractice={(nodeId) => {
+                if (onStartNodePractice) onStartNodePractice(nodeId);
+                else onOpenLesson(nodeId);
+              }}
+            />
+          )}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {subjectNodes.map((node) => {
               const isSelected = activeNodeId === node.id;
@@ -455,22 +834,30 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
               <LessonDeepDivePanel dive={activeDive} wordCount={activeDiveWords} />
             </div>
           )}
+            </div>
+          </details>
         </div>
       )}
 
       {/* تب ۳: مفاهیم طلایی، فرمول‌ها و نمودارها */}
       {activeSubTab === 'concepts_diagrams' && (
         <div className="space-y-5">
-          {/* نمودارهای مفهومی برداری SVG این درس */}
-          <div className="space-y-3">
-            <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200 flex items-center gap-2">
-              <Eye className="w-4 h-4 text-blue-600" />
-              <span>نمودارهای مفهومی وکتوری اختصاصی {currentSubject.shortTitle}:</span>
-            </h3>
-            {currentSubject.diagramTags.map((tag, idx) => (
-              <TopicDiagramVisualizer key={idx} topic={tag} />
-            ))}
-          </div>
+          {/* نمودارهای مفهومی برداری SVG، فقط نمودارهای مالک همین درس */}
+          {(() => {
+            const diagrams = resolveTagDiagrams(currentSubject.id, currentSubject.diagramTags);
+            if (diagrams.length === 0) return null;
+            return (
+              <div className="space-y-3">
+                <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200 flex items-center gap-2">
+                  <Eye className="w-4 h-4 text-blue-600" />
+                  <span>نمودارهای مفهومی وکتوری اختصاصی {currentSubject.shortTitle}:</span>
+                </h3>
+                {diagrams.map((id) => (
+                  <TopicDiagramVisualizer key={id} diagramId={id} />
+                ))}
+              </div>
+            );
+          })()}
 
           {/* فصول طلایی پرتکرار */}
           <div className="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 space-y-2.5">
@@ -506,6 +893,52 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
       {/* تب ۴: بانک تست‌های کنکور این درس (ارشد و دکتری) */}
       {activeSubTab === 'questions' && (
         <div className="space-y-4">
+          <section className="panel space-y-2 p-3.5" aria-label="سقف جلسهٔ درس">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-xs font-bold text-slate-800 dark:text-slate-200">سقف جلسهٔ درس</h3>
+              <span className="text-[11px] tabular-nums text-slate-500 dark:text-slate-400">
+                {toFaDigits(sessionCap === 'all' ? filteredQuestions.length : Math.min(sessionCap, filteredQuestions.length))} سؤال از {toFaDigits(filteredQuestions.length)}
+              </span>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {([30, 60, 'all'] as const).map((cap) => (
+                <button
+                  key={String(cap)}
+                  type="button"
+                  aria-pressed={sessionCap === cap}
+                  onClick={() => setSessionCap(cap)}
+                  className={`min-h-[44px] rounded-xl border px-3 text-xs font-bold ${
+                    sessionCap === cap
+                      ? 'border-[var(--brand)] bg-[var(--brand)]/10 text-slate-900 dark:text-white'
+                      : 'border-[var(--card-outline)] text-slate-600 dark:text-slate-300'
+                  }`}
+                >
+                  {cap === 'all' ? 'همهٔ درس' : `${toFaDigits(cap)} سؤال`}
+                </button>
+              ))}
+            </div>
+            <button
+              type="button"
+              disabled={filteredQuestions.length === 0}
+              onClick={() =>
+                onStartCoursePractice(
+                  currentSubject.id,
+                  shuffleQuestions(filteredQuestions).slice(
+                    0,
+                    sessionCap === 'all' ? undefined : sessionCap,
+                  ),
+                )
+              }
+              className="cta disabled:cursor-not-allowed disabled:opacity-50"
+            >
+              <Play className="h-4 w-4" aria-hidden="true" />
+              شروع جلسه با همین سقف
+            </button>
+            <p className="text-[11px] leading-6 text-slate-500 dark:text-slate-400">
+              سقف جلسه انتخاب توست؛ متناسب با زمان امروز یکی را انتخاب کن.
+            </p>
+          </section>
+
           {/* نوار فیلتر مقطع و سال */}
           <div className="flex flex-wrap items-center justify-between gap-3 p-3.5 bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 rounded-2xl text-xs">
             <div className="flex flex-wrap items-center gap-2">
@@ -552,14 +985,31 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
             </div>
           </div>
 
-          {/* لیست سوالات شناسنامه‌دار */}
+          {/* تست تصادفی — یک سؤال در هر نوبت، به‌جای فهرست بلند */}
+          <div className="panel flex flex-wrap items-center justify-between gap-2 p-3.5">
+            <div className="min-w-0">
+              <div className="text-xs font-bold text-slate-800 dark:text-slate-200">تست تصادفی این درس</div>
+              <div className="text-[11px] tabular-nums text-slate-500 dark:text-slate-400">
+                یک تست از {toFaDigits(filteredQuestions.length)} تست انتخاب شده است.
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={pickRandomQuestion}
+              disabled={filteredQuestions.length === 0}
+              className="min-h-[44px] rounded-xl border border-[var(--brand)] px-3 text-xs font-bold text-[var(--brand)] disabled:opacity-50"
+            >
+              تست تصادفی دیگر
+            </button>
+          </div>
+
           <div className="space-y-4">
             {filteredQuestions.length === 0 ? (
               <div className="p-8 text-center text-xs text-slate-500">
                 سؤالی با فیلترهای انتخابی یافت نشد.
               </div>
             ) : (
-              filteredQuestions.map((q, qIndex) => {
+              bankQuestion && [bankQuestion].map((q, qIndex) => {
                 const isRevealed = revealedAnswers[q.id];
                 const selectedOpt = userAnswers[q.id];
                 const isAnswered = selectedOpt !== undefined;
@@ -590,7 +1040,7 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
                           }`}
                         >
                           {isAuthoredQuestion(q)
-                            ? `تست تألیفی فصل (${q.examYear})`
+                            ? 'تست تألیفی فصل'
                             : isPhd
                               ? `کنکور دکتری تخصصی (${q.examYear})`
                               : `کنکور کارشناسی ارشد (${q.examYear})`}
@@ -670,6 +1120,7 @@ export const SubjectDedicatedHubView: React.FC<SubjectDedicatedHubViewProps> = (
                       >
                         {isRevealed ? 'پنهان‌سازی پاسخ تشریحی' : 'نمایش کلید و پاسخ تشریحی مستخرج از کتاب'}
                       </button>
+                      <ContentReportButton contentType="question" contentId={q.id} />
                     </div>
 
                     {/* پاسخ تشریحی و دام طراح */}

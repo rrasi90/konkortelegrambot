@@ -169,8 +169,8 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
   if (!currentCard || currentIndex >= queue.length) {
     return (
-      <div className="max-w-xl mx-auto bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-8 text-center shadow-xs my-8">
-        <div className="w-14 h-14 mx-auto rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
+      <div className="max-w-xl mx-auto bg-[var(--paper-raised)] border border-[var(--card-outline)] rounded-[var(--card-radius)] p-8 text-center shadow-xs my-8">
+        <div className="w-14 h-14 mx-auto rounded-[var(--card-radius)] bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
           <CheckCircle2 className="w-8 h-8" />
         </div>
         <h2 className="text-xl font-bold text-slate-900 dark:text-white">
@@ -183,14 +183,14 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
           <button
             type="button"
             onClick={onOpenMistakeNotebook}
-            className="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-sm font-bold transition-colors cursor-pointer"
+            className="px-5 py-2.5 rounded-[var(--card-radius-sm)] bg-rose-600 hover:bg-rose-500 text-white text-sm font-bold transition-colors cursor-pointer"
           >
             مرور دفتر خطا
           </button>
           <button
             type="button"
             onClick={onExitSession}
-            className="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold transition-colors cursor-pointer"
+            className="px-6 py-2.5 rounded-[var(--card-radius-sm)] bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold transition-colors cursor-pointer"
           >
             بازگشت به میز کار
           </button>
@@ -343,7 +343,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
       case 'comparison_card':
         return {
           title: 'مقایسه دو مفهوم مشابه',
-          tone: 'text-purple-700 dark:text-purple-300 bg-purple-500/10 border-purple-500/30',
+          tone: 'text-teal-700 dark:text-teal-300 bg-teal-500/10 border-teal-500/30',
         };
       case 'trap_note':
         return {
@@ -364,7 +364,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
     <div className="w-full max-w-3xl mx-auto pb-24 min-w-0">
       <SectionHeader title="جلسهٔ تست" accent="var(--ael-accent-teal)" />
       {/* ۱. هدر جلسه با نوار پیشرفت */}
-      <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-4 mb-4 shadow-xs">
+      <div className="bg-[var(--paper-raised)] border border-[var(--card-outline)] rounded-[var(--card-radius)] p-4 mb-4 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
           <div className="flex flex-wrap items-center gap-2 text-xs text-slate-600 dark:text-slate-400">
             <span className="font-bold text-slate-900 dark:text-white tabular-nums">
@@ -424,9 +424,9 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
       {/* ۲. کارت درسنامه گام‌به‌گام تعاملی */}
       {currentCard.cardType === 'remedial_lesson' && lesson && (
-        <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-6 shadow-xs space-y-5">
+        <div className="bg-[var(--paper-raised)] border border-[var(--card-outline)] rounded-[var(--card-radius)] p-6 shadow-xs space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200/70 dark:border-slate-800">
-            <span className={`text-xs font-bold px-3 py-1 rounded-lg border ${badge.tone}`}>
+            <span className={`text-xs font-bold px-3 py-1 rounded-[var(--card-radius-xs)] border ${badge.tone}`}>
               {badge.title}
             </span>
             <span className="text-xs text-slate-500 dark:text-slate-400">
@@ -448,7 +448,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               {lesson.microSteps.map((step) => (
                 <div
                   key={step.stepNumber}
-                  className="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/80 dark:border-slate-800 space-y-1.5"
+                  className="p-3.5 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] space-y-1.5"
                 >
                   <div className="text-xs font-bold text-blue-600 dark:text-blue-400">
                     {step.title}
@@ -461,7 +461,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             </div>
           )}
 
-          <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/25 space-y-2">
+          <div className="p-4 rounded-[var(--card-radius-sm)] bg-amber-500/10 border border-amber-500/25 space-y-2">
             <h4 className="text-xs font-bold text-amber-800 dark:text-amber-300 flex items-center gap-1.5">
               <ShieldAlert className="w-4 h-4" />
               <span>نکات و دام‌های کنکوری:</span>
@@ -475,7 +475,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             </ul>
           </div>
 
-          <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/70 space-y-3">
+          <div className="p-4 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] space-y-3">
             <h4 className="text-xs font-bold text-slate-900 dark:text-white">
               سنجش سریع مفهوم:
             </h4>
@@ -491,14 +491,14 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                     key={idx}
                     type="button"
                     onClick={() => handleConceptCheck(idx)}
-                    className={`w-full text-right p-3.5 rounded-xl border text-xs font-medium transition-all cursor-pointer flex items-center justify-between gap-3 ${
+                    className={`w-full text-right p-3.5 rounded-[var(--card-radius-sm)] border text-xs font-medium transition-all cursor-pointer flex items-center justify-between gap-3 ${
                       conceptCheckChoice === null
-                        ? 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-blue-500'
+                        ? 'bg-[var(--paper-raised)] border-[var(--card-outline)] hover:border-blue-500'
                         : isCorrect
                         ? 'bg-emerald-500/15 border-emerald-500 text-emerald-900 dark:text-emerald-200 font-bold'
                         : isChosen
                         ? 'bg-rose-500/15 border-rose-500 text-rose-900 dark:text-rose-200'
-                        : 'bg-white/50 dark:bg-slate-900/50 border-slate-200 dark:border-slate-800 opacity-60'
+                        : 'bg-white/50 dark:bg-slate-900/50 border-[var(--card-outline)] opacity-60'
                     }`}
                   >
                     <span>
@@ -519,7 +519,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             )}
           </div>
 
-          <div className="p-4 rounded-xl bg-blue-600/10 border border-blue-500/30 space-y-3">
+          <div className="p-4 rounded-[var(--card-radius-sm)] bg-blue-600/10 border border-blue-500/30 space-y-3">
             <h4 className="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1.5">
               <Star className="w-4 h-4 text-amber-500 fill-amber-500" />
               <span>میزان تسلط خود بر این درسنامه را ثبت کنید:</span>
@@ -534,10 +534,10 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                     const msg = onRateLessonInSession(node.id, r);
                     setLessonRatingMsg(msg);
                   }}
-                  className={`py-2 px-2 rounded-xl border text-xs font-bold transition-all cursor-pointer ${
+                  className={`py-2 px-2 rounded-[var(--card-radius-sm)] border text-xs font-bold transition-all cursor-pointer ${
                     lessonRatingChosen === r
                       ? 'bg-blue-600 border-blue-600 text-white shadow-xs'
-                      : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:border-blue-500'
+                      : 'bg-[var(--paper-raised)] border-[var(--card-outline)] text-slate-800 dark:text-slate-200 hover:border-blue-500'
                   }`}
                 >
                   <div>{r} از ۵</div>
@@ -567,7 +567,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               type="button"
               disabled={lessonRatingChosen === null}
               onClick={handleNextCard}
-              className="px-6 py-2.5 rounded-xl bg-blue-600 disabled:bg-slate-300 dark:disabled:bg-slate-800 text-white disabled:text-slate-500 text-xs font-bold transition-colors cursor-pointer"
+              className="px-6 py-2.5 rounded-[var(--card-radius-sm)] bg-blue-600 disabled:bg-slate-300 dark:disabled:bg-slate-800 text-white disabled:text-slate-500 text-xs font-bold transition-colors cursor-pointer"
             >
               ادامه به گام بعدی ←
             </button>
@@ -577,9 +577,9 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
       {/* ب) کارت مقایسه دو مفهوم متشابه */}
       {currentCard.cardType === 'comparison_card' && compTable && (
-        <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-6 shadow-xs space-y-5">
+        <div className="bg-[var(--paper-raised)] border border-[var(--card-outline)] rounded-[var(--card-radius)] p-6 shadow-xs space-y-5">
           <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-200/70 dark:border-slate-800">
-            <span className={`text-xs font-bold px-3 py-1 rounded-lg border ${badge.tone}`}>
+            <span className={`text-xs font-bold px-3 py-1 rounded-[var(--card-radius-xs)] border ${badge.tone}`}>
               {badge.title}
             </span>
             <Scale className="w-4 h-4 text-purple-500" />
@@ -590,14 +590,14 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">{compTable.subtitle}</p>
           </div>
 
-          <div className="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+          <div className="overflow-x-auto rounded-[var(--card-radius-sm)] border border-[var(--card-outline)]">
             <table className="w-full text-right text-xs">
-              <thead className="bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200">
+              <thead className="bg-[var(--paper)] text-slate-700 dark:text-slate-200">
                 <tr>
-                  <th className="p-3 font-bold border-l border-slate-200 dark:border-slate-700">
+                  <th className="p-3 font-bold border-l border-[var(--card-outline)]">
                     محور مقایسه
                   </th>
-                  <th className="p-3 font-bold border-l border-slate-200 dark:border-slate-700 text-blue-700 dark:text-blue-300">
+                  <th className="p-3 font-bold border-l border-[var(--card-outline)] text-blue-700 dark:text-blue-300">
                     {compTable.nodeA}
                   </th>
                   <th className="p-3 font-bold text-purple-700 dark:text-purple-300">
@@ -607,11 +607,11 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               </thead>
               <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
                 {compTable.dimensions.map((row, idx) => (
-                  <tr key={idx} className="bg-white dark:bg-slate-900/60">
-                    <td className="p-3 font-semibold text-slate-900 dark:text-slate-100 border-l border-slate-200 dark:border-slate-800">
+                  <tr key={idx} className="bg-[var(--paper-raised)]/60">
+                    <td className="p-3 font-semibold text-slate-900 dark:text-slate-100 border-l border-[var(--card-outline)]">
                       {row.criterion}
                     </td>
-                    <td className="p-3 text-slate-700 dark:text-slate-300 border-l border-slate-200 dark:border-slate-800 leading-6">
+                    <td className="p-3 text-slate-700 dark:text-slate-300 border-l border-[var(--card-outline)] leading-6">
                       <MathText text={row.conceptA} />
                     </td>
                     <td className="p-3 text-slate-700 dark:text-slate-300 leading-6">
@@ -623,7 +623,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             </table>
           </div>
 
-          <div className="p-4 rounded-xl bg-purple-500/10 border border-purple-500/25 text-xs text-slate-800 dark:text-slate-200 leading-6">
+          <div className="p-4 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] text-xs text-slate-800 dark:text-slate-200 leading-6">
             <span className="font-bold text-purple-700 dark:text-purple-300">نکته کلیدی تفکیک در کنکور: </span>
             <MathText text={compTable.diagnosticTakeaway} />
           </div>
@@ -635,7 +635,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 onDismissNonQuestionCard(currentCard.id);
                 handleNextCard();
               }}
-              className="px-6 py-2.5 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-xs font-bold transition-colors cursor-pointer"
+              className="px-6 py-2.5 rounded-[var(--card-radius-sm)] bg-[var(--brand)] hover:opacity-90 text-white text-xs font-bold transition-colors cursor-pointer"
             >
               مطالعه شد — کارت بعدی ←
             </button>
@@ -645,15 +645,15 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
       {/* ج) کارت مرور دام طراح */}
       {currentCard.cardType === 'trap_note' && question && (
-        <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-6 shadow-xs space-y-5">
+        <div className="bg-[var(--paper-raised)] border border-[var(--card-outline)] rounded-[var(--card-radius)] p-6 shadow-xs space-y-5">
           <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-200/70 dark:border-slate-800">
-            <span className={`text-xs font-bold px-3 py-1 rounded-lg border ${badge.tone}`}>
+            <span className={`text-xs font-bold px-3 py-1 rounded-[var(--card-radius-xs)] border ${badge.tone}`}>
               {badge.title}
             </span>
             <AlertTriangle className="w-4 h-4 text-amber-500" />
           </div>
 
-          <div className="p-5 rounded-xl bg-amber-500/10 border border-amber-500/30 space-y-3">
+          <div className="p-5 rounded-[var(--card-radius-sm)] bg-amber-500/10 border border-amber-500/30 space-y-3">
             <h3 className="text-base font-bold text-amber-900 dark:text-amber-300">
               دام تستی در مبحث «{node.topic}»
             </h3>
@@ -664,7 +664,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
           <div className="text-xs text-slate-600 dark:text-slate-400 leading-6">
             {activeReveal?.keySource === 'derived' && (
-              <div className="mb-2 inline-flex items-center rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
+              <div className="mb-2 inline-flex items-center rounded-[var(--card-radius-xs)] border border-slate-200 bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
                 <span>کلید استنباطی؛ بدون پاسخنامهٔ رسمی</span>
               </div>
             )}
@@ -679,7 +679,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 onDismissNonQuestionCard(currentCard.id);
                 handleNextCard();
               }}
-              className="px-6 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-bold transition-colors cursor-pointer"
+              className="px-6 py-2.5 rounded-[var(--card-radius-sm)] bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-bold transition-colors cursor-pointer"
             >
               متوجه شدم — گام بعدی ←
             </button>
@@ -689,9 +689,9 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
       {/* د) کارت سؤال چهارگزینه‌ای */}
       {question && (currentCard.cardType === 'question' || currentCard.cardType === 'diagnostic_probe') && (
-        <div className="bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800/80 rounded-2xl p-5 sm:p-6 shadow-xs space-y-5">
+        <div className="bg-[var(--paper-raised)] border border-[var(--card-outline)] rounded-[var(--card-radius)] p-5 sm:p-6 shadow-xs space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200/70 dark:border-slate-800">
-            <span className={`text-xs font-bold px-3 py-1 rounded-lg border ${badge.tone}`}>
+            <span className={`text-xs font-bold px-3 py-1 rounded-[var(--card-radius-xs)] border ${badge.tone}`}>
               {badge.title}
             </span>
             <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
@@ -699,9 +699,9 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 <span className="px-2.5 py-0.5 rounded-md bg-blue-600/10 text-blue-700 dark:text-blue-300 font-bold tabular-nums">
                   سؤال {question.bookletQuestionNumber} دفترچه کنکور {question.examYear}
                 </span>
-              ) : (
+              ) : question.examYear ? (
                 <span>کنکور {question.examYear}</span>
-              )}
+              ) : null}
               {question.courseSectionTitle && (
                 <>
                   <span aria-hidden="true">·</span>
@@ -714,7 +714,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
           </div>
 
           {/* شناسنامه منبع طراحی سؤال */}
-          <div className="px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200/60 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-400 flex flex-wrap items-center justify-between gap-2">
+          <div className="px-3.5 py-2.5 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)] text-xs text-slate-600 dark:text-slate-400 flex flex-wrap items-center justify-between gap-2">
             <span>
               <strong className="text-slate-800 dark:text-slate-200">منبع طرح سؤال:</strong>{' '}
               {question.designedFromTextbook || question.sourceReference || node.sourceBookCitation}
@@ -731,12 +731,12 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
           {/* نوار سنجش اطمینان پیش از پاسخ و دکمه نزده */}
           {!activeReport && (
-            <div className="flex flex-wrap items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
+            <div className="flex flex-wrap items-center justify-between gap-3 p-3 rounded-[var(--card-radius-sm)] bg-[var(--paper)] border border-[var(--card-outline)]">
               <div className="flex items-center gap-2">
                 <span className="text-xs font-semibold text-slate-700 dark:text-slate-300">
                   اطمینان از پاسخ:
                 </span>
-                <div className="flex items-center gap-1 p-1 bg-slate-200/70 dark:bg-slate-900 rounded-lg">
+                <div className="flex items-center gap-1 p-1 bg-slate-200/70 dark:bg-slate-900 rounded-[var(--card-radius-xs)]">
                   <button
                     type="button"
                     onClick={() => setConfidence('high')}
@@ -767,7 +767,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               <button
                 type="button"
                 onClick={() => handleAnswerSubmit(null)}
-                className="px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-200/60 dark:hover:bg-slate-700/60 text-xs font-medium text-slate-700 dark:text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
+                className="px-3 py-1.5 rounded-[var(--card-radius-xs)] border border-slate-300 dark:border-slate-700 hover:bg-slate-200/60 dark:hover:bg-slate-700/60 text-xs font-medium text-slate-700 dark:text-slate-300 flex items-center gap-1.5 transition-colors cursor-pointer"
               >
                 <MinusCircle className="w-3.5 h-3.5 text-slate-500" />
                 <span>نزده (بدون نمره منفی)</span>
@@ -782,7 +782,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               const isCorrectOption = (activeReveal?.acceptedCorrectOptions ?? (activeReveal ? [activeReveal.correctOption] : [])).includes(idx);
 
               let optionStyle =
-                'bg-slate-50/70 dark:bg-slate-800/45 border-slate-200/90 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-400 text-slate-800 dark:text-slate-200';
+                'bg-slate-50/70 dark:bg-slate-800/45 border-[var(--card-outline)] hover:border-blue-500 dark:hover:border-blue-400 text-slate-800 dark:text-slate-200';
 
               if (activeReport) {
                 if (isCorrectOption) {
@@ -803,10 +803,10 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                   type="button"
                   disabled={!!activeReport}
                   onClick={() => handleAnswerSubmit(idx)}
-                  className={`w-full text-right p-4 rounded-xl border text-sm leading-7 transition-all flex items-start justify-between gap-3 cursor-pointer disabled:cursor-default ${optionStyle}`}
+                  className={`w-full text-right p-4 rounded-[var(--card-radius-sm)] border text-sm leading-7 transition-all flex items-start justify-between gap-3 cursor-pointer disabled:cursor-default ${optionStyle}`}
                 >
                   <div className="flex items-start gap-3">
-                    <span className="w-6 h-6 rounded-lg bg-slate-200/80 dark:bg-slate-700/80 text-slate-800 dark:text-slate-200 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 tabular-nums">
+                    <span className="w-6 h-6 rounded-[var(--card-radius-xs)] bg-slate-200/80 dark:bg-slate-700/80 text-slate-800 dark:text-slate-200 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 tabular-nums">
                       {idx + 1}
                     </span>
                     <span>
@@ -827,10 +827,10 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
           {/* ۳. پنل بازخورد و پاسخ تشریحی یکپارچه */}
           {activeReport && (
-            <div className="mt-5 pt-5 border-t border-slate-200 dark:border-slate-800 space-y-4">
+            <div className="mt-5 pt-5 border-t border-[var(--card-outline)] space-y-4">
               {/* وضعیت پاسخ و دکمه بی‌دقتی */}
               <div
-                className={`p-4 rounded-xl border ${
+                className={`p-4 rounded-[var(--card-radius-sm)] border ${
                   activeReport.wasCorrect
                     ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-950 dark:text-emerald-100'
                     : activeReport.wasSkipped
@@ -871,14 +871,14 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 </div>
                 <p className="text-xs leading-6 opacity-95">{activeReport.mentorMessage}</p>
                 {!activeReport.wasCorrect && !activeReport.wasSkipped && reviewNotice && (
-                  <div className="mt-2 flex items-start gap-2 rounded-lg bg-white/60 dark:bg-slate-900/50 border border-rose-500/20 px-3 py-2 text-xs leading-6">
+                  <div className="mt-2 flex items-start gap-2 rounded-[var(--card-radius-xs)] bg-white/60 dark:bg-slate-900/50 border border-rose-500/20 px-3 py-2 text-xs leading-6">
                     <Layers className="w-4 h-4 shrink-0 mt-0.5 text-rose-500" />
                     <span>{reviewNotice}</span>
                   </div>
                 )}
 
                 {!activeReport.wasCorrect && !activeReport.wasSkipped && (
-                  <div className="mt-3 rounded-xl border border-rose-500/20 bg-white/60 dark:bg-slate-900/50 p-3">
+                  <div className="mt-3 rounded-[var(--card-radius-sm)] border border-rose-500/20 bg-white/60 dark:bg-slate-900/50 p-3">
                     <div className="text-base font-bold text-slate-800 dark:text-slate-100">علت این خطا چه بود؟</div>
                     <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-slate-400">ثبت علت، کارت مرور بعدی را هدفمند می‌کند.</p>
                     <div className="mt-2 grid grid-cols-2 gap-1.5">
@@ -890,10 +890,10 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                             onRecordMistakeReason(activeReport.questionId, reason);
                             setMistakeReasonSaved(reason);
                           }}
-                          className={`min-h-[44px] rounded-lg border px-2 py-2 text-sm font-bold cursor-pointer ${
+                          className={`min-h-[44px] rounded-[var(--card-radius-xs)] border px-2 py-2 text-sm font-bold cursor-pointer ${
                             mistakeReasonSaved === reason
                               ? 'border-rose-500 bg-rose-500/15 text-rose-800 dark:text-rose-200'
-                              : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
+                              : 'border-[var(--card-outline)] text-slate-600 dark:text-slate-300'
                           }`}
                         >
                           {MISTAKE_ERROR_LABELS[reason]}
@@ -916,7 +916,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                       <button
                         type="button"
                         onClick={handleSlipRollback}
-                        className="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 hover:bg-amber-50 dark:hover:bg-slate-800 text-slate-900 dark:text-amber-300 border border-slate-300 dark:border-slate-700 text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
+                        className="px-3 py-1.5 rounded-[var(--card-radius-xs)] bg-[var(--paper-raised)] hover:bg-amber-50 dark:hover:bg-slate-800 text-slate-900 dark:text-amber-300 border border-slate-300 dark:border-slate-700 text-xs font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
                       >
                         <RotateCcw className="w-3.5 h-3.5" />
                         <span>ثبت به عنوان بی‌دقتی</span>
@@ -926,8 +926,8 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               </div>
 
               {/* پاسخ تشریحی جامع مستخرج از منابع کنکور */}
-              <div className="p-5 rounded-2xl bg-slate-50/70 dark:bg-slate-800/40 border border-slate-200/90 dark:border-slate-800 space-y-4 text-xs leading-7">
-                <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-slate-200/70 dark:border-slate-700/70">
+              <div className="p-5 rounded-[var(--card-radius)] bg-slate-50/70 dark:bg-slate-800/40 border border-[var(--card-outline)] space-y-4 text-xs leading-7">
+                <div className="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-[var(--card-outline)]">
                   <div className="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
                     <BookOpen className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
                     <span>
@@ -946,7 +946,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
                 <div className="text-slate-800 dark:text-slate-200 leading-7 whitespace-pre-line">
                   {activeReveal?.keySource === 'derived' && (
-                    <div className="mb-2 inline-flex items-center rounded-lg border border-slate-200 bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                    <div className="mb-2 inline-flex items-center rounded-[var(--card-radius-xs)] border border-slate-200 bg-slate-100 px-2.5 py-1 text-[11px] font-bold text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
                       <span>کلید استنباطی؛ بدون پاسخنامهٔ رسمی</span>
                     </div>
                   )}
@@ -954,7 +954,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 </div>
 
                 {(activeReveal?.trapNote && (
-                  <div className="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/25 text-amber-950 dark:text-amber-200 space-y-1">
+                  <div className="p-3.5 rounded-[var(--card-radius-sm)] bg-amber-500/10 border border-amber-500/25 text-amber-950 dark:text-amber-200 space-y-1">
                     <div className="font-bold flex items-center gap-1.5 text-amber-800 dark:text-amber-300">
                       <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
                       <span>دام طراح کنکور:</span>
@@ -968,7 +968,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
               {/* کشوی بازشونده درسنامه و نکات مرجع مبحث */}
               {lesson && (
-                <div className="rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+                <div className="rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] overflow-hidden">
                   <button
                     type="button"
                     onClick={() => setLessonDrawerOpen((prev) => !prev)}
@@ -988,7 +988,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                   </button>
 
                   {lessonDrawerOpen && (
-                    <div className="p-4 bg-white dark:bg-slate-900 space-y-4 text-xs leading-7 text-slate-700 dark:text-slate-300">
+                    <div className="p-4 bg-[var(--paper-raised)] space-y-4 text-xs leading-7 text-slate-700 dark:text-slate-300">
                       <p className="whitespace-pre-line">
                         <MathText text={lesson.summary} />
                       </p>
@@ -996,7 +996,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                       {lesson.microSteps?.map((st) => (
                         <div
                           key={st.stepNumber}
-                          className="p-3 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-800"
+                          className="p-3 rounded-[var(--card-radius-xs)] bg-[var(--paper)] border border-[var(--card-outline)]"
                         >
                           <div className="font-bold text-blue-600 dark:text-blue-400">
                             {st.title}
@@ -1007,7 +1007,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                         </div>
                       ))}
 
-                      <div className="p-3.5 rounded-xl bg-blue-600/10 border border-blue-500/30 space-y-2">
+                      <div className="p-3.5 rounded-[var(--card-radius-sm)] bg-blue-600/10 border border-blue-500/30 space-y-2">
                         <div className="font-bold text-slate-900 dark:text-white">
                           تسلط شما بر این درسنامه (۱ تا ۵):
                         </div>
@@ -1021,10 +1021,10 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                                 const msg = onRateLessonInSession(node.id, r);
                                 setLessonRatingMsg(msg);
                               }}
-                              className={`py-1.5 px-2 rounded-lg border text-xs font-bold transition-colors cursor-pointer ${
+                              className={`py-1.5 px-2 rounded-[var(--card-radius-xs)] border text-xs font-bold transition-colors cursor-pointer ${
                                 lessonRatingChosen === r
                                   ? 'bg-blue-600 border-blue-600 text-white'
-                                  : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700'
+                                  : 'bg-[var(--paper-raised)] border-[var(--card-outline)]'
                               }`}
                             >
                               {r} از ۵
@@ -1048,7 +1048,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
       {/* ۴. نوار چسبان پایین صفحه */}
       {activeReport && (
-        <div className="fixed bottom-14 md:bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 py-3 px-4 shadow-lg">
+        <div className="fixed bottom-14 md:bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md border-t border-[var(--card-outline)] py-3 px-4 shadow-lg">
           <div className="max-w-3xl mx-auto flex items-center justify-between gap-4">
             <div className="text-xs text-slate-600 dark:text-slate-400 truncate">
               {activeReport.spawnedCards.length > 0
@@ -1058,7 +1058,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             <button
               type="button"
               onClick={handleNextCard}
-              className="min-h-[40px] px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-2 transition-colors duration-200 shadow-xs shrink-0 cursor-pointer"
+              className="min-h-[40px] px-6 py-2.5 rounded-[var(--card-radius-sm)] bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-2 transition-colors duration-200 shadow-xs shrink-0 cursor-pointer"
             >
               <span>سؤال بعدی</span>
               <ArrowLeft className="w-4 h-4" />

@@ -32,6 +32,9 @@ beforeEach(async () => {
   store.nodes = pack.nodes.map((n) => ({ ...n })) as typeof store.nodes;
   store.dependencies = pack.dependencies.map((d) => ({ ...d })) as typeof store.dependencies;
   store.questions = pack.questions.map((q) => ({ ...q })) as typeof store.questions;
+  for (const id of [realBankId, SECOND_MAPPED_BANK_ID, derivedKey?.id, 'q.k1392.264', 'q.k1392.274', 'q.k1399.148']) {
+    addCommonNodeForRecord(id);
+  }
   app = createApp(ENV, { store });
 });
 
@@ -56,9 +59,31 @@ function authed(token: string, init: RequestInit = {}): RequestInit {
 }
 
 const KEY_FIELD_PATTERN = /["']?(correctOption|correctIndex|answerIndex)["']?\s*:/g;
-const realBankId = [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].find((id) => !id.startsWith('sec.'))!;
+// سیاست Candidate Scope سؤال بدون نگاشت گره/Track را بلیت نمی‌دهد؛ پس شناسهٔ
+// امنیتی مرجع باید نگاشت‌شده و practice_only باشد تا مسیر کلید سنجیده شود.
+const realBankId = [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].find((id) => {
+  if (id.startsWith('sec.')) return false;
+  const record = getCanonicalRecord(id);
+  return !!record?.nodeId && record.usagePolicy === 'practice_only';
+})!;
+const SECOND_MAPPED_BANK_ID = 'q.bus.eng.1';
 const canaryId = SECURITY_CANARY_IDS[0];
 const derivedKey = [...CLIENT_BANK_ANSWER_KEY_BY_ID.values()].find((k) => k.bank === 'examArchiveDerived');
+
+// گره‌های کاتالوگ تست فقط برای عبور از گیت دامنه ساخته می‌شوند؛ این فایل
+// قرارداد تحویل کلید را می‌سنجد، نه نگاشت واقعی محتوا.
+function addCommonNodeForRecord(questionId: string | undefined) {
+  if (!questionId) return;
+  const nodeId = getCanonicalRecord(questionId)?.nodeId;
+  if (!nodeId || store.nodes.some((node) => node.id === nodeId)) return;
+  store.nodes.push({
+    id: nodeId,
+    track: 'common',
+    course: 'تست امنیت',
+    chapter: 'تست امنیت',
+    topic: 'تست امنیت',
+  } as typeof store.nodes[number]);
+}
 
 // AER-04: صدور بلیت سؤال رسمی به پروفایل سطح/سال هم‌خوان نیاز دارد؛ پروفایل را
 // از رکورد canonical همان سؤال می‌سازیم تا تست به دادهٔ ثابت سال/سطح تکیه نکند.
@@ -224,7 +249,7 @@ describe('SEC — تحویل server-only کلید پاسخ برای بانک ک�
     const key = CLIENT_BANK_ANSWER_KEY_BY_ID.get(realBankId)!;
     const issue = await app.request('/api/practice/attempts', authed(token, {
       method: 'POST',
-      body: JSON.stringify({ questionIds: [realBankId, [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].filter((id) => !id.startsWith('sec.') && id !== realBankId)[0]] }),
+      body: JSON.stringify({ questionIds: [realBankId, SECOND_MAPPED_BANK_ID] }),
     }));
     const { attempts } = (await issue.json()) as { attempts: Array<{ attemptId: string; questionId: string }> };
     const first = await (await app.request('/api/practice/answer', authed(token, {

@@ -3,7 +3,11 @@
  * - SupabaseStore: اتصال به Supabase PostgreSQL از طریق REST (کلید سرویس، فقط سمت سرور)
  * - MemoryStore: برای تست و محیط دمو
  */
-import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
+import {
+  normalizeExamLevel,
+  normalizeProfileExamLevel,
+  type ProfileExamLevel,
+} from '@ael/contracts';
 import { lifecycleFromVerification } from '@ael/engine';
 import { resolveQuestionKeyStatus } from './question-key-status';
 import type {
@@ -81,7 +85,8 @@ export interface ExamSelection {
   combinationCode: string | null;
   setCode: string | null;
   /** سطح آزمون هدف؛ null یعنی هنوز انتخاب نشده و ارزیابی رسمی با آن شروع نمی‌شود. */
-  examLevel: NormalizedExamLevel | null;
+  /** سطح هدف پروفایل؛ ساختار آزمون جدا و دو مقداری می‌ماند. */
+  examLevel: ProfileExamLevel | null;
   selectedAt: string;
 }
 
@@ -123,6 +128,21 @@ export interface DailyQueueItemRow {
   nodeId?: string | null;
   reason: QueueItemReason;
   priority?: number | null;
+}
+
+/**
+ * انتخاب درس کاربر برای یک مسیر هدف.
+ * ردیف غیرفعال حذف نمی‌شود تا تاریخچه و mastery با تغییر دامنه از بین نرود.
+ */
+export interface CourseSelectionRow {
+  userId: string;
+  examLevel: string;
+  subGroupId: string;
+  courseId: string;
+  isActive: boolean;
+  priority: number;
+  selectedAt: string;
+  deactivatedAt: string | null;
 }
 
 /* ---------- §8.7 — جلسهٔ شبیه‌سازی آزمون ---------- */
@@ -169,6 +189,20 @@ export interface DataStore {
   getUserByTelegramUsername?(username: string): Promise<AppUser | null>;
   createUser(input: { telegramUserId?: number; telegramUsername?: string; displayName?: string }): Promise<AppUser>;
   setActiveTracks(userId: string, tracks: TrackId[]): Promise<void>;
+
+  listCourseSelections(
+    userId: string,
+    examLevel?: string,
+    subGroupId?: string,
+  ): Promise<CourseSelectionRow[]>;
+  /**
+   * دامنهٔ درس را برای یک مسیر هدف جایگزین می‌کند.
+   * ردیف حذف‌شده غیرفعال می‌شود، نه پاک؛ افزودن دوباره همان ردیف را فعال می‌کند.
+   */
+  replaceCourseSelections(
+    userId: string,
+    input: { examLevel: string; subGroupId: string; courseIds: string[] },
+  ): Promise<CourseSelectionRow[]>;
 
   getStats(userId: string): Promise<UserStats | null>;
   upsertStats(stats: UserStats): Promise<void>;
@@ -218,6 +252,20 @@ export interface DataStore {
    */
   consumeAttemptTicket(userId: string, attemptId: string, questionId: string): Promise<boolean>;
 
+  /**
+   * AER-P0-01: atomic consume-ticket + insert-answer for the client question bank.
+   * Must be a single transaction: a consumed ticket with no answer event is data loss.
+   * Replays an existing (user, attempt) answer instead of inserting a duplicate.
+   */
+  submitPracticeAnswerAtomic(input: {
+    userId: string;
+    attemptId: string;
+    questionId: string;
+    selectedOption: number;
+    isCorrect: boolean;
+    rippleReport: unknown;
+  }): Promise<{ replay: boolean; wasCorrect: boolean }>;
+
   /** وضعیت شش‌بعدی مهارت‌های کاربر (learner_skill_states) */
   getSkillStates(userId: string): Promise<LearnerSkillState[]>;
   /** ثبت وضعیت شش‌بعدی یک مهارت */
@@ -238,7 +286,7 @@ export interface DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
-    examLevel?: NormalizedExamLevel | null;
+    examLevel?: ProfileExamLevel | null;
   }): Promise<ExamSelection>;
   getActiveExamSelection(userId: string): Promise<ExamSelection | null>;
 
@@ -270,6 +318,9 @@ export interface DataStore {
   }): Promise<ExamSimulationSessionRow>;
 
   getExamSimulationSession(userId: string, sessionId: string): Promise<ExamSimulationSessionRow | null>;
+
+  /** فهرست جلسه‌های شبیه‌سازی کاربر، تازه‌ترین اول؛ برای «آزمون‌های قبلی» و ادامهٔ جلسه. */
+  listExamSimulationSessions(userId: string, limit?: number): Promise<ExamSimulationSessionRow[]>;
 
   beginExamSimulationSubmission(userId: string, sessionId: string): Promise<ExamSimulationSessionRow>;
 
@@ -456,6 +507,81 @@ export class SupabaseStore implements DataStore {
       `app_users?id=eq.${userId}`,
       { active_tracks: tracks },
     );
+  }
+
+  private toCourseSelection(row: Record<string, unknown>): CourseSelectionRow {
+    return {
+      userId: String(row.user_id),
+      examLevel: String(row.exam_level),
+      subGroupId: String(row.sub_group_id),
+      courseId: String(row.course_id),
+      isActive: row.is_active === true,
+      priority: Number(row.priority ?? 0),
+      selectedAt: String(row.selected_at ?? new Date().toISOString()),
+      deactivatedAt: row.deactivated_at === null || row.deactivated_at === undefined
+        ? null
+        : String(row.deactivated_at),
+    };
+  }
+
+  async listCourseSelections(
+    userId: string,
+    examLevel?: string,
+    subGroupId?: string,
+  ): Promise<CourseSelectionRow[]> {
+    const filters = [
+      `user_id=eq.${userId}`,
+      'select=*',
+      'order=priority.asc,selected_at.asc',
+    ];
+    if (examLevel) filters.push(`exam_level=eq.${examLevel}`);
+    if (subGroupId) filters.push(`sub_group_id=eq.${subGroupId}`);
+    const rows = (await this.request(
+      'GET',
+      'learning_course_selections',
+      undefined,
+      `?${filters.join('&')}`,
+    )) as Record<string, unknown>[] | null;
+    return (rows ?? []).map((row) => this.toCourseSelection(row));
+  }
+
+  async replaceCourseSelections(
+    userId: string,
+    input: { examLevel: string; subGroupId: string; courseIds: string[] },
+  ): Promise<CourseSelectionRow[]> {
+    const current = await this.listCourseSelections(userId, input.examLevel, input.subGroupId);
+    const incoming = new Set(input.courseIds);
+
+    if (input.courseIds.length > 0) {
+      await this.request(
+        'POST',
+        'learning_course_selections',
+        input.courseIds.map((courseId, index) => ({
+          user_id: userId,
+          exam_level: input.examLevel,
+          sub_group_id: input.subGroupId,
+          course_id: courseId,
+          is_active: true,
+          priority: index,
+          deactivated_at: null,
+        })),
+        '?on_conflict=user_id,exam_level,sub_group_id,course_id',
+      );
+    }
+
+    const removed = current
+      .filter((row) => row.isActive && !incoming.has(row.courseId))
+      .map((row) => row.courseId);
+    if (removed.length > 0) {
+      await this.request(
+        'PATCH',
+        `learning_course_selections?user_id=eq.${userId}&exam_level=eq.${input.examLevel}` +
+          `&sub_group_id=eq.${input.subGroupId}&course_id=in.(${removed.join(',')})`,
+        { is_active: false, deactivated_at: new Date().toISOString() },
+      );
+    }
+
+    return this.listCourseSelections(userId, input.examLevel, input.subGroupId);
   }
 
   async getStats(userId: string): Promise<UserStats | null> {
@@ -859,6 +985,32 @@ export class SupabaseStore implements DataStore {
     return !!after?.consumedAt;
   }
 
+  /**
+   * AER-P0-01 atomic path. The RPC locks the ticket, inserts the answer and consumes
+   * the ticket in one transaction. A thrown error means nothing was committed.
+   */
+  async submitPracticeAnswerAtomic(input: {
+    userId: string;
+    attemptId: string;
+    questionId: string;
+    selectedOption: number;
+    isCorrect: boolean;
+    rippleReport: unknown;
+  }): Promise<{ replay: boolean; wasCorrect: boolean }> {
+    const result = (await this.request('POST', 'rpc/submit_practice_answer_secure', {
+      p_user_id: input.userId,
+      p_attempt_id: input.attemptId,
+      p_question_id: input.questionId,
+      p_selected_option: input.selectedOption,
+      p_is_correct: input.isCorrect,
+      p_ripple_report: input.rippleReport,
+    })) as { replay?: boolean; wasCorrect?: boolean } | null;
+    return {
+      replay: result?.replay === true,
+      wasCorrect: result?.wasCorrect === true,
+    };
+  }
+
   async getSkillStates(userId: string): Promise<LearnerSkillState[]> {
     const rows = (await this.request(
       'GET',
@@ -945,7 +1097,7 @@ export class SupabaseStore implements DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
-    examLevel?: NormalizedExamLevel | null;
+    examLevel?: ProfileExamLevel | null;
   }): Promise<ExamSelection> {
     // یکتایی (user_id, exam_year) در 0011 تعریف شده؛ بدون on_conflict، دومین
     // PUT برای همان سال خطای duplicate key می‌داد (MemoryStore با Map.set این
@@ -967,7 +1119,7 @@ export class SupabaseStore implements DataStore {
       combinationCode: row.combination_code == null ? input.combinationCode ?? null : String(row.combination_code),
       setCode: row.set_code == null ? input.setCode ?? null : String(row.set_code),
       // ستون ممکن است در ردیف‌های قدیمی نباشد؛ مقدار ناشناخته null می‌ماند.
-      examLevel: normalizeExamLevel(row.exam_level),
+      examLevel: normalizeProfileExamLevel(row.exam_level),
       selectedAt: String(row.selected_at ?? new Date().toISOString()),
     };
   }
@@ -986,7 +1138,7 @@ export class SupabaseStore implements DataStore {
       subGroupId: String(row.sub_group_id),
       combinationCode: row.combination_code == null ? null : String(row.combination_code),
       setCode: row.set_code == null ? null : String(row.set_code),
-      examLevel: normalizeExamLevel(row.exam_level),
+      examLevel: normalizeProfileExamLevel(row.exam_level),
       selectedAt: String(row.selected_at),
     };
   }
@@ -1150,6 +1302,17 @@ export class SupabaseStore implements DataStore {
     )) as Record<string, unknown>[] | null;
     const row = rows?.[0];
     return row ? this.toExamSimulationSession(row) : null;
+  }
+
+  async listExamSimulationSessions(userId: string, limit = 20): Promise<ExamSimulationSessionRow[]> {
+    const safeLimit = Math.max(1, Math.min(50, Math.round(limit)));
+    const rows = (await this.request(
+      'GET',
+      'exam_sessions',
+      undefined,
+      `?user_id=eq.${encodeURIComponent(userId)}&select=*&order=started_at.desc&limit=${safeLimit}`,
+    )) as Record<string, unknown>[] | null;
+    return (rows ?? []).map((row) => this.toExamSimulationSession(row));
   }
 
   async listExamSimulationItems(sessionId: string): Promise<ExamSimulationItemRow[]> {

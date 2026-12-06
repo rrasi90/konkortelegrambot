@@ -43,10 +43,10 @@ function readTelegramInitData(): string | null {
   return tg?.WebApp?.initData || null;
 }
 
-async function authenticate(): Promise<boolean> {
-  if (sessionToken) return true;
-  if (authPromise) return authPromise;
-  authPromise = (async () => {
+async function authenticate(force = false): Promise<boolean> {
+  if (!force && sessionToken) return true;
+  if (!force && authPromise) return authPromise;
+  const pending = (async () => {
     try {
       const initData = readTelegramInitData();
       const body = initData ? { initData } : { deviceLabel: 'miniapp-browser' };
@@ -64,12 +64,18 @@ async function authenticate(): Promise<boolean> {
       return false;
     }
   })();
-  return authPromise;
+  authPromise = pending;
+  try {
+    return await pending;
+  } finally {
+    authPromise = null;
+  }
 }
 
+const SESSION_EXPIRED_MESSAGE = 'نشست منقضی شده است. برنامه را از تلگرام دوباره باز کنید.';
 export async function authedFetch(path: string, init: RequestInit): Promise<Response> {
   if (!(await authenticate())) throw new GradingUnavailableError('احراز هویت برقرار نشد');
-  const res = await fetch(path, {
+  const doFetch = (): Promise<Response> => fetch(path, {
     ...init,
     headers: {
       ...(init.headers as Record<string, string> | undefined),
@@ -77,6 +83,15 @@ export async function authedFetch(path: string, init: RequestInit): Promise<Resp
       'Content-Type': 'application/json',
     },
   });
+
+  let res = await doFetch();
+  // نشست منقضی یا نامعتبر (۴۰۱): توکن پاک شود، یک‌بار دوباره احراز هویت و یک‌بار تلاش دوباره. بدون حلقه.
+  if (res.status === 401) {
+    sessionToken = null;
+    authPromise = null;
+    if (!(await authenticate(true))) throw new GradingUnavailableError(SESSION_EXPIRED_MESSAGE);
+    res = await doFetch();
+  }
   return res;
 }
 

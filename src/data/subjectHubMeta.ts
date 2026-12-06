@@ -41,7 +41,7 @@ export const SUBJECT_COURSE_DEFINITIONS: SubjectCourseDefinition[] = [
       'بیش از ۹۰٪ سؤالات کنکور ارشد و دکتری در ۸ سال اخیر مستقیماً از کتاب دکتر مقیمی طرح شده است. تمرکز بر عهدنامه مالک اشتر، شاخص‌های تصمیم‌گیری علوی، تقوا در نظارت و تفاوت رویکردهای غربی و اسلامی از کلیدی‌ترین بخش‌های نمره‌آور داوطلبان است.',
     goldenChaptersSummary:
       'فصل ۴ (برنامه‌ریزی و تصمیم‌گیری در اسلام)، فصل ۵ (سازماندهی و هماهنگی)، فصل ۶ (انگیزش و رهبری علوی بر پایه نامه ۵۳)، فصل ۷ (نظارت و کنترل اسلامی)',
-    diagramTags: ['maslow', 'رهبری', 'تصمیم‌گیری', 'نظارت'],
+    diagramTags: ['islamic_functions', 'islamic_control'],
   },
   {
     id: 'management_theories',
@@ -61,7 +61,7 @@ export const SUBJECT_COURSE_DEFINITIONS: SubjectCourseDefinition[] = [
       'در ساختار ثبت‌شدهٔ آزمون ارشد ۱۴۰۵، این بخش ۲۵ سؤال (۶۱ تا ۸۵ دفترچه) و ضریب ۳ دارد؛ در برخی دفترچه‌های قدیمی‌ترِ مخزن، تعداد سؤالات این بخش ۳۰ بوده است. سؤالات مفهومی، ترکیبی و موردکاوی از ساختار ۵گانه مینتزبرگ، مکاتب کلاسیک و نئوکلاسیک، فرهنگ و رهبری به‌شدت پرتکرارند.',
     goldenChaptersSummary:
       'فصل ابعاد ساختاری و محتوایی سازمان، ساختارهای مکانیکی و ارگانیک برنز و استاکر، ارکان پنج‌گانه مینتزبرگ، نظریه‌های موقعیتی رهبری، فرهنگ سازمانی ادگار شاین',
-    diagramTags: ['mintzberg', 'grid', 'ارکان پنج‌گانه', 'رهبری', 'ساختار سازمانی'],
+    diagramTags: ['mintzberg', 'managerial_grid'],
   },
   {
     id: 'marketing',
@@ -81,7 +81,7 @@ export const SUBJECT_COURSE_DEFINITIONS: SubjectCourseDefinition[] = [
       'ضریب ۴ بازاریابی باعث شده تا انحراف‌معیار نمرات آن مستقیماً رتبه داوطلبان بازرگانی را تعیین کند. تسلط بر آمیخته 4P و 7P، بخش‌بندی و موقعیت‌یابی (STP)، چرخه عمر محصول (PLC)، ماتریس‌های BCG و آنسوف سوالات ۱۰۰٪ تضمینی هر دوره هستند.',
     goldenChaptersSummary:
       'فصل ۱ و ۲ (مفاهیم تقاضا و فلسفه‌های بازاریابی)، فصل ۳ و ۴ (بخش‌بندی بازار و هدف‌گیری STP)، فصل ۵ و ۶ (مدیریت برند و آمیخته محصول)، فصل ۷ و ۸ (استراتژی‌های قیمت‌گذاری، توزیع و ترویج)',
-    diagramTags: ['4p', 'bcg', 'ansoff', 'marketing_mix', 'بازاریابی', 'کاتلر'],
+    diagramTags: ['marketing_mix', 'bcg', 'ansoff'],
   },
   {
     id: 'economics',
@@ -121,7 +121,7 @@ export const SUBJECT_COURSE_DEFINITIONS: SubjectCourseDefinition[] = [
       'اکثر داوطلبان انسانی این درس را رها می‌کنند؛ بنابراین درصد بالای ۳۵٪ در ریاضی و آمار، رتبه داوطلب را صدها شماره ارتقا می‌دهد. در دکتری نیز آمار پیشرفته بالاترین ضریب را دارد.',
     goldenChaptersSummary:
       'ریاضی: مشتق و کاربردها، بهینه‌سازی، ماتریس و انتگرال معین · آمار: مقیاس‌های استیونز، شاخص‌های پراکندگی، احتمال شرطی و بیز، توزیع‌های گسسته و توزیع نرمال استاندارد، آزمون فرض و رگرسیون',
-    diagramTags: ['normal', 'stats', 'توزیع نرمال', 'ریاضی', 'آمار'],
+    diagramTags: ['normal'],
   },
   {
     id: 'operations_research',
@@ -338,9 +338,19 @@ export const SUBJECT_COURSE_DEFINITIONS: SubjectCourseDefinition[] = [
 ];
 
 /**
+ * نتیجهٔ تشخیص بخش درسی.
+ *
+ * `unmapped` یک حالت رسمی است، نه خطا: داده‌ای که هیچ نگاشتی ندارد باید
+ * «طبقه‌بندی‌نشده» بماند. پیش از این، مسیر پایانی هر دو تابع به
+ * «تئوری‌های مدیریت» برمی‌گشت و سؤال ناشناخته را بی‌صدا به آمار آن درس
+ * اضافه می‌کرد.
+ */
+export type CourseSectionResolution = KonkorCourseSectionId | 'unmapped';
+
+/**
  * تشخیص هوشمند بخش درسی یک گره دانش
  */
-export function getCourseSectionForNode(node: KnowledgeNode): KonkorCourseSectionId {
+export function getCourseSectionForNode(node: KnowledgeNode): CourseSectionResolution {
   const nid = node.id.toLowerCase();
   const c = node.course.toLowerCase();
   const t = node.topic.toLowerCase();
@@ -385,7 +395,30 @@ export function getCourseSectionForNode(node: KnowledgeNode): KonkorCourseSectio
   }
   if (c.includes('تولید') || nid.startsWith('pom.') || nid.includes('eoq')) return 'production';
 
-  return 'management_theories';
+  // نگاشت‌های صریح درس‌های تازه؛ پیشوند نود مبناست، نه حدس متنی.
+  // `sm.` مدیریت استراتژیک است و در همین هاب «تئوری‌های مدیریت» خوانده می‌شود؛
+  // پیش‌تر جا افتاده بود و کتاب دیوید/پورتر/مینتزبرگ را بی‌بخش می‌گذاشت.
+  if (
+    nid.startsWith('mb.') ||
+    nid.startsWith('sm.') ||
+    c.includes('تئوری') ||
+    c.includes('مبانی سازمان')
+  ) {
+    return 'management_theories';
+  }
+  if (nid.startsWith('hr.')) return 'human_resources';
+  // تمام نودهای نوآوری، نه فقط `inno.ent_`؛ کتاب چسبرو/روتوِل با
+  // `inno.open_rd_transfer` بی‌بخش مانده بود.
+  if (nid.startsWith('inno.')) return 'entrepreneurship';
+  if (nid.startsWith('fin.fm_')) return 'financial_management';
+  if (nid.startsWith('fin.inv_')) return 'investment_risk';
+  if (nid.startsWith('fin.acc_')) return 'accounting';
+  if (nid.startsWith('fin.pf_')) return 'public_finance';
+  if (nid.startsWith('ops.tr_')) return 'transportation';
+  if (nid.startsWith('bus.ct_')) return 'business_transportation';
+
+  // دادهٔ ناشناخته دیگر به هیچ درسی منتسب نمی‌شود.
+  return 'unmapped';
 }
 
 /**
@@ -394,7 +427,7 @@ export function getCourseSectionForNode(node: KnowledgeNode): KonkorCourseSectio
 export function getCourseSectionForQuestion(
   q: QuestionItem,
   nodes: KnowledgeNode[]
-): KonkorCourseSectionId {
+): CourseSectionResolution {
   if (q.courseSectionId) {
     const valid: KonkorCourseSectionId[] = [
       'english',
@@ -444,8 +477,13 @@ export function getCourseSectionForQuestion(
     return 'operations_research';
   if (textBlob.includes('تولید') || textBlob.includes('متقی') || textBlob.includes('جعفرنژاد') || textBlob.includes('موجودی'))
     return 'production';
+  if (textBlob.includes('منابع انسانی')) return 'human_resources';
+  if (textBlob.includes('کارآفرینی')) return 'entrepreneurship';
+  if (textBlob.includes('حسابداری')) return 'accounting';
+  if (textBlob.includes('مالیه')) return 'public_finance';
 
-  return 'management_theories';
+  // سؤال بدون شاهد کافی، «بدون نگاشت» است؛ نه عضو یک درس دیگر.
+  return 'unmapped';
 }
 
 /**

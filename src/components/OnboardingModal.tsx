@@ -4,16 +4,17 @@ import { jalaliToIso, gregorianToJalaliFromIso, formatJalaliFa } from '../utils/
 
 /**
  * OnboardingModal — جریان سطح‌محور (طبق درخواست: اول مقطع، بعد گرایش، نه همه با هم)
- * گام ۱: مقطع — دکتری تخصصی یا کارشناسی ارشد
+ * گام ۱: مقطع — کارشناسی ارشد، دکتری تخصصی یا کارشناسی (مسیر مطالعه)
  * گام ۲: گرایش — ارشد: چندانتخابی گرایش‌های ارشد؛ دکتری: phd_all (شامل پیش‌نیاز ارشد)
  * گام ۳: تاریخ آزمون (اختیاری) — شمارش معکوس
  */
 
 export type OnboardTrack =
   | 'phd_all' | 'business' | 'industrial' | 'technology' | 'public'
-  | 'financial' | 'media' | 'foresight' | 'stpolicy' | 'amad';
+  | 'financial' | 'media' | 'foresight' | 'stpolicy' | 'amad'
+  | 'bachelor_general';
 
-export type OnboardLevel = 'arshad' | 'phd';
+export type OnboardLevel = 'arshad' | 'phd' | 'bachelor';
 
 export interface OnboardingResult {
   track: OnboardTrack;
@@ -70,7 +71,13 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
   };
 
   const tracks: OnboardTrack[] =
-    level === 'phd' ? ['phd_all'] : level === 'arshad' ? [...selected] : [];
+    level === 'phd'
+      ? ['phd_all']
+      : level === 'arshad'
+        ? [...selected]
+        : level === 'bachelor'
+          ? ['bachelor_general']
+          : [];
   const primary: OnboardTrack = tracks[0] ?? 'business';
 
   const levelButton = (l: OnboardLevel, title: string, hint: string) => (
@@ -123,6 +130,7 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
             </div>
             {levelButton('arshad', 'کارشناسی ارشد (کد ۱۱۴۲)', 'گرایش‌های بازرگانی، صنعتی، دولتی، مالی، رسانه، تکنولوژی، آینده‌پژوهی، سیاست‌گذاری و آماد')}
             {levelButton('phd', 'دکتری تخصصی مدیریت (کد ۲۱۶۲)', 'مبانی سازمان، تئوری‌ها، روش تحقیق، آمار، زبان — مسیر دکتری شامل پوشش کامل مباحث ارشد (پیش‌نیاز) هم می‌شود')}
+            {levelButton('bachelor', 'کارشناسی (مسیر مطالعه)', 'دفترچه/بانک سؤال کارشناسی در مخزن نیست؛ این گزینه فقط مسیر مطالعه و برنامه‌ریزی را فعال می‌کند و آزمون شبیه‌سازی یا کارنامهٔ کارشناسی نمی‌سازد.')}
           </div>
         )}
 
@@ -176,6 +184,38 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
                 onClick={() => setStep(3)}
                 disabled={selected.size === 0}
                 className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white text-sm font-extrabold cursor-pointer"
+              >
+                ادامه
+                <ArrowLeft className="w-4 h-4" />
+              </button>
+            </div>
+          </div>
+        )}
+
+        {step === 2 && level === 'bachelor' && (
+          <div className="p-5 space-y-3">
+            <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
+              <GraduationCap className="w-4 h-4 text-blue-400" />
+              کارشناسی — مسیر مطالعه
+            </div>
+            <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 px-4 py-4 text-sm text-slate-100 leading-6">
+              برای کارشناسی هیچ دفترچهٔ رسمی، بانک سؤال یا محتوای درسی در این مخزن ثبت نشده است. این انتخاب فقط برنامه‌ریزی و مسیر مطالعه را فعال می‌کند؛ آزمون شبیه‌سازی، کارنامه و کلید پاسخ برای این مقطع ساخته نمی‌شود.
+            </div>
+            <p className="text-[11px] leading-5 text-slate-400">
+              هر زمان محتوای کارشناسی اضافه شد، می‌توانید از تنظیمات همین مقطع را تغییر دهید. انتخاب فعلی سابقه‌های ارشد/دکتری شما را پاک نمی‌کند.
+            </p>
+            <div className="flex items-center justify-between gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setStep(1)}
+                className="px-3 py-2 rounded-xl text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+              >
+                تغییر مقطع
+              </button>
+              <button
+                type="button"
+                onClick={() => setStep(3)}
+                className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-extrabold cursor-pointer"
               >
                 ادامه
                 <ArrowLeft className="w-4 h-4" />

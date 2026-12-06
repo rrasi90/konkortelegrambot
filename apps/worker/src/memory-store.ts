@@ -1,7 +1,7 @@
 import { defaultSeed } from './default-seed';
 /** پیاده‌سازی درون‌حافظه‌ای لایهٔ داده — برای تست و دمو */
 import type { LearnerSkillState, ReviewCard, TrackId, UserNodeMastery } from '@ael/contracts';
-import { normalizeExamLevel, type NormalizedExamLevel } from '@ael/contracts';
+import { normalizeExamLevel, type NormalizedExamLevel, type ProfileExamLevel } from '@ael/contracts';
 import type { AttemptTicket, AnswerEvent, AppUser, AuditEventInput, DailyQueueItemRow, DataStore, ExamSelection, MasteryHistoryRow } from './store';
 
 function makeRowId(): string {
@@ -102,6 +102,61 @@ export class MemoryStore implements DataStore {
   async setActiveTracks(userId: string, tracks: TrackId[]): Promise<void> {
     const user = this.users.get(userId);
     if (user) user.activeTracks = tracks;
+  }
+
+  courseSelections = new Map<string, import('./store').CourseSelectionRow[]>();
+
+  async listCourseSelections(
+    userId: string,
+    examLevel?: string,
+    subGroupId?: string,
+  ): Promise<import('./store').CourseSelectionRow[]> {
+    const rows = this.courseSelections.get(userId) ?? [];
+    return rows
+      .filter((row) => (!examLevel || row.examLevel === examLevel) && (!subGroupId || row.subGroupId === subGroupId))
+      .map((row) => ({ ...row }));
+  }
+
+  async replaceCourseSelections(
+    userId: string,
+    input: { examLevel: string; subGroupId: string; courseIds: string[] },
+  ): Promise<import('./store').CourseSelectionRow[]> {
+    const now = new Date().toISOString();
+    const existing = this.courseSelections.get(userId) ?? [];
+    const incoming = new Set(input.courseIds);
+    const next = existing.map((row) => {
+      if (row.examLevel !== input.examLevel || row.subGroupId !== input.subGroupId) return row;
+      if (incoming.has(row.courseId)) return { ...row, isActive: true, deactivatedAt: null };
+      return row.isActive ? { ...row, isActive: false, deactivatedAt: now } : row;
+    });
+
+    input.courseIds.forEach((courseId, index) => {
+      const found = next.find(
+        (row) =>
+          row.courseId === courseId &&
+          row.examLevel === input.examLevel &&
+          row.subGroupId === input.subGroupId,
+      );
+      if (found) {
+        found.isActive = true;
+        found.deactivatedAt = null;
+        found.priority = index;
+        return;
+      }
+      next.push({
+        userId,
+        examLevel: input.examLevel,
+        subGroupId: input.subGroupId,
+        courseId,
+        isActive: true,
+        priority: index,
+        selectedAt: now,
+        deactivatedAt: null,
+      });
+    });
+
+    this.courseSelections.set(userId, next);
+    return this.listCourseSelections(userId, input.examLevel, input.subGroupId);
   }
 
   stats = new Map<string, import('./store').UserStats>();
@@ -255,6 +310,53 @@ export class MemoryStore implements DataStore {
     return true;
   }
 
+  /**
+   * AER-P0-01: mirrors the SQL RPC. The body is synchronous, so the Node event loop
+   * cannot interleave two submits between the checks and the mutations — the ticket
+   * is consumed if and only if the answer event is stored.
+   */
+  async submitPracticeAnswerAtomic(input: {
+    userId: string;
+    attemptId: string;
+    questionId: string;
+    selectedOption: number;
+    isCorrect: boolean;
+    rippleReport: unknown;
+  }): Promise<{ replay: boolean; wasCorrect: boolean }> {
+    const existing = this.answers.find(
+      (a) => a.userId === input.userId && a.attemptId === input.attemptId,
+    );
+    if (existing) {
+      if (existing.questionId !== input.questionId) {
+        throw new Error('Attempt ID already registered for a different question');
+      }
+      if (existing.selectedOption !== input.selectedOption) {
+        throw new Error('Attempt already answered with a different option');
+      }
+      return { replay: true, wasCorrect: existing.isCorrect };
+    }
+
+    const ticket = this.tickets.get(input.attemptId);
+    if (!ticket || ticket.userId !== input.userId || ticket.questionId !== input.questionId) {
+      throw new Error('Attempt ticket not found');
+    }
+    if (ticket.consumedAt) throw new Error('Attempt ticket already consumed');
+    if (ticket.expiresAt <= Date.now()) throw new Error('Attempt ticket expired');
+
+    ticket.consumedAt = new Date().toISOString();
+    this.answers.push({
+      id: crypto.randomUUID(),
+      userId: input.userId,
+      questionId: input.questionId,
+      selectedOption: input.selectedOption,
+      isCorrect: input.isCorrect,
+      attemptId: input.attemptId,
+      answeredAt: new Date().toISOString(),
+      rippleReport: input.rippleReport,
+    });
+    return { replay: false, wasCorrect: input.isCorrect };
+  }
+
   tickets = new Map<string, { userId: string; questionId: string; attemptType: string; itemVersion?: string; expiresAt: number; consumedAt: string | null }>();
 
   skillStates = new Map<string, LearnerSkillState & { userId: string }>(); // key: userId:skillId
@@ -293,7 +395,7 @@ export class MemoryStore implements DataStore {
     subGroupId: string;
     combinationCode?: string | null;
     setCode?: string | null;
-    examLevel?: NormalizedExamLevel | null;
+    examLevel?: ProfileExamLevel | null;
   }): Promise<ExamSelection> {
     const selection: ExamSelection = {
       examYear: input.examYear,
@@ -385,6 +487,14 @@ export class MemoryStore implements DataStore {
       this.examSessionItems.push({ sessionId: session.id, ...item });
     }
     return session;
+  }
+
+  async listExamSimulationSessions(userId: string, limit = 20): Promise<import('./store').ExamSimulationSessionRow[]> {
+    const safeLimit = Math.max(1, Math.min(50, Math.round(limit)));
+    return [...this.examSessions.values()]
+      .filter((session) => session.userId === userId)
+      .sort((a, b) => b.startedAt.localeCompare(a.startedAt))
+      .slice(0, safeLimit);
   }
 
   async getExamSimulationSession(userId: string, sessionId: string): Promise<import('./store').ExamSimulationSessionRow | null> {

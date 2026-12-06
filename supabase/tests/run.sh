@@ -42,6 +42,23 @@ if [[ "$(db_psql -Atc "
   exit 2
 fi
 
+# Supabase surface that migrations legitimately expect.
+# 0031 has a foreign key to auth.users and its policy calls auth.uid(); on a
+# disposable PostgreSQL neither exists. Recreate the same shim 0001_init.sql
+# builds, instead of weakening the foreign key in the migration.
+echo "== آماده‌سازی شیم auth =="
+db_psql --single-transaction <<'SQL' >/dev/null
+create schema if not exists auth;
+create table if not exists auth.users (
+  id uuid primary key,
+  email text,
+  created_at timestamptz not null default now()
+);
+create or replace function auth.uid() returns uuid
+  language sql stable
+  as $$ select nullif(current_setting('ael.uid', true), '')::uuid $$;
+SQL
+
 MIGRATIONS=$(ls "$(dirname "$0")/../migrations/"*.sql | sort)
 SEEDS=$(ls "$(dirname "$0")/../seeds/"*.sql 2>/dev/null | sort || true)
 

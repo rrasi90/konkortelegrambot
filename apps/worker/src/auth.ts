@@ -27,20 +27,82 @@ function constantTimeEqual(a: string, b: string): boolean {
   return diff === 0;
 }
 
-/** توکن نشست: `${userId}.${hmac(secret, userId)}` — قابل جعل نیست بدون کلید سرور */
-export async function issueSessionToken(userId: string, secret: string): Promise<string> {
-  return `${userId}.${await hmacSha256Hex(secret, userId)}`;
+/* ------------------------------------------------------------------ *
+ * امضای مقدار عمومی (جدا از نشست) — برای توکن‌های چالش و غیره
+ * ------------------------------------------------------------------ */
+
+/**
+ * مقدار را با HMAC-SHA256 امضا می‌کند و `${value}.${sig}` برمی‌گرداند.
+ * `value` می‌تواند خود حاوی نقطه باشد؛ امضا همیشه آخرین بخش است.
+ */
+export async function signValue(secret: string, value: string): Promise<string> {
+  return `${value}.${await hmacSha256Hex(secret, value)}`;
 }
 
+/** مقدار امضاشده را بررسی می‌کند و `value` یا `null` برمی‌گرداند. */
+export async function verifyValue(signed: string, secret: string): Promise<string | null> {
+  const idx = signed.lastIndexOf('.');
+  if (idx <= 0) return null;
+  const value = signed.slice(0, idx);
+  const expected = await hmacSha256Hex(secret, value);
+  const provided = signed.slice(idx + 1);
+  return constantTimeEqual(provided, expected) ? value : null;
+}
+
+/* ------------------------------------------------------------------ *
+ * توکن نشست
+ * ------------------------------------------------------------------ */
+
+/** عمر پیش‌فرض نشست: ۲۴ ساعت (هم‌راستا با پنجرهٔ auth_date تلگرام) */
+export const SESSION_TTL_MS = 24 * 60 * 60_000;
+/** تلورانس ساعت کلاینت/سرور در بررسی انقضا */
+export const SESSION_CLOCK_SKEW_MS = 60_000;
+/** نسخهٔ فرمت توکن نشست */
+const SESSION_TOKEN_VERSION = 'v1';
+/** پیشوند دامنه برای امضای نشست تا با امضای سایر مقادیر قاطی نشود */
+const SESSION_SIGNING_PREFIX = 'ael.session.v1';
+const MAX_USER_ID_LEN = 64;
+const MAX_TOKEN_LEN = 512;
+
+/**
+ * توکن نشست: `v1.<userId>.<expMs>.<sig>`
+ * `sig = HMAC-SHA256(secret, "ael.session.v1." + userId + "." + expMs)`
+ * قابل جعل نیست بدون کلید سرور و پس از گذشت `expMs` (با ۶۰ ثانیه تلورانس) نامعتبر است.
+ */
+export async function issueSessionToken(
+  userId: string,
+  secret: string,
+  ttlMs: number = SESSION_TTL_MS,
+  nowMs: number = Date.now(),
+): Promise<string> {
+  if (!userId || userId.length > MAX_USER_ID_LEN || userId.includes('.')) {
+    throw new Error('invalid userId for session token');
+  }
+  const expMs = Math.floor(nowMs + ttlMs);
+  const sig = await hmacSha256Hex(secret, `${SESSION_SIGNING_PREFIX}.${userId}.${expMs}`);
+  return `${SESSION_TOKEN_VERSION}.${userId}.${expMs}.${sig}`;
+}
+
+/**
+ * توکن نشست را بررسی می‌کند و `userId` برمی‌گرداند یا `null`.
+ * توکن منقضی، دستکاری‌شده، با secret اشتباه، بیش از حد بلند، و فرمت قدیمی/ناشناخته همه رد می‌شوند.
+ */
 export async function verifySessionToken(
   token: string,
   secret: string,
+  nowMs: number = Date.now(),
 ): Promise<string | null> {
-  const idx = token.lastIndexOf('.');
-  if (idx <= 0) return null;
-  const userId = token.slice(0, idx);
-  const expected = await hmacSha256Hex(secret, userId);
-  const provided = token.slice(idx + 1);
+  if (typeof token !== 'string' || token.length === 0 || token.length > MAX_TOKEN_LEN) return null;
+  const parts = token.split('.');
+  if (parts.length !== 4) return null;
+  const [version, userId, expRaw, provided] = parts as [string, string, string, string];
+  if (version !== SESSION_TOKEN_VERSION) return null;
+  if (!userId || userId.length > MAX_USER_ID_LEN) return null;
+  const expMs = Number(expRaw);
+  if (!Number.isInteger(expMs) || expMs <= 0) return null;
+  // انقضا سمت سرور با ساعت سرور بررسی می‌شود، نه ساعت کلاینت
+  if (nowMs > expMs + SESSION_CLOCK_SKEW_MS) return null;
+  const expected = await hmacSha256Hex(secret, `${SESSION_SIGNING_PREFIX}.${userId}.${expMs}`);
   return constantTimeEqual(provided, expected) ? userId : null;
 }
 

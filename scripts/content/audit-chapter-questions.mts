@@ -34,8 +34,16 @@ const SECTION_IDS: KonkorCourseSectionId[] = [
   'operations_research',
   'production',
   'marketing',
+  'public_finance',
+  'human_resources',
+  'financial_management',
+  'investment_risk',
+  'entrepreneurship',
+  'accounting',
+  'transportation',
+  'business_transportation',
 ];
-const sectionByBookId = new Map<string, KonkorCourseSectionId>();
+const sectionByBookId = new Map<string, KonkorCourseSectionId | 'unmapped'>();
 // بخش درسی هر کتاب از گرهٔ پیوند آن گرفته می‌شود؛ تطابق متنی
 // getBooksForCourseSection کتاب‌های هم‌خانواده (مثل مقیمی) را قاطی می‌کند.
 for (const book of REFERENCE_BOOKS_DATABASE) {
@@ -68,7 +76,7 @@ const reports: BookReport[] = [];
 for (const book of REFERENCE_BOOKS_DATABASE) {
   const chapters = BOOK_CHAPTERS[book.id] ?? [];
   const sectionId = sectionByBookId.get(book.id);
-  if (chapters.length === 0) continue;
+  if (chapters.length === 0 || !sectionId || sectionId === 'unmapped') continue;
 
   // کتاب‌های فناوری که به بخش درسی نگاشت نشده‌اند، فقط از مسیر کتابخانه
   // (سؤال‌های بانک اصلی) سؤال می‌گیرند.

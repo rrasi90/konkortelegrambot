@@ -39,7 +39,8 @@ const authored = (
 ): QuestionItem => ({
   id: `${AUTHORED_QUESTION_PREFIX}${id}`,
   nodeId: overrides.nodeId,
-  examYear: 1405,
+  // سؤال تألیفی سال آزمون رسمی ندارد. ثبت ۱۴۰۵ آن را در فیلتر سال و آمار رسمی
+  // جا می‌زد؛ رجیستری سرور همین سؤال‌ها را با examYear: null نگه می‌دارد.
   sourceReference: ARSHAD_SOURCE,
   referenceChapterId: overrides.referenceChapterId,
   courseSectionId: overrides.courseSectionId,
@@ -2970,6 +2971,46 @@ export const CHAPTER_AUTHORED_QUESTIONS: QuestionItem[] = [
       "چون دانش ضمنی فقط در صنایع نظامی دیده می‌شود",
       "چون دانش ضمنی مستندشدنی نیست و با تفاوت بافت فرهنگی و سازمانی انتقالش می‌شکند",
       "چون دانش ضمنی همیشه قدیمی‌تر از دانش صریح است",
+    ],
+  }),
+
+  // چسبرو — فصل ۷: سطح آمادگی فناوری (TRL)
+  // این سه سؤال از نکات همین فصل در bookChaptersIndustrialTech ساخته شده‌اند،
+  // نه از حافظه: تعریف مقیاس ۱ تا ۹، شکاف مرگبار ۴ تا ۷ و ابزارهای عبور از آن.
+  authored('op.7.1', {
+    nodeId: 'inno.open_rd_transfer',
+    referenceChapterId: 'ch.op.7',
+    courseSectionId: 'entrepreneurship',
+    text: 'بر پایهٔ مقیاس آمادگی فناوری (TRL)، «شکاف مرگبار» میان پژوهش و تجاری‌سازی در کدام بازه قرار می‌گیرد؟',
+    options: [
+      "TRL ۱ تا ۳؛ از اصل علمی تا اثبات مفهوم",
+      "TRL ۴ تا ۷؛ از نمونهٔ آزمایشگاهی تا نمایش نمونهٔ اولیه در محیط عملیاتی",
+      "TRL ۸ تا ۹؛ از سیستم کامل تا سیستم عملیاتی",
+      "فقط TRL ۹؛ پس از ورود محصول به بازار",
+    ],
+  }),
+  authored('op.7.2', {
+    nodeId: 'inno.open_rd_transfer',
+    referenceChapterId: 'ch.op.7',
+    courseSectionId: 'entrepreneurship',
+    text: 'کدام گزینه تعریف درست سطح ۹ آمادگی فناوری (TRL 9) است؟',
+    options: [
+      "سیستم واقعی در محیط عملیاتی اثبات شده است",
+      "نمونهٔ اولیه در محیط آزمایشگاهی آزمون شده است",
+      "اصل علمی پایه گزارش و مستند شده است",
+      "نمونهٔ اولیه در محیط واقعی نمایش داده شده است",
+    ],
+  }),
+  authored('op.7.3', {
+    nodeId: 'inno.open_rd_transfer',
+    referenceChapterId: 'ch.op.7',
+    courseSectionId: 'entrepreneurship',
+    text: 'برای عبور از شکاف مرگبار میان نمونهٔ اولیه و محصول تجاری، کدام مجموعه ابزار در این فصل مطرح می‌شود؟',
+    options: [
+      "کاهش قیمت و تبلیغات گسترده",
+      "پایلوت صنعتی، همکاری با دانشگاه و سرمایه‌گذاری خطرپذیر",
+      "واگذاری کامل پروژه به رقیب",
+      "توقف تحقیق تا روشن‌شدن کامل بازار",
     ],
   }),
 ];
