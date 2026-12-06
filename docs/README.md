@@ -37,7 +37,12 @@
 - [وضعیت فعلی سیستم](audit/SYSTEM_STATE_FA.md) — چه سنجیده شد، چه اصلاح شد و چه چیزی باز است؛ همراه SHA و فرمان بازتولید.
 - [فهرست داده](audit/DATA_INVENTORY_FA.md) — grain، منبع حقیقت و عدد هر مجموعهٔ داده.
 - [ممیزی کلید پاسخ](audit/ANSWER_KEY_AUDIT_FA.md) — مرز امنیتی کلید، ۴۸۰ بدهی باز دکتری و اختلاف‌های داوری‌شده.
-- [فهرست پایگاه داده و RLS](audit/DB_RLS_INVENTORY_FA.md) — ۱۲۴ جدول، ۱۱۶ با RLS و اصلاح عدد نادرست پیشین.
+- [فهرست پایگاه داده و RLS](audit/DB_RLS_INVENTORY_FA.md) — ۱۲۴ جدول، همه با RLS پس از مهاجرت `0035`.
+- [ممیزی آمادگی سؤال](audit/QUESTION_READINESS_AUDIT_FA.md): روش، اعداد پایه، چهار مفهوم پاسخ، صلاحیت و یافته‌ها.
+- [استثناهای آمادگی سؤال](audit/QUESTION_READINESS_EXCEPTIONS_FA.md): هر گروه غیرآماده، تعارض‌های کلید و orphanها.
+- [برنامهٔ رفع نواقص سؤال](audit/QUESTION_READINESS_REMEDIATION_FA.md): اولویت‌ها، کارهای انجام‌شده و معیار پذیرش.
+- [دروازهٔ انتشار آمادگی سؤال](audit/QUESTION_READINESS_RELEASE_GATE_FA.md): حکم `blocked`، نه gate و شرط عبور.
+- [مبنای اجرای ممیزی سؤال](audit/QUESTION_READINESS_BASELINE.md): فرمان‌ها، کد خروج و اثر انگشت خروجی‌ها.
 - [فرهنگ متریک](audit/METRIC_DICTIONARY_FA.md) — تعریف اجرایی هر متریک و قاعدهٔ بازتولید.
 - [موانع باز](audit/OPEN_BLOCKERS.md) — موانع بیرونی، تصمیم‌های موکول‌شده و فرمان دقیق رفع.
 - [آمادگی انتشار](audit/RELEASE_READINESS_FA.md) — حکم `NO_GO` تولید، دروازه‌ها، ریسک‌ها، ترتیب استقرار و بازگشت.
