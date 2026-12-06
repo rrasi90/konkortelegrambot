@@ -114,7 +114,9 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
   const secondary = settings.secondaryGoal;
   const primaryLabel = onboarding?.level === 'phd'
     ? 'دکتری تخصصی'
-    : (ARSHAD_TRACKS.find((track) => track.id === onboarding?.track)?.title ?? onboarding?.track ?? 'ثبت نشده');
+    : onboarding?.level === 'bachelor'
+      ? 'کارشناسی (مسیر مطالعه)'
+      : (ARSHAD_TRACKS.find((track) => track.id === onboarding?.track)?.title ?? onboarding?.track ?? 'ثبت نشده');
 
   return (
     <div className="max-w-xl mx-auto space-y-4 my-4">
@@ -127,7 +129,9 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
           هدف اصلی: {onboarding
             ? onboarding.level === 'phd'
               ? 'دکتری تخصصی'
-              : `ارشد · ${primaryLabel}`
+              : onboarding.level === 'bachelor'
+                ? primaryLabel
+                : `ارشد · ${primaryLabel}`
             : 'هنوز ثبت نشده'}
           {onboarding?.examDate ? ` · ${onboarding.examDate}` : ''}
         </div>

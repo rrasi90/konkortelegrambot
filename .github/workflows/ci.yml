@@ -41,6 +41,8 @@ jobs:
       - run: npm run validate:content
       - run: npm run audit:exam-bank  # بانک سؤال و کلید بانک باید سالم باشد
       - run: npm run audit:canonical-registry  # AER-04: رجیستری canonical باید تمیز و بدون تکرار باشد
+      - name: Word source registry, course adjudication and exam quality (deterministic)
+        run: npm run audit:exams:check
       - run: npm run validate:learning
       - run: npm run metrics:check
       - run: npm run check:preflight

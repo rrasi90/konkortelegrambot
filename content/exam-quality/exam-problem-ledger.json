@@ -1,0 +1,1665 @@
+{
+  "generatedAt": "2026-12-06",
+  "algorithmVersion": "exam-quality/1.0.0",
+  "policy": "problemCount = تعداد سؤال‌های یکتای دارای حداقل یک مشکل مادی. مشکل حقوقی/فصل/کارت شمارش نمی‌شود. آستانه strictly greater than 20.",
+  "materialIssueKinds": [
+    "question_defective",
+    "missing_options",
+    "source_text_lost",
+    "missing_answer_key",
+    "key_conflict",
+    "no_correct_option",
+    "identity_conflict"
+  ],
+  "threshold": 20,
+  "counts": {
+    "booklets": 36,
+    "byStatus": {
+      "problematic_exam": 4,
+      "verified_exam": 15,
+      "limited_exam": 16,
+      "blocked_exam": 1
+    },
+    "problemQuestions": 549,
+    "issuesWithoutIdentity": 16,
+    "bookletsWithoutIdentity": 26
+  },
+  "issuesWithoutIdentity": [
+    "q.k1391.62",
+    "q.k1391.169",
+    "q.k1391.184",
+    "q.k1391.199",
+    "q.k1391.202",
+    "q.k1392.58",
+    "q.k1392.77",
+    "q.k1392.236",
+    "q.k1393.48",
+    "q.k1393.50",
+    "q.k1393.58",
+    "q.k1394.78",
+    "q.k1394.79",
+    "q.k1400.54",
+    "q.k1401.56",
+    "q.k1401.61"
+  ],
+  "booklets": [
+    {
+      "examId": "doctorate:1396:2169:133F",
+      "examLevel": "doctorate",
+      "examYear": 1396,
+      "examSetCode": "2169",
+      "bookletNumber": 1,
+      "bookletControlCode": "133F",
+      "status": "problematic_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 1,
+      "problemCount": 80,
+      "issueQuestionCount": 80,
+      "issueKindCounts": {
+        "missing_answer_key": 80
+      },
+      "problemQuestionIds": [
+        "q.phd2169.1396.133F.1",
+        "q.phd2169.1396.133F.10",
+        "q.phd2169.1396.133F.11",
+        "q.phd2169.1396.133F.12",
+        "q.phd2169.1396.133F.13",
+        "q.phd2169.1396.133F.14",
+        "q.phd2169.1396.133F.15",
+        "q.phd2169.1396.133F.16",
+        "q.phd2169.1396.133F.17",
+        "q.phd2169.1396.133F.18",
+        "q.phd2169.1396.133F.19",
+        "q.phd2169.1396.133F.2",
+        "q.phd2169.1396.133F.20",
+        "q.phd2169.1396.133F.21",
+        "q.phd2169.1396.133F.22",
+        "q.phd2169.1396.133F.23",
+        "q.phd2169.1396.133F.24",
+        "q.phd2169.1396.133F.25",
+        "q.phd2169.1396.133F.26",
+        "q.phd2169.1396.133F.27",
+        "q.phd2169.1396.133F.28",
+        "q.phd2169.1396.133F.29",
+        "q.phd2169.1396.133F.3",
+        "q.phd2169.1396.133F.30",
+        "q.phd2169.1396.133F.31",
+        "q.phd2169.1396.133F.32",
+        "q.phd2169.1396.133F.33",
+        "q.phd2169.1396.133F.34",
+        "q.phd2169.1396.133F.35",
+        "q.phd2169.1396.133F.36",
+        "q.phd2169.1396.133F.37",
+        "q.phd2169.1396.133F.38",
+        "q.phd2169.1396.133F.39",
+        "q.phd2169.1396.133F.4",
+        "q.phd2169.1396.133F.40",
+        "q.phd2169.1396.133F.41",
+        "q.phd2169.1396.133F.42",
+        "q.phd2169.1396.133F.43",
+        "q.phd2169.1396.133F.44",
+        "q.phd2169.1396.133F.45",
+        "q.phd2169.1396.133F.46",
+        "q.phd2169.1396.133F.47",
+        "q.phd2169.1396.133F.48",
+        "q.phd2169.1396.133F.49",
+        "q.phd2169.1396.133F.5",
+        "q.phd2169.1396.133F.50",
+        "q.phd2169.1396.133F.51",
+        "q.phd2169.1396.133F.52",
+        "q.phd2169.1396.133F.53",
+        "q.phd2169.1396.133F.54",
+        "q.phd2169.1396.133F.55",
+        "q.phd2169.1396.133F.56",
+        "q.phd2169.1396.133F.57",
+        "q.phd2169.1396.133F.58",
+        "q.phd2169.1396.133F.59",
+        "q.phd2169.1396.133F.6",
+        "q.phd2169.1396.133F.60",
+        "q.phd2169.1396.133F.61",
+        "q.phd2169.1396.133F.62",
+        "q.phd2169.1396.133F.63",
+        "q.phd2169.1396.133F.64",
+        "q.phd2169.1396.133F.65",
+        "q.phd2169.1396.133F.66",
+        "q.phd2169.1396.133F.67",
+        "q.phd2169.1396.133F.68",
+        "q.phd2169.1396.133F.69",
+        "q.phd2169.1396.133F.7",
+        "q.phd2169.1396.133F.70",
+        "q.phd2169.1396.133F.71",
+        "q.phd2169.1396.133F.72",
+        "q.phd2169.1396.133F.73",
+        "q.phd2169.1396.133F.74",
+        "q.phd2169.1396.133F.75",
+        "q.phd2169.1396.133F.76",
+        "q.phd2169.1396.133F.77",
+        "q.phd2169.1396.133F.78",
+        "q.phd2169.1396.133F.79",
+        "q.phd2169.1396.133F.8",
+        "q.phd2169.1396.133F.80",
+        "q.phd2169.1396.133F.9"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Karafarini_2169_1396.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1397:2162:126D",
+      "examLevel": "doctorate",
+      "examYear": 1397,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "126D",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1397_D.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1397:2169:133E",
+      "examLevel": "doctorate",
+      "examYear": 1397,
+      "examSetCode": "2169",
+      "bookletNumber": 1,
+      "bookletControlCode": "133E",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1397.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1398:2162:525B",
+      "examLevel": "doctorate",
+      "examYear": 1398,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "525B",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1398_B.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1398:2169:532A",
+      "examLevel": "doctorate",
+      "examYear": 1398,
+      "examSetCode": "2169",
+      "bookletNumber": 1,
+      "bookletControlCode": "532A",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1398.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1399:2162:125D",
+      "examLevel": "doctorate",
+      "examYear": 1399,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "125D",
+      "status": "limited_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 2,
+      "issueQuestionCount": 2,
+      "issueKindCounts": {
+        "missing_answer_key": 2
+      },
+      "problemQuestionIds": [
+        "q.phd2162.1399.125D.16",
+        "q.phd2162.1399.125D.17"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 78,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1399_D.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1399:2169:132E",
+      "examLevel": "doctorate",
+      "examYear": 1399,
+      "examSetCode": "2169",
+      "bookletNumber": 1,
+      "bookletControlCode": "132E",
+      "status": "problematic_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 1,
+      "problemCount": 80,
+      "issueQuestionCount": 80,
+      "issueKindCounts": {
+        "missing_answer_key": 80
+      },
+      "problemQuestionIds": [
+        "q.phd2169.1399.132E.1",
+        "q.phd2169.1399.132E.10",
+        "q.phd2169.1399.132E.11",
+        "q.phd2169.1399.132E.12",
+        "q.phd2169.1399.132E.13",
+        "q.phd2169.1399.132E.14",
+        "q.phd2169.1399.132E.15",
+        "q.phd2169.1399.132E.16",
+        "q.phd2169.1399.132E.17",
+        "q.phd2169.1399.132E.18",
+        "q.phd2169.1399.132E.19",
+        "q.phd2169.1399.132E.2",
+        "q.phd2169.1399.132E.20",
+        "q.phd2169.1399.132E.21",
+        "q.phd2169.1399.132E.22",
+        "q.phd2169.1399.132E.23",
+        "q.phd2169.1399.132E.24",
+        "q.phd2169.1399.132E.25",
+        "q.phd2169.1399.132E.26",
+        "q.phd2169.1399.132E.27",
+        "q.phd2169.1399.132E.28",
+        "q.phd2169.1399.132E.29",
+        "q.phd2169.1399.132E.3",
+        "q.phd2169.1399.132E.30",
+        "q.phd2169.1399.132E.31",
+        "q.phd2169.1399.132E.32",
+        "q.phd2169.1399.132E.33",
+        "q.phd2169.1399.132E.34",
+        "q.phd2169.1399.132E.35",
+        "q.phd2169.1399.132E.36",
+        "q.phd2169.1399.132E.37",
+        "q.phd2169.1399.132E.38",
+        "q.phd2169.1399.132E.39",
+        "q.phd2169.1399.132E.4",
+        "q.phd2169.1399.132E.40",
+        "q.phd2169.1399.132E.41",
+        "q.phd2169.1399.132E.42",
+        "q.phd2169.1399.132E.43",
+        "q.phd2169.1399.132E.44",
+        "q.phd2169.1399.132E.45",
+        "q.phd2169.1399.132E.46",
+        "q.phd2169.1399.132E.47",
+        "q.phd2169.1399.132E.48",
+        "q.phd2169.1399.132E.49",
+        "q.phd2169.1399.132E.5",
+        "q.phd2169.1399.132E.50",
+        "q.phd2169.1399.132E.51",
+        "q.phd2169.1399.132E.52",
+        "q.phd2169.1399.132E.53",
+        "q.phd2169.1399.132E.54",
+        "q.phd2169.1399.132E.55",
+        "q.phd2169.1399.132E.56",
+        "q.phd2169.1399.132E.57",
+        "q.phd2169.1399.132E.58",
+        "q.phd2169.1399.132E.59",
+        "q.phd2169.1399.132E.6",
+        "q.phd2169.1399.132E.60",
+        "q.phd2169.1399.132E.61",
+        "q.phd2169.1399.132E.62",
+        "q.phd2169.1399.132E.63",
+        "q.phd2169.1399.132E.64",
+        "q.phd2169.1399.132E.65",
+        "q.phd2169.1399.132E.66",
+        "q.phd2169.1399.132E.67",
+        "q.phd2169.1399.132E.68",
+        "q.phd2169.1399.132E.69",
+        "q.phd2169.1399.132E.7",
+        "q.phd2169.1399.132E.70",
+        "q.phd2169.1399.132E.71",
+        "q.phd2169.1399.132E.72",
+        "q.phd2169.1399.132E.73",
+        "q.phd2169.1399.132E.74",
+        "q.phd2169.1399.132E.75",
+        "q.phd2169.1399.132E.76",
+        "q.phd2169.1399.132E.77",
+        "q.phd2169.1399.132E.78",
+        "q.phd2169.1399.132E.79",
+        "q.phd2169.1399.132E.8",
+        "q.phd2169.1399.132E.80",
+        "q.phd2169.1399.132E.9"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1399.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1400:2162:325B",
+      "examLevel": "doctorate",
+      "examYear": 1400,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "325B",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1400_B.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1400:2169:332A",
+      "examLevel": "doctorate",
+      "examYear": 1400,
+      "examSetCode": "2169",
+      "bookletNumber": 1,
+      "bookletControlCode": "332A",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1400.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1401:2162:1250",
+      "examLevel": "doctorate",
+      "examYear": 1401,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "1250",
+      "status": "limited_exam",
+      "totalQuestions": null,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "docs/exam-ocr/2162/2162-1401.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1401:2162:125D",
+      "examLevel": "doctorate",
+      "examYear": 1401,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "125D",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1401_D.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1401:2169:132F",
+      "examLevel": "doctorate",
+      "examYear": 1401,
+      "examSetCode": "2169",
+      "bookletNumber": 1,
+      "bookletControlCode": "132F",
+      "status": "verified_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 80,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 80,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1401.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1402:2162:325A",
+      "examLevel": "doctorate",
+      "examYear": 1402,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "325A",
+      "status": "verified_exam",
+      "totalQuestions": 70,
+      "questionRecordCount": 70,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 70,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1402_A.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1402:2169:332F",
+      "examLevel": "doctorate",
+      "examYear": 1402,
+      "examSetCode": "2169",
+      "bookletNumber": 1,
+      "bookletControlCode": "332F",
+      "status": "verified_exam",
+      "totalQuestions": 70,
+      "questionRecordCount": 70,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 70,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1402.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1403:2162:620C",
+      "examLevel": "doctorate",
+      "examYear": 1403,
+      "examSetCode": "2162",
+      "bookletNumber": 3,
+      "bookletControlCode": "620C",
+      "status": "problematic_exam",
+      "totalQuestions": 320,
+      "questionRecordCount": 160,
+      "problemCount": 164,
+      "issueQuestionCount": 164,
+      "issueKindCounts": {
+        "question_defective": 1,
+        "source_text_lost": 3,
+        "missing_answer_key": 160
+      },
+      "problemQuestionIds": [
+        "q.phd2162.1403.620C.100",
+        "q.phd2162.1403.620C.101",
+        "q.phd2162.1403.620C.102",
+        "q.phd2162.1403.620C.103",
+        "q.phd2162.1403.620C.104",
+        "q.phd2162.1403.620C.105",
+        "q.phd2162.1403.620C.106",
+        "q.phd2162.1403.620C.107",
+        "q.phd2162.1403.620C.108",
+        "q.phd2162.1403.620C.109",
+        "q.phd2162.1403.620C.110",
+        "q.phd2162.1403.620C.111",
+        "q.phd2162.1403.620C.112",
+        "q.phd2162.1403.620C.113",
+        "q.phd2162.1403.620C.114",
+        "q.phd2162.1403.620C.115",
+        "q.phd2162.1403.620C.116",
+        "q.phd2162.1403.620C.117",
+        "q.phd2162.1403.620C.118",
+        "q.phd2162.1403.620C.119",
+        "q.phd2162.1403.620C.120",
+        "q.phd2162.1403.620C.121",
+        "q.phd2162.1403.620C.122",
+        "q.phd2162.1403.620C.123",
+        "q.phd2162.1403.620C.124",
+        "q.phd2162.1403.620C.125",
+        "q.phd2162.1403.620C.126",
+        "q.phd2162.1403.620C.127",
+        "q.phd2162.1403.620C.128",
+        "q.phd2162.1403.620C.129",
+        "q.phd2162.1403.620C.130",
+        "q.phd2162.1403.620C.131",
+        "q.phd2162.1403.620C.132",
+        "q.phd2162.1403.620C.133",
+        "q.phd2162.1403.620C.134",
+        "q.phd2162.1403.620C.135",
+        "q.phd2162.1403.620C.136",
+        "q.phd2162.1403.620C.137",
+        "q.phd2162.1403.620C.138",
+        "q.phd2162.1403.620C.139",
+        "q.phd2162.1403.620C.140",
+        "q.phd2162.1403.620C.141",
+        "q.phd2162.1403.620C.142",
+        "q.phd2162.1403.620C.143",
+        "q.phd2162.1403.620C.144",
+        "q.phd2162.1403.620C.145",
+        "q.phd2162.1403.620C.146",
+        "q.phd2162.1403.620C.147",
+        "q.phd2162.1403.620C.148",
+        "q.phd2162.1403.620C.149",
+        "q.phd2162.1403.620C.150",
+        "q.phd2162.1403.620C.151",
+        "q.phd2162.1403.620C.152",
+        "q.phd2162.1403.620C.153",
+        "q.phd2162.1403.620C.154",
+        "q.phd2162.1403.620C.155",
+        "q.phd2162.1403.620C.156",
+        "q.phd2162.1403.620C.157",
+        "q.phd2162.1403.620C.158",
+        "q.phd2162.1403.620C.159",
+        "q.phd2162.1403.620C.160",
+        "q.phd2162.1403.620C.19",
+        "q.phd2162.1403.620C.241",
+        "q.phd2162.1403.620C.242",
+        "q.phd2162.1403.620C.243",
+        "q.phd2162.1403.620C.244",
+        "q.phd2162.1403.620C.245",
+        "q.phd2162.1403.620C.246",
+        "q.phd2162.1403.620C.247",
+        "q.phd2162.1403.620C.248",
+        "q.phd2162.1403.620C.249",
+        "q.phd2162.1403.620C.250",
+        "q.phd2162.1403.620C.251",
+        "q.phd2162.1403.620C.252",
+        "q.phd2162.1403.620C.253",
+        "q.phd2162.1403.620C.254",
+        "q.phd2162.1403.620C.255",
+        "q.phd2162.1403.620C.256",
+        "q.phd2162.1403.620C.257",
+        "q.phd2162.1403.620C.258",
+        "q.phd2162.1403.620C.259",
+        "q.phd2162.1403.620C.26",
+        "q.phd2162.1403.620C.260",
+        "q.phd2162.1403.620C.261",
+        "q.phd2162.1403.620C.262",
+        "q.phd2162.1403.620C.263",
+        "q.phd2162.1403.620C.264",
+        "q.phd2162.1403.620C.265",
+        "q.phd2162.1403.620C.266",
+        "q.phd2162.1403.620C.267",
+        "q.phd2162.1403.620C.268",
+        "q.phd2162.1403.620C.269",
+        "q.phd2162.1403.620C.270",
+        "q.phd2162.1403.620C.271",
+        "q.phd2162.1403.620C.272",
+        "q.phd2162.1403.620C.273",
+        "q.phd2162.1403.620C.274",
+        "q.phd2162.1403.620C.275",
+        "q.phd2162.1403.620C.276",
+        "q.phd2162.1403.620C.277",
+        "q.phd2162.1403.620C.278",
+        "q.phd2162.1403.620C.279",
+        "q.phd2162.1403.620C.280",
+        "q.phd2162.1403.620C.281",
+        "q.phd2162.1403.620C.282",
+        "q.phd2162.1403.620C.283",
+        "q.phd2162.1403.620C.284",
+        "q.phd2162.1403.620C.285",
+        "q.phd2162.1403.620C.286",
+        "q.phd2162.1403.620C.287",
+        "q.phd2162.1403.620C.288",
+        "q.phd2162.1403.620C.289",
+        "q.phd2162.1403.620C.290",
+        "q.phd2162.1403.620C.291",
+        "q.phd2162.1403.620C.292",
+        "q.phd2162.1403.620C.293",
+        "q.phd2162.1403.620C.294",
+        "q.phd2162.1403.620C.295",
+        "q.phd2162.1403.620C.296",
+        "q.phd2162.1403.620C.297",
+        "q.phd2162.1403.620C.298",
+        "q.phd2162.1403.620C.299",
+        "q.phd2162.1403.620C.300",
+        "q.phd2162.1403.620C.301",
+        "q.phd2162.1403.620C.302",
+        "q.phd2162.1403.620C.303",
+        "q.phd2162.1403.620C.304",
+        "q.phd2162.1403.620C.305",
+        "q.phd2162.1403.620C.306",
+        "q.phd2162.1403.620C.307",
+        "q.phd2162.1403.620C.308",
+        "q.phd2162.1403.620C.309",
+        "q.phd2162.1403.620C.310",
+        "q.phd2162.1403.620C.311",
+        "q.phd2162.1403.620C.312",
+        "q.phd2162.1403.620C.313",
+        "q.phd2162.1403.620C.314",
+        "q.phd2162.1403.620C.315",
+        "q.phd2162.1403.620C.316",
+        "q.phd2162.1403.620C.317",
+        "q.phd2162.1403.620C.318",
+        "q.phd2162.1403.620C.319",
+        "q.phd2162.1403.620C.320",
+        "q.phd2162.1403.620C.40",
+        "q.phd2162.1403.620C.81",
+        "q.phd2162.1403.620C.82",
+        "q.phd2162.1403.620C.83",
+        "q.phd2162.1403.620C.84",
+        "q.phd2162.1403.620C.85",
+        "q.phd2162.1403.620C.86",
+        "q.phd2162.1403.620C.87",
+        "q.phd2162.1403.620C.88",
+        "q.phd2162.1403.620C.89",
+        "q.phd2162.1403.620C.9",
+        "q.phd2162.1403.620C.90",
+        "q.phd2162.1403.620C.91",
+        "q.phd2162.1403.620C.92",
+        "q.phd2162.1403.620C.93",
+        "q.phd2162.1403.620C.94",
+        "q.phd2162.1403.620C.95",
+        "q.phd2162.1403.620C.96",
+        "q.phd2162.1403.620C.97",
+        "q.phd2162.1403.620C.98",
+        "q.phd2162.1403.620C.99"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 160,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1403:2162:720C",
+      "examLevel": "doctorate",
+      "examYear": 1403,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "720C",
+      "status": "verified_exam",
+      "totalQuestions": 40,
+      "questionRecordCount": 40,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 40,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1403:2162:750C",
+      "examLevel": "doctorate",
+      "examYear": 1403,
+      "examSetCode": "2162",
+      "bookletNumber": 2,
+      "bookletControlCode": "750C",
+      "status": "verified_exam",
+      "totalQuestions": 25,
+      "questionRecordCount": 25,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 25,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1404:2162:820A",
+      "examLevel": "doctorate",
+      "examYear": 1404,
+      "examSetCode": "2162",
+      "bookletNumber": 3,
+      "bookletControlCode": "820A",
+      "status": "problematic_exam",
+      "totalQuestions": 320,
+      "questionRecordCount": 160,
+      "problemCount": 168,
+      "issueQuestionCount": 168,
+      "issueKindCounts": {
+        "question_defective": 4,
+        "source_text_lost": 4,
+        "missing_answer_key": 160
+      },
+      "problemQuestionIds": [
+        "q.phd2162.1404.820A.100",
+        "q.phd2162.1404.820A.101",
+        "q.phd2162.1404.820A.102",
+        "q.phd2162.1404.820A.103",
+        "q.phd2162.1404.820A.104",
+        "q.phd2162.1404.820A.105",
+        "q.phd2162.1404.820A.106",
+        "q.phd2162.1404.820A.107",
+        "q.phd2162.1404.820A.108",
+        "q.phd2162.1404.820A.109",
+        "q.phd2162.1404.820A.110",
+        "q.phd2162.1404.820A.111",
+        "q.phd2162.1404.820A.112",
+        "q.phd2162.1404.820A.113",
+        "q.phd2162.1404.820A.114",
+        "q.phd2162.1404.820A.115",
+        "q.phd2162.1404.820A.116",
+        "q.phd2162.1404.820A.117",
+        "q.phd2162.1404.820A.118",
+        "q.phd2162.1404.820A.119",
+        "q.phd2162.1404.820A.120",
+        "q.phd2162.1404.820A.121",
+        "q.phd2162.1404.820A.122",
+        "q.phd2162.1404.820A.123",
+        "q.phd2162.1404.820A.124",
+        "q.phd2162.1404.820A.125",
+        "q.phd2162.1404.820A.126",
+        "q.phd2162.1404.820A.127",
+        "q.phd2162.1404.820A.128",
+        "q.phd2162.1404.820A.129",
+        "q.phd2162.1404.820A.130",
+        "q.phd2162.1404.820A.131",
+        "q.phd2162.1404.820A.132",
+        "q.phd2162.1404.820A.133",
+        "q.phd2162.1404.820A.134",
+        "q.phd2162.1404.820A.135",
+        "q.phd2162.1404.820A.136",
+        "q.phd2162.1404.820A.137",
+        "q.phd2162.1404.820A.138",
+        "q.phd2162.1404.820A.139",
+        "q.phd2162.1404.820A.140",
+        "q.phd2162.1404.820A.141",
+        "q.phd2162.1404.820A.142",
+        "q.phd2162.1404.820A.143",
+        "q.phd2162.1404.820A.144",
+        "q.phd2162.1404.820A.145",
+        "q.phd2162.1404.820A.146",
+        "q.phd2162.1404.820A.147",
+        "q.phd2162.1404.820A.148",
+        "q.phd2162.1404.820A.149",
+        "q.phd2162.1404.820A.150",
+        "q.phd2162.1404.820A.151",
+        "q.phd2162.1404.820A.152",
+        "q.phd2162.1404.820A.153",
+        "q.phd2162.1404.820A.154",
+        "q.phd2162.1404.820A.155",
+        "q.phd2162.1404.820A.156",
+        "q.phd2162.1404.820A.157",
+        "q.phd2162.1404.820A.158",
+        "q.phd2162.1404.820A.159",
+        "q.phd2162.1404.820A.160",
+        "q.phd2162.1404.820A.2",
+        "q.phd2162.1404.820A.20",
+        "q.phd2162.1404.820A.241",
+        "q.phd2162.1404.820A.242",
+        "q.phd2162.1404.820A.243",
+        "q.phd2162.1404.820A.244",
+        "q.phd2162.1404.820A.245",
+        "q.phd2162.1404.820A.246",
+        "q.phd2162.1404.820A.247",
+        "q.phd2162.1404.820A.248",
+        "q.phd2162.1404.820A.249",
+        "q.phd2162.1404.820A.250",
+        "q.phd2162.1404.820A.251",
+        "q.phd2162.1404.820A.252",
+        "q.phd2162.1404.820A.253",
+        "q.phd2162.1404.820A.254",
+        "q.phd2162.1404.820A.255",
+        "q.phd2162.1404.820A.256",
+        "q.phd2162.1404.820A.257",
+        "q.phd2162.1404.820A.258",
+        "q.phd2162.1404.820A.259",
+        "q.phd2162.1404.820A.26",
+        "q.phd2162.1404.820A.260",
+        "q.phd2162.1404.820A.261",
+        "q.phd2162.1404.820A.262",
+        "q.phd2162.1404.820A.263",
+        "q.phd2162.1404.820A.264",
+        "q.phd2162.1404.820A.265",
+        "q.phd2162.1404.820A.266",
+        "q.phd2162.1404.820A.267",
+        "q.phd2162.1404.820A.268",
+        "q.phd2162.1404.820A.269",
+        "q.phd2162.1404.820A.270",
+        "q.phd2162.1404.820A.271",
+        "q.phd2162.1404.820A.272",
+        "q.phd2162.1404.820A.273",
+        "q.phd2162.1404.820A.274",
+        "q.phd2162.1404.820A.275",
+        "q.phd2162.1404.820A.276",
+        "q.phd2162.1404.820A.277",
+        "q.phd2162.1404.820A.278",
+        "q.phd2162.1404.820A.279",
+        "q.phd2162.1404.820A.280",
+        "q.phd2162.1404.820A.281",
+        "q.phd2162.1404.820A.282",
+        "q.phd2162.1404.820A.283",
+        "q.phd2162.1404.820A.284",
+        "q.phd2162.1404.820A.285",
+        "q.phd2162.1404.820A.286",
+        "q.phd2162.1404.820A.287",
+        "q.phd2162.1404.820A.288",
+        "q.phd2162.1404.820A.289",
+        "q.phd2162.1404.820A.290",
+        "q.phd2162.1404.820A.291",
+        "q.phd2162.1404.820A.292",
+        "q.phd2162.1404.820A.293",
+        "q.phd2162.1404.820A.294",
+        "q.phd2162.1404.820A.295",
+        "q.phd2162.1404.820A.296",
+        "q.phd2162.1404.820A.297",
+        "q.phd2162.1404.820A.298",
+        "q.phd2162.1404.820A.299",
+        "q.phd2162.1404.820A.300",
+        "q.phd2162.1404.820A.301",
+        "q.phd2162.1404.820A.302",
+        "q.phd2162.1404.820A.303",
+        "q.phd2162.1404.820A.304",
+        "q.phd2162.1404.820A.305",
+        "q.phd2162.1404.820A.306",
+        "q.phd2162.1404.820A.307",
+        "q.phd2162.1404.820A.308",
+        "q.phd2162.1404.820A.309",
+        "q.phd2162.1404.820A.31",
+        "q.phd2162.1404.820A.310",
+        "q.phd2162.1404.820A.311",
+        "q.phd2162.1404.820A.312",
+        "q.phd2162.1404.820A.313",
+        "q.phd2162.1404.820A.314",
+        "q.phd2162.1404.820A.315",
+        "q.phd2162.1404.820A.316",
+        "q.phd2162.1404.820A.317",
+        "q.phd2162.1404.820A.318",
+        "q.phd2162.1404.820A.319",
+        "q.phd2162.1404.820A.320",
+        "q.phd2162.1404.820A.33",
+        "q.phd2162.1404.820A.40",
+        "q.phd2162.1404.820A.6",
+        "q.phd2162.1404.820A.7",
+        "q.phd2162.1404.820A.81",
+        "q.phd2162.1404.820A.82",
+        "q.phd2162.1404.820A.83",
+        "q.phd2162.1404.820A.84",
+        "q.phd2162.1404.820A.85",
+        "q.phd2162.1404.820A.86",
+        "q.phd2162.1404.820A.87",
+        "q.phd2162.1404.820A.88",
+        "q.phd2162.1404.820A.89",
+        "q.phd2162.1404.820A.90",
+        "q.phd2162.1404.820A.91",
+        "q.phd2162.1404.820A.92",
+        "q.phd2162.1404.820A.93",
+        "q.phd2162.1404.820A.94",
+        "q.phd2162.1404.820A.95",
+        "q.phd2162.1404.820A.96",
+        "q.phd2162.1404.820A.97",
+        "q.phd2162.1404.820A.98",
+        "q.phd2162.1404.820A.99"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 160,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1404:2162:920A",
+      "examLevel": "doctorate",
+      "examYear": 1404,
+      "examSetCode": "2162",
+      "bookletNumber": 1,
+      "bookletControlCode": "920A",
+      "status": "verified_exam",
+      "totalQuestions": 40,
+      "questionRecordCount": 40,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1404:2162:950A",
+      "examLevel": "doctorate",
+      "examYear": 1404,
+      "examSetCode": "2162",
+      "bookletNumber": 2,
+      "bookletControlCode": "950A",
+      "status": "verified_exam",
+      "totalQuestions": 25,
+      "questionRecordCount": 25,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx"
+      ]
+    },
+    {
+      "examId": "master:1391:1142:103D",
+      "examLevel": "master",
+      "examYear": 1391,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "103D",
+      "status": "limited_exam",
+      "totalQuestions": 320,
+      "questionRecordCount": 315,
+      "problemCount": 8,
+      "issueQuestionCount": 8,
+      "issueKindCounts": {
+        "key_conflict": 8
+      },
+      "problemQuestionIds": [
+        "q.k1391.164",
+        "q.k1391.182",
+        "q.k1391.186",
+        "q.k1391.204",
+        "q.k1391.223",
+        "q.k1391.28",
+        "q.k1391.61",
+        "q.k1391.67"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 160,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx"
+      ]
+    },
+    {
+      "examId": "master:1392:1142:103A",
+      "examLevel": "master",
+      "examYear": 1392,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "103A",
+      "status": "limited_exam",
+      "totalQuestions": 320,
+      "questionRecordCount": 317,
+      "problemCount": 9,
+      "issueQuestionCount": 9,
+      "issueKindCounts": {
+        "key_conflict": 6,
+        "no_correct_option": 3
+      },
+      "problemQuestionIds": [
+        "q.k1392.176",
+        "q.k1392.204",
+        "q.k1392.264",
+        "q.k1392.272",
+        "q.k1392.274",
+        "q.k1392.48",
+        "q.k1392.49",
+        "q.k1392.50",
+        "q.k1392.59"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 160,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx"
+      ]
+    },
+    {
+      "examId": "master:1393:1142:103A",
+      "examLevel": "master",
+      "examYear": 1393,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "103A",
+      "status": "limited_exam",
+      "totalQuestions": 295,
+      "questionRecordCount": 292,
+      "problemCount": 10,
+      "issueQuestionCount": 10,
+      "issueKindCounts": {
+        "key_conflict": 10
+      },
+      "problemQuestionIds": [
+        "q.k1393.183",
+        "q.k1393.185",
+        "q.k1393.200",
+        "q.k1393.210",
+        "q.k1393.47",
+        "q.k1393.59",
+        "q.k1393.7",
+        "q.k1393.73",
+        "q.k1393.75",
+        "q.k1393.8"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx"
+      ]
+    },
+    {
+      "examId": "master:1394:1142:103C",
+      "examLevel": "master",
+      "examYear": 1394,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "103C",
+      "status": "limited_exam",
+      "totalQuestions": 310,
+      "questionRecordCount": 308,
+      "problemCount": 2,
+      "issueQuestionCount": 2,
+      "issueKindCounts": {
+        "key_conflict": 1,
+        "no_correct_option": 1
+      },
+      "problemQuestionIds": [
+        "q.k1394.159",
+        "q.k1394.182"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 160,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1394.docx"
+      ]
+    },
+    {
+      "examId": "master:1395:1142:107A",
+      "examLevel": "master",
+      "examYear": 1395,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "107A",
+      "status": "verified_exam",
+      "totalQuestions": 310,
+      "questionRecordCount": 310,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 160,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1395.docx"
+      ]
+    },
+    {
+      "examId": "master:1396:1142:106C",
+      "examLevel": "master",
+      "examYear": 1396,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "106C",
+      "status": "limited_exam",
+      "totalQuestions": 310,
+      "questionRecordCount": 310,
+      "problemCount": 1,
+      "issueQuestionCount": 1,
+      "issueKindCounts": {
+        "key_conflict": 1
+      },
+      "problemQuestionIds": [
+        "q.k1396.38"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 160,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1396.docx"
+      ]
+    },
+    {
+      "examId": "master:1397:1142:116A",
+      "examLevel": "master",
+      "examYear": 1397,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "116A",
+      "status": "limited_exam",
+      "totalQuestions": 295,
+      "questionRecordCount": 295,
+      "problemCount": 1,
+      "issueQuestionCount": 1,
+      "issueKindCounts": {
+        "no_correct_option": 1
+      },
+      "problemQuestionIds": [
+        "q.k1397.246"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1397.docx"
+      ]
+    },
+    {
+      "examId": "master:1398:1142:716C",
+      "examLevel": "master",
+      "examYear": 1398,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "716C",
+      "status": "limited_exam",
+      "totalQuestions": 295,
+      "questionRecordCount": 295,
+      "problemCount": 2,
+      "issueQuestionCount": 2,
+      "issueKindCounts": {
+        "key_conflict": 2
+      },
+      "problemQuestionIds": [
+        "q.k1398.1",
+        "q.k1398.194"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1398.docx"
+      ]
+    },
+    {
+      "examId": "master:1399:1142:316A",
+      "examLevel": "master",
+      "examYear": 1399,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "316A",
+      "status": "limited_exam",
+      "totalQuestions": 295,
+      "questionRecordCount": 295,
+      "problemCount": 4,
+      "issueQuestionCount": 4,
+      "issueKindCounts": {
+        "key_conflict": 3,
+        "no_correct_option": 1
+      },
+      "problemQuestionIds": [
+        "q.k1399.148",
+        "q.k1399.178",
+        "q.k1399.197",
+        "q.k1399.198"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx"
+      ]
+    },
+    {
+      "examId": "master:1400:1142:716C",
+      "examLevel": "master",
+      "examYear": 1400,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "716C",
+      "status": "limited_exam",
+      "totalQuestions": 295,
+      "questionRecordCount": 294,
+      "problemCount": 2,
+      "issueQuestionCount": 2,
+      "issueKindCounts": {
+        "key_conflict": 2
+      },
+      "problemQuestionIds": [
+        "q.k1400.181",
+        "q.k1400.55"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx"
+      ]
+    },
+    {
+      "examId": "master:1401:1142:517A",
+      "examLevel": "master",
+      "examYear": 1401,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "517A",
+      "status": "limited_exam",
+      "totalQuestions": 295,
+      "questionRecordCount": 293,
+      "problemCount": 2,
+      "issueQuestionCount": 2,
+      "issueKindCounts": {
+        "key_conflict": 2
+      },
+      "problemQuestionIds": [
+        "q.k1401.151",
+        "q.k1401.166"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1401.docx"
+      ]
+    },
+    {
+      "examId": "master:1402:1142:818C",
+      "examLevel": "master",
+      "examYear": 1402,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "818C",
+      "status": "limited_exam",
+      "totalQuestions": 285,
+      "questionRecordCount": 285,
+      "problemCount": 1,
+      "issueQuestionCount": 1,
+      "issueKindCounts": {
+        "key_conflict": 1
+      },
+      "problemQuestionIds": [
+        "q.k1402.220"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1402.docx"
+      ]
+    },
+    {
+      "examId": "master:1403:1142:141C",
+      "examLevel": "master",
+      "examYear": 1403,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "141C",
+      "status": "limited_exam",
+      "totalQuestions": 285,
+      "questionRecordCount": 285,
+      "problemCount": 5,
+      "issueQuestionCount": 5,
+      "issueKindCounts": {
+        "key_conflict": 5
+      },
+      "problemQuestionIds": [
+        "q.k1403.179",
+        "q.k1403.204",
+        "q.k1403.28",
+        "q.k1403.55",
+        "q.k1403.67"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx"
+      ]
+    },
+    {
+      "examId": "master:1403:1142:142A",
+      "examLevel": "master",
+      "examYear": 1403,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "142A",
+      "status": "limited_exam",
+      "totalQuestions": null,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "docs/exam-ocr/1142/1142-1403.docx"
+      ]
+    },
+    {
+      "examId": "master:1404:1142:519C",
+      "examLevel": "master",
+      "examYear": 1404,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "519C",
+      "status": "limited_exam",
+      "totalQuestions": 285,
+      "questionRecordCount": 285,
+      "problemCount": 8,
+      "issueQuestionCount": 8,
+      "issueKindCounts": {
+        "key_conflict": 8
+      },
+      "problemQuestionIds": [
+        "q.k1404.176",
+        "q.k1404.191",
+        "q.k1404.215",
+        "q.k1404.26",
+        "q.k1404.31",
+        "q.k1404.52",
+        "q.k1404.60",
+        "q.k1404.62"
+      ],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 150,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx"
+      ]
+    },
+    {
+      "examId": "master:1405:1142:319A",
+      "examLevel": "master",
+      "examYear": 1405,
+      "examSetCode": "1142",
+      "bookletNumber": 1,
+      "bookletControlCode": "319A",
+      "status": "blocked_exam",
+      "totalQuestions": 285,
+      "questionRecordCount": 285,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 284,
+        "hasKeyTable": true
+      },
+      "rights": {
+        "blocked": true,
+        "gatePath": "content/exam-import-staging/management-1142-2162-20261115/manual-review/arshad-1405-rights-release-gate.json",
+        "decision": "restricted_permission_required"
+      },
+      "sourcePaths": [
+        "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1405_319A.docx"
+      ]
+    }
+  ]
+}

@@ -1,10 +1,18 @@
 {
   "generatedAt": "2026-12-04",
   "total": 5886,
-  "note": "هر ردیف یک علت اصلی دارد. صف مبهم تک‌تایی جایگزین این تفکیک نیست.",
+  "note": "هر ردیف یک علت اصلی دارد. فقط کلاس human_decision منتظر تصمیم انسانی است؛ شکاف محتوا/هویت کار جدا دارد.",
   "queues": {
     "multi_candidate": 3222,
-    "no_chapter_for_course": 2245,
-    "missing_section": 419
-  }
+    "no_chapter_for_course": 2394,
+    "course_not_in_catalog": 256,
+    "course_identity_unresolved": 14
+  },
+  "byClass": {
+    "human_decision": 3222,
+    "content_gap": 2650,
+    "identity_gap": 14,
+    "integrity_review": 0
+  },
+  "humanDecisionQueue": 3222
 }

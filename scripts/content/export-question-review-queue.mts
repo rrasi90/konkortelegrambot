@@ -28,6 +28,8 @@ interface MapRecord {
   relatedNodeIds: string[];
   candidateChapterIds: string[];
   mappingStatus: 'verified' | 'reviewed' | 'ambiguous' | 'unmapped';
+  courseAssignmentStatus?: 'docx_range' | 'node_taxonomy' | 'unresolved';
+  rangeId?: string | null;
   attachKind: string;
   evidence: string;
   reviewer: string | null;
@@ -44,8 +46,28 @@ type QueueType =
   | 'missing_section'
   | 'chapter_missing'
   | 'no_chapter_for_course'
+  | 'course_not_in_catalog'
+  | 'course_identity_unresolved'
   | 'multi_candidate'
   | 'metadata_incomplete';
+
+/**
+ * هر ردیف معلق یک کلاس دارد: تصمیم انسانی، شکاف محتوا، شکاف هویت یا یکپارچگی.
+ * فقط کلاس اول واقعاً منتظر انسان است؛ بقیه کار محتوا/داده‌اند و نباید صف انسانی را
+ * شلوغ کنند.
+ */
+type QueueClass = 'human_decision' | 'content_gap' | 'identity_gap' | 'integrity_review';
+
+const QUEUE_CLASS: Record<QueueType, QueueClass> = {
+  cross_section_conflict: 'integrity_review',
+  missing_section: 'identity_gap',
+  chapter_missing: 'content_gap',
+  no_chapter_for_course: 'content_gap',
+  course_not_in_catalog: 'content_gap',
+  course_identity_unresolved: 'identity_gap',
+  multi_candidate: 'human_decision',
+  metadata_incomplete: 'identity_gap',
+};
 
 const MAP_PATH = 'docs/content-coverage/QUESTION-CHAPTER-MAP.json';
 
@@ -70,7 +92,10 @@ const classifyQueue = (record: MapRecord): QueueType => {
       return 'cross_section_conflict';
     }
   }
-  if (record.courseSectionId === 'unmapped') return 'missing_section';
+  // بازهٔ Word پیدا شد ولی عنوانش در کاتالوگ ۱۶درس نیست؛ این شکاف کاتالوگ است،
+  // نه بی‌هویتی سؤال.
+  if (record.courseAssignmentStatus === 'unresolved' && record.rangeId) return 'course_not_in_catalog';
+  if (record.courseSectionId === 'unmapped') return 'course_identity_unresolved';
   if (record.unmappedReason === 'chapter_missing') return 'chapter_missing';
   if (record.unmappedReason === 'no_chapter_for_node') return 'no_chapter_for_course';
   if (record.mappingStatus === 'ambiguous') return 'multi_candidate';
@@ -148,12 +173,19 @@ for (const record of rows) {
 
 const bySection = new Map<string, { ambiguous: number; unmapped: number }>();
 const byQueue = new Map<QueueType, MapRecord[]>();
+const byClass: Record<QueueClass, number> = {
+  human_decision: 0,
+  content_gap: 0,
+  identity_gap: 0,
+  integrity_review: 0,
+};
 for (const record of rows) {
   const bucket = bySection.get(record.courseSectionId) ?? { ambiguous: 0, unmapped: 0 };
   if (record.mappingStatus === 'ambiguous') bucket.ambiguous += 1;
   if (record.mappingStatus === 'unmapped') bucket.unmapped += 1;
   bySection.set(record.courseSectionId, bucket);
   const queue = classifyQueue(record);
+  byClass[QUEUE_CLASS[queue]] += 1;
   const list = byQueue.get(queue) ?? [];
   list.push(record);
   byQueue.set(queue, list);
@@ -172,11 +204,14 @@ fs.writeFileSync(
       total: rows.length,
       bySection: Object.fromEntries([...bySection.entries()].sort((a, b) => b[1].ambiguous + b[1].unmapped - (a[1].ambiguous + a[1].unmapped))),
       byQueue: Object.fromEntries([...byQueue.entries()].map(([queue, list]) => [queue, list.length])),
+      byClass,
+      humanDecisionQueue: byClass.human_decision,
       rows: rows.map((record) => ({
         questionId: record.questionId,
         courseSectionId: record.courseSectionId,
         mappingStatus: record.mappingStatus,
         queueType: classifyQueue(record),
+        queueClass: QUEUE_CLASS[classifyQueue(record)],
         candidateChapterIds: record.candidateChapterIds,
         evidence: record.evidence,
       })),
@@ -219,8 +254,10 @@ fs.writeFileSync(
     {
       generatedAt: map.generatedAt,
       total: rows.length,
-      note: 'هر ردیف یک علت اصلی دارد. صف مبهم تک‌تایی جایگزین این تفکیک نیست.',
+      note: 'هر ردیف یک علت اصلی دارد. فقط کلاس human_decision منتظر تصمیم انسانی است؛ شکاف محتوا/هویت کار جدا دارد.',
       queues: Object.fromEntries([...byQueue.entries()].map(([queue, list]) => [queue, list.length])),
+      byClass,
+      humanDecisionQueue: byClass.human_decision,
     },
     null,
     2

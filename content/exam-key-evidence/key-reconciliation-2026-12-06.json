@@ -1,0 +1,5318 @@
+{
+  "generatedAt": "2026-12-06",
+  "algorithmVersion": "key-reconciliation/1.0.0",
+  "policy": "کلید فقط از جدول Word همان دفترچه یا شاهد رسمی موجود پذیرفته می‌شود. کلید ساخته‌شده با استدلال، derived است و official نامیده نمی‌شود.",
+  "counts": {
+    "missing": 482,
+    "disputed": 65,
+    "resolvableFromDocx": 0,
+    "orphanKeyEvidence": 74,
+    "missingOutcomes": {
+      "source_key_table_omits_row": 322,
+      "source_has_no_key_table": 160
+    },
+    "disputedOutcomes": {
+      "docx_confirms_served": 49,
+      "docx_has_no_row": 16
+    }
+  },
+  "missing": [
+    {
+      "questionId": "q.phd2162.1399.125D.16",
+      "examId": "doctorate:1399:2162:125D",
+      "questionNumber": 16,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1399_D.docx",
+      "sourceSha256": "77144b50442e1df40f00fa94cb719c8c20c061d857cbf8e370b9aeeccad8adf0"
+    },
+    {
+      "questionId": "q.phd2162.1399.125D.17",
+      "examId": "doctorate:1399:2162:125D",
+      "questionNumber": 17,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1399_D.docx",
+      "sourceSha256": "77144b50442e1df40f00fa94cb719c8c20c061d857cbf8e370b9aeeccad8adf0"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.100",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 100,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.101",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 101,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.102",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 102,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.103",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 103,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.104",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 104,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.105",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 105,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.106",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 106,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.107",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 107,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.108",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 108,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.109",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 109,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.110",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 110,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.111",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 111,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.112",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 112,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.113",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 113,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.114",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 114,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.115",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 115,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.116",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 116,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.117",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 117,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.118",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 118,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.119",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 119,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.120",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 120,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.121",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 121,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.122",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 122,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.123",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 123,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.124",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 124,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.125",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 125,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.126",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 126,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.127",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 127,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.128",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 128,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.129",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 129,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.130",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 130,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.131",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 131,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.132",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 132,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.133",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 133,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.134",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 134,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.135",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 135,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.136",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 136,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.137",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 137,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.138",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 138,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.139",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 139,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.140",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 140,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.141",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 141,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.142",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 142,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.143",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 143,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.144",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 144,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.145",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 145,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.146",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 146,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.147",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 147,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.148",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 148,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.149",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 149,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.150",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 150,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.151",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 151,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.152",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 152,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.153",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 153,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.154",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 154,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.155",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 155,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.156",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 156,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.157",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 157,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.158",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 158,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.159",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 159,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.160",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 160,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.241",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 241,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.242",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 242,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.243",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 243,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.244",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 244,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.245",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 245,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.246",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 246,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.247",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 247,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.248",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 248,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.249",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 249,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.250",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 250,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.251",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 251,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.252",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 252,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.253",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 253,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.254",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 254,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.255",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 255,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.256",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 256,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.257",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 257,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.258",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 258,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.259",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 259,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.260",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 260,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.261",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 261,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.262",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 262,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.263",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 263,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.264",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 264,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.265",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 265,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.266",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 266,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.267",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 267,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.268",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 268,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.269",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 269,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.270",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 270,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.271",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 271,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.272",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 272,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.273",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 273,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.274",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 274,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.275",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 275,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.276",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 276,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.277",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 277,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.278",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 278,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.279",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 279,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.280",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 280,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.281",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 281,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.282",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 282,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.283",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 283,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.284",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 284,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.285",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 285,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.286",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 286,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.287",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 287,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.288",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 288,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.289",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 289,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.290",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 290,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.291",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 291,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.292",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 292,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.293",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 293,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.294",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 294,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.295",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 295,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.296",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 296,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.297",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 297,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.298",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 298,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.299",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 299,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.300",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 300,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.301",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 301,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.302",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 302,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.303",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 303,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.304",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 304,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.305",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 305,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.306",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 306,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.307",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 307,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.308",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 308,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.309",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 309,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.310",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 310,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.311",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 311,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.312",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 312,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.313",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 313,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.314",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 314,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.315",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 315,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.316",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 316,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.317",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 317,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.318",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 318,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.319",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 319,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.320",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 320,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.81",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 81,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.82",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 82,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.83",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 83,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.84",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 84,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.85",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 85,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.86",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 86,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.87",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 87,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.88",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 88,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.89",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 89,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.90",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 90,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.91",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 91,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.92",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 92,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.93",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 93,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.94",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 94,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.95",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 95,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.96",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 96,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.97",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 97,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.98",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 98,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1403.620C.99",
+      "examId": "doctorate:1403:2162:620C",
+      "questionNumber": 99,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "sourceSha256": "0eda45b5e7cfb32c26568e1a12afcbedab399cf54e7fcf383ba0d456eea3fa4e"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.100",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 100,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.101",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 101,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.102",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 102,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.103",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 103,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.104",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 104,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.105",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 105,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.106",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 106,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.107",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 107,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.108",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 108,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.109",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 109,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.110",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 110,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.111",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 111,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.112",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 112,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.113",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 113,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.114",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 114,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.115",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 115,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.116",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 116,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.117",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 117,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.118",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 118,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.119",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 119,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.120",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 120,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.121",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 121,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.122",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 122,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.123",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 123,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.124",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 124,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.125",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 125,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.126",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 126,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.127",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 127,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.128",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 128,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.129",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 129,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.130",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 130,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.131",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 131,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.132",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 132,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.133",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 133,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.134",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 134,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.135",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 135,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.136",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 136,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.137",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 137,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.138",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 138,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.139",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 139,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.140",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 140,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.141",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 141,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.142",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 142,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.143",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 143,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.144",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 144,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.145",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 145,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.146",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 146,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.147",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 147,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.148",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 148,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.149",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 149,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.150",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 150,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.151",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 151,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.152",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 152,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.153",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 153,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.154",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 154,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.155",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 155,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.156",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 156,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.157",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 157,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.158",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 158,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.159",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 159,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.160",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 160,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.241",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 241,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.242",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 242,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.243",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 243,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.244",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 244,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.245",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 245,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.246",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 246,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.247",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 247,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.248",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 248,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.249",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 249,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.250",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 250,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.251",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 251,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.252",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 252,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.253",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 253,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.254",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 254,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.255",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 255,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.256",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 256,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.257",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 257,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.258",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 258,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.259",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 259,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.260",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 260,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.261",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 261,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.262",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 262,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.263",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 263,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.264",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 264,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.265",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 265,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.266",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 266,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.267",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 267,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.268",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 268,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.269",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 269,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.270",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 270,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.271",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 271,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.272",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 272,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.273",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 273,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.274",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 274,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.275",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 275,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.276",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 276,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.277",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 277,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.278",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 278,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.279",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 279,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.280",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 280,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.281",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 281,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.282",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 282,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.283",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 283,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.284",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 284,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.285",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 285,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.286",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 286,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.287",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 287,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.288",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 288,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.289",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 289,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.290",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 290,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.291",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 291,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.292",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 292,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.293",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 293,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.294",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 294,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.295",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 295,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.296",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 296,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.297",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 297,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.298",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 298,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.299",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 299,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.300",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 300,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.301",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 301,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.302",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 302,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.303",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 303,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.304",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 304,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.305",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 305,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.306",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 306,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.307",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 307,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.308",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 308,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.309",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 309,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.310",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 310,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.311",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 311,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.312",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 312,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.313",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 313,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.314",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 314,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.315",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 315,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.316",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 316,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.317",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 317,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.318",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 318,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.319",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 319,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.320",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 320,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.81",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 81,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.82",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 82,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.83",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 83,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.84",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 84,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.85",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 85,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.86",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 86,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.87",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 87,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.88",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 88,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.89",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 89,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.90",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 90,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.91",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 91,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.92",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 92,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.93",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 93,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.94",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 94,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.95",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 95,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.96",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 96,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.97",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 97,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.98",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 98,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2162.1404.820A.99",
+      "examId": "doctorate:1404:2162:820A",
+      "questionNumber": 99,
+      "outcome": "source_key_table_omits_row",
+      "wordOption": null,
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "sourceSha256": "947745664736afc9b2eeef2e9c43ae5b5e4fca7eb7a5aaebf28db2e18040dfca"
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.1",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 1,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.10",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 10,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.11",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 11,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.12",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 12,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.13",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 13,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.14",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 14,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.15",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 15,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.16",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 16,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.17",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 17,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.18",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 18,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.19",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 19,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.2",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 2,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.20",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 20,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.21",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 21,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.22",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 22,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.23",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 23,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.24",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 24,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.25",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 25,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.26",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 26,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.27",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 27,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.28",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 28,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.29",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 29,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.3",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 3,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.30",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 30,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.31",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 31,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.32",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 32,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.33",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 33,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.34",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 34,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.35",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 35,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.36",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 36,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.37",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 37,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.38",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 38,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.39",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 39,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.4",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 4,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.40",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 40,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.41",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 41,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.42",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 42,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.43",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 43,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.44",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 44,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.45",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 45,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.46",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 46,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.47",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 47,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.48",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 48,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.49",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 49,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.5",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 5,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.50",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 50,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.51",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 51,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.52",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 52,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.53",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 53,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.54",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 54,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.55",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 55,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.56",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 56,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.57",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 57,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.58",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 58,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.59",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 59,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.6",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 6,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.60",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 60,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.61",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 61,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.62",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 62,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.63",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 63,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.64",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 64,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.65",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 65,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.66",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 66,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.67",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 67,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.68",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 68,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.69",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 69,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.7",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 7,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.70",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 70,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.71",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 71,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.72",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 72,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.73",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 73,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.74",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 74,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.75",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 75,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.76",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 76,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.77",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 77,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.78",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 78,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.79",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 79,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.8",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 8,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.80",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 80,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1396.133F.9",
+      "examId": "doctorate:1396:2169:133F",
+      "questionNumber": 9,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.1",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 1,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.10",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 10,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.11",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 11,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.12",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 12,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.13",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 13,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.14",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 14,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.15",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 15,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.16",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 16,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.17",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 17,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.18",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 18,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.19",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 19,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.2",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 2,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.20",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 20,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.21",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 21,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.22",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 22,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.23",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 23,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.24",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 24,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.25",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 25,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.26",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 26,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.27",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 27,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.28",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 28,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.29",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 29,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.3",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 3,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.30",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 30,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.31",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 31,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.32",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 32,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.33",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 33,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.34",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 34,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.35",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 35,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.36",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 36,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.37",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 37,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.38",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 38,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.39",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 39,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.4",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 4,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.40",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 40,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.41",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 41,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.42",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 42,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.43",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 43,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.44",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 44,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.45",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 45,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.46",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 46,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.47",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 47,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.48",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 48,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.49",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 49,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.5",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 5,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.50",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 50,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.51",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 51,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.52",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 52,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.53",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 53,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.54",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 54,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.55",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 55,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.56",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 56,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.57",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 57,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.58",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 58,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.59",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 59,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.6",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 6,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.60",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 60,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.61",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 61,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.62",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 62,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.63",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 63,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.64",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 64,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.65",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 65,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.66",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 66,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.67",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 67,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.68",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 68,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.69",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 69,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.7",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 7,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.70",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 70,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.71",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 71,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.72",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 72,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.73",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 73,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.74",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 74,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.75",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 75,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.76",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 76,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.77",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 77,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.78",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 78,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.79",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 79,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.8",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 8,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.80",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 80,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2169.1399.132E.9",
+      "examId": "doctorate:1399:2169:132E",
+      "questionNumber": 9,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    }
+  ],
+  "disputed": [
+    {
+      "questionId": "q.k1391.164",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1391.169",
+      "examId": "",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1391.182",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1391.184",
+      "examId": "",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1391.186",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1391.199",
+      "examId": "",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1391.202",
+      "examId": "",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1391.204",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1391.223",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1391.28",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1391.61",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1391.62",
+      "examId": "",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1391.67",
+      "examId": "master:1391:1142:103D",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1392.176",
+      "examId": "master:1392:1142:103A",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1392.204",
+      "examId": "master:1392:1142:103A",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1392.236",
+      "examId": "",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1392.48",
+      "examId": "master:1392:1142:103A",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1392.49",
+      "examId": "master:1392:1142:103A",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1392.50",
+      "examId": "master:1392:1142:103A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1392.58",
+      "examId": "",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1392.59",
+      "examId": "master:1392:1142:103A",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1392.77",
+      "examId": "",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1393.183",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.185",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.200",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.210",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.47",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.48",
+      "examId": "",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1393.50",
+      "examId": "",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1393.58",
+      "examId": "",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1393.59",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.7",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.73",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.75",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1393.8",
+      "examId": "master:1393:1142:103A",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1394.182",
+      "examId": "master:1394:1142:103C",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1394.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1394.78",
+      "examId": "",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1394.79",
+      "examId": "",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1396.38",
+      "examId": "master:1396:1142:106C",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1396.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1398.1",
+      "examId": "master:1398:1142:716C",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1398.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1398.194",
+      "examId": "master:1398:1142:716C",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1398.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1399.178",
+      "examId": "master:1399:1142:316A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1399.197",
+      "examId": "master:1399:1142:316A",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1399.198",
+      "examId": "master:1399:1142:316A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1400.181",
+      "examId": "master:1400:1142:716C",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1400.54",
+      "examId": "",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1400.55",
+      "examId": "master:1400:1142:716C",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1401.151",
+      "examId": "master:1401:1142:517A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1401.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1401.166",
+      "examId": "master:1401:1142:517A",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1401.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1401.56",
+      "examId": "",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1401.61",
+      "examId": "",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
+    },
+    {
+      "questionId": "q.k1402.220",
+      "examId": "master:1402:1142:818C",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1402.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1403.179",
+      "examId": "master:1403:1142:141C",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1403.204",
+      "examId": "master:1403:1142:141C",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1403.28",
+      "examId": "master:1403:1142:141C",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1403.55",
+      "examId": "master:1403:1142:141C",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1403.67",
+      "examId": "master:1403:1142:141C",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.176",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.191",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.215",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.26",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 2,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 2,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.31",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.52",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 0,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 0,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.60",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 1,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 1,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1404.62",
+      "examId": "master:1404:1142:519C",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": 3,
+      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
+      "outcome": "docx_confirms_served"
+    }
+  ],
+  "orphans": [
+    {
+      "questionId": "q.phd1403.210",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.211",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.9",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.10",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.11",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.12",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.13",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.14",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.15",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.16",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1403.17",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.18",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.19",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1403.20",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.21",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.22",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.23",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1403.24",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1403.25",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.26",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.27",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.28",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.29",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1403.30",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.31",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1403.32",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.33",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.34",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.35",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.36",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1403.37",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1403.38",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1403.39",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1403.40",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.1",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.2",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.3",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.4",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.5",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.6",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.7",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.8",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.9",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.10",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.11",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.12",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.13",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.14",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.15",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.16",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.17",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.18",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.19",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.20",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.21",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.22",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.23",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.24",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.25",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.26",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.27",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.28",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.29",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.30",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.31",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.32",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.33",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.34",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.35",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    },
+    {
+      "questionId": "q.phd1404.36",
+      "file": "exam-phd-docx-carried.json",
+      "option": 1
+    },
+    {
+      "questionId": "q.phd1404.37",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.38",
+      "file": "exam-phd-docx-carried.json",
+      "option": 0
+    },
+    {
+      "questionId": "q.phd1404.39",
+      "file": "exam-phd-docx-carried.json",
+      "option": 2
+    },
+    {
+      "questionId": "q.phd1404.40",
+      "file": "exam-phd-docx-carried.json",
+      "option": 3
+    }
+  ]
+}
