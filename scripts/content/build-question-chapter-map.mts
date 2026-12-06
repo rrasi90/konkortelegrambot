@@ -53,6 +53,11 @@ interface RegistryRecord {
 interface MapRecord {
   questionId: string;
   courseSectionId: string;
+  courseAssignmentStatus: 'docx_range' | 'node_taxonomy' | 'unresolved';
+  courseAssignmentEvidence: string;
+  courseAssignmentConfidence: number | null;
+  candidateCourseSectionIds: string[];
+  rangeId: string | null;
   examLevel: 'ارشد' | 'دکتری' | null;
   examYear: number | null;
   bookletCode: string | null;
@@ -153,12 +158,52 @@ const registryPath = 'apps/worker/src/data/canonical-question-registry.json';
 const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8')) as { records: RegistryRecord[] };
 const registryById = new Map(registry.records.map((record) => [record.questionId, record]));
 
+interface AdjudicationRecord {
+  questionId: string;
+  outcome: string;
+  courseSectionId: string | null;
+  candidateCourseSectionIds: string[];
+  rangeId: string | null;
+  decisionConfidence: number;
+  decisionReason: string;
+}
+const ADJUDICATION_PATH = 'content/exam-adjudication/agent-adjudications.json';
+const adjudicationByQuestion = new Map<string, AdjudicationRecord>();
+if (fs.existsSync(ADJUDICATION_PATH)) {
+  const payload = JSON.parse(fs.readFileSync(ADJUDICATION_PATH, 'utf8')) as { records: AdjudicationRecord[] };
+  for (const record of payload.records) adjudicationByQuestion.set(record.questionId, record);
+}
+
 const questions = mergeQuestionsUnique(INITIAL_QUESTION_BANK, YEARLY_KONKOR_QUESTIONS);
 
 const records: MapRecord[] = [];
 for (const question of questions) {
   const official = registryById.get(question.id);
-  const section = getCourseSectionForQuestion(question, KNOWLEDGE_NODES);
+  let section = getCourseSectionForQuestion(question, KNOWLEDGE_NODES);
+  let courseAssignmentStatus: MapRecord['courseAssignmentStatus'] =
+    section === 'unmapped' ? 'unresolved' : 'node_taxonomy';
+  let courseAssignmentEvidence =
+    section === 'unmapped' ? 'نه بخش آزمون دارد و نه فصل مرجع' : 'درس از نود دانشی/متن سؤال';
+  let courseAssignmentConfidence: number | null = null;
+  let candidateCourseSectionIds: string[] = [];
+  let rangeId: string | null = null;
+  const adjudication = adjudicationByQuestion.get(question.id);
+  if (adjudication) {
+    candidateCourseSectionIds = adjudication.candidateCourseSectionIds;
+    rangeId = adjudication.rangeId;
+    if (adjudication.courseSectionId) {
+      // بازهٔ رسمی Word بر حدس نودی مقدم است، حتی اگر نود درس دیگری را پیشنهاد داده باشد.
+      section = adjudication.courseSectionId as typeof section;
+      courseAssignmentStatus = 'docx_range';
+      courseAssignmentEvidence = adjudication.decisionReason;
+      courseAssignmentConfidence = adjudication.decisionConfidence;
+    } else if (section === 'unmapped') {
+      courseAssignmentStatus = 'unresolved';
+      courseAssignmentEvidence = adjudication.decisionReason;
+    } else {
+      courseAssignmentEvidence = `بازهٔ Word درس یکتا نداد (${adjudication.outcome})؛ درس قبلی حفظ شد`;
+    }
+  }
   const relatedNodeIds = [question.nodeId].filter(Boolean);
 
   const allForNode = (chapterByNode.get(question.nodeId) ?? []).filter(
@@ -259,6 +304,11 @@ for (const question of questions) {
   records.push({
     questionId: question.id,
     courseSectionId: section,
+    courseAssignmentStatus,
+    courseAssignmentEvidence,
+    courseAssignmentConfidence,
+    candidateCourseSectionIds,
+    rangeId,
     examLevel:
       question.examLevel ?? (official?.examLevel === 'دکتری' ? 'دکتری' : official?.examLevel === 'ارشد' ? 'ارشد' : null),
     examYear: question.examYear ?? official?.examYear ?? null,
@@ -305,6 +355,7 @@ const unmappedReasons = countBy(
   records.filter((record) => record.unmappedReason !== null).map((record) => record.unmappedReason as string)
 );
 const attachCounts = countBy(records.map((record) => record.attachKind));
+const courseAssignmentCounts = countBy(records.map((record) => record.courseAssignmentStatus));
 for (const leftoverId of decisionByQuestion.keys()) {
   rejectedDecisions.push({ questionId: leftoverId, reason: 'این شناسه در بانک سؤال نیست' });
 }
@@ -353,6 +404,11 @@ fs.writeFileSync(
       schema: [
         'questionId',
         'courseSectionId',
+        'courseAssignmentStatus',
+        'courseAssignmentEvidence',
+        'courseAssignmentConfidence',
+        'candidateCourseSectionIds',
+        'rangeId',
         'examLevel',
         'examYear',
         'bookletCode',
@@ -369,6 +425,7 @@ fs.writeFileSync(
       ],
       statusCounts: Object.fromEntries(statusCounts),
       attachCounts: Object.fromEntries(attachCounts),
+      courseAssignmentCounts: Object.fromEntries(courseAssignmentCounts),
       unmappedReasons: Object.fromEntries(unmappedReasons),
       metadataQuality,
       rejectedDecisions,
@@ -431,6 +488,19 @@ const attachTitle: Record<string, string> = {
   human_review: 'تصمیم بازبینی انسانی',
   none: 'بدون اتصال',
 };
+lines.push(
+  '## ۲.۴ منبع تصمیم درس',
+  '',
+  'درس هر سؤال می‌تواند از بازهٔ رسمی Word یا از نود دانشی بیاید. این جدول منبع را جدا می‌شمارد؛ بازهٔ Word بر نود مقدم است.',
+  '',
+  '| منبع درس | تعداد |',
+  '|---|---:|',
+  `| بازهٔ رسمی Word | ${NUMBER(courseAssignmentCounts.get('docx_range') ?? 0)} |`,
+  `| نود/متن سؤال | ${NUMBER(courseAssignmentCounts.get('node_taxonomy') ?? 0)} |`,
+  `| بدون درس | ${NUMBER(courseAssignmentCounts.get('unresolved') ?? 0)} |`,
+  ''
+);
+
 lines.push(
   '## ۲.۵ انواع اتصال',
   '',

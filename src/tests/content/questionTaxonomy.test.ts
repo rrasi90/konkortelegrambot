@@ -35,7 +35,12 @@ const map = mapJson as unknown as {
   records: { questionId: string; attachKind: string; courseSectionId: string; primaryChapterId: string | null }[];
 };
 
-const queues = queuesJson as unknown as { total: number; queues: Record<string, number> };
+const queues = queuesJson as unknown as {
+  total: number;
+  queues: Record<string, number>;
+  byClass: Record<string, number>;
+  humanDecisionQueue: number;
+};
 
 describe('رجیستری تاکسونومی', () => {
   it('شناسه‌ها یکتا و والدها موجود هستند', () => {
@@ -80,6 +85,13 @@ describe('صف بازبینی تفکیک‌شده', () => {
     expect(sum).toBe(queues.total);
   });
 
+  it('صف انسانی فقط تصمیم فصل است، نه شکاف محتوا یا هویت', () => {
+    expect(Object.values(queues.byClass).reduce((total, value) => total + value, 0)).toBe(queues.total);
+    expect(queues.humanDecisionQueue).toBe(queues.byClass.human_decision);
+    expect(queues.humanDecisionQueue).toBeLessThan(queues.total);
+    expect(queues.byClass.content_gap).toBeGreaterThan(0);
+  });
+
   it('هر صف علت اصلی خودش را دارد و صف خالی بی‌دلیل نیست', () => {
     expect(Object.keys(queues.queues).length).toBeGreaterThan(0);
     for (const [queue, count] of Object.entries(queues.queues)) {
@@ -89,6 +101,8 @@ describe('صف بازبینی تفکیک‌شده', () => {
           'missing_section',
           'chapter_missing',
           'no_chapter_for_course',
+          'course_not_in_catalog',
+          'course_identity_unresolved',
           'multi_candidate',
           'metadata_incomplete',
         ],

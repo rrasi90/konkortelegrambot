@@ -209,6 +209,8 @@ export default function App() {
       return null;
     }
   });
+  // کارشناسی مسیر مطالعه است، نه آزمون؛ برای همین examLevel/گرایش به سرور نمی‌رود.
+  const onboardLevel = onboarding?.level ?? null;
   const [isBotSimulatorOpen, setIsBotSimulatorOpen] = useState<boolean>(false);
   const [isTmaMobileFrame, setIsTmaMobileFrame] = useState<boolean>(false);
   const [isNightQuizMode, setIsNightQuizMode] = useState<boolean>(false);
@@ -1563,10 +1565,18 @@ export default function App() {
             <StudyPreferencesView onboarding={onboarding} />
             <CourseSelectionCard
               examLevel={
-                onboarding ? (onboarding.level === 'phd' ? 'doctorate' : 'master') : null
+                onboardLevel === 'bachelor'
+                  ? null
+                  : onboarding
+                    ? onboardLevel === 'phd'
+                      ? 'doctorate'
+                      : 'master'
+                    : null
               }
               subGroupId={
-                onboarding?.track ?? (onboarding?.level === 'phd' ? 'phd_all' : null)
+                onboardLevel === 'bachelor'
+                  ? null
+                  : onboarding?.track ?? (onboardLevel === 'phd' ? 'phd_all' : null)
               }
               onSaved={() => {
                 void fetchLearnerScope().then((scope) => {
@@ -1904,14 +1914,17 @@ export default function App() {
             } catch {
               /* ذخیرهٔ onboarding نباید تجربه را بشکند */
             }
-            // گرایش‌های انتخاب‌شده را به stats اعمال کن — تعیین سطح اختیاری است
-            setStats((prev) => ({
-              ...prev,
-              selectedMajorBranch: r.track,
-              selectedMajorBranches: r.tracks ?? [],
-            }));
-            // سطح انتخاب‌شده را به پروفایل سرور هم بفرست؛ خطای شبکه onboarding را نمی‌شکند.
-            void syncExamProfile({ level: r.level, track: r.track, examDate: r.examDate });
+            // کارشناسی مسیر مطالعه است، نه آزمون: گرایش/سطح آزمونی برایش ساخته نمی‌شود
+            // تا eligibility و آمار آزمون جعلی نشود. تاریخ مطالعه در onboarding می‌ماند.
+            if (r.level !== 'bachelor') {
+              setStats((prev) => ({
+                ...prev,
+                selectedMajorBranch: r.track as typeof prev.selectedMajorBranch,
+                selectedMajorBranches: (r.tracks ?? []) as typeof prev.selectedMajorBranches,
+              }));
+              // سطح انتخاب‌شده را به پروفایل سرور هم بفرست؛ خطای شبکه onboarding را نمی‌شکند.
+              void syncExamProfile({ level: r.level, track: r.track, examDate: r.examDate });
+            }
           }}
         />
       )}
