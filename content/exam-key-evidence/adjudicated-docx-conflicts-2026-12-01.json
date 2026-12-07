@@ -1169,24 +1169,28 @@
       "docxKey": 3,
       "previousKey": 4,
       "activeKeyBefore": 3,
-      "reviewedCorrectOption": null,
-      "disposition": "needs_manual_source",
-      "confidence": "low",
-      "rationale": "برای ادعای پوشش همه جنبه‌های رهبری مراوده‌ای توسط مسیر–هدف، مأخذ دقیق درس لازم است.",
+      "reviewedCorrectOption": 4,
+      "disposition": "adjudicated",
+      "confidence": "high",
+      "rationale": "Ian Brooks, Organisational Behaviour (4th ed., 2009), p.173 explicitly identifies House's path–goal theory as a situational and transactional leadership model and explains the performance–reward exchange plus four leader behaviours; this directly supports option 4 over emotional intelligence.",
       "evidence": {
         "basis": {
-          "type": "primary_source_required",
-          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+          "type": "textbook_direct_statement",
+          "description": "Source explicitly calls path–goal a situational and transactional model and describes the exchange between performance and rewards."
         },
         "references": [
           {
-            "title": "Path–goal leadership theory reference",
+            "title": "Ian Brooks, Organisational Behaviour, 4th ed., p.173",
             "url": "https://dspace.unililzone.com/api/core/bitstreams/77ef1705-1535-42e5-8b34-abf93082d8b7/content"
           }
         ]
       },
-      "runtimeAction": "leave_key_unchanged_flag_for_review",
-      "runtimeKeyChanged": false
+      "runtimeAction": "apply_derived_answer",
+      "runtimeKeyChanged": true,
+      "explanation": "بازداوری علمی: گزینهٔ ۴ «مسیر ـ هدف».\n\nدر کتاب Ian Brooks, Organisational Behaviour (4th ed., 2009)، صفحهٔ ۱۷۳، نظریهٔ مسیر ـ هدف به‌صراحت «مدلی موقعیتی و تعاملی/مبادله‌ای رهبری» معرفی شده است. کتاب توضیح می‌دهد که رهبر مسیر دستیابی زیردستان به پاداش مورد انتظار را روشن می‌کند، رابطهٔ تلاش و عملکرد و عملکرد و پاداش را توضیح می‌دهد و از طریق پاداش در برابر عملکرد وارد مبادله می‌شود. سپس چهار دسته رفتار رهبر را می‌شمارد: دستوری، حمایتی، مشارکتی و موفقیت‌گرا. این شواهد با تعبیر سؤال دربارهٔ مدل تعاملی/مراوده‌ای انطباق دارد.\n\nتحلیل گزینه‌ها:\n۱) جانشین‌های رهبری عواملی‌اند که نیاز به رفتار رهبر را کاهش می‌دهند یا جایگزین می‌کنند؛ این نظریه مدل مبادله‌ای مورد سؤال نیست.\n۲) نظریهٔ صفات بر ویژگی‌های شخصیتی رهبر تمرکز دارد، نه بر مبادلهٔ عملکرد و پاداش.\n۳) هوش عاطفی یک توانایی/مجموعه شایستگی مرتبط با شناخت و مدیریت هیجان‌هاست، نه نظریه‌ای که کتاب آن را مدل تعاملی رهبری تعریف کند.\n۴) نظریهٔ مسیر ـ هدف به‌طور صریح در منبع به‌عنوان مدل موقعیتی و transactional leadership معرفی شده و چهار رفتار رهبری را در چارچوب روشن‌سازی مسیر و پاداش تشریح می‌کند.\n\nدام سؤال: «مراوده‌ای/تعاملی» را با صرفاً تعامل عاطفی یا مهارت ارتباطی رهبر اشتباه نگیرید. نشانهٔ تعیین‌کننده در منبع، رابطهٔ تلاش، عملکرد، پاداش و مبادله است.\n\nمنبع: Ian Brooks, Organisational Behaviour: Individuals, Groups and Organisation, 4th ed., Pearson, 2009, p.173, subsection “House’s path–goal theory”. https://dspace.unililzone.com/api/core/bitstreams/77ef1705-1535-42e5-8b34-abf93082d8b7/content\n\nوضعیت اعتبار: بازداوری مستقل با اطمینان بالا از نظر انطباق مفهومی با منبع درسی. کلید Word (گزینهٔ ۳) با شاهد نظری هم‌خوان نیست؛ کلید پیشنهادی مشتق‌شده گزینهٔ ۴ است و باید منبع پاسخنامهٔ اصلی نیز در ممیزی نهایی ثبت شود.",
+      "kind": "independent",
+      "verificationStatus": "derived_verified",
+      "reviewStatus": "verified"
     },
     {
       "id": "q.k1394.79",
