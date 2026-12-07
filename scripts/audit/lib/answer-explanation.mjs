@@ -115,7 +115,7 @@ const REASONING_MARKERS = [
 ];
 
 const CALCULATION_HINT_RE = /[=×÷+*^%٪]|\b\d+(?:[./]\d+)?\s*(?:درصد|٪|%)/;
-const OPTION_REFERENCE_RE = /گزینه\s*[1-4]|option\s*[1-4]|\((?:[1-4])\)/gi;
+const OPTION_REFERENCE_RE = /گزینه(?:ٔ)?\s*[1-4]|option\s*[1-4]|\((?:[1-4])\)/gi;
 
 /** «کلید رسمی…»، «کلید استنباطی…»، «کلید پاسخنامهٔ رسمی…» = یادداشت provenance، نه آموزش. */
 const KEY_PROVENANCE_RE = /^کلید\s*(?:رسمی|استنباطی|پاسخنامه|بازیابی)/;
@@ -274,11 +274,26 @@ export function scoreExplanation({ text, correctOption = null, options = null })
  * نبود توضیح → توضیح ناکافی → کامل.
  *
  * @param {{answerConcept: string, correctOption: number|null, keyIndexStatus: string,
- *   answerIssues?: string[],
+ *   answerIssues?: string[], contentOrigin?: string|null,
  *   explanation: {score: number|null, kind?: string, defects: string[], chars?: number,
  *     hasReasoning?: boolean, hasCalculation?: boolean, claimedOption?: number|null}}} input
  */
-export function classifyQuestion({ answerConcept, correctOption, keyIndexStatus, answerIssues = [], explanation }) {
+export function classifyQuestion({
+  answerConcept,
+  correctOption,
+  keyIndexStatus,
+  answerIssues = [],
+  contentOrigin = null,
+  explanation,
+}) {
+  // سؤال تألیفی تمرینی کلید رسمی آزمون ندارد و با معیار آمادگی آزمون سنجیده نمی‌شود.
+  if (contentOrigin === 'authored') {
+    return {
+      primaryStatus: PRACTICE_AUTHORED_STATUS,
+      statusIssues: [...answerIssues, 'authored_practice_question'],
+      recommendedAction: 'review_practice_content_separately',
+    };
+  }
   const issues = [...answerIssues];
   const conflicts = new Set([
     'official_key_conflict',
@@ -370,3 +385,9 @@ export const PROBLEM_STATUSES = PRIMARY_STATUSES.filter((status) => status !== '
  * این مقدار عمداً بیرون از هشت وضعیت است تا شمارش A–H با ادعای بی‌شاهد آلوده نشود.
  */
 export const UNMEASURABLE_STATUS = 'not_measurable';
+
+/**
+ * سؤال تألیفی `practice_only`: نه کلید رسمی دارد و نه در دامنهٔ آمادگی آزمون است.
+ * بیرون از هشت وضعیت نگه داشته می‌شود تا صف پاسخ آزمون با محتوای تمرینی اشتباه نشود.
+ */
+export const PRACTICE_AUTHORED_STATUS = 'practice_authored';

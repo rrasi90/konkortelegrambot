@@ -75,6 +75,7 @@ const {
   PRIMARY_STATUSES,
   PROBLEM_STATUSES,
   UNMEASURABLE_STATUS,
+  PRACTICE_AUTHORED_STATUS,
 } = await import('./lib/answer-explanation.mjs');
 
 /* ------------------------------------------------------------------- utils */
@@ -409,6 +410,7 @@ function auditRow(questionId) {
     correctOption,
     keyIndexStatus,
     answerIssues: issues,
+    contentOrigin: record?.contentOrigin ?? null,
     explanation,
   });
 
@@ -900,12 +902,14 @@ const releaseDecision = gateDefs.some((gate) => gate.status === 'fail')
 // شمارش وضعیت اصلی: یک سؤال با چند issue فقط یک بار در این شمارش می‌آید.
 const statusCounts = Object.fromEntries(PRIMARY_STATUSES.map((status) => [status, 0]));
 statusCounts[UNMEASURABLE_STATUS] = 0;
+statusCounts[PRACTICE_AUTHORED_STATUS] = 0;
 for (const row of rows) statusCounts[row.primaryStatus] = (statusCounts[row.primaryStatus] ?? 0) + 1;
 
 const levelStatusCounts = {};
 for (const level of ['master', 'doctorate', 'unknown']) {
   levelStatusCounts[level] = Object.fromEntries(PRIMARY_STATUSES.map((status) => [status, 0]));
   levelStatusCounts[level][UNMEASURABLE_STATUS] = 0;
+  levelStatusCounts[level][PRACTICE_AUTHORED_STATUS] = 0;
 }
 for (const row of rows) {
   const level = row.identity?.examLevel ?? 'unknown';
@@ -945,9 +949,11 @@ const statusIssueCounts = (() => {
 })();
 
 const measuredQuestionCount = rows.length - statusCounts[UNMEASURABLE_STATUS];
+const examQuestionCount = measuredQuestionCount - statusCounts[PRACTICE_AUTHORED_STATUS];
 const listOf = (status) => rows.filter((row) => row.primaryStatus === status).map((row) => row.questionId);
 const statusLists = Object.fromEntries(PRIMARY_STATUSES.map((status) => [status, listOf(status)]));
 statusLists[UNMEASURABLE_STATUS] = listOf(UNMEASURABLE_STATUS);
+statusLists[PRACTICE_AUTHORED_STATUS] = listOf(PRACTICE_AUTHORED_STATUS);
 
 const answerAndExplanation = {
   rubricVersion: RUBRIC_VERSION,
@@ -955,9 +961,11 @@ const answerAndExplanation = {
     'صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.',
   auditedQuestions: rows.length,
   measuredQuestions: measuredQuestionCount,
+  examQuestions: examQuestionCount,
   healthyQuestions: statusCounts.complete,
-  problemQuestions: rows.length - statusCounts.complete,
+  problemQuestions: rows.length - statusCounts.complete - statusCounts[PRACTICE_AUTHORED_STATUS],
   unmeasurableQuestions: statusCounts[UNMEASURABLE_STATUS],
+  practiceAuthoredQuestions: statusCounts[PRACTICE_AUTHORED_STATUS],
   statusCounts,
   rubricCounts,
   explanationKindCounts,
@@ -1128,7 +1136,7 @@ const missionRow = (row) => ({
 });
 
 const missionRows = rows
-  .filter((row) => row.primaryStatus !== 'complete')
+  .filter((row) => row.primaryStatus !== 'complete' && row.primaryStatus !== PRACTICE_AUTHORED_STATUS)
   .map(missionRow)
   .sort((a, b) => a.primaryStatus.localeCompare(b.primaryStatus) || a.questionId.localeCompare(b.questionId));
 
@@ -1142,6 +1150,8 @@ const missionDoc = {
   scope: {
     auditedQuestions: rows.length,
     measuredQuestions: measuredQuestionCount,
+    examQuestions: examQuestionCount,
+    practiceAuthoredQuestions: statusCounts[PRACTICE_AUTHORED_STATUS],
     unmeasurableQuestions: statusCounts[UNMEASURABLE_STATUS],
     healthyQuestions: statusCounts.complete,
     problemQuestions: missionRows.length,

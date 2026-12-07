@@ -1,0 +1,222 @@
+/**
+ * اعمال batchهای بازنویسی توضیح آموزشی روی بانک محتوایی.
+ *
+ * چرا: صف `explanation_insufficient` بیش از پنج هزار سؤال است و بازنویسی باید
+ * قابل بازبینی، تکرارپذیر و بدون نوشتن متن قالبی باشد. هر batch یک پوشه در
+ * `content/explanations/` است با `manifest.json` و `draft.jsonl`؛ این اسکریپت
+ * اعتبار ساختاری و محتوایی را می‌سنجد و سپس فقط فیلد `explanation` را می‌نویسد.
+ *
+ * قواعد سخت:
+ *   - هر شناسه باید در بانک باشد و شمارهٔ گزینه در بازهٔ گزینه‌های همان سؤال.
+ *   - متن باید هفت بخش داشته باشد و برای هر گزینه تحلیل جدا بدهد.
+ *   - متن قالبی، جای‌نگهدار `TODO`/`...` و تکرار خالی گزینه رد می‌شود.
+ *   - اجرای دوباره بی‌اثر است و `--check` فقط drift را گزارش می‌کند.
+ *
+ * اجرا:
+ *   node --import tsx scripts/content/apply-explanation-batches.mts [batchId]
+ *   node --import tsx scripts/content/apply-explanation-batches.mts --check
+ */
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const EXPLANATION_ROOT = join(root, 'content', 'explanations');
+const BANK_FILES = [
+  'content/questions/bank-official_traced_arshad.json',
+  'content/questions/bank-official_traced_phd.json',
+];
+const LEDGER = join(EXPLANATION_ROOT, 'applied.json');
+const REQUIRED_SECTIONS: { key: keyof DraftRow['parts']; label: string }[] = [
+  { key: 'answer', label: 'پاسخ' },
+  { key: 'concept', label: 'مفهوم' },
+  { key: 'reasoning', label: 'استدلال' },
+  { key: 'optionAnalysis', label: 'تحلیل گزینه‌ها' },
+  { key: 'trap', label: 'نکته' },
+  { key: 'source', label: 'منبع' },
+];
+const MIN_CHARS = 320;
+const PLACEHOLDER_RE = /TODO|TBD|\.\.\.|…/;
+
+interface DraftRow {
+  id: string;
+  answerOption: number;
+  parts: {
+    answer: string;
+    concept: string;
+    reasoning: string;
+    optionAnalysis: string[];
+    trap: string;
+    source: string;
+    validity: string;
+  };
+  sourceRefs?: string[];
+  confidence?: string;
+  writer?: string;
+  verifier?: string;
+  verified?: boolean;
+}
+
+interface BankRow {
+  id: string;
+  options?: string[];
+  correctOption?: number;
+  explanation?: string;
+  [key: string]: unknown;
+}
+
+const args = process.argv.slice(2);
+const checkOnly = args.includes('--check');
+const onlyBatch = args.find((arg) => !arg.startsWith('--')) ?? null;
+
+function readJson<T>(path: string): T {
+  return JSON.parse(readFileSync(path, 'utf8')) as T;
+}
+
+type BankFile = { questions: BankRow[]; [key: string]: unknown };
+
+const bankFiles = new Map<string, BankFile>();
+const bankRows = new Map<string, { file: string; row: BankRow }>();
+for (const rel of BANK_FILES) {
+  const file = readJson<BankFile>(join(root, rel));
+  bankFiles.set(rel, file);
+  for (const row of file.questions) bankRows.set(row.id, { file: rel, row });
+}
+
+function composeExplanation(row: DraftRow): string {
+  const optionLines = row.parts.optionAnalysis
+    .map((line, index) => `گزینهٔ ${index + 1}: ${line.trim()}`)
+    .join('\n');
+  return [
+    `پاسخ: ${row.parts.answer.trim()}`,
+    `مفهوم: ${row.parts.concept.trim()}`,
+    `استدلال: دلیل انتخاب این پاسخ آن است که ${row.parts.reasoning.trim()}`,
+    `تحلیل گزینه‌ها:\n${optionLines}`,
+    `نکتهٔ دام: ${row.parts.trap.trim()}`,
+    `منبع: ${row.parts.source.trim()}`,
+    `وضعیت اعتبار: ${row.parts.validity.trim()}`,
+  ].join('\n\n');
+}
+
+const errors: string[] = [];
+const pending: { batchId: string; row: DraftRow; text: string }[] = [];
+
+const batchDirs = existsSync(EXPLANATION_ROOT)
+  ? readdirSync(EXPLANATION_ROOT, { withFileTypes: true })
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => entry.name)
+      .filter((name) => (onlyBatch ? name === onlyBatch : true))
+      .sort()
+  : [];
+
+if (batchDirs.length === 0) errors.push('هیچ batchی برای اعمال پیدا نشد.');
+
+for (const batchId of batchDirs) {
+  const draftPath = join(EXPLANATION_ROOT, batchId, 'draft.jsonl');
+  if (!existsSync(draftPath)) {
+    errors.push(`${batchId}: draft.jsonl پیدا نشد.`);
+    continue;
+  }
+  const lines = readFileSync(draftPath, 'utf8')
+    .split(/\r?\n/)
+    .map((line) => line.trim())
+    .filter(Boolean);
+  if (lines.length === 0) errors.push(`${batchId}: draft خالی است.`);
+  const seen = new Set<string>();
+  for (const [index, line] of lines.entries()) {
+    const where = `${batchId}:${index + 1}`;
+    let row: DraftRow;
+    try {
+      row = JSON.parse(line) as DraftRow;
+    } catch {
+      errors.push(`${where}: JSON نامعتبر.`);
+      continue;
+    }
+    if (!row.id || seen.has(row.id)) {
+      errors.push(`${where}: شناسه خالی یا تکراری (${row.id ?? '—'}).`);
+      continue;
+    }
+    seen.add(row.id);
+    const bank = bankRows.get(row.id);
+    if (!bank) {
+      errors.push(`${where}: ${row.id} در بانک نیست.`);
+      continue;
+    }
+    const options = bank.row.options ?? [];
+    if (!Number.isInteger(row.answerOption) || row.answerOption < 1 || row.answerOption > options.length) {
+      errors.push(`${where}: شمارهٔ گزینه ${row.answerOption} بیرون از ۱..${options.length} است.`);
+      continue;
+    }
+    if (bank.row.correctOption !== row.answerOption - 1) {
+      errors.push(
+        `${where}: پاسخ draft (${row.answerOption}) با کلید بانک (${(bank.row.correctOption ?? 0) + 1}) نمی‌خواند.`,
+      );
+      continue;
+    }
+    const parts = row.parts;
+    if (!parts || !Array.isArray(parts.optionAnalysis)) {
+      errors.push(`${where}: بخش‌های هفت‌گانه ناقص است.`);
+      continue;
+    }
+    if (parts.optionAnalysis.length !== options.length) {
+      errors.push(`${where}: تحلیل گزینه‌ها ${parts.optionAnalysis.length} خط است، نه ${options.length}.`);
+      continue;
+    }
+    for (const section of REQUIRED_SECTIONS) {
+      const value = parts[section.key];
+      if (!value || (Array.isArray(value) ? value.length === 0 : !String(value).trim())) {
+        errors.push(`${where}: بخش «${section.label}» خالی است.`);
+      }
+    }
+    const text = composeExplanation(row);
+    if (text.length < MIN_CHARS) errors.push(`${where}: متن ${text.length} نویسه است، کمتر از ${MIN_CHARS}.`);
+    if (PLACEHOLDER_RE.test(text)) errors.push(`${where}: جای‌نگهدار یا متن ناتمام دارد.`);
+    if (parts.optionAnalysis.some((line) => line.trim().length < 12)) {
+      errors.push(`${where}: یکی از تحلیل‌های گزینه کوتاه‌تر از ۱۲ نویسه است.`);
+    }
+    pending.push({ batchId, row, text });
+  }
+}
+
+if (errors.length > 0) {
+  console.error(`خطا در ${errors.length} مورد:`);
+  for (const error of errors.slice(0, 50)) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+const drift: string[] = [];
+for (const { batchId, row, text } of pending) {
+  const bank = bankRows.get(row.id)!;
+  if (bank.row.explanation !== text) drift.push(`${batchId}: ${row.id}`);
+}
+if (checkOnly) {
+  if (drift.length > 0) {
+    console.error(`drift: ${drift.length} ردیف با بانک نمی‌خواند.`);
+    for (const line of drift.slice(0, 20)) console.error(`- ${line}`);
+    process.exit(1);
+  }
+  console.log(`OK: ${pending.length} توضیح در ${batchDirs.length} batch با بانک می‌خواند.`);
+  process.exit(0);
+}
+
+for (const { row, text } of pending) {
+  const bank = bankRows.get(row.id)!;
+  const target = bankFiles.get(bank.file)!.questions.find((item) => item.id === row.id)!;
+  target.explanation = text;
+  bank.row.explanation = text;
+}
+for (const [rel, file] of bankFiles) writeFileSync(join(root, rel), `${JSON.stringify(file, null, 2)}\n`);
+
+const previous = existsSync(LEDGER) ? readJson<{ batches?: Record<string, unknown> }>(LEDGER) : {};
+const batches = previous.batches ?? {};
+for (const batchId of new Set(pending.map((item) => item.batchId))) {
+  const rows = pending.filter((item) => item.batchId === batchId);
+  batches[batchId] = {
+    appliedAt: new Date().toISOString(),
+    count: rows.length,
+    ids: rows.map((item) => item.row.id),
+    verified: rows.filter((item) => item.row.verified).length,
+  };
+}
+writeFileSync(LEDGER, `${JSON.stringify({ schema: 'applied-explanations-v1', batches }, null, 2)}\n`);
+console.log(`اعمال شد: ${pending.length} توضیح در ${batchDirs.length} batch.`);

@@ -9,6 +9,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 import {
+  PRACTICE_AUTHORED_STATUS,
   PRIMARY_STATUSES,
   RUBRIC_VERSION,
   UNMEASURABLE_STATUS,
@@ -220,13 +221,44 @@ describe('classifyQuestion — یک وضعیت اصلی با تقدم مشخص',
     });
     expect(result.primaryStatus).toBe(UNMEASURABLE_STATUS);
   });
+
+  it('سؤال تألیفی تمرینی از صف پاسخ آزمون جدا می‌شود', () => {
+    const result = classifyQuestion({
+      answerConcept: 'unverified',
+      correctOption: 1,
+      keyIndexStatus: 'valid',
+      contentOrigin: 'authored',
+      explanation: { score: 1, kind: 'shallow', defects: [], chars: 120 },
+    });
+    expect(result.primaryStatus).toBe(PRACTICE_AUTHORED_STATUS);
+    expect(result.statusIssues).toContain('authored_practice_question');
+  });
+
+  it('سؤال آزمونی همان رفتار قبلی را نگه می‌دارد', () => {
+    const result = classifyQuestion({
+      answerConcept: 'unverified',
+      correctOption: 1,
+      keyIndexStatus: 'valid',
+      contentOrigin: 'official',
+      explanation: { score: 3, kind: 'full', defects: [], chars: 500 },
+    });
+    expect(result.primaryStatus).toBe('answer_unverified');
+  });
 });
 
 describe('قرارداد خروجی ممیزی بی‌پاسخ و توضیح', () => {
   const summary = readJson('content/audit/unanswered-and-explanation-summary.json') as {
     schema: string;
     rubricVersion: string;
-    scope: { auditedQuestions: number; measuredQuestions: number; unmeasurableQuestions: number; healthyQuestions: number; problemQuestions: number };
+    scope: {
+      auditedQuestions: number;
+      measuredQuestions: number;
+      examQuestions: number;
+      practiceAuthoredQuestions: number;
+      unmeasurableQuestions: number;
+      healthyQuestions: number;
+      problemQuestions: number;
+    };
     statusCounts: Record<string, number>;
     rubricCounts: Record<string, number>;
     listFiles: Record<string, string>;
@@ -248,8 +280,11 @@ describe('قرارداد خروجی ممیزی بی‌پاسخ و توضیح', (
 
     const statusTotal = Object.values(doc.statusCounts).reduce((sum, value) => sum + value, 0);
     expect(statusTotal).toBe(doc.scope.auditedQuestions);
-    expect(doc.scope.healthyQuestions + doc.scope.problemQuestions).toBe(doc.scope.auditedQuestions);
+    expect(
+      doc.scope.healthyQuestions + doc.scope.problemQuestions + doc.scope.practiceAuthoredQuestions,
+    ).toBe(doc.scope.auditedQuestions);
     expect(doc.scope.measuredQuestions + doc.scope.unmeasurableQuestions).toBe(doc.scope.auditedQuestions);
+    expect(doc.scope.examQuestions + doc.scope.practiceAuthoredQuestions).toBe(doc.scope.measuredQuestions);
 
     const listTotal = Object.values(doc.lists).reduce((sum, ids) => sum + ids.length, 0);
     expect(listTotal).toBe(doc.scope.auditedQuestions);
@@ -264,8 +299,14 @@ describe('قرارداد خروجی ممیزی بی‌پاسخ و توضیح', (
     expect(new Set(ids).size).toBe(ids.length);
     for (const row of doc.rows) {
       expect(PRIMARY_STATUSES).not.toContain('not_measurable');
-      expect(row.primaryStatus === UNMEASURABLE_STATUS || PRIMARY_STATUSES.includes(row.primaryStatus)).toBe(true);
+      expect(PRIMARY_STATUSES).not.toContain(PRACTICE_AUTHORED_STATUS);
+      expect(
+        row.primaryStatus === UNMEASURABLE_STATUS ||
+          row.primaryStatus === PRACTICE_AUTHORED_STATUS ||
+          PRIMARY_STATUSES.includes(row.primaryStatus),
+      ).toBe(true);
       expect(row.primaryStatus).not.toBe('complete');
+      expect(row.primaryStatus).not.toBe(PRACTICE_AUTHORED_STATUS);
     }
     expect(doc.rows.length).toBe(doc.scope.problemQuestions);
   });
