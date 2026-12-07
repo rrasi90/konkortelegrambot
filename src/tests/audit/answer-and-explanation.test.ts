@@ -188,6 +188,18 @@ describe('classifyQuestion — یک وضعیت اصلی با تقدم مشخص',
     expect(defect.primaryStatus).toBe('answer_incorrect_or_invalid');
   });
 
+  it('تکرار گزینه با شاهد DOCX و سیاست تصحیح مستند، defect محسوب نمی‌شود', () => {
+    const result = classifyQuestion({
+      answerConcept: 'official',
+      correctOption: 0,
+      keyIndexStatus: 'valid',
+      answerIssues: ['documented_duplicate_option_source'],
+      explanation: usableExplanation,
+    });
+    expect(result.primaryStatus).toBe('complete');
+    expect(result.statusIssues).toContain('documented_duplicate_option_source');
+  });
+
   it('پاسخ بدون شاهد کلید، unverified است و کمبود توضیح نیست', () => {
     const result = classifyQuestion({
       answerConcept: 'unverified',
