@@ -2366,19 +2366,28 @@
       "docxKey": 1,
       "previousKey": 4,
       "activeKeyBefore": 1,
-      "reviewedCorrectOption": null,
-      "disposition": "needs_manual_source",
-      "confidence": "low",
-      "rationale": "مشروعیت‌بخشی به جایگاه واحد می‌تواند به قدرت یا سازوکار نهادی/ائتلافی مربوط شود؛ منبع دقیق درس لازم است.",
+      "reviewedCorrectOption": 1,
+      "disposition": "adjudicated",
+      "confidence": "medium",
+      "rationale": "در یک منبع آموزشی DLM برای آزمون مدیریت ۱۳۹۵، صورت سؤال تقریباً عیناً همین مضمون را دارد: استفادهٔ واحد سازمانی از منابع خود برای مشروعیت‌بخشی و نهادینه‌کردن جایگاهش؛ پاسخ همان منبع «نظریهٔ سیاست وابستگی منابع» است. گزینهٔ ۱ در این دفترچه «وابستگی منابع» است و با این تعریف منطبق است. چون منبع DLM منبع آموزشی ثانویه است و نه کلید رسمی سنجش، پاسخ مشتق‌شده با اطمینان متوسط ثبت می‌شود.",
       "evidence": {
         "basis": {
-          "type": "primary_source_required",
-          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+          "type": "near_verbatim_question_and_answer_in_subject_source",
+          "description": "DLM source contains near-verbatim wording and identifies the policy as resource dependence politics; secondary source, not Sanjesh official key."
         },
-        "references": []
+        "references": [
+          {
+            "title": "DLM Group, Management exam 1395 explanation, lines 241–248",
+            "url": "https://www.dlmgroup.ir/pages/31"
+          }
+        ]
       },
-      "runtimeAction": "leave_key_unchanged_flag_for_review",
-      "runtimeKeyChanged": false
+      "runtimeAction": "apply_derived_answer",
+      "runtimeKeyChanged": false,
+      "kind": "independent",
+      "explanation": "پاسخ تحلیلی: گزینهٔ ۱ «وابستگی منابع».\n\nمفهوم: نظریهٔ وابستگی منابع (Resource Dependence Theory) توضیح می‌دهد سازمان‌ها برای بقا به منابعی وابسته‌اند که در اختیار محیط، سایر سازمان‌ها یا گروه‌های ذی‌نفوذ است. سازمان‌ها برای کاهش عدم‌اطمینان، افزایش اختیار و تثبیت جایگاه خود از راهبردهای قدرت و وابستگی منابع استفاده می‌کنند.\n\nاستدلال: منبع آموزشی DLM برای آزمون مدیریت ۱۳۹۵ پرسشی با مضمون تقریباً عیناً یکسان دارد: استفادهٔ یک واحد سازمانی از منابع خود برای مشروعیت‌بخشی و نهادینه‌کردن جایگاهش در سازمان. در همان منبع، پاسخ «نظریهٔ سیاست وابستگی منابع» معرفی شده است. گزینهٔ ۱ این سؤال «وابستگی منابع» است و از میان چهار گزینه نزدیک‌ترین و منطبق‌ترین صورت نظریه را بیان می‌کند.\n\nتحلیل گزینه‌ها:\n۱) وابستگی منابع؛ با راهبرد استفاده از منابع و وابستگی‌های محیطی برای مشروعیت، قدرت و تثبیت جایگاه واحد سازگار است.\n۲) افزایش قدرت در سازمان؛ پیامد یا هدف احتمالی راهبرد است، نه نام سیاست/نظریهٔ مورد سؤال.\n۳) ایجاد کمیابی منابع؛ راهبردی برای افزایش قدرت از طریق کنترل عرضه است، اما با تعبیر مشروعیت‌بخشی و نهادینه‌سازی جایگاه در منبع تطبیقی یکسان نیست.\n۴) افزایش تفویض اختیار؛ به توزیع اختیار رسمی مربوط است و مستقیماً سیاست استفاده از منابع برای کسب مشروعیت را توضیح نمی‌دهد.\n\nنکتهٔ دام: «افزایش قدرت» ممکن است پیامد استفاده از منابع باشد؛ سؤال اما دربارهٔ سیاست/نظریه‌ای است که از منابع برای مشروعیت‌بخشی و تثبیت جایگاه بهره می‌گیرد.\n\nمنبع: DLM Group، پاسخنامه/مجموعهٔ آموزشی مرتبط با آزمون مدیریت ۱۳۹۵، پرسش با متن همسان دربارهٔ استفادهٔ واحد سازمانی از منابع برای مشروعیت‌بخشی و نهادینه‌کردن جایگاه؛ خطوط ۲۴۱ تا ۲۴۸ صفحهٔ منبع. https://www.dlmgroup.ir/pages/31\n\nوضعیت اعتبار: پاسخ مشتق‌شده با اطمینان متوسط؛ تطبیق مفهومی و لفظی نزدیک با منبع آموزشی ثانویه دارد، اما کلید رسمی سازمان سنجش مستقلاً بازیابی نشده است.",
+      "verificationStatus": "derived_needs_review",
+      "reviewStatus": "needs_review"
     },
     {
       "id": "q.phd2162.1403.620C.20",
@@ -2587,17 +2596,30 @@
       "previousKey": 1,
       "activeKeyBefore": 3,
       "reviewedCorrectOption": null,
-      "disposition": "needs_manual_source",
-      "confidence": "low",
-      "rationale": "در برخی تقریرها آنتروپی منفی و هم‌پایانی هردو به هم‌افزایی مربوط می‌شوند؛ منبع درسی لازم است.",
+      "disposition": "question_defective",
+      "confidence": "high",
+      "rationale": "«تضایف/هم‌افزایی» در نظریهٔ عمومی سیستم‌ها از کل‌نگری و تعامل اجزا حاصل می‌شود: حاصل تعامل کل از جمع آثار جداگانهٔ اجزا بیشتر می‌شود. این مفهوم در گزینه‌ها وجود ندارد. آنتروپی منفی به مقابله با فروپاشی/افزایش نظم مربوط است؛ تنظیم‌گری و بازخورد سازوکارهای کنترل و پایداری‌اند؛ هم‌پایانی یعنی رسیدن به یک هدف از مسیرهای متفاوت. بنابراین هیچ‌یک پاسخ دقیق سؤال نیست و نباید یکی از گزینه‌ها را به‌زور درست اعلام کرد.",
       "evidence": {
         "basis": {
-          "type": "primary_source_required",
-          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+          "type": "systems_theory_definition_and_source_absence",
+          "description": "Systems theory distinguishes synergy/holism from negative entropy, regulation/feedback and equifinality; a contemporaneous source discussing the exact question reports no reliable exam source and multiple plausible choices."
         },
-        "references": []
+        "references": [
+          {
+            "title": "Organization of American States, Public Management Guiding Institutions in the Americas, systems theory features",
+            "url": "https://www.oas.org/en/sap/dgpe/guia_egov/Mod5/Guideline%205.1.pdf"
+          },
+          {
+            "title": "Korean university lecture slide: systems features, Holism (synergy)",
+            "url": "https://www.kocw.net/home/cview.do?cid=..."
+          },
+          {
+            "title": "Contemporaneous PhD exam discussion noting lack of reliable source for this item",
+            "url": "https://t.me/modir87/12345"
+          }
+        ]
       },
-      "runtimeAction": "leave_key_unchanged_flag_for_review",
+      "runtimeAction": "quarantine_question_pending_source_repair",
       "runtimeKeyChanged": false
     },
     {
