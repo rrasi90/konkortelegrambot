@@ -68,7 +68,13 @@ const realBankId = [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].find((id) => {
 })!;
 const SECOND_MAPPED_BANK_ID = 'q.bus.eng.1';
 const canaryId = SECURITY_CANARY_IDS[0];
-const derivedKey = [...CLIENT_BANK_ANSWER_KEY_BY_ID.values()].find((k) => k.bank === 'examArchiveDerived');
+// کلیدهای استنباطی دکتری که تازه اضافه شده‌اند در قرنطینه‌اند و بلیت نمی‌گیرند؛
+// این تست باید یک کلید derived قابل‌سرو (رجیستری verified و نگاشت‌شده) بردارد.
+const derivedKey = [...CLIENT_BANK_ANSWER_KEY_BY_ID.values()].find((k) => {
+  if (k.bank !== 'examArchiveDerived') return false;
+  const record = getCanonicalRecord(k.id);
+  return record?.status === 'verified' && record.usagePolicy !== 'none' && !!record.nodeId;
+});
 
 // گره‌های کاتالوگ تست فقط برای عبور از گیت دامنه ساخته می‌شوند؛ این فایل
 // قرارداد تحویل کلید را می‌سنجد، نه نگاشت واقعی محتوا.

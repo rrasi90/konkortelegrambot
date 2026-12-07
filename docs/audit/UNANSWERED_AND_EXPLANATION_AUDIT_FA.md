@@ -237,7 +237,7 @@
 2. **دستهٔ `explanation_incorrect_or_conflicting` صفر است** چون تنها تناقض قابل‌تشخیص بدون مدل، تناقض عددی («گزینهٔ N صحیح است» با N متفاوت از کلید) است. توضیح علمی غلط ولی بدون تناقض عددی در این شمارش نمی‌آید.
 3. **۵۵ سؤال `not_measurable`** متن گزینه‌هایشان در بانک محتوایی نیست؛ دربارهٔ کیفیت توضیح آن‌ها هیچ ادعایی نشده است.
 4. **ممیزی حق نشر در این مرحله انجام نشده** و عمداً با وضعیت علمی مخلوط نشده است؛ همهٔ ۶٬۲۱۶ رکورد canonical همچنان `pending_review` هستند.
-5. تست‌های endpoint، PGlite/RLS و شبیه‌ساز آزمون (فازهای B5–B8 پرامپت جامع) در این مرحله اجرا نشده‌اند.
+5. تست‌های فازهای B5–B8 اجرا و تأیید شدند: وزن‌دهی Unknown ≠ Zero (`src/tests/v3/unknown-not-zero-weights.test.ts` — ۲۰ تست)، endpoint تحویل کلید (`apps/worker/tests/practice-answer-security.test.ts` و `question-key-delivery.test.ts`)، PGlite/RLS (`npm run test:db` — FRESH/LEDGER/RLS/INTEGRITY/BACKUP همه PASS) و شبیه‌ساز آزمون (`apps/worker/tests/exam-simulation.test.ts` — ۲۱ تست). B9 (متریک‌ها) با `metrics:check` تأیید شد.
 6. فیلد `explanation` فقط از بانک محتوایی خوانده می‌شود؛ متن توضیح داخل `client-bank-keys.server.ts` به‌عنوان منبع دوم استفاده نشده تا دو منبع حقیقت ساخته نشود.
 
 ---
