@@ -41,6 +41,9 @@ const OUT_DIR = 'content/audit';
 const OUT_FULL = `${OUT_DIR}/question-readiness.json`;
 const OUT_SUMMARY = `${OUT_DIR}/question-readiness-summary.json`;
 const OUT_EXCEPTIONS = `${OUT_DIR}/question-readiness-exceptions.jsonl`;
+const OUT_MISSION_FULL = `${OUT_DIR}/unanswered-and-explanation-audit.json`;
+const OUT_MISSION_SUMMARY = `${OUT_DIR}/unanswered-and-explanation-summary.json`;
+const OUT_MISSION_EXCEPTIONS = `${OUT_DIR}/unanswered-and-explanation-exceptions.jsonl`;
 
 /* ------------------------------------------------------------------ engine */
 // موتور صلاحیت همان کد تولیدی است، نه بازنویسی موازی. برای import فایل TS
@@ -62,6 +65,16 @@ try {
   console.error(String(error?.message ?? error));
   process.exit(2);
 }
+
+// طبقه‌بندی پاسخ/توضیح: یک منطق خالص و مشترک با تست‌ها (بدون منطق موازی).
+const {
+  scoreExplanation,
+  classifyQuestion,
+  RUBRIC_VERSION,
+  PRIMARY_STATUSES,
+  PROBLEM_STATUSES,
+  UNMEASURABLE_STATUS,
+} = await import('./lib/answer-explanation.mjs');
 
 /* ------------------------------------------------------------------- utils */
 async function readJson(rel, fallback = null) {
@@ -305,6 +318,27 @@ function auditRow(questionId) {
     issues.push('official_answer_non_primary_source');
   }
 
+  // کیفیت توضیح آموزشی: فقط از متن بانک محتوایی خوانده می‌شود. سؤالی که متنش در
+  // بانک نیست، دربارهٔ توضیح قابل داوری نیست و به‌جای حدس، not_measurable می‌گیرد.
+  const explanation = bank
+    ? scoreExplanation({ text: bank.explanation, correctOption, options })
+    : {
+        score: null,
+        kind: 'not_in_bank',
+        defects: ['explanation_not_measurable'],
+        chars: 0,
+        hasReasoning: false,
+        hasCalculation: false,
+        claimedOption: null,
+      };
+  const classification = classifyQuestion({
+    answerConcept,
+    correctOption,
+    keyIndexStatus,
+    answerIssues: issues,
+    explanation,
+  });
+
   // نگاشت درس/فصل.
   const nodeId = record?.nodeId ?? null;
   const mapStatus = map?.mappingStatus ?? (nodeId ? 'missing_record' : 'unmapped');
@@ -420,6 +454,9 @@ function auditRow(questionId) {
 
   const row = {
     questionId,
+    subject: bank?.courseSectionId ?? bank?.courseId ?? record?.courseId ?? null,
+    sourceQuestionRef: record?.source?.locator ?? record?.source?.reference ?? null,
+    bankQuestionRef: bank ? bank.__file : null,
     foundIn: {
       registry: Boolean(record),
       bank: bank ? bank.__file : null,
@@ -461,6 +498,15 @@ function auditRow(questionId) {
       servedToClient: Boolean(clientKey),
       issues,
     },
+    explanation: {
+      score: explanation.score,
+      kind: explanation.kind,
+      chars: explanation.chars,
+      defects: explanation.defects,
+    },
+    primaryStatus: classification.primaryStatus,
+    statusIssues: classification.statusIssues,
+    recommendedAction: classification.recommendedAction,
     mapping: {
       nodeId,
       chapterMapStatus: mapStatus,
@@ -534,6 +580,14 @@ function exportRow(row) {
       primaryChapterId: row.mapping.primaryChapterId,
       issues: row.mapping.issues,
     },
+    subject: row.subject,
+    explanation: {
+      score: row.explanation.score,
+      kind: row.explanation.kind,
+      defects: row.explanation.defects,
+    },
+    primaryStatus: row.primaryStatus,
+    recommendedAction: row.recommendedAction,
     rights: row.rights,
     eligibility: {
       practice: row.eligibility.practice.decision,
@@ -766,6 +820,77 @@ const releaseDecision = gateDefs.some((gate) => gate.status === 'fail')
     ? 'blocked_pending_review'
     : 'releasable';
 
+/* ------------------------------- answer & explanation classification views */
+// شمارش وضعیت اصلی: یک سؤال با چند issue فقط یک بار در این شمارش می‌آید.
+const statusCounts = Object.fromEntries(PRIMARY_STATUSES.map((status) => [status, 0]));
+statusCounts[UNMEASURABLE_STATUS] = 0;
+for (const row of rows) statusCounts[row.primaryStatus] = (statusCounts[row.primaryStatus] ?? 0) + 1;
+
+const levelStatusCounts = {};
+for (const level of ['master', 'doctorate', 'unknown']) {
+  levelStatusCounts[level] = Object.fromEntries(PRIMARY_STATUSES.map((status) => [status, 0]));
+  levelStatusCounts[level][UNMEASURABLE_STATUS] = 0;
+}
+for (const row of rows) {
+  const level = row.identity?.examLevel ?? 'unknown';
+  const bucket = levelStatusCounts[level] ?? levelStatusCounts.unknown;
+  bucket[row.primaryStatus] = (bucket[row.primaryStatus] ?? 0) + 1;
+}
+
+const yearStatusCounts = {};
+for (const row of rows) {
+  const year = String(row.identity?.examYear ?? 'unknown');
+  yearStatusCounts[year] ??= { total: 0 };
+  yearStatusCounts[year].total += 1;
+  yearStatusCounts[year][row.primaryStatus] = (yearStatusCounts[year][row.primaryStatus] ?? 0) + 1;
+}
+
+const rubricCounts = { 0: 0, 1: 0, 2: 0, 3: 0, unscored: 0 };
+for (const row of rows) {
+  const score = row.explanation.score;
+  if (score === null) rubricCounts.unscored += 1;
+  else rubricCounts[score] = (rubricCounts[score] ?? 0) + 1;
+}
+
+const explanationKindCounts = countBy(rows, (row) => row.explanation.kind);
+const explanationDefectCounts = (() => {
+  const counts = {};
+  for (const row of rows) {
+    for (const defect of row.explanation.defects) counts[defect] = (counts[defect] ?? 0) + 1;
+  }
+  return Object.fromEntries(Object.entries(counts).sort((a, b) => b[1] - a[1]));
+})();
+const statusIssueCounts = (() => {
+  const counts = {};
+  for (const row of rows) {
+    for (const issue of row.statusIssues) counts[issue] = (counts[issue] ?? 0) + 1;
+  }
+  return Object.fromEntries(Object.entries(counts).sort((a, b) => b[1] - a[1]));
+})();
+
+const measuredQuestionCount = rows.length - statusCounts[UNMEASURABLE_STATUS];
+const listOf = (status) => rows.filter((row) => row.primaryStatus === status).map((row) => row.questionId);
+const statusLists = Object.fromEntries(PRIMARY_STATUSES.map((status) => [status, listOf(status)]));
+statusLists[UNMEASURABLE_STATUS] = listOf(UNMEASURABLE_STATUS);
+
+const answerAndExplanation = {
+  rubricVersion: RUBRIC_VERSION,
+  rubricNote:
+    'صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.',
+  auditedQuestions: rows.length,
+  measuredQuestions: measuredQuestionCount,
+  healthyQuestions: statusCounts.complete,
+  problemQuestions: rows.length - statusCounts.complete,
+  unmeasurableQuestions: statusCounts[UNMEASURABLE_STATUS],
+  statusCounts,
+  rubricCounts,
+  explanationKindCounts,
+  explanationDefectCounts,
+  statusIssueCounts,
+  byLevel: levelStatusCounts,
+  byYear: yearStatusCounts,
+};
+
 const summary = {
   schema: 'question-readiness-audit-v1',
   source: 'scripts/audit/question-readiness.mjs',
@@ -860,6 +985,7 @@ const summary = {
     entries: keyOrphans,
     canaryIds,
   },
+  answerAndExplanation,
   releaseGate: {
     decision: releaseDecision,
     gates: gateDefs,
@@ -900,6 +1026,79 @@ for (const row of rows) {
   }
 }
 
+/* ------------------------- unanswered & explanation audit (mission scope) */
+// این خروجی فقط سؤال‌های مسئله‌دار را نگه می‌دارد؛ فهرست سؤال‌های سالم تولید نمی‌شود و
+// تعدادشان فقط به‌صورت یک عدد تجمیعی (`healthyQuestions`) گزارش می‌شود.
+const missionRow = (row) => ({
+  questionId: row.questionId,
+  degreeLevel: row.identity?.examLevel ?? null,
+  examYear: row.identity?.examYear ?? null,
+  examCode: row.identity?.bookletCode ?? null,
+  bookletId: row.identity?.bookletCode ?? null,
+  questionNumber: row.identity?.bookletQuestionNumber ?? null,
+  subject: row.subject,
+  primaryStatus: row.primaryStatus,
+  issues: row.statusIssues,
+  storedAnswer: row.answer.correctOption,
+  answerConcept: row.answer.concept,
+  answerSources: row.answer.evidence,
+  keyIndexStatus: row.answer.keyIndexStatus,
+  explanationScore: row.explanation.score,
+  explanationKind: row.explanation.kind,
+  explanationDefects: row.explanation.defects,
+  sourceQuestionRef: row.sourceQuestionRef,
+  bankQuestionRef: row.bankQuestionRef,
+  recommendedAction: row.recommendedAction,
+});
+
+const missionRows = rows
+  .filter((row) => row.primaryStatus !== 'complete')
+  .map(missionRow)
+  .sort((a, b) => a.primaryStatus.localeCompare(b.primaryStatus) || a.questionId.localeCompare(b.questionId));
+
+const missionDoc = {
+  schema: 'unanswered-and-explanation-audit-v1',
+  rubricVersion: RUBRIC_VERSION,
+  source: 'scripts/audit/question-readiness.mjs',
+  generatedAt: summary.generatedAt,
+  policy:
+    'هر سؤال یک وضعیت اصلی دارد؛ issueها جدا ثبت شده‌اند. وضعیت حقوق انتشار با وضعیت صحت علمی مخلوط نشده است.',
+  scope: {
+    auditedQuestions: rows.length,
+    measuredQuestions: measuredQuestionCount,
+    unmeasurableQuestions: statusCounts[UNMEASURABLE_STATUS],
+    healthyQuestions: statusCounts.complete,
+    problemQuestions: missionRows.length,
+  },
+  statusCounts,
+  rubricCounts,
+  explanationKindCounts,
+  explanationDefectCounts,
+  statusIssueCounts,
+  byLevel: levelStatusCounts,
+  byYear: yearStatusCounts,
+  lists: statusLists,
+  rows: missionRows,
+};
+
+const missionSummary = {
+  schema: 'unanswered-and-explanation-summary-v1',
+  rubricVersion: RUBRIC_VERSION,
+  source: 'scripts/audit/question-readiness.mjs',
+  generatedAt: summary.generatedAt,
+  scope: missionDoc.scope,
+  statusCounts,
+  rubricCounts,
+  explanationKindCounts,
+  explanationDefectCounts,
+  statusIssueCounts,
+  byLevel: levelStatusCounts,
+  listFiles: {
+    rows: 'content/audit/unanswered-and-explanation-audit.json',
+    exceptions: 'content/audit/unanswered-and-explanation-exceptions.jsonl',
+  },
+};
+
 /* -------------------------------------------------------------------- write */
 const fullDoc = {
   schema: 'question-readiness-rows-v1',
@@ -915,10 +1114,16 @@ if (mode === 'print') {
   await mkdir(outDir, { recursive: true });
   const exceptionsJsonl =
     exceptions.map((row) => JSON.stringify(deepSort(row))).join('\n') + (exceptions.length ? '\n' : '');
+  const missionExceptionsJsonl =
+    missionRows.map((row) => JSON.stringify(deepSort(row))).join('\n') +
+    (missionRows.length ? '\n' : '');
   const outputs = [
     [OUT_FULL, stableJson(fullDoc)],
     [OUT_SUMMARY, stableJson(summary)],
     [OUT_EXCEPTIONS, exceptionsJsonl],
+    [OUT_MISSION_FULL, stableJson(missionDoc)],
+    [OUT_MISSION_SUMMARY, stableJson(missionSummary)],
+    [OUT_MISSION_EXCEPTIONS, missionExceptionsJsonl],
   ];
   if (mode === 'check') {
     for (const [rel, expected] of outputs) {
@@ -928,7 +1133,9 @@ if (mode === 'print') {
     }
   } else {
     for (const [rel, content] of outputs) await writeFile(join(root, rel), content, 'utf8');
-    console.log(`wrote ${OUT_FULL}, ${OUT_SUMMARY}, ${OUT_EXCEPTIONS}`);
+    console.log(
+      `wrote ${OUT_FULL}, ${OUT_SUMMARY}, ${OUT_EXCEPTIONS}, ${OUT_MISSION_FULL}, ${OUT_MISSION_SUMMARY}, ${OUT_MISSION_EXCEPTIONS}`,
+    );
   }
   console.log(
     'summary',
