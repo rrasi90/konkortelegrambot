@@ -410,6 +410,7 @@ function auditRow(questionId) {
     correctOption,
     keyIndexStatus,
     answerIssues: issues,
+    answerDisposition: bank?.verificationStatus ?? null,
     contentOrigin: record?.contentOrigin ?? null,
     explanation,
   });
