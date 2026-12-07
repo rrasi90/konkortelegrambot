@@ -3688,19 +3688,27 @@
       "docxKey": 3,
       "previousKey": 4,
       "activeKeyBefore": 3,
-      "reviewedCorrectOption": null,
-      "disposition": "needs_manual_source",
-      "confidence": "low",
-      "rationale": "«رویکرد فرامبناگرا» اصطلاح خاص است؛ گام نخست بدون منبع اصلی آن قابل تثبیت نیست.",
+      "reviewedCorrectOption": 3,
+      "disposition": "adjudicated",
+      "confidence": "medium",
+      "rationale": "در منبع درسی «نکات تکمیلی مدیریت اسلامی» (بسته DLM، بخش سطح‌بندی علم دینی، صفحهٔ چاپی ۸) برای رویکرد فرامبناگرا صریحاً «نقد دنیای مدرن» را به‌عنوان گام اول و نقطهٔ عزیمت مشترک معرفی می‌کند. این عبارت با گزینهٔ ۳ سؤال ۳۳ دفترچه 820A منطبق است. همان صفحه در ادامه گام‌های بعدی را اخذ آموزه‌های متن دینی به‌عنوان پیش‌فرض، طرح فرضیه و حمایت شواهد تجربی می‌داند. چون منبع، جزوهٔ آموزشی ثانویه است و نه متن اصلی طراح، کلید به‌صورت پاسخ مشتق‌شده با اطمینان متوسط ثبت می‌شود، نه کلید رسمی مستقل.",
       "evidence": {
         "basis": {
-          "type": "primary_source_required",
-          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+          "type": "secondary_course_text_matching_exact_concept",
+          "description": "The cited course note explicitly names critique of the modern world as the first step/shared point of departure in trans-foundational approaches."
         },
-        "references": []
+        "references": [
+          {
+            "title": "DLM Group — Takmili Islam 1400, Part 01, printed page 8",
+            "url": "https://www.dlmgroup.ir/static/Nokate_Takmili/Modiriat/modiriat_islami/Takmili_Islam_1400_DLMgroup_Part_01.pdf#page=8"
+          }
+        ]
       },
-      "runtimeAction": "leave_key_unchanged_flag_for_review",
-      "runtimeKeyChanged": false
+      "runtimeAction": "apply_derived_answer",
+      "runtimeKeyChanged": false,
+      "explanation": "پاسخ تحلیلی: گزینهٔ ۳ «نقد دنیای مدرن». در رویکرد فرامبناگرا، گام نخست و نقطهٔ عزیمت مشترک، نقد جهان مدرن و مفروضات معرفتی آن است. این مرحله چارچوبی برای بازخوانی رابطهٔ علم، عالم و منابع دینی فراهم می‌کند. سپس آموزه‌های متن دینی به‌عنوان پیش‌فرض در نظر گرفته می‌شوند، فرضیه در قلمرو علمی طرح می‌شود و شواهد تجربی از آن پشتیبانی می‌کنند. گزینهٔ ۱ دربارهٔ اصلاح مبانی و پیش‌فرض‌های دینی و گزینهٔ ۲ دربارهٔ توسعهٔ روش‌ها، در این منبع در شمار ویژگی‌های رویکرد مبناگرا یا مراحل بعدی‌اند؛ گزینهٔ ۴ نیز اصلاح غایت علم را بیان می‌کند، نه نخستین گام مشترک رویکرد فرامبناگرا. منبع: بستهٔ نکات تکمیلی مدیریت اسلامی DLM، صفحهٔ چاپی ۸، بخش «سطح‌بندی علم دینی». وضعیت: پاسخ مشتق‌شده با اطمینان متوسط؛ نه کلید رسمی مستقل.",
+      "verificationStatus": "derived_needs_review",
+      "reviewStatus": "needs_review"
     },
     {
       "id": "q.phd2162.1404.820A.34",
