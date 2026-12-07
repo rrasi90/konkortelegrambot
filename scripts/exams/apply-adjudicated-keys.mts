@@ -1,0 +1,124 @@
+/**
+ * اعمال کلیدهای بازداوری‌شدهٔ ۲۰۲۶-۱۲-۰۱ روی بانک محتوایی.
+ *
+ * چرا این اسکریپت لازم است: گزارش `adjudicated-docx-conflicts-2026-12-01.json`
+ * ۹۹ کلید را با استدلال بازداوری کرد و ۳۸ مورد را برای اجرا علامت زد
+ * (`runtimeKeysToUpdate: 38`). آن مقدارها فقط در رجیستری سرو‌شده اعمال شدند و
+ * بانک محتوایی (`content/questions/bank-*.json`) دست‌نخورده ماند؛ نتیجه این شد
+ * که ابزار ممیزی همان ۳۸ سؤال را «کلید کلاینت با شاهد بانک نمی‌خواند» گزارش کند.
+ * این اسکریپت همان تصمیم ثبت‌شده را روی بانک اجرا می‌کند.
+ *
+ * قواعد سخت:
+ *   - فقط `disposition === 'adjudicated'` اعمال می‌شود.
+ *   - `question_defective` و `needs_manual_source` با کلید حدسی پر نمی‌شوند.
+ *   - شمارهٔ گزینه در گزارش یک‌مبنا و `correctOption` بانک صفرمبناست.
+ *   - متن توضیح، تصمیم، منبع جدول Word و کلید پیشین را برای audit trail نگه می‌دارد.
+ *   - اجرای دوباره بی‌اثر است (idempotent) و `--check` فقط drift را گزارش می‌کند.
+ *
+ * اجرا:
+ *   node --import tsx scripts/exams/apply-adjudicated-keys.mts          # اعمال
+ *   node --import tsx scripts/exams/apply-adjudicated-keys.mts --check  # فقط بررسی
+ */
+import { readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+const ledgerPath = join(root, 'content', 'exam-key-evidence', 'adjudicated-docx-conflicts-2026-12-01.json');
+
+interface LedgerItem {
+  id: string;
+  questionNumber?: number;
+  docxKey?: number | null;
+  previousKey?: number | null;
+  reviewedCorrectOption?: number | null;
+  disposition: 'adjudicated' | 'question_defective' | 'needs_manual_source' | string;
+  rationale?: string;
+}
+
+interface BankRow {
+  id: string;
+  options?: string[];
+  correctOption?: number;
+  explanation?: string;
+}
+
+interface BankFile {
+  questions?: BankRow[];
+}
+
+const banks = ['arshad', 'phd'] as const;
+const explainMarker = 'کلید بازداوری ۲۰۲۶-۱۲-۰۱';
+
+/** متن توضیح با provenance کامل و بدون حذف سابقهٔ کلید. */
+function adjudicatedExplanation(item: LedgerItem): string {
+  const parts = [`${explainMarker} (docx-key-table-vs-evidence-registered): ${item.rationale ?? 'بدون استدلال ثبت‌شده'}`];
+  if (item.docxKey) parts.push(`کلید جدول Word: گزینهٔ ${item.docxKey}`);
+  if (item.previousKey) parts.push(`کلید پیشین بانک: گزینهٔ ${item.previousKey}`);
+  parts.push(`این پاسخ کلید رسمی نیست و از بازداوری مستقل با استدلال آمده است.`);
+  return `${parts.join('؛ ')}.`;
+}
+
+function main() {
+  const checkOnly = process.argv.includes('--check');
+  const ledger = JSON.parse(readFileSync(ledgerPath, 'utf8')) as { items: LedgerItem[] };
+  const adjudicated = ledger.items.filter((item) => item.disposition === 'adjudicated');
+
+  let changed = 0;
+  let alreadyApplied = 0;
+  const problems: string[] = [];
+  const drift: string[] = [];
+
+  for (const bank of banks) {
+    const path = join(root, 'content', 'questions', `bank-official_traced_${bank}.json`);
+    const raw = readFileSync(path, 'utf8');
+    const doc = JSON.parse(raw) as BankFile;
+    const rows = doc.questions ?? [];
+    const byId = new Map(rows.map((row) => [row.id, row]));
+    let bankChanged = 0;
+
+    for (const item of adjudicated) {
+      const row = byId.get(item.id);
+      if (!row) continue;
+      const options = row.options ?? [];
+      const reviewed = item.reviewedCorrectOption;
+      if (typeof reviewed !== 'number' || reviewed < 1 || reviewed > options.length) {
+        problems.push(`${item.id}: reviewedCorrectOption خارج از بازه (${String(reviewed)} / ${options.length})`);
+        continue;
+      }
+      const target = reviewed - 1;
+      const expectedExplanation = adjudicatedExplanation(item);
+
+      if (row.correctOption === target && row.explanation === expectedExplanation) {
+        alreadyApplied += 1;
+        continue;
+      }
+      drift.push(`${item.id}: بانک ${String(row.correctOption)} → بازداوری ${target}`);
+      if (checkOnly) continue;
+      row.correctOption = target;
+      row.explanation = expectedExplanation;
+      bankChanged += 1;
+    }
+
+    if (bankChanged > 0) {
+      const next = `${JSON.stringify(doc, null, 2)}\n`;
+      writeFileSync(path, next, 'utf8');
+      console.log(`updated content/questions/bank-official_traced_${bank}.json (+${bankChanged} key)`);
+    }
+    changed += bankChanged;
+  }
+
+  console.log(
+    `adjudicated items: ${adjudicated.length} | applied now: ${changed} | already matching: ${alreadyApplied} | invalid: ${problems.length}`,
+  );
+  for (const problem of problems) console.log(`PROBLEM ${problem}`);
+
+  if (checkOnly && drift.length > 0) {
+    console.error(`DRIFT: ${drift.length} کلید بانک با گزارش بازداوری یکی نیست`);
+    for (const line of drift.slice(0, 10)) console.error(`  ${line}`);
+    process.exitCode = 1;
+  }
+  if (problems.length > 0) process.exitCode = 1;
+}
+
+main();

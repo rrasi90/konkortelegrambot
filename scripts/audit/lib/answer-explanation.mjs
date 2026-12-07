@@ -271,11 +271,14 @@ export function classifyQuestion({ answerConcept, correctOption, keyIndexStatus,
     'key_disputed',
     'client_key_differs_from_evidence',
     'derived_overridden_by_official',
+    'derived_key_conflict',
+    'adjudicated_needs_manual_source',
   ]);
   const defects = new Set([
     'source_confirmed_option_defect',
     'duplicate_options',
     'empty_option_text',
+    'adjudicated_question_defective',
   ]);
   const optionCountDefect = issues.some((issue) => /^option_count_\d+$/.test(issue));
   const contradictory = explanation?.defects?.includes('explanation_contradicts_answer') ?? false;
@@ -285,7 +288,7 @@ export function classifyQuestion({ answerConcept, correctOption, keyIndexStatus,
     correctOption !== null &&
     keyIndexStatus === 'valid';
 
-  if (answerConcept === 'unknown' || correctOption === null) {
+  if (answerConcept === 'unknown' || (correctOption === null && !issues.some((issue) => conflicts.has(issue)))) {
     return { primaryStatus: 'missing_answer', statusIssues: issues, recommendedAction: 'research_answer_from_primary_source' };
   }
   // متن سؤال در بانک محتوایی نیست: پاسخ قابل داوری است اما کیفیت توضیح نه.
@@ -298,6 +301,14 @@ export function classifyQuestion({ answerConcept, correctOption, keyIndexStatus,
   }
   if (keyIndexStatus === 'out_of_range' || issues.includes('key_out_of_range')) {
     return { primaryStatus: 'missing_answer', statusIssues: issues, recommendedAction: 'repair_key_index' };
+  }
+  // حکم «سؤال نقص‌دار» بیش از تعارض کلید خاص است: دادهٔ سؤال برای داوری کافی نیست.
+  if (issues.includes('adjudicated_question_defective')) {
+    return {
+      primaryStatus: 'answer_incorrect_or_invalid',
+      statusIssues: issues,
+      recommendedAction: 'repair_source_question',
+    };
   }
   if (issues.some((issue) => conflicts.has(issue))) {
     return { primaryStatus: 'answer_conflict', statusIssues: issues, recommendedAction: 'adjudicate_conflicting_keys' };

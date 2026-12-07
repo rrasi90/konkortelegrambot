@@ -213,6 +213,43 @@ const keyDebt = await readJson('content/exam-key-evidence/key-debt-baseline.json
   missingServerKeys: {},
 });
 const disputedIds = new Set(Array.isArray(keyStatus.disputed) ? keyStatus.disputed : []);
+// تصمیم‌های بازداوری‌شده یک ورودی درجه‌یک ممیزی‌اند: کلیدی که با استدلال بازداوری
+// شده است نباید دوباره «تعارض حل‌نشده» شمرده شود، و کلید جدول Word که با آن
+// اختلاف دارد نباید با ترتیب فایل برنده شود.
+const ADJUDICATION_FILE = 'adjudicated-docx-conflicts-2026-12-01.json';
+const adjudicationLedger = await readJson(`content/exam-key-evidence/${ADJUDICATION_FILE}`, { items: [] });
+const adjudicationById = new Map();
+for (const item of adjudicationLedger.items ?? []) {
+  if (!item?.id) continue;
+  adjudicationById.set(item.id, {
+    status: item.disposition ?? 'unknown',
+    kind: 'independent',
+    option: typeof item.reviewedCorrectOption === 'number' ? item.reviewedCorrectOption - 1 : null,
+    rationale: item.rationale ?? null,
+    confidence: item.confidence ?? null,
+    file: ADJUDICATION_FILE,
+  });
+}
+// تصمیم مالک دربارهٔ اختلاف جدول Word با شاهد بازیابی‌شدهٔ قبلی: برای verdictهای
+// docx_key و bank_correct، کلید جدول Word مبناست و اختلاف حل‌شده است. verdict
+// needs_booklet_review حل‌نشده می‌ماند. شمارهٔ گزینه در این گزارش یک‌مبناست.
+const KNOWN_CONFLICTS_FILE = 'known-key-conflicts.json';
+const knownKeyConflicts = await readJson(`content/exam-key-evidence/${KNOWN_CONFLICTS_FILE}`, { conflicts: [] });
+for (const item of knownKeyConflicts.conflicts ?? []) {
+  if (!item?.id || adjudicationById.has(item.id)) continue;
+  const resolvedByOwner = item.verdict === 'docx_key' || item.verdict === 'bank_correct';
+  if (!resolvedByOwner || !Number.isInteger(item.bankKey)) continue;
+  // این گزارش کلید تازه نمی‌سازد: فقط می‌گوید اختلاف شاهدها قبلاً داوری شده است.
+  // مقدار bankKey در آن با بانک هم‌خوان نیست، پس هیچ گزینه‌ای از آن بازنویسی نمی‌شود.
+  adjudicationById.set(item.id, {
+    status: 'dispute_resolved',
+    kind: 'owner_decision',
+    option: null,
+    rationale: item.reason ?? null,
+    confidence: 'owner_decision',
+    file: KNOWN_CONFLICTS_FILE,
+  });
+}
 const sourceDefectIds = new Set(
   Array.isArray(keyStatus.sourceConfirmedOptionDefects) ? keyStatus.sourceConfirmedOptionDefects : [],
 );
@@ -259,12 +296,35 @@ function auditRow(questionId) {
     typeof bank?.correctOption === 'number' && Number.isInteger(bank.correctOption) ? bank.correctOption : null;
   const officialOptions = officialEvidence.map((entry) => entry.option).filter((v) => v !== null);
   const derivedOptions = derivedEvidence.map((entry) => entry.option).filter((v) => v !== null);
-  const correctOption = officialOptions[0] ?? derivedOptions[0] ?? bankOption ?? clientKey?.correctOption ?? null;
+  const distinctOfficial = [...new Set(officialOptions)];
+  const distinctDerived = [...new Set(derivedOptions)];
+  const adjudication = adjudicationById.get(questionId) ?? null;
+  const adjudicatedResolved =
+    adjudication?.status === 'adjudicated' && Number.isInteger(adjudication.option);
+  // اختلافی که سند داوری مالک آن را حل کرده، ولی کلید تازه‌ای نساخته است.
+  const disputeResolved = adjudication?.status === 'dispute_resolved';
+
+  // ترتیب حقیقت: تصمیم بازداوری‌شده > شاهد رسمی یکتا > شاهد مشتق یکتا > بانک > کلید کلاینت.
+  // اگر شاهدهای هم‌تراز بیش از یک مقدار بدهند، هیچ‌کدام «برنده» نیست و correctOption
+  // null می‌ماند تا تعارض با داوری صریح حل شود، نه با ترتیب فایل.
+  let correctOption = null;
+  if (adjudicatedResolved) correctOption = adjudication.option;
+  else if (distinctOfficial.length === 1) correctOption = distinctOfficial[0];
+  else if (distinctOfficial.length > 1) correctOption = null;
+  else if (distinctDerived.length === 1) correctOption = distinctDerived[0];
+  else if (distinctDerived.length > 1) correctOption = null;
+  else if (bankOption !== null) correctOption = bankOption;
+  else if (clientKey) correctOption = clientKey.correctOption;
 
   const issues = [];
   let answerConcept = 'unknown';
   let answerReason = 'no_key_evidence';
-  if (officialOptions.length > 0) {
+  if (adjudicatedResolved) {
+    // تصمیم مستقل، کلید جدید می‌سازد و «مشتق» است؛ تصمیم مالک فقط اختلاف جدول
+    // Word با شاهد قدیمی را حل می‌کند و برچسب رسمی را پایین نمی‌آورد.
+    answerConcept = adjudication.kind === 'independent' ? 'derived' : officialOptions.length > 0 ? 'official' : 'derived';
+    answerReason = `adjudication_ledger:${adjudication.file}`;
+  } else if (officialOptions.length > 0) {
     answerConcept = 'official';
     answerReason = 'server_official_key_file';
   } else if (derivedOptions.length > 0) {
@@ -275,18 +335,27 @@ function auditRow(questionId) {
     answerReason = clientKey ? 'served_without_key_evidence' : 'bank_option_without_key_evidence';
   }
 
-  // تعارض داخلی شاهدها: یک شناسه با دو مقدار مختلف در فایل‌های رسمی.
-  const distinctOfficial = [...new Set(officialOptions)];
-  if (distinctOfficial.length > 1) issues.push('official_key_conflict');
-  if (officialOptions.length > 0 && bankOption !== null && !officialOptions.includes(bankOption)) {
-    issues.push('official_vs_bank_conflict');
+  const bankVsOfficial =
+    officialOptions.length > 0 && bankOption !== null && !officialOptions.includes(bankOption);
+  const clientVsResolved =
+    clientKey && correctOption !== null && clientKey.correctOption !== correctOption;
+
+  if (adjudicatedResolved) {
+    // اختلاف‌هایی که با تصمیم مستند حل شده‌اند به‌عنوان شاهد ثبت می‌شوند، نه blocker.
+    if (distinctOfficial.length > 1 || bankVsOfficial || clientVsResolved) {
+      issues.push('adjudicated_supersedes_conflicting_evidence');
+    }
+  } else {
+    if (distinctOfficial.length > 1) issues.push('official_key_conflict');
+    if (bankVsOfficial) issues.push('official_vs_bank_conflict');
+    if (distinctDerived.length > 1 && officialOptions.length === 0) issues.push('derived_key_conflict');
+    if (derivedOptions.length > 0 && officialOptions.length > 0 && !derivedOptions.includes(officialOptions[0])) {
+      issues.push('derived_overridden_by_official');
+    }
+    if (clientVsResolved) issues.push('client_key_differs_from_evidence');
   }
-  if (derivedOptions.length > 0 && officialOptions.length > 0 && !derivedOptions.includes(officialOptions[0])) {
-    issues.push('derived_overridden_by_official');
-  }
-  if (clientKey && correctOption !== null && clientKey.correctOption !== correctOption) {
-    issues.push('client_key_differs_from_evidence');
-  }
+  if (adjudication?.status === 'question_defective') issues.push('adjudicated_question_defective');
+  if (adjudication?.status === 'needs_manual_source') issues.push('adjudicated_needs_manual_source');
 
   // اعتبار اندیس کلید نسبت به گزینه‌های همان سؤال.
   let keyIndexStatus = 'not_applicable';
@@ -311,7 +380,9 @@ function auditRow(questionId) {
     if (normalized.some((text) => text.length === 0)) issues.push('empty_option_text');
   }
   if (sourceDefectIds.has(questionId)) issues.push('source_confirmed_option_defect');
-  if (disputedIds.has(questionId)) issues.push('key_disputed');
+  if (disputedIds.has(questionId) && !adjudicatedResolved && !disputeResolved) {
+    issues.push('key_disputed');
+  }
   // کلید از فایل رسمی آمده اما خود رکورد منبع اولیه ندارد؛ «official» ادعای پاسخ
   // است و باید با شاهد اولیه پشتیبانی شود، وگرنه فقط pending است.
   if (officialEvidence.length > 0 && sourceGrade !== 'primary') {
@@ -494,7 +565,10 @@ function auditRow(questionId) {
       correctOption,
       optionCount: options ? options.length : null,
       keyIndexStatus,
-      evidence: [...officialEvidence, ...derivedEvidence].map((entry) => entry.file),
+      evidence: [
+        ...(adjudicatedResolved || disputeResolved ? [`adjudication:${adjudication.file}#${questionId}`] : []),
+        ...[...officialEvidence, ...derivedEvidence].map((entry) => entry.file),
+      ],
       servedToClient: Boolean(clientKey),
       issues,
     },
