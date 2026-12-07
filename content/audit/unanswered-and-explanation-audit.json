@@ -16,9 +16,9 @@
       "answer_conflict": 6,
       "answer_incorrect_or_invalid": 17,
       "answer_unverified": 1,
-      "complete": 150,
+      "complete": 166,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 4254,
+      "explanation_insufficient": 4238,
       "explanation_missing": 52,
       "missing_answer": 0,
       "not_measurable": 0,
@@ -103,16 +103,16 @@
     "1400": {
       "answer_conflict": 1,
       "answer_unverified": 1,
-      "complete": 3,
-      "explanation_insufficient": 410,
+      "complete": 13,
+      "explanation_insufficient": 400,
       "explanation_missing": 41,
       "total": 456
     },
     "1401": {
       "answer_incorrect_or_invalid": 2,
       "answer_unverified": 2,
-      "complete": 4,
-      "explanation_insufficient": 448,
+      "complete": 10,
+      "explanation_insufficient": 442,
       "total": 456
     },
     "1402": {
@@ -151,18 +151,18 @@
   },
   "explanationDefectCounts": {
     "explanation_empty": 79,
-    "explanation_is_key_provenance": 5434,
-    "explanation_no_option_analysis": 5885,
+    "explanation_is_key_provenance": 5418,
+    "explanation_no_option_analysis": 5869,
     "explanation_no_reasoning": 3844,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 79,
-    "key_provenance": 5434,
+    "key_provenance": 5418,
     "not_in_bank": 55,
     "partial": 65,
     "shallow": 408,
-    "structured": 655
+    "structured": 671
   },
   "generatedAt": "2026-12-07T20:58:00.472Z",
   "lists": {
@@ -387,13 +387,29 @@
       "q.k1399.4",
       "q.k1399.5",
       "q.k1399.6",
+      "q.k1400.1",
+      "q.k1400.10",
       "q.k1400.180",
+      "q.k1400.2",
       "q.k1400.293",
+      "q.k1400.3",
+      "q.k1400.4",
+      "q.k1400.5",
+      "q.k1400.6",
+      "q.k1400.7",
+      "q.k1400.8",
+      "q.k1400.9",
       "q.k1400.96",
+      "q.k1401.1",
       "q.k1401.101",
       "q.k1401.148",
       "q.k1401.151",
       "q.k1401.166",
+      "q.k1401.2",
+      "q.k1401.3",
+      "q.k1401.4",
+      "q.k1401.5",
+      "q.k1401.6",
       "q.k1403.179",
       "q.k1403.186",
       "q.k1403.204",
@@ -3480,8 +3496,6 @@
       "q.k1399.97",
       "q.k1399.98",
       "q.k1399.99",
-      "q.k1400.1",
-      "q.k1400.10",
       "q.k1400.100",
       "q.k1400.101",
       "q.k1400.102",
@@ -3590,7 +3604,6 @@
       "q.k1400.197",
       "q.k1400.198",
       "q.k1400.199",
-      "q.k1400.2",
       "q.k1400.20",
       "q.k1400.200",
       "q.k1400.201",
@@ -3655,7 +3668,6 @@
       "q.k1400.283",
       "q.k1400.284",
       "q.k1400.29",
-      "q.k1400.3",
       "q.k1400.30",
       "q.k1400.31",
       "q.k1400.32",
@@ -3666,7 +3678,6 @@
       "q.k1400.37",
       "q.k1400.38",
       "q.k1400.39",
-      "q.k1400.4",
       "q.k1400.40",
       "q.k1400.41",
       "q.k1400.42",
@@ -3677,7 +3688,6 @@
       "q.k1400.47",
       "q.k1400.48",
       "q.k1400.49",
-      "q.k1400.5",
       "q.k1400.50",
       "q.k1400.51",
       "q.k1400.52",
@@ -3687,7 +3697,6 @@
       "q.k1400.57",
       "q.k1400.58",
       "q.k1400.59",
-      "q.k1400.6",
       "q.k1400.60",
       "q.k1400.61",
       "q.k1400.62",
@@ -3698,7 +3707,6 @@
       "q.k1400.67",
       "q.k1400.68",
       "q.k1400.69",
-      "q.k1400.7",
       "q.k1400.70",
       "q.k1400.71",
       "q.k1400.72",
@@ -3709,7 +3717,6 @@
       "q.k1400.77",
       "q.k1400.78",
       "q.k1400.79",
-      "q.k1400.8",
       "q.k1400.80",
       "q.k1400.81",
       "q.k1400.82",
@@ -3720,7 +3727,6 @@
       "q.k1400.87",
       "q.k1400.88",
       "q.k1400.89",
-      "q.k1400.9",
       "q.k1400.90",
       "q.k1400.91",
       "q.k1400.92",
@@ -3730,7 +3736,6 @@
       "q.k1400.97",
       "q.k1400.98",
       "q.k1400.99",
-      "q.k1401.1",
       "q.k1401.10",
       "q.k1401.100",
       "q.k1401.102",
@@ -3837,7 +3842,6 @@
       "q.k1401.197",
       "q.k1401.198",
       "q.k1401.199",
-      "q.k1401.2",
       "q.k1401.20",
       "q.k1401.200",
       "q.k1401.201",
@@ -3943,7 +3947,6 @@
       "q.k1401.293",
       "q.k1401.294",
       "q.k1401.295",
-      "q.k1401.3",
       "q.k1401.30",
       "q.k1401.31",
       "q.k1401.32",
@@ -3954,7 +3957,6 @@
       "q.k1401.37",
       "q.k1401.38",
       "q.k1401.39",
-      "q.k1401.4",
       "q.k1401.40",
       "q.k1401.41",
       "q.k1401.42",
@@ -3965,7 +3967,6 @@
       "q.k1401.47",
       "q.k1401.48",
       "q.k1401.49",
-      "q.k1401.5",
       "q.k1401.50",
       "q.k1401.51",
       "q.k1401.52",
@@ -3975,7 +3976,6 @@
       "q.k1401.57",
       "q.k1401.58",
       "q.k1401.59",
-      "q.k1401.6",
       "q.k1401.60",
       "q.k1401.62",
       "q.k1401.63",
@@ -78610,58 +78610,6 @@
       "examYear": 1400,
       "explanationDefects": [
         "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.1",
-      "questionNumber": 1,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 2,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.10",
-      "questionNumber": 10,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 0,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
         "explanation_no_reasoning",
         "explanation_no_option_analysis"
       ],
@@ -81550,32 +81498,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.2",
-      "questionNumber": 2,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 0,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1400.20",
       "questionNumber": 20,
       "recommendedAction": "expand_explanation",
@@ -83293,32 +83215,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.3",
-      "questionNumber": 3,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 3,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1400.30",
       "questionNumber": 30,
       "recommendedAction": "expand_explanation",
@@ -83561,32 +83457,6 @@
       "sourceQuestionRef": "master:1400#716C",
       "storedAnswer": 2,
       "subject": "islamic"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.4",
-      "questionNumber": 4,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 2,
-      "subject": "english"
     },
     {
       "answerConcept": "official",
@@ -83867,32 +83737,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.5",
-      "questionNumber": 5,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 1,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1400.50",
       "questionNumber": 50,
       "recommendedAction": "expand_explanation",
@@ -84109,32 +83953,6 @@
       "sourceQuestionRef": "master:1400#716C",
       "storedAnswer": 0,
       "subject": "math_stats"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.6",
-      "questionNumber": 6,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 0,
-      "subject": "english"
     },
     {
       "answerConcept": "official",
@@ -84416,32 +84234,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.7",
-      "questionNumber": 7,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 2,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1400.70",
       "questionNumber": 70,
       "recommendedAction": "expand_explanation",
@@ -84684,32 +84476,6 @@
       "sourceQuestionRef": "master:1400#716C",
       "storedAnswer": 0,
       "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.8",
-      "questionNumber": 8,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 1,
-      "subject": "english"
     },
     {
       "answerConcept": "official",
@@ -84988,32 +84754,6 @@
     {
       "answerConcept": "official",
       "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1400,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1400.9",
-      "questionNumber": 9,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1400#716C",
-      "storedAnswer": 3,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
         "exam-docx-keys.json",
         "exam-persian-keys.json"
       ],
@@ -85259,32 +84999,6 @@
       "sourceQuestionRef": "master:1400#716C",
       "storedAnswer": 2,
       "subject": "economics"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "517A",
-      "degreeLevel": "master",
-      "examCode": "517A",
-      "examYear": 1401,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1401.1",
-      "questionNumber": 1,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1401#517A",
-      "storedAnswer": 3,
-      "subject": "english"
     },
     {
       "answerConcept": "official",
@@ -88113,32 +87827,6 @@
       "sourceQuestionRef": "master:1401#517A",
       "storedAnswer": 3,
       "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "517A",
-      "degreeLevel": "master",
-      "examCode": "517A",
-      "examYear": 1401,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1401.2",
-      "questionNumber": 2,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1401#517A",
-      "storedAnswer": 1,
-      "subject": "english"
     },
     {
       "answerConcept": "official",
@@ -90998,32 +90686,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1401.3",
-      "questionNumber": 3,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1401#517A",
-      "storedAnswer": 2,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "517A",
-      "degreeLevel": "master",
-      "examCode": "517A",
-      "examYear": 1401,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1401.30",
       "questionNumber": 30,
       "recommendedAction": "expand_explanation",
@@ -91270,32 +90932,6 @@
       "sourceQuestionRef": "master:1401#517A",
       "storedAnswer": 2,
       "subject": "islamic"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "517A",
-      "degreeLevel": "master",
-      "examCode": "517A",
-      "examYear": 1401,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1401.4",
-      "questionNumber": 4,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1401#517A",
-      "storedAnswer": 3,
-      "subject": "english"
     },
     {
       "answerConcept": "official",
@@ -91580,32 +91216,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1401.5",
-      "questionNumber": 5,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1401#517A",
-      "storedAnswer": 0,
-      "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "517A",
-      "degreeLevel": "master",
-      "examCode": "517A",
-      "examYear": 1401,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1401.50",
       "questionNumber": 50,
       "recommendedAction": "expand_explanation",
@@ -91820,32 +91430,6 @@
       "sourceQuestionRef": "master:1401#517A",
       "storedAnswer": 1,
       "subject": "math_stats"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "517A",
-      "degreeLevel": "master",
-      "examCode": "517A",
-      "examYear": 1401,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1401.6",
-      "questionNumber": 6,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1401#517A",
-      "storedAnswer": 2,
-      "subject": "english"
     },
     {
       "answerConcept": "official",
@@ -159445,9 +159029,9 @@
   ],
   "rubricCounts": {
     "0": 79,
-    "1": 5842,
+    "1": 5826,
     "2": 65,
-    "3": 655,
+    "3": 671,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -159455,10 +159039,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 618,
+    "healthyQuestions": 634,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 5701,
+    "problemQuestions": 5685,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -159466,9 +159050,9 @@
     "answer_conflict": 13,
     "answer_incorrect_or_invalid": 22,
     "answer_unverified": 50,
-    "complete": 618,
+    "complete": 634,
     "explanation_incorrect_or_conflicting": 0,
-    "explanation_insufficient": 5520,
+    "explanation_insufficient": 5504,
     "explanation_missing": 79,
     "missing_answer": 17,
     "not_measurable": 0,
