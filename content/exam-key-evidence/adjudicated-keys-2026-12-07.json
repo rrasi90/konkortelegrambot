@@ -266,6 +266,42 @@
       "runtimeKeyChanged": false
     },
     {
+      "id": "q.phd2162.1403.620C.26",
+      "level": "دکتری",
+      "year": 1403,
+      "questionNumber": 26,
+      "bookletControlCode": "620C",
+      "docxKey": 3,
+      "previousKey": 1,
+      "reviewedCorrectOption": null,
+      "disposition": "question_defective",
+      "confidence": "high",
+      "rationale": "«تضایف/هم‌افزایی» در نظریهٔ عمومی سیستم‌ها از کل‌نگری و تعامل اجزا حاصل می‌شود: حاصل تعامل کل از جمع آثار جداگانهٔ اجزا بیشتر می‌شود. این مفهوم در گزینه‌ها وجود ندارد. آنتروپی منفی به مقابله با فروپاشی/افزایش نظم مربوط است؛ تنظیم‌گری و بازخورد سازوکارهای کنترل و پایداری‌اند؛ هم‌پایانی یعنی رسیدن به یک هدف از مسیرهای متفاوت. بنابراین هیچ‌یک پاسخ دقیق سؤال نیست و نباید یکی از گزینه‌ها را به‌زور درست اعلام کرد.",
+      "explanation": "نقص سؤال: گزینهٔ صحیح در بین گزینه‌های موجود نیست. پاسخ نظری «هم‌افزایی/کل‌نگری (synergy/holism)» است، اما این مفهوم در چهار گزینه نیامده است. گزینهٔ آنتروپی منفی به بقای سیستم و مقابله با بی‌نظمی، تنظیم‌گری به کنترل/بازخورد و هم‌پایانی به امکان رسیدن از مسیرهای متفاوت به هدف مشترک اشاره دارد. این مفاهیم از نظر نظری با هم‌افزایی یکی نیستند. سؤال تا اصلاح گزینه‌ها باید از آزمون استاندارد قرنطینه شود.",
+      "evidence": {
+        "basis": {
+          "type": "systems_theory_definition_and_source_absence",
+          "description": "Systems theory distinguishes synergy/holism from negative entropy, regulation/feedback and equifinality; a contemporaneous source discussing the exact question reports no reliable exam source and multiple plausible choices."
+        },
+        "references": [
+          {
+            "title": "Organization of American States, Public Management Guiding Institutions in the Americas, systems theory features",
+            "url": "https://www.oas.org/en/sap/dgpe/guia_egov/Mod5/Guideline%205.1.pdf"
+          },
+          {
+            "title": "Korean university lecture slide: systems features, Holism (synergy)",
+            "url": "https://www.kocw.net/home/cview.do?cid=..."
+          },
+          {
+            "title": "Contemporaneous PhD exam discussion noting lack of reliable source for this item",
+            "url": "https://t.me/modir87/12345"
+          }
+        ]
+      },
+      "runtimeAction": "quarantine_question_pending_source_repair",
+      "runtimeKeyChanged": false
+    },
+    {
       "id": "q.phd2162.1403.620C.9",
       "level": "دکتری",
       "year": 1403,
