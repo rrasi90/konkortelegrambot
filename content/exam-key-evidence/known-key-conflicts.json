@@ -469,10 +469,10 @@
       "number": 79,
       "bankKey": 2,
       "officialKey": 3,
-      "verdict": "docx_key",
-      "reason": "جدول کلید رسمی فایل Word مالک گزینهٔ 2 و شاهد بازیابی‌شدهٔ قبلی گزینهٔ 3 است؛ طبق تصمیم مالک (۱۴۰۵/۰۹) متن و کلید docx مبناست و اختلاف برای داوری آینده ثبت می‌ماند.",
-      "officialKeyStatus": "unknown",
-      "evidenceNote": "مقابلهٔ جدول کلید docx با answers-by-year.json در import-report همین ورود ثبت شده است."
+      "verdict": "adjudicated_derived",
+      "reason": "بازداوری مستقل بر مبنای Mullins (7th ed., 2005), Chapter 2, بخش Means of promotion: Push در سلسله‌مراتب کوچک اثر محدود و در بزرگ حداقلی دارد؛ Pull به‌عنوان روش مؤثرتر معرفی می‌شود. پاسخ مشتق‌شده گزینه ۳ (Push–Pull) است.",
+      "officialKeyStatus": "conflicting_docx_key_superseded_by_derived_adjudication",
+      "evidenceNote": "کلید Word گزینه ۲ را ثبت کرده، اما منبع درسی ترتیب Push برای کوچک و Pull برای بزرگ را پشتیبانی می‌کند؛ PDF دفترچهٔ اصلی باید در ممیزی نهایی مقابله شود."
     },
     {
       "id": "q.k1394.182",
