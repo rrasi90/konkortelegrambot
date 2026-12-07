@@ -121,6 +121,42 @@ describe('classifyQuestion — یک وضعیت اصلی با تقدم مشخص',
     expect(result.recommendedAction).toBe('research_answer_from_primary_source');
   });
 
+  it('تحلیل صریح فاقد گزینهٔ صحیح، missing_answer شمرده نمی‌شود', () => {
+    const result = classifyQuestion({
+      answerConcept: 'unknown',
+      correctOption: null,
+      keyIndexStatus: 'missing',
+      answerDisposition: 'no_correct_option',
+      explanation: scoreExplanation({ text: 'هیچ گزینه‌ای پاسخ معتبر نیست.' }),
+    });
+    expect(result.primaryStatus).toBe('answer_incorrect_or_invalid');
+    expect(result.statusIssues).toContain('answer_disposition:no_correct_option');
+  });
+
+  it('تحلیل صریح چندپاسخی به‌عنوان نقص سؤال حفظ می‌شود', () => {
+    const result = classifyQuestion({
+      answerConcept: 'unknown',
+      correctOption: null,
+      keyIndexStatus: 'missing',
+      answerDisposition: 'multi_answer',
+      explanation: scoreExplanation({ text: 'دو گزینه با محاسبهٔ مستقیم درست‌اند.' }),
+    });
+    expect(result.primaryStatus).toBe('answer_incorrect_or_invalid');
+    expect(result.statusIssues).toContain('answer_disposition:multi_answer');
+  });
+
+  it('سؤال تحقیق‌شده اما حل‌نشده، unverified است نه missing_answer', () => {
+    const result = classifyQuestion({
+      answerConcept: 'unknown',
+      correctOption: null,
+      keyIndexStatus: 'missing',
+      answerDisposition: 'unresolved_after_research',
+      explanation: scoreExplanation({ text: 'برای حل سؤال باید تصویر کامل جدول منبع بازیابی شود.' }),
+    });
+    expect(result.primaryStatus).toBe('answer_unverified');
+    expect(result.statusIssues).toContain('answer_disposition:unresolved_after_research');
+  });
+
   it('کلید خارج از بازه، answered حساب نمی‌شود', () => {
     const result = classifyQuestion({
       answerConcept: 'official',
