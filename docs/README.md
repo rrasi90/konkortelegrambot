@@ -43,6 +43,7 @@
 - [برنامهٔ رفع نواقص سؤال](audit/QUESTION_READINESS_REMEDIATION_FA.md): اولویت‌ها، کارهای انجام‌شده و معیار پذیرش.
 - [دروازهٔ انتشار آمادگی سؤال](audit/QUESTION_READINESS_RELEASE_GATE_FA.md): حکم `blocked`، نه gate و شرط عبور.
 - [مبنای اجرای ممیزی سؤال](audit/QUESTION_READINESS_BASELINE.md): فرمان‌ها، کد خروج و اثر انگشت خروجی‌ها.
+- [تکلیف دفترچه‌های گزارش‌شدهٔ مالک](audit/ANSWER_KEY_OWNER_BOOKLETS_FA.md): متن دست‌نویسِ منتقل‌شده از گزارش تولیدی کلید پاسخ و اصول ثبت پاسخ مشتق‌شده.
 - [ممیزی سؤال‌های بی‌پاسخ و توضیح ناکافی](audit/UNANSWERED_AND_EXPLANATION_AUDIT_FA.md): مرحلهٔ شناسایی، فهرست مسئله‌دارها، امتیاز rubric توضیح و پروندهٔ نمونه‌های تطبیق‌داده‌شده.
 - [فرهنگ متریک](audit/METRIC_DICTIONARY_FA.md) — تعریف اجرایی هر متریک و قاعدهٔ بازتولید.
 - [موانع باز](audit/OPEN_BLOCKERS.md) — موانع بیرونی، تصمیم‌های موکول‌شده و فرمان دقیق رفع.
