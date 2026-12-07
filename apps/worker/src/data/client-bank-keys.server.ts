@@ -4488,7 +4488,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.k1393.75", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. انتظارات ناسازگار از دو نقش متفاوت، تعارض بین‌نقشی است؛ گزینه ۳.", trapNote: "" },
   { id: "q.k1393.8", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. ترکیب درست has aroused such controversy است؛ گزینه ۴.", trapNote: "" },
   { id: "q.k1394.182", bank: "examArchiveDocx", correctOption: 1, explanation: "Independent adjudication 2026-12-01: option 2. جایگاه‌یابی لوکس با قیمت‌گذاری مبتنی بر ارزش ادراک‌شده سازگار است؛ گزینه ۲.", trapNote: "" },
-  { id: "q.k1394.78", bank: "examArchiveDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 78 (docx-key-table-vs-evidence-registered).", trapNote: "" },
+  { id: "q.k1394.78", bank: "examArchiveDerived", correctOption: 3, explanation: "بازداوری مستقل از Ian Brooks (2009, p.173): نظریه مسیر–هدف یک مدل موقعیتی و مبادله‌ای رهبری است؛ گزینه ۴.", trapNote: "هوش عاطفی شایستگی مرتبط با رهبر است، نه مدل مبادله‌ای سؤال." },
   { id: "q.k1394.79", bank: "examArchiveDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 79 (docx-key-table-vs-evidence-registered).", trapNote: "" },
   { id: "q.k1398.1", bank: "examArchiveDocx", correctOption: 3, explanation: "Independent adjudication 2026-12-01: option 4. enigma به معنی معما/راز است؛ گزینه ۴.", trapNote: "" },
   { id: "q.k1398.194", bank: "examArchiveDocx", correctOption: 2, explanation: "Independent adjudication 2026-12-01: option 3. وقتی منابع برای دفاع از همه حوزه‌ها کافی نیست، contraction defense مناسب است؛ گزینه ۳.", trapNote: "" },
