@@ -30,6 +30,19 @@ const ledgerPaths = [
   join(root, 'content', 'exam-key-evidence', 'adjudicated-keys-2026-12-07.json'),
 ];
 
+/** شناسه‌هایی که توضیح هفت‌بخشی آن‌ها عامدانه جای یادداشت داوری را گرفته است. */
+const rewrittenExplanationIds = (() => {
+  const path = join(root, 'content', 'explanations', 'applied.json');
+  try {
+    const doc = JSON.parse(readFileSync(path, 'utf8')) as {
+      batches?: Record<string, { ids?: string[] }>;
+    };
+    return new Set(Object.values(doc.batches ?? {}).flatMap((batch) => batch.ids ?? []));
+  } catch {
+    return new Set<string>();
+  }
+})();
+
 interface LedgerItem {
   id: string;
   questionNumber?: number;
@@ -100,7 +113,8 @@ function main() {
       const target = reviewed - 1;
       const expectedExplanation = adjudicatedExplanation(item);
 
-      if (row.correctOption === target && row.explanation === expectedExplanation) {
+      const supersededByRewrite = row.correctOption === target && rewrittenExplanationIds.has(item.id);
+      if ((row.correctOption === target && row.explanation === expectedExplanation) || supersededByRewrite) {
         alreadyApplied += 1;
         continue;
       }
