@@ -535,10 +535,10 @@
       "number": 54,
       "bankKey": 4,
       "officialKey": 3,
-      "verdict": "docx_key",
-      "reason": "جدول کلید رسمی فایل Word مالک گزینهٔ 4 و شاهد بازیابی‌شدهٔ قبلی گزینهٔ 3 است؛ طبق تصمیم مالک (۱۴۰۵/۰۹) متن و کلید docx مبناست و اختلاف برای داوری آینده ثبت می‌ماند.",
-      "officialKeyStatus": "preliminary",
-      "evidenceNote": "مقابلهٔ جدول کلید docx با answers-by-year.json در import-report همین ورود ثبت شده است."
+      "verdict": "adjudicated_derived",
+      "reason": "یک مجموعهٔ آموزشی مستقل، همان متن و گزینه‌ها را عیناً دارد و گزینه ۳ (دایره‌ای) را در کلید خودش تأیید می‌کند. چون این سند دفترچه رسمی سنجش نیست، داوری مشتق‌شده با اطمینان متوسط است و کلید رسمی Word جداگانه حفظ می‌شود.",
+      "officialKeyStatus": "conflicting_docx_key_secondary_exact_match_supports_derived_option_3",
+      "evidenceNote": "IranArze PDF page 3 question 9: exact same stem/options, answer key option 3. Secondary educational source only; official exam key unresolved."
     },
     {
       "id": "q.k1400.55",
