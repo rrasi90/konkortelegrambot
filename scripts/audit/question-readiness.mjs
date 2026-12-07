@@ -253,6 +253,16 @@ for (const item of knownKeyConflicts.conflicts ?? []) {
     file: KNOWN_CONFLICTS_FILE,
   });
 }
+// گزینه‌های تکراریِ تأییدشده از DOCX را فقط وقتی غیرمسدودکننده می‌کنیم که
+// متن گزینه‌های اشاره‌شده هنوز با بانک یکسان باشد و جایگاه کلید در دفتر داوری
+// پشتیبانی شود. تکرارهای بدون شاهد اولیه همچنان defect می‌مانند.
+const duplicateOptionReviewFile = await readJson(
+  'content/exam-key-evidence/duplicate-option-source-review-2026-12-01.json',
+  { items: [] },
+);
+const duplicateOptionReviewById = new Map(
+  (duplicateOptionReviewFile.items ?? []).map((item) => [item.id, item]),
+);
 const sourceDefectIds = new Set(
   Array.isArray(keyStatus.sourceConfirmedOptionDefects) ? keyStatus.sourceConfirmedOptionDefects : [],
 );
@@ -379,7 +389,31 @@ function auditRow(questionId) {
   if (options && options.length !== 4) issues.push(`option_count_${options.length}`);
   if (options) {
     const normalized = options.map(normalizeOptionText);
-    if (new Set(normalized).size !== normalized.length) issues.push('duplicate_options');
+    if (new Set(normalized).size !== normalized.length) {
+      const duplicateReview = duplicateOptionReviewById.get(questionId);
+      const positions = Array.isArray(duplicateReview?.duplicateOptions)
+        ? duplicateReview.duplicateOptions.map((position) => Number(position) - 1)
+        : [];
+      const sourceDuplicatesMatch =
+        duplicateReview?.status === 'source_docx_duplicate_confirmed' &&
+        positions.length >= 2 &&
+        positions.every((position) => Number.isInteger(position) && position >= 0 && position < normalized.length) &&
+        positions.every((position) => normalized[position] === normalized[positions[0]]) &&
+        normalizeOptionText(duplicateReview.duplicateText ?? '') === normalized[positions[0]];
+      const keyedOptionNumber = Number.isInteger(correctOption) ? correctOption + 1 : null;
+      const keySupportedByReview =
+        keyedOptionNumber !== null &&
+        duplicateReview?.keyEvidence?.officialAnswerOption === keyedOptionNumber &&
+        Array.isArray(duplicateReview.acceptedEquivalentOptionNumbers) &&
+        duplicateReview.acceptedEquivalentOptionNumbers.includes(keyedOptionNumber) &&
+        typeof duplicateReview.scoringPolicy === 'string' &&
+        duplicateReview.scoringPolicy.trim().length > 0;
+      if (sourceDuplicatesMatch && keySupportedByReview) {
+        issues.push('documented_duplicate_option_source');
+      } else {
+        issues.push('duplicate_options');
+      }
+    }
     if (normalized.some((text) => text.length === 0)) issues.push('empty_option_text');
   }
   if (sourceDefectIds.has(questionId)) issues.push('source_confirmed_option_defect');
