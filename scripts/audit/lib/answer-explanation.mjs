@@ -274,7 +274,7 @@ export function scoreExplanation({ text, correctOption = null, options = null })
  * نبود توضیح → توضیح ناکافی → کامل.
  *
  * @param {{answerConcept: string, correctOption: number|null, keyIndexStatus: string,
- *   answerIssues?: string[], contentOrigin?: string|null,
+ *   answerIssues?: string[], answerDisposition?: string|null, contentOrigin?: string|null,
  *   explanation: {score: number|null, kind?: string, defects: string[], chars?: number,
  *     hasReasoning?: boolean, hasCalculation?: boolean, claimedOption?: number|null}}} input
  */
@@ -283,6 +283,7 @@ export function classifyQuestion({
   correctOption,
   keyIndexStatus,
   answerIssues = [],
+  answerDisposition = null,
   contentOrigin = null,
   explanation,
 }) {
@@ -295,6 +296,32 @@ export function classifyQuestion({
     };
   }
   const issues = [...answerIssues];
+
+  // داوری صریح تحلیل‌های مستقل را از «نبود پاسخ» جدا نگه می‌داریم.
+  // این statusها در بانک سؤال و دفتر derivation ثبت شده‌اند؛ نبود correctOption
+  // در این سه حالت به معنی انجام‌نشدن تحقیق نیست.
+  if (answerDisposition === 'no_correct_option') {
+    return {
+      primaryStatus: 'answer_incorrect_or_invalid',
+      statusIssues: [...issues, 'answer_disposition:no_correct_option'],
+      recommendedAction: 'repair_source_question',
+    };
+  }
+  if (answerDisposition === 'multi_answer') {
+    return {
+      primaryStatus: 'answer_incorrect_or_invalid',
+      statusIssues: [...issues, 'answer_disposition:multi_answer'],
+      recommendedAction: 'repair_source_question',
+    };
+  }
+  if (answerDisposition === 'unresolved_after_research') {
+    return {
+      primaryStatus: 'answer_unverified',
+      statusIssues: [...issues, 'answer_disposition:unresolved_after_research'],
+      recommendedAction: 'obtain_primary_source_or_manual_review',
+    };
+  }
+
   const conflicts = new Set([
     'official_key_conflict',
     'official_vs_bank_conflict',
