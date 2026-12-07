@@ -321,7 +321,9 @@ function auditRow(questionId) {
   // اگر شاهدهای هم‌تراز بیش از یک مقدار بدهند، هیچ‌کدام «برنده» نیست و correctOption
   // null می‌ماند تا تعارض با داوری صریح حل شود، نه با ترتیب فایل.
   let correctOption = null;
-  if (adjudicatedResolved) correctOption = adjudication.option;
+  const questionDefective = adjudication?.status === 'question_defective';
+  if (questionDefective) correctOption = null;
+  else if (adjudicatedResolved) correctOption = adjudication.option;
   else if (distinctOfficial.length === 1) correctOption = distinctOfficial[0];
   else if (distinctOfficial.length > 1) correctOption = null;
   else if (distinctDerived.length === 1) correctOption = distinctDerived[0];
@@ -332,7 +334,10 @@ function auditRow(questionId) {
   const issues = [];
   let answerConcept = 'unknown';
   let answerReason = 'no_key_evidence';
-  if (adjudicatedResolved) {
+  if (questionDefective) {
+    answerConcept = 'invalid';
+    answerReason = 'adjudicated_question_defective';
+  } else if (adjudicatedResolved) {
     // تصمیم مستقل، کلید جدید می‌سازد و «مشتق» است؛ تصمیم مالک فقط اختلاف جدول
     // Word با شاهد قدیمی را حل می‌کند و برچسب رسمی را پایین نمی‌آورد.
     answerConcept = adjudication.kind === 'independent' ? 'derived' : officialOptions.length > 0 ? 'official' : 'derived';
@@ -444,7 +449,7 @@ function auditRow(questionId) {
     correctOption,
     keyIndexStatus,
     answerIssues: issues,
-    answerDisposition: bank?.verificationStatus ?? null,
+    answerDisposition: questionDefective ? 'no_correct_option' : bank?.verificationStatus ?? null,
     contentOrigin: record?.contentOrigin ?? null,
     explanation,
   });
