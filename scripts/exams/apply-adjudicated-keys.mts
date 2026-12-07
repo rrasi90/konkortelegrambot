@@ -24,7 +24,11 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const ledgerPath = join(root, 'content', 'exam-key-evidence', 'adjudicated-docx-conflicts-2026-12-01.json');
+/** دفترهای داوری به ترتیب زمان؛ دفتر تازه‌تر همان شناسه را بازنویسی می‌کند. */
+const ledgerPaths = [
+  join(root, 'content', 'exam-key-evidence', 'adjudicated-docx-conflicts-2026-12-01.json'),
+  join(root, 'content', 'exam-key-evidence', 'adjudicated-keys-2026-12-07.json'),
+];
 
 interface LedgerItem {
   id: string;
@@ -34,6 +38,8 @@ interface LedgerItem {
   reviewedCorrectOption?: number | null;
   disposition: 'adjudicated' | 'question_defective' | 'needs_manual_source' | string;
   rationale?: string;
+  /** متن آموزشی آماده؛ اگر نباشد از rationale ساخته می‌شود. */
+  explanation?: string;
 }
 
 interface BankRow {
@@ -52,6 +58,7 @@ const explainMarker = 'کلید بازداوری ۲۰۲۶-۱۲-۰۱';
 
 /** متن توضیح با provenance کامل و بدون حذف سابقهٔ کلید. */
 function adjudicatedExplanation(item: LedgerItem): string {
+  if (item.explanation && item.explanation.trim().length > 0) return item.explanation.trim();
   const parts = [`${explainMarker} (docx-key-table-vs-evidence-registered): ${item.rationale ?? 'بدون استدلال ثبت‌شده'}`];
   if (item.docxKey) parts.push(`کلید جدول Word: گزینهٔ ${item.docxKey}`);
   if (item.previousKey) parts.push(`کلید پیشین بانک: گزینهٔ ${item.previousKey}`);
@@ -61,8 +68,12 @@ function adjudicatedExplanation(item: LedgerItem): string {
 
 function main() {
   const checkOnly = process.argv.includes('--check');
-  const ledger = JSON.parse(readFileSync(ledgerPath, 'utf8')) as { items: LedgerItem[] };
-  const adjudicated = ledger.items.filter((item) => item.disposition === 'adjudicated');
+  const byId = new Map<string, LedgerItem>();
+  for (const path of ledgerPaths) {
+    const ledger = JSON.parse(readFileSync(path, 'utf8')) as { items: LedgerItem[] };
+    for (const item of ledger.items) byId.set(item.id, item);
+  }
+  const adjudicated = [...byId.values()].filter((item) => item.disposition === 'adjudicated');
 
   let changed = 0;
   let alreadyApplied = 0;

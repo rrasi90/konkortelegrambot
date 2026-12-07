@@ -13,6 +13,7 @@ import {
   RUBRIC_VERSION,
   UNMEASURABLE_STATUS,
   classifyQuestion,
+  normalizeOptionForDuplicate,
   scoreExplanation,
 } from '../../../scripts/audit/lib/answer-explanation.mjs';
 
@@ -26,6 +27,22 @@ const LONG_REASONING = [
   'و گزینهٔ ۴ نیز با شواهد متن سؤال سازگار نیست. محاسبه: ۲ × ۳ = ۶ واحد انعطاف لازم است.',
   'این تحلیل بر پایهٔ تعریف اقتضایی ساختار در متن صورت سؤال انجام شد.',
 ].join(' ');
+
+describe('normalizeOptionForDuplicate — تشخیص تکرار واقعی گزینه', () => {
+  it('ارقام فارسی/عربی و جداکنندهٔ هزارگان را یکسان می‌کند', () => {
+    expect(normalizeOptionForDuplicate('۶,۰۰۰')).toBe(normalizeOptionForDuplicate('6,000'));
+    expect(normalizeOptionForDuplicate('۵٬۴۵۵')).toBe(normalizeOptionForDuplicate('5,455'));
+  });
+
+  it('پریم، نقطهٔ اعشار و پرانتز را حفظ می‌کند تا گزینه‌های متمایز جعلی‌تکرار نشوند', () => {
+    expect(normalizeOptionForDuplicate('A')).not.toBe(normalizeOptionForDuplicate("A'"));
+    expect(normalizeOptionForDuplicate('0.95')).not.toBe(normalizeOptionForDuplicate('9.5'));
+    expect(normalizeOptionForDuplicate('(1 - 0.05)^{1/5}')).not.toBe(
+      normalizeOptionForDuplicate('1 - (0.05)^{1/5}'),
+    );
+    expect(normalizeOptionForDuplicate("B ∪ A'")).not.toBe(normalizeOptionForDuplicate("B' ∪ A"));
+  });
+});
 
 describe('scoreExplanation — صفحهٔ ساختاری توضیح', () => {
   it('نبود توضیح یا متن خیلی کوتاه امتیاز ۰ می‌گیرد', () => {

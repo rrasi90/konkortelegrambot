@@ -94,10 +94,12 @@ describe('canonical registry file', () => {
       verified: 5761,
       partial: 50,
       authored: 377,
-      blocked: 28,
+      // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
+      // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند.
+      blocked: 491,
       unknown: 0,
     });
-    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1359, unknown: 377 });
+    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1822, unknown: 377 });
   });
 
   it('هر رکورد نسخهٔ یکتا و معتبر دارد', () => {
@@ -150,7 +152,7 @@ describe('exam rows follow their sources', () => {
 describe('quarantine stays blocked', () => {
   it('هر شناسهٔ کلیددار قرنطینه blocked با دلیل و چرخهٔ quarantined است', () => {
     const keyedQuarantine = [...EXAM_QUESTION_QUARANTINE_IDS].filter((id) => keyIds.has(id));
-    expect(keyedQuarantine).toHaveLength(28);
+    expect(keyedQuarantine).toHaveLength(491);
     for (const id of keyedQuarantine) {
       const record = recordsById.get(id);
       expect(record, id).toBeDefined();
@@ -198,7 +200,9 @@ describe('debt ratchet', () => {
       .map((entry) => entry.questionId)
       .sort();
     expect(currentDebt).toEqual(baselineIds);
-    expect(currentDebt).toHaveLength(78);
+    // ۵۰ partial + ۴۹۱ blocked؛ ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده
+    // در رجیستری ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
+    expect(currentDebt).toHaveLength(541);
   });
 });
 

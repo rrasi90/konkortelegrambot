@@ -57,6 +57,21 @@ export function normalizeText(text) {
     .trim();
 }
 
+/**
+ * نرمال‌سازی گزینه فقط برای تشخیص «تکرار واقعی». نقطهٔ اعشار، پریم (A′)،
+ * پرانتز و عملگرهایی مثل ∪ و ∩ معنادارند و نباید حذف شوند؛ وگرنه A و A′ یا
+ * 0.95 و 9.5 به‌غلط یکسان شمرده می‌شوند و «نقص گزینه» جعلی ساخته می‌شود.
+ * فقط فاصله، ویرگول هزارگان و نویسه‌های جهت‌دار حذف می‌شوند و ارقام یکی می‌شوند.
+ */
+export function normalizeOptionForDuplicate(text) {
+  return normalizeDigits(String(text ?? '').normalize('NFKC'))
+    .replace(/[\u200c\u200f\u200e]/g, '')
+    .replace(/[،,٬]/g, '')
+    .replace(/[\s«»"؛;:!?]/g, '')
+    .replace(/[–—]/g, '-')
+    .trim();
+}
+
 /** فقط برای مقایسهٔ برابری گزینه با متن توضیح. */
 function squash(text) {
   return normalizeText(text).replace(/[\s.،,؛;:!?()\-–—_/]/g, '');

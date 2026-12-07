@@ -70,6 +70,7 @@ try {
 const {
   scoreExplanation,
   classifyQuestion,
+  normalizeOptionForDuplicate,
   RUBRIC_VERSION,
   PRIMARY_STATUSES,
   PROBLEM_STATUSES,
@@ -128,12 +129,7 @@ function extractOption(value) {
   return null;
 }
 
-function normalizeOptionText(text) {
-  return String(text ?? '')
-    .replace(/[\u200c\u200f\u200e]/g, '')
-    .replace(/[\s.،,؛;:!?()«»"']/g, '')
-    .trim();
-}
+const normalizeOptionText = normalizeOptionForDuplicate;
 
 /* ------------------------------------------------------------------ registry */
 const registryFile = await readJson('apps/worker/src/data/canonical-question-registry.json', {
@@ -216,19 +212,25 @@ const disputedIds = new Set(Array.isArray(keyStatus.disputed) ? keyStatus.disput
 // تصمیم‌های بازداوری‌شده یک ورودی درجه‌یک ممیزی‌اند: کلیدی که با استدلال بازداوری
 // شده است نباید دوباره «تعارض حل‌نشده» شمرده شود، و کلید جدول Word که با آن
 // اختلاف دارد نباید با ترتیب فایل برنده شود.
-const ADJUDICATION_FILE = 'adjudicated-docx-conflicts-2026-12-01.json';
-const adjudicationLedger = await readJson(`content/exam-key-evidence/${ADJUDICATION_FILE}`, { items: [] });
+// دفترهای داوری به ترتیب زمان خوانده می‌شوند؛ دفتر تازه‌تر بر همان شناسه می‌چربد.
+const ADJUDICATION_FILES = [
+  'adjudicated-docx-conflicts-2026-12-01.json',
+  'adjudicated-keys-2026-12-07.json',
+];
 const adjudicationById = new Map();
-for (const item of adjudicationLedger.items ?? []) {
-  if (!item?.id) continue;
-  adjudicationById.set(item.id, {
-    status: item.disposition ?? 'unknown',
-    kind: 'independent',
-    option: typeof item.reviewedCorrectOption === 'number' ? item.reviewedCorrectOption - 1 : null,
-    rationale: item.rationale ?? null,
-    confidence: item.confidence ?? null,
-    file: ADJUDICATION_FILE,
-  });
+for (const ADJUDICATION_FILE of ADJUDICATION_FILES) {
+  const adjudicationLedger = await readJson(`content/exam-key-evidence/${ADJUDICATION_FILE}`, { items: [] });
+  for (const item of adjudicationLedger.items ?? []) {
+    if (!item?.id) continue;
+    adjudicationById.set(item.id, {
+      status: item.disposition ?? 'unknown',
+      kind: 'independent',
+      option: typeof item.reviewedCorrectOption === 'number' ? item.reviewedCorrectOption - 1 : null,
+      rationale: item.rationale ?? null,
+      confidence: item.confidence ?? null,
+      file: ADJUDICATION_FILE,
+    });
+  }
 }
 // تصمیم مالک دربارهٔ اختلاف جدول Word با شاهد بازیابی‌شدهٔ قبلی: برای verdictهای
 // docx_key و bank_correct، کلید جدول Word مبناست و اختلاف حل‌شده است. verdict
