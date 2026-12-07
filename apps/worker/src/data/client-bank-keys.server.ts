@@ -4630,7 +4630,7 @@ export const CLIENT_BANK_ANSWER_KEYS: readonly ClientBankAnswerKey[] = [
   { id: "q.phd2162.1403.620C.187", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 187 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.188", bank: "examArchivePhdDocx", correctOption: 3, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 188 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.189", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 189 (phd-docx-key-table).", trapNote: "" },
-  { id: "q.phd2162.1403.620C.19", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 19 (phd-docx-key-table).", trapNote: "" },
+  { id: "q.phd2162.1403.620C.19", bank: "examArchiveDerived", correctOption: 0, explanation: "DLM near-verbatim question match: policy of resource dependence used for legitimacy and institutionalizing a unit's position; derived, medium confidence.", trapNote: "قدرت پیامد احتمالی است؛ وابستگی منابع نام سیاست است." },
   { id: "q.phd2162.1403.620C.190", bank: "examArchivePhdDocx", correctOption: 0, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 190 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.191", bank: "examArchivePhdDocx", correctOption: 1, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 191 (phd-docx-key-table).", trapNote: "" },
   { id: "q.phd2162.1403.620C.192", bank: "examArchivePhdDocx", correctOption: 2, explanation: "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 192 (phd-docx-key-table).", trapNote: "" },
