@@ -1208,19 +1208,28 @@
       "docxKey": 2,
       "previousKey": 3,
       "activeKeyBefore": 2,
-      "reviewedCorrectOption": null,
-      "disposition": "needs_manual_source",
-      "confidence": "low",
-      "rationale": "قاعده push/pull برای ساختار کوچک و بزرگ به تعریف خاص منبع درسی وابسته است.",
+      "reviewedCorrectOption": 3,
+      "disposition": "adjudicated",
+      "confidence": "medium",
+      "rationale": "Mullins (7th ed., 2005) defines Pull as a relationship with a superior and Push as study/training/self-improvement; it states Push may marginally accelerate promotion in small hierarchies but has minimal effect in large ones, so the intended ordered pairing is Push then Pull (option 3).",
       "evidence": {
         "basis": {
-          "type": "primary_source_required",
-          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+          "type": "direct_matching_subject_source",
+          "description": "Mullins (7th ed., 2005) defines Pull as a relationship with a superior and Push as study/training/self-improvement; it states Push may marginally accelerate promotion in small hierarchies but has minimal effect in large ones, so the intended ordered pairing is Push then Pull (option 3)."
         },
-        "references": []
+        "references": [
+          {
+            "title": "Laurie J. Mullins, Management and Organisational Behaviour, 7th ed., Pearson, 2005, Chapter 2, “Means of promotion” (lines 4135–4143 in the text reproduction).",
+            "url": "https://studylib.net/doc/27242462/mullins--l.-j--2016--management-and-organizational-behaviou..."
+          }
+        ]
       },
-      "runtimeAction": "leave_key_unchanged_flag_for_review",
-      "runtimeKeyChanged": false
+      "runtimeAction": "apply_derived_answer",
+      "runtimeKeyChanged": true,
+      "explanation": "بازداوری تحلیلی: گزینهٔ ۳ «هل دادن ـ کشیدن» (Push–Pull).\n\nمفهوم: در بحث پیشرفت شغلی در سلسله‌مراتب سازمانی، «Push» به تلاش و شایستگی فرد، مانند مطالعه، آموزش حرفه‌ای و خودبهسازی اشاره دارد؛ «Pull» به رابطه و حمایت فردی در سطوح بالاتر سلسله‌مراتب (از جمله رابطهٔ خویشاوندی، ازدواج یا آشنایی با مقام بالاتر) گفته می‌شود.\n\nاستدلال: Laurie J. Mullins در کتاب Management and Organisational Behaviour، چاپ هفتم، توضیح می‌دهد که Push در سلسله‌مراتب کوچک می‌تواند اثر محدودی در تسریع ارتقا داشته باشد، اما اثر آن در سلسله‌مراتب بزرگ حداقلی است؛ در ادامه می‌گوید Pull احتمالاً از Push مؤثرتر است. بنابراین پاسخ مورد انتظار سؤال، به‌ترتیب «هل دادن» برای ساختار کوچک و «کشیدن» برای ساختار بزرگ است.\n\nتحلیل گزینه‌ها:\n۱) کشیدن ـ کشیدن: تفاوت اثر Push در ساختار کوچک را نادیده می‌گیرد.\n۲) کشیدن ـ هل دادن: جهت رابطه را وارونه می‌کند؛ منبع بر کاهش اثر Push در سلسله‌مراتب بزرگ تأکید دارد.\n۳) هل دادن ـ کشیدن: با توضیح منبع دربارهٔ اثر محدود Push در ساختار کوچک و برتری نسبی Pull در سلسله‌مراتب بزرگ سازگار است.\n۴) هل دادن ـ هل دادن: اثر بسیار محدود Push در ساختار بزرگ را نادیده می‌گیرد.\n\nنکتهٔ دام: Pull در این بحث الزاماً «عملکرد بهتر» نیست؛ به استفاده از روابط و حمایت فرد بالاتر برای ارتقا اشاره دارد. Push هم به تلاش، یادگیری و خودبهسازی مربوط است.\n\nمنبع: Laurie J. Mullins, Management and Organisational Behaviour, 7th ed., Pearson, 2005, Chapter 2, section “Means of promotion”, lines in the reproduced text around 4135–4143. https://studylib.net/doc/27242462/mullins--l.-j--2016--management-and-organizational-behaviou...\n\nوضعیت اعتبار: پاسخ مشتق‌شده با اطمینان متوسط؛ منبع مستقیماً تمایز Push/Pull و اثر سلسله‌مراتب کوچک/بزرگ را شرح می‌دهد، اما کلید جدول Word با این تفسیر تعارض دارد و نسخهٔ رسمی دفترچه باید در ممیزی نهایی مقابله شود.",
+      "kind": "independent",
+      "verificationStatus": "derived_needs_review",
+      "reviewStatus": "needs_review"
     },
     {
       "id": "q.k1394.182",
@@ -3477,19 +3486,28 @@
       "docxKey": 2,
       "previousKey": 1,
       "activeKeyBefore": 2,
-      "reviewedCorrectOption": null,
-      "disposition": "needs_manual_source",
-      "confidence": "low",
-      "rationale": "توصیف درک نقش در سیستم بزرگ‌تر ممکن است هنجاری یا ساختاری باشد؛ منبع دقیق درسی لازم است.",
+      "reviewedCorrectOption": 2,
+      "disposition": "adjudicated",
+      "confidence": "medium",
+      "rationale": "The IspatGuru article's definition of rational control contains the same criterion as the stem: order and collective effort result when employees understand their role in the larger system. This directly supports option 2, with the caveat that the accessible source is secondary.",
       "evidence": {
         "basis": {
-          "type": "primary_source_required",
-          "description": "منبع اصلی/شکل یا جزوه دقیق در دسترس نیست؛ پاسخ قطعی اعمال نشده و کلید runtime دست‌نخورده مانده است."
+          "type": "direct_matching_subject_source",
+          "description": "The IspatGuru article's definition of rational control contains the same criterion as the stem: order and collective effort result when employees understand their role in the larger system. This directly supports option 2, with the caveat that the accessible source is secondary."
         },
-        "references": []
+        "references": [
+          {
+            "title": "Satyendra, Role of Control in the Functioning of Organization, IspatGuru, 24 Jan 2021, section on normative vs rational control.",
+            "url": "https://www.ispatguru.com/role-of-control-in-the-functioning-of-organization/1000/"
+          }
+        ]
       },
-      "runtimeAction": "leave_key_unchanged_flag_for_review",
-      "runtimeKeyChanged": false
+      "runtimeAction": "apply_derived_answer",
+      "runtimeKeyChanged": true,
+      "explanation": "بازداوری علمی: گزینهٔ ۲ «عقلایی».\n\nمفهوم: کنترل عقلایی (Rational control) رفتار کارکنان را با طراحی مناسب وظایف، اهداف روشن و مشوق‌های متناسب هدایت می‌کند. در این چارچوب، افراد وقتی جایگاه و نقش خود را در کل نظام سازمانی می‌شناسند، می‌توانند فعالیت خود را با اهداف و تلاش جمعی هماهنگ کنند.\n\nاستدلال: متن «Role of Control in the Functioning of Organization» دقیقاً می‌گوید در نظام کنترل عقلایی، نظم برقرار می‌شود و تلاش جمعی به‌ثمر می‌رسد زمانی که کارکنان نقش خود را در سیستم بزرگ‌تر درک کنند و/یا منابع کافی برای مقاومت مؤثر در برابر اهداف سازمانی نداشته باشند. این عبارت تقریباً عین صورت سؤال است؛ پس گزینهٔ ۲ پاسخ درست است.\n\nتحلیل گزینه‌ها:\n۱) کنترل هنجاری بر روابط شخصی قوی، هنجارهای مشترک و هم‌سویی ارزشی کارکنان تکیه دارد؛ نه عبارت مشخصِ فهم نقش در سیستم بزرگ‌تر.\n۲) کنترل عقلایی با وظایف طراحی‌شده، اهداف روشن و مشوق‌های منطقی تعریف شده و جملهٔ سؤال مستقیماً در تعریف آن آمده است.\n۳) کنترل ساختاری محل اعمال کنترل را از سرپرست منفرد به ساختار فیزیکی یا گفتمانی سازمان منتقل می‌کند؛ این تعریف با متن سؤال منطبق نیست.\n۴) کنترل نامحسوس مستلزم مشارکت فعال کارکنان و درونی‌سازی ارزش‌های سازمان است؛ عبارت سؤال تعریف مستقیم این نوع کنترل نیست.\n\nنکتهٔ دام: «درونی‌سازی ارزش‌های مشترک» را با «درک نقش در سیستم بزرگ‌تر» اشتباه نگیرید؛ اولی به کنترل فرهنگی/هنجاری نزدیک است، دومی در منبع در تعریف کنترل عقلایی آمده است.\n\nمنبع: Satyendra, “Role of Control in the Functioning of Organization”, IspatGuru, 24 Jan 2021, بخش “As per the second approach control can be a normative control or a rational control”. https://www.ispatguru.com/role-of-control-in-the-functioning-of-organization/1000/\n\nوضعیت اعتبار: پاسخ مشتق‌شده با اطمینان متوسط؛ متن منبع با صورت سؤال تطبیق لفظی بسیار نزدیک دارد، اما تا شناسایی منبع اصلی مورد استفادهٔ طراح، کلید رسمی مستقل محسوب نمی‌شود.",
+      "kind": "independent",
+      "verificationStatus": "derived_needs_review",
+      "reviewStatus": "needs_review"
     },
     {
       "id": "q.phd2162.1404.820A.27",
