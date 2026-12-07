@@ -6,46 +6,59 @@
 
 | دفترچه | کنترل | منبع بازه | درس | از | تا | اعلام | محاسبه | وضعیت |
 |---|---|---|---|---:|---:|---:|---:|---|
-| `doctorate:1396:2169:133F` | 133F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1397:2162:126D` | 126D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1397:2169:133E` | 133E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1398:2162:525B` | 525B | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1398:2169:532A` | 532A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1399:2162:125D` | 125D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1399:2169:132E` | 132E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1400:2162:325B` | 325B | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1400:2169:332A` | 332A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1401:2162:125D` | 125D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1401:2169:132F` | 132F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
-| `doctorate:1402:2162:325A` | 325A | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | multi_subject_range |
-| `doctorate:1402:2169:332F` | 332F | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | multi_subject_range |
-| `doctorate:1403:2162:620C` | 620C | schedule_table | english | ۱ | ۴۰ | ۴۰ | ۴۰ | valid |
-| `doctorate:1403:2162:620C` | 620C | schedule_table | english | ۴۱ | ۸۰ | ۴۰ | ۴۰ | valid |
+| `doctorate:1395:2107:104D` | 104D | section_heading | math_stats | ۱ | ۲۵ | ۲۵ | ۲۵ | valid |
+| `doctorate:1395:2107:104D` | 104D | section_heading | management_theories | ۲۶ | ۵۰ | ۲۵ | ۲۵ | valid |
+| `doctorate:1395:2107:104D` | 104D | section_heading | islamic | ۵۱ | ۷۵ | ۲۵ | ۲۵ | valid |
+| `doctorate:1396:2169:133F` | 133F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1396:2170:134F` | 134F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1397:2162:126D` | 126D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1397:2169:133E` | 133E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1397:2170:134E` | 134E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1398:2162:525B` | 525B | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1398:2169:532A` | 532A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1398:2170:533A` | 533A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1399:2162:125D` | 125D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1399:2169:132E` | 132E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1399:2170:133E` | 133E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1400:2162:325B` | 325B | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1400:2169:332A` | 332A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1400:2170:333A` | 333A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1401:2162:125D` | 125D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1401:2169:132F` | 132F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1401:2170:133F` | 133F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1402:2162:325A` | 325A | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
+| `doctorate:1402:2169:332F` | 332F | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
+| `doctorate:1402:2170:333F` | 333F | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
+| `doctorate:1403:2162:620C` | 620C | schedule_table | — | ۱ | ۴۰ | ۴۰ | ۴۰ | multi_subject_range |
+| `doctorate:1403:2162:620C` | 620C | schedule_table | — | ۴۱ | ۸۰ | ۴۰ | ۴۰ | multi_subject_range |
 | `doctorate:1403:2162:620C` | 620C | schedule_table | management_theories | ۸۱ | ۱۲۰ | ۴۰ | ۴۰ | valid |
-| `doctorate:1403:2162:620C` | 620C | schedule_table | english | ۱۲۱ | ۱۶۰ | ۴۰ | ۴۰ | valid |
-| `doctorate:1403:2162:620C` | 620C | schedule_table | english | ۱۶۱ | ۲۰۰ | ۴۰ | ۴۰ | valid |
-| `doctorate:1403:2162:620C` | 620C | schedule_table | english | ۲۰۱ | ۲۴۰ | ۴۰ | ۴۰ | valid |
-| `doctorate:1403:2162:620C` | 620C | schedule_table | investment_risk | ۲۴۱ | ۲۸۰ | ۴۰ | ۴۰ | valid |
+| `doctorate:1403:2162:620C` | 620C | schedule_table | — | ۱۲۱ | ۱۶۰ | ۴۰ | ۴۰ | multi_subject_range |
+| `doctorate:1403:2162:620C` | 620C | schedule_table | — | ۱۶۱ | ۲۰۰ | ۴۰ | ۴۰ | unmapped_title |
+| `doctorate:1403:2162:620C` | 620C | schedule_table | — | ۲۰۱ | ۲۴۰ | ۴۰ | ۴۰ | multi_subject_range |
+| `doctorate:1403:2162:620C` | 620C | schedule_table | — | ۲۴۱ | ۲۸۰ | ۴۰ | ۴۰ | unmapped_title |
 | `doctorate:1403:2162:620C` | 620C | schedule_table | management_theories | ۲۸۱ | ۳۲۰ | ۴۰ | ۴۰ | valid |
 | `doctorate:1403:2162:720C` | 720C | booklet_declared_range | english | ۱ | ۴۰ | ۴۰ | ۴۰ | valid |
 | `doctorate:1403:2162:750C` | 750C | section_heading | — | ۱ | ۷ | ۷ | ۷ | unmapped_title |
 | `doctorate:1403:2162:750C` | 750C | section_heading | math_stats | ۸ | ۱۳ | ۶ | ۶ | valid |
 | `doctorate:1403:2162:750C` | 750C | section_heading | — | ۱۴ | ۲۰ | ۷ | ۷ | unmapped_title |
 | `doctorate:1403:2162:750C` | 750C | section_heading | — | ۲۱ | ۲۵ | ۵ | ۵ | unmapped_title |
+| `doctorate:1403:2170:623C` | 623C | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۱ | ۴۰ | ۴۰ | ۴۰ | multi_subject_range |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۴۱ | ۸۰ | ۴۰ | ۴۰ | multi_subject_range |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | management_theories | ۸۱ | ۱۲۰ | ۴۰ | ۴۰ | valid |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۱۲۱ | ۱۶۰ | ۴۰ | ۴۰ | multi_subject_range |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۱۶۱ | ۲۰۰ | ۴۰ | ۴۰ | unmapped_title |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۲۰۱ | ۲۴۰ | ۴۰ | ۴۰ | multi_subject_range |
-| `doctorate:1404:2162:820A` | 820A | schedule_table | investment_risk | ۲۴۱ | ۲۸۰ | ۴۰ | ۴۰ | valid |
+| `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۲۴۱ | ۲۸۰ | ۴۰ | ۴۰ | unmapped_title |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | management_theories | ۲۸۱ | ۳۲۰ | ۴۰ | ۴۰ | valid |
 | `doctorate:1404:2162:920A` | 920A | booklet_declared_range | english | ۱ | ۴۰ | ۴۰ | ۴۰ | valid |
 | `doctorate:1404:2162:950A` | 950A | section_heading | — | ۱ | ۷ | ۷ | ۷ | unmapped_title |
 | `doctorate:1404:2162:950A` | 950A | section_heading | math_stats | ۸ | ۱۳ | ۶ | ۶ | valid |
 | `doctorate:1404:2162:950A` | 950A | section_heading | — | ۱۴ | ۲۰ | ۷ | ۷ | unmapped_title |
 | `doctorate:1404:2162:950A` | 950A | section_heading | — | ۲۱ | ۲۵ | ۵ | ۵ | unmapped_title |
+| `doctorate:1404:2170:823A` | 823A | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
 | `doctorate:1404:unknown:920A` | 920A | schedule_table | english | ۱ | ۴۰ | ۴۰ | ۴۰ | valid |
+| `doctorate:1405:2170:623A` | 623A | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
 | `doctorate:1405:unknown:720A` | 720A | schedule_table | english | ۱ | ۴۰ | ۴۰ | ۴۰ | valid |
 | `master:1391:1142:103D` | 103D | schedule_table | english | ۱ | ۳۰ | ۳۰ | ۳۰ | valid |
 | `master:1391:1142:103D` | 103D | schedule_table | management_theories | ۳۱ | ۵۵ | ۲۵ | ۲۵ | valid |
@@ -321,16 +334,32 @@
 | `master:1396:1142:106C` | unmapped_title | اصول و مبانی نشر |
 | `doctorate:unknown:unknown:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
 | `doctorate:unknown:2162:820` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
-| `doctorate:1396:2169:133F` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی) → math_stats, management_theories, islamic, entrepreneurship |
-| `doctorate:1397:2169:133E` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship |
-| `doctorate:1398:2169:532A` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship |
-| `doctorate:1399:2169:132E` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship |
-| `doctorate:1400:2169:332A` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship |
-| `doctorate:1401:2169:132F` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship |
-| `doctorate:1402:2169:332F` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship |
+| `doctorate:1396:2170:134F` | unmapped_title | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1397:2170:134E` | unmapped_title | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1398:2170:533A` | unmapped_title | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1399:2170:133E` | unmapped_title | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1400:2170:333A` | unmapped_title | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1401:2170:133F` | unmapped_title | مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1402:2170:333F` | unmapped_title | مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1403:2170:623C` | unmapped_title | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1404:2170:823A` | unmapped_title | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1405:2170:623A` | unmapped_title | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری |
+| `doctorate:1396:2169:133F` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی) |
+| `doctorate:1397:2169:133E` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1398:2169:532A` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1399:2169:132E` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1400:2169:332A` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1401:2169:132F` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1402:2169:332F` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) |
 | `doctorate:1403:2162:750C` | unmapped_title | درک مطلب |
 | `doctorate:1403:2162:750C` | unmapped_title | توانایی تحلیلی |
 | `doctorate:1403:2162:750C` | unmapped_title | - الف: استعداد منطقی |
+| `doctorate:1403:2162:620C` | multi_subject_range | آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام → math_stats, management_theories, islamic |
+| `doctorate:1403:2162:620C` | multi_subject_range | بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته → marketing, management_theories |
+| `doctorate:1403:2162:620C` | multi_subject_range | تحقیق در عملیات پیشرفته - مدیریت تولید و عملیات پیشرفته → operations_research, production |
+| `doctorate:1403:2162:620C` | unmapped_title | سیستم های اطلاعات مدیریت پیشرفته - مدیریت دانش |
+| `doctorate:1403:2162:620C` | multi_subject_range | نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته → entrepreneurship, management_theories |
+| `doctorate:1403:2162:620C` | unmapped_title | ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی |
 | `doctorate:1404:2162:950A` | unmapped_title | درک مطلب |
 | `doctorate:1404:2162:950A` | unmapped_title | توانایی تحلیلی |
 | `doctorate:1404:2162:950A` | unmapped_title | - الف: استعداد منطقی |
@@ -339,12 +368,19 @@
 | `doctorate:1404:2162:820A` | multi_subject_range | تحقیق در عملیات پیشرفته - مدیریت تولید و عملیات پیشرفته → operations_research, production |
 | `doctorate:1404:2162:820A` | unmapped_title | سیستم های اطلاعات مدیریت پیشرفته - مدیریت دانش |
 | `doctorate:1404:2162:820A` | multi_subject_range | نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته → entrepreneurship, management_theories |
-| `doctorate:1397:2162:126D` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
-| `doctorate:1398:2162:525B` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
-| `doctorate:1399:2162:125D` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
-| `doctorate:1400:2162:325B` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
-| `doctorate:1401:2162:125D` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
-| `doctorate:1402:2162:325A` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
+| `doctorate:1404:2162:820A` | unmapped_title | ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی |
+| `doctorate:1397:2162:126D` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1398:2162:525B` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1399:2162:125D` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1400:2162:325B` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1401:2162:125D` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1402:2162:325A` | unmapped_title | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) |
+| `doctorate:1398:unknown:801C` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
+| `doctorate:unknown:unknown:551C` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
+| `doctorate:1401:unknown:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
+| `doctorate:1403:unknown:720C` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
+| `doctorate:1404:unknown:920A` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
+| `doctorate:1405:unknown:720A` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
 | `doctorate:unknown:unknown:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
 | `doctorate:1399:unknown:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
 | `doctorate:1399:2164:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |

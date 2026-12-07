@@ -106,18 +106,26 @@ const COURSE_RULES: { id: string; ruleId: string; test: RegExp }[] = [
 export function mapSectionTitle(title: string): { courseId: string | null; candidates: string[] } {
   const normalized = squash(title);
   // فقط خط تیره مرز عنوان‌های چنددرسی است؛ «،» داخل پرانتز (دریایی، زمینی و هوایی)
-  // نباید عنوان را بشکند.
-  const parts = normalized
+  // نباید عنوان را بشکند. محتوای پرانتز توضیح تکمیلی است (کد کنترل، تعداد سؤال،
+  // زمان) و مرز درس نیست، پس پیش از شکستن حذف می‌شود.
+  const withoutParens = normalized.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+  const rawParts = withoutParens
     .split(/\s+[-–—]\s+/)
     .map((part) => part.trim())
     .filter(Boolean);
-  const perPart = (parts.length > 1 ? parts : [normalized]).map((part) => {
-    const rules = COURSE_RULES.filter((rule) => rule.test.test(part));
-    return rules[0]?.id ?? null;
-  });
+  // «عمومی/تخصصی/پیشرفته» صفت دفترچه است، نه درس دوم.
+  const subjectParts = rawParts.filter((part) => !/^(عمومی|تخصصی|پیشرفته)$/.test(part));
+  const parts = subjectParts.length > 0 ? subjectParts : rawParts;
+  const perPart = (parts.length > 1 ? parts : [withoutParens || normalized]).map(
+    (part) => COURSE_RULES.find((rule) => rule.test.test(part))?.id ?? null
+  );
   const distinct = [...new Set(perPart.filter((value): value is string => value !== null))];
-  if (distinct.length === 1) return { courseId: distinct[0], candidates: distinct };
-  if (distinct.length > 1) return { courseId: null, candidates: distinct };
+  // بازهٔ چندجزئی فقط وقتی یک درس می‌گیرد که همهٔ اجزا نگاشت شده باشند. یک جزء ناشناخته
+  // یعنی عنوان واقعاً «مجموعه دروس» است و نسبت‌دادن کل بازه به تنها درس شناخته‌شده جعل
+  // نگاشت است (مثل «روش تحقیق و آمار — خط‌مشی‌گذاری — برنامه‌ریزی گردشگری» که نباید math_stats شود).
+  const hasUnmappedPart = perPart.length > 1 && perPart.some((value) => value === null);
+  if (!hasUnmappedPart && distinct.length === 1) return { courseId: distinct[0], candidates: distinct };
+  if (distinct.length > 0) return { courseId: null, candidates: distinct };
   return { courseId: null, candidates: [] };
 }
 
@@ -155,6 +163,56 @@ function scheduleRows(block: DocxBlock): {
   return rows.length > 0
     ? { rows, cols: { title: titleCol, count: countCol, from: fromCol, to: toCol } }
     : null;
+}
+
+const CONTROL_CODE_CELL_RE = /^[A-Za-z]?\d{2,4}[A-Za-z]?$/;
+
+/**
+ * جدول هویت دفترچه: در فایل‌های Word تازه، شمارهٔ دفترچه و کد کنترل و تعداد سؤال در
+ * «جدول هویت» بالای سند است، نه در پاراگراف. خواندن فقط از پاراگراف، کد کنترل را
+ * UNKNOWN می‌گذاشت و سند را بی‌دلیل identity_conflict می‌کرد.
+ */
+function identityTableFacts(blocks: DocxBlock[]): {
+  controls: Map<number, string>;
+  declared: Map<number, number>;
+} {
+  const controls = new Map<number, string>();
+  const declared = new Map<number, number>();
+  for (const block of blocks) {
+    if (block.kind !== 'table') continue;
+    let controlCol = -1;
+    let bookletCol = -1;
+    let declaredCol = -1;
+    for (const row of block.rows) {
+      const cells = row.map((cell) => squash(cell));
+      const controlHeader = cells.findIndex((cell) => /^کد\s*(?:کنترل|دفترچه)$/.test(cell));
+      if (controlHeader >= 0) {
+        controlCol = controlHeader;
+        bookletCol = cells.findIndex((cell) => /دفترچه\s*شماره/.test(cell));
+        declaredCol = cells.findIndex((cell) => /تعداد(?:\s*کل)?\s*سؤالات/.test(cell));
+        continue;
+      }
+      // «کد دفترچه 551C» داخل سلول متنی (دفترچه‌های زبان ۱۴۰۰ و ۱۴۰۱ که جدول هویت ندارند)
+      for (const cell of cells) {
+        const inline = cell.match(/کد\s*(?:کنترل|دفترچه)\s*[:：]?\s*([A-Za-z]?\d{2,4}[A-Za-z]?)/);
+        if (!inline) continue;
+        const bookletMatch = cell.match(/دفترچه\s*شماره\s*[\(]?\s*(\d+)/);
+        const number = bookletMatch ? Number(bookletMatch[1]) : 1;
+        if (!controls.has(number)) controls.set(number, inline[1].toUpperCase());
+      }
+      if (controlCol < 0) continue;
+      const control = (cells[controlCol] ?? '').toUpperCase();
+      if (!CONTROL_CODE_CELL_RE.test(control)) continue;
+      const bookletMatch = bookletCol >= 0 ? (cells[bookletCol] ?? '').match(/(\d+)/) : null;
+      const number = bookletMatch ? Number(bookletMatch[1]) : controls.size + 1;
+      if (!controls.has(number)) controls.set(number, control);
+      if (declaredCol >= 0) {
+        const countMatch = (cells[declaredCol] ?? '').match(/(\d+)\s*سؤال/);
+        if (countMatch && !declared.has(number)) declared.set(number, Number(countMatch[1]));
+      }
+    }
+  }
+  return { controls, declared };
 }
 
 const KEY_HEADER_RE = /^کلید\s*(اولیه)?\s*(سؤالات|پاسخ)/;
@@ -198,12 +256,20 @@ function parseDocument(sourcePath: string): ParsedDocument {
     .filter((text) => text.length > 0);
 
   const headerFlat = headerLines.join('\n');
-  const examLevel: ExamLevel | null = /کارشناسی\s*ارشد/.test(headerFlat)
+  // جدول هویت در پنجرهٔ سربرگ هم خوانده می‌شود؛ کد مجموعه همچنان فقط از پاراگراف گرفته
+  // می‌شود تا کد کنترل (مثل 134F) به‌اشتباه کد مجموعه (134) نشود.
+  const headerWindow = document.blocks.slice(0, 14);
+  const headerTableText = headerWindow
+    .filter((block): block is Extract<DocxBlock, { kind: 'table' }> => block.kind === 'table')
+    .map((block) => block.rows.map((row) => row.map((cell) => squash(cell)).join(' | ')).join('\n'))
+    .join('\n');
+  const identityText = [headerFlat, headerTableText].filter(Boolean).join('\n');
+  const examLevel: ExamLevel | null = /کارشناسی\s*ارشد/.test(identityText)
     ? 'master'
-    : /دکتری/.test(headerFlat)
+    : /دکتری/.test(identityText)
       ? 'doctorate'
       : null;
-  const yearMatch = headerFlat.match(/سال\s*(\d{4})/);
+  const yearMatch = identityText.match(/سال\s*(\d{4})/);
   const examYear = yearMatch ? Number(yearMatch[1]) : null;
   const setMatch = headerFlat.match(/کد\s*(?:مجموعه\s*امتحانی\s*)?[\(]?(\d{3,4})[\)]?/);
   const examSetCode = setMatch ? setMatch[1] : null;
@@ -225,6 +291,10 @@ function parseDocument(sourcePath: string): ParsedDocument {
   const headerControls = [...headerFlat.matchAll(/کد\s*کنترل\s*(?:دفترچه)?\s*[:：]?\s*([A-Za-z]?\d{2,4}[A-Za-z]?)/g)].map(
     (match) => match[1].toUpperCase()
   );
+  const tableFacts = identityTableFacts(headerWindow);
+  for (const [number, control] of tableFacts.controls) {
+    if (!bookletMap.has(number)) bookletMap.set(number, control);
+  }
   if (bookletMap.size === 0 && headerControls.length > 0) bookletMap.set(1, headerControls[0]);
   if (bookletMap.size === 0) {
     // هیچ کد کنترلی خوانده نشد؛ هویت ناقص است و حدس زده نمی‌شود.
@@ -315,12 +385,6 @@ function parseDocument(sourcePath: string): ParsedDocument {
         if (to >= from) {
           const title = text.replace(/^.*?بخش\s+\S+\s*[:：]?\s*/, '').replace(/\s*\(?سؤالات?.*$/, '').trim();
           const mapped = mapSectionTitle(title);
-          // عنوان دفترچه شاهد مکمل است: دفترچهٔ «زبان انگلیسی» تمام بخش‌هایش زبان است
-          // حتی اگر عنوان بخش «درک مطلب» یا «توانایی تحلیلی» باشد.
-          if (!mapped.courseId && /زبان/.test(bookletTitles.get(currentBooklet) ?? '')) {
-            mapped.courseId = 'english';
-            mapped.candidates = ['english'];
-          }
           pushRange(headingRangesByBooklet, currentBooklet, {
             sectionOrdinal: (headingRangesByBooklet.get(currentBooklet)?.length ?? 0) + 1,
             sectionTitleRaw: title || text.slice(0, 120),
@@ -383,10 +447,6 @@ function parseDocument(sourcePath: string): ParsedDocument {
       const declared = toNumber(row[schedule.cols.count] ?? '');
       if (from === null || to === null) return;
       const mapped = mapSectionTitle(title);
-      if (!mapped.courseId && /زبان/.test(bookletTitles.get(booklet) ?? '')) {
-        mapped.courseId = 'english';
-        mapped.candidates = ['english'];
-      }
       const computed = to - from + 1;
       pushRange(rangesByBooklet, booklet, {
         sectionOrdinal: ordinal + 1,
@@ -426,7 +486,7 @@ function parseDocument(sourcePath: string): ParsedDocument {
       const headingRanges = headingRangesByBooklet.get(bookletNumber) ?? [];
       let sections = tableRanges.length > 0 ? tableRanges : headingRanges;
       const keys = keyByBooklet.get(bookletNumber) ?? new Map<number, number>();
-      const declared = declaredByBooklet.get(bookletNumber) ?? null;
+      const declared = declaredByBooklet.get(bookletNumber) ?? tableFacts.declared.get(bookletNumber) ?? null;
       // دفترچه‌ای که هیچ سربرگ بخش ندارد ولی عنوان و تعداد سؤالش روشن است: یک بازهٔ
       // کل دفترچه، فقط وقتی عنوان دفترچه درس را مشخص می‌کند؛ نه حدس از متن سؤال.
       if (sections.length === 0 && declared !== null && declared > 0) {

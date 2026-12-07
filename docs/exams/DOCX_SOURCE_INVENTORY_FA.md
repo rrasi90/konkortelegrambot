@@ -8,14 +8,14 @@
 
 | سنجه | تعداد |
 |---|---:|
-| فایل Word کشف‌شده | ۶۲ |
-| سند canonical | ۲۸ |
+| فایل Word کشف‌شده | ۷۹ |
+| سند canonical | ۳۹ |
 | سند variant | ۴ |
 | سند تکراری با hash یکسان | ۰ |
-| سند ناقص (بدون بازه) | ۳ |
-| سند با هویت متناقض | ۲۷ |
-| دفترچهٔ استخراج‌شده | ۶۶ |
-| ردیف بازهٔ درس | ۲۸۰ |
+| سند ناقص (بدون بازه) | ۷ |
+| سند با هویت متناقض | ۲۹ |
+| دفترچهٔ استخراج‌شده | ۸۳ |
+| ردیف بازهٔ درس | ۲۹۳ |
 | دفترچهٔ دارای جدول کلید | ۳۰ |
 
 ## ۲. فهرست اسناد
@@ -63,6 +63,16 @@
 | `konkor/phd/English_PhD_1404_Full_Text.docx` | owner_word | doctorate | 1404 | — | 920A | canonical | 0.75 | ۱ | ۱ |
 | `konkor/phd/English_PhD_1405_OCR_Editable.docx` | owner_word | doctorate | 1405 | — | 720A | canonical | 0.75 | ۱ | ۱ |
 | `konkor/phd/Management_PhD_1404.docx` | owner_word | doctorate | — | 2162 | 820 | identity_conflict | 0.75 | ۱ | ۰ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx` | owner_word | doctorate | 1396 | 2170 | 134F | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx` | owner_word | doctorate | 1397 | 2170 | 134E | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx` | owner_word | doctorate | 1398 | 2170 | 533A | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx` | owner_word | doctorate | 1399 | 2170 | 133E | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx` | owner_word | doctorate | 1400 | 2170 | 333A | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx` | owner_word | doctorate | 1401 | 2170 | 133F | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx` | owner_word | doctorate | 1402 | 2170 | 333F | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx` | owner_word | doctorate | 1403 | 2170 | 623C | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx` | owner_word | doctorate | 1404 | 2170 | 823A | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx` | owner_word | doctorate | 1405 | 2170 | 623A | canonical | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Karafarini_2169_1396.docx` | owner_word | doctorate | 1396 | 2169 | 133F | canonical | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1397.docx` | owner_word | doctorate | 1397 | 2169 | 133E | canonical | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1398.docx` | owner_word | doctorate | 1398 | 2169 | 532A | canonical | 1 | ۱ | ۱ |
@@ -70,6 +80,7 @@
 | `konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1400.docx` | owner_word | doctorate | 1400 | 2169 | 332A | canonical | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1401.docx` | owner_word | doctorate | 1401 | 2169 | 132F | canonical | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1402.docx` | owner_word | doctorate | 1402 | 2169 | 332F | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx` | owner_word | doctorate | 1395 | 2107 | 104D | canonical | 1 | ۱ | ۳ |
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx` | owner_word | doctorate | 1403 | 2162 | 620C، 720C، 750C | variant | 1 | ۳ | ۱۳ |
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx` | owner_word | doctorate | 1404 | 2162 | 820A، 920A، 950A | variant | 1 | ۳ | ۱۳ |
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1397_D.docx` | owner_word | doctorate | 1397 | 2162 | 126D | canonical | 1 | ۱ | ۱ |
@@ -78,6 +89,12 @@
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1400_B.docx` | owner_word | doctorate | 1400 | 2162 | 325B | canonical | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1401_D.docx` | owner_word | doctorate | 1401 | 2162 | 125D | variant | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1402_A.docx` | owner_word | doctorate | 1402 | 2162 | 325A | canonical | 1 | ۱ | ۱ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx` | owner_word | doctorate | 1398 | — | 801C | incomplete | 0.75 | ۱ | ۰ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx` | owner_word | doctorate | — | — | 551C | identity_conflict | 0.5 | ۱ | ۰ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx` | owner_word | doctorate | 1401 | — | UNKNOWN | identity_conflict | 0.5 | ۱ | ۰ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx` | owner_word | doctorate | 1403 | — | 720C | incomplete | 0.75 | ۱ | ۰ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx` | owner_word | doctorate | 1404 | — | 920A | incomplete | 0.75 | ۱ | ۰ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx` | owner_word | doctorate | 1405 | — | 720A | incomplete | 0.75 | ۱ | ۰ |
 | `konkor/phd/PhD_1402_English_File_1.docx` | owner_word | doctorate | — | — | UNKNOWN | identity_conflict | 0.25 | ۱ | ۰ |
 | `konkor/phd/PhD_General_English_1399_OCR.docx` | owner_word | doctorate | 1399 | — | UNKNOWN | identity_conflict | 0.5 | ۱ | ۰ |
 | `konkor/phd/PhD_Industrial_Management_1399_OCR.docx` | owner_word | doctorate | 1399 | 2164 | UNKNOWN | identity_conflict | 0.75 | ۱ | ۰ |

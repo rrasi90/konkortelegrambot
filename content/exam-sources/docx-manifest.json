@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-06",
   "toolVersion": "docx-source-registry/1.0.0",
   "policy": "هویت و بازه‌ها فقط از متن و جدول داخل فایل Word خوانده می‌شود؛ نام فایل شاهد هویت نیست. هیچ PDF یا OCR در این مسیر استفاده نشده است.",
-  "sourceCount": 62,
+  "sourceCount": 79,
   "documents": [
     {
       "documentId": "docx-52679f3939db",
@@ -5886,6 +5886,644 @@
       ]
     },
     {
+      "documentId": "docx-63a351e70f60",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx",
+      "sourceSha256": "63a351e70f60a35a70919936656169c3ae1a6b500a8537611b872db790458ca4",
+      "sourceFileSize": 51008,
+      "paragraphCount": 180,
+      "tableCount": 59,
+      "examLevel": "doctorate",
+      "examYear": 1396,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "134F"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره دکتری نیمه متمرکز داخل - سال 1396 رشته امتحانی گردشگری — کد (2170)",
+        "2- کدام شاخص تحت تأثیر داده های پرت قرار نمی گیرد؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1396:2170:134F",
+          "examLevel": "doctorate",
+          "examYear": 1396,
+          "examSetCode": "2170",
+          "bookletNumber": 1,
+          "bookletControlCode": "134F",
+          "declaredQuestionCount": 80,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 80,
+              "declaredCount": 80,
+              "computedCount": 80,
+              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 80
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-3b872f811bd4",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx",
+      "sourceSha256": "3b872f811bd4266b9f6dc6f201687dfdd847dac43f4d553205ec5395f06baf67",
+      "sourceFileSize": 90166,
+      "paragraphCount": 182,
+      "tableCount": 60,
+      "examLevel": "doctorate",
+      "examYear": 1397,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "134E"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1397 رشته گردشگری — کد (2170)",
+        "1- پژوهشگری قصد دارد تحلیلی در خصوص تفاوت توزیع درآمد شرکت های فعال در سه صنعت مختلف ارائه کند. سود شرکت ها را در بازه های پیوسته دسته بندی کرده و می خواهد در یک نمودار تفاوت توزیع درآمد در این سه صنعت را ارائه کند. بدین منظور کدام نمودار مناسب تر است؟",
+        "2- بر اساس هیستوگرام زیر کدام رابطه صحیح است؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1397:2170:134E",
+          "examLevel": "doctorate",
+          "examYear": 1397,
+          "examSetCode": "2170",
+          "bookletNumber": 1,
+          "bookletControlCode": "134E",
+          "declaredQuestionCount": 80,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 80,
+              "declaredCount": 80,
+              "computedCount": 80,
+              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 80
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-4c9ef75e41e2",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx",
+      "sourceSha256": "4c9ef75e41e26ed9d8c180210be667d8be54d016dbdf52ebc6463e9ca54557d4",
+      "sourceFileSize": 49741,
+      "paragraphCount": 108,
+      "tableCount": 78,
+      "examLevel": "doctorate",
+      "examYear": 1398,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "533A"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1398 رشته گردشگری — کد (2170)",
+        "1- در آزمون فرضیه H₀: μ = μ₀ احتمال خطای نوع اول 10٪ است. اگر فرضیه H₀ درست باشد احتمال اینکه H₀ پذیرفته شود کدام است؟",
+        "2- از میان 100 گردشگری که به یکی از شهرهای تاریخی سفر کرده بودند 50 نفر مجدد در سال های بعد به آن شهر سفر کردند. خطای استاندارد نسبت برای سفر مجدد کدام است؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1398:2170:533A",
+          "examLevel": "doctorate",
+          "examYear": 1398,
+          "examSetCode": "2170",
+          "bookletNumber": 1,
+          "bookletControlCode": "533A",
+          "declaredQuestionCount": 80,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 80,
+              "declaredCount": 80,
+              "computedCount": 80,
+              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 80
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-28a2fbb06b76",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx",
+      "sourceSha256": "28a2fbb06b76f2eb3a7cc31794e0d6aac2a744067a9b1d9e734273a01aebb683",
+      "sourceFileSize": 48998,
+      "paragraphCount": 124,
+      "tableCount": 73,
+      "examLevel": "doctorate",
+      "examYear": 1399,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "133E"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1399 رشته گردشگری — کد (2170)",
+        "1- در جدول فراوانی طبقه بندی شده که دارای 10 طبقه است مرکز دو طبقه متوالی 14/5 و 19/5 می باشد. دامنه تغییرات در این جدول کدام است؟",
+        "2- ضریب همبستگی میان X و Y برابر با r_xy = 0.45 می باشد. همبستگی میان X/5 و Y/8 کدام است؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1399:2170:133E",
+          "examLevel": "doctorate",
+          "examYear": 1399,
+          "examSetCode": "2170",
+          "bookletNumber": 1,
+          "bookletControlCode": "133E",
+          "declaredQuestionCount": 80,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 80,
+              "declaredCount": 80,
+              "computedCount": 80,
+              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 80
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-158a982091ba",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx",
+      "sourceSha256": "158a982091ba93bb59a38af417a2eab08007f4ef7c1cc063d72d77c85d3e46cc",
+      "sourceFileSize": 50271,
+      "paragraphCount": 140,
+      "tableCount": 72,
+      "examLevel": "doctorate",
+      "examYear": 1400,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "333A"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1400 رشته گردشگری — کد (2170)",
+        "1- اگر مقیاس اندازه گیری متغیرهای مستقل مقوله ای و متغیر وابسته دو ارزشی باشد کدام روش برای بررسی رابطه آن ها مناسب است؟",
+        "2- کدام مورد به ترتیب درستی یا نادرستی عبارت های زیر درباره نظریه برخاسته از داده ها را نشان می دهد؟ - کشف مقولات و فهم روابط وظیفه پژوهشگر است. - پژوهشگر به جای مسیر از جزئیات به کلیات با کنش ذهن خلاق پیش می رود. - پژوهشگر باید با حساسیت نظری و ذهنی باز سراغ افراد آگاه برود. - فرد پژوهشگر قبل از جمع آوری داده ها پیشینه پژوهش را بازنگری می کند."
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1400:2170:333A",
+          "examLevel": "doctorate",
+          "examYear": 1400,
+          "examSetCode": "2170",
+          "bookletNumber": 1,
+          "bookletControlCode": "333A",
+          "declaredQuestionCount": 80,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 80,
+              "declaredCount": 80,
+              "computedCount": 80,
+              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 80
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-6f43b1fa7612",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx",
+      "sourceSha256": "6f43b1fa761282d5fb6684f80239dc120ad13ab91512ffd2c1f6fd2617e59d5f",
+      "sourceFileSize": 49970,
+      "paragraphCount": 108,
+      "tableCount": 80,
+      "examLevel": "doctorate",
+      "examYear": 1401,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "133F"
+      ],
+      "identityEvidence": [
+        "آزمون (نیمه متمرکز) ورود به دوره های دکتری - سال 1401 رشته گردشگری — کد (2170)",
+        "1- هدف از کدام نوع پژوهش گردآوری داده ها برای تدوین، آزمایش و تکمیل نظریه است و حل مسائل جاری مدنظر نیست؟",
+        "2- کدام موضوع مناسب روش پیمایشی نیست؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1401:2170:133F",
+          "examLevel": "doctorate",
+          "examYear": 1401,
+          "examSetCode": "2170",
+          "bookletNumber": 1,
+          "bookletControlCode": "133F",
+          "declaredQuestionCount": 80,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 80,
+              "declaredCount": 80,
+              "computedCount": 80,
+              "rawRowText": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80 | 120 دقیقه",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 80
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-1e76c174531a",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx",
+      "sourceSha256": "1e76c174531abb061fa78c69329a7d13c6d9808167044681b8790228c50b5cf8",
+      "sourceFileSize": 48785,
+      "paragraphCount": 106,
+      "tableCount": 67,
+      "examLevel": "doctorate",
+      "examYear": 1402,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "333F"
+      ],
+      "identityEvidence": [
+        "آزمون (نیمه متمرکز) ورود به دوره های دکتری - سال 1402 رشته گردشگری — کد (2170)",
+        "1- بررسی میزان ارتباط یک ابزار اندازه گیری با متغیرهای دنیای خارجی به کدام مورد اشاره دارد؟",
+        "2- انجام دادن کدام یک از تحقیقات زیر به صورت آزمایشی بسیار دشوار است؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1402:2170:333F",
+          "examLevel": "doctorate",
+          "examYear": 1402,
+          "examSetCode": "2170",
+          "bookletNumber": 1,
+          "bookletControlCode": "333F",
+          "declaredQuestionCount": 70,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 70,
+              "declaredCount": 70,
+              "computedCount": 70,
+              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 70
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-d43f3f4235a6",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx",
+      "sourceSha256": "d43f3f4235a671c7612c07b8b1b7d118bf351f1ad1e39cd6a31c0fa8a5e4a743",
+      "sourceFileSize": 48595,
+      "paragraphCount": 98,
+      "tableCount": 70,
+      "examLevel": "doctorate",
+      "examYear": 1403,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "623C"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1403 رشته گردشگری — کد (2170)",
+        "1- کدام مورد از شروط استفاده از روش نمونه گیری تصادفی ساده برای انتخاب نمونه است؟",
+        "2- پژوهش ها از نظر «مسیر» به کدام دسته تقسیم بندی می شوند؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1403:2170:623C",
+          "examLevel": "doctorate",
+          "examYear": 1403,
+          "examSetCode": "2170",
+          "bookletNumber": 3,
+          "bookletControlCode": "623C",
+          "declaredQuestionCount": 70,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 70,
+              "declaredCount": 70,
+              "computedCount": 70,
+              "rawRowText": "1 | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 70
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-b5df8ec388a3",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx",
+      "sourceSha256": "b5df8ec388a34cb8a784b343a5d00dd32810318e19e363de793802e75443197b",
+      "sourceFileSize": 202782,
+      "paragraphCount": 88,
+      "tableCount": 70,
+      "examLevel": "doctorate",
+      "examYear": 1404,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "823A"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1404 رشته گردشگری — کد (2170)",
+        "1- کدام نمونه گیری از دسته نمونه گیری های غیراحتمالی است؟",
+        "2- کدام نوع مقیاس تفاوت های کیفی بین طبقات مختلف را نشان می دهد؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1404:2170:823A",
+          "examLevel": "doctorate",
+          "examYear": 1404,
+          "examSetCode": "2170",
+          "bookletNumber": 3,
+          "bookletControlCode": "823A",
+          "declaredQuestionCount": 70,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 70,
+              "declaredCount": 70,
+              "computedCount": 70,
+              "rawRowText": "1 | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 70
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-2f18c58e8027",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx",
+      "sourceSha256": "2f18c58e8027f67193778b694bd933309917b6d8c0e784601e1a06ca56103bbb",
+      "sourceFileSize": 48840,
+      "paragraphCount": 126,
+      "tableCount": 60,
+      "examLevel": "doctorate",
+      "examYear": 1405,
+      "examSetCode": "2170",
+      "bookletControlCodes": [
+        "623A"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1405 رشته گردشگری — کد (2170)",
+        "1- کدام مورد به طور دقیق شرط اساسی برای معرف بودن یک نمونه را بیان می کند؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1405:2170:623A",
+          "examLevel": "doctorate",
+          "examYear": 1405,
+          "examSetCode": "2170",
+          "bookletNumber": 2,
+          "bookletControlCode": "623A",
+          "declaredQuestionCount": 70,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 70,
+              "declaredCount": 70,
+              "computedCount": 70,
+              "rawRowText": "1 | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
+              "evidenceKind": "schedule_table",
+              "sourceBlockIndex": 5,
+              "confidence": 0.99,
+              "validationStatus": "unmapped_title"
+            }
+          ],
+          "sectionsSource": "schedule_table",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 70
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
       "documentId": "docx-4d9d7ec91bc8",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_2169_1396.docx",
       "sourceSha256": "4d9d7ec91bc80f306df036936f37e7df348f64e0aff848b3aebaab06c199eeb1",
@@ -5919,12 +6557,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -5933,7 +6566,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -5985,12 +6618,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -5999,7 +6627,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -6046,12 +6674,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -6060,7 +6683,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -6107,12 +6730,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -6121,7 +6739,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -6173,12 +6791,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -6187,7 +6800,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -6234,12 +6847,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -6248,7 +6856,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -6295,12 +6903,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 70,
               "declaredCount": 70,
@@ -6309,7 +6912,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -6318,6 +6921,103 @@
             "missingRuns": [],
             "conflicts": [],
             "hasKeyTable": true
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-d05954c26dba",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx",
+      "sourceSha256": "d05954c26dba78318624496247121c4e66418fefdeaf8f7588a3f2459b973961",
+      "sourceFileSize": 70310,
+      "paragraphCount": 84,
+      "tableCount": 79,
+      "examLevel": "doctorate",
+      "examYear": 1395,
+      "examSetCode": "2107",
+      "bookletControlCodes": [
+        "104D"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1395 مجموعه مدیریت — کد (2107)",
+        "1- پژوهشگر با انتخاب کدام مورد به طور ضمنی چارچوب نظری - فلسفی پژوهش، مهارت های پژوهشی مورد نیاز و سایر پیش فرض های پژوهش را آشکار می کند؟"
+      ],
+      "identityConfidence": 1,
+      "sourceTier": "owner_word",
+      "documentStatus": "canonical",
+      "booklets": [
+        {
+          "examId": "doctorate:1395:2107:104D",
+          "examLevel": "doctorate",
+          "examYear": 1395,
+          "examSetCode": "2107",
+          "bookletNumber": 1,
+          "bookletControlCode": "104D",
+          "declaredQuestionCount": 75,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "math_stats",
+              "courseSectionCandidates": [
+                "math_stats"
+              ],
+              "questionStart": 1,
+              "questionEnd": 25,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 25)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 26,
+              "questionEnd": 50,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت (سؤالات 26 تا 50)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 61,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 51,
+              "questionEnd": 75,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام (سؤالات 51 تا 75)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 112,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            }
+          ],
+          "sectionsSource": "section_heading",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 75
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
           }
         }
       ]
@@ -6475,9 +7175,11 @@
             {
               "sectionOrdinal": 1,
               "sectionTitleRaw": "آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام",
-              "courseSectionId": "english",
+              "courseSectionId": null,
               "courseSectionCandidates": [
-                "english"
+                "math_stats",
+                "management_theories",
+                "islamic"
               ],
               "questionStart": 1,
               "questionEnd": 40,
@@ -6487,14 +7189,15 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "valid"
+              "validationStatus": "multi_subject_range"
             },
             {
               "sectionOrdinal": 2,
               "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
-              "courseSectionId": "english",
+              "courseSectionId": null,
               "courseSectionCandidates": [
-                "english"
+                "marketing",
+                "management_theories"
               ],
               "questionStart": 41,
               "questionEnd": 80,
@@ -6504,7 +7207,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "valid"
+              "validationStatus": "multi_subject_range"
             },
             {
               "sectionOrdinal": 3,
@@ -6526,9 +7229,10 @@
             {
               "sectionOrdinal": 4,
               "sectionTitleRaw": "تحقیق در عملیات پیشرفته - مدیریت تولید و عملیات پیشرفته",
-              "courseSectionId": "english",
+              "courseSectionId": null,
               "courseSectionCandidates": [
-                "english"
+                "operations_research",
+                "production"
               ],
               "questionStart": 121,
               "questionEnd": 160,
@@ -6538,15 +7242,13 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "valid"
+              "validationStatus": "multi_subject_range"
             },
             {
               "sectionOrdinal": 5,
               "sectionTitleRaw": "سیستم های اطلاعات مدیریت پیشرفته - مدیریت دانش",
-              "courseSectionId": "english",
-              "courseSectionCandidates": [
-                "english"
-              ],
+              "courseSectionId": null,
+              "courseSectionCandidates": [],
               "questionStart": 161,
               "questionEnd": 200,
               "declaredCount": 40,
@@ -6555,14 +7257,15 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "valid"
+              "validationStatus": "unmapped_title"
             },
             {
               "sectionOrdinal": 6,
               "sectionTitleRaw": "نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته",
-              "courseSectionId": "english",
+              "courseSectionId": null,
               "courseSectionCandidates": [
-                "english"
+                "entrepreneurship",
+                "management_theories"
               ],
               "questionStart": 201,
               "questionEnd": 240,
@@ -6572,12 +7275,12 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "valid"
+              "validationStatus": "multi_subject_range"
             },
             {
               "sectionOrdinal": 7,
               "sectionTitleRaw": "ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی",
-              "courseSectionId": "investment_risk",
+              "courseSectionId": null,
               "courseSectionCandidates": [
                 "investment_risk"
               ],
@@ -6589,7 +7292,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "valid"
+              "validationStatus": "unmapped_title"
             },
             {
               "sectionOrdinal": 8,
@@ -6896,7 +7599,7 @@
             {
               "sectionOrdinal": 7,
               "sectionTitleRaw": "ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی",
-              "courseSectionId": "investment_risk",
+              "courseSectionId": null,
               "courseSectionCandidates": [
                 "investment_risk"
               ],
@@ -6908,7 +7611,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "valid"
+              "validationStatus": "unmapped_title"
             },
             {
               "sectionOrdinal": 8,
@@ -6981,12 +7684,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -6995,7 +7693,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -7042,12 +7740,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -7056,7 +7749,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -7103,12 +7796,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -7117,7 +7805,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -7169,12 +7857,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -7183,7 +7866,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -7231,12 +7914,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 80,
               "declaredCount": 80,
@@ -7245,7 +7923,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -7292,12 +7970,7 @@
               "sectionOrdinal": 1,
               "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
               "courseSectionId": null,
-              "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
-              ],
+              "courseSectionCandidates": [],
               "questionStart": 1,
               "questionEnd": 70,
               "declaredCount": 70,
@@ -7306,7 +7979,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "unmapped_title"
             }
           ],
           "sectionsSource": "schedule_table",
@@ -7315,6 +7988,251 @@
             "missingRuns": [],
             "conflicts": [],
             "hasKeyTable": true
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-abb8f09e8a95",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
+      "sourceSha256": "abb8f09e8a95071a10d5267ef6136d2564b7e9282b675f1fab22f31a77dc48c9",
+      "sourceFileSize": 44285,
+      "paragraphCount": 79,
+      "tableCount": 24,
+      "examLevel": "doctorate",
+      "examYear": 1398,
+      "examSetCode": null,
+      "bookletControlCodes": [
+        "801C"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1398 زبان انگلیسی - عمومی (گروه علوم انسانی - کدرشته 2110)"
+      ],
+      "identityConfidence": 0.75,
+      "sourceTier": "owner_word",
+      "documentStatus": "incomplete",
+      "booklets": [
+        {
+          "examId": "doctorate:1398:unknown:801C",
+          "examLevel": "doctorate",
+          "examYear": 1398,
+          "examSetCode": null,
+          "bookletNumber": 2,
+          "bookletControlCode": "801C",
+          "declaredQuestionCount": null,
+          "sections": [],
+          "sectionsSource": "none",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-43917b02fd57",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "sourceSha256": "43917b02fd5716c497cdde40f9238a9a6ac51552b7b89e5cf436c42f1641f38b",
+      "sourceFileSize": 43516,
+      "paragraphCount": 59,
+      "tableCount": 28,
+      "examLevel": "doctorate",
+      "examYear": null,
+      "examSetCode": null,
+      "bookletControlCodes": [
+        "551C"
+      ],
+      "identityEvidence": [],
+      "identityConfidence": 0.5,
+      "sourceTier": "owner_word",
+      "documentStatus": "identity_conflict",
+      "booklets": [
+        {
+          "examId": "doctorate:unknown:unknown:551C",
+          "examLevel": "doctorate",
+          "examYear": 0,
+          "examSetCode": null,
+          "bookletNumber": 1,
+          "bookletControlCode": "551C",
+          "declaredQuestionCount": null,
+          "sections": [],
+          "sectionsSource": "none",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-d61fa2494117",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
+      "sourceSha256": "d61fa2494117ad3cda76b6dd4f5b0c6b76a686cd4db9d30966fa75fc2514fc8c",
+      "sourceFileSize": 43684,
+      "paragraphCount": 62,
+      "tableCount": 27,
+      "examLevel": "doctorate",
+      "examYear": 1401,
+      "examSetCode": null,
+      "bookletControlCodes": [
+        "UNKNOWN"
+      ],
+      "identityEvidence": [],
+      "identityConfidence": 0.5,
+      "sourceTier": "owner_word",
+      "documentStatus": "identity_conflict",
+      "booklets": [
+        {
+          "examId": "doctorate:1401:unknown:UNKNOWN",
+          "examLevel": "doctorate",
+          "examYear": 1401,
+          "examSetCode": null,
+          "bookletNumber": 1,
+          "bookletControlCode": "UNKNOWN",
+          "declaredQuestionCount": null,
+          "sections": [],
+          "sectionsSource": "none",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-508ce95d53ee",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
+      "sourceSha256": "508ce95d53ee0a1f94dd1099eaf119ef678d93180819218c8352c809ead8d6dd",
+      "sourceFileSize": 46391,
+      "paragraphCount": 84,
+      "tableCount": 35,
+      "examLevel": "doctorate",
+      "examYear": 1403,
+      "examSetCode": null,
+      "bookletControlCodes": [
+        "720C"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1403 زبان انگلیسی - عمومی"
+      ],
+      "identityConfidence": 0.75,
+      "sourceTier": "owner_word",
+      "documentStatus": "incomplete",
+      "booklets": [
+        {
+          "examId": "doctorate:1403:unknown:720C",
+          "examLevel": "doctorate",
+          "examYear": 1403,
+          "examSetCode": null,
+          "bookletNumber": 1,
+          "bookletControlCode": "720C",
+          "declaredQuestionCount": 40,
+          "sections": [],
+          "sectionsSource": "none",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 40
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-3b7f4a7108f9",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx",
+      "sourceSha256": "3b7f4a7108f92226b4e4bd7617afe8c095996ca47c0495b4058a41fae14a5635",
+      "sourceFileSize": 46281,
+      "paragraphCount": 84,
+      "tableCount": 35,
+      "examLevel": "doctorate",
+      "examYear": 1404,
+      "examSetCode": null,
+      "bookletControlCodes": [
+        "920A"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1404 زبان انگلیسی - عمومی"
+      ],
+      "identityConfidence": 0.75,
+      "sourceTier": "owner_word",
+      "documentStatus": "incomplete",
+      "booklets": [
+        {
+          "examId": "doctorate:1404:unknown:920A",
+          "examLevel": "doctorate",
+          "examYear": 1404,
+          "examSetCode": null,
+          "bookletNumber": 1,
+          "bookletControlCode": "920A",
+          "declaredQuestionCount": 40,
+          "sections": [],
+          "sectionsSource": "none",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 40
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
+          }
+        }
+      ]
+    },
+    {
+      "documentId": "docx-36d049c7421f",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx",
+      "sourceSha256": "36d049c7421f4d8791a9f9ce8b5dbce70995522ecf683f6458da647d2b94cab4",
+      "sourceFileSize": 45473,
+      "paragraphCount": 72,
+      "tableCount": 38,
+      "examLevel": "doctorate",
+      "examYear": 1405,
+      "examSetCode": null,
+      "bookletControlCodes": [
+        "720A"
+      ],
+      "identityEvidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1405 زبان انگلیسی - عمومی"
+      ],
+      "identityConfidence": 0.75,
+      "sourceTier": "owner_word",
+      "documentStatus": "incomplete",
+      "booklets": [
+        {
+          "examId": "doctorate:1405:unknown:720A",
+          "examLevel": "doctorate",
+          "examYear": 1405,
+          "examSetCode": null,
+          "bookletNumber": 1,
+          "bookletControlCode": "720A",
+          "declaredQuestionCount": 40,
+          "sections": [],
+          "sectionsSource": "none",
+          "keyTable": {
+            "answerKeyCount": 0,
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 40
+              }
+            ],
+            "conflicts": [],
+            "hasKeyTable": false
           }
         }
       ]
@@ -7564,13 +8482,13 @@
   ],
   "duplicates": [],
   "counts": {
-    "canonical": 28,
+    "canonical": 39,
     "variant": 4,
     "duplicate": 0,
-    "incomplete": 3,
-    "identityConflict": 27,
-    "booklets": 66,
-    "ranges": 280,
+    "incomplete": 7,
+    "identityConflict": 29,
+    "booklets": 83,
+    "ranges": 293,
     "keyedBooklets": 30
   }
 }
