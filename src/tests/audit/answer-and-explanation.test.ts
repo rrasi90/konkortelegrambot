@@ -121,6 +121,18 @@ describe('classifyQuestion — یک وضعیت اصلی با تقدم مشخص',
     expect(result.recommendedAction).toBe('research_answer_from_primary_source');
   });
 
+  it('سؤال adjudicated به‌عنوان معیوب، به complete یا key-valid تبدیل نمی‌شود', () => {
+    const result = classifyQuestion({
+      answerConcept: 'invalid',
+      correctOption: null,
+      keyIndexStatus: 'missing',
+      answerDisposition: 'no_correct_option',
+      explanation: scoreExplanation({ text: 'هیچ گزینه‌ای پاسخ معتبر نیست.' }),
+    });
+    expect(result.primaryStatus).toBe('answer_incorrect_or_invalid');
+    expect(result.statusIssues).toContain('answer_disposition:no_correct_option');
+  });
+
   it('تحلیل صریح فاقد گزینهٔ صحیح، missing_answer شمرده نمی‌شود', () => {
     const result = classifyQuestion({
       answerConcept: 'unknown',
