@@ -144,7 +144,7 @@ describe('AEL-ELIG-02 — فیلتر سطح در صف روزانه', () => {
     }
     const quiz = (await (await app.request('/api/night-quiz', authed())).json()) as any;
     const ids = quiz.items.map((item: any) => item.question?.id);
-    expect(quiz.levelFilter.examLevel).toBe('master');
+    expect(quiz.meta.levelFilter.examLevel).toBe('master');
     expect(ids).toContain('test-q-master');
     expect(ids).not.toContain('test-q-doctorate');
   });
