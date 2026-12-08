@@ -20,6 +20,7 @@ const q = (id: string, overrides: Partial<Question> = {}): Question => ({
   correctOption: 0,
   examLevel: 'doctorate',
   contentOrigin: 'official_booklet',
+  rightsStatus: 'licensed',
   examYear: 1405,
   ...overrides,
 });
@@ -33,6 +34,7 @@ const pool: Question[] = [
     examLevel: undefined,
     examYear: undefined,
     contentOrigin: 'authored',
+    rightsStatus: 'original_ael',
     keyStatus: 'verified',
     lifecycleStatus: 'published',
   }),
