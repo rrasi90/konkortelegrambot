@@ -29,6 +29,8 @@ const registry = registryJson as unknown as CanonicalRegistryFile;
 const recordsById = new Map(registry.records.map((record) => [record.questionId, record]));
 const keyRows = CLIENT_BANK_ANSWER_KEYS.filter((key) => !key.id.startsWith('sec.'));
 const keyIds = new Set(keyRows.map((key) => key.id));
+const phdArchiveIds = new Set(PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => String(question.id)));
+const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
 const docxIds = new Set(
   [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS].map((question) => String(question.id)),
 );
@@ -83,15 +85,33 @@ describe('canonical registry file', () => {
     expect(again.file.records).toEqual(rebuilt.file.records);
   });
 
-  it('پوشش دنیای شناسه‌ها کامل است و رکورد یتیم ندارد', () => {
-    expect(registry.counts.total).toBe(keyIds.size);
-    for (const id of keyIds) expect(recordsById.has(id)).toBe(true);
-    for (const id of recordsById.keys()) expect(keyIds.has(id)).toBe(true);
+  it('پوشش دنیای شناسه‌ها شامل آرشیو دکتری بدون کلید است و رکورد یتیم ندارد', () => {
+    expect(registry.counts.total).toBe(registryUniverseIds.size);
+    for (const id of registryUniverseIds) expect(recordsById.has(id)).toBe(true);
+    for (const id of recordsById.keys()) expect(registryUniverseIds.has(id)).toBe(true);
+  });
+
+  it('سؤالات آرشیوی دکتری بدون کلید، هویت منبع دارند اما کلید جعل نمی‌شود', () => {
+    const unkeyed = PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.filter((question) => !keyIds.has(String(question.id)));
+    expect(unkeyed).toHaveLength(17);
+    for (const question of unkeyed) {
+      const id = String(question.id);
+      const record = recordsById.get(id);
+      expect(record, id).toBeDefined();
+      expect(record!.keyEvidence, id).toBeNull();
+      expect(record!.usagePolicy, id).toBe('exam_scoped');
+      expect(record!.status, id).toBe('verified');
+      expect(record!.source.kind, id).toBe('official_docx');
+      expect(record!.source.grade, id).toBe('primary');
+      expect(record!.examYear, id).toBe(question.examYear);
+      expect(record!.examLevel, id).toBe('doctorate');
+      expect(record!.bookletQuestionNumber, id).toBe(question.bookletQuestionNumber);
+    }
   });
 
   it('شمارش وضعیت‌ها با snapshot محتوا می‌خواند', () => {
     expect(registry.counts.byStatus).toEqual({
-      verified: 5761,
+      verified: 5778,
       partial: 50,
       authored: 377,
       // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
@@ -99,7 +119,7 @@ describe('canonical registry file', () => {
       blocked: 491,
       unknown: 0,
     });
-    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1822, unknown: 377 });
+    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1839, unknown: 377 });
   });
 
   it('هر رکورد نسخهٔ یکتا و معتبر دارد', () => {
