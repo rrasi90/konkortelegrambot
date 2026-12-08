@@ -205,7 +205,7 @@ describe('practice eligibility', () => {
 
   it('keeps practicing when the profile level is unknown, but not with official questions', () => {
     const authored = evaluateQuestionEligibility(
-      facts({ contentOrigin: 'synthetic_demo', examLevel: null, rightsStatus: 'unknown' }),
+      facts({ contentOrigin: 'synthetic_demo', examLevel: null, rightsStatus: 'original_ael' }),
       profile({ examLevel: null }),
       { activity: 'practice' },
     );
@@ -213,6 +213,16 @@ describe('practice eligibility', () => {
     expect(authored.decision).toBe('allowed');
     expect(official.decision).toBe('excluded');
     expect(official.reasonCodes).toContain('profile_level_unknown');
+  });
+
+  it('blocks unknown rights for synthetic content until an owner basis is recorded', () => {
+    const result = evaluateQuestionEligibility(
+      facts({ contentOrigin: 'synthetic_demo', examLevel: null, rightsStatus: 'unknown' }),
+      profile({ examLevel: null }),
+      { activity: 'practice' },
+    );
+    expect(result.decision).toBe('excluded');
+    expect(result.reasonCodes).toContain('rights_pending_review');
   });
 
   it('lets a labeled demo question stay in practice when the profile level is unknown', () => {
