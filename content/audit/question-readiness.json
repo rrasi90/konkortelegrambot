@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:53:03.129Z",
+  "generatedAt": "2026-12-08T12:46:23.334Z",
   "orphanKeys": [
     {
       "id": "q.phd1403.10",
@@ -218917,12 +218917,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "ambiguous",
@@ -218937,9 +218934,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_insufficient",
+      "primaryStatus": "complete",
       "questionId": "q.k1399.66",
-      "recommendedAction": "expand_explanation",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -219279,12 +219276,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "ambiguous",
@@ -219299,9 +219293,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_insufficient",
+      "primaryStatus": "complete",
       "questionId": "q.k1399.70",
-      "recommendedAction": "expand_explanation",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -219495,12 +219489,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "ambiguous",
@@ -219515,9 +219506,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_insufficient",
+      "primaryStatus": "complete",
       "questionId": "q.k1399.73",
-      "recommendedAction": "expand_explanation",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -219640,12 +219631,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "ambiguous",
@@ -219660,9 +219648,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_insufficient",
+      "primaryStatus": "complete",
       "questionId": "q.k1399.75",
-      "recommendedAction": "expand_explanation",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -219712,11 +219700,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_no_option_analysis"
-        ],
-        "kind": "partial",
-        "score": 2
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "ambiguous",
@@ -219731,9 +219717,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_insufficient",
+      "primaryStatus": "complete",
       "questionId": "q.k1399.76",
-      "recommendedAction": "expand_explanation",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -219783,12 +219769,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "shallow",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "ambiguous",
@@ -219803,9 +219786,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_insufficient",
+      "primaryStatus": "complete",
       "questionId": "q.k1399.77",
-      "recommendedAction": "expand_explanation",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -390344,23 +390327,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -390370,28 +390357,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.124",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1403,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-83d8e01fc92b0db4",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -390407,23 +390410,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -390434,28 +390441,44 @@
         "score": 1
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.125",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1403,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-f00b14adcc5b5648",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -390560,23 +390583,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -390587,28 +390614,44 @@
         "score": 1
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.127",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1403,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-10e34caad333bab0",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -390963,23 +391006,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -390989,28 +391036,44 @@
         "score": 2
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.131",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1403,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-8e562994461f7b72",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -391471,23 +391534,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -391498,28 +391565,44 @@
         "score": 1
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1403.620C.137",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1403,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-6e75a68cbcf07781",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -421045,23 +421128,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -421071,28 +421158,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.125",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-8ab1d1ab9e415e7e",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -421197,23 +421300,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [],
@@ -421221,28 +421328,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.127",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-6fc6c63bcacc19cd",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -421258,23 +421381,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -421285,28 +421412,44 @@
         "score": 1
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.128",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-b8ab4717943c6c4e",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -421484,23 +421627,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -421510,28 +421657,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.130",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-af85ef6057881057",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -421547,23 +421710,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -421573,28 +421740,44 @@
         "score": 2
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.131",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-6e14f1e376478638",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -421699,23 +421882,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -421725,28 +421912,44 @@
         "score": 2
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.133",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-a4f93b3eb8fc71f2",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -423864,23 +424067,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -423890,28 +424097,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.156",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-ffafa56023aa5cb9",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -431769,23 +431992,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -431795,28 +432022,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "phd.specialized",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.250",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1404,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-67c3aeb5c3bcfd84",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "phd_specialized"
     },
     {
@@ -449453,23 +449696,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -449479,28 +449726,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "bus.math_stats_ranjbaran_tourani",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2169.1396.133F.13",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1396,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-79bf56f037a0cc83",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "math_stats"
     },
     {
@@ -455746,23 +456009,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -455773,28 +456040,44 @@
         "score": 1
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "inno.s-curve",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_unverified",
       "questionId": "q.phd2169.1396.133F.78",
       "recommendedAction": "obtain_primary_source_or_manual_review",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1396,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-b5b2ed47d22e12ee",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "entrepreneurship"
     },
     {
@@ -469804,23 +470087,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -469830,28 +470117,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "bus.math_stats_ranjbaran_tourani",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2169.1399.132E.3",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1399,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-380493c2c6851527",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "math_stats"
     },
     {
@@ -471736,23 +472039,27 @@
       },
       "blockers": [
         "answer_key_unknown",
-        "knowledge_node_missing",
-        "official_exam_mapping_missing",
-        "official_exam_profile_level_unknown",
-        "registry_missing",
-        "rights_unknown",
-        "source_locator_missing",
-        "source_reference_missing"
+        "blocked_pending_legal_review",
+        "content_quarantined",
+        "official_exam_content_not_published",
+        "official_exam_content_quarantined",
+        "practice_content_not_published",
+        "practice_content_quarantined",
+        "registry_blocked",
+        "usage_policy_none"
       ],
       "eligibility": {
-        "clientBundle": "allowed",
+        "clientBundle": "excluded",
         "officialExam": "excluded",
         "officialExamReasons": [
-          "mapping_missing",
-          "profile_level_unknown"
+          "content_quarantined",
+          "content_not_published"
         ],
-        "practice": "allowed",
-        "practiceReasons": []
+        "practice": "excluded",
+        "practiceReasons": [
+          "content_quarantined",
+          "content_not_published"
+        ]
       },
       "explanation": {
         "defects": [
@@ -471762,28 +472069,44 @@
         "score": 3
       },
       "mapping": {
-        "chapterMapStatus": "unmapped",
+        "chapterMapStatus": "missing_record",
         "issues": [
-          "node_missing",
           "chapter_map_record_missing",
-          "chapter_unmapped"
+          "chapter_record_absent"
         ],
-        "nodeId": null,
+        "nodeId": "bus.math_stats_ranjbaran_tourani",
         "primaryChapterId": null
       },
       "present": [
+        "registry",
         "bank"
       ],
       "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2169.1399.132E.5",
       "recommendedAction": "repair_source_question",
-      "record": null,
+      "record": {
+        "blockReason": "quarantined:needs_answer_key_research",
+        "contentOrigin": "official_traced",
+        "examLevel": "doctorate",
+        "examYear": 1399,
+        "lifecycleStatus": "quarantined",
+        "metadataStatus": "reported",
+        "recordVersion": "vr-cc1bc4ef7ad6f25b",
+        "reviewStatus": "not_reviewed",
+        "status": "blocked",
+        "usagePolicy": "none"
+      },
       "releaseStatus": "blocked",
       "rights": {
-        "decision": "unknown",
-        "rightsStatus": null
+        "decision": "blocked_pending_legal_review",
+        "rightsStatus": "pending_review"
       },
-      "source": null,
+      "source": {
+        "grade": "primary",
+        "hasLocator": true,
+        "hasReference": true,
+        "kind": "official_docx"
+      },
       "subject": "math_stats"
     },
     {
