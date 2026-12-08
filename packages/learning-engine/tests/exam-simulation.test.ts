@@ -31,6 +31,7 @@ const mk = (
   text: `سؤال ${id}`,
   options: ['الف', 'ب', 'ج', 'د'],
   correctOption,
+  rightsStatus: 'licensed',
   // سؤال دفترچه همیشه سال دارد؛ نبود سال در دادهٔ واقعی یعنی «نامعلوم» و در
   // موتور صلاحیت رد می‌شود، پس fixture هم سال همان دفترچه را حمل می‌کند.
   examYear: 1405,
@@ -504,7 +505,7 @@ describe('§8.7b پذیرش سؤال از موتور eligibility', () => {
   it('محتوای تألیفی بی‌مقطع در استخر مجاز می‌ماند', () => {
     const pool = [
       ...doctoratePool,
-      mk('q-authored', 'mb.structure', 0, { contentOrigin: 'textbook_designed' }),
+      mk('q-authored', 'mb.structure', 0, { contentOrigin: 'textbook_designed', rightsStatus: 'original_ael' }),
     ];
     const plan = buildDoctorate1405(pool);
     expect(plan.answerSheet.map((slot) => slot.questionId)).toContain('q-authored');
