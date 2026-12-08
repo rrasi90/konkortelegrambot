@@ -6,6 +6,12 @@ on:
       - remediation/question-bank-completion-20261208
     paths:
       - .github/workflows/owner-rights-audit-regenerate.yml
+      - apps/worker/src/data/rights-attestation-overrides.json
+      - scripts/exams/lib/canonical-registry.mts
+      - scripts/audit/question-readiness.mjs
+      - packages/learning-engine/src/eligibility.ts
+      - packages/learning-engine/tests/**
+      - content/examples/demo-pack.json
 
 permissions:
   contents: write
