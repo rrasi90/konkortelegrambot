@@ -527,7 +527,10 @@ function auditRow(questionId) {
   if (practice.decision !== 'allowed') {
     blockers.push(...practice.reasonCodes.map((code) => `practice_${code}`));
   }
-  if (mappingIssues.includes('node_missing')) blockers.push('knowledge_node_missing');
+  for (const mappingIssue of mappingIssues) {
+    if (mappingIssue === 'node_missing') blockers.push('knowledge_node_missing');
+    else blockers.push(mappingIssue);
+  }
   if (officialExam.decision !== 'allowed') {
     blockers.push(...officialExam.reasonCodes.map((code) => `official_exam_${code}`));
   }
