@@ -17,6 +17,10 @@
 | `flashcard-reasoning` | `SKILL.md` | طراحی کارت‌های استدلالی، تریدآف، خطای رایج و قیاس (~۲۰ ثانیه، تک‌مفهومی) |
 | `cognitive-flashcards` | `SKILL.md` + `references/` | لایه‌های L1 (یادآوری)، L2 (فهم)، L3 (مرز) و اصل حداقل اطلاعات |
 | `telegram-miniapp` | `SKILL.md` | الگوی `Telegram.WebApp`، `BackButton`، `disableVerticalSwipes`، `startapp` و امنیت `initData` |
+| `question-source-research` | `SKILL.md` | پروندهٔ شاهد سؤال: queryهای چهارمسیره، درجه‌بندی S0-S5، ثبت DOI/ISBN/صفحه و قانون توقف تحقیق |
+| `answer-adjudication` | `SKILL.md` | حل مستقل، مقایسه با کلید بانک و شاهد سرور، ثبت تصمیم هفت‌گانه در دفتر داوری و قواعد صفر/یک‌مبنا |
+| `explanation-authoring` | `SKILL.md` | نگارش توضیح هفت‌بخشی فارسی، الگوهای نظری/مقایسه‌ای/محاسباتی/سناریویی/زبان، قرارداد `draft.jsonl` |
+| `question-content-quality-control` | `SKILL.md` | بازبینی مستقل، امتیازدهی ۱۴، کنترل شماره گزینه، drift و دستورهای واقعی ممیزی و تست |
 
 ---
 
@@ -28,6 +32,7 @@
 | **متن فارسی و RTL** (`src/`, `content/`, `docs/`) | `persian-writing` | `persian-prose-humanizer`, `pol-persian-rtl-qa` | — |
 | **مینی‌اپ و ربات تلگرام** (`src/utils/telegramBridge.ts`, `apps/miniapp/`, `scripts/qa/telegram-bot-service.mjs`) | `telegram-miniapp` | — | — |
 | **فلش‌کارت و محتوای درسی** (`src/data/`, `content/learning-*`) | `cognitive-flashcards`, `flashcard-reasoning`, `persian-writing` | — | — |
+| **بانک سؤال و کیفیت محتوای آزمون** (`content/questions/`, `content/explanations/`, `content/exam-key-evidence/`, `scripts/audit/`) | `question-source-research`, `answer-adjudication`, `explanation-authoring`, `question-content-quality-control`, `persian-writing` | — | — |
 | **موتور و پکیج‌های مشترک** (`packages/*`, `src/engine/`) | — | `typescript-pro`, `architecture-designer`, `legacy-modernizer` | — |
 | **بک‌اند Cloudflare Worker** (`apps/worker/`, `wrangler.jsonc`) | `telegram-miniapp` | `api-designer`, `debugging-wizard`, `javascript-pro` | `Cloudflare` (`antigravity-plugins-partners/plugin/cloudflare`) |
 | **دیتابیس و مهاجرت‌ها** (`supabase/migrations/`, `supabase/seeds/`, `supabase/tests/`) | — | `postgres-pro`, `database-optimizer`, `sql-pro` | `Supabase` (`antigravity-plugins-partners/plugin/supabase`) |
