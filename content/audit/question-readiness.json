@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:58:00.472Z",
+  "generatedAt": "2026-12-08T08:46:17.587Z",
   "orphanKeys": [
     {
       "id": "q.phd1403.10",
@@ -27477,8 +27477,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 2,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -27487,9 +27487,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -28740,8 +28740,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 0,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -28750,9 +28750,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -29929,8 +29929,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 0,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -29939,9 +29939,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -42157,8 +42157,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 1,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -42167,9 +42167,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -56161,8 +56161,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 1,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -56171,9 +56171,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -58453,7 +58453,7 @@
           "exam-docx-keys.json"
         ],
         "issues": [
-          "duplicate_options",
+          "documented_duplicate_option_source",
           "source_confirmed_option_defect"
         ],
         "keyIndex": "valid",
@@ -58473,13 +58473,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -59113,7 +59109,7 @@
           "exam-docx-keys.json"
         ],
         "issues": [
-          "duplicate_options",
+          "documented_duplicate_option_source",
           "source_confirmed_option_defect"
         ],
         "keyIndex": "valid",
@@ -59133,13 +59129,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -59263,7 +59255,7 @@
           "exam-docx-keys.json"
         ],
         "issues": [
-          "duplicate_options",
+          "documented_duplicate_option_source",
           "source_confirmed_option_defect"
         ],
         "keyIndex": "valid",
@@ -59283,13 +59275,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -65032,8 +65020,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 0,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -65042,9 +65030,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -85695,8 +85683,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 2,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -85705,9 +85693,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -85939,8 +85927,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 1,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -85949,9 +85937,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -86546,8 +86534,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 2,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -86556,9 +86544,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -94697,7 +94685,7 @@
           "exam-docx-keys.json"
         ],
         "issues": [
-          "duplicate_options",
+          "documented_duplicate_option_source",
           "source_confirmed_option_defect"
         ],
         "keyIndex": "valid",
@@ -94717,13 +94705,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -108602,12 +108586,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "ambiguous",
@@ -108622,9 +108603,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_insufficient",
+      "primaryStatus": "complete",
       "questionId": "q.k1394.52",
-      "recommendedAction": "expand_explanation",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -110548,32 +110529,30 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 2,
+        "concept": "derived",
+        "correctOption": 3,
         "evidence": [
-          "exam-docx-keys.json"
+          "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.k1394.78",
+          "exam-docx-keys.json",
+          "exam-derived-keys.json"
         ],
         "issues": [
-          "adjudicated_needs_manual_source",
-          "key_disputed",
+          "adjudicated_supersedes_conflicting_evidence",
           "official_answer_non_primary_source"
         ],
         "keyIndex": "valid",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json",
         "served": true
       },
       "blockers": [
         "blocked_pending_legal_review",
         "content_quarantined",
-        "key_disputed",
         "knowledge_node_missing",
         "official_answer_non_primary_source",
-        "official_exam_content_disputed",
         "official_exam_content_not_published",
         "official_exam_content_quarantined",
         "official_exam_mapping_missing",
-        "practice_content_disputed",
         "practice_content_not_published",
         "practice_content_quarantined",
         "registry_blocked",
@@ -110586,25 +110565,19 @@
         "officialExam": "excluded",
         "officialExamReasons": [
           "content_quarantined",
-          "content_disputed",
           "content_not_published",
           "mapping_missing"
         ],
         "practice": "excluded",
         "practiceReasons": [
           "content_quarantined",
-          "content_disputed",
           "content_not_published"
         ]
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -110621,9 +110594,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "answer_conflict",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.k1394.78",
-      "recommendedAction": "adjudicate_conflicting_keys",
+      "recommendedAction": "attach_key_evidence_or_verify",
       "record": {
         "blockReason": "quarantined:needs_manual_source",
         "contentOrigin": "official_traced",
@@ -110651,32 +110624,30 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 1,
+        "concept": "derived",
+        "correctOption": 2,
         "evidence": [
-          "exam-docx-keys.json"
+          "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.k1394.79",
+          "exam-docx-keys.json",
+          "exam-derived-keys.json"
         ],
         "issues": [
-          "adjudicated_needs_manual_source",
-          "key_disputed",
+          "adjudicated_supersedes_conflicting_evidence",
           "official_answer_non_primary_source"
         ],
         "keyIndex": "valid",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json",
         "served": true
       },
       "blockers": [
         "blocked_pending_legal_review",
         "content_quarantined",
-        "key_disputed",
         "knowledge_node_missing",
         "official_answer_non_primary_source",
-        "official_exam_content_disputed",
         "official_exam_content_not_published",
         "official_exam_content_quarantined",
         "official_exam_mapping_missing",
-        "practice_content_disputed",
         "practice_content_not_published",
         "practice_content_quarantined",
         "registry_blocked",
@@ -110689,25 +110660,19 @@
         "officialExam": "excluded",
         "officialExamReasons": [
           "content_quarantined",
-          "content_disputed",
           "content_not_published",
           "mapping_missing"
         ],
         "practice": "excluded",
         "practiceReasons": [
           "content_quarantined",
-          "content_disputed",
           "content_not_published"
         ]
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -110724,9 +110689,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "answer_conflict",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.k1394.79",
-      "recommendedAction": "adjudicate_conflicting_keys",
+      "recommendedAction": "attach_key_evidence_or_verify",
       "record": {
         "blockReason": "quarantined:needs_manual_source",
         "contentOrigin": "official_traced",
@@ -169124,7 +169089,7 @@
           "exam-docx-keys.json"
         ],
         "issues": [
-          "duplicate_options",
+          "documented_duplicate_option_source",
           "source_confirmed_option_defect"
         ],
         "keyIndex": "valid",
@@ -169144,13 +169109,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -204124,7 +204085,7 @@
           "exam-docx-keys.json"
         ],
         "issues": [
-          "duplicate_options",
+          "documented_duplicate_option_source",
           "source_confirmed_option_defect"
         ],
         "keyIndex": "valid",
@@ -239390,32 +239351,30 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 3,
+        "concept": "derived",
+        "correctOption": 2,
         "evidence": [
-          "exam-docx-keys.json"
+          "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.k1400.54",
+          "exam-docx-keys.json",
+          "exam-derived-keys.json"
         ],
         "issues": [
-          "adjudicated_needs_manual_source",
-          "key_disputed",
+          "adjudicated_supersedes_conflicting_evidence",
           "official_answer_non_primary_source"
         ],
         "keyIndex": "valid",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json",
         "served": true
       },
       "blockers": [
         "blocked_pending_legal_review",
         "content_quarantined",
-        "key_disputed",
         "knowledge_node_missing",
         "official_answer_non_primary_source",
-        "official_exam_content_disputed",
         "official_exam_content_not_published",
         "official_exam_content_quarantined",
         "official_exam_mapping_missing",
-        "practice_content_disputed",
         "practice_content_not_published",
         "practice_content_quarantined",
         "registry_blocked",
@@ -239428,25 +239387,19 @@
         "officialExam": "excluded",
         "officialExamReasons": [
           "content_quarantined",
-          "content_disputed",
           "content_not_published",
           "mapping_missing"
         ],
         "practice": "excluded",
         "practiceReasons": [
           "content_quarantined",
-          "content_disputed",
           "content_not_published"
         ]
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -239463,9 +239416,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "answer_conflict",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.k1400.54",
-      "recommendedAction": "adjudicate_conflicting_keys",
+      "recommendedAction": "attach_key_evidence_or_verify",
       "record": {
         "blockReason": "quarantined:needs_manual_source",
         "contentOrigin": "official_traced",
@@ -261020,8 +260973,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 1,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -261030,9 +260983,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -261480,8 +261433,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 2,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-docx-keys.json"
         ],
@@ -261490,9 +261443,9 @@
           "key_disputed",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -390429,9 +390382,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.124",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -390493,9 +390446,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.125",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -390646,9 +390599,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.127",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -391048,9 +391001,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.131",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -391557,9 +391510,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1403.620C.137",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -396096,18 +396049,19 @@
     },
     {
       "answer": {
-        "concept": "official",
+        "concept": "derived",
         "correctOption": 0,
         "evidence": [
-          "exam-phd-docx-keys.json"
+          "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.phd2162.1403.620C.19",
+          "exam-phd-docx-keys.json",
+          "exam-derived-keys.json"
         ],
         "issues": [
-          "adjudicated_needs_manual_source",
           "official_answer_non_primary_source"
         ],
         "keyIndex": "valid",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json",
         "served": true
       },
       "blockers": [
@@ -396141,11 +396095,9 @@
       },
       "explanation": {
         "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
+          "explanation_no_reasoning"
         ],
-        "kind": "key_provenance",
+        "kind": "shallow",
         "score": 1
       },
       "mapping": {
@@ -396163,9 +396115,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "answer_conflict",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1403.620C.19",
-      "recommendedAction": "adjudicate_conflicting_keys",
+      "recommendedAction": "attach_key_evidence_or_verify",
       "record": {
         "blockReason": "quarantined:needs_manual_source",
         "contentOrigin": "official_traced",
@@ -402114,18 +402066,18 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 2,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-phd-docx-keys.json"
         ],
         "issues": [
-          "adjudicated_needs_manual_source",
+          "adjudicated_question_defective",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -402159,11 +402111,10 @@
       },
       "explanation": {
         "defects": [
-          "explanation_is_key_provenance",
           "explanation_no_reasoning",
           "explanation_no_option_analysis"
         ],
-        "kind": "key_provenance",
+        "kind": "shallow",
         "score": 1
       },
       "mapping": {
@@ -402181,9 +402132,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "answer_conflict",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1403.620C.26",
-      "recommendedAction": "adjudicate_conflicting_keys",
+      "recommendedAction": "repair_source_question",
       "record": {
         "blockReason": "quarantined:needs_manual_source",
         "contentOrigin": "official_traced",
@@ -412836,8 +412787,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 2,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-phd-docx-keys.json"
         ],
@@ -412845,9 +412796,9 @@
           "adjudicated_question_defective",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -421134,9 +421085,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.125",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -421284,9 +421235,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.127",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -421348,9 +421299,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.128",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -421573,9 +421524,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.130",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -421636,9 +421587,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.131",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -421788,9 +421739,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.133",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -423953,9 +423904,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.156",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -427458,8 +427409,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 1,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-phd-docx-keys.json"
         ],
@@ -427467,9 +427418,9 @@
           "adjudicated_question_defective",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -427555,8 +427506,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 0,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-phd-docx-keys.json"
         ],
@@ -427564,9 +427515,9 @@
           "adjudicated_question_defective",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -431858,9 +431809,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2162.1404.820A.250",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -432673,18 +432624,19 @@
     },
     {
       "answer": {
-        "concept": "official",
+        "concept": "derived",
         "correctOption": 1,
         "evidence": [
-          "exam-phd-docx-keys.json"
+          "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.phd2162.1404.820A.26",
+          "exam-phd-docx-keys.json",
+          "exam-derived-keys.json"
         ],
         "issues": [
-          "adjudicated_needs_manual_source",
           "official_answer_non_primary_source"
         ],
         "keyIndex": "valid",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json",
         "served": true
       },
       "blockers": [
@@ -432717,13 +432669,9 @@
         ]
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "partial",
+        "score": 2
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -432740,9 +432688,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "answer_conflict",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.26",
-      "recommendedAction": "adjudicate_conflicting_keys",
+      "recommendedAction": "attach_key_evidence_or_verify",
       "record": {
         "blockReason": "quarantined:needs_manual_source",
         "contentOrigin": "official_traced",
@@ -438726,18 +438674,19 @@
     },
     {
       "answer": {
-        "concept": "official",
+        "concept": "derived",
         "correctOption": 2,
         "evidence": [
-          "exam-phd-docx-keys.json"
+          "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.phd2162.1404.820A.33",
+          "exam-phd-docx-keys.json",
+          "exam-derived-keys.json"
         ],
         "issues": [
-          "adjudicated_needs_manual_source",
           "official_answer_non_primary_source"
         ],
         "keyIndex": "valid",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json",
         "served": true
       },
       "blockers": [
@@ -438770,13 +438719,9 @@
         ]
       },
       "explanation": {
-        "defects": [
-          "explanation_is_key_provenance",
-          "explanation_no_reasoning",
-          "explanation_no_option_analysis"
-        ],
-        "kind": "key_provenance",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -438793,9 +438738,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "answer_conflict",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2162.1404.820A.33",
-      "recommendedAction": "adjudicate_conflicting_keys",
+      "recommendedAction": "attach_key_evidence_or_verify",
       "record": {
         "blockReason": "quarantined:needs_manual_source",
         "contentOrigin": "official_traced",
@@ -440890,8 +440835,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 1,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-phd-docx-keys.json"
         ],
@@ -440899,9 +440844,9 @@
           "adjudicated_question_defective",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -441717,8 +441662,8 @@
     },
     {
       "answer": {
-        "concept": "official",
-        "correctOption": 0,
+        "concept": "invalid",
+        "correctOption": null,
         "evidence": [
           "exam-phd-docx-keys.json"
         ],
@@ -441726,9 +441671,9 @@
           "adjudicated_question_defective",
           "official_answer_non_primary_source"
         ],
-        "keyIndex": "valid",
+        "keyIndex": "missing",
         "optionCount": 4,
-        "reason": "server_official_key_file",
+        "reason": "adjudicated_question_defective",
         "served": true
       },
       "blockers": [
@@ -449548,9 +449493,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2169.1396.133F.13",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -455842,9 +455787,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_unverified",
       "questionId": "q.phd2169.1396.133F.78",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "obtain_primary_source_or_manual_review",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -469899,9 +469844,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2169.1399.132E.3",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
@@ -471831,9 +471776,9 @@
       "present": [
         "bank"
       ],
-      "primaryStatus": "missing_answer",
+      "primaryStatus": "answer_incorrect_or_invalid",
       "questionId": "q.phd2169.1399.132E.5",
-      "recommendedAction": "research_answer_from_primary_source",
+      "recommendedAction": "repair_source_question",
       "record": null,
       "releaseStatus": "blocked",
       "rights": {
