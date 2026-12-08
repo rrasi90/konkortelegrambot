@@ -35,6 +35,7 @@ const ledgerItems = [
 ];
 const ledgerById = new Map(ledgerItems.map((item) => [item.id, item]));
 const ledger = { items: [...ledgerById.values()] };
+const expectedQuestionDefectiveCount = ledger.items.filter((item) => item.disposition === 'question_defective').length;
 const banks = ['arshad', 'phd'].flatMap((level) => {
   const doc = readJson(`content/questions/bank-official_traced_${level}.json`) as { questions: BankRow[] };
   return doc.questions;
@@ -98,7 +99,7 @@ describe('ممیزی، تصمیم بازداوری‌شده را تعارض حل
 
   it('اختلاف حل‌شده به‌عنوان شاهد ثبت می‌شود و سؤال نقص‌دار در دستهٔ درست است', () => {
     expect(summary.statusIssueCounts.adjudicated_supersedes_conflicting_evidence).toBeGreaterThan(0);
-    expect(summary.statusIssueCounts.adjudicated_question_defective).toBe(16);
+    expect(summary.statusIssueCounts.adjudicated_question_defective).toBe(expectedQuestionDefectiveCount);
     expect(summary.statusIssueCounts.adjudicated_needs_manual_source).toBe(12);
   });
 
