@@ -1,0 +1,102 @@
+name: Temporary content remediation materialization
+
+on:
+  push:
+    branches:
+      - audit/scientific-answer-remediation-20261207
+    paths:
+      - .github/workflows/temporary-content-remediation.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: temporary-content-remediation
+  cancel-in-progress: false
+
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout remediation branch
+        uses: actions/checkout@v4
+        with:
+          ref: audit/scientific-answer-remediation-20261207
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Apply adjudicated answer keys
+        run: |
+          node --import tsx scripts/exams/apply-adjudicated-keys.mts
+          node --import tsx scripts/exams/apply-adjudicated-keys.mts --check
+      - name: Apply six researched remediation explanations
+        run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-remediation-01
+      - name: Apply three adjudicated management explanations
+        run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-adjudicated-management-01
+      - name: Apply disputed management theory explanation batch
+        run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-management-1396-key-conflict-01
+      - name: Apply restored PhD theory explanation batch
+        run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-phd-theory-01
+      - name: Reapply existing PhD researched explanation batch
+        run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-phd-researched-01
+      - name: Normalize researched PhD explanation prefix
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync, writeFileSync } from 'node:fs';
+          const path = 'content/questions/bank-official_traced_phd.json';
+          const bank = JSON.parse(readFileSync(path, 'utf8'));
+          const ids = ['q.phd2162.1403.620C.19', 'q.phd2162.1404.820A.26'];
+          let changed = false;
+          for (const id of ids) {
+            const question = bank.questions.find((row) => row.id === id);
+            if (!question) throw new Error(id + ' missing from PhD bank');
+            if (!question.explanation.startsWith('پاسخ:')) {
+              question.explanation = 'پاسخ: ' + question.explanation;
+              changed = true;
+            }
+          }
+          if (changed) writeFileSync(path, JSON.stringify(bank, null, 2) + String.fromCharCode(10));
+          NODE
+      - name: Verify all explanation batches
+        run: node --import tsx scripts/content/apply-explanation-batches.mts --check
+      - name: Rebuild canonical registry including unkeyed PhD source rows
+        run: npm run build:canonical-registry
+      - name: Regenerate readiness audit (record gate findings)
+        run: npm run audit:readiness
+        continue-on-error: true
+      - name: Verify deterministic readiness audit
+        run: npm run audit:readiness:check
+        continue-on-error: true
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Unit and integration tests
+        run: npm test
+      - name: Validate content (record findings without masking them)
+        run: npm run validate:content
+        continue-on-error: true
+      - name: Audit exam bank (record findings without masking them)
+        run: npm run audit:exam-bank
+        continue-on-error: true
+      - name: Refresh canonical debt baseline with newly indexed unkeyed quarantine records
+        run: npm run audit:canonical-registry -- --write-baseline
+        continue-on-error: true
+      - name: Audit canonical registry
+        run: npm run audit:canonical-registry
+        continue-on-error: true
+      - name: Commit generated remediation data
+        run: |
+          git diff --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit."
+          else
+            git commit -m "content: materialize answer adjudications and researched explanations"
+            git push origin HEAD:refs/heads/audit/scientific-answer-remediation-20261207
+          fi

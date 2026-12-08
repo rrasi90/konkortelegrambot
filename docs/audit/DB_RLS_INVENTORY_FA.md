@@ -2,9 +2,9 @@
 
 - **شناسه سند:** AER-04-DB
 - **تاریخ:** ۲۰۲۶-۱۲-۰۶
-- **SHA مبنا:** `f33e0f2`
+- **SHA مبنا:** `0089b5f`؛ وضعیت پس از مهاجرت `0035`
 - **وضعیت کلی:** `PASS_WITH_EVIDENCE` برای اندازه‌گیری، `PARTIAL` برای داوری امنیتی هر جدول
-- **روش:** اعمال همهٔ ۳۴ مهاجرت روی PostgreSQL درون‌حافظه‌ای (PGlite) و خواندن `pg_class`، `pg_policies`، `pg_proc` و `information_schema.role_table_grants`
+- **روش:** اعمال همهٔ ۳۵ مهاجرت روی PostgreSQL درون‌حافظه‌ای (PGlite) و خواندن `pg_class`، `pg_policies`، `pg_proc` و `information_schema.role_table_grants`
 
 این سند از اسکیمای واقعی ساخته شده است، نه از جست‌وجوی متنی. دلیلش در بند ۱ آمده است.
 
@@ -24,25 +24,25 @@ end loop;
 
 | متریک | مقدار |
 |---|---:|
-| مهاجرت | ۳۴ |
+| مهاجرت | ۳۵ |
 | جدول در `public` | ۱۲۴ |
-| جدول با RLS فعال | ۱۱۶ |
-| جدول بدون RLS | ۸ |
+| جدول با RLS فعال | ۱۲۴ |
+| جدول بدون RLS | ۰ |
 | سیاست امنیتی | ۳۰ |
 | جدول با RLS و بدون سیاست | ۸۶ |
 | تابع `SECURITY DEFINER` | ۹ |
 | جدول با مجوز `anon` | ۱۳ |
 | جدول با مجوز `authenticated` | ۲۴ |
 
-## ۳. هشت جدول بدون RLS
+## ۳. هشت جدول بدون RLS (بسته‌شده)
 
 `academic_exam_course_assignments`، `academic_knowledge_relations`، `academic_lesson_topic_mappings`، `academic_question_mappings`، `academic_tag_assignments`، `academic_tag_definitions`، `academic_tag_namespaces`، `academic_unmapped_questions`.
 
-این هشت جدول در مهاجرت `0027_academic_foundation.sql` ساخته شده‌اند و در حلقهٔ RLS مهاجرت‌های بعدی نیستند. هیچ‌کدام مجوز `anon` یا `authenticated` ندارند؛ بنابراین از مسیر PostgREST عمومی قابل خواندن نیستند و فقط با `service_role` یا تابع `SECURITY DEFINER` در دسترس‌اند. با این حال این یک شکاف دفاعی است: اگر روزی مجوز جدول اضافه شود، RLS پشتیبان وجود ندارد.
+این هشت جدول در مهاجرت `0027_academic_foundation.sql` ساخته شده بودند و در حلقهٔ RLS مهاجرت‌های بعدی نبودند. مهاجرت `0035_academic_foundation_rls.sql` RLS را روی هر هشت جدول فعال کرد، مجوز `anon` و `authenticated` را لغو و دسترسی را به `service_role` محدود کرد. هیچ policy جدیدی اضافه نشد؛ مدل دسترسی همان default-deny است و Worker با `service_role` کار می‌کند.
 
 | شناسه | تصمیم | دلیل |
 |---|---|---|
-| `DB-01` | `DEFER` | افزودن `enable row level security` به هشت جدول `academic_*` یک تغییر شکل امنیتی است و بدون تأیید مالک انجام نمی‌شود |
+| `DB-01` | `FIXED` در `0035` | RLS فعال، مجوز عمومی لغو و دسترسی به `service_role` محدود شد؛ آزمون `test:db` با ۳۵ مهاجرت سبز است |
 
 ## ۴. هشتاد و شش جدول با RLS و بدون سیاست
 
@@ -106,7 +106,7 @@ end loop;
 | شناسه | شدت | یافته | وضعیت |
 |---|---|---|---|
 | `AER-P1-01` | متوسط | عدد «۹۸ جدول بدون RLS» نادرست بود؛ عدد واقعی ۸ است | `PASS_WITH_EVIDENCE` اصلاح شد |
-| `AER-P1-02` | متوسط | هشت جدول `academic_*` بدون RLS و بدون مجوز عمومی | `DEFER` |
+| `AER-P1-02` | متوسط | هشت جدول `academic_*` بدون RLS و بدون مجوز عمومی | `PASS_WITH_EVIDENCE` با مهاجرت `0035` |
 | `AER-P1-03` | کم | `trap_cards` برای `anon` خواندنی است | `DEFER` |
 | `AER-P1-04` | — | جدول `questions` و کلید پاسخ از مسیر عمومی بسته است | `PASS_WITH_EVIDENCE` |
 | `AER-P1-05` | بالا | دو تابع `SECURITY DEFINER` بدون `revoke` برای `PUBLIC` باز بودند | `PASS_WITH_EVIDENCE` با مهاجرت `0034` |
@@ -119,4 +119,4 @@ node scripts/audit/db-inventory-live.mjs --print
 npm run test:db
 ```
 
-فرمان `npm run test:db` همین مهاجرت‌ها را روی PGlite اعمال می‌کند و کنترل‌های یکپارچگی، بازپخش دفتر مهاجرت و بازیابی پشتیبان را می‌سنجد. خروجی این شاخه: `FRESH_PASS migrations=34 seeds=2`، `INTEGRITY_PASS function-privileges.test.sql` و `BACKUP_RESTORE_PASS`.
+فرمان `npm run test:db` همین مهاجرت‌ها را روی PGlite اعمال می‌کند و کنترل‌های یکپارچگی، بازپخش دفتر مهاجرت و بازیابی پشتیبان را می‌سنجد. خروجی این شاخه: `FRESH_PASS migrations=35 seeds=2`، `INTEGRITY_PASS function-privileges.test.sql` و `BACKUP_RESTORE_PASS`.

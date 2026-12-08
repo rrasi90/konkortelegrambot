@@ -269,6 +269,29 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
     });
   }
 
+  // پرسش‌های DOCX دکتری بدون ردیف کلید نیز باید هویت canonical داشته باشند؛
+  // فقدان کلید به معنی فقدان خودِ سؤال نیست و هرگز با گزینهٔ حدسی پر نمی‌شود.
+  const unkeyedPHDQuestions = [...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS]
+    .filter((question) => !keyIds.has(String(question.id)))
+    .sort((a, b) => compareIds(String(a.id), String(b.id)));
+  for (const question of unkeyedPHDQuestions) {
+    const id = String(question.id);
+    const quarantined = quarantineById.get(id);
+    if (!quarantined) {
+      throw new Error(`AER-04: سؤال دکتری بدون کلید خارج از فهرست قرنطینه است: ${id}`);
+    }
+    const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets);
+    // هویت/منبع رسمی را حفظ می‌کنیم، اما به‌دلیل نبود کلید پاسخ، سؤال blocked می‌ماند.
+    push({
+      ...sourceRecord,
+      status: 'blocked',
+      usagePolicy: 'none',
+      lifecycleStatus: 'quarantined',
+      ambiguityReason: null,
+      blockReason: `quarantined:${quarantined.disposition}`,
+    });
+  }
+
   const counts = computeCounts(records);
   const file: CanonicalRegistryFile = {
     schema: CANONICAL_REGISTRY_SCHEMA_VERSION,
@@ -287,7 +310,7 @@ type YearlyQuestion = (typeof YEARLY_KONKOR_QUESTIONS)[number];
 function buildExamRecord(
   question: YearlyQuestion,
   id: string,
-  bank: string,
+  bank: string | null,
   docxIds: ReadonlySet<string>,
   masterBooklets: ReadonlyMap<number, { bookletCode: string }>,
   phdBooklets: ReadonlyMap<string, { examSetCode: string; bookletControlCode: string; year: number }>,

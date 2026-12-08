@@ -29,6 +29,8 @@ const registry = registryJson as unknown as CanonicalRegistryFile;
 const recordsById = new Map(registry.records.map((record) => [record.questionId, record]));
 const keyRows = CLIENT_BANK_ANSWER_KEYS.filter((key) => !key.id.startsWith('sec.'));
 const keyIds = new Set(keyRows.map((key) => key.id));
+const phdArchiveIds = new Set(PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => String(question.id)));
+const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
 const docxIds = new Set(
   [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS].map((question) => String(question.id)),
 );
@@ -83,10 +85,33 @@ describe('canonical registry file', () => {
     expect(again.file.records).toEqual(rebuilt.file.records);
   });
 
-  it('پوشش دنیای شناسه‌ها کامل است و رکورد یتیم ندارد', () => {
-    expect(registry.counts.total).toBe(keyIds.size);
-    for (const id of keyIds) expect(recordsById.has(id)).toBe(true);
-    for (const id of recordsById.keys()) expect(keyIds.has(id)).toBe(true);
+  it('پوشش دنیای شناسه‌ها شامل آرشیو دکتری بدون کلید است و رکورد یتیم ندارد', () => {
+    expect(registry.counts.total).toBe(registryUniverseIds.size);
+    for (const id of registryUniverseIds) expect(recordsById.has(id)).toBe(true);
+    for (const id of recordsById.keys()) expect(registryUniverseIds.has(id)).toBe(true);
+  });
+
+  it('سؤالات آرشیوی دکتری بدون کلید، هویت منبع دارند اما کلید جعل نمی‌شود', () => {
+    const unkeyed = PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.filter((question) => !keyIds.has(String(question.id)));
+    expect(unkeyed).toHaveLength(17);
+    for (const question of unkeyed) {
+      const id = String(question.id);
+      const record = recordsById.get(id);
+      expect(record, id).toBeDefined();
+      expect(record!.keyEvidence, id).toBeNull();
+      expect(record!.status, id).toBe('blocked');
+      expect(record!.usagePolicy, id).toBe('none');
+      expect(record!.lifecycleStatus, id).toBe('quarantined');
+      expect(record!.blockReason, id).toBe('quarantined:needs_answer_key_research');
+      expect(record!.source.kind, id).toBe('official_docx');
+      expect(record!.source.grade, id).toBe('primary');
+      expect(record!.source.reference, id).toContain('کلید رسمی در دسترس نیست');
+      expect(record!.examYear, id).toBe(question.examYear);
+      expect(record!.examLevel, id).toBe('doctorate');
+      expect(record!.bookletQuestionNumber, id).toBe(question.bookletQuestionNumber);
+      expect(isRecordIssuable(record), id).toBe(false);
+      expect(isRecordExamScoped(record), id).toBe(false);
+    }
   });
 
   it('شمارش وضعیت‌ها با snapshot محتوا می‌خواند', () => {
@@ -94,10 +119,12 @@ describe('canonical registry file', () => {
       verified: 5761,
       partial: 50,
       authored: 377,
-      blocked: 28,
+      // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
+      // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند.
+      blocked: 508,
       unknown: 0,
     });
-    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1359, unknown: 377 });
+    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1839, unknown: 377 });
   });
 
   it('هر رکورد نسخهٔ یکتا و معتبر دارد', () => {
@@ -150,7 +177,7 @@ describe('exam rows follow their sources', () => {
 describe('quarantine stays blocked', () => {
   it('هر شناسهٔ کلیددار قرنطینه blocked با دلیل و چرخهٔ quarantined است', () => {
     const keyedQuarantine = [...EXAM_QUESTION_QUARANTINE_IDS].filter((id) => keyIds.has(id));
-    expect(keyedQuarantine).toHaveLength(28);
+    expect(keyedQuarantine).toHaveLength(491);
     for (const id of keyedQuarantine) {
       const record = recordsById.get(id);
       expect(record, id).toBeDefined();
@@ -198,7 +225,9 @@ describe('debt ratchet', () => {
       .map((entry) => entry.questionId)
       .sort();
     expect(currentDebt).toEqual(baselineIds);
-    expect(currentDebt).toHaveLength(78);
+    // ۵۰ partial + ۴۹۱ blocked؛ ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده
+    // در رجیستری ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
+    expect(currentDebt).toHaveLength(558);
   });
 });
 

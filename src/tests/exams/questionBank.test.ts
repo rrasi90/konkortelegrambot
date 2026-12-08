@@ -100,9 +100,24 @@ describe('قرارداد بانک سؤالات (Phase 2)', () => {
     expect(arshad.questions.every((q) => q.questionType === 'official_traced')).toBe(true);
   });
 
-  it('وضعیت تأیید دکتری صادقانه «منتظر بازبینی کلید» است، نه رسمی', () => {
-    expect(phd.questions.every((q) => q.verificationStatus === 'transcribed_pending_key_review')).toBe(true);
+  it('وضعیت تأیید دکتری همه‌جا غیررسمی است و وضعیت مشتق‌شده را دقیق نگه می‌دارد', () => {
+    // ۴۶۳ پاسخ تحلیلی مشتق‌شده در چهار بلوک دکتری اعمال شد؛ هر کدام وضعیت خودش را
+    // دارد و هیچ‌کدام ادعای کلید رسمی نمی‌کند. ۱۷ ردیف بی‌پاسخ هم صریحاً علامت خورده‌اند.
+    const allowed = new Set([
+      'transcribed_pending_key_review',
+      'derived_verified',
+      'derived_needs_review',
+      'no_correct_option',
+      'multi_answer',
+      'unresolved_after_research',
+    ]);
+    for (const question of phd.questions) {
+      expect(allowed.has(question.verificationStatus), question.id).toBe(true);
+    }
+    expect(phd.questions.some((q) => q.verificationStatus === 'derived_verified')).toBe(true);
+    expect(phd.questions.some((q) => q.verificationStatus === 'derived_needs_review')).toBe(true);
     expect(phd.questions.some((q) => q.verificationStatus === 'official_key_cited_in_reference')).toBe(false);
+    expect(phd.questions.some((q) => q.verificationStatus === 'official_verified')).toBe(false);
   });
 
   it('هیچ پارامتر روان‌سنجی فرضی ثبت نشده (difficulty/cognitiveLevel هنوز unclassified)', () => {
