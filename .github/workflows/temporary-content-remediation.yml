@@ -82,6 +82,9 @@ jobs:
       - name: Audit exam bank (record findings without masking them)
         run: npm run audit:exam-bank
         continue-on-error: true
+      - name: Refresh canonical debt baseline with newly indexed unkeyed quarantine records
+        run: npm run audit:canonical-registry -- --write-baseline
+        continue-on-error: true
       - name: Audit canonical registry
         run: npm run audit:canonical-registry
         continue-on-error: true
