@@ -50,7 +50,7 @@ jobs:
           if (!question) throw new Error('q.phd2162.1403.620C.19 missing from PhD bank');
           if (!question.explanation.startsWith('پاسخ:')) {
             question.explanation = 'پاسخ: ' + question.explanation;
-            writeFileSync(path, JSON.stringify(bank, null, 2) + '\\n');
+            writeFileSync(path, JSON.stringify(bank, null, 2) + String.fromCharCode(10));
           }
           NODE
       - name: Verify all explanation batches
