@@ -1,15 +1,15 @@
 {
   "generatedAt": "2026-12-06",
   "toolVersion": "docx-source-registry/1.0.0",
-  "sources": 62,
+  "sources": 79,
   "byStatus": {
-    "canonical": 28,
+    "canonical": 39,
     "variant": 4,
     "duplicate": 0,
-    "incomplete": 3,
-    "identityConflict": 27,
-    "booklets": 66,
-    "ranges": 280,
+    "incomplete": 7,
+    "identityConflict": 29,
+    "booklets": 83,
+    "ranges": 293,
     "keyedBooklets": 30
   },
   "identity": [
@@ -627,6 +627,164 @@
       "status": "identity_conflict"
     },
     {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx",
+      "level": "doctorate",
+      "year": 1396,
+      "setCode": "2170",
+      "controls": [
+        "134F"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره دکتری نیمه متمرکز داخل - سال 1396 رشته امتحانی گردشگری — کد (2170)",
+        "2- کدام شاخص تحت تأثیر داده های پرت قرار نمی گیرد؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx",
+      "level": "doctorate",
+      "year": 1397,
+      "setCode": "2170",
+      "controls": [
+        "134E"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1397 رشته گردشگری — کد (2170)",
+        "1- پژوهشگری قصد دارد تحلیلی در خصوص تفاوت توزیع درآمد شرکت های فعال در سه صنعت مختلف ارائه کند. سود شرکت ها را در بازه های پیوسته دسته بندی کرده و می خواهد در یک نمودار تفاوت توزیع درآمد در این سه صنعت را ارائه کند. بدین منظور کدام نمودار مناسب تر است؟",
+        "2- بر اساس هیستوگرام زیر کدام رابطه صحیح است؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx",
+      "level": "doctorate",
+      "year": 1398,
+      "setCode": "2170",
+      "controls": [
+        "533A"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1398 رشته گردشگری — کد (2170)",
+        "1- در آزمون فرضیه H₀: μ = μ₀ احتمال خطای نوع اول 10٪ است. اگر فرضیه H₀ درست باشد احتمال اینکه H₀ پذیرفته شود کدام است؟",
+        "2- از میان 100 گردشگری که به یکی از شهرهای تاریخی سفر کرده بودند 50 نفر مجدد در سال های بعد به آن شهر سفر کردند. خطای استاندارد نسبت برای سفر مجدد کدام است؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx",
+      "level": "doctorate",
+      "year": 1399,
+      "setCode": "2170",
+      "controls": [
+        "133E"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1399 رشته گردشگری — کد (2170)",
+        "1- در جدول فراوانی طبقه بندی شده که دارای 10 طبقه است مرکز دو طبقه متوالی 14/5 و 19/5 می باشد. دامنه تغییرات در این جدول کدام است؟",
+        "2- ضریب همبستگی میان X و Y برابر با r_xy = 0.45 می باشد. همبستگی میان X/5 و Y/8 کدام است؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx",
+      "level": "doctorate",
+      "year": 1400,
+      "setCode": "2170",
+      "controls": [
+        "333A"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1400 رشته گردشگری — کد (2170)",
+        "1- اگر مقیاس اندازه گیری متغیرهای مستقل مقوله ای و متغیر وابسته دو ارزشی باشد کدام روش برای بررسی رابطه آن ها مناسب است؟",
+        "2- کدام مورد به ترتیب درستی یا نادرستی عبارت های زیر درباره نظریه برخاسته از داده ها را نشان می دهد؟ - کشف مقولات و فهم روابط وظیفه پژوهشگر است. - پژوهشگر به جای مسیر از جزئیات به کلیات با کنش ذهن خلاق پیش می رود. - پژوهشگر باید با حساسیت نظری و ذهنی باز سراغ افراد آگاه برود. - فرد پژوهشگر قبل از جمع آوری داده ها پیشینه پژوهش را بازنگری می کند."
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx",
+      "level": "doctorate",
+      "year": 1401,
+      "setCode": "2170",
+      "controls": [
+        "133F"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون (نیمه متمرکز) ورود به دوره های دکتری - سال 1401 رشته گردشگری — کد (2170)",
+        "1- هدف از کدام نوع پژوهش گردآوری داده ها برای تدوین، آزمایش و تکمیل نظریه است و حل مسائل جاری مدنظر نیست؟",
+        "2- کدام موضوع مناسب روش پیمایشی نیست؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx",
+      "level": "doctorate",
+      "year": 1402,
+      "setCode": "2170",
+      "controls": [
+        "333F"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون (نیمه متمرکز) ورود به دوره های دکتری - سال 1402 رشته گردشگری — کد (2170)",
+        "1- بررسی میزان ارتباط یک ابزار اندازه گیری با متغیرهای دنیای خارجی به کدام مورد اشاره دارد؟",
+        "2- انجام دادن کدام یک از تحقیقات زیر به صورت آزمایشی بسیار دشوار است؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx",
+      "level": "doctorate",
+      "year": 1403,
+      "setCode": "2170",
+      "controls": [
+        "623C"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1403 رشته گردشگری — کد (2170)",
+        "1- کدام مورد از شروط استفاده از روش نمونه گیری تصادفی ساده برای انتخاب نمونه است؟",
+        "2- پژوهش ها از نظر «مسیر» به کدام دسته تقسیم بندی می شوند؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx",
+      "level": "doctorate",
+      "year": 1404,
+      "setCode": "2170",
+      "controls": [
+        "823A"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1404 رشته گردشگری — کد (2170)",
+        "1- کدام نمونه گیری از دسته نمونه گیری های غیراحتمالی است؟",
+        "2- کدام نوع مقیاس تفاوت های کیفی بین طبقات مختلف را نشان می دهد؟"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx",
+      "level": "doctorate",
+      "year": 1405,
+      "setCode": "2170",
+      "controls": [
+        "623A"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1405 رشته گردشگری — کد (2170)",
+        "1- کدام مورد به طور دقیق شرط اساسی برای معرف بودن یک نمونه را بیان می کند؟"
+      ],
+      "status": "canonical"
+    },
+    {
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_2169_1396.docx",
       "level": "doctorate",
       "year": 1396,
@@ -728,6 +886,21 @@
       "evidence": [
         "آزمون ورودی (نیمه متمرکز) ورود به دوره های دکتری - سال 1402",
         "رشته امتحانی: کارآفرینی، آینده پژوهی و مدیریت تکنولوژی (کد 2169) | کد کنترل دفترچه: 332F (دفترچه شماره 1)"
+      ],
+      "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx",
+      "level": "doctorate",
+      "year": 1395,
+      "setCode": "2107",
+      "controls": [
+        "104D"
+      ],
+      "confidence": 1,
+      "evidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1395 مجموعه مدیریت — کد (2107)",
+        "1- پژوهشگر با انتخاب کدام مورد به طور ضمنی چارچوب نظری - فلسفی پژوهش، مهارت های پژوهشی مورد نیاز و سایر پیش فرض های پژوهش را آشکار می کند؟"
       ],
       "status": "canonical"
     },
@@ -861,6 +1034,86 @@
         "رشته امتحانی: مدیریت بازرگانی و راهبردی (کد 2162) | کد کنترل دفترچه: 325A (دفترچه شماره 1)"
       ],
       "status": "canonical"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
+      "level": "doctorate",
+      "year": 1398,
+      "setCode": null,
+      "controls": [
+        "801C"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1398 زبان انگلیسی - عمومی (گروه علوم انسانی - کدرشته 2110)"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "level": "doctorate",
+      "year": null,
+      "setCode": null,
+      "controls": [
+        "551C"
+      ],
+      "confidence": 0.5,
+      "evidence": [],
+      "status": "identity_conflict"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
+      "level": "doctorate",
+      "year": 1401,
+      "setCode": null,
+      "controls": [
+        "UNKNOWN"
+      ],
+      "confidence": 0.5,
+      "evidence": [],
+      "status": "identity_conflict"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
+      "level": "doctorate",
+      "year": 1403,
+      "setCode": null,
+      "controls": [
+        "720C"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1403 زبان انگلیسی - عمومی"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx",
+      "level": "doctorate",
+      "year": 1404,
+      "setCode": null,
+      "controls": [
+        "920A"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1404 زبان انگلیسی - عمومی"
+      ],
+      "status": "incomplete"
+    },
+    {
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx",
+      "level": "doctorate",
+      "year": 1405,
+      "setCode": null,
+      "controls": [
+        "720A"
+      ],
+      "confidence": 0.75,
+      "evidence": [
+        "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1405 زبان انگلیسی - عمومی"
+      ],
+      "status": "incomplete"
     },
     {
       "sourcePath": "konkor/phd/PhD_1402_English_File_1.docx",
@@ -1137,46 +1390,106 @@
       "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
     },
     {
+      "examId": "doctorate:1396:2170:134F",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx",
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1397:2170:134E",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx",
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1398:2170:533A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx",
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1399:2170:133E",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx",
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1400:2170:333A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx",
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1401:2170:133F",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx",
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1402:2170:333F",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx",
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1403:2170:623C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx",
+      "kind": "unmapped_title",
+      "detail": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1404:2170:823A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx",
+      "kind": "unmapped_title",
+      "detail": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
+      "examId": "doctorate:1405:2170:623A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx",
+      "kind": "unmapped_title",
+      "detail": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری"
+    },
+    {
       "examId": "doctorate:1396:2169:133F",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_2169_1396.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی) → math_stats, management_theories, islamic, entrepreneurship"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی)"
     },
     {
       "examId": "doctorate:1397:2169:133E",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1397.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1398:2169:532A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1398.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1399:2169:132E",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1399.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1400:2169:332A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1400.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1401:2169:132F",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1401.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1402:2169:332F",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1402.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, entrepreneurship"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1403:2162:750C",
@@ -1195,6 +1508,42 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
       "kind": "unmapped_title",
       "detail": "- الف: استعداد منطقی"
+    },
+    {
+      "examId": "doctorate:1403:2162:620C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "kind": "multi_subject_range",
+      "detail": "آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام → math_stats, management_theories, islamic"
+    },
+    {
+      "examId": "doctorate:1403:2162:620C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "kind": "multi_subject_range",
+      "detail": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته → marketing, management_theories"
+    },
+    {
+      "examId": "doctorate:1403:2162:620C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "kind": "multi_subject_range",
+      "detail": "تحقیق در عملیات پیشرفته - مدیریت تولید و عملیات پیشرفته → operations_research, production"
+    },
+    {
+      "examId": "doctorate:1403:2162:620C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "kind": "unmapped_title",
+      "detail": "سیستم های اطلاعات مدیریت پیشرفته - مدیریت دانش"
+    },
+    {
+      "examId": "doctorate:1403:2162:620C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "kind": "multi_subject_range",
+      "detail": "نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته → entrepreneurship, management_theories"
+    },
+    {
+      "examId": "doctorate:1403:2162:620C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
+      "kind": "unmapped_title",
+      "detail": "ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی"
     },
     {
       "examId": "doctorate:1404:2162:950A",
@@ -1245,40 +1594,82 @@
       "detail": "نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته → entrepreneurship, management_theories"
     },
     {
+      "examId": "doctorate:1404:2162:820A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
+      "kind": "unmapped_title",
+      "detail": "ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی"
+    },
+    {
       "examId": "doctorate:1397:2162:126D",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1397_D.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1398:2162:525B",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1398_B.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1399:2162:125D",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1399_D.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1400:2162:325B",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1400_B.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1401:2162:125D",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1401_D.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)"
     },
     {
       "examId": "doctorate:1402:2162:325A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1402_A.docx",
-      "kind": "multi_subject_range",
-      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
+      "kind": "unmapped_title",
+      "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)"
+    },
+    {
+      "examId": "doctorate:1398:unknown:801C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
+      "kind": "missing_ranges",
+      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+    },
+    {
+      "examId": "doctorate:unknown:unknown:551C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "kind": "missing_ranges",
+      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+    },
+    {
+      "examId": "doctorate:1401:unknown:UNKNOWN",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
+      "kind": "missing_ranges",
+      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+    },
+    {
+      "examId": "doctorate:1403:unknown:720C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
+      "kind": "missing_ranges",
+      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+    },
+    {
+      "examId": "doctorate:1404:unknown:920A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx",
+      "kind": "missing_ranges",
+      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+    },
+    {
+      "examId": "doctorate:1405:unknown:720A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx",
+      "kind": "missing_ranges",
+      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
     },
     {
       "examId": "doctorate:unknown:unknown:UNKNOWN",
@@ -1319,6 +1710,20 @@
   ],
   "keyCoverage": [
     {
+      "examId": "doctorate:1395:2107:104D",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx",
+      "controlCode": "104D",
+      "declared": 75,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 75
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1396:2162:UNKNOWN",
       "sourcePath": "docs/exam-ocr/2162/2162-1396.docx",
       "controlCode": "UNKNOWN",
@@ -1331,6 +1736,20 @@
       "examId": "doctorate:1396:2169:133F",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_2169_1396.docx",
       "controlCode": "133F",
+      "declared": 80,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 80
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:1396:2170:134F",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx",
+      "controlCode": "134F",
       "declared": 80,
       "keys": 0,
       "missingRuns": [
@@ -1369,6 +1788,20 @@
       "hasKeyTable": true
     },
     {
+      "examId": "doctorate:1397:2170:134E",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx",
+      "controlCode": "134E",
+      "declared": 80,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 80
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1398:2162:525B",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1398_B.docx",
       "controlCode": "525B",
@@ -1394,6 +1827,29 @@
       "keys": 80,
       "missingRuns": [],
       "hasKeyTable": true
+    },
+    {
+      "examId": "doctorate:1398:2170:533A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx",
+      "controlCode": "533A",
+      "declared": 80,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 80
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:1398:unknown:801C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
+      "controlCode": "801C",
+      "declared": null,
+      "keys": 0,
+      "missingRuns": [],
+      "hasKeyTable": false
     },
     {
       "examId": "doctorate:1399:2162:125D",
@@ -1442,6 +1898,20 @@
       "hasKeyTable": false
     },
     {
+      "examId": "doctorate:1399:2170:133E",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx",
+      "controlCode": "133E",
+      "declared": 80,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 80
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1399:unknown:UNKNOWN",
       "sourcePath": "konkor/phd/PhD_General_English_1399_OCR.docx",
       "controlCode": "UNKNOWN",
@@ -1478,6 +1948,20 @@
       "hasKeyTable": true
     },
     {
+      "examId": "doctorate:1400:2170:333A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx",
+      "controlCode": "333A",
+      "declared": 80,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 80
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1401:2162:1250",
       "sourcePath": "docs/exam-ocr/2162/2162-1401.docx",
       "controlCode": "1250",
@@ -1505,6 +1989,29 @@
       "hasKeyTable": true
     },
     {
+      "examId": "doctorate:1401:2170:133F",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx",
+      "controlCode": "133F",
+      "declared": 80,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 80
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:1401:unknown:UNKNOWN",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
+      "controlCode": "UNKNOWN",
+      "declared": null,
+      "keys": 0,
+      "missingRuns": [],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1402:2162:325A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1402_A.docx",
       "controlCode": "325A",
@@ -1530,6 +2037,20 @@
       "keys": 70,
       "missingRuns": [],
       "hasKeyTable": true
+    },
+    {
+      "examId": "doctorate:1402:2170:333F",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx",
+      "controlCode": "333F",
+      "declared": 70,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 70
+        }
+      ],
+      "hasKeyTable": false
     },
     {
       "examId": "doctorate:1403:2162:620C",
@@ -1574,6 +2095,34 @@
       "declared": null,
       "keys": 0,
       "missingRuns": [],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:1403:2170:623C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx",
+      "controlCode": "623C",
+      "declared": 70,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 70
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:1403:unknown:720C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
+      "controlCode": "720C",
+      "declared": 40,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 40
+        }
+      ],
       "hasKeyTable": false
     },
     {
@@ -1641,8 +2190,36 @@
       "hasKeyTable": false
     },
     {
+      "examId": "doctorate:1404:2170:823A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx",
+      "controlCode": "823A",
+      "declared": 70,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 70
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1404:unknown:920A",
       "sourcePath": "konkor/phd/English_PhD_1404_Full_Text.docx",
+      "controlCode": "920A",
+      "declared": 40,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 40
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:1404:unknown:920A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx",
       "controlCode": "920A",
       "declared": 40,
       "keys": 0,
@@ -1673,6 +2250,20 @@
       "hasKeyTable": false
     },
     {
+      "examId": "doctorate:1405:2170:623A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx",
+      "controlCode": "623A",
+      "declared": 70,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 70
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1405:unknown:620A",
       "sourcePath": "konkor/phd/PhD_Management_1405_OCR_Editable.docx",
       "controlCode": "620A",
@@ -1684,6 +2275,20 @@
     {
       "examId": "doctorate:1405:unknown:720A",
       "sourcePath": "konkor/phd/English_PhD_1405_OCR_Editable.docx",
+      "controlCode": "720A",
+      "declared": 40,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 40
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:1405:unknown:720A",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx",
       "controlCode": "720A",
       "declared": 40,
       "keys": 0,
@@ -1708,6 +2313,15 @@
       "examId": "doctorate:unknown:2162:820",
       "sourcePath": "konkor/phd/Management_PhD_1404.docx",
       "controlCode": "820",
+      "declared": null,
+      "keys": 0,
+      "missingRuns": [],
+      "hasKeyTable": false
+    },
+    {
+      "examId": "doctorate:unknown:unknown:551C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "controlCode": "551C",
       "declared": null,
       "keys": 0,
       "missingRuns": [],

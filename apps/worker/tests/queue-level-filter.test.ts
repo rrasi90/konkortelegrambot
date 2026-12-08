@@ -123,6 +123,32 @@ describe('AEL-ELIG-02 — فیلتر سطح در صف روزانه', () => {
     expect(diagnostic.meta.levelFilter.summary.excluded).toBeGreaterThan(0);
   });
 
+  it('کوییز شبانه سؤال سطح مخالف را برنمی‌گرداند', async () => {
+    // سال پروفایل و سال fixture برابرند تا تست صرفاً فیلتر سطح را بسنجد.
+    await app.request(
+      '/api/exam-selection',
+      authed({ method: 'PUT', body: JSON.stringify({ examYear: 1403, subGroupId: 'industrial', examLevel: 'master' }) }),
+    );
+    const now = new Date().toISOString();
+    for (const questionId of ['test-q-master', 'test-q-doctorate']) {
+      await store.insertAnswerEvent({
+        id: `ans-${questionId}`,
+        userId,
+        questionId,
+        selectedOption: 0,
+        isCorrect: false,
+        attemptId: `att-${questionId}`,
+        answeredAt: now,
+        rippleReport: null,
+      });
+    }
+    const quiz = (await (await app.request('/api/night-quiz', authed())).json()) as any;
+    const ids = quiz.items.map((item: any) => item.question?.id);
+    expect(quiz.levelFilter.examLevel).toBe('master');
+    expect(ids).toContain('test-q-master');
+    expect(ids).not.toContain('test-q-doctorate');
+  });
+
   it('بدون سطح پروفایل، سؤال رسمی سرو نمی‌شود ولی صف خالی نمی‌ماند', async () => {
     await makeCards();
 
