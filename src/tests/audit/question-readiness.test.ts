@@ -22,7 +22,7 @@ interface AuditRow {
   record: { status: string; usagePolicy: string; lifecycleStatus: string | null } | null;
   source: { kind: string; grade: string; hasReference: boolean; hasLocator: boolean } | null;
   answer: {
-    concept: 'official' | 'derived' | 'unverified' | 'unknown';
+    concept: 'official' | 'derived' | 'unverified' | 'unknown' | 'invalid';
     correctOption: number | null;
     optionCount: number | null;
     keyIndex: string;
@@ -72,8 +72,8 @@ describe('question readiness audit output', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('چهار مفهوم پاسخ را جدا نگه می‌دارد و official بدون شاهد نیست', () => {
-    const concepts = new Set(['official', 'derived', 'unverified', 'unknown']);
+  it('پنج مفهوم پاسخ را جدا نگه می‌دارد و official بدون شاهد نیست', () => {
+    const concepts = new Set(['official', 'derived', 'unverified', 'unknown', 'invalid']);
     for (const row of full.rows) {
       expect(concepts.has(row.answer.concept)).toBe(true);
       if (row.answer.concept === 'official') {
@@ -90,6 +90,10 @@ describe('question readiness audit output', () => {
       }
       if (row.answer.concept === 'unknown') {
         expect(row.answer.correctOption).toBeNull();
+      }
+      if (row.answer.concept === 'invalid') {
+        expect(row.answer.correctOption).toBeNull();
+        expect(row.answer.issues).toContain('adjudicated_question_defective');
       }
     }
     expect(summary.answerConcepts.official).toBeGreaterThan(0);
