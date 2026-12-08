@@ -276,10 +276,20 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
     .sort((a, b) => compareIds(String(a.id), String(b.id)));
   for (const question of unkeyedPHDQuestions) {
     const id = String(question.id);
-    if (quarantineIds.has(id)) {
-      throw new Error(`AER-04: سؤال دکتری بدون کلید هم‌زمان در قرنطینه است: ${id}`);
+    const quarantined = quarantineById.get(id);
+    if (!quarantined) {
+      throw new Error(`AER-04: سؤال دکتری بدون کلید خارج از فهرست قرنطینه است: ${id}`);
     }
-    push(buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets));
+    const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets);
+    // هویت/منبع رسمی را حفظ می‌کنیم، اما به‌دلیل نبود کلید پاسخ، سؤال blocked می‌ماند.
+    push({
+      ...sourceRecord,
+      status: 'blocked',
+      usagePolicy: 'none',
+      lifecycleStatus: 'quarantined',
+      ambiguityReason: null,
+      blockReason: `quarantined:${quarantined.disposition}`,
+    });
   }
 
   const counts = computeCounts(records);
