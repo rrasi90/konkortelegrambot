@@ -46,12 +46,17 @@ jobs:
           import { readFileSync, writeFileSync } from 'node:fs';
           const path = 'content/questions/bank-official_traced_phd.json';
           const bank = JSON.parse(readFileSync(path, 'utf8'));
-          const question = bank.questions.find((row) => row.id === 'q.phd2162.1403.620C.19');
-          if (!question) throw new Error('q.phd2162.1403.620C.19 missing from PhD bank');
-          if (!question.explanation.startsWith('پاسخ:')) {
-            question.explanation = 'پاسخ: ' + question.explanation;
-            writeFileSync(path, JSON.stringify(bank, null, 2) + String.fromCharCode(10));
+          const ids = ['q.phd2162.1403.620C.19', 'q.phd2162.1404.820A.26'];
+          let changed = false;
+          for (const id of ids) {
+            const question = bank.questions.find((row) => row.id === id);
+            if (!question) throw new Error(id + ' missing from PhD bank');
+            if (!question.explanation.startsWith('پاسخ:')) {
+              question.explanation = 'پاسخ: ' + question.explanation;
+              changed = true;
+            }
           }
+          if (changed) writeFileSync(path, JSON.stringify(bank, null, 2) + String.fromCharCode(10));
           NODE
       - name: Verify all explanation batches
         run: node --import tsx scripts/content/apply-explanation-batches.mts --check
