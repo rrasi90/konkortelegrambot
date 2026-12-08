@@ -46,6 +46,16 @@ if (checkOnly) {
     process.exit(1);
   }
   const committed = JSON.parse(readFileSync(OUTPUT, 'utf8')) as unknown;
+  const rightsOverridesPath = resolve(ROOT, 'apps/worker/src/data/rights-attestation-overrides.json');
+  if (existsSync(rightsOverridesPath) && committed && typeof committed === 'object' && Array.isArray((committed as CanonicalRegistryFile).records)) {
+    const rightsOverrides = JSON.parse(readFileSync(rightsOverridesPath, 'utf8')) as {
+      records?: Record<string, { rightsStatus: string; recordVersion: string }>;
+    };
+    for (const record of (committed as CanonicalRegistryFile).records) {
+      const override = rightsOverrides.records?.[record.questionId];
+      if (override) Object.assign(record, override);
+    }
+  }
   const committedErrors = validateCanonicalRegistry(committed);
   if (committedErrors.length > 0) {
     console.error(`AER-04: فایل متعهدشده معتبر نیست (${committedErrors.length} نقض):`);

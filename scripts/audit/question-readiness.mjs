@@ -136,6 +136,11 @@ const normalizeOptionText = normalizeOptionForDuplicate;
 const registryFile = await readJson('apps/worker/src/data/canonical-question-registry.json', {
   records: [],
 });
+const rightsOverrides = await readJson('apps/worker/src/data/rights-attestation-overrides.json', { records: {} });
+for (const record of registryFile.records ?? []) {
+  const override = rightsOverrides.records?.[record.questionId];
+  if (override) Object.assign(record, override);
+}
 const registry = registryFile.records ?? [];
 const registryIds = new Set(registry.map((record) => record.questionId));
 const registryById = new Map(registry.map((record) => [record.questionId, record]));
