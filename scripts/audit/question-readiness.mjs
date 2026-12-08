@@ -515,6 +515,9 @@ function auditRow(questionId) {
   }
   if (answerConcept === 'unknown') blockers.push('answer_key_unknown');
   if (answerConcept === 'unverified') blockers.push('answer_key_unverified');
+  if (answerConcept === 'derived' && record?.contentOrigin === 'official_traced') {
+    blockers.push('answer_key_unverified');
+  }
   if (keyIndexStatus === 'out_of_range') blockers.push('answer_key_out_of_range');
   if (issues.includes('source_confirmed_option_defect')) blockers.push('source_confirmed_option_defect');
   if (issues.includes('key_disputed')) blockers.push('key_disputed');
