@@ -1,0 +1,54 @@
+name: Regenerate owner-attested rights and readiness artifacts
+
+on:
+  push:
+    branches:
+      - remediation/question-bank-completion-20261208
+    paths:
+      - .github/workflows/owner-rights-audit-regenerate.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: owner-rights-audit-regenerate
+  cancel-in-progress: false
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout rights remediation branch
+        uses: actions/checkout@v4
+        with:
+          ref: remediation/question-bank-completion-20261208
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Rebuild canonical registry with owner-rights scope
+        run: npm run build:canonical-registry
+      - name: Regenerate question readiness artifacts from canonical data
+        run: npm run audit:readiness
+      - name: Verify deterministic readiness artifacts
+        run: npm run audit:readiness:check
+      - name: Typecheck and unit tests
+        run: |
+          npm run typecheck
+          npm test
+      - name: Commit generated canonical and audit artifacts
+        run: |
+          git diff --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/worker/src/data/canonical-question-registry.json content/audit/
+          if git diff --cached --quiet; then
+            echo "Generated canonical and audit artifacts are already current."
+          else
+            git commit -m "audit: regenerate readiness after owner rights attestation"
+            git push origin HEAD:refs/heads/remediation/question-bank-completion-20261208
+          fi
