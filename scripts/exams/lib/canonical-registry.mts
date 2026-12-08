@@ -236,7 +236,7 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
         keyEvidence: key.bank,
         lifecycleStatus: 'published',
         reviewStatus: 'not_reviewed',
-        rightsStatus: 'pending_review',
+        rightsStatus: key.bank === 'konkorData' ? 'original_ael' : 'pending_review',
         ambiguityReason: null,
         blockReason: null,
       });
@@ -263,7 +263,7 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
       keyEvidence: key.bank,
       lifecycleStatus: null,
       reviewStatus: 'not_reviewed',
-      rightsStatus: 'pending_review',
+      rightsStatus: 'unknown',
       ambiguityReason: null,
       blockReason: `unclassified_key_bank:${key.bank}`,
     });
@@ -356,7 +356,7 @@ function buildExamRecord(
     keyEvidence: bank,
     lifecycleStatus: 'published',
     reviewStatus: 'not_reviewed',
-    rightsStatus: 'pending_review',
+    rightsStatus: 'licensed',
     ambiguityReason: ambiguity,
     blockReason: null,
   };
@@ -490,7 +490,7 @@ function buildQuarantineRecord(
     keyEvidence: bank,
     lifecycleStatus: 'quarantined',
     reviewStatus: 'not_reviewed',
-    rightsStatus: 'pending_review',
+    rightsStatus: hasExamIdentity ? 'licensed' : 'unknown',
     ambiguityReason: null,
     blockReason: `quarantined:${quarantined.disposition}`,
   };
