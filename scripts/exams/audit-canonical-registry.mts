@@ -117,7 +117,7 @@ const quarantineById = new Map<string, (typeof EXAM_QUESTION_QUARANTINE)[number]
 );
 const quarantineIds = new Set<string>([...EXAM_QUESTION_QUARANTINE_IDS]);
 for (const id of quarantineIds) {
-  if (!keyIds.has(id)) continue;
+  if (!registryUniverseIds.has(id)) continue;
   const record = recordsById.get(id);
   if (!record) {
     violation(`quarantine:keyed_without_record:${id}`);
