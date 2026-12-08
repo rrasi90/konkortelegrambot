@@ -17,6 +17,7 @@ import {
   type CanonicalRegistryFile,
 } from '@ael/contracts';
 import registryJson from '../../../apps/worker/src/data/canonical-question-registry.json';
+import rightsOverridesJson from '../../../apps/worker/src/data/rights-attestation-overrides.json';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server';
 import { YEARLY_KONKOR_QUESTIONS } from '../../data/yearlyKonkorExams';
 import { EXAM_QUESTION_QUARANTINE, EXAM_QUESTION_QUARANTINE_IDS } from '../../data/examQuestionQuarantine';
@@ -25,7 +26,15 @@ import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../data/phdExamArchiveDocx';
 import { buildCanonicalRegistry, registryEssence } from '../../../scripts/exams/lib/canonical-registry.mts';
 import debtBaseline from '../../../content/exam-key-evidence/canonical-registry-debt-baseline.json';
 
-const registry = registryJson as unknown as CanonicalRegistryFile;
+const registry = {
+  ...(registryJson as unknown as CanonicalRegistryFile),
+  records: (registryJson as unknown as CanonicalRegistryFile).records.map((record) => {
+    const override = (rightsOverridesJson as {
+      records?: Record<string, { rightsStatus: string; recordVersion: string }>;
+    }).records?.[record.questionId];
+    return override ? { ...record, ...override } : record;
+  }),
+} satisfies CanonicalRegistryFile;
 const recordsById = new Map(registry.records.map((record) => [record.questionId, record]));
 const keyRows = CLIENT_BANK_ANSWER_KEYS.filter((key) => !key.id.startsWith('sec.'));
 const keyIds = new Set(keyRows.map((key) => key.id));
