@@ -99,13 +99,18 @@ describe('canonical registry file', () => {
       const record = recordsById.get(id);
       expect(record, id).toBeDefined();
       expect(record!.keyEvidence, id).toBeNull();
-      expect(record!.usagePolicy, id).toBe('exam_scoped');
-      expect(record!.status, id).toBe('verified');
+      expect(record!.status, id).toBe('blocked');
+      expect(record!.usagePolicy, id).toBe('none');
+      expect(record!.lifecycleStatus, id).toBe('quarantined');
+      expect(record!.blockReason, id).toBe('quarantined:needs_answer_key_research');
       expect(record!.source.kind, id).toBe('official_docx');
       expect(record!.source.grade, id).toBe('primary');
+      expect(record!.source.reference, id).toContain('کلید رسمی در دسترس نیست');
       expect(record!.examYear, id).toBe(question.examYear);
       expect(record!.examLevel, id).toBe('doctorate');
       expect(record!.bookletQuestionNumber, id).toBe(question.bookletQuestionNumber);
+      expect(isRecordIssuable(record), id).toBe(false);
+      expect(isRecordExamScoped(record), id).toBe(false);
     }
   });
 
@@ -116,7 +121,7 @@ describe('canonical registry file', () => {
       authored: 377,
       // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
       // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند.
-      blocked: 491,
+      blocked: 508,
       unknown: 0,
     });
     expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1839, unknown: 377 });
@@ -222,7 +227,7 @@ describe('debt ratchet', () => {
     expect(currentDebt).toEqual(baselineIds);
     // ۵۰ partial + ۴۹۱ blocked؛ ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده
     // در رجیستری ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
-    expect(currentDebt).toHaveLength(541);
+    expect(currentDebt).toHaveLength(558);
   });
 });
 
