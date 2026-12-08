@@ -26,6 +26,7 @@ const question = (overrides: Partial<Question> = {}): Question => ({
   examYear: 1405,
   examLevel: 'master',
   contentOrigin: 'official_booklet',
+  rightsStatus: 'licensed',
   text: 'سؤال نمونه',
   options: ['الف', 'ب', 'ج', 'د'],
   correctOption: 1,
@@ -156,7 +157,7 @@ describe('exam year policy', () => {
   it('محتوای تألیفی بی‌سال در جلسهٔ سال‌دار رد نمی‌شود', () => {
     const result = evaluateQuestionEligibility(
       factsFromQuestion(
-        question({ examYear: undefined, examLevel: undefined, contentOrigin: 'authored', keyStatus: 'verified' }),
+        question({ examYear: undefined, examLevel: undefined, contentOrigin: 'authored', rightsStatus: 'original_ael', keyStatus: 'verified' }),
       ),
       profile,
       { activity: 'official_exam' },
