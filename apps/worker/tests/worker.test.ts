@@ -877,7 +877,6 @@ describe('worker API — سیم‌کشی نسل دوم (ROI Planner + بلیت �
       // آزمون holdout در این تست محتوای ساختگیِ تألیفی است، نه متن دفترچهٔ ثالث.
       contentOrigin: 'authored',
       rightsStatus: 'original_ael',
-      examLevel: null,
       text: 'سؤال اثبات تسلط ۱۴۰۴ برای دیدگاه منبع‌محور',
       options: ['الف', 'ب'],
       correctOption: 0,
