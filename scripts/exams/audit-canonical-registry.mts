@@ -77,11 +77,15 @@ if (registryEssence(fresh.file) !== registryEssence(registry)) {
 // ۲) پوشش دنیای شناسه‌ها: هر شناسهٔ غیرِ canary باید رکورد داشته باشد و برعکس.
 const keyRows = CLIENT_BANK_ANSWER_KEYS.filter((key) => !key.id.startsWith('sec.'));
 const keyIds = new Set(keyRows.map((key) => key.id));
-for (const id of keyIds) {
+// آرشیو دکتری بدون کلید هم عضو جهان شناسه‌های canonical است؛
+ // اما نبود key row به‌هیچ‌وجه به معنی وجود یا تأیید پاسخ نیست.
+const phdArchiveIds = new Set(PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => String(question.id)));
+const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
+for (const id of registryUniverseIds) {
   if (!recordsById.has(id)) violation(`coverage:missing_record:${id}`);
 }
 for (const id of recordsById.keys()) {
-  if (!keyIds.has(id)) violation(`coverage:orphan_record:${id}`);
+  if (!registryUniverseIds.has(id)) violation(`coverage:orphan_record:${id}`);
 }
 
 // ۳) سؤال‌های سالانه باید exam_scoped و هم‌مقطع/هم‌سال با منبع باشند.
