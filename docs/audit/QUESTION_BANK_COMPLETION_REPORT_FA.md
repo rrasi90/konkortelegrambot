@@ -262,8 +262,17 @@ npm run audit:completion-register:check
 | `npm run audit:canonical-registry` | `CANONICAL_REGISTRY_AUDIT_PASS` با بدهی ۵۵۸ |
 | `npm run audit:exam-bank` | `EXAM_BANK_AUDIT_PASS` |
 | `npm test` | ۱٬۲۶۷ تست در ۱۳۲ فایل سبز |
+| `npm run test:db` | همهٔ کنترل‌های یکپارچگی پایگاه‌داده سبز |
+| `npm run typecheck:strict` | بدون خطا |
+| `npm run build` و `npm run build:worker` | هر دو موفق |
+| `npm run audit:client-bundle` | `PASS`؛ بدون کلید جاسازی‌شده |
+| `npm run validate:learning` | شاخص پرسش بازتولید و بررسی شد |
+| `npm run metrics:check` | پس از `metrics:write` بدون drift |
 | `npm run audit:completion-register:check` | ۵٬۵۸۹ ردیف سازگار با ممیزی |
-| `fa_lint.py` روی چهار مهارت | صفر خطا |
+| `fa_lint.py` روی چهار مهارت و این گزارش | صفر خطا |
+| CI روی PR #65 | سه کار سبز: Typecheck/Unit/Integration، Database، Dependency |
+
+دو ابزار CI در همان اجرا، دو خروجی تولیدی کهنه را لو دادند: شاخص فرادادهٔ پرسش و جدول `docs/status/METRICS_FA.md`. هر دو با اسکریپت رسمی خودشان بازتولید شدند و عدد رجیستری از ۶٬۶۷۹ به ۶٬۶۹۶ به‌روز شد.
 
 **نکتهٔ صداقت:** `npm run audit:readiness` عمداً با کد ۱ خارج می‌شود، چون G3 تا G8 بازند. این شکست، شکست تست نیست و پنهان نشده است.
 
@@ -275,7 +284,7 @@ npm run audit:completion-register:check
 - **متن کامل کتاب‌ها باز نشد.** مشخصات کتاب‌شناختی با OpenAlex تطبیق داده شد و ادعای مفهومی با حل مستقل دوم سنجیده شد. شمارهٔ صفحه ادعا نمی‌شود.
 - **موتور جست‌وجوی عمومی در دسترس نبود** (`websearch` خطای ۴۰۲ داد). از فراخوانی مستقیم صفحه و API فراداده استفاده شد.
 - **حقوق انتشار تأیید نشد.** G4 باز است.
-- **هیچ merge، deploy یا سبزی کامل CI ادعا نمی‌شود.** فقط نتیجهٔ فرمان‌های بالا ثبت شده است.
+- **هیچ merge یا deploy انجام نمی‌شود.** سه کار CI این شاخه سبز است؛ ادغام و انتشار به تصمیم مالک و تأیید حقوقی G4 بسته است.
 - **امتیاز rubric ۳ داوری علمی نیست.** این امتیاز فقط ساختار توضیح را می‌سنجد.
 
 ---
