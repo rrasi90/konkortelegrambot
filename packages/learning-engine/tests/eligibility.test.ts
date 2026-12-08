@@ -170,6 +170,38 @@ describe('rights by surface', () => {
     expect(server.decision).toBe('allowed');
     expect(server.warnings).toContain('rights_pending_review');
   });
+
+  describe('owner attested permission (rights)', () => {
+    it('allows owner-attested content on every surface including bundles', () => {
+      const server = evaluateQuestionEligibility(facts({ rightsStatus: 'owner_attested_permission' }), profile(), { activity: 'official_exam' });
+      const client = evaluateQuestionEligibility(facts({ rightsStatus: 'owner_attested_permission' }), profile(), { activity: 'official_exam', surface: 'client_bundle' });
+      const offline = evaluateQuestionEligibility(facts({ rightsStatus: 'owner_attested_permission' }), profile(), { activity: 'offline_practice', surface: 'offline_bundle' });
+      for (const r of [server, client, offline]) {
+        expect(r.decision).toBe('allowed');
+        expect(r.warnings).toContain('rights_owner_attested_permission');
+        expect(r.reasonCodes).not.toContain('rights_pending_review');
+      }
+    });
+
+    it('never classifies owner_attested_permission as public_domain', () => {
+      const result = evaluateQuestionEligibility(facts({ rightsStatus: 'owner_attested_permission' }), profile(), { activity: 'official_exam' });
+      expect(result.decision).toBe('allowed');
+      expect(result.reasonCodes).not.toContain('rights_denied');
+      expect(result.reasonCodes).not.toContain('rights_restricted');
+    });
+
+    it('allows public_domain content with an audit warning', () => {
+      const result = evaluateQuestionEligibility(facts({ rightsStatus: 'public_domain' }), profile(), { activity: 'practice' });
+      expect(result.decision).toBe('allowed');
+      expect(result.warnings).toContain('rights_public_domain_unverified');
+    });
+
+    it('blocks denied rights everywhere', () => {
+      const result = evaluateQuestionEligibility(facts({ rightsStatus: 'denied' }), profile(), { activity: 'practice' });
+      expect(result.decision).toBe('excluded');
+      expect(result.reasonCodes).toContain('rights_denied');
+    });
+  });
 });
 
 describe('practice eligibility', () => {
