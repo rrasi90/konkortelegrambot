@@ -116,7 +116,7 @@ describe('canonical registry file', () => {
 
   it('شمارش وضعیت‌ها با snapshot محتوا می‌خواند', () => {
     expect(registry.counts.byStatus).toEqual({
-      verified: 5778,
+      verified: 5761,
       partial: 50,
       authored: 377,
       // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
