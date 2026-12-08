@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:46:17.587Z",
+  "generatedAt": "2026-12-08T08:53:03.129Z",
   "orphanKeys": [
     {
       "id": "q.phd1403.10",
@@ -396094,11 +396094,9 @@
         ]
       },
       "explanation": {
-        "defects": [
-          "explanation_no_reasoning"
-        ],
-        "kind": "shallow",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -432670,8 +432668,8 @@
       },
       "explanation": {
         "defects": [],
-        "kind": "partial",
-        "score": 2
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",

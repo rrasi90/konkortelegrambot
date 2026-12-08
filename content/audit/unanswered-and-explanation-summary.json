@@ -41,27 +41,27 @@
     "explanation_empty": 79,
     "explanation_is_key_provenance": 5325,
     "explanation_no_option_analysis": 5771,
-    "explanation_no_reasoning": 3820,
+    "explanation_no_reasoning": 3819,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 79,
     "key_provenance": 5325,
     "not_in_bank": 55,
-    "partial": 64,
-    "shallow": 403,
-    "structured": 770
+    "partial": 63,
+    "shallow": 402,
+    "structured": 772
   },
-  "generatedAt": "2026-12-08T08:46:17.587Z",
+  "generatedAt": "2026-12-08T08:53:03.129Z",
   "listFiles": {
     "exceptions": "content/audit/unanswered-and-explanation-exceptions.jsonl",
     "rows": "content/audit/unanswered-and-explanation-audit.json"
   },
   "rubricCounts": {
     "0": 79,
-    "1": 5728,
-    "2": 64,
-    "3": 770,
+    "1": 5727,
+    "2": 63,
+    "3": 772,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",

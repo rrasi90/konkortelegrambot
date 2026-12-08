@@ -158,16 +158,16 @@
       "explanation_empty": 79,
       "explanation_is_key_provenance": 5325,
       "explanation_no_option_analysis": 5771,
-      "explanation_no_reasoning": 3820,
+      "explanation_no_reasoning": 3819,
       "explanation_not_measurable": 55
     },
     "explanationKindCounts": {
       "absent": 79,
       "key_provenance": 5325,
       "not_in_bank": 55,
-      "partial": 64,
-      "shallow": 403,
-      "structured": 770
+      "partial": 63,
+      "shallow": 402,
+      "structured": 772
     },
     "healthyQuestions": 724,
     "measuredQuestions": 6696,
@@ -175,9 +175,9 @@
     "problemQuestions": 5595,
     "rubricCounts": {
       "0": 79,
-      "1": 5728,
-      "2": 64,
-      "3": 770,
+      "1": 5727,
+      "2": 63,
+      "3": 772,
       "unscored": 55
     },
     "rubricNote": "صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.",
@@ -263,7 +263,7 @@
     "mapping_missing": 560,
     "profile_level_unknown": 394
   },
-  "generatedAt": "2026-12-08T08:46:17.587Z",
+  "generatedAt": "2026-12-08T08:53:03.129Z",
   "inputs": {
     "bank": {
       "files": [
