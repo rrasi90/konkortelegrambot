@@ -12,6 +12,8 @@ on:
       - packages/learning-engine/src/eligibility.ts
       - packages/learning-engine/tests/**
       - content/examples/demo-pack.json
+      - tools/offline/**
+      - apps/worker/tests/**
 
 permissions:
   contents: write
