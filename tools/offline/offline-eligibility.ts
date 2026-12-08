@@ -18,11 +18,13 @@ export interface OfflineQuestionFacts {
   id: string;
   origin: string;
   review: string;
+  rightsStatus?: string | null;
 }
 
-export const OFFLINE_ELIGIBILITY_POLICY = 'eligibility-policy-v1';
+export const OFFLINE_ELIGIBILITY_POLICY = 'eligibility-policy-v2';
 
 const REJECTED_REVIEW_STATES = new Set(['rejected', 'withdrawn']);
+const RIGHTS_CLEARED = new Set(['licensed', 'original_ael', 'public_domain']);
 
 export interface OfflineEligibilityDecision {
   questionId: string;
@@ -37,6 +39,9 @@ export interface OfflineEligibilityDecision {
 export function evaluateOfflineQuestion(question: OfflineQuestionFacts): OfflineEligibilityDecision {
   if (question.origin !== 'authored') {
     return { questionId: question.id, allowed: false, reasonCodes: ['content_not_official'] };
+  }
+  if (!RIGHTS_CLEARED.has((question.rightsStatus ?? 'unknown').trim())) {
+    return { questionId: question.id, allowed: false, reasonCodes: ['rights_pending_review'] };
   }
   if (REJECTED_REVIEW_STATES.has(question.review)) {
     return { questionId: question.id, allowed: false, reasonCodes: ['content_revoked'] };
