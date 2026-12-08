@@ -38,6 +38,8 @@ jobs:
         run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-remediation-01
       - name: Apply three adjudicated management explanations
         run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-adjudicated-management-01
+      - name: Reapply existing PhD researched explanation batch
+        run: node --import tsx scripts/content/apply-explanation-batches.mts exp-2026-12-08-phd-researched-01
       - name: Verify all explanation batches
         run: node --import tsx scripts/content/apply-explanation-batches.mts --check
       - name: Rebuild canonical question registry
