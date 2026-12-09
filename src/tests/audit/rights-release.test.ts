@@ -16,6 +16,25 @@ const quarantine = read('content/questions/bank-quarantine.json') as { questions
 const registry = read('apps/worker/src/data/canonical-question-registry.json') as {
   records: Array<{ questionId: string; rightsStatus: string; lifecycleStatus: string | null; status: string }>;
 };
+const arshad1405RightsGate = read(
+  'content/exam-import-staging/management-1142-2162-20261115/manual-review/arshad-1405-rights-release-gate.json',
+) as {
+  rightsEvidence: {
+    permissionDocumentProvided: boolean;
+    decision: string;
+    attestationReference: string;
+    documentReviewStatus: string;
+  };
+  gates: { contentRights: string; production: string; distribution: string };
+  disposition: {
+    allowedUse: string[];
+    publicationStatus: string;
+    productionServableQuestions: number;
+    rightsStatus: string;
+    rightsGateCleared: boolean;
+    ownerAttestationReference: string;
+  };
+};
 
 const isAuthored = (q: BankQuestion) =>
   q.contentOrigin === 'authored' || (q.sourceReference ?? '').includes('تألیف');
@@ -51,6 +70,28 @@ describe('owner-attested question bank release', () => {
     const quarantined = registry.records.filter((r) => r.lifecycleStatus === 'quarantined');
     expect(quarantined.length).toBeGreaterThan(0);
     expect(quarantined.every((r) => r.status === 'blocked')).toBe(true);
+  });
+});
+
+describe('1142/319A owner-attested rights gate', () => {
+  it('records the owner attestation without clearing scientific or publication gates', () => {
+    expect(arshad1405RightsGate.rightsEvidence.permissionDocumentProvided).toBe(false);
+    expect(arshad1405RightsGate.rightsEvidence.decision).toBe('owner_attested_permission');
+    expect(arshad1405RightsGate.rightsEvidence.documentReviewStatus).toBe('not_independently_reviewed');
+    expect(arshad1405RightsGate.rightsEvidence.attestationReference).toBe(
+      'docs/audit/LEGAL_RELEASE_EXECUTION_REPORT_FA.md',
+    );
+    expect(arshad1405RightsGate.gates.contentRights).toBe('owner_attested_permission');
+    expect(arshad1405RightsGate.gates.production).toBe('blocked_pending_non_rights_gates');
+    expect(arshad1405RightsGate.gates.distribution).toBe('blocked_pending_non_rights_gates');
+    expect(arshad1405RightsGate.disposition.rightsStatus).toBe('owner_attested_permission');
+    expect(arshad1405RightsGate.disposition.rightsGateCleared).toBe(true);
+    expect(arshad1405RightsGate.disposition.publicationStatus).toBe('staging_only');
+    expect(arshad1405RightsGate.disposition.productionServableQuestions).toBe(0);
+    expect(arshad1405RightsGate.disposition.allowedUse).toEqual([]);
+    expect(arshad1405RightsGate.disposition.ownerAttestationReference).toBe(
+      'docs/audit/LEGAL_RELEASE_EXECUTION_REPORT_FA.md',
+    );
   });
 });
 
