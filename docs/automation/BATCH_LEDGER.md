@@ -9,7 +9,8 @@
 | `registry-rights-propagation-20261208` | رجیستری canonical | ۶٬۶۹۶ | ۶٬۳۶۲ رکورد تأیید مالک، ۲۶۲ تألیفی، ۷۲ در انتظار | `cae43d6` | audit:canonical-registry |
 | `question-index-refresh-20261208` | فهرست متادیتا | ۶٬۶۸۵ | ۶٬۶۲۴ تأیید مالک، ۶۱ تألیفی | این شاخه | build-question-index --check |
 | `exp-2026-12-09-economics-01` | اقتصاد ۱۳۹۵ | ۱۷ | ۱۷ توضیح اعمال شد؛ `verified=0` چون بازبین مستقل نبود | `66cf7ff` | apply، audit، typecheck |
-| `exp-2026-12-09-economics-02` | اقتصاد ۱۳۹۶ | ۱۵ | ۱۵ توضیح اعمال شد؛ یک سؤال به دلیل تعارض کلید حذف شد | این شاخه | apply، audit، typecheck |
+| `exp-2026-12-09-economics-02` | اقتصاد ۱۳۹۶ | ۱۵ | ۱۵ توضیح اعمال شد؛ یک سؤال به دلیل تعارض کلید حذف شد | `87b8995` | apply، audit، typecheck |
+| `exp-2026-12-09-economics-03` | اقتصاد ۱۳۹۷ | ۱۷ | ۱۷ توضیح اعمال شد؛ `verified=0` | این شاخه | apply، audit، typecheck |
 | `unverified-review-20261209` | ۱۲ توضیح تأییدنشده | ۱۲ | ۱ قابل تأیید، ۵ معیوب، ۳ نیازمند منبع، ۳ نامعتبر | این شاخه | بررسی دستی و محاسبه |
 
 ## دسته‌های توضیح
