@@ -220,6 +220,10 @@
     "answer_key_unknown": 17,
     "answer_key_unverified": 377,
     "blocked_pending_legal_review": 72,
+    "chapter_ambiguous": 3222,
+    "chapter_map_record_missing": 560,
+    "chapter_record_absent": 17,
+    "chapter_unmapped": 3207,
     "content_quarantined": 508,
     "key_disputed": 14,
     "knowledge_node_missing": 543,
@@ -233,7 +237,6 @@
     "practice_content_not_published": 508,
     "practice_content_quarantined": 508,
     "registry_blocked": 508,
-    "rights_status_unrecognized": 6362,
     "source_confirmed_option_defect": 6,
     "source_locator_missing": 917,
     "source_reference_missing": 868,
@@ -859,7 +862,7 @@
       {
         "id": "G4_rights",
         "label": "حقوق انتشار تأییدشده",
-        "measured": 6434,
+        "measured": 72,
         "query": "rightsStatus from canonical records",
         "status": "blocked_pending_legal_review",
         "threshold": 0,
@@ -914,13 +917,13 @@
   },
   "releaseStatus": {
     "blocked": 515,
-    "pending_review": 5856,
+    "pending_review": 5848,
+    "ready": 8,
     "unknown": 325
   },
   "rights": {
     "blocked_pending_legal_review": 72,
-    "cleared": 262,
-    "unrecognized": 6362
+    "cleared": 6624
   },
   "rightsStatus": {
     "original_ael": 262,
@@ -1055,7 +1058,7 @@
     "bankOnly": 0,
     "canaries": 2,
     "clientKeys": 6681,
-    "exceptions": 6696,
+    "exceptions": 6688,
     "keyOrphans": 74,
     "registry": 6696,
     "registryOnly": 55
