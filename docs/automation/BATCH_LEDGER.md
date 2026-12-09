@@ -8,6 +8,8 @@
 | `quarantine-preserved-20261208` | `bank-quarantine.json` | ۱۷ | بدون تغییر حقوقی؛ `pending_review` | این شاخه | reconcile check |
 | `registry-rights-propagation-20261208` | رجیستری canonical | ۶٬۶۹۶ | ۶٬۳۶۲ رکورد تأیید مالک، ۲۶۲ تألیفی، ۷۲ در انتظار | `cae43d6` | audit:canonical-registry |
 | `question-index-refresh-20261208` | فهرست متادیتا | ۶٬۶۸۵ | ۶٬۶۲۴ تأیید مالک، ۶۱ تألیفی | این شاخه | build-question-index --check |
+| `exp-2026-12-09-economics-01` | اقتصاد ۱۳۹۵ | ۱۷ | ۱۷ توضیح اعمال شد؛ `verified=0` چون بازبین مستقل نبود | این شاخه | apply، audit، typecheck |
+| `unverified-review-20261209` | ۱۲ توضیح تأییدنشده | ۱۲ | ۱ قابل تأیید، ۵ معیوب، ۳ نیازمند منبع، ۳ نامعتبر | این شاخه | بررسی دستی و محاسبه |
 
 ## دسته‌های توضیح
 
