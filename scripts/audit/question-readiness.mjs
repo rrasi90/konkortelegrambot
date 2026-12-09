@@ -467,7 +467,12 @@ function auditRow(questionId) {
   // حقوق: فقط از رکورد. هیچ استنتاجی از منبع یا بانک مجاز نیست.
   // واژگان از قرارداد می‌آید؛ مقادیر قدیمی/جاری رجیستری هم صریح نگاشت می‌شوند.
   const rightsStatus = record?.rightsStatus ?? null;
-  const RIGHTS_CLEARED = new Set(['licensed', 'original_ael', 'public_domain']);
+  const RIGHTS_CLEARED = new Set([
+    'licensed',
+    'original_ael',
+    'public_domain',
+    'owner_attested_permission',
+  ]);
   let rightsDecision;
   if (rightsStatus === 'denied') rightsDecision = 'blocked';
   else if (RIGHTS_CLEARED.has(rightsStatus)) rightsDecision = 'cleared';
@@ -523,6 +528,11 @@ function auditRow(questionId) {
     blockers.push(...practice.reasonCodes.map((code) => `practice_${code}`));
   }
   if (mappingIssues.includes('node_missing')) blockers.push('knowledge_node_missing');
+  // ابهام یا نبود نگاشت فصل باید ready را ببندد؛ قبلاً برچسب حقوق این نقص را
+  // می‌پوشاند و سؤال با نگاشت مبهم در فهرست آماده شمرده می‌شد.
+  for (const issue of mappingIssues) {
+    if (issue.startsWith('chapter_')) blockers.push(issue);
+  }
   if (officialExam.decision !== 'allowed') {
     blockers.push(...officialExam.reasonCodes.map((code) => `official_exam_${code}`));
   }
@@ -555,6 +565,7 @@ function auditRow(questionId) {
     blockers.includes('source_reference_missing') ||
     blockers.includes('source_locator_missing') ||
     blockers.includes('knowledge_node_missing') ||
+    answerConcept !== 'official' ||
     blockers.some((code) => code.startsWith('chapter_'))
   ) {
     releaseStatus = 'pending_review';

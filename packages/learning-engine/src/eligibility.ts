@@ -45,6 +45,8 @@ export const ELIGIBILITY_REASON_CODES = [
   'rights_denied',
   'rights_restricted',
   'rights_pending_review',
+  'rights_owner_attested_permission',
+  'rights_public_domain_unverified',
   'mapping_missing',
   'course_out_of_scope',
   'course_unknown',
@@ -281,12 +283,22 @@ export function evaluateQuestionEligibility(
   }
 
   // ۲. حقوق: رد قطعی در همه جا؛ محدودیت فقط در تحویل عمومی.
+  //    owner_attested_permission = تأیید صریح مالک (بدون ضمیمه‌سازی سند در مخزن).
+  //    مجاز است برای تمام فعالیت‌ها و سطوح تحویل (server_session، client_bundle، offline_bundle).
   const rights = (facts.rightsStatus ?? 'unknown').trim();
   if (rights === 'denied') blocked.push('rights_denied');
   if (rights === 'restricted' && surface !== 'server_session') blocked.push('rights_restricted');
-  if ((rights === 'pending_review' || rights === 'unknown') && official) {
+  if (rights === 'owner_attested_permission') {
+    warnings.push('rights_owner_attested_permission');
+  } else if ((rights === 'pending_review' || rights === 'unknown') && official) {
     if (surface === 'server_session') warnings.push('rights_pending_review');
     else blocked.push('rights_pending_review');
+  } else if (rights === 'public_domain') {
+    // public_domain اثر ورود به مالکیت عمومی است و مجاز نیست بر مبنای تأیید مالک^{-}.
+    // روی تمام surfaces اجازه دارد؛ warning برای آudit ثبت می‌شود.
+    warnings.push('rights_public_domain_unverified');
+  } else if (rights === 'licensed') {
+    // licensed = لایسنس مستقر، مجاز است.
   }
 
   // ۳. نگاشت: برای ارزیابی رسمی الزامی است؛ در تمرین هشدار.

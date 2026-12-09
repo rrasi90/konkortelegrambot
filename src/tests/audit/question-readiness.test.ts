@@ -125,12 +125,15 @@ describe('question readiness audit output', () => {
       'pending_review',
       'denied',
       'public_domain',
+      'owner_attested_permission',
     ]);
     for (const row of full.rows) {
       if (row.rights.rightsStatus === null) expect(row.rights.decision).toBe('unknown');
       else expect(recognized.has(row.rights.rightsStatus)).toBe(true);
       if (row.rights.decision === 'cleared') {
-        expect(['licensed', 'original_ael', 'public_domain']).toContain(row.rights.rightsStatus);
+        expect(['licensed', 'original_ael', 'public_domain', 'owner_attested_permission']).toContain(
+          row.rights.rightsStatus,
+        );
       } else {
         expect(row.releaseStatus).not.toBe('ready');
       }

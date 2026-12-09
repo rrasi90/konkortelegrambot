@@ -21,7 +21,16 @@
 export const QUESTION_ORIGINS = ['official_imported', 'user_authored', 'sme_authored'] as const;
 export type QuestionOrigin = (typeof QUESTION_ORIGINS)[number];
 
-export const QUESTION_RIGHTS_STATUSES = ['unknown', 'restricted', 'licensed', 'original_ael'] as const;
+export const QUESTION_RIGHTS_STATUSES = [
+  'unknown',
+  'restricted',
+  'licensed',
+  'original_ael',
+  'owner_attested_permission',
+  'public_domain',
+  'pending_review',
+  'denied',
+] as const;
 export type QuestionRightsStatus = (typeof QUESTION_RIGHTS_STATUSES)[number];
 
 export const TRUST_LEVELS = ['official', 'reported', 'user', 'unknown'] as const;

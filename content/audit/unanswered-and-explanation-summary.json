@@ -2,8 +2,8 @@
   "byLevel": {
     "doctorate": {
       "answer_conflict": 3,
-      "answer_incorrect_or_invalid": 6,
-      "answer_unverified": 52,
+      "answer_incorrect_or_invalid": 15,
+      "answer_unverified": 60,
       "complete": 468,
       "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 1266,
@@ -26,8 +26,8 @@
     },
     "unknown": {
       "answer_conflict": 0,
-      "answer_incorrect_or_invalid": 9,
-      "answer_unverified": 8,
+      "answer_incorrect_or_invalid": 0,
+      "answer_unverified": 0,
       "complete": 0,
       "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 0,
@@ -52,7 +52,7 @@
     "shallow": 402,
     "structured": 772
   },
-  "generatedAt": "2026-12-08T08:53:03.129Z",
+  "generatedAt": "2026-12-09T16:09:30.976Z",
   "listFiles": {
     "exceptions": "content/audit/unanswered-and-explanation-exceptions.jsonl",
     "rows": "content/audit/unanswered-and-explanation-audit.json"

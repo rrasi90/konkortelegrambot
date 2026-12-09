@@ -15,9 +15,9 @@
   "counts": {
     "booklets": 47,
     "byStatus": {
+      "limited_exam": 27,
       "problematic_exam": 4,
       "verified_exam": 15,
-      "limited_exam": 27,
       "blocked_exam": 1
     },
     "problemQuestions": 549,
@@ -44,6 +44,34 @@
   ],
   "booklets": [
     {
+      "examId": "doctorate:1395:2107:104D",
+      "examLevel": "doctorate",
+      "examYear": 1395,
+      "examSetCode": "2107",
+      "bookletNumber": 1,
+      "bookletControlCode": "104D",
+      "status": "limited_exam",
+      "totalQuestions": 75,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+      ]
+    },
+    {
       "examId": "doctorate:1396:2169:133F",
       "examLevel": "doctorate",
       "examYear": 1396,
@@ -52,7 +80,7 @@
       "bookletControlCode": "133F",
       "status": "problematic_exam",
       "totalQuestions": 80,
-      "questionRecordCount": 78,
+      "questionRecordCount": 80,
       "problemCount": 80,
       "issueQuestionCount": 80,
       "issueKindCounts": {
@@ -155,6 +183,34 @@
       ]
     },
     {
+      "examId": "doctorate:1396:2170:134F",
+      "examLevel": "doctorate",
+      "examYear": 1396,
+      "examSetCode": "2170",
+      "bookletNumber": 1,
+      "bookletControlCode": "134F",
+      "status": "limited_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx"
+      ]
+    },
+    {
       "examId": "doctorate:1397:2162:126D",
       "examLevel": "doctorate",
       "examYear": 1397,
@@ -208,6 +264,34 @@
       },
       "sourcePaths": [
         "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1397.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1397:2170:134E",
+      "examLevel": "doctorate",
+      "examYear": 1397,
+      "examSetCode": "2170",
+      "bookletNumber": 1,
+      "bookletControlCode": "134E",
+      "status": "limited_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx"
       ]
     },
     {
@@ -267,6 +351,34 @@
       ]
     },
     {
+      "examId": "doctorate:1398:2170:533A",
+      "examLevel": "doctorate",
+      "examYear": 1398,
+      "examSetCode": "2170",
+      "bookletNumber": 1,
+      "bookletControlCode": "533A",
+      "status": "limited_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx"
+      ]
+    },
+    {
       "examId": "doctorate:1399:2162:125D",
       "examLevel": "doctorate",
       "examYear": 1399,
@@ -308,7 +420,7 @@
       "bookletControlCode": "132E",
       "status": "problematic_exam",
       "totalQuestions": 80,
-      "questionRecordCount": 78,
+      "questionRecordCount": 80,
       "problemCount": 80,
       "issueQuestionCount": 80,
       "issueKindCounts": {
@@ -411,6 +523,34 @@
       ]
     },
     {
+      "examId": "doctorate:1399:2170:133E",
+      "examLevel": "doctorate",
+      "examYear": 1399,
+      "examSetCode": "2170",
+      "bookletNumber": 1,
+      "bookletControlCode": "133E",
+      "status": "limited_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx"
+      ]
+    },
+    {
       "examId": "doctorate:1400:2162:325B",
       "examLevel": "doctorate",
       "examYear": 1400,
@@ -464,6 +604,34 @@
       },
       "sourcePaths": [
         "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1400.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1400:2170:333A",
+      "examLevel": "doctorate",
+      "examYear": 1400,
+      "examSetCode": "2170",
+      "bookletNumber": 1,
+      "bookletControlCode": "333A",
+      "status": "limited_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx"
       ]
     },
     {
@@ -551,6 +719,34 @@
       ]
     },
     {
+      "examId": "doctorate:1401:2170:133F",
+      "examLevel": "doctorate",
+      "examYear": 1401,
+      "examSetCode": "2170",
+      "bookletNumber": 1,
+      "bookletControlCode": "133F",
+      "status": "limited_exam",
+      "totalQuestions": 80,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx"
+      ]
+    },
+    {
       "examId": "doctorate:1402:2162:325A",
       "examLevel": "doctorate",
       "examYear": 1402,
@@ -607,6 +803,34 @@
       ]
     },
     {
+      "examId": "doctorate:1402:2170:333F",
+      "examLevel": "doctorate",
+      "examYear": 1402,
+      "examSetCode": "2170",
+      "bookletNumber": 1,
+      "bookletControlCode": "333F",
+      "status": "limited_exam",
+      "totalQuestions": 70,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx"
+      ]
+    },
+    {
       "examId": "doctorate:1403:2162:620C",
       "examLevel": "doctorate",
       "examYear": 1403,
@@ -615,7 +839,7 @@
       "bookletControlCode": "620C",
       "status": "problematic_exam",
       "totalQuestions": 320,
-      "questionRecordCount": 315,
+      "questionRecordCount": 320,
       "problemCount": 164,
       "issueQuestionCount": 164,
       "issueKindCounts": {
@@ -860,6 +1084,34 @@
       ]
     },
     {
+      "examId": "doctorate:1403:2170:623C",
+      "examLevel": "doctorate",
+      "examYear": 1403,
+      "examSetCode": "2170",
+      "bookletNumber": 3,
+      "bookletControlCode": "623C",
+      "status": "limited_exam",
+      "totalQuestions": 70,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx"
+      ]
+    },
+    {
       "examId": "doctorate:1404:2162:820A",
       "examLevel": "doctorate",
       "examYear": 1404,
@@ -868,7 +1120,7 @@
       "bookletControlCode": "820A",
       "status": "problematic_exam",
       "totalQuestions": 320,
-      "questionRecordCount": 312,
+      "questionRecordCount": 320,
       "problemCount": 168,
       "issueQuestionCount": 168,
       "issueKindCounts": {
@@ -1114,6 +1366,62 @@
       },
       "sourcePaths": [
         "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1404:2170:823A",
+      "examLevel": "doctorate",
+      "examYear": 1404,
+      "examSetCode": "2170",
+      "bookletNumber": 3,
+      "bookletControlCode": "823A",
+      "status": "limited_exam",
+      "totalQuestions": 70,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx"
+      ]
+    },
+    {
+      "examId": "doctorate:1405:2170:623A",
+      "examLevel": "doctorate",
+      "examYear": 1405,
+      "examSetCode": "2170",
+      "bookletNumber": 2,
+      "bookletControlCode": "623A",
+      "status": "limited_exam",
+      "totalQuestions": 70,
+      "questionRecordCount": 0,
+      "problemCount": 0,
+      "issueQuestionCount": 0,
+      "issueKindCounts": {},
+      "problemQuestionIds": [],
+      "nonMaterialOnlyIds": [],
+      "keyCoverage": {
+        "officialTableKeys": 0,
+        "hasKeyTable": false
+      },
+      "rights": {
+        "blocked": false,
+        "gatePath": null,
+        "decision": null
+      },
+      "sourcePaths": [
+        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx"
       ]
     },
     {
@@ -1659,314 +1967,6 @@
       },
       "sourcePaths": [
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1405_319A.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1395:2107:104D",
-      "examLevel": "doctorate",
-      "examYear": 1395,
-      "examSetCode": "2107",
-      "bookletNumber": 1,
-      "bookletControlCode": "104D",
-      "status": "limited_exam",
-      "totalQuestions": 75,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1396:2170:134F",
-      "examLevel": "doctorate",
-      "examYear": 1396,
-      "examSetCode": "2170",
-      "bookletNumber": 1,
-      "bookletControlCode": "134F",
-      "status": "limited_exam",
-      "totalQuestions": 80,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1397:2170:134E",
-      "examLevel": "doctorate",
-      "examYear": 1397,
-      "examSetCode": "2170",
-      "bookletNumber": 1,
-      "bookletControlCode": "134E",
-      "status": "limited_exam",
-      "totalQuestions": 80,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1398:2170:533A",
-      "examLevel": "doctorate",
-      "examYear": 1398,
-      "examSetCode": "2170",
-      "bookletNumber": 1,
-      "bookletControlCode": "533A",
-      "status": "limited_exam",
-      "totalQuestions": 80,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1399:2170:133E",
-      "examLevel": "doctorate",
-      "examYear": 1399,
-      "examSetCode": "2170",
-      "bookletNumber": 1,
-      "bookletControlCode": "133E",
-      "status": "limited_exam",
-      "totalQuestions": 80,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1400:2170:333A",
-      "examLevel": "doctorate",
-      "examYear": 1400,
-      "examSetCode": "2170",
-      "bookletNumber": 1,
-      "bookletControlCode": "333A",
-      "status": "limited_exam",
-      "totalQuestions": 80,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1401:2170:133F",
-      "examLevel": "doctorate",
-      "examYear": 1401,
-      "examSetCode": "2170",
-      "bookletNumber": 1,
-      "bookletControlCode": "133F",
-      "status": "limited_exam",
-      "totalQuestions": 80,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1402:2170:333F",
-      "examLevel": "doctorate",
-      "examYear": 1402,
-      "examSetCode": "2170",
-      "bookletNumber": 1,
-      "bookletControlCode": "333F",
-      "status": "limited_exam",
-      "totalQuestions": 70,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1403:2170:623C",
-      "examLevel": "doctorate",
-      "examYear": 1403,
-      "examSetCode": "2170",
-      "bookletNumber": 3,
-      "bookletControlCode": "623C",
-      "status": "limited_exam",
-      "totalQuestions": 70,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1404:2170:823A",
-      "examLevel": "doctorate",
-      "examYear": 1404,
-      "examSetCode": "2170",
-      "bookletNumber": 3,
-      "bookletControlCode": "823A",
-      "status": "limited_exam",
-      "totalQuestions": 70,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx"
-      ]
-    },
-    {
-      "examId": "doctorate:1405:2170:623A",
-      "examLevel": "doctorate",
-      "examYear": 1405,
-      "examSetCode": "2170",
-      "bookletNumber": 2,
-      "bookletControlCode": "623A",
-      "status": "limited_exam",
-      "totalQuestions": 70,
-      "questionRecordCount": 0,
-      "problemCount": 0,
-      "issueQuestionCount": 0,
-      "issueKindCounts": {},
-      "problemQuestionIds": [],
-      "nonMaterialOnlyIds": [],
-      "keyCoverage": {
-        "officialTableKeys": 0,
-        "hasKeyTable": false
-      },
-      "rights": {
-        "blocked": false,
-        "gatePath": null,
-        "decision": null
-      },
-      "sourcePaths": [
-        "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx"
       ]
     }
   ]
