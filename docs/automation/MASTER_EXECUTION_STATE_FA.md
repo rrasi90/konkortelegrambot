@@ -52,7 +52,7 @@ npx vitest run packages/learning-engine/tests src/tests/audit
 
 ## آخرین CI
 
-هر سه job روی PR #66 سبز شد و شاخه با merge commit `cae43d6` وارد `main` شد. PR: https://github.com/rrasi90/konkortelegrambot/pull/66
+هر سه بررسی روی درخواست ادغام ۶۶ سبز شد و شاخه با merge commit `cae43d6` وارد `main` شد. نشانی: https://github.com/rrasi90/konkortelegrambot/pull/66
 
 ## وضعیت پس از ادغام
 
