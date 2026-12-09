@@ -25,6 +25,7 @@ export const QUESTION_RIGHTS_STATUSES = [
   'unknown',
   'restricted',
   'licensed',
+  'original_ael',
   'owner_attested_permission',
   'public_domain',
   'pending_review',

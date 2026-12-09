@@ -40,7 +40,7 @@
 | `questionType` | `official_traced` / `quarantined_unverified` | با tier هم‌خوان باشد |
 | `verificationStatus` | enum | مطابق جدول لایه‌ها |
 | `reviewStatus` | `not_reviewed` | تا ورود بازبین SME |
-| `copyrightStatus` | `pending_review` |until تصمیم مالکیت؛ در `COPYRIGHT_AND_ATTRIBUTION_REGISTER.csv` |
+| `copyrightStatus` | `owner_attested_permission` برای سؤال آزمونی؛ `original_ael` برای تألیفی؛ `pending_review` برای قرنطینه | مبنا در `COPYRIGHT_AND_ATTRIBUTION_REGISTER.csv` و گزارش اجرای حقوق |
 
 ## ۳. قواعد کلیدی که تست‌ها اعمال می‌کنند
 `src/tests/questionBank.test.ts` این‌ها را اجرا می‌کند (vitest):

@@ -11,6 +11,8 @@
  * (به‌جز generatedAt که در مقایسهٔ تازگی نادیده گرفته می‌شود).
  */
 import { createHash } from 'node:crypto';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import {
   CANONICAL_REGISTRY_SCHEMA_VERSION,
   CANONICAL_REGISTRY_YEAR_MAX,
@@ -141,9 +143,30 @@ function phdBookletByIdentity(): Map<string, (typeof YEARLY_PHD_BOOKLETS)[number
   return map;
 }
 
+/**
+ * نگاشت حقوق از بانک سؤال. رجیستری از دادهٔ کلاینت ساخته می‌شود و فیلد حقوق را
+ * ندارد؛ بدون این نگاشت، تأیید مالک به رکوردهای سرو‌شده نمی‌رسد.
+ */
+function loadBankRights(): Map<string, string> {
+  const dir = resolve(import.meta.dirname, '../../../content/questions');
+  const rights = new Map<string, string>();
+  for (const file of readdirSync(dir).filter((name) => name.endsWith('.json'))) {
+    const doc = JSON.parse(readFileSync(join(dir, file), 'utf8')) as {
+      questions?: Array<{ id?: unknown; copyrightStatus?: unknown }>;
+    };
+    for (const question of doc.questions ?? []) {
+      if (typeof question.id === 'string' && typeof question.copyrightStatus === 'string') {
+        rights.set(question.id, question.copyrightStatus);
+      }
+    }
+  }
+  return rights;
+}
+
 export function buildCanonicalRegistry(now: string = new Date().toISOString()): RegistryBuildResult {
   const masterBooklets = masterBookletByYear();
   const phdBooklets = phdBookletByIdentity();
+  const bankRights = loadBankRights();
 
   const docxIds = new Set(
     [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS].map((q) => String(q.id)),
@@ -204,13 +227,13 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
     const yearly = yearlyById.get(id);
 
     if (yearly) {
-      push(buildExamRecord(yearly, id, key.bank, docxIds, masterBooklets, phdBooklets));
+      push(buildExamRecord(yearly, id, key.bank, docxIds, masterBooklets, phdBooklets, bankRights));
       continue;
     }
 
     const quarantined = quarantineById.get(id);
     if (quarantined) {
-      push(buildQuarantineRecord(quarantined, key.bank));
+      push(buildQuarantineRecord(quarantined, key.bank, bankRights));
       continue;
     }
 
@@ -236,7 +259,7 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
         keyEvidence: key.bank,
         lifecycleStatus: 'published',
         reviewStatus: 'not_reviewed',
-        rightsStatus: 'pending_review',
+        rightsStatus: bankRights.get(id) ?? 'pending_review',
         ambiguityReason: null,
         blockReason: null,
       });
@@ -280,7 +303,7 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
     if (!quarantined) {
       throw new Error(`AER-04: سؤال دکتری بدون کلید خارج از فهرست قرنطینه است: ${id}`);
     }
-    const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets);
+    const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets, bankRights);
     // هویت/منبع رسمی را حفظ می‌کنیم، اما به‌دلیل نبود کلید پاسخ، سؤال blocked می‌ماند.
     push({
       ...sourceRecord,
@@ -314,6 +337,7 @@ function buildExamRecord(
   docxIds: ReadonlySet<string>,
   masterBooklets: ReadonlyMap<number, { bookletCode: string }>,
   phdBooklets: ReadonlyMap<string, { examSetCode: string; bookletControlCode: string; year: number }>,
+  bankRights: ReadonlyMap<string, string>,
 ): Omit<CanonicalQuestionRecord, 'recordVersion' | 'enteredAt' | 'entryMethod'> {
   const level = question.examLevel === 'دکتری' ? 'doctorate' : question.examLevel === 'ارشد' ? 'master' : null;
   const year = typeof question.examYear === 'number' ? question.examYear : null;
@@ -356,7 +380,7 @@ function buildExamRecord(
     keyEvidence: bank,
     lifecycleStatus: 'published',
     reviewStatus: 'not_reviewed',
-    rightsStatus: 'pending_review',
+    rightsStatus: bankRights.get(id) ?? 'pending_review',
     ambiguityReason: ambiguity,
     blockReason: null,
   };
@@ -459,6 +483,7 @@ function emptyIdentity(ambiguity: string, questionNumber: number | null): Resolv
 function buildQuarantineRecord(
   quarantined: (typeof EXAM_QUESTION_QUARANTINE)[number],
   bank: string,
+  bankRights: ReadonlyMap<string, string>,
 ): Omit<CanonicalQuestionRecord, 'recordVersion' | 'enteredAt' | 'entryMethod'> {
   const level =
     quarantined.level === 'دکتری' ? 'doctorate' : quarantined.level === 'ارشد' ? 'master' : null;
@@ -490,7 +515,9 @@ function buildQuarantineRecord(
     keyEvidence: bank,
     lifecycleStatus: 'quarantined',
     reviewStatus: 'not_reviewed',
-    rightsStatus: 'pending_review',
+    // حقوق و کیفیت جدا هستند: رکورد قرنطینه همچنان blocked است، اما اگر بانک
+    // برای آن تأیید مالک دارد، برچسب حقوقی درست را نگه می‌دارد.
+    rightsStatus: bankRights.get(quarantined.id) ?? 'pending_review',
     ambiguityReason: null,
     blockReason: `quarantined:${quarantined.disposition}`,
   };

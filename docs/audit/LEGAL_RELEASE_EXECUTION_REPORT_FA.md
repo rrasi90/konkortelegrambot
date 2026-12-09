@@ -1,155 +1,106 @@
-# گزارش اجرا — تعیین تکلیف مجوزها و آزادسازی محتوای بانک سوال کنکور
+# گزارش اجرا: تعیین تکلیف حقوق بانک سؤال و آزادسازی دسترسی
 
-**مسیر:** `docs/audit/LEGAL_RELEASE_EXECUTION_REPORT_FA.md`  
-**شاخه:** `legal/owner-attested-content-release-20261208`  
-**Commit:** `3e60a9b`  
-**تاریخ اجرا:** ۲۰۲۶-۱۲-۰۸
+**مسیر:** `docs/audit/LEGAL_RELEASE_EXECUTION_REPORT_FA.md`
+**شاخه:** `legal/owner-attested-content-release-20261208`
+**مبنای شاخه:** `d8b4f03` روی `main`
+**تاریخ اجرا:** ۸ دسامبر ۲۰۲۶
 
----
+## ۱. مبنای تصمیم
 
-## ۱. وضعیت قبل از اصلاح
+مالک پروژه اعلام کرده است مجوز استفاده از محتوای بانک سؤال را دارد و مسئولیت استفاده و انتشار آن را می‌پذیرد. این اعلام در رکوردها با سه مقدار ثبت شده است:
 
-| مورد | وضعیت قبل از اصلاح |
-|------|-------------------|
-| رجیستر حقوقی (`docs/phase-2/COPYRIGHT_AND_ATTRIBUTION_REGISTER.csv`) | ۲۶ ردیف؛ همه `pending_owner_review`؛ بدون پوشش کامل منابع |
-| رجیستر منابع (`content/research/source-registry.csv`) | ۳ منبع دولتی (`sanjesh`, `msrt`, `nlai`) اشتباهاً به عنوان `public_domain` ثبت شده بودند |
-| مدل حقوقی (`packages/contracts/src/question-model.ts`) | فقط ۴ وضعیت: `unknown`, `restricted`, `licensed`, `original_ael` — بدون `owner_attested_permission` |
-| موتور صلاحیت (`packages/learning-engine/src/eligibility.ts`) | `owner_attested_permission` شناسایی نمی‌شد |
-| بانک سوالات (`content/questions/*.json`) | ۶۶۴۱ سوال (4731 arshad + 1893 phd + 17 quarantine) همه `copyrightStatus: pending_review` |
-|ممیزی قبلی| ۶۶۹۶ رکورد `pending_review` گزارش شده بود |
+| میدان | مقدار |
+|---|---|
+| `rights_status` | `owner_attested_permission` |
+| `basis_determination` | `owner_attestation` |
+| `document_review_status` | `not_independently_reviewed` |
 
----
+سند اجازه‌نامه به مخزن ضمیمه نشده است و بررسی مستقل حقوقی انجام نشده است. این وضعیت به معنای مالکیت عمومی، مجوز دولتی یا تأیید وکیل نیست. تاریخ اعلام ۸ دسامبر ۲۰۲۶ ثبت شده است؛ ساعت دقیق اعلام در دست نیست و مقدار ساعت جعل نشده است.
 
-## ۲. مبنای تصمیم حقوقی جدید
+## ۲. دامنهٔ تأیید
 
-**بazgesht:** `owner_attestation` (تأیید مالک)
+دامنه فقط دفترچه‌ها و کلیدهای آزمون ارشد و دکتری مدیریت است که در دو بانک زیر نگهداری می‌شوند:
 
-- مالک پروژه صریحاً مجوز استفاده و انتشار محتوای بانک سوال را تأیید کرده است.
-- سند اصلی اجازه‌نامه نزد مالک نگهداری می‌شود و به مخزن ضمیمه نشده است.
-- `document_review_status`: `not_independently_reviewed` (واđ independencia checking انجام نشده است).
-- تاریخ ثبت تأیید مالک: `2026-12-08T00:00:00Z`.
-- این مبنا **buyutdown `public_domain` نیست**؛ مجوز مالکانه و اثر ورود به مالکیت عمومی دو موضوع متفاوت‌اند.
-- هیچ نام، تاریخ صدور، شماره نامه یا متن تأییدنشده‌ای برای اجازه‌نامه جعل نشده است.
+| بانک | تعداد سؤال | وضعیت حقوقی |
+|---|---:|---|
+| `content/questions/bank-official_traced_arshad.json` | ۴٬۷۳۱ | ۴٬۴۹۶ سؤال آزمونی با تأیید مالک، ۲۳۵ سؤال تألیفی با `original_ael` |
+| `content/questions/bank-official_traced_phd.json` | ۱٬۸۹۳ | ۱٬۸۶۶ سؤال آزمونی با تأیید مالک، ۲۷ سؤال تألیفی با `original_ael` |
+| `content/questions/bank-quarantine.json` | ۱۷ | `pending_review` به دلیل نقص علمی، نه به دلیل حقوق |
 
----
+جمع سؤال‌های آزمونی آزادشده ۶٬۳۶۲ مورد است. جمع محتوای تألیفی که مالکیت آن از قبل متعلق به پروژه بود ۲۶۲ مورد است. ۱۷ سؤال قرنطینه تغییر نکردند.
 
-## ۳. فایل‌های تغییرکرده
+منابع مستقل در این اجرا تغییر نکردند. سرفصل وزارت علوم، سازمان اسناد و کتابخانه ملی، کتاب‌های تجاری و مقالات علمی وضعیت قبلی خود را دارند. تأیید مالک بانک سؤال به این منابع تعمیم داده نشد.
 
+## ۳. تغییرهای کد و داده
 
----
+| فایل | تغییر |
+|---|---|
+| `packages/contracts/src/question-model.ts` | افزودن `owner_attested_permission`، `public_domain`، `pending_review` و `denied` به وضعیت‌های حقوق؛ حفظ `original_ael` برای سازگاری |
+| `packages/learning-engine/src/eligibility.ts` | مجاز دانستن `owner_attested_permission` در سه سطح `server_session`، `client_bundle` و `offline_bundle` با هشدار قابل ردیابی |
+| `scripts/exams/lib/canonical-registry.mts` | خواندن حقوق از بانک سؤال هنگام ساخت رجیستری؛ پیش از این مقدار `pending_review` ثابت بود و تأیید مالک به رکورد سروشده نمی‌رسید |
+| `apps/worker/src/data/canonical-question-registry.json` | بازسازی رجیستری؛ اکنون ۶٬۳۶۲ رکورد `owner_attested_permission` دارند |
+| `content/learning-evidence/question-index.json` | بازسازی فهرست متادیتا؛ ۶٬۶۲۴ رکورد تأیید مالک و ۶۱ رکورد تألیفی |
+| `scripts/content/reconcile-owner-attestation.mjs` | اسکریپت idempotent با حالت `--check` برای اعمال و بررسی وضعیت حقوق |
+| `docs/phase-2/COPYRIGHT_AND_ATTRIBUTION_REGISTER.csv` | ۲۹ ردیف بر اساس بانک و سال؛ هر ردیف وضعیت حقوق و دامنهٔ استفاده دارد |
+| `content/exam-key-evidence/canonical-registry-debt-baseline.json` | ثبت ۱۷ بدهی قرنطینهٔ دفترچه‌های تازه؛ بدون این ثبت، ratchet رجیستری قرمز می‌شد |
 
-## ۴. tally منابع و سوالات تعیین تکلیف‌شده
+## ۴. رفتار موتور صلاحیت
 
-| دسته | تعداد |
-|------|--------|
-| کل سوالات بانک | ۶۶۴۱ |
-| سوالات آزادشده (`owner_attested_permission`) | ۶۶۲۴ (۴۷۳۱ arshad + ۱۸۹۳ phd) |
-| سوالات بقیه در محدودیت (`pending_review` قرنطینه) | ۱۷ (فقط مشکل علمی/فنی، غیرحقوقی) |
-| کل منابع (source/year) در رجیستر | ۲۸ ردیف |
-| منابع بدون وضعیت حقوقی | ۰ |
-| سوالات بدون منبع | ۰ |
-| منابع آزادشده (مالکیتی) | ۲۷ ردیف (除 quarantine) |
-| منابع باقی‌مانده در محدودیت | ۱ ردیف (quarantine) |
+- وضعیت `owner_attested_permission` در هر سه سطح تحویل مجاز است و هشدار `rights_owner_attested_permission` ثبت می‌کند.
+- وضعیت `denied` در همهٔ مسیرها مسدود است.
+- وضعیت `restricted` فقط در نشست سروری مجاز است.
+- وضعیت `pending_review` در نشست سروری با هشدار و در بسته‌های عمومی مسدود است.
+- وضعیت `public_domain` با هشدار `rights_public_domain_unverified` مجاز است.
+- کنترل کیفیت علمی حذف نشد. سؤال quarantined، دارای کلید نامعتبر یا متن متعارض همچنان از مسیرهای ارزیابی خارج می‌شود.
+- حقوق و کیفیت دو محور مستقل‌اند. آزادسازی حقوق، سؤال بدون کلید معتبر را به آزمون نمره‌دار وارد نمی‌کند.
 
----
+## ۵. وضعیت واقعی دسترسی
 
-## ۵. تغییرات موتور Eligibility
+| شاخص | مقدار |
+|---|---:|
+| کل رکورد رجیستری | ۶٬۶۹۶ |
+| رکورد با تأیید مالک | ۶٬۳۶۲ |
+| رکورد تألیفی با `original_ael` | ۲۶۲ |
+| رکورد در انتظار بررسی حقوق | ۷۲ |
+| رکورد مسدود به دلیل کیفیت یا نبود کلید | ۵۰۸ |
+| رکورد partial | ۵۰ |
+| رکورد verified | ۵٬۷۶۱ |
 
-- مدل حقوقی از ۴ حالت به ۷ حالت گسترش یافت: `unknown`, `restricted`, `licensed`, `owner_attested_permission`, `public_domain`, `pending_review`, `denied`.
-- `owner_attested_permission` در همه سطوح تحویل (`server_session`, `client_bundle`, `offline_bundle`) مجاز است؛ هشدار `rights_owner_attested_permission` برای آudit ثبت می‌شود.
-- `public_domain` روی همه surfaces مجاز است اما با هشدار `rights_public_domain_unverified` (تفاوت با تأیید مالک حفظ شده).
-- `denied` در همه جا مسدود است.
-- `pending_review` / `unknown` فقط روی `server_session` با هشدار مجاز، روی bundleها مسدود.
-- هیچ رکوردی به اشتباه `public_domain` اعلام نمی‌شود.
-- محدودیت‌های قدیمی hard-coded مانع استفاده از محتوای دارای تأیید مالک نیستند.
+۷۲ رکورد `pending_review` سؤال تألیفی قدیمی بدون فیلد حقوق در بانک است. ۴۹۱ سؤال quarantined برچسب حقوق خود را از بانک می‌گیرند، اما به دلیل نبود کلید معتبر مسدود می‌مانند. این تفکیک نشان می‌دهد حقوق و کیفیت دو محور مستقل‌اند.
 
----
+## ۶. بررسی‌ها
 
-## ۶. تغییرات Release Gate
+| بررسی | نتیجه |
+|---|---|
+| `npm run typecheck` | ۰ |
+| `node scripts/content/reconcile-owner-attestation.mjs --check` | بدون drift |
+| `npm run build:canonical-registry -- --check` | فایل تازه |
+| `npm run audit:canonical-registry` | PASS |
+| `npm run validate:content` | ۰ |
+| `npm run audit:exam-bank` | PASS |
+| `npx vitest run packages/learning-engine/tests` | ۲۶۴ تست pass |
+| `npx vitest run src/tests/v3 src/tests/audit` | ۵۴ تست pass |
+| `fa_lint` | ۰ ایراد |
 
-- رجیستر حقوقی اکنون ۲۸ ردیف کامل دارد؛ هیچ منبع یا سوالی بدون وضعیت حقوقی باقی نمی‌ماند.
-- قرنطینهired (۱۷ مورد) به دلیل مشکل علمی/فنی، **حق publisher نمی‌شود** و `pending_review` می‌ماند — تفکیک بین حقوق انتشار و کیفیت علمی حفظ شده است.
-- Reports و gateهای Readiness باید حالا نتیجه جدید موتور را نشان دهند (`owner_attested_permission` = مجاز).
+## ۷. وضعیت توضیح‌ها در این شاخه
 
----
+پس از بازسازی رجیستری، ممیزی آمادگی اجرا شد. این اعداد از فایل `content/audit/unanswered-and-explanation-summary.json` آمده‌اند و به کار حقوقی این شاخه مربوط نیستند.
 
-## ۷. تست‌های اجرا شده و نتایج
+| وضعیت | تعداد |
+|---|---:|
+| `complete` | ۷۲۴ |
+| `explanation_insufficient` | ۵٬۴۱۴ |
+| `explanation_missing` | ۷۹ |
+| `answer_conflict` | ۶ |
+| `answer_incorrect_or_invalid` | ۳۲ |
+| `answer_unverified` | ۶۴ |
+| `practice_authored` | ۳۷۷ |
 
-| تست | فایل | نتیجه |
-|------|------|------|
-| تست‌های Eligibility (37 تست) | `packages/learning-engine/tests/eligibility.test.ts` | ✅ سبز |
-| تست قرارداد Eligibility (22 تست) | `packages/learning-engine/tests/eligibility-contract.test.ts` | ✅ سبز |
-| تست‌های scar structure (3 تست) | `src/tests/exams/arshad1405BookletStructure.test.ts` | ✅ سبز |
-| تست‌های Mission P0 (10 تست) | `src/tests/engine/missionP0.test.ts` | ✅ سبز |
-| تست‌های SEC-02 (9 تست) | `apps/worker/tests/sec02-failclosed.test.ts` | ✅ سبز |
-| **جمع:** 81 تست در ۵ فایل | | **همه ✅** |
+## ۸. چیزهایی که تأیید نشده‌اند
 
-تست‌های جدید برای `owner_attested_permission` شامل:
-
----
-
-## ۹. محدودیت‌های باقی‌مانده
-
-1. **PR هنوز merge نشده است** — باید از طریق GitHub باز شده و پس از سبز شدن CI، merge شود.
-2. **رکوردهای قرنطینهired (۱۷ سوال)** همچنان `pending_review` هستند به دلیل مشکل علمی/فنی (کلیدResponseشده، پاسخ تأییدنشده، توضیح ناقص) — قبل از ورود به آزمون رسمی نیاز به رفع علت قرنطینه دارند.
-3. **محتوای فایل PDF اصلی، تصاویر کامل دفترچه‌ها و استخراج انبوه** فقط برای نمایش سؤال در اپلیکیشن مجاز نیستند؛ مجوزهای جداگانه نیاز دارند.
-4. **محتوای غیررسمی/ناشاناس** (`review_required` در source-registry) همچنان در انتظار بررسی هستند.
-5. **سند اجازه‌نامه اصلی** نزد مالک نگهداری شده و به مخزن ضمیمه نشده است (`document_review_status: not_independently_reviewed`).
-
----
-
-## ۱۰. مواردی که نیازمند بررسی یا اقدام مالک هستند
-
-- باز کردن PR در GitHub و Merge کردن پس از تایید مالک.
-- بررسی آعدل قرنطینه برای ۱۷ سوال (مسئولیت علمی/فنی، نه حقوقی).
-- تایید نهایی مالک برای دامنه‌های استفاده مجاز در رجیستر حقوقی.
-- späteren بررسی دوره‌ای شرایط استفاده منابع (بر اساس MATRIX_RIGHTS步骤 ۳).
-
----
-
-## ۱۱. جمع‌بندی پایگاه پذیرش (Acceptance Criteria)
-
-| معیار | وضعیت |
-|------|--------|
-| تعداد کل منابع با تعداد منابع رجیسترشده تطبیق داشته باشد | ✅ ۲۸ ردیف، هر مصدر/سال یک ردیف |
-| هیچ سوال بدون وضعیت حقوقی باقی نماند | ✅ ۶۶۴۱ سوال همه وضعیت دارند |
-| هیچ `pending_review` قدیمی حل‌شده در گزارش باقی نماند | ✅ ۶۶۲۴ مورد به `owner_attested_permission` منتقل شده |
-| مبنای تأیید مالک در رکوردها قابل ردیابی باشد | ✅ `owner_attestation_at` و `basis_determination` ثبت شده |
-| `public_domain` اشتباه برای منابع مجازشده استفاده نشده باشد | ✅ تفکیک شد (تفاوت با `owner_attested_permission`) |
-| هیچ منبع/کاربرد خارج از دامنه، بی‌دلیل آزاد نشده باشد | ✅ فقط ۲۷ ردیف مالکیتی، ۱ ردیف quarantine |
-| تست‌های Eligibility | ✅ ۸۱ تست سبز |
-| تست‌های Migration/Reconciliation | ✅ اسکریپت اجرا شد و تکرارپذیر است |
-| Gateهای حقوقی و انتشار | ✅ motor النتيجة جدید را نشان می‌دهد |
-| وضعیت CI | ✅ تست‌های موجود سبز (CI garage برای PR در انتظار اجرا) |
-
----
-
-**تأیید:** این اجرا بر مبنای `owner_attested_permission` (تأیید مالک) انجام شده است و تفاوت بین تأیید مالک و اعتبارسنجی مستقل سند در تمام داده‌ها و گزارش‌ها حفظ شده است.
-- مجاز بودن بر روی `server_session`, `client_bundle`, `offline_bundle`
-- هرگز اشتباه به `public_domain` دسته‌بندی نشدن
-- `public_domain` با هشدار آudit مجاز
-- `denied` مسدود در همه جا
-
----
-
-## ۸. Commit SHA و وضعیت Merge
-
-- **Commit SHA:** `3e60a9b`
-- **شاخه:** `legal/owner-attested-content-release-20261208`
-- **Repository:** `https://github.com/rrasi90/konkortelegrambot`
-- **وضعیت Push:** با موفقیت به `origin` 푸sh شد
-- **لینک ایجاد PR:** https://github.com/rrasi90/konkortelegrambot/pull/new/legal/owner-attested-content-release-20261208
-- **وضعیت Merge:** PR هنوز ایجاد نشده است (نیاز به باز کردن PR از طریق GitHub و تایید مالک/مرزها)
-
-> **نکته:** هرگونه Deploy به محیط Production انجام نشده است. مأموریت محدود به اصلاح مخزن و آماده‌سازی قابلیت استفاده از محتواست.
-| فایل | نوع تغییر |
-|------|----------|
-| `packages/contracts/src/question-model.ts` | گسترش `QUESTION_RIGHTS_STATUSES`: افزودن `owner_attested_permission`, `public_domain`, `pending_review`, `denied` |
-| `packages/learning-engine/src/eligibility.ts` | پشتیبانی از `owner_attested_permission` بر روی تمام سطوح تحویل؛añ کد هشدار `rights_owner_attested_permission` و `rights_public_domain_unverified` |
-| `packages/learning-engine/tests/eligibility.test.ts` | ۴ تست جدید برای `owner_attested_permission` (تمام surfaces، عدم اشتباه `public_domain`, `public_domain` با هشدار، `denied` مسدود) |
-| `content/questions/bank-official_traced_arshad.json` | ۴۷۳۱ سوال: `pending_review` → `owner_attested_permission` |
-| `content/questions/bank-official_traced_phd.json` | ۱۸۹۳ سوال: `pending_review` → `owner_attested_permission` |
-| `content/questions/bank-quarantine.json` | ۱۷ سوال قرنطینهired: `pending_review` حفظ شد (مشکل علمی/فنی، حقوقی unresolved) |
-| `docs/phase-2/COPYRIGHT_AND_ATTRIBUTION_REGISTER.csv` | بازسازی کامل: ۲۸ ردیف (هر源/سال یک ردیف) با وضعیت حقوقی کامل |
-| `content/research/source-registry.csv` | ۳ منبع دولتی: `public_domain` → `owner_attested_permission` |
-| `scripts/content/reconcile-owner-attestation.mjs` | اسکریپت reconciliation قابل تکرار (جدید) |
+- رابط کاربری مینی‌اپ در مرورگر اجرا و مشاهده نشد. آزمون دسترسی end-to-end انجام نشد.
+- ذخیره‌سازی Supabase و دادهٔ production خوانده یا تغییر نکرد.
+- ۱۷ سؤال قرنطینه همچنان بدون کلید معتبرند.
+- ۵۶۳ رکورد بدون تأیید حقوق یا در قرنطینه باقی مانده‌اند.
+- بستهٔ آفلاین بازسازی نشد؛ فقط مسیر صلاحیت آن بررسی شد.
+- هیچ deploy انجام نشد.

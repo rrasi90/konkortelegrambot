@@ -46,6 +46,7 @@ export const ELIGIBILITY_REASON_CODES = [
   'rights_restricted',
   'rights_pending_review',
   'rights_owner_attested_permission',
+  'rights_public_domain_unverified',
   'mapping_missing',
   'course_out_of_scope',
   'course_unknown',
