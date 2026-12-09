@@ -4,7 +4,7 @@
   "policy": "کلید فقط از جدول Word همان دفترچه یا شاهد رسمی موجود پذیرفته می‌شود. کلید ساخته‌شده با استدلال، derived است و official نامیده نمی‌شود.",
   "counts": {
     "missing": 482,
-    "disputed": 65,
+    "disputed": 62,
     "resolvableFromDocx": 0,
     "orphanKeyEvidence": 74,
     "missingOutcomes": {
@@ -13,7 +13,7 @@
     },
     "disputedOutcomes": {
       "docx_confirms_served": 49,
-      "docx_has_no_row": 16
+      "docx_has_no_row": 13
     }
   },
   "missing": [
@@ -4682,24 +4682,6 @@
       "outcome": "docx_confirms_served"
     },
     {
-      "questionId": "q.k1394.78",
-      "examId": "",
-      "servedOption": 2,
-      "servedSource": "exam-docx-keys.json",
-      "docxOption": null,
-      "wordSource": null,
-      "outcome": "docx_has_no_row"
-    },
-    {
-      "questionId": "q.k1394.79",
-      "examId": "",
-      "servedOption": 1,
-      "servedSource": "exam-docx-keys.json",
-      "docxOption": null,
-      "wordSource": null,
-      "outcome": "docx_has_no_row"
-    },
-    {
       "questionId": "q.k1396.38",
       "examId": "master:1396:1142:106C",
       "servedOption": 3,
@@ -4761,15 +4743,6 @@
       "docxOption": 3,
       "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
       "outcome": "docx_confirms_served"
-    },
-    {
-      "questionId": "q.k1400.54",
-      "examId": "",
-      "servedOption": 3,
-      "servedSource": "exam-docx-keys.json",
-      "docxOption": null,
-      "wordSource": null,
-      "outcome": "docx_has_no_row"
     },
     {
       "questionId": "q.k1400.55",
