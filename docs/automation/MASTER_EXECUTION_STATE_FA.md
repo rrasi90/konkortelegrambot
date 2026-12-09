@@ -1,9 +1,9 @@
 # وضعیت اجرای مأموریت
 
-**آخرین به‌روزرسانی:** ۸ دسامبر ۲۰۲۶
-**شاخه:** `legal/owner-attested-content-release-20261208`
-**مبنای شاخه:** `d8b4f03` روی `main`
-**فاز فعلی:** فاز ۳ (پیاده‌سازی دسترسی) و آغاز فاز ۵ (توضیح‌های batchی)
+**آخرین به‌روزرسانی:** ۹ دسامبر ۲۰۲۶
+**شاخه:** `docs/automation-checkpoint-20261209`
+**ادغام‌شده در main:** `cae43d6`
+**فاز فعلی:** فاز ۵ (توضیح‌های batchی)
 
 ## وضعیت کلی
 
@@ -52,4 +52,8 @@ npx vitest run packages/learning-engine/tests src/tests/audit
 
 ## آخرین CI
 
-پس از commit این شاخه اندازه‌گیری می‌شود. نتیجه در PR ثبت خواهد شد.
+هر سه job روی PR #66 سبز شد و شاخه با merge commit `cae43d6` وارد `main` شد. PR: https://github.com/rrasi90/konkortelegrambot/pull/66
+
+## وضعیت پس از ادغام
+
+دسترسی حقوقی در `main` فعال است. تولید توضیح ادامه دارد. هیچ deploy انجام نشد.
