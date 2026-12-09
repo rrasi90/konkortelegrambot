@@ -77,7 +77,9 @@
     "audit:readiness:check": "node --import tsx scripts/audit/question-readiness.mjs --check",
     "audit:data": "node scripts/audit/reconcile.mjs",
     "audit:data:check": "node scripts/audit/reconcile.mjs --check",
-    "audit:db": "node scripts/audit/db-inventory-live.mjs"
+    "audit:db": "node scripts/audit/db-inventory-live.mjs",
+    "audit:completion-register": "node scripts/audit/build-completion-issue-register.mjs",
+    "audit:completion-register:check": "node scripts/audit/build-completion-issue-register.mjs --check"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
