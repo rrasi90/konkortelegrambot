@@ -70,6 +70,7 @@ Before editing any area, load the matching repo skill (`.agents/skills/`) and gl
 | Persian copy & RTL (`src/`, `content/`, `docs/`) | `.agents/skills/persian-writing`, `persian-prose-humanizer`, `pol-persian-rtl-qa` |
 | Telegram Mini App & Bot (`src/utils/telegramBridge.ts`, `scripts/qa/telegram-bot-service.mjs`) | `.agents/skills/telegram-miniapp` |
 | Flashcards & Curriculum (`src/data/`, `content/learning-*`) | `.agents/skills/cognitive-flashcards`, `.agents/skills/flashcard-reasoning` |
+| Question bank & exam content (`content/questions/`, `content/explanations/`, `content/exam-key-evidence/`, `scripts/audit/`) | `.agents/skills/question-source-research`, `.agents/skills/answer-adjudication`, `.agents/skills/explanation-authoring`, `.agents/skills/question-content-quality-control` |
 | Shared Packages & Engine (`packages/*`, `src/engine/`) | `typescript-pro`, `architecture-designer`, `legacy-modernizer` |
 | Cloudflare Worker API (`apps/worker/`, `wrangler.jsonc`) | `api-designer`, `debugging-wizard`, `security-reviewer`, Cloudflare plugin |
 | Database & Migrations (`supabase/`) | `postgres-pro`, `database-optimizer`, `sql-pro`, Supabase plugin |

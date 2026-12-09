@@ -45,6 +45,7 @@
 - [مبنای اجرای ممیزی سؤال](audit/QUESTION_READINESS_BASELINE.md): فرمان‌ها، کد خروج و اثر انگشت خروجی‌ها.
 - [تکلیف دفترچه‌های گزارش‌شدهٔ مالک](audit/ANSWER_KEY_OWNER_BOOKLETS_FA.md): متن دست‌نویسِ منتقل‌شده از گزارش تولیدی کلید پاسخ و اصول ثبت پاسخ مشتق‌شده.
 - [ممیزی سؤال‌های بی‌پاسخ و توضیح ناکافی](audit/UNANSWERED_AND_EXPLANATION_AUDIT_FA.md): مرحلهٔ شناسایی، فهرست مسئله‌دارها، امتیاز rubric توضیح و پروندهٔ نمونه‌های تطبیق‌داده‌شده.
+- [دفتر مسائل تکمیل بانک سؤال](../content/audit/completion-issue-register.csv) — ردیف اجرایی هر سؤال غیرسالم؛ بازتولید با `npm run audit:completion-register` و دریافت JSONL/CSV از artifact اجرای CI.
 - [فرهنگ متریک](audit/METRIC_DICTIONARY_FA.md) — تعریف اجرایی هر متریک و قاعدهٔ بازتولید.
 - [موانع باز](audit/OPEN_BLOCKERS.md) — موانع بیرونی، تصمیم‌های موکول‌شده و فرمان دقیق رفع.
 - [آمادگی انتشار](audit/RELEASE_READINESS_FA.md) — حکم `NO_GO` تولید، دروازه‌ها، ریسک‌ها، ترتیب استقرار و بازگشت.

@@ -65,7 +65,7 @@
 
 | دفترچه | problemCount | سند گیت | تصمیم |
 |---|---:|---|---|
-| `master:1405:1142:319A` | ۰ | `content/exam-import-staging/management-1142-2162-20261115/manual-review/arshad-1405-rights-release-gate.json` | restricted_permission_required |
+| `master:1405:1142:319A` | ۰ | `content/exam-import-staging/management-1142-2162-20261115/manual-review/arshad-1405-rights-release-gate.json` | owner_attested_permission |
 
 ## ۵. محدودیت
 

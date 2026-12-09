@@ -16,7 +16,12 @@
     "evidenceType": "printed booklet notice",
     "notice": "متن روی جلد/صفحه آغازین اعلام می‌کند تکثیر و انتشار سؤالات به هر روش، حتی پس از برگزاری آزمون، برای اشخاص حقیقی و حقوقی فقط با مجوز سازمان سنجش مجاز است.",
     "permissionDocumentProvided": false,
-    "decision": "restricted_permission_required"
+    "decision": "owner_attested_permission",
+    "ownerAttestationProvided": true,
+    "permissionDocumentCustody": "retained_privately_by_repository_owner",
+    "attestationReference": "docs/audit/LEGAL_RELEASE_EXECUTION_REPORT_FA.md",
+    "documentReviewStatus": "not_independently_reviewed",
+    "note": "The repository owner attests that written permission is held privately and covers the intended use. The permission letter was not uploaded or independently examined; this is an owner attestation, not independent legal verification."
   },
   "gates": {
     "sourceIdentity": "visually_confirmed_1142_319A",
@@ -27,9 +32,9 @@
     "answerKey": "blocked_exact_1142_319A_key_not_retrieved",
     "answerKeyRevisions": 0,
     "historicalDeduplication": "candidate_review_recorded; historical visual confirmation pending; no merge performed",
-    "contentRights": "blocked_permission_not_provided",
-    "production": "blocked",
-    "distribution": "blocked"
+    "contentRights": "owner_attested_permission",
+    "production": "blocked_pending_non_rights_gates",
+    "distribution": "blocked_pending_non_rights_gates"
   },
   "disposition": {
     "allowedUse": [],
@@ -37,10 +42,13 @@
     "productionServableQuestions": 0,
     "doNotMergeAppearanceRecords": true,
     "doNotCopyCandidateAnswerKeys": true,
-    "doNotPublishQuestionTextOrOptionsWithoutWrittenPermission": true
+    "doNotPublishQuestionTextOrOptionsWithoutWrittenPermission": true,
+    "rightsStatus": "owner_attested_permission",
+    "rightsGateCleared": true,
+    "ownerAttestationReference": "docs/audit/LEGAL_RELEASE_EXECUTION_REPORT_FA.md"
   },
   "remainingRequirements": [
-    "Obtain written permission from the rights holder for reproduction and delivery of full question text/options.",
+    "The written permission remains in the owner's private custody; the repository records the owner's attestation, not an inspected copy.",
     "Retrieve the exact official 1142/319A answer-key PDF; reject any candidate whose printed exam/booklet identity differs.",
     "Visually verify the historical source PDFs for the four strong recurrence candidates and the IMO coal-classification near-match.",
     "Complete stem-and-four-option transcription and SME review for questions 096–285.",

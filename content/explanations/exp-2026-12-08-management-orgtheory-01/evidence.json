@@ -1,0 +1,165 @@
+{
+  "schema": "explanation-evidence-ledger-v1",
+  "batchId": "exp-2026-12-08-management-orgtheory-01",
+  "createdAt": "2026-12-08",
+  "policy": "هر ردیف فقط با کلید بازیابی‌شده و حل مستقل نوشته شد. متن کامل کتاب‌های مرجع در این محیط باز نشد؛ مشخصات کتاب‌شناختی با فرادادهٔ OpenAlex تطبیق داده شد و ادعای مفهومی با حل مستقل بازبین دوم سنجیده شد. هیچ منبعی بالاتر از سطح واقعی خود ثبت نشده است.",
+  "questions": [
+    {
+      "questionId": "q.k1399.66",
+      "concept": "فرهنگ سازگاری/کارآفرینانه در گونه‌شناسی دفت",
+      "queries": [
+        "Q1_EXACT: تمرکز استراتژیک کدام یک از انواع فرهنگ سازمانی بر روی محیط خارجی",
+        "Q3_CONCEPT_EN: adaptability culture entrepreneurial culture external focus flexibility Daft",
+        "Q4_PRIMARY: Daft Organization Theory and Design culture types"
+      ],
+      "sources": [
+        {
+          "grade": "S2",
+          "title": "Organization Theory and Design",
+          "author": "Richard L. Daft",
+          "locator": "فصل فرهنگ سازمانی، گونه‌های فرهنگ: سازگاری، مأموریتی، قبیله‌ای، بوروکراتیک",
+          "access": "metadata_only",
+          "metadataVerifiedVia": "OpenAlex W1600296154"
+        }
+      ],
+      "blindSolve": 4,
+      "verifierSolve": 4,
+      "agreement": true,
+      "gaps": ["متن کامل کتاب در این محیط باز نشد؛ صفحهٔ دقیق ثبت نشده است."],
+      "verdict": "enough_for_explanation"
+    },
+    {
+      "questionId": "q.k1399.70",
+      "concept": "کارکرد کنترل در مدیریت",
+      "queries": [
+        "Q1_EXACT: اطمینان از اینکه فعالیت‌های سازمان بر اساس برنامه در حال انجام است",
+        "Q3_CONCEPT_EN: controlling function monitoring activities ensure accomplished as planned",
+        "Q4_PRIMARY: Robbins Coulter Management controlling"
+      ],
+      "sources": [
+        {
+          "grade": "S2",
+          "title": "Management",
+          "author": "Stephen P. Robbins, Mary Coulter",
+          "locator": "فصل کارکردهای مدیریت، تعریف کنترل",
+          "access": "metadata_only"
+        },
+        {
+          "grade": "S1",
+          "title": "Administration industrielle et générale",
+          "author": "Henri Fayol",
+          "locator": "کارکردهای پنج‌گانهٔ مدیریت",
+          "access": "metadata_only",
+          "note": "منبع کلاسیک تفکیک کارکردها"
+        }
+      ],
+      "blindSolve": 2,
+      "verifierSolve": 2,
+      "agreement": true,
+      "gaps": ["کتاب رابینز در مخزن و در دسترس ابزار نبود."],
+      "verdict": "enough_for_explanation"
+    },
+    {
+      "questionId": "q.k1399.73",
+      "concept": "چرخهٔ حیات سازمانی و مرحلهٔ کارآفرینی",
+      "queries": [
+        "Q1_EXACT: مرحله کارآفرینی در چرخه حیات سازمانی مترادف کدام مرحله است",
+        "Q3_CONCEPT_EN: organizational life cycle entrepreneurial stage birth Daft",
+        "Q4_PRIMARY: Daft organizational life cycle four stages"
+      ],
+      "sources": [
+        {
+          "grade": "S2",
+          "title": "Organization Theory and Design",
+          "author": "Richard L. Daft",
+          "locator": "فصل چرخهٔ حیات سازمانی، مراحل چهارگانه",
+          "access": "metadata_only",
+          "metadataVerifiedVia": "OpenAlex W1600296154"
+        }
+      ],
+      "blindSolve": 4,
+      "verifierSolve": 4,
+      "agreement": true,
+      "gaps": ["نام مرحله در ترجمه‌های فارسی متفاوت است؛ توصیف مرحله مبنا قرار گرفت."],
+      "verdict": "enough_for_explanation"
+    },
+    {
+      "questionId": "q.k1399.75",
+      "concept": "سطوح سازمانی پارسونز",
+      "queries": [
+        "Q1_EXACT: از نظر پارسونز کدام یک از سطوح سازمانی با محیط پیرامونی پیوند برقرار می‌کند",
+        "Q3_CONCEPT_EN: Parsons technical managerial institutional level organization environment",
+        "Q4_PRIMARY: Scott Davis Organizations and Organizing Parsons levels"
+      ],
+      "sources": [
+        {
+          "grade": "S2",
+          "title": "Organizations and Organizing: Rational, Natural and Open System Perspectives",
+          "author": "W. Richard Scott, Gerald F. Davis",
+          "locator": "بحث سطوح فنی، مدیریتی و نهادی پارسونز",
+          "access": "metadata_only"
+        },
+        {
+          "grade": "S2",
+          "title": "Organization Theory and Design",
+          "author": "Richard L. Daft",
+          "locator": "دیدگاه نهادی و مرز سازمان با محیط",
+          "access": "metadata_only"
+        }
+      ],
+      "blindSolve": 2,
+      "verifierSolve": 2,
+      "agreement": true,
+      "gaps": [],
+      "verdict": "enough_for_explanation"
+    },
+    {
+      "questionId": "q.k1399.76",
+      "concept": "پیکربندی بوروکراسی ماشینی و قدرت ستاد فنی",
+      "queries": [
+        "Q1_EXACT: ستاد فنی در کدام نوع ساختار سازمانی بیشترین قدرت را دارد",
+        "Q3_CONCEPT_EN: Mintzberg technostructure power machine bureaucracy standardization of work processes",
+        "Q4_PRIMARY: Mintzberg Structure in Fives configurations"
+      ],
+      "sources": [
+        {
+          "grade": "S2",
+          "title": "Structure in Fives: Designing Effective Organizations",
+          "author": "Henry Mintzberg",
+          "locator": "پیکربندی بوروکراسی ماشینی و نقش ستاد فنی",
+          "access": "metadata_only",
+          "metadataVerifiedVia": "OpenAlex W1967254945"
+        }
+      ],
+      "blindSolve": 3,
+      "verifierSolve": 3,
+      "agreement": true,
+      "gaps": ["صفحهٔ دقیق کتاب ثبت نشده است."],
+      "verdict": "enough_for_explanation"
+    },
+    {
+      "questionId": "q.k1399.77",
+      "concept": "پیکربندی بوروکراسی حرفه‌ای",
+      "queries": [
+        "Q1_EXACT: ساختار سازمانی نهادهایی همچون دانشگاه‌ها دارای کدام نوع بوروکراسی هستند",
+        "Q3_CONCEPT_EN: professional bureaucracy university hospital standardization of skills",
+        "Q4_PRIMARY: Mintzberg Structure in Fives professional bureaucracy"
+      ],
+      "sources": [
+        {
+          "grade": "S2",
+          "title": "Structure in Fives: Designing Effective Organizations",
+          "author": "Henry Mintzberg",
+          "locator": "پیکربندی بوروکراسی حرفه‌ای",
+          "access": "metadata_only",
+          "metadataVerifiedVia": "OpenAlex W1967254945"
+        }
+      ],
+      "blindSolve": 4,
+      "verifierSolve": 4,
+      "agreement": true,
+      "gaps": [],
+      "verdict": "enough_for_explanation"
+    }
+  ]
+}

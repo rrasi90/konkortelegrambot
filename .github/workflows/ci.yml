@@ -54,6 +54,8 @@ jobs:
         run: npx --yes wrangler deploy --dry-run --config apps/worker/wrangler.jsonc
       - name: Data-quality reconciliation audit
         run: npm run audit:data
+      - name: Build question completion issue register
+        run: npm run audit:completion-register
       - name: Database / RLS inventory (measured)
         run: npm run audit:db
       - name: Upload reconciliation report
@@ -64,6 +66,16 @@ jobs:
           path: |
             docs/audit/data-quality-report.json
             docs/audit/db-inventory-live.json
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Upload question completion issue register
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: question-completion-issue-register
+          path: |
+            content/audit/completion-issue-register.jsonl
+            content/audit/completion-issue-register.csv
           retention-days: 30
           if-no-files-found: warn
 
