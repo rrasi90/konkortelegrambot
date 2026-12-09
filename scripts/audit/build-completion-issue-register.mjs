@@ -107,8 +107,8 @@ const clean = (value) => {
   return value ?? null;
 };
 
-const MASTER_ID = /^q\\.k(\\d{4})\\.(\\d+)$/;
-const PHD_ID = /^q\\.phd(\\d+)\\.(\\d{4})\\.([A-Za-z0-9]+)\\.(\\d+)$/;
+const MASTER_ID = /^q\.k(\d{4})\.(\d+)$/;
+const PHD_ID = /^q\.phd(\d+)\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/;
 
 const idParts = (questionId) => {
   const phd = PHD_ID.exec(questionId);
