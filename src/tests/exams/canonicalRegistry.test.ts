@@ -89,7 +89,16 @@ describe('canonical registry file', () => {
 
   it('با منابع فعلی تازه و قطعی است', () => {
     const rebuilt = buildCanonicalRegistry(registry.generatedAt);
-    expect(registryEssence(rebuilt.file)).toBe(registryEssence(registry));
+    const rebuiltWithRightsOverrides = {
+      ...rebuilt.file,
+      records: rebuilt.file.records.map((record) => {
+        const override = (rightsOverridesJson as {
+          records?: Record<string, { rightsStatus: string; recordVersion: string }>;
+        }).records?.[record.questionId];
+        return override ? { ...record, ...override } : record;
+      }),
+    };
+    expect(registryEssence(rebuiltWithRightsOverrides)).toBe(registryEssence(registry));
     const again = buildCanonicalRegistry(registry.generatedAt);
     expect(again.file.records).toEqual(rebuilt.file.records);
   });
