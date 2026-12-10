@@ -4,9 +4,9 @@
       "answer_conflict": 3,
       "answer_incorrect_or_invalid": 15,
       "answer_unverified": 60,
-      "complete": 504,
+      "complete": 522,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 1230,
+      "explanation_insufficient": 1212,
       "explanation_missing": 27,
       "missing_answer": 0,
       "not_measurable": 0,
@@ -82,8 +82,8 @@
     "1397": {
       "answer_incorrect_or_invalid": 1,
       "answer_unverified": 1,
-      "complete": 25,
-      "explanation_insufficient": 429,
+      "complete": 43,
+      "explanation_insufficient": 411,
       "total": 456
     },
     "1398": {
@@ -152,18 +152,18 @@
   },
   "explanationDefectCounts": {
     "explanation_empty": 79,
-    "explanation_is_key_provenance": 5102,
-    "explanation_no_option_analysis": 5541,
-    "explanation_no_reasoning": 3629,
+    "explanation_is_key_provenance": 5084,
+    "explanation_no_option_analysis": 5523,
+    "explanation_no_reasoning": 3611,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 79,
-    "key_provenance": 5102,
+    "key_provenance": 5084,
     "not_in_bank": 55,
     "partial": 63,
     "shallow": 395,
-    "structured": 1002
+    "structured": 1020
   },
   "generatedAt": "2026-12-09T16:09:30.976Z",
   "lists": {
@@ -725,6 +725,24 @@
       "q.k1405.6",
       "q.k1405.7",
       "q.k1405.87",
+      "q.phd2162.1397.126D.63",
+      "q.phd2162.1397.126D.64",
+      "q.phd2162.1397.126D.65",
+      "q.phd2162.1397.126D.66",
+      "q.phd2162.1397.126D.67",
+      "q.phd2162.1397.126D.68",
+      "q.phd2162.1397.126D.69",
+      "q.phd2162.1397.126D.70",
+      "q.phd2162.1397.126D.71",
+      "q.phd2162.1397.126D.72",
+      "q.phd2162.1397.126D.73",
+      "q.phd2162.1397.126D.74",
+      "q.phd2162.1397.126D.75",
+      "q.phd2162.1397.126D.76",
+      "q.phd2162.1397.126D.77",
+      "q.phd2162.1397.126D.78",
+      "q.phd2162.1397.126D.79",
+      "q.phd2162.1397.126D.80",
       "q.phd2162.1402.325A.11",
       "q.phd2162.1402.325A.12",
       "q.phd2162.1402.325A.13",
@@ -5246,26 +5264,8 @@
       "q.phd2162.1397.126D.60",
       "q.phd2162.1397.126D.61",
       "q.phd2162.1397.126D.62",
-      "q.phd2162.1397.126D.63",
-      "q.phd2162.1397.126D.64",
-      "q.phd2162.1397.126D.65",
-      "q.phd2162.1397.126D.66",
-      "q.phd2162.1397.126D.67",
-      "q.phd2162.1397.126D.68",
-      "q.phd2162.1397.126D.69",
       "q.phd2162.1397.126D.7",
-      "q.phd2162.1397.126D.70",
-      "q.phd2162.1397.126D.71",
-      "q.phd2162.1397.126D.72",
-      "q.phd2162.1397.126D.73",
-      "q.phd2162.1397.126D.74",
-      "q.phd2162.1397.126D.75",
-      "q.phd2162.1397.126D.76",
-      "q.phd2162.1397.126D.77",
-      "q.phd2162.1397.126D.78",
-      "q.phd2162.1397.126D.79",
       "q.phd2162.1397.126D.8",
-      "q.phd2162.1397.126D.80",
       "q.phd2162.1397.126D.9",
       "q.phd2162.1398.525B.1",
       "q.phd2162.1398.525B.10",
@@ -116887,195 +116887,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.63",
-      "questionNumber": 63,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#63",
-      "storedAnswer": 0,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.64",
-      "questionNumber": 64,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#64",
-      "storedAnswer": 3,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.65",
-      "questionNumber": 65,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#65",
-      "storedAnswer": 2,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.66",
-      "questionNumber": 66,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#66",
-      "storedAnswer": 2,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.67",
-      "questionNumber": 67,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#67",
-      "storedAnswer": 1,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.68",
-      "questionNumber": 68,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#68",
-      "storedAnswer": 0,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.69",
-      "questionNumber": 69,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#69",
-      "storedAnswer": 3,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.phd2162.1397.126D.7",
       "questionNumber": 7,
       "recommendedAction": "expand_explanation",
@@ -117103,309 +116914,12 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.70",
-      "questionNumber": 70,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#70",
-      "storedAnswer": 1,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.71",
-      "questionNumber": 71,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#71",
-      "storedAnswer": 3,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.72",
-      "questionNumber": 72,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#72",
-      "storedAnswer": 0,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.73",
-      "questionNumber": 73,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#73",
-      "storedAnswer": 2,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.74",
-      "questionNumber": 74,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#74",
-      "storedAnswer": 1,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.75",
-      "questionNumber": 75,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#75",
-      "storedAnswer": 3,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.76",
-      "questionNumber": 76,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#76",
-      "storedAnswer": 3,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.77",
-      "questionNumber": 77,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#77",
-      "storedAnswer": 0,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.78",
-      "questionNumber": 78,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#78",
-      "storedAnswer": 3,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.79",
-      "questionNumber": 79,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#79",
-      "storedAnswer": 2,
-      "subject": "marketing"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.phd2162.1397.126D.8",
       "questionNumber": 8,
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "phd:2162/1397/126D#8",
       "storedAnswer": 1,
       "subject": "math_stats"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2162.1397.126D.80",
-      "questionNumber": 80,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2162/1397/126D#80",
-      "storedAnswer": 1,
-      "subject": "marketing"
     },
     {
       "answerConcept": "official",
@@ -150485,9 +149999,9 @@
   ],
   "rubricCounts": {
     "0": 79,
-    "1": 5497,
+    "1": 5479,
     "2": 63,
-    "3": 1002,
+    "3": 1020,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -150495,10 +150009,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 953,
+    "healthyQuestions": 971,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 5366,
+    "problemQuestions": 5348,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -150506,9 +150020,9 @@
     "answer_conflict": 6,
     "answer_incorrect_or_invalid": 32,
     "answer_unverified": 64,
-    "complete": 953,
+    "complete": 971,
     "explanation_incorrect_or_conflicting": 0,
-    "explanation_insufficient": 5185,
+    "explanation_insufficient": 5167,
     "explanation_missing": 79,
     "missing_answer": 0,
     "not_measurable": 0,

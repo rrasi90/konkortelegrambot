@@ -6,9 +6,9 @@
         "answer_conflict": 3,
         "answer_incorrect_or_invalid": 15,
         "answer_unverified": 60,
-        "complete": 504,
+        "complete": 522,
         "explanation_incorrect_or_conflicting": 0,
-        "explanation_insufficient": 1230,
+        "explanation_insufficient": 1212,
         "explanation_missing": 27,
         "missing_answer": 0,
         "not_measurable": 0,
@@ -84,8 +84,8 @@
       "1397": {
         "answer_incorrect_or_invalid": 1,
         "answer_unverified": 1,
-        "complete": 25,
-        "explanation_insufficient": 429,
+        "complete": 43,
+        "explanation_insufficient": 411,
         "total": 456
       },
       "1398": {
@@ -155,28 +155,28 @@
     "examQuestions": 6319,
     "explanationDefectCounts": {
       "explanation_empty": 79,
-      "explanation_is_key_provenance": 5102,
-      "explanation_no_option_analysis": 5541,
-      "explanation_no_reasoning": 3629,
+      "explanation_is_key_provenance": 5084,
+      "explanation_no_option_analysis": 5523,
+      "explanation_no_reasoning": 3611,
       "explanation_not_measurable": 55
     },
     "explanationKindCounts": {
       "absent": 79,
-      "key_provenance": 5102,
+      "key_provenance": 5084,
       "not_in_bank": 55,
       "partial": 63,
       "shallow": 395,
-      "structured": 1002
+      "structured": 1020
     },
-    "healthyQuestions": 953,
+    "healthyQuestions": 971,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 5366,
+    "problemQuestions": 5348,
     "rubricCounts": {
       "0": 79,
-      "1": 5497,
+      "1": 5479,
       "2": 63,
-      "3": 1002,
+      "3": 1020,
       "unscored": 55
     },
     "rubricNote": "صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.",
@@ -185,9 +185,9 @@
       "answer_conflict": 6,
       "answer_incorrect_or_invalid": 32,
       "answer_unverified": 64,
-      "complete": 953,
+      "complete": 971,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 5185,
+      "explanation_insufficient": 5167,
       "explanation_missing": 79,
       "missing_answer": 0,
       "not_measurable": 0,
