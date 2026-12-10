@@ -16,9 +16,9 @@
       "answer_conflict": 3,
       "answer_incorrect_or_invalid": 17,
       "answer_unverified": 4,
-      "complete": 449,
+      "complete": 499,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 3955,
+      "explanation_insufficient": 3905,
       "explanation_missing": 52,
       "missing_answer": 0,
       "not_measurable": 0,
@@ -95,8 +95,8 @@
     "1399": {
       "answer_incorrect_or_invalid": 3,
       "answer_unverified": 1,
-      "complete": 85,
-      "explanation_insufficient": 365,
+      "complete": 90,
+      "explanation_insufficient": 360,
       "explanation_missing": 2,
       "total": 456
     },
@@ -133,15 +133,15 @@
       "answer_conflict": 2,
       "answer_incorrect_or_invalid": 9,
       "answer_unverified": 5,
-      "complete": 168,
-      "explanation_insufficient": 461,
+      "complete": 190,
+      "explanation_insufficient": 439,
       "explanation_missing": 25,
       "total": 670
     },
     "1405": {
       "answer_unverified": 40,
-      "complete": 10,
-      "explanation_insufficient": 274,
+      "complete": 33,
+      "explanation_insufficient": 251,
       "explanation_missing": 1,
       "total": 325
     },
@@ -152,18 +152,18 @@
   },
   "explanationDefectCounts": {
     "explanation_empty": 79,
-    "explanation_is_key_provenance": 5014,
-    "explanation_no_option_analysis": 5453,
-    "explanation_no_reasoning": 3541,
+    "explanation_is_key_provenance": 4966,
+    "explanation_no_option_analysis": 5404,
+    "explanation_no_reasoning": 3505,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 79,
-    "key_provenance": 5014,
+    "key_provenance": 4966,
     "not_in_bank": 55,
     "partial": 63,
-    "shallow": 395,
-    "structured": 1090
+    "shallow": 393,
+    "structured": 1140
   },
   "generatedAt": "2026-12-09T16:09:30.976Z",
   "lists": {
@@ -530,6 +530,11 @@
       "q.k1399.4",
       "q.k1399.5",
       "q.k1399.6",
+      "q.k1399.80",
+      "q.k1399.86",
+      "q.k1399.87",
+      "q.k1399.88",
+      "q.k1399.89",
       "q.k1400.1",
       "q.k1400.10",
       "q.k1400.180",
@@ -713,7 +718,29 @@
       "q.k1404.52",
       "q.k1404.6",
       "q.k1404.60",
+      "q.k1404.61",
+      "q.k1404.62",
+      "q.k1404.63",
+      "q.k1404.64",
+      "q.k1404.65",
+      "q.k1404.66",
+      "q.k1404.67",
+      "q.k1404.68",
+      "q.k1404.69",
       "q.k1404.7",
+      "q.k1404.70",
+      "q.k1404.71",
+      "q.k1404.72",
+      "q.k1404.73",
+      "q.k1404.74",
+      "q.k1404.75",
+      "q.k1404.76",
+      "q.k1404.79",
+      "q.k1404.80",
+      "q.k1404.81",
+      "q.k1404.82",
+      "q.k1404.84",
+      "q.k1404.85",
       "q.k1404.94",
       "q.k1405.1",
       "q.k1405.136",
@@ -723,7 +750,30 @@
       "q.k1405.41",
       "q.k1405.5",
       "q.k1405.6",
+      "q.k1405.61",
+      "q.k1405.62",
+      "q.k1405.63",
+      "q.k1405.64",
+      "q.k1405.65",
+      "q.k1405.67",
+      "q.k1405.68",
+      "q.k1405.69",
       "q.k1405.7",
+      "q.k1405.71",
+      "q.k1405.72",
+      "q.k1405.73",
+      "q.k1405.74",
+      "q.k1405.75",
+      "q.k1405.76",
+      "q.k1405.77",
+      "q.k1405.78",
+      "q.k1405.79",
+      "q.k1405.80",
+      "q.k1405.81",
+      "q.k1405.82",
+      "q.k1405.83",
+      "q.k1405.84",
+      "q.k1405.85",
       "q.k1405.87",
       "q.phd2162.1397.126D.63",
       "q.phd2162.1397.126D.64",
@@ -3775,16 +3825,11 @@
       "q.k1399.78",
       "q.k1399.79",
       "q.k1399.8",
-      "q.k1399.80",
       "q.k1399.81",
       "q.k1399.82",
       "q.k1399.83",
       "q.k1399.84",
       "q.k1399.85",
-      "q.k1399.86",
-      "q.k1399.87",
-      "q.k1399.88",
-      "q.k1399.89",
       "q.k1399.9",
       "q.k1399.90",
       "q.k1399.91",
@@ -4961,32 +5006,10 @@
       "q.k1404.57",
       "q.k1404.58",
       "q.k1404.59",
-      "q.k1404.61",
-      "q.k1404.62",
-      "q.k1404.63",
-      "q.k1404.64",
-      "q.k1404.65",
-      "q.k1404.66",
-      "q.k1404.67",
-      "q.k1404.68",
-      "q.k1404.69",
-      "q.k1404.70",
-      "q.k1404.71",
-      "q.k1404.72",
-      "q.k1404.73",
-      "q.k1404.74",
-      "q.k1404.75",
-      "q.k1404.76",
       "q.k1404.77",
       "q.k1404.78",
-      "q.k1404.79",
       "q.k1404.8",
-      "q.k1404.80",
-      "q.k1404.81",
-      "q.k1404.82",
       "q.k1404.83",
-      "q.k1404.84",
-      "q.k1404.85",
       "q.k1404.86",
       "q.k1404.87",
       "q.k1404.88",
@@ -5235,32 +5258,9 @@
       "q.k1405.58",
       "q.k1405.59",
       "q.k1405.60",
-      "q.k1405.61",
-      "q.k1405.62",
-      "q.k1405.63",
-      "q.k1405.64",
-      "q.k1405.65",
       "q.k1405.66",
-      "q.k1405.67",
-      "q.k1405.68",
-      "q.k1405.69",
       "q.k1405.70",
-      "q.k1405.71",
-      "q.k1405.72",
-      "q.k1405.73",
-      "q.k1405.74",
-      "q.k1405.75",
-      "q.k1405.76",
-      "q.k1405.77",
-      "q.k1405.78",
-      "q.k1405.79",
       "q.k1405.8",
-      "q.k1405.80",
-      "q.k1405.81",
-      "q.k1405.82",
-      "q.k1405.83",
-      "q.k1405.84",
-      "q.k1405.85",
       "q.k1405.86",
       "q.k1405.88",
       "q.k1405.89",
@@ -75113,34 +75113,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1399.80",
-      "questionNumber": 80,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1399#316A",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "316A",
-      "degreeLevel": "master",
-      "examCode": "316A",
-      "examYear": 1399,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1399.81",
       "questionNumber": 81,
       "recommendedAction": "expand_explanation",
@@ -75256,115 +75228,6 @@
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "master:1399#316A",
       "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "316A",
-      "degreeLevel": "master",
-      "examCode": "316A",
-      "examYear": 1399,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1399.86",
-      "questionNumber": 86,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1399#316A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "316A",
-      "degreeLevel": "master",
-      "examCode": "316A",
-      "examYear": 1399,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1399.87",
-      "questionNumber": 87,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1399#316A",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "316A",
-      "degreeLevel": "master",
-      "examCode": "316A",
-      "examYear": 1399,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1399.88",
-      "questionNumber": 88,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1399#316A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "316A",
-      "degreeLevel": "master",
-      "examCode": "316A",
-      "examYear": 1399,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1399.89",
-      "questionNumber": 89,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1399#316A",
-      "storedAnswer": 3,
       "subject": "management_theories"
     },
     {
@@ -106818,427 +106681,6 @@
       "examYear": 1404,
       "explanationDefects": [
         "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.61",
-      "questionNumber": 61,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "derived",
-      "answerSources": [
-        "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.k1404.62",
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_no_reasoning"
-      ],
-      "explanationKind": "shallow",
-      "explanationScore": 1,
-      "issues": [
-        "adjudicated_supersedes_conflicting_evidence"
-      ],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.62",
-      "questionNumber": 62,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.63",
-      "questionNumber": 63,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.64",
-      "questionNumber": 64,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.65",
-      "questionNumber": 65,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "shallow",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.66",
-      "questionNumber": 66,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.67",
-      "questionNumber": 67,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.68",
-      "questionNumber": 68,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.69",
-      "questionNumber": 69,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.70",
-      "questionNumber": 70,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.71",
-      "questionNumber": 71,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.72",
-      "questionNumber": 72,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.73",
-      "questionNumber": 73,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.74",
-      "questionNumber": 74,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.75",
-      "questionNumber": 75,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.76",
-      "questionNumber": 76,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
         "explanation_no_reasoning",
         "explanation_no_option_analysis"
       ],
@@ -107285,34 +106727,6 @@
     {
       "answerConcept": "official",
       "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.79",
-      "questionNumber": 79,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
         "exam-docx-keys.json"
       ],
       "bankQuestionRef": "bank-official_traced_arshad.json",
@@ -107335,87 +106749,6 @@
       "sourceQuestionRef": "master:1404#519C",
       "storedAnswer": 1,
       "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.80",
-      "questionNumber": 80,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.81",
-      "questionNumber": 81,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.82",
-      "questionNumber": 82,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
     },
     {
       "answerConcept": "official",
@@ -107443,61 +106776,6 @@
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "master:1404#519C",
       "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.84",
-      "questionNumber": 84,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "519C",
-      "degreeLevel": "master",
-      "examCode": "519C",
-      "examYear": 1404,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1404.85",
-      "questionNumber": 85,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1404#519C",
-      "storedAnswer": 2,
       "subject": "management_theories"
     },
     {
@@ -114205,142 +113483,6 @@
       "examCode": "319A",
       "examYear": 1405,
       "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.61",
-      "questionNumber": 61,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-derived-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.62",
-      "questionNumber": 62,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.63",
-      "questionNumber": 63,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.64",
-      "questionNumber": 64,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.65",
-      "questionNumber": 65,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
         "explanation_no_option_analysis"
       ],
       "explanationKind": "partial",
@@ -114353,87 +113495,6 @@
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "master:1405#319A",
       "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.67",
-      "questionNumber": 67,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.68",
-      "questionNumber": 68,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.69",
-      "questionNumber": 69,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 2,
       "subject": "management_theories"
     },
     {
@@ -114483,418 +113544,12 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.71",
-      "questionNumber": 71,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.72",
-      "questionNumber": 72,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.73",
-      "questionNumber": 73,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.74",
-      "questionNumber": 74,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.75",
-      "questionNumber": 75,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.76",
-      "questionNumber": 76,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.77",
-      "questionNumber": 77,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.78",
-      "questionNumber": 78,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.79",
-      "questionNumber": 79,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1405.8",
       "questionNumber": 8,
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "master:1405#319A",
       "storedAnswer": 0,
       "subject": "english"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.80",
-      "questionNumber": 80,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.81",
-      "questionNumber": 81,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.82",
-      "questionNumber": 82,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-derived-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.83",
-      "questionNumber": 83,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.84",
-      "questionNumber": 84,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-derived-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "319A",
-      "degreeLevel": "master",
-      "examCode": "319A",
-      "examYear": 1405,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1405.85",
-      "questionNumber": 85,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1405#319A",
-      "storedAnswer": 3,
-      "subject": "management_theories"
     },
     {
       "answerConcept": "official",
@@ -148109,9 +146764,9 @@
   ],
   "rubricCounts": {
     "0": 79,
-    "1": 5409,
+    "1": 5359,
     "2": 63,
-    "3": 1090,
+    "3": 1140,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -148119,10 +146774,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 1041,
+    "healthyQuestions": 1091,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 5278,
+    "problemQuestions": 5228,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -148130,9 +146785,9 @@
     "answer_conflict": 6,
     "answer_incorrect_or_invalid": 32,
     "answer_unverified": 64,
-    "complete": 1041,
+    "complete": 1091,
     "explanation_incorrect_or_conflicting": 0,
-    "explanation_insufficient": 5097,
+    "explanation_insufficient": 5047,
     "explanation_missing": 79,
     "missing_answer": 0,
     "not_measurable": 0,
