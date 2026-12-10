@@ -24,6 +24,7 @@
 | exp-2026-12-10-doctorate-entrepreneurship-1397-01 | کارآفرینی و نوآوری دکتری ۱۳۹۷ | ۳۶ | ۳۶ توضیح اعمال شد (۲۴ تازه + ۱۲ بازاستفاده)؛ ۳۰ تأیید مستقل، ۶ با محدودیت؛ یک خطای استدلالی در q...50 با بازبینی اصلاح شد | این شاخه | apply، audit، vitest |
 | exp-2026-12-10-doctorate-marketing-1398-01 | بازاریابی و استراتژی دکتری ۱۳۹۸ | ۳۴ | ۳۴ توضیح اعمال شد؛ ۳۴ تأیید مستقل، ۳ با محدودیت؛ q...79 به دلیل تعارض کلید (ادغام رو به جلو) به داوری رفت | این شاخه | apply، audit، vitest |
 | exp-2026-12-10-master-management_theories-r01 | تئوری‌های مدیریت ارشد ۱۴۰۴ و ۱۴۰۵ و پنج سؤال ۱۳۹۹ | ۵۰ | ۵۰ توضیح اعمال شد؛ ۳۸ با حل کور مستقل هم‌خوان (`verified=true`)، ۱۲ با بررسی منبع و `verified=false`؛ ۵ سؤال (q.k1404.77، .78، .83، q.k1405.66، .70) به داوری رفت | شاخهٔ remediation/questions-20261210 | apply، audit:readiness، vitest src/tests/audit، typecheck، fa_lint |
+| exp-2026-12-10-master-management_theories-r02 | تئوری‌های مدیریت ارشد ۱۳۹۸، ۱۳۹۹ و ۱۴۰۰ | ۵۰ | ۵۰ توضیح اعمال شد؛ هر ۵۰ با حل کور مستقل هم‌خوان (`verified=true`)؛ سؤال‌های ناهم‌خوان در این batch نیامدند و در صف داوری‌اند | شاخهٔ remediation/questions-20261210 | apply، audit:readiness، vitest src/tests/audit، typecheck، fa_lint |
 
 ## دسته‌های توضیح
 
