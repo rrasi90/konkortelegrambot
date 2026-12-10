@@ -1,0 +1,73 @@
+name: Question remediation materialization
+
+# Applies reviewed explanation batches listed in docs/remediation/APPLIED_BATCHES.txt
+# to the question banks and regenerates the readiness audit on remediation branches.
+# Bank and audit files are several MB, so batches are committed as source files
+# (manifest.json + draft.jsonl) and the generated data is materialized here.
+# Pushes made with GITHUB_TOKEN do not re-trigger workflows, so this cannot loop.
+
+on:
+  push:
+    branches:
+      - 'remediation/questions-*'
+    paths:
+      - 'content/explanations/**'
+      - 'content/exam-key-evidence/adjudicated-*.json'
+      - 'docs/remediation/APPLIED_BATCHES.txt'
+      - '.github/workflows/question-remediation-materialize.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: question-remediation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Apply listed remediation batches (structural gate inside the script)
+        run: |
+          set -euo pipefail
+          if [ -f docs/remediation/APPLIED_BATCHES.txt ]; then
+            grep -v '^\s*#' docs/remediation/APPLIED_BATCHES.txt | sed '/^\s*$/d' | while read -r batch; do
+              echo "apply $batch"
+              node --import tsx scripts/content/apply-explanation-batches.mts "$batch"
+            done
+          fi
+      - name: Regenerate readiness audit
+        run: npm run audit:readiness
+      - name: Verify deterministic readiness audit
+        run: npm run audit:readiness:check
+      - name: Audit tests
+        run: npx vitest run src/tests/audit
+      - name: Typecheck
+        run: npm run typecheck
+      - name: Commit generated data
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/questions content/explanations/applied.json content/audit
+          if git diff --cached --quiet; then
+            echo "No generated changes to commit."
+            exit 0
+          fi
+          git commit -m "content: materialize remediation batches into bank and readiness audit"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:refs/heads/${{ github.ref_name }}; then exit 0; fi
+            git pull --rebase origin ${{ github.ref_name }}
+          done
+          exit 1
