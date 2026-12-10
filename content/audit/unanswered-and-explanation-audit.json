@@ -16,9 +16,9 @@
       "answer_conflict": 3,
       "answer_incorrect_or_invalid": 17,
       "answer_unverified": 4,
-      "complete": 476,
+      "complete": 489,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 3928,
+      "explanation_insufficient": 3915,
       "explanation_missing": 52,
       "missing_answer": 0,
       "not_measurable": 0,
@@ -88,8 +88,8 @@
     },
     "1398": {
       "answer_unverified": 1,
-      "complete": 61,
-      "explanation_insufficient": 394,
+      "complete": 74,
+      "explanation_insufficient": 381,
       "total": 456
     },
     "1399": {
@@ -152,18 +152,18 @@
   },
   "explanationDefectCounts": {
     "explanation_empty": 79,
-    "explanation_is_key_provenance": 4978,
-    "explanation_no_option_analysis": 5416,
-    "explanation_no_reasoning": 3515,
+    "explanation_is_key_provenance": 4965,
+    "explanation_no_option_analysis": 5403,
+    "explanation_no_reasoning": 3508,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 79,
-    "key_provenance": 4978,
+    "key_provenance": 4965,
     "not_in_bank": 55,
     "partial": 62,
     "shallow": 395,
-    "structured": 1127
+    "structured": 1140
   },
   "generatedAt": "2026-12-09T16:09:30.976Z",
   "lists": {
@@ -547,8 +547,21 @@
       "q.k1398.4",
       "q.k1398.5",
       "q.k1398.6",
+      "q.k1398.68",
       "q.k1398.7",
+      "q.k1398.71",
+      "q.k1398.72",
+      "q.k1398.73",
+      "q.k1398.74",
+      "q.k1398.75",
+      "q.k1398.76",
+      "q.k1398.77",
       "q.k1398.8",
+      "q.k1398.80",
+      "q.k1398.81",
+      "q.k1398.82",
+      "q.k1398.84",
+      "q.k1398.85",
       "q.k1398.9",
       "q.k1399.1",
       "q.k1399.178",
@@ -3487,24 +3500,11 @@
       "q.k1398.65",
       "q.k1398.66",
       "q.k1398.67",
-      "q.k1398.68",
       "q.k1398.69",
       "q.k1398.70",
-      "q.k1398.71",
-      "q.k1398.72",
-      "q.k1398.73",
-      "q.k1398.74",
-      "q.k1398.75",
-      "q.k1398.76",
-      "q.k1398.77",
       "q.k1398.78",
       "q.k1398.79",
-      "q.k1398.80",
-      "q.k1398.81",
-      "q.k1398.82",
       "q.k1398.83",
-      "q.k1398.84",
-      "q.k1398.85",
       "q.k1398.86",
       "q.k1398.87",
       "q.k1398.88",
@@ -66412,33 +66412,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.68",
-      "questionNumber": 68,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.k1398.69",
       "questionNumber": 69,
       "recommendedAction": "expand_explanation",
@@ -66470,194 +66443,6 @@
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "master:1398#716C",
       "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.71",
-      "questionNumber": 71,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.72",
-      "questionNumber": 72,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.73",
-      "questionNumber": 73,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.74",
-      "questionNumber": 74,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.75",
-      "questionNumber": 75,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.76",
-      "questionNumber": 76,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.77",
-      "questionNumber": 77,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 2,
       "subject": "management_theories"
     },
     {
@@ -66718,87 +66503,6 @@
     {
       "answerConcept": "official",
       "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.80",
-      "questionNumber": 80,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.81",
-      "questionNumber": 81,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 2,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.82",
-      "questionNumber": 82,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 3,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
         "adjudication:known-key-conflicts.json#q.k1398.83",
         "exam-docx-keys.json"
       ],
@@ -66820,61 +66524,6 @@
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "master:1398#716C",
       "storedAnswer": 1,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.84",
-      "questionNumber": 84,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 0,
-      "subject": "management_theories"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-docx-keys.json",
-        "exam-persian-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_arshad.json",
-      "bookletId": "716C",
-      "degreeLevel": "master",
-      "examCode": "716C",
-      "examYear": 1398,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.k1398.85",
-      "questionNumber": 85,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "master:1398#716C",
-      "storedAnswer": 2,
       "subject": "management_theories"
     },
     {
@@ -147109,9 +146758,9 @@
   ],
   "rubricCounts": {
     "0": 79,
-    "1": 5373,
+    "1": 5360,
     "2": 62,
-    "3": 1127,
+    "3": 1140,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -147119,10 +146768,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 1078,
+    "healthyQuestions": 1091,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 5241,
+    "problemQuestions": 5228,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -147130,9 +146779,9 @@
     "answer_conflict": 6,
     "answer_incorrect_or_invalid": 32,
     "answer_unverified": 64,
-    "complete": 1078,
+    "complete": 1091,
     "explanation_incorrect_or_conflicting": 0,
-    "explanation_insufficient": 5060,
+    "explanation_insufficient": 5047,
     "explanation_missing": 79,
     "missing_answer": 0,
     "not_measurable": 0,
