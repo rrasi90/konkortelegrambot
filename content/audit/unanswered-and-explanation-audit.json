@@ -4,9 +4,9 @@
       "answer_conflict": 3,
       "answer_incorrect_or_invalid": 15,
       "answer_unverified": 60,
-      "complete": 522,
+      "complete": 558,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 1212,
+      "explanation_insufficient": 1176,
       "explanation_missing": 27,
       "missing_answer": 0,
       "not_measurable": 0,
@@ -82,8 +82,8 @@
     "1397": {
       "answer_incorrect_or_invalid": 1,
       "answer_unverified": 1,
-      "complete": 43,
-      "explanation_insufficient": 411,
+      "complete": 79,
+      "explanation_insufficient": 375,
       "total": 456
     },
     "1398": {
@@ -152,18 +152,18 @@
   },
   "explanationDefectCounts": {
     "explanation_empty": 79,
-    "explanation_is_key_provenance": 5084,
-    "explanation_no_option_analysis": 5523,
-    "explanation_no_reasoning": 3611,
+    "explanation_is_key_provenance": 5048,
+    "explanation_no_option_analysis": 5487,
+    "explanation_no_reasoning": 3575,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 79,
-    "key_provenance": 5084,
+    "key_provenance": 5048,
     "not_in_bank": 55,
     "partial": 63,
     "shallow": 395,
-    "structured": 1020
+    "structured": 1056
   },
   "generatedAt": "2026-12-09T16:09:30.976Z",
   "lists": {
@@ -1151,6 +1151,42 @@
       "q.phd2169.1396.133F.8",
       "q.phd2169.1396.133F.80",
       "q.phd2169.1396.133F.9",
+      "q.phd2169.1397.133E.45",
+      "q.phd2169.1397.133E.46",
+      "q.phd2169.1397.133E.47",
+      "q.phd2169.1397.133E.48",
+      "q.phd2169.1397.133E.49",
+      "q.phd2169.1397.133E.50",
+      "q.phd2169.1397.133E.51",
+      "q.phd2169.1397.133E.52",
+      "q.phd2169.1397.133E.53",
+      "q.phd2169.1397.133E.54",
+      "q.phd2169.1397.133E.55",
+      "q.phd2169.1397.133E.56",
+      "q.phd2169.1397.133E.57",
+      "q.phd2169.1397.133E.58",
+      "q.phd2169.1397.133E.59",
+      "q.phd2169.1397.133E.60",
+      "q.phd2169.1397.133E.61",
+      "q.phd2169.1397.133E.62",
+      "q.phd2169.1397.133E.63",
+      "q.phd2169.1397.133E.64",
+      "q.phd2169.1397.133E.65",
+      "q.phd2169.1397.133E.66",
+      "q.phd2169.1397.133E.67",
+      "q.phd2169.1397.133E.68",
+      "q.phd2169.1397.133E.69",
+      "q.phd2169.1397.133E.70",
+      "q.phd2169.1397.133E.71",
+      "q.phd2169.1397.133E.72",
+      "q.phd2169.1397.133E.73",
+      "q.phd2169.1397.133E.74",
+      "q.phd2169.1397.133E.75",
+      "q.phd2169.1397.133E.76",
+      "q.phd2169.1397.133E.77",
+      "q.phd2169.1397.133E.78",
+      "q.phd2169.1397.133E.79",
+      "q.phd2169.1397.133E.80",
       "q.phd2169.1399.132E.1",
       "q.phd2169.1399.132E.10",
       "q.phd2169.1399.132E.11",
@@ -6084,46 +6120,10 @@
       "q.phd2169.1397.133E.42",
       "q.phd2169.1397.133E.43",
       "q.phd2169.1397.133E.44",
-      "q.phd2169.1397.133E.45",
-      "q.phd2169.1397.133E.46",
-      "q.phd2169.1397.133E.47",
-      "q.phd2169.1397.133E.48",
-      "q.phd2169.1397.133E.49",
       "q.phd2169.1397.133E.5",
-      "q.phd2169.1397.133E.50",
-      "q.phd2169.1397.133E.51",
-      "q.phd2169.1397.133E.52",
-      "q.phd2169.1397.133E.53",
-      "q.phd2169.1397.133E.54",
-      "q.phd2169.1397.133E.55",
-      "q.phd2169.1397.133E.56",
-      "q.phd2169.1397.133E.57",
-      "q.phd2169.1397.133E.58",
-      "q.phd2169.1397.133E.59",
       "q.phd2169.1397.133E.6",
-      "q.phd2169.1397.133E.60",
-      "q.phd2169.1397.133E.61",
-      "q.phd2169.1397.133E.62",
-      "q.phd2169.1397.133E.63",
-      "q.phd2169.1397.133E.64",
-      "q.phd2169.1397.133E.65",
-      "q.phd2169.1397.133E.66",
-      "q.phd2169.1397.133E.67",
-      "q.phd2169.1397.133E.68",
-      "q.phd2169.1397.133E.69",
       "q.phd2169.1397.133E.7",
-      "q.phd2169.1397.133E.70",
-      "q.phd2169.1397.133E.71",
-      "q.phd2169.1397.133E.72",
-      "q.phd2169.1397.133E.73",
-      "q.phd2169.1397.133E.74",
-      "q.phd2169.1397.133E.75",
-      "q.phd2169.1397.133E.76",
-      "q.phd2169.1397.133E.77",
-      "q.phd2169.1397.133E.78",
-      "q.phd2169.1397.133E.79",
       "q.phd2169.1397.133E.8",
-      "q.phd2169.1397.133E.80",
       "q.phd2169.1397.133E.9",
       "q.phd2169.1398.532A.1",
       "q.phd2169.1398.532A.10",
@@ -138998,417 +138998,12 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.45",
-      "questionNumber": 45,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#45",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.46",
-      "questionNumber": 46,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#46",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.47",
-      "questionNumber": 47,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#47",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.48",
-      "questionNumber": 48,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#48",
-      "storedAnswer": 1,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.49",
-      "questionNumber": 49,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#49",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.phd2169.1397.133E.5",
       "questionNumber": 5,
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "phd:2169/1397/133E#5",
       "storedAnswer": 1,
       "subject": "math_stats"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.50",
-      "questionNumber": 50,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#50",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.51",
-      "questionNumber": 51,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#51",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.52",
-      "questionNumber": 52,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#52",
-      "storedAnswer": 1,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.53",
-      "questionNumber": 53,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#53",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.54",
-      "questionNumber": 54,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#54",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.55",
-      "questionNumber": 55,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#55",
-      "storedAnswer": 1,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.56",
-      "questionNumber": 56,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#56",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.57",
-      "questionNumber": 57,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#57",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.58",
-      "questionNumber": 58,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#58",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.59",
-      "questionNumber": 59,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#59",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
     },
     {
       "answerConcept": "official",
@@ -139457,276 +139052,6 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.60",
-      "questionNumber": 60,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#60",
-      "storedAnswer": 1,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.61",
-      "questionNumber": 61,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#61",
-      "storedAnswer": 1,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.62",
-      "questionNumber": 62,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#62",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.63",
-      "questionNumber": 63,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#63",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.64",
-      "questionNumber": 64,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#64",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.65",
-      "questionNumber": 65,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#65",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.66",
-      "questionNumber": 66,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#66",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.67",
-      "questionNumber": 67,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#67",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.68",
-      "questionNumber": 68,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#68",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.69",
-      "questionNumber": 69,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#69",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.phd2169.1397.133E.7",
       "questionNumber": 7,
       "recommendedAction": "expand_explanation",
@@ -139754,309 +139079,12 @@
       "issues": [],
       "keyIndexStatus": "valid",
       "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.70",
-      "questionNumber": 70,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#70",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.71",
-      "questionNumber": 71,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#71",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.72",
-      "questionNumber": 72,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#72",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.73",
-      "questionNumber": 73,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#73",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.74",
-      "questionNumber": 74,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#74",
-      "storedAnswer": 0,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.75",
-      "questionNumber": 75,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#75",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.76",
-      "questionNumber": 76,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#76",
-      "storedAnswer": 1,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.77",
-      "questionNumber": 77,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#77",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.78",
-      "questionNumber": 78,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#78",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.79",
-      "questionNumber": 79,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#79",
-      "storedAnswer": 3,
-      "subject": "entrepreneurship"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
       "questionId": "q.phd2169.1397.133E.8",
       "questionNumber": 8,
       "recommendedAction": "expand_explanation",
       "sourceQuestionRef": "phd:2169/1397/133E#8",
       "storedAnswer": 1,
       "subject": "math_stats"
-    },
-    {
-      "answerConcept": "official",
-      "answerSources": [
-        "exam-phd-docx-keys.json"
-      ],
-      "bankQuestionRef": "bank-official_traced_phd.json",
-      "bookletId": null,
-      "degreeLevel": "doctorate",
-      "examCode": null,
-      "examYear": 1397,
-      "explanationDefects": [
-        "explanation_is_key_provenance",
-        "explanation_no_reasoning",
-        "explanation_no_option_analysis"
-      ],
-      "explanationKind": "key_provenance",
-      "explanationScore": 1,
-      "issues": [],
-      "keyIndexStatus": "valid",
-      "primaryStatus": "explanation_insufficient",
-      "questionId": "q.phd2169.1397.133E.80",
-      "questionNumber": 80,
-      "recommendedAction": "expand_explanation",
-      "sourceQuestionRef": "phd:2169/1397/133E#80",
-      "storedAnswer": 2,
-      "subject": "entrepreneurship"
     },
     {
       "answerConcept": "official",
@@ -149999,9 +149027,9 @@
   ],
   "rubricCounts": {
     "0": 79,
-    "1": 5479,
+    "1": 5443,
     "2": 63,
-    "3": 1020,
+    "3": 1056,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -150009,10 +149037,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 971,
+    "healthyQuestions": 1007,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 5348,
+    "problemQuestions": 5312,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -150020,9 +149048,9 @@
     "answer_conflict": 6,
     "answer_incorrect_or_invalid": 32,
     "answer_unverified": 64,
-    "complete": 971,
+    "complete": 1007,
     "explanation_incorrect_or_conflicting": 0,
-    "explanation_insufficient": 5167,
+    "explanation_insufficient": 5131,
     "explanation_missing": 79,
     "missing_answer": 0,
     "not_measurable": 0,
