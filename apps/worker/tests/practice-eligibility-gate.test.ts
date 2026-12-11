@@ -64,6 +64,7 @@ describe('practice ticket eligibility gate', () => {
       id: CATALOG_BANKED_ID,
       examLevel: 'doctorate',
       contentOrigin: 'official_booklet',
+      rightsStatus: 'licensed',
       examYear: 1405,
       keyStatus: 'verified',
       lifecycleStatus: 'published',
@@ -114,7 +115,7 @@ describe('practice ticket eligibility gate', () => {
       eligibility: { policyVersion: string; total: number; allowed: number };
     };
     expect(body.attempts).toHaveLength(1);
-    expect(body.eligibility.policyVersion).toBe('eligibility-policy-v1');
+    expect(body.eligibility.policyVersion).toBe('eligibility-policy-v2');
     expect(body.eligibility).toMatchObject({ total: 1, allowed: 1 });
     expect(store.tickets.size).toBe(1);
 

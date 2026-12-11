@@ -13,12 +13,20 @@ import {
 } from '@ael/contracts';
 import { questionFactsRevision, type QuestionEligibilityFacts } from '@ael/engine';
 import registryJson from './data/canonical-question-registry.json';
+import rightsOverrideJson from './data/rights-attestation-overrides.json';
 
 const registry = registryJson as unknown as CanonicalRegistryFile;
+const rightsOverrides = rightsOverrideJson as {
+  records?: Record<string, { rightsStatus: string; recordVersion: string }>;
+};
+const effectiveRecords = registry.records.map((record) => {
+  const override = rightsOverrides.records?.[record.questionId];
+  return override ? { ...record, ...override } : record;
+});
 
 const recordsById = new Map<string, CanonicalQuestionRecord>();
 const canonicalIdByAlias = new Map<string, string>();
-for (const record of registry.records) {
+for (const record of effectiveRecords) {
   recordsById.set(record.questionId, record);
   for (const alias of record.aliases) canonicalIdByAlias.set(alias, record.questionId);
 }

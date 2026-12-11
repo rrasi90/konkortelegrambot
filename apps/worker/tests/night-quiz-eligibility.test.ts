@@ -173,7 +173,7 @@ describe('night quiz eligibility', () => {
       };
     };
     expect(body.meta.levelFilter.examLevel).toBe('master');
-    expect(body.meta.eligibility.policyVersion).toBe('eligibility-policy-v1');
+    expect(body.meta.eligibility.policyVersion).toBe('eligibility-policy-v2');
     expect(body.meta.eligibility.total).toBe(QUESTIONS.length);
     expect(body.meta.eligibility.allowed).toBe(body.items.length);
     expect(body.meta.eligibility.excluded + body.meta.eligibility.unknown).toBeGreaterThan(0);

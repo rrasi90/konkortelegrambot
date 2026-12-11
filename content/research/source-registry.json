@@ -6,7 +6,9 @@
     "type": "official_government",
     "reliability": "tier_1_authoritative",
     "description": "درگاه رسمی انتشار دفترچه‌های راهنما، اطلاعیه‌ها، دفترچه سؤالات و کلیدهای اولیه و نهایی آزمون دکتری",
-    "rights_status": "public_domain"
+    "rights_status": "licensed",
+    "rights_basis": "owner_attestation",
+    "rights_attestation_ref": "docs/legal/OWNER_RIGHTS_ATTESTATION_2026-12-08_FA.md"
   },
   {
     "source_id": "src-msrt-curriculum",
@@ -51,7 +53,8 @@
     "type": "academic_publisher",
     "reliability": "tier_3_publisher",
     "description": "ناشر رسمی کتب مرجع دانشگاهی مدیریت (آمار دکتر آذر، رفتار سازمانی دکتر رضائیان و...)",
-    "rights_status": "licensed"
+    "rights_status": "review_required",
+    "rights_basis": "publisher_license_not_independently_recorded"
   },
   {
     "source_id": "src-negahdanesh",
@@ -60,6 +63,7 @@
     "type": "academic_publisher",
     "reliability": "tier_3_publisher",
     "description": "ناشر کتب مرجع کنکوری و دانشگاهی پیشرفته مدیریت (تئوری‌های مدیریت دکتر سیدجوادین، بازاریابی)",
-    "rights_status": "licensed"
+    "rights_status": "review_required",
+    "rights_basis": "publisher_license_not_independently_recorded"
   }
 ]

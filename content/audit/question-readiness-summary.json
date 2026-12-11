@@ -218,8 +218,12 @@
   },
   "blockers": {
     "answer_key_unknown": 17,
-    "answer_key_unverified": 377,
-    "blocked_pending_legal_review": 6696,
+    "answer_key_unverified": 946,
+    "blocked_pending_legal_review": 27,
+    "chapter_ambiguous": 3222,
+    "chapter_map_record_missing": 560,
+    "chapter_record_absent": 17,
+    "chapter_unmapped": 3207,
     "content_quarantined": 508,
     "key_disputed": 14,
     "knowledge_node_missing": 543,
@@ -229,9 +233,11 @@
     "official_exam_content_quarantined": 508,
     "official_exam_mapping_missing": 543,
     "official_exam_profile_level_unknown": 377,
+    "official_exam_rights_pending_review": 27,
     "practice_content_disputed": 62,
     "practice_content_not_published": 508,
     "practice_content_quarantined": 508,
+    "practice_rights_pending_review": 27,
     "registry_blocked": 508,
     "source_confirmed_option_defect": 6,
     "source_locator_missing": 917,
@@ -240,8 +246,8 @@
   },
   "eligibility": {
     "clientBundle": {
-      "allowed": 377,
-      "excluded": 6319
+      "allowed": 6112,
+      "excluded": 584
     },
     "officialExam": {
       "allowed": 5762,
@@ -249,8 +255,8 @@
       "unknown": 325
     },
     "practice": {
-      "allowed": 6139,
-      "excluded": 557
+      "allowed": 6112,
+      "excluded": 584
     }
   },
   "examExclusionReasons": {
@@ -258,9 +264,10 @@
     "content_not_published": 508,
     "content_quarantined": 508,
     "mapping_missing": 543,
-    "profile_level_unknown": 377
+    "profile_level_unknown": 377,
+    "rights_pending_review": 27
   },
-  "generatedAt": "2026-12-08T14:28:00.242Z",
+  "generatedAt": "2026-12-11T18:07:43.711Z",
   "inputs": {
     "bank": {
       "files": [
@@ -823,7 +830,8 @@
   "practiceExclusionReasons": {
     "content_disputed": 62,
     "content_not_published": 508,
-    "content_quarantined": 508
+    "content_quarantined": 508,
+    "rights_pending_review": 27
   },
   "releaseGate": {
     "decision": "blocked",
@@ -858,7 +866,7 @@
       {
         "id": "G4_rights",
         "label": "حقوق انتشار تأییدشده",
-        "measured": 6696,
+        "measured": 27,
         "query": "rightsStatus from canonical records",
         "status": "blocked_pending_legal_review",
         "threshold": 0,
@@ -876,7 +884,7 @@
       {
         "id": "G6_practice_serving",
         "label": "صلاحیت واقعی برای سرو تمرین",
-        "measured": 557,
+        "measured": 584,
         "query": "evaluateQuestionEligibility(activity=practice, surface=server_session)",
         "status": "fail",
         "threshold": 0,
@@ -894,7 +902,7 @@
       {
         "id": "G8_client_bundle",
         "label": "عدم افشای سؤال دارای حقوق نامعلوم در باندل کلاینت",
-        "measured": 6302,
+        "measured": 567,
         "query": "clientKey presence × evaluateQuestionEligibility(surface=client_bundle)",
         "status": "fail",
         "threshold": 0,
@@ -913,14 +921,18 @@
   },
   "releaseStatus": {
     "blocked": 515,
-    "pending_review": 5856,
+    "pending_review": 5848,
+    "ready": 8,
     "unknown": 325
   },
   "rights": {
-    "blocked_pending_legal_review": 6696
+    "blocked_pending_legal_review": 27,
+    "cleared": 6669
   },
   "rightsStatus": {
-    "pending_review": 6696
+    "licensed": 6319,
+    "original_ael": 350,
+    "pending_review": 27
   },
   "rightsVocabulary": {
     "contract": [
@@ -930,6 +942,8 @@
       "original_ael"
     ],
     "observed": [
+      "licensed",
+      "original_ael",
       "pending_review"
     ],
     "unrecognized": []
@@ -1044,7 +1058,7 @@
     "bankOnly": 0,
     "canaries": 2,
     "clientKeys": 6681,
-    "exceptions": 6696,
+    "exceptions": 6688,
     "keyOrphans": 74,
     "registry": 6696,
     "registryOnly": 55

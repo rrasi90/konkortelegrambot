@@ -13,7 +13,7 @@
 | `G1_registry_integrity` | ۰ خطا | ۰ | pass | `validateCanonicalRegistry` + بررسی تکرار `questionId` |
 | `G2_registry_coverage` | ۴۸۰ سؤال بدون رکورد | ۰ | fail | شناسه‌های بانک منهای شناسه‌های رجیستری |
 | `G3_answer_key_integrity` | ۶۰۷ سؤال | ۰ | fail | اندیس کلید، تعارض شاهد، نقص گزینه، تعارض کلید |
-| `G4_rights` | ۶٬۶۹۶ سؤال بدون حقوق روشن | ۰ | blocked_pending_legal_review | `rightsStatus` رکورد canonical |
+| `G4_rights` | ۲۷ سؤال بدون حقوق روشن | ۰ | blocked_pending_legal_review | `rightsStatus` رکورد canonical |
 | `G5_mapping` | ۶٬۴۴۶ سؤال بدون نگاشت کامل | ۰ | fail | `nodeId` و `mappingStatus` |
 | `G6_practice_serving` | ۷۷ سؤال غیرقابل‌سرو | ۰ | fail | `evaluateQuestionEligibility(practice, server_session)` |
 | `G7_exam_serving` | ۹۳۴ سؤال غیرقابل‌سرو | ۰ | fail | `evaluateQuestionEligibility(official_exam, server_session)` |
@@ -66,3 +66,10 @@
 5. migration `0035` به‌همراه migrationهای قبلی روی Supabase اعمال شود.
 
 تا برقراری همهٔ این شرط‌ها، merge به `main` و هر deploy مسدود است.
+
+
+## ۷. به‌روزرسانی تصمیم حقوقی مالک — ۸ دسامبر ۲۰۲۶
+
+اظهار مالک دربارهٔ در اختیار داشتن نامهٔ کتبی مجوز سازمان سنجش، بدون بارگذاری نامه، در `docs/legal/OWNER_RIGHTS_ATTESTATION_2026-12-08_FA.md` ثبت شد. رجیستری اکنون ۶٬۳۱۹ سؤال رسمی سنجش را `licensed` و ۳۵۰ سؤال تألیفی پروژه را `original_ael` می‌شناسد. ۲۷ مورد برگرفته از کتاب‌های مرجع همچنان `pending_review` هستند؛ در نتیجه سنجهٔ G4 از ۶٬۶۹۶ به ۲۷ کاهش یافته، اما هنوز بسته نشده است.
+
+تصمیم حقوقی به معنی آماده‌بودن انتشار نیست. نقص‌های G3، G5، G6، G7 و G8 و نیز کنترل‌های فنی دیگر همچنان مستقل هستند؛ تا سبز شدن همهٔ gateها، merge به `main` و deploy مجاز نیست.

@@ -15,7 +15,7 @@ import type { Question, QuestionKeyStatus, QuestionLifecycleStatus } from '@ael/
 export { normalizeExamLevel };
 export type { NormalizedExamLevel };
 
-export const ELIGIBILITY_POLICY_VERSION = 'eligibility-policy-v1';
+export const ELIGIBILITY_POLICY_VERSION = 'eligibility-policy-v2';
 
 export const ELIGIBILITY_ACTIVITIES = [
   'practice',
@@ -284,10 +284,9 @@ export function evaluateQuestionEligibility(
   const rights = (facts.rightsStatus ?? 'unknown').trim();
   if (rights === 'denied') blocked.push('rights_denied');
   if (rights === 'restricted' && surface !== 'server_session') blocked.push('rights_restricted');
-  if ((rights === 'pending_review' || rights === 'unknown') && official) {
-    if (surface === 'server_session') warnings.push('rights_pending_review');
-    else blocked.push('rights_pending_review');
-  }
+  // نبود مجوز روشن برای هیچ مبدأ یا سطح تحویلی قابل چشم‌پوشی نیست.
+  // تمرین سروری نیز نمی‌تواند محتوای دارای rights pending/unknown را مصرف کند.
+  if (rights === 'pending_review' || rights === 'unknown') blocked.push('rights_pending_review');
 
   // ۳. نگاشت: برای ارزیابی رسمی الزامی است؛ در تمرین هشدار.
   if (!facts.nodeId && !facts.courseId) {

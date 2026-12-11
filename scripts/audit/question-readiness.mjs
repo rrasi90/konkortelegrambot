@@ -136,6 +136,11 @@ const normalizeOptionText = normalizeOptionForDuplicate;
 const registryFile = await readJson('apps/worker/src/data/canonical-question-registry.json', {
   records: [],
 });
+const rightsOverrides = await readJson('apps/worker/src/data/rights-attestation-overrides.json', { records: {} });
+for (const record of registryFile.records ?? []) {
+  const override = rightsOverrides.records?.[record.questionId];
+  if (override) Object.assign(record, override);
+}
 const registry = registryFile.records ?? [];
 const registryIds = new Set(registry.map((record) => record.questionId));
 const registryById = new Map(registry.map((record) => [record.questionId, record]));
@@ -510,6 +515,9 @@ function auditRow(questionId) {
   }
   if (answerConcept === 'unknown') blockers.push('answer_key_unknown');
   if (answerConcept === 'unverified') blockers.push('answer_key_unverified');
+  if (answerConcept === 'derived' && record?.contentOrigin === 'official_traced') {
+    blockers.push('answer_key_unverified');
+  }
   if (keyIndexStatus === 'out_of_range') blockers.push('answer_key_out_of_range');
   if (issues.includes('source_confirmed_option_defect')) blockers.push('source_confirmed_option_defect');
   if (issues.includes('key_disputed')) blockers.push('key_disputed');
@@ -522,7 +530,10 @@ function auditRow(questionId) {
   if (practice.decision !== 'allowed') {
     blockers.push(...practice.reasonCodes.map((code) => `practice_${code}`));
   }
-  if (mappingIssues.includes('node_missing')) blockers.push('knowledge_node_missing');
+  for (const mappingIssue of mappingIssues) {
+    if (mappingIssue === 'node_missing') blockers.push('knowledge_node_missing');
+    else blockers.push(mappingIssue);
+  }
   if (officialExam.decision !== 'allowed') {
     blockers.push(...officialExam.reasonCodes.map((code) => `official_exam_${code}`));
   }

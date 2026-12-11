@@ -25,7 +25,7 @@ const facts = (overrides: Partial<QuestionEligibilityFacts> = {}): QuestionEligi
   courseId: 'management',
   nodeId: 'sm.rbv',
   contentOrigin: 'official_booklet',
-  rightsStatus: 'pending_review',
+  rightsStatus: 'licensed',
   keyStatus: 'verified',
   ...overrides,
 });
@@ -162,13 +162,27 @@ describe('rights by surface', () => {
     expect(result.reasonCodes).toContain('rights_restricted');
   });
 
-  it('blocks pending official content outside the server session', () => {
-    const bundle = evaluateQuestionEligibility(facts(), profile(), { activity: 'offline_practice', surface: 'offline_bundle' });
-    const server = evaluateQuestionEligibility(facts(), profile(), { activity: 'offline_practice' });
+  it('blocks pending rights on every surface and for every content origin', () => {
+    const bundle = evaluateQuestionEligibility(facts({ rightsStatus: 'pending_review' }), profile(), {
+      activity: 'offline_practice',
+      surface: 'offline_bundle',
+    });
+    const serverOfficial = evaluateQuestionEligibility(
+      facts({ rightsStatus: 'pending_review' }),
+      profile(),
+      { activity: 'practice', surface: 'server_session' },
+    );
+    const serverAuthored = evaluateQuestionEligibility(
+      facts({ contentOrigin: 'authored', examLevel: null, rightsStatus: 'pending_review' }),
+      profile({ examLevel: 'master' }),
+      { activity: 'practice', surface: 'server_session' },
+    );
     expect(bundle.decision).toBe('excluded');
     expect(bundle.reasonCodes).toContain('rights_pending_review');
-    expect(server.decision).toBe('allowed');
-    expect(server.warnings).toContain('rights_pending_review');
+    expect(serverOfficial.decision).toBe('excluded');
+    expect(serverOfficial.reasonCodes).toContain('rights_pending_review');
+    expect(serverAuthored.decision).toBe('excluded');
+    expect(serverAuthored.reasonCodes).toContain('rights_pending_review');
   });
 });
 
@@ -191,7 +205,7 @@ describe('practice eligibility', () => {
 
   it('keeps practicing when the profile level is unknown, but not with official questions', () => {
     const authored = evaluateQuestionEligibility(
-      facts({ contentOrigin: 'synthetic_demo', examLevel: null, rightsStatus: 'unknown' }),
+      facts({ contentOrigin: 'synthetic_demo', examLevel: null, rightsStatus: 'original_ael' }),
       profile({ examLevel: null }),
       { activity: 'practice' },
     );
@@ -199,6 +213,16 @@ describe('practice eligibility', () => {
     expect(authored.decision).toBe('allowed');
     expect(official.decision).toBe('excluded');
     expect(official.reasonCodes).toContain('profile_level_unknown');
+  });
+
+  it('blocks unknown rights for synthetic content until an owner basis is recorded', () => {
+    const result = evaluateQuestionEligibility(
+      facts({ contentOrigin: 'synthetic_demo', examLevel: null, rightsStatus: 'unknown' }),
+      profile({ examLevel: null }),
+      { activity: 'practice' },
+    );
+    expect(result.decision).toBe('excluded');
+    expect(result.reasonCodes).toContain('rights_pending_review');
   });
 
   it('lets a labeled demo question stay in practice when the profile level is unknown', () => {

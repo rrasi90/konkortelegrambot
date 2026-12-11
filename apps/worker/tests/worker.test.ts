@@ -874,6 +874,9 @@ describe('worker API — سیم‌کشی نسل دوم (ROI Planner + بلیت �
       id: 'q-1404-proof-rbv',
       nodeId: 'sm.rbv',
       examYear: 1404,
+      // آزمون holdout در این تست محتوای ساختگیِ تألیفی است، نه متن دفترچهٔ ثالث.
+      contentOrigin: 'authored',
+      rightsStatus: 'original_ael',
       text: 'سؤال اثبات تسلط ۱۴۰۴ برای دیدگاه منبع‌محور',
       options: ['الف', 'ب'],
       correctOption: 0,

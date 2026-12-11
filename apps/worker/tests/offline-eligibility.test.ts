@@ -19,6 +19,7 @@ type OfflineFixture = {
   sourceIds: string[];
   origin: string;
   review: string;
+  rightsStatus?: string;
   kind: 'mcq';
   questionFormat: 'single_choice';
 };
@@ -37,6 +38,7 @@ const offlineQuestion = (overrides: Partial<OfflineFixture> = {}): OfflineFixtur
   sourceIds: [],
   origin: 'authored',
   review: 'reviewed',
+  rightsStatus: 'original_ael',
   kind: 'mcq',
   questionFormat: 'single_choice',
   ...overrides,
@@ -53,6 +55,7 @@ const centralDecision = (question: OfflineFixture) =>
       correctOption: 0,
       contentOrigin: 'authored',
       reviewStatus: question.review,
+      rightsStatus: question.rightsStatus,
       lifecycleStatus: undefined,
       keyStatus: null,
     }),
@@ -71,6 +74,11 @@ describe('offline eligibility parity', () => {
     },
   );
 
+  it('مح‌توای تألیفی با مجوز نامشخص یا در انتظار بررسی در باندل آفلاین مسدود می‌شود', () => {
+    expect(evaluateOfflineQuestion(offlineQuestion({ rightsStatus: 'pending_review' })).allowed).toBe(false);
+    expect(evaluateOfflineQuestion(offlineQuestion({ rightsStatus: 'unknown' })).allowed).toBe(false);
+  });
+
   it('محتوای تألیفی بی‌مقطع مجاز است و ردشده حذف می‌شود', () => {
     expect(evaluateOfflineQuestion(offlineQuestion()).allowed).toBe(true);
     expect(evaluateOfflineQuestion(offlineQuestion({ review: 'rejected' })).allowed).toBe(false);
@@ -82,7 +90,7 @@ describe('offline eligibility parity', () => {
       evaluateOfflineQuestion(offlineQuestion({ id: 'b', review: 'rejected' })),
     ];
     const summary = summarizeOfflineEligibility(decisions);
-    expect(summary.policyVersion).toBe('eligibility-policy-v1');
+    expect(summary.policyVersion).toBe('eligibility-policy-v2');
     expect(summary).toMatchObject({ total: 2, allowed: 1, excluded: 1 });
     expect(summary.exclusionReasons.content_revoked).toBe(1);
   });
