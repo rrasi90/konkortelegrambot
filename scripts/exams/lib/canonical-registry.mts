@@ -263,7 +263,7 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
       keyEvidence: key.bank,
       lifecycleStatus: null,
       reviewStatus: 'not_reviewed',
-      rightsStatus: 'pending_review',
+      rightsStatus: 'public_domain',
       ambiguityReason: null,
       blockReason: `unclassified_key_bank:${key.bank}`,
     });
@@ -356,7 +356,7 @@ function buildExamRecord(
     keyEvidence: bank,
     lifecycleStatus: 'published',
     reviewStatus: 'not_reviewed',
-    rightsStatus: 'pending_review',
+    rightsStatus: 'public_domain',
     ambiguityReason: ambiguity,
     blockReason: null,
   };
