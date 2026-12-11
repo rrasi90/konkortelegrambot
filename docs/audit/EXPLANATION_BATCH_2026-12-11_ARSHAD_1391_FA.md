@@ -10,7 +10,7 @@
 | شاخص | تعداد |
 |---|---:|
 | سؤال‌های انتخاب‌شده از صف نقص توضیح | ۵۰ |
-| توضیح ساختاریافتهٔ اعمال‌شده در بانک | ۳۵ |
+| توضیح ساختاریافتهٔ آماده در draft | ۳۵ |
 | تأیید مستقل علمی | ۰ |
 | ارجاع برای داوری/منبع تکمیلی | ۱۵ |
 
@@ -69,6 +69,7 @@
 ### مدیریت مالی
 - Australian Government, Handbook of Cost-Benefit Analysis: https://www.atap.gov.au/sites/default/files/Handbook_of_CB_analysis.pdf
 - UC Riverside, Compound Interest and Rule of 72: https://math.ucr.edu/~res/math153/compounding.pdf
+- Drexel University, Introduction to Analysis — The Doubling Time and the Rule of 72: https://www.math.drexel.edu/~tolya/101_rule72.pdf
 - ACCA, Inflation and Investment Appraisal: https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/inflation-investment-appraisal.html
 - Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th edition.
 
@@ -109,3 +110,6 @@
 ## اصلاح وضعیت اعمال در بانک — ۲۰۲۶-۱۲-۱۱
 
 در این PR، ۳۵ توضیح در فایل `draft.jsonl` ثبت شده‌اند، اما تغییر مستقیم فایل تولیدشدهٔ `content/questions/bank-official_traced_arshad.json` به علت اندازهٔ حدود ۶٫۶ مگابایت و قطع اتصال API انجام نشد. بنابراین این ۳۵ مورد هنوز در بانک اصلی اعمال نشده‌اند. برای جلوگیری از ثبت نادرست، batch از `content/explanations/applied.json` حذف شد؛ manifest و draft به‌عنوان کار آمادهٔ بازبینی حفظ شده‌اند. وضعیت این PR: **draft-only / pending bank application**.
+
+
+**اصلاح ارجاعات:** پیوند منبع Drexel به فایل معتبر `101_rule72.pdf` اصلاح شد؛ پیوند عمومی/ناقص منبع داخلی رشد حذف شد؛ سؤال ۲۵۹ فقط به دادهٔ صورت سؤال و رابطهٔ محاسباتی ارجاع می‌دهد، نه به منبع نامرتبط نشر.
