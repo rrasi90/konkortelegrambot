@@ -86,3 +86,6 @@ npx vitest run packages/learning-engine/tests src/tests/audit
 - فایل draft و گزارش در PR ثبت شده‌اند؛ هنوز ۳۵ توضیح روی فایل بانک تولیدشده اعمال نشده‌اند. رجیستری applied عمداً شامل این batch نیست تا وضعیت نادرست ثبت نشود.
 - مانع فنی: فایل بانک حدود ۶٫۶ MB است و عملیات جایگزینی کامل از اتصال GitHub API قطع می‌شود؛ اجرای اسکریپت apply در محیط checkout محلی/CI لازم است.
 - لینک PR پس از ایجاد در همین بخش تکمیل می‌شود.
+
+
+PR ثبت‌شده: [#93](https://github.com/rrasi90/konkortelegrambot/pull/93) — شاخهٔ `batch/1391-q247-306-explanation-recovery`، وضعیت Draft؛ ۳۵ draft توضیح، ۱۵ مورد ارجاع، اعمال روی بانک تولیدشده در انتظار است.
