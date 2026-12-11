@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "batchId": "exp-2026-12-11-arshad-1391-continuation-01",
+  "createdAt": "2026-12-11",
+  "baseRef": "main",
+  "baseSha": "a8e5fec9e5c98ff99cee6ee270f25bb718c5c80d",
+  "title": "بستهٔ ادامهٔ اصلاح توضیحات کنکور ارشد مدیریت ۱۳۹۱",
+  "examYear": 1391,
+  "examLevel": "ارشد",
+  "examCode": "1142",
+  "requestedCount": 50,
+  "selectedCount": 50,
+  "draftCount": 35,
+  "verifiedCount": 0,
+  "escalatedCount": 15,
+  "selectionRule": "شناسه‌های بعدی صف از ۲۴۷ به بعد؛ بازهٔ ۲۶۱ تا ۲۷۰ به‌علت توضیح ساختاریافته رد شد.",
+  "ids": [
+    "q.k1391.247",
+    "q.k1391.248",
+    "q.k1391.249",
+    "q.k1391.250",
+    "q.k1391.251",
+    "q.k1391.252",
+    "q.k1391.253",
+    "q.k1391.254",
+    "q.k1391.255",
+    "q.k1391.256",
+    "q.k1391.257",
+    "q.k1391.258",
+    "q.k1391.259",
+    "q.k1391.260",
+    "q.k1391.271",
+    "q.k1391.272",
+    "q.k1391.273",
+    "q.k1391.274",
+    "q.k1391.275",
+    "q.k1391.276",
+    "q.k1391.277",
+    "q.k1391.278",
+    "q.k1391.279",
+    "q.k1391.280",
+    "q.k1391.281",
+    "q.k1391.282",
+    "q.k1391.283",
+    "q.k1391.284",
+    "q.k1391.285",
+    "q.k1391.286",
+    "q.k1391.287",
+    "q.k1391.288",
+    "q.k1391.289",
+    "q.k1391.290",
+    "q.k1391.291",
+    "q.k1391.292",
+    "q.k1391.293",
+    "q.k1391.294",
+    "q.k1391.295",
+    "q.k1391.296",
+    "q.k1391.297",
+    "q.k1391.298",
+    "q.k1391.299",
+    "q.k1391.300",
+    "q.k1391.301",
+    "q.k1391.302",
+    "q.k1391.303",
+    "q.k1391.304",
+    "q.k1391.305",
+    "q.k1391.306"
+  ],
+  "draftIds": [
+    "q.k1391.248",
+    "q.k1391.251",
+    "q.k1391.252",
+    "q.k1391.253",
+    "q.k1391.254",
+    "q.k1391.258",
+    "q.k1391.259",
+    "q.k1391.271",
+    "q.k1391.272",
+    "q.k1391.273",
+    "q.k1391.274",
+    "q.k1391.276",
+    "q.k1391.278",
+    "q.k1391.279",
+    "q.k1391.280",
+    "q.k1391.281",
+    "q.k1391.282",
+    "q.k1391.283",
+    "q.k1391.285",
+    "q.k1391.286",
+    "q.k1391.288",
+    "q.k1391.290",
+    "q.k1391.292",
+    "q.k1391.293",
+    "q.k1391.295",
+    "q.k1391.296",
+    "q.k1391.298",
+    "q.k1391.299",
+    "q.k1391.300",
+    "q.k1391.301",
+    "q.k1391.302",
+    "q.k1391.303",
+    "q.k1391.304",
+    "q.k1391.305",
+    "q.k1391.306"
+  ],
+  "escalated": [
+    {
+      "id": "q.k1391.247",
+      "reason": "اثر ذخیرهٔ مطالبات مشکوک‌الوصول و حذف مطالبات سوخت‌شده در حسابداری دولتی ایران به منبع بومی نیاز دارد؛ رقم درآمد نقدی از متن به‌تنهایی قطعی نیست."
+    },
+    {
+      "id": "q.k1391.249",
+      "reason": "ماندهٔ وجوه مصرف‌نشده به قواعد حساب مستقل اختصاصی و تمرکز وجوه در خزانه وابسته است؛ منبع مستقیم ایرانی برای این ثبت‌ها پیدا نشد."
+    },
+    {
+      "id": "q.k1391.250",
+      "reason": "واریز درآمد اختصاصی به درآمد عمومی تابع دستورالعمل حسابداری و بودجه‌ای ایران است و با منابع عمومی قابل تثبیت نیست."
+    },
+    {
+      "id": "q.k1391.255",
+      "reason": "تفکیک اندوختهٔ تعهدات احتمالی از پرداخت‌های غیرقطعی به دستورالعمل حساب‌های بودجه‌ای ایران وابسته است."
+    },
+    {
+      "id": "q.k1391.256",
+      "reason": "اثر پیش‌پرداخت و علی‌الحساب بر اندوخته‌ها و اعتبارات مصرف‌شده به تعریف بومی حساب‌ها نیاز دارد."
+    },
+    {
+      "id": "q.k1391.257",
+      "reason": "بستن درآمد تحقق‌یافتهٔ وصول‌نشده در صندوق غیرقابل‌انتقال به خزانه نیازمند مقررهٔ مستقیم است."
+    },
+    {
+      "id": "q.k1391.260",
+      "reason": "عنوان حساب‌های سنواتی و پیش‌پرداخت نقدیِ منتقل‌نشده به خزانه بدون دستورالعمل ایرانی قابل تعیین قطعی نیست."
+    },
+    {
+      "id": "q.k1391.275",
+      "reason": "تاریخ استحقاق سود نقدی پس از افزایش سرمایه باید با قانون و رویهٔ شرکت‌های سهامی ایران بررسی شود؛ مادهٔ ۱۶۶ به‌تنهایی کافی نیست."
+    },
+    {
+      "id": "q.k1391.277",
+      "reason": "ابهام اصطلاحی: کل سود مرکب پس از سه سال ۳۳۱٬۰۰۰ ریال است، ولی ۳۱٬۰۰۰ ریال فقط تفاوت سود مرکب با سود ساده است."
+    },
+    {
+      "id": "q.k1391.284",
+      "reason": "گروه‌بندی ویراستاران به ساختار ناشر خاص مربوط است؛ شاهد مستقیم برای خروج مجموعه‌های الکترونیکی موجود نیست."
+    },
+    {
+      "id": "q.k1391.287",
+      "reason": "«کم‌اثرترین» بازیگر بازار کتاب گزاره‌ای تجربی است و رتبه‌بندی آن با منبع معتبر اثبات نشد."
+    },
+    {
+      "id": "q.k1391.289",
+      "reason": "ترتیب شابک، فیپا و مجوز انتشار در ایران نیازمند منبع رسمی و متناسب با دورهٔ آزمون است."
+    },
+    {
+      "id": "q.k1391.291",
+      "reason": "پرهزینه‌ترین مرحلهٔ نشر بدون دادهٔ هزینه، تیراژ و نوع کتاب قابل تعمیم نیست."
+    },
+    {
+      "id": "q.k1391.294",
+      "reason": "الگوی سرصفحهٔ صفحات زوج و فرد بین ناشران و شیوه‌نامه‌ها متفاوت است و گزینهٔ کلیدشده قاعدهٔ جهان‌شمول نیست."
+    },
+    {
+      "id": "q.k1391.297",
+      "reason": "کلید «هخامنشیان» احتمالاً مهر و نقش‌مهر را با چاپ متنی/کتابی خلط می‌کند؛ نیازمند داوری علمی و بازبینی صورت سؤال است."
+    }
+  ],
+  "answerKeyPolicy": "کلید بانک فقط برای تطبیق ساختاری است و منبع اثبات علمی نیست. همه draftها verified=false و derived_needs_review هستند.",
+  "reviewStatus": "pending_independent_review",
+  "auditBasis": {
+    "path": "content/audit/unanswered-and-explanation-audit.json",
+    "generatedAt": "2026-12-09T16:09:30.976Z",
+    "sha": "3b69b62bd13da6e317880e9f3aebfb8c510d6cf1"
+  },
+  "bankBasis": {
+    "path": "content/questions/bank-official_traced_arshad.json",
+    "sha": "8622da0cd387d7c7ea66ce3643fd7ad83ab80077"
+  },
+  "notes": [
+    "این بسته ۵۰ شناسه را پوشش می‌دهد؛ ۳۵ سؤال draft گرفته و ۱۵ مورد به علت ابهام/نیاز به مقررهٔ ایرانی ارجاع شده است.",
+    "ممیزی مورخ ۹ دسامبر است و پس از batchهای ۱۰ دسامبر بازتولید نشده؛ از آمار aggregate آن برای گزارش وضعیت روز استفاده نشود.",
+    "هیچ‌یک از ۳۵ توضیح مستقل تأیید نشده و همگی منتظر بازبین دوم هستند."
+  ],
+  "sources": {
+    "governmentAccounting": [
+      "https://storage.gasb.org/Local%20Governments%20Finances%20User%20Guide.pdf",
+      "https://www.sco.ca.gov/Files-ARD-Local/asp_manual_2024_edition.pdf",
+      "https://storage.gasb.org/GASBS%2034.pdf"
+    ],
+    "finance": [
+      "https://www.atap.gov.au/sites/default/files/Handbook_of_CB_analysis.pdf",
+      "https://math.ucr.edu/~res/math153/compounding.pdf",
+      "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/inflation-investment-appraisal.html",
+      "Ross, Westerfield & Jordan, Fundamentals of Corporate Finance, 13th ed."
+    ],
+    "publishing": [
+      "https://www.metmuseum.org/perspectives/materials-and-techniques-printmaking-screenprint",
+      "https://www.chicagomanualofstyle.org/help-tools/production-technologies.html",
+      "https://www.loc.gov/aba/pcc/conser/pdf/ccm/Module31-2010-4.pdf",
+      "https://cornellpress.cornell.edu/overview-of-the-publishing-process/",
+      "https://www.ucpress.edu/blog-posts/common-publishing-terms-an-authors-guide-to-the-language-of-publishing",
+      "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "https://www.myidentifiers.com/faq/publication",
+      "https://www.iranicaonline.org/articles/journalism-i-qajar-period/",
+      "https://www.wipo.int/en/web/treaties/ip/wct/summary_wct",
+      "https://www.issn.org/centre/iran-islamic-republic-of-iran-republique-islamique-d/",
+      "https://editors.ca/publications/professional-editorial-standards/structural-editing/"
+    ],
+    "marketing": [
+      "Kotler & Keller, Marketing Management, 15th ed., chapters 1 and 3.",
+      "Kotler & Armstrong, Principles of Marketing, 17th Global ed., chapters 1 and 3.",
+      "https://www.monash.edu/business/marketing/marketing-dictionary/r/reminder-advertising"
+    ]
+  }
+}
