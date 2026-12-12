@@ -1,0 +1,25 @@
+{
+  "batchId": "exp-2026-12-12-math-stats-03",
+  "subject": "math_stats",
+  "ids": [
+    "q.k1392.196",
+    "q.k1392.198",
+    "q.k1392.199",
+    "q.k1393.32",
+    "q.k1393.33",
+    "q.k1393.36",
+    "q.k1393.39",
+    "q.k1393.40",
+    "q.k1393.41",
+    "q.k1393.43",
+    "q.k1393.44",
+    "q.k1393.45",
+    "q.k1393.51"
+  ],
+  "note": "۱۳ ردیف با محاسبهٔ کور و بازتولید node با کلید بانک هم‌خوان شدند و draft با verified=false نوشته شد. ۱۲ ردیف دیگر با دلیل در escalations.json گزارش شدند و draft ندارند. مطابق شکل بچ قبلی، verified=false و verifier=null؛ manifest زیرکلیدهای batch/date هم دارد تا با قرارداد خوانندهٔ موجود سازگار بماند.",
+  "batch": "exp-2026-12-12-math-stats-03",
+  "date": "2026-12-12",
+  "scope": "phase3_batches_by_subject.math_stats دستهٔ math_stats-03 (۲۵ شناسه)",
+  "rowsWritten": 13,
+  "verifiedCount": 0
+}

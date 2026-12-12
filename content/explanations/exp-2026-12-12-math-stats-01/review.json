@@ -1,0 +1,19 @@
+[
+  {
+    "id": "q.k1392.162",
+    "verdict": "accept",
+    "reasons": [
+      "متن و گزینه‌ها از bank-official_traced_arshad.json خوانده شد؛ correctOption بانک ۰ و answerOption پیش‌نویس ۱ هم‌خوان است.",
+      "کلید سرور در client-bank-keys.server.ts برابر ۰ است و با کلید رسمی بانک توافق دارد.",
+      "حل مستقل با Node بازتولید شد: f(x)=(√(1+x)−1)²؛ فقط گزینهٔ x+۲√x هر دو ترکیب f(g(y))=y و g(f(x))=x را با خطای صفر برقرار می‌کند و سه گزینهٔ دیگر رد شدند.",
+      "منبع OpenStax بخش ۱۰٫۱ با webfetch باز شد؛ گام‌های جای‌گذاری، جابه‌جایی، حل و وارسی ترکیب دقیقاً همان روش پیش‌نویس است.",
+      "تحلیل هر چهار گزینه اختصاصی است و استدلال علامت و دامنه (x≥۰) درست است؛ validity=official با کلید رسمی هم‌خوان است."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/intermediate-algebra-2e/pages/10-1-finding-composite-and-inverse-functions",
+        "opened": true
+      }
+    ]
+  }
+]

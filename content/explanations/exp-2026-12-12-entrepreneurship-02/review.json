@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q.k1392.146",
+    "verdict": "reject",
+    "reasons": [
+      "validity نامعتبر: derived_needs_review؛ قرارداد validity معتبر (official/derived_verified) می‌خواهد",
+      "صفحهٔ DOI فقط فرادادهٔ مقاله را برگرداند و متن پشتیبان ادعای میانجی ادراک فرصت در خروجی بازشده دیده نشد",
+      "حل کور و کلید: گزینهٔ ۳ (correctOption 2) درست بود اما ردیف به‌خاطر validity رد می‌شود"
+    ],
+    "checkedSources": [
+      {
+        "url": "https://doi.org/10.1007/s11187-008-9136-8",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1392.152",
+    "verdict": "reject",
+    "reasons": [
+      "validity نامعتبر: derived_needs_review",
+      "منبع PDF با webfetch خوانده نشد (unsupported content type)؛ پشتیبانی مستقیم زیرعنوان‌های ابداعی/تقلیدی در خروجی بازشده قابل سنجش نبود",
+      "حل کور و کلید: گزینهٔ ۴ (correctOption 3) درست بود اما ردیف رد می‌شود"
+    ],
+    "checkedSources": [
+      {
+        "url": "https://economicstrategy.org/wp-content/uploads/2014/01/Baumol-Entrepreneurship_Chapter1-1993.pdf",
+        "opened": false
+      }
+    ]
+  },
+  {
+    "id": "q.k1392.157",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور: مخاطره‌پذیری؛ مطابق correctOption 0 و answerOption 1",
+      "متن میل سه جزء profit را interest/insurance/wages of superintendence می‌داند و جبران خطر را جدا از دستمزد نظارت می‌کند؛ ادعا دقیقاً پشتیبانی می‌شود",
+      "هفت بخش کامل، optionAnalysis چهارتایی و بالای ۱۲ نویسه، متن بالای ۳۲۰ نویسه، validity=derived_verified"
+    ],
+    "checkedSources": [
+      {
+        "url": "https://en.wikisource.org/wiki/Principles_of_Political_Economy_%28J.S._Mill%2C_1871%29%2C_vol._1/Book_II%2C_Chapter_XV",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1392.159",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور: مسؤولیت‌پذیری جزو سه نیاز نیست؛ مطابق correctOption 3 و answerOption 4",
+      "صفحهٔ دانشگاه پنسیلوانیا سه نیاز affiliation/power/achievement مک‌کللند را صریح می‌آورد؛ مسؤولیت‌پذیری در آن‌ها نیست",
+      "هفت بخش کامل، optionAnalysis چهارتایی و بالای ۱۲ نویسه، متن بالای ۳۲۰ نویسه، validity=derived_verified"
+    ],
+    "checkedSources": [
+      {
+        "url": "https://courses.worldcampus.psu.edu/welcome/psych484/lesson02_08.html",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.209",
+    "verdict": "reject",
+    "reasons": [
+      "validity نامعتبر: derived_needs_review",
+      "صفحهٔ DOI فقط فرادادهٔ مقالهٔ Hannan-Freeman را برگرداند و متن پشتیبان «عمل ورود» دیده نشد",
+      "حل کور و کلید: گزینهٔ ۴ (correctOption 3) درست بود اما ردیف به‌خاطر validity رد می‌شود"
+    ],
+    "checkedSources": [
+      {
+        "url": "https://doi.org/10.1086/226424",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.212",
+    "verdict": "reject",
+    "reasons": [
+      "validity نامعتبر: derived_needs_review",
+      "صفحهٔ DOI فقط فرادادهٔ مقالهٔ Judge را برگرداند و فهرست چهار جزء هستهٔ خودارزیابی دیده نشد",
+      "حل کور و کلید: گزینهٔ ۱ (correctOption 0) درست بود اما ردیف به‌خاطر validity رد می‌شود"
+    ],
+    "checkedSources": [
+      {
+        "url": "https://doi.org/10.1037//0021-9010.83.1.17",
+        "opened": true
+      }
+    ]
+  }
+]

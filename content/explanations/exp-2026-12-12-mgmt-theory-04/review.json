@@ -1,0 +1,184 @@
+[
+  {
+    "id": "q.k1396.86",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور آینده‌نگر/پیشخور با کلید بانک و سرور (correctOption=0) منطبق است؛ منبع بازشده اقدام پیش‌دستانه پیش از اثر انحراف را صریح پشتیبانی می‌کند؛ ساختار هفت‌بخشی و طول متن معتبر است."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://control.com/textbook/basic-process-control-strategies/feedforward-control/",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1396.87",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور بوم‌شناسی جمعیت با کلید منطبق است اما URL مقالهٔ ۱۹۷۷ با ۴۰۳ باز نشد و پشتیبانی صفحه قابل راستی‌آزمایی نیست."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://www.journals.uchicago.edu/doi/10.1086/226424",
+        "opened": false
+      }
+    ]
+  },
+  {
+    "id": "q.k1396.88",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور هم‌پایانی با کلید منطبق است اما PDF ایولس با webfetch باز نشد (unsupported) و شاهد قابل راستی‌آزمایی نیست."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://www.eolss.net/Sample-Chapters/C02/E6-46-01-02.pdf",
+        "opened": false
+      }
+    ]
+  },
+  {
+    "id": "q.k1396.89",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور تولید فرایندی با کلید منطبق است اما PDF جلسة NPTEL با webfetch باز نشد و ادعای ساختار شل‌تر قابل راستی‌آزمایی نیست."
+    ],
+    "checkedSources": [
+      {
+        "url": "http://www.digimat.in/nptel/courses/video/110107151/lec16.pdf",
+        "opened": false
+      }
+    ]
+  },
+  {
+    "id": "q.k1396.90",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور چندلر با کلید منطبق است اما صفحه DOI فقط مشخصات کتاب‌شناختی بررسی را نشان داد و گزارهٔ «ساختار از استراتژی پیروی می‌کند» را صریح پشتیبانی نمی‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://doi.org/10.2307/2550822",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1396.91",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور ستاد پشتیبانی با کلید منطبق است اما صفحه DOI مینتزبرگ فقط مشخصات مقاله را نشان داد و نقش کلیدی ستاد پشتیبانی در ادهوکراسی در آن اثبات نشد."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://doi.org/10.1287/mnsc.26.3.322",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1396.94",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور خوشه‌ای با کلید بانک و سرور منطبق است؛ صفحهٔ بازشدهٔ دانشگاه اکلاهما تعریف چهار شبکهٔ دیویس و خوشه‌ای را صریح پشتیبانی می‌کند؛ ساختار و طول متن معتبر است."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://open.library.okstate.edu/orgcomm/chapter/5-3-informal-communication-networks/",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1396.95",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور ساختار ماشینی با کلید منطبق است اما URL درج‌شده DOI مینتزبرگ فقط مشخصات مقاله است و جدول اقتضایی دفت/رابینز برای ترکیب اندازه بزرگ+محیط ساده+فناوری تکراری را پشتیبانی نمی‌کند؛ validity=derived_verified بدون صفحهٔ پشتیبان کافی."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://doi.org/10.1287/mnsc.26.3.322",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1397.81",
+    "verdict": "reject",
+    "reasons": [
+      "ناسازگاری کلید: draft گزینهٔ ۱ دارد اما بانک و کلید سرور correctOption=3 (تفکیک عمودی زیاد) ثبت کرده‌اند؛ answerOption==key+1 برقرار نیست و validity=official با کلید رسمی سازگار نیست."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://sloanreview.mit.edu/article/integrating-the-enterprise/",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.phd2162.1397.126D.28",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور زیاد-زیاد با کلید منطبق است؛ صفحهٔ CLS بازشده سبک فروش/متقاعدکننده را صریحاً high task و high relationship تعریف می‌کند؛ ساختار و طول متن معتبر است."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://situational.com/blog/what-is-a-selling-leadership-style/",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.phd2162.1397.126D.29",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور یادگیری و رشد با کلید منطبق است اما PDF کاربرگ هاروارد با webfetch باز نشد و شاخص سیستم‌های اطلاعاتی قابل راستی‌آزمایی نیست."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://www.hbs.edu/ris/Publication%20Files/10-074_0bf3c151-f82b-4592-b885-cdde7f5d97a6.pdf",
+        "opened": false
+      }
+    ]
+  },
+  {
+    "id": "q.phd2162.1397.126D.30",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور سازگاری با کلید منطبق است اما صفحه DOI فقط عنوان و مشخصات مقالهٔ AGIL را نشان داد و تعریف جذب منابع از محیط را صریح پشتیبانی نمی‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://doi.org/10.4057/jsr.30.2_2",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.phd2162.1397.126D.31",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور اشراق با کلید منطبق است؛ مقالهٔ PMC بازشده مدل چهارمرحله‌ای والاس و ظهور لحظه‌ای ایده در Illumination را پشتیبانی می‌کند؛ ساختار و طول متن معتبر است."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3990058/",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.phd2162.1397.126D.32",
+    "verdict": "reject",
+    "reasons": [
+      "حل کور آسیب‌پذیری با کلید منطبق است اما PDF ماتریس TOWS با ۴۰۳ باز نشد و نگاشت تهدید-قوت به آسیب‌پذیری قابل راستی‌آزمایی نیست."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://www.thebrokeronline.eu/fac_staff/weihrichh/docs/tows.pdf",
+        "opened": false
+      }
+    ]
+  }
+]

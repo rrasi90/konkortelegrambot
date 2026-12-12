@@ -1,0 +1,171 @@
+[
+  {
+    "id": "q.k1392.196",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: انتگرال ۱ تا ۹ برابر ۰/۵؛ کلید بانک و سرور ۳ (گزینه ۴)؛ منبع OpenStax 5.1 مساحت زیر چگالی را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-1-continuous-probability-functions",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1392.198",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: 52±1.96*16/20=(50.432,53.568)؛ کلید ۰؛ منبع OpenStax 8.1 بازه اطمینان میانگین را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/8-1-a-single-population-mean-using-the-normal-distribution",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1392.199",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: 15/sqrt(250/20+300/25)=3.03 گرد به ۳؛ کلید ۲؛ منبع OpenStax 10.2 آماره تفاضل دو میانگین را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/10-2-two-population-means-with-known-standard-deviations",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.32",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node/نمونه عددی: عبارت صفر؛ کلید ۰؛ ProofWiki Corollary 1 مستقیماً Σ(xi-xbar)^2=Σxi^2-n xbar^2 را می‌دهد."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://proofwiki.org/wiki/Sum_of_Squared_Deviations_from_Mean",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.33",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: میانگین x با مراکز دسته 51.75 و U=(51.75-51)/4=0.1875؛ کلید ۳؛ منبع میانگین داده‌ها را پشتیبانی می‌کند (غیرمستقیم برای مراکز دسته)."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://mathbyfirstprinciples.org/algebra-2/probability-and-statistics/data-and-distributions/",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.36",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: بیز با پیشین ۱/۳ و ۲/۳ برابر 35/67؛ کلید ۱؛ صفحه Bayes Theorem فرمول و روش را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://slcc.pressbooks.pub/engr2550textbook/chapter/3-7-bayes-theorem/",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.39",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: مجموع C*2^x/x!=C*e^2=1 پس C=e^-2؛ کلید ۲؛ OpenStax 4.6 فرمول پواسون μ^x e^-μ/x! را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-6-poisson-distribution",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.40",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: z=-1.8 و 1-0.036=0.964؛ کلید ۳؛ OpenStax 7.1 قضیه حد مرکزی و خطای استاندارد را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.41",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: -3±1.96*2=(-6.92,0.92)؛ کلید ۱؛ OpenStax 10.2 توزیع تفاضل میانگین‌ها را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/10-2-two-population-means-with-known-standard-deviations",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.43",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node با مجموعه آزمایشی: نتیجه B؛ کلید ۲؛ Sundstrom Theorem 5.20 قانون دمورگان و A-B=A∩B^c را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://math.libretexts.org/Bookshelves/Mathematical_Logic_and_Proof/Book%3A_Mathematical_Reasoning__Writing_and_Proof_(Sundstrom)/05%3A_Set_Theory/5.03%3A_Properties_of_Set_Operations",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.44",
+    "verdict": "reject",
+    "reasons": [
+      "پاسخ عددی درست است (روی (-∞,-4] تابع 8/x و یک‌به‌یک) اما منبع Clark Floor/Ceiling هیچ پشتیبانی از قدرمطلق/شکستن علامت یا معکوس‌پذیری ندارد؛ صفحه نامرتبط با ادعای اصلی پس reject."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Clark)/01%3A_Chapters/04%3A_The_Floor_and_Ceiling_of_a_Real_Number",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.45",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node: f(7)=-3.5 و f(-3.5)=9/4؛ کلید ۳؛ Clark تعریف تابع جزء صحیح [x]=بزرگ‌ترین صحیح ≤x را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Clark)/01%3A_Chapters/04%3A_The_Floor_and_Ceiling_of_a_Real_Number",
+        "opened": true
+      }
+    ]
+  },
+  {
+    "id": "q.k1393.51",
+    "verdict": "accept",
+    "reasons": [
+      "حل کور node عددی و تحلیلی: عبارت=2sin^2x و مشتق در π/12 برابر ۱؛ کلید ۲؛ OpenStax Calculus 3.5 مشتق‌های سینوس/کسینوس/تانژانت را پشتیبانی می‌کند."
+    ],
+    "checkedSources": [
+      {
+        "url": "https://openstax.org/books/calculus-volume-1/pages/3-5-derivatives-of-trigonometric-functions",
+        "opened": true
+      }
+    ]
+  }
+]
