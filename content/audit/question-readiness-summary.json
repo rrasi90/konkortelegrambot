@@ -6,9 +6,9 @@
         "answer_conflict": 3,
         "answer_incorrect_or_invalid": 15,
         "answer_unverified": 60,
-        "complete": 657,
+        "complete": 658,
         "explanation_incorrect_or_conflicting": 0,
-        "explanation_insufficient": 1077,
+        "explanation_insufficient": 1076,
         "explanation_missing": 27,
         "missing_answer": 0,
         "not_measurable": 0,
@@ -18,9 +18,9 @@
         "answer_conflict": 3,
         "answer_incorrect_or_invalid": 17,
         "answer_unverified": 4,
-        "complete": 588,
+        "complete": 606,
         "explanation_incorrect_or_conflicting": 0,
-        "explanation_insufficient": 3816,
+        "explanation_insufficient": 3798,
         "explanation_missing": 52,
         "missing_answer": 0,
         "not_measurable": 0,
@@ -43,8 +43,8 @@
       "1391": {
         "answer_conflict": 1,
         "answer_incorrect_or_invalid": 4,
-        "complete": 79,
-        "explanation_insufficient": 236,
+        "complete": 80,
+        "explanation_insufficient": 235,
         "total": 320
       },
       "1392": {
@@ -56,8 +56,8 @@
       },
       "1393": {
         "answer_incorrect_or_invalid": 3,
-        "complete": 31,
-        "explanation_insufficient": 261,
+        "complete": 32,
+        "explanation_insufficient": 260,
         "total": 295
       },
       "1394": {
@@ -84,36 +84,36 @@
       "1397": {
         "answer_incorrect_or_invalid": 1,
         "answer_unverified": 1,
-        "complete": 116,
-        "explanation_insufficient": 338,
+        "complete": 120,
+        "explanation_insufficient": 334,
         "total": 456
       },
       "1398": {
         "answer_unverified": 1,
-        "complete": 74,
-        "explanation_insufficient": 381,
+        "complete": 78,
+        "explanation_insufficient": 377,
         "total": 456
       },
       "1399": {
         "answer_incorrect_or_invalid": 3,
         "answer_unverified": 1,
-        "complete": 171,
-        "explanation_insufficient": 279,
+        "complete": 172,
+        "explanation_insufficient": 278,
         "explanation_missing": 2,
         "total": 456
       },
       "1400": {
         "answer_unverified": 2,
-        "complete": 46,
-        "explanation_insufficient": 367,
+        "complete": 52,
+        "explanation_insufficient": 361,
         "explanation_missing": 41,
         "total": 456
       },
       "1401": {
         "answer_incorrect_or_invalid": 2,
         "answer_unverified": 2,
-        "complete": 56,
-        "explanation_insufficient": 396,
+        "complete": 58,
+        "explanation_insufficient": 394,
         "total": 456
       },
       "1402": {
@@ -155,28 +155,28 @@
     "examQuestions": 6319,
     "explanationDefectCounts": {
       "explanation_empty": 79,
-      "explanation_is_key_provenance": 4817,
-      "explanation_no_option_analysis": 5251,
-      "explanation_no_reasoning": 3384,
+      "explanation_is_key_provenance": 4798,
+      "explanation_no_option_analysis": 5232,
+      "explanation_no_reasoning": 3369,
       "explanation_not_measurable": 55
     },
     "explanationKindCounts": {
       "absent": 79,
-      "key_provenance": 4817,
+      "key_provenance": 4798,
       "not_in_bank": 55,
       "partial": 60,
       "shallow": 391,
-      "structured": 1294
+      "structured": 1313
     },
-    "healthyQuestions": 1245,
+    "healthyQuestions": 1264,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 5074,
+    "problemQuestions": 5055,
     "rubricCounts": {
       "0": 79,
-      "1": 5208,
+      "1": 5189,
       "2": 60,
-      "3": 1294,
+      "3": 1313,
       "unscored": 55
     },
     "rubricNote": "صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.",
@@ -185,9 +185,9 @@
       "answer_conflict": 6,
       "answer_incorrect_or_invalid": 32,
       "answer_unverified": 64,
-      "complete": 1245,
+      "complete": 1264,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 4893,
+      "explanation_insufficient": 4874,
       "explanation_missing": 79,
       "missing_answer": 0,
       "not_measurable": 0,
