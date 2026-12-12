@@ -1,0 +1,193 @@
+{
+  "schema": "exam-key-evidence-v1",
+  "batchId": "exp-2026-12-12-math-stats-02",
+  "createdAt": "2026-12-12",
+  "policy": "این ردیف‌ها از محاسبهٔ مستقل و بازآزمایی عددی آمده‌اند، نه از حافظه و نه از کلید رسمی. هر مقدار دو بار و با روش دوم تأیید شد. هیچ کلیدی تغییر نکرد و هیچ سؤالی حذف نشد. دو موردی که در گذر اول تعارض به نظر می‌رسید با محاسبهٔ دقیق‌تر اصلاح شد و در همین فایل به‌عنوان خطای محاسبهٔ من ثبت شده است.",
+  "questions": [
+    {
+      "id": "q.k1392.177",
+      "reviewedCorrectOption": 2,
+      "disposition": "unresolved_after_research",
+      "rationale": "تابع z = ln(x²+2y²) + (x+y)/(x−y) است. جملهٔ لگاریتم با رابطهٔ اویلر برای چندجمله‌ای همگن درجهٔ ۲ مقدار ۲ می‌دهد و جملهٔ کسری چون نسبت دو عبارت همگن درجهٔ ۱ است مقدار صفر می‌دهد. پس مجموع در هر نقطه، از جمله (۱،۲)، برابر ۲ است، نه ۴. محاسبهٔ مشتق‌های جزئی در همان نقطه: zx = −۳٫۷۷۷۸ و zy = ۲٫۸۸۸۹ که x·zx + y·zy = ۲ می‌شود. بازآزمایی عددی با مشتق مرکزی هم ۲٫۰۰۰۰۰۰۰۰ داد. کلید رسمی و بانک گزینهٔ ۳ یعنی «۴» را ثبت کرده‌اند.",
+      "evidence": [
+        "derivation: d/dx ln(x^2+2y^2) part contributes 2 by Euler on homogeneous degree 2",
+        "derivation: (x+y)/(x-y) is homogeneous degree 0 -> contributes 0",
+        "numeric: x*zx + y*zy = 2.00000000 at (1,2)"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1392.179",
+      "reviewedCorrectOption": null,
+      "disposition": "question_defective",
+      "rationale": "در نقطهٔ (۱،−۱) مشتق‌های جزئی z = x²y + arctan(y/x) برابر zx = −۱٫۵ و zy = ۱٫۵ است، پس dz = −۱٫۵dx + ۱٫۵dy یعنی (۳/۲)(dy − dx). هیچ‌یک از چهار گزینه این عبارت نیست: گزینه‌ها (۲/۳)(dy−dx)، (۳/۲)(dx−dy)، (۱/۲)(۲dx−dy) و (۱/۲)(۲dy−dx) هستند. گزینهٔ درست یا در بازتایپ جابه‌جا شده یا ضریب آن اشتباه است.",
+      "evidence": [
+        "derivation: zx = 2xy - y/(x^2+y^2) = -2 + 1/2 = -1.5 at (1,-1)",
+        "derivation: zy = x^2 + x/(x^2+y^2) = 1 + 1/2 = 1.5",
+        "bank options: (2/3)(dy-dx), (3/2)(dx-dy), (1/2)(2dx-dy), (1/2)(2dy-dx)"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1392.183",
+      "reviewedCorrectOption": 1,
+      "disposition": "unresolved_after_research",
+      "rationale": "دستگاه همگن جواب غیرصفر دارد اگر و تنها اگر دترمینان صفر شود. دترمینان ماتریس ضرایب برابر a−1 است، پس تنها a=1 شرط را برآورده می‌کند. با جای‌گذاری مستقیم: det(1)=0، det(2)=1، det(3)=2 و det(4)=3. کلید رسمی و بانک گزینهٔ ۴ یعنی a=4 را ثبت کرده‌اند که دترمینان را ۳ می‌کند و جواب یکتا می‌دهد.",
+      "evidence": [
+        "derivation: det = a - 1",
+        "numeric: det(1)=0, det(2)=1, det(3)=2, det(4)=3"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1392.184",
+      "reviewedCorrectOption": 2,
+      "disposition": "unresolved_after_research",
+      "rationale": "سطر دوم ماتریس دو برابر سطر اول و سطر سوم منهای سطر اول است، پس هر سه سطر به یک جهت وابسته‌اند و رتبه ۱ است. کهاد ۲×۲ هم صفر است. کلید رسمی و بانک گزینهٔ ۳ یعنی رتبهٔ ۲ را ثبت کرده‌اند.",
+      "evidence": [
+        "derivation: row2 = 2*row1, row3 = -1*row1",
+        "derivation: 2x2 minor det = 0"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1392.191",
+      "reviewedCorrectOption": 3,
+      "disposition": "unresolved_after_research",
+      "rationale": "از ۷۲۰ جایگشت شش‌رقمی، زوج‌های مرتب (اول، آخر) با مجموع ۷ عبارت‌اند از (۱،۶)، (۲،۵)، (۳،۴) و برعکس‌هایشان، یعنی ۶ حالت، و برای هر حالت ۴! = ۲۴ جایگشت باقی می‌ماند. پس ۱۴۴ حالت مطلوب از ۷۲۰ یعنی ۱/۵. شمارش کامل با برنامه هم ۱۴۴ از ۷۲۰ را تأیید کرد. کلید رسمی و بانک گزینهٔ ۲ یعنی ۱/۶ را ثبت کرده‌اند.",
+      "evidence": [
+        "derivation: 6 ordered pairs * 4! = 144",
+        "numeric: brute force over all 720 permutations gives 144/720 = 1/5"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1392.193",
+      "reviewedCorrectOption": null,
+      "disposition": "question_defective",
+      "rationale": "با جدول توأم داده‌شده: E[X]=۲٫۳، E[Y]=۳٫۹۵ و E[XY]=۹٫۵۵، پس کوواریانس ۰٫۴۶۵ است. هیچ‌یک از گزینه‌ها (۰٫۴، ۰٫۲، ۰٫۴۴، ۰٫۵) این عدد نیست، هرچند ۰٫۴۴ نزدیک‌ترین است. با مقادیر گردشده احتمالاً ۰٫۴۴ در نظر گرفته شده، ولی با دادهٔ دقیق جدول ۰٫۴۶۵ به دست می‌آید. پیش از داوری کلید، متن جدول باید بازبینی شود.",
+      "evidence": [
+        "derivation: EX=2.3 EY=3.95 EXY=9.55",
+        "derivation: cov = 9.55 - 2.3*3.95 = 0.465"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1393.31",
+      "reviewedCorrectOption": null,
+      "disposition": "question_defective",
+      "rationale": "داده‌های شاخه و برگ ۱۴ عدد است: ۴۱، ۴۱، ۴۲، ۴۴، ۴۸، ۵۲، ۵۲، ۵۳، ۵۵، ۵۶، ۶۱، ۶۴، ۶۵، ۶۹. میانه ۵۲٫۵ است. با حذف ۲۵ درصد از هر سر، ۳ یا ۴ داده از هر طرف حذف می‌شود و تفاضل میانه منهای میانگین پیراسته ۰٫۱۲۵− یا ۰٫۱۶۷− می‌شود، نه ۰٫۳. هیچ‌یک از گزینه‌ها (۰٫۱، ۰٫۲، ۰٫۳، ۰٫۴) با هیچ‌یک از دو قرائت ۲۵ درصد نمی‌خواند.",
+      "evidence": [
+        "derivation: n=14, median=52.5",
+        "derivation: trimmed mean (remove 3) = 52.625 -> diff -0.125",
+        "derivation: trimmed mean (remove 4) = 52.6667 -> diff -0.1667"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1393.56",
+      "reviewedCorrectOption": 2,
+      "disposition": "unresolved_after_research",
+      "rationale": "مساحت زیر y = x·ln x از ۱ تا e برابر است با [x²/2·ln x − x²/4] از ۱ تا e که (e²+1)/4 می‌شود، یعنی حدود ۲٫۰۹۷۳. گزینهٔ ۳ یعنی (۱/۲)(e²+1) حدود ۴٫۱۹۴۵ است که دو برابر مقدار درست است. کلید رسمی و بانک همان گزینهٔ ۳ را ثبت کرده‌اند.",
+      "evidence": [
+        "derivation: int_1^e x ln x dx = (e^2+1)/4",
+        "numeric: 2.09726402 vs option (1/2)(e^2+1) = 4.19452805"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1393.60",
+      "reviewedCorrectOption": 1,
+      "disposition": "unresolved_after_research",
+      "rationale": "دترمینان ماتریس ۴×۴ برابر −۲ است، پس ماتریس وارون‌پذیر و رتبه‌اش ۴ است. گزینه‌ها ۴، ۳، ۲ و ۱ هستند. کلید رسمی و بانک گزینهٔ ۳ یعنی رتبهٔ ۲ را ثبت کرده‌اند که با دترمینان ناصفر ناسازگار است.",
+      "evidence": [
+        "derivation: det = -2 != 0",
+        "derivation: invertible => rank 4"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1394.31",
+      "reviewedCorrectOption": 1,
+      "disposition": "unresolved_after_research",
+      "rationale": "با جبر مجموعه‌ها: A − B' = A ∩ B و B − A' = A ∩ B، پس اجتماعشان هم A ∩ B می‌شود. جدول ارزش چهار حالتی این را تأیید کرد: فقط حالت A=1 و B=1 مقدار ۱ می‌دهد. کلید رسمی و بانک گزینهٔ ۳ یعنی B ∪ A' را ثبت کرده‌اند که در حالت A=0 و B=1 نیز ۱ می‌دهد و نادرست است.",
+      "evidence": [
+        "derivation: A - B' = A n B ; B - A' = A n B",
+        "truth table: lhs is 1 only when A=1 and B=1"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1393.57",
+      "reviewedCorrectOption": null,
+      "disposition": "question_defective",
+      "rationale": "تعادل از 2x+6 = −x²+2x+18 به x²=12 و x=۲√۳≈۳٫۴۶ می‌رسد و قیمت تعادلی p=۲√۳+۶+... یعنی ۲x+6≈۱۲٫۹۳ است. مازاد مصرف‌کننده معادل انتگرال تقاضا منهای قیمت تعادلی از ۰ تا x تعادلی است که حدود ۱۵٫۷۱ می‌شود. گزینه‌ها ۵ ۱/۳، ۸ ۲/۳، ۱۱ و ۱۰ هستند و هیچ‌یک این مقدار نیست.",
+      "evidence": [
+        "derivation: 2x+6 = -x^2+2x+18 -> x^2=12 -> x=3.4641",
+        "derivation: p = 2(3.4641)+6 = 12.9282",
+        "derivation: CS = 15.7128"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "id": "q.k1393.38",
+      "reviewedCorrectOption": null,
+      "disposition": "question_defective",
+      "rationale": "تابع چگالی f(x)=x/64 روی بازهٔ (۰،۸) در کل بازه انتگرال ۰٫۵ می‌دهد، نه ۱؛ پس تابع چگالی معتبر نیست. حتی اگر همان ضابطه را بپذیریم E[X]=۸/۳≈۲٫۶۶۷ می‌شود که هیچ‌یک از گزینه‌ها (۰٫۸۴، ۴٫۲، ۰٫۲۸، ۴٫۴) نیست. با ضابطهٔ درست x/32 مقدار E[X]=۱۶/۳≈۵٫۳۳ می‌شد که آن هم در گزینه‌ها نیست. صورت سؤال یا ضریب چگالی غلط دارد یا گزینه‌ها بازتایپ ناقص‌اند.",
+      "evidence": [
+        "derivation: int_0^8 x/64 dx = 0.5 != 1",
+        "derivation: E[X] = 512/192 = 8/3"
+      ],
+      "confidence": "high",
+      "reviewer": "explanation-batch-2026-12-12",
+      "reviewedAt": "2026-12-12"
+    }
+  ],
+  "selfCorrections": [
+    {
+      "id": "q.k1393.36",
+      "note": "در گذر اول احتمال پسین را ۳۲/۶۷ خواندم، ولی محاسبهٔ دقیق بیز با P(ظرف اول)=۱/۳ مقدار ۳۵/۶۷ می‌دهد که همان کلید بانک است. این خطای محاسبهٔ من بود، نه نقص بانک. ثبت شد تا سابقهٔ بررسی شفاف بماند."
+    },
+    {
+      "id": "q.k1393.42",
+      "note": "ضریب اسپیرمن با رتبه‌های داده‌شده −۰٫۴ است، یعنی قدرمطلق ۰٫۴. گزینهٔ ۲ مقدار «۰٫۴» را دارد و کلید همان است. تنها اختلاف، علامت است که در صورت سؤال ذکر نشده؛ این را نقص صورت سؤال نمی‌شمارم چون قدرمطلق ضریب خواسته شده است."
+    }
+  ],
+  "summary": {
+    "examined": 50,
+    "independentComputationCompleted": 45,
+    "matchesKey": 31,
+    "conflictsWithKey": 7,
+    "noOptionMatches": 5,
+    "selfCorrection": 2,
+    "notComputed": 5,
+    "dispositions": {
+      "unresolved_after_research": 7,
+      "question_defective": 5
+    },
+    "reconciliation": "۳۱ + ۷ + ۵ + ۲ + ۵ = ۵۰",
+    "note": "پنجاه شناسه بررسی شد. برای چهل‌وپنج ردیف محاسبهٔ مستقل کامل شد: سی‌ویک با کلید و جدول رسمی خواند، هفت تعارض واقعی کلید ماند و پنج صورت سؤال یا گزینه معیوب بود که هیچ گزینه‌ای پاسخ درست را ندارد. دو ردیف خطای محاسبهٔ من بود و شفاف در selfCorrections ثبت شد. پنج ردیف محاسبه‌اش ناتمام ماند و در بستهٔ بعدی ادامه می‌یابد."
+  }
+}
