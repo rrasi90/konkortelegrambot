@@ -217,6 +217,7 @@ const disputedIds = new Set(Array.isArray(keyStatus.disputed) ? keyStatus.disput
 const ADJUDICATION_FILES = [
   'adjudicated-docx-conflicts-2026-12-01.json',
   'adjudicated-keys-2026-12-07.json',
+  'adjudication-ledger-20261212.json',
 ];
 const adjudicationById = new Map();
 for (const ADJUDICATION_FILE of ADJUDICATION_FILES) {

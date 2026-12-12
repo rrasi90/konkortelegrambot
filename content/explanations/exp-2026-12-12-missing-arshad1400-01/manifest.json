@@ -1,0 +1,9 @@
+{
+  "batch": "exp-2026-12-12-missing-arshad1400-01",
+  "date": "2026-12-12",
+  "scope": "arshad 1400 explanation_missing q.k1400.226-q.k1400.295 + q.k1405.244",
+  "rowsWritten": 11,
+  "ids": ["q.k1400.230", "q.k1400.237", "q.k1400.239", "q.k1400.256", "q.k1400.257", "q.k1400.259", "q.k1400.261", "q.k1400.285", "q.k1400.287", "q.k1400.291", "q.k1405.244"],
+  "note": "۹ ردیف با بازبینی مستقل تأیید شد (verified=true، verifier=independent-review-20261212)؛ q.k1400.230 و q.k1400.259 رد شدند و verified=false ماندند. جزئیات در review.json. correctOption field absent in bank rows for this scope; answerOption = storedAnswer (audit, 0-based) + 1, cross-checked.",
+  "excluded": "See final report: remaining 31 ids excluded for insufficient opened S1/S2 evidence or ambiguous/classification-dependent keys."
+}

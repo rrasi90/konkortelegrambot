@@ -32,6 +32,7 @@ interface BankRow {
 const ledgerItems = [
   ...(readJson('content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json') as { items: LedgerItem[] }).items,
   ...(readJson('content/exam-key-evidence/adjudicated-keys-2026-12-07.json') as { items: LedgerItem[] }).items,
+  ...(readJson('content/exam-key-evidence/adjudication-ledger-20261212.json') as { items: LedgerItem[] }).items,
 ];
 const ledgerById = new Map(ledgerItems.map((item) => [item.id, item]));
 const ledger = { items: [...ledgerById.values()] };
@@ -62,7 +63,7 @@ describe('اعمال گزارش بازداوری روی بانک محتوایی'
       expect(row!.correctOption, item.id).toBe(Number(item.reviewedCorrectOption) - 1);
       // توضیح یا از قالب دفتر ۲۰۲۶-۱۲-۰۱ است یا متن آموزشی اختصاصی دفتر تازه؛
       // در هر دو حالت باید صریحاً بگوید کلید رسمی نیست.
-      expect(row!.explanation, item.id).toMatch(/کلید بازداوری ۲۰۲۶-۱۲-۰۱|پاسخ:/);
+      expect(row!.explanation, item.id).toMatch(/کلید بازداوری ۲۰۲۶-۱۲-۰۱|پاسخ:|یادداشت بازداوری/);
       expect(row!.explanation, item.id).toContain('رسمی');
     }
   });

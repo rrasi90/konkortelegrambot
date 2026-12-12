@@ -83,6 +83,30 @@ for (const rel of BANK_FILES) {
   for (const row of file.questions) bankRows.set(row.id, { file: rel, row });
 }
 
+/**
+ * کلید سمت سرور منبع حقیقت تصحیح است. بعضی ردیف‌های بانک عمداً `correctOption`
+ * ندارند (کلید فقط در رجیستری سرور نگه داشته می‌شود). بدون این خواندن، مقایسه
+ * آن ردیف‌ها با «گزینهٔ ۱» انجام می‌شد و batch سالم رد می‌شد.
+ */
+const serverKeysSource = readFileSync(
+  join(root, 'apps/worker/src/data/client-bank-keys.server.ts'),
+  'utf8',
+);
+const serverKeyById = new Map<string, number>();
+for (const match of serverKeysSource.matchAll(
+  /\{ id: "([^"]+)", bank: "[^"]+", correctOption: (\d+)/g,
+)) {
+  serverKeyById.set(match[1], Number(match[2]));
+}
+
+/** کلید معتبر هر ردیف: اول بانک، بعد رجیستری سرور، وگرنه null. */
+function authoritativeKey(row: BankRow): number | null {
+  if (typeof row.correctOption === 'number' && Number.isInteger(row.correctOption)) {
+    return row.correctOption;
+  }
+  return serverKeyById.get(row.id) ?? null;
+}
+
 function composeExplanation(row: DraftRow): string {
   const optionLines = row.parts.optionAnalysis
     .map((line, index) => `گزینهٔ ${index + 1}: ${line.trim()}`)
@@ -112,13 +136,23 @@ const batchDirs = existsSync(EXPLANATION_ROOT)
 if (batchDirs.length === 0) errors.push('هیچ batchی برای اعمال پیدا نشد.');
 
 for (const batchId of batchDirs) {
-  const draftPath = join(EXPLANATION_ROOT, batchId, 'draft.jsonl');
-  if (!existsSync(draftPath)) {
+  const draftDir = join(EXPLANATION_ROOT, batchId);
+  const draftPath = join(draftDir, 'draft.jsonl');
+  // بعضی batchهای بزرگ در چند بخش نوشته می‌شوند (draft.part1.jsonl، …). قاعدهٔ
+  // اعتبارسنجی یکی است؛ فقط محل خواندن ردیف‌ها فرق می‌کند.
+  const partPaths = existsSync(draftDir)
+    ? readdirSync(draftDir)
+        .filter((name) => /^draft\.part\d+\.jsonl$/.test(name))
+        .sort()
+        .map((name) => join(draftDir, name))
+    : [];
+  const sourcePaths = existsSync(draftPath) ? [draftPath] : partPaths;
+  if (sourcePaths.length === 0) {
     errors.push(`${batchId}: draft.jsonl پیدا نشد.`);
     continue;
   }
-  const lines = readFileSync(draftPath, 'utf8')
-    .split(/\r?\n/)
+  const lines = sourcePaths
+    .flatMap((path) => readFileSync(path, 'utf8').split(/\r?\n/))
     .map((line) => line.trim())
     .filter(Boolean);
   if (lines.length === 0) errors.push(`${batchId}: draft خالی است.`);
@@ -147,9 +181,14 @@ for (const batchId of batchDirs) {
       errors.push(`${where}: شمارهٔ گزینه ${row.answerOption} بیرون از ۱..${options.length} است.`);
       continue;
     }
-    if (bank.row.correctOption !== row.answerOption - 1) {
+    const key = authoritativeKey(bank.row);
+    if (key === null) {
+      errors.push(`${where}: ${row.id} کلید بانک یا سرور ندارد؛ پاسخ قابل بررسی نیست.`);
+      continue;
+    }
+    if (key !== row.answerOption - 1) {
       errors.push(
-        `${where}: پاسخ draft (${row.answerOption}) با کلید بانک (${(bank.row.correctOption ?? 0) + 1}) نمی‌خواند.`,
+        `${where}: پاسخ draft (${row.answerOption}) با کلید معتبر (${key + 1}) نمی‌خواند.`,
       );
       continue;
     }

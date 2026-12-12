@@ -1,0 +1,46 @@
+{
+  "batch": "exp-2026-12-12-missing-mix-01",
+  "date": "2026-12-12",
+  "scope": "explanation_missing: q.k1402.226-230, q.k1402.256-260, q.phd2162.1399.125D.16-17, q.phd2162.1404.950A.1-14",
+  "rowsWritten": 23,
+  "ids": [
+    "q.k1402.226",
+    "q.k1402.227",
+    "q.k1402.228",
+    "q.k1402.229",
+    "q.k1402.230",
+    "q.k1402.256",
+    "q.k1402.257",
+    "q.k1402.258",
+    "q.k1402.259",
+    "q.k1402.260",
+    "q.phd2162.1399.125D.16",
+    "q.phd2162.1399.125D.17",
+    "q.phd2162.1404.950A.1",
+    "q.phd2162.1404.950A.11",
+    "q.phd2162.1404.950A.12",
+    "q.phd2162.1404.950A.13",
+    "q.phd2162.1404.950A.14",
+    "q.phd2162.1404.950A.2",
+    "q.phd2162.1404.950A.3",
+    "q.phd2162.1404.950A.4",
+    "q.phd2162.1404.950A.7",
+    "q.phd2162.1404.950A.8",
+    "q.phd2162.1404.950A.9"
+  ],
+  "note": "Merged preserved part1/part2 rows with 7 newly authored 950A rows (7,8,9,11,12,13,14); all verified=false pending independent review.",
+  "excluded": [
+    {
+      "id": "q.phd2162.1404.950A.5",
+      "reason": "blind solve gives option2 (actions must reflect collective belief) but published key/bank key is option4; conflict unresolved, row withheld"
+    },
+    {
+      "id": "q.phd2162.1404.950A.6",
+      "reason": "blind solve gives option4 but published key/bank key is option3; conflict unresolved, row withheld"
+    },
+    {
+      "id": "q.phd2162.1404.950A.10",
+      "reason": "figure defining point F placement is referenced in stem but not available in bank text; rope-burning intervals cannot be derived reliably, row withheld"
+    }
+  ]
+}

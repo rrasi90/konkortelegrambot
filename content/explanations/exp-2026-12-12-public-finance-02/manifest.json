@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "batchId": "exp-2026-12-12-public-finance-02",
+  "createdAt": "2026-12-12",
+  "baseRef": "main",
+  "title": "مالیه عمومی ۱۳۹۲ و ۱۳۹۳: توضیح‌های تأییدشده با شاهد بازشده",
+  "requestedCount": 25,
+  "selectedCount": 25,
+  "draftCount": 22,
+  "verifiedCount": 0,
+  "escalatedCount": 3,
+  "selectionRule": "بیست‌وپنج شناسه دسته public_finance-02 از صف explanation-work-queue به ترتیب سال و شماره.",
+  "draftIds": [
+    "q.k1392.85",
+    "q.k1392.87",
+    "q.k1392.88",
+    "q.k1392.89",
+    "q.k1392.90",
+    "q.k1392.91",
+    "q.k1392.92",
+    "q.k1392.93",
+    "q.k1392.95",
+    "q.k1392.96",
+    "q.k1392.97",
+    "q.k1392.98",
+    "q.k1392.99",
+    "q.k1393.101",
+    "q.k1393.102",
+    "q.k1393.103",
+    "q.k1393.104",
+    "q.k1393.105",
+    "q.k1393.106",
+    "q.k1393.108",
+    "q.k1393.109",
+    "q.k1393.110"
+  ],
+  "escalated": [
+    {
+      "id": "q.k1392.86",
+      "reason": "شاهد بازشده اختصاصی برای گزاره‌های اقتصاد اسلامی و رابطه مالیات با مخارج مصرفی پیدا نشد؛ کلید با حل کور می‌خواند اما منبع کافی نیست.",
+      "mySolve": "گزینه ۳",
+      "key": 2,
+      "sourceRefs": []
+    },
+    {
+      "id": "q.k1392.94",
+      "reason": "صورت سؤال نقطه چرخش منحنی تقاضا را مشخص نمی‌کند؛ با فرض چرخش حول نقطه تعادل نتیجه با کلید نمی‌خواند و با فرض دیگر می‌خواند. ابهام صورت سؤال مانع توضیح قطعی است.",
+      "mySolve": "وابسته به فرض چرخش؛ حول تعادل مازاد مصرف‌کننده افزایش می‌یابد",
+      "key": 0,
+      "sourceRefs": []
+    },
+    {
+      "id": "q.k1393.107",
+      "reason": "شاهد بازشده‌ای که فهرست عوامل ناهماهنگی برنامه و بودجه را بدهد پیدا نشد؛ بدون شاهد ردیف نوشته نشد.",
+      "mySolve": "گزینه ۳",
+      "key": 2,
+      "sourceRefs": []
+    }
+  ],
+  "sources": [
+    "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+    "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution",
+    "https://socialsci.libretexts.org/Bookshelves/Economics/Microeconomics/Principles_of_Microeconomics_(Curtis_and_Irvine)/02%3A_Responsiveness_and_the_Value_of_Markets/05%3A_Welfare_economics_and_externalities",
+    "https://nezamat.ir/post-25653/",
+    "https://www.gutenberg.org/files/61588/61588-h/61588-h.htm",
+    "https://jmk.ut.ac.ir/article_15928.html",
+    "https://www.cgie.org.ir/popup/fa/system/contentprint/8638",
+    "https://doi.org/10.1596/1813-9450-8589",
+    "https://doi.org/10.1787/241103736767",
+    "https://ravihesab.com/circulars/tasvibname/3300-39037",
+    "https://www.marxists.org/reference/archive/smith-adam/works/wealth-of-nations/book05/ch02b.htm",
+    "https://en.wikisource.org/wiki/Encyclop%C3%A6dia_Britannica,_Ninth_Edition/Taxation",
+    "https://www.richmondfed.org/publications/research/econ_focus/2017/q2/jargon_alert",
+    "https://www.solh.ir/regulation/7/993"
+  ]
+}

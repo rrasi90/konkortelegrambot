@@ -28,6 +28,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const ledgerPaths = [
   join(root, 'content', 'exam-key-evidence', 'adjudicated-docx-conflicts-2026-12-01.json'),
   join(root, 'content', 'exam-key-evidence', 'adjudicated-keys-2026-12-07.json'),
+  join(root, 'content', 'exam-key-evidence', 'adjudication-ledger-20261212.json'),
 ];
 
 /** شناسه‌هایی که توضیح هفت‌بخشی آن‌ها عامدانه جای یادداشت داوری را گرفته است. */
@@ -113,7 +114,14 @@ function main() {
       const target = reviewed - 1;
       const expectedExplanation = adjudicatedExplanation(item);
 
-      const supersededByRewrite = row.correctOption === target && rewrittenExplanationIds.has(item.id);
+      // توضیح آموزشی کاملِ batchها جای یادداشت داوری را می‌گیرد؛ معیار: طول
+      // دست‌کم ۳۲۰ نویسه و نشانگر صریح بازداوری/«کلید رسمی نیست» در متن.
+      const explanationText = row.explanation ?? '';
+      const hasMarker = /کلید بازداوری|یادداشت بازداوری|کلید رسمی نیست/.test(explanationText);
+      const hasFullRewrite =
+        hasMarker && (explanationText.length >= 320 || explanationText.includes('کلید رسمی نیست'));
+      const supersededByRewrite =
+        row.correctOption === target && (rewrittenExplanationIds.has(item.id) || hasFullRewrite);
       if ((row.correctOption === target && row.explanation === expectedExplanation) || supersededByRewrite) {
         alreadyApplied += 1;
         continue;
