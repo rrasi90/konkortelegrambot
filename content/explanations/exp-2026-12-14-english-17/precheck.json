@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-13T22:37:17.244Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 2045,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bounded_rationality",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65183,
+      "title": "Bounded rationality - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30536,
+      "title": "Critical chain project management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114698,
+      "title": "English grammar - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-business_transportation-01",
+  "subject": "business_transportation",
+  "queueBatch": "business_transportation-1",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1393.266",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 266,
+      "questionText": "بار شکسته فله چه نوع باری است؟",
+      "passage": null,
+      "options": [
+        "درون کانتینرها حمل می‌شود.",
+        "بسته‌بندی آن در هنگام حمل و نقل شکسته است.",
+        "از حالت فله به حالت بسته‌بندی تغییر پیدا کرده است.",
+        "در جعبه‌ها و بسته‌های کوچک حمل می‌شود و به صورت مایع و یا کانتینر نیست."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 266 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.267",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 267,
+      "questionText": "کنوانسیون مربوط به مقررات بین‌المللی جلوگیری از تصادم در دریاها چه نام دارد؟",
+      "passage": null,
+      "options": [
+        "SOLAS",
+        "COLREG",
+        "MARPOL",
+        "INMARSAT"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 267 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.268",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 268,
+      "questionText": "مهم‌ترین دستورالعمل‌های نگهداری، بسته‌بندی و حمل کالاهای خطرناک از طریق دریا کدامند؟",
+      "passage": null,
+      "options": [
+        "SOLAS",
+        "MARPOL",
+        "BLUE BOOK, IMDG CODE",
+        "LONDON OR DUMPING"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 268 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.269",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 269,
+      "questionText": "بارنامه حمل مرکب (Combined Transport Bill of Lading) هنگامی صادر می‌شود که:",
+      "passage": null,
+      "options": [
+        "قرار است حمل کالا با چند نوع کشتی مختلف و از طریق دریا انجام شود.",
+        "حمل کالا با بیش از یک نوع وسیله نقلیه انجام شود؛ در این نوع بارنامه لازم است تا حمل کالا در قسمتی از مسیر توسط کشتی انجام شود.",
+        "قرار است حمل کالا با چند نوع وسیله حمل و نقل زمینی مختلف انجام شود.",
+        "حمل کالا با بیش از یک نوع وسیله نقلیه انجام شود؛ در این نوع بارنامه ضرورتی برای حمل کالا در قسمتی از مسیر توسط کشتی وجود ندارد."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 269 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.270",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 270,
+      "questionText": "کدام شناور به علت بزرگی ابعادش نمی‌تواند از کانال سوئز عبور کند؟",
+      "passage": null,
+      "options": [
+        "Panamax Ships",
+        "Suez Max Ships",
+        "Post Suez Max Ships",
+        "Post Panamax Ships"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 270 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.271",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 271,
+      "questionText": "ITF چه سازمانی است و بر چه اموری نظارت می‌کند؟",
+      "passage": null,
+      "options": [
+        "یک سازمان بین‌المللی است که بر حقوق دریانوردان نظارت می‌کند.",
+        "یک سازمان بین‌المللی است که بر تعرفه‌های گمرکی نظارت می‌کند.",
+        "یک سازمان عضو اتحادیه اروپایی است که بر امور حمل و نقل هوایی نظارت می‌کند.",
+        "یک سازمان بین‌المللی است که بر حقوق کارگران حمل و نقل نظارت می‌کند."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 271 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.272",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 272,
+      "questionText": "کدام شناور حمل و نقل کانتینری انجام نمی‌دهد؟",
+      "passage": null,
+      "options": [
+        "LASH",
+        "RO/RO Ships",
+        "Trawler Vessels",
+        "Feeder Ships"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 272 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.273",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 273,
+      "questionText": "مهم‌ترین وظیفه Port State Control مستقر در بنادر چیست؟",
+      "passage": null,
+      "options": [
+        "کنترل و بازرسی کشتی‌ها و نظارت بر وضعیت فنی و ایمنی کشتی‌ها بر اساس کنوانسیون‌های مربوطه و شناسایی شناورهای غیراستاندارد و جلوگیری از تردد آن‌ها تا رفع کاستی‌ها و عیوب",
+        "سازماندهی مراکز هماهنگی نجات دریایی و مراحل هماهنگی در ساحل و همچنین به کارگیری روش‌های همکاری چند کشور همسایه برای انجام عملیات جستجو و نجات در یک منطقه مشترک",
+        "کنترل و بازرسی شناورها جهت جلوگیری از آلودگی دریاها بر اثر نشت مواد آلوده‌کننده از شناورها و تجهیزات وابسته",
+        "بروزرسانی استانداردهای آموزشی، صدور گواهینامه شایستگی و نگهبانی دریانوردان"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 273 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.274",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 274,
+      "questionText": "کشتیرانی نامنظم چه مفهومی دارد؟",
+      "passage": null,
+      "options": [
+        "به یک سیستم کشتیرانی گفته می‌شود که مالک کشتی به خاطر استفاده بهینه از فضای خالی انبارها کشتی‌های خود را به بنادر متفرقه و خارج از برنامه اعزام می‌کند.",
+        "به سیستمی که در آن ناوگان کشتیرانی یک شرکت بر اساس یک جدول زمانی منظم حرکت نمی‌کنند.",
+        "به یک سیستم کشتیرانی گفته می‌شود که در آن کشتی‌های یک شرکت در مسیرهای شناخته شده و تعریف شده‌ای حرکت نمی‌کنند.",
+        "هر سه مورد فوق"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 274 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.275",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 275,
+      "questionText": "مهم‌ترین نوع اجاره وسایل و ادوات حمل و نقل کدامند؟",
+      "passage": null,
+      "options": [
+        "اجاره زمانی، سفری و دربست",
+        "اجاره توافقی، رهن و اجاره به شرط تملیک",
+        "قرارداد معین، دربست و اجاره به شرط عدم انتقال مالکیت",
+        "اجاره فصلی، مناقصه‌ای و اجاره به شرط عدم انتقال مالکیت"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 275 (official-evidence)."
+    }
+  ],
+  "referencePool": []
+}

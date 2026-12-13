@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-13T22:37:20.097Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 2790,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maritime_transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67395,
+      "title": "Maritime transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/COLREG",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82082,
+      "title": "International Regulations for Preventing Collisions at Sea - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SOLAS_Convention",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58102,
+      "title": "SOLAS Convention - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_of_lading",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47624,
+      "title": "Bill of lading - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Suezmax",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30581,
+      "title": "Suezmax - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Transport_Workers%27_Federation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 80228,
+      "title": "International Transport Workers' Federation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Container_ship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 94055,
+      "title": "Container ship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Port_state_control",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25859,
+      "title": "Port state control - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chartering_(shipping)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31402,
+      "title": "Chartering (shipping) - Wikipedia"
+    }
+  ]
+}
