@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-13T21:59:33.712Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 1348,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Personal_selling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51870,
+      "title": "Personal selling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Niche_market",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 24215,
+      "title": "Niche market - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Test_marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29555,
+      "title": "Test market - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66775,
+      "title": "Product lifecycle - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Countertrade",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21116,
+      "title": "Countertrade - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Price_discrimination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 81733,
+      "title": "Price discrimination - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Consumer_behaviour",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 178740,
+      "title": "Consumer behaviour - Wikipedia"
+    }
+  ]
+}
