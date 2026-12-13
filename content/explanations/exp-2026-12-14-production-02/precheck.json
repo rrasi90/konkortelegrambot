@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T22:50:41.272Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 6485,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46179,
+      "title": "Learning curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_and_motion_study",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37025,
+      "title": "Time and motion study - Wikipedia"
+    }
+  ]
+}

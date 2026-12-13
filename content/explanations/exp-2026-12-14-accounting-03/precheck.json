@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-13T22:50:34.720Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 4840,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Depreciation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48740,
+      "title": "Depreciation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Financial_accounting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33732,
+      "title": "Financial accounting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21217,
+      "title": "Job costing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66419,
+      "title": "Inventory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45003,
+      "title": "Cash flow statement - Wikipedia"
+    }
+  ]
+}

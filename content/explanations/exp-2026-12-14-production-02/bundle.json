@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-production-02",
+  "subject": "production",
+  "queueBatch": "production-2",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1391.232",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 232,
+      "questionText": "خط مونتاژ نوعی مبلمان اداری از ۱۱ وظیفه با زمان‌های پردازش مندرج در جدول زیر که به صورت متوالی انجام می‌شوند تشکیل شده است (A: 0.5, B: 0.6, C: 0.5, D: 0.4, E: 0.8, F: 0.3, G: 0.7, H: 0.5, I: 0.4, J: 0.9, K: 2 دقیقه). در صورتی که بخواهیم در هر هفته ۴۰ ساعت کار، ۱۰۰۰ مبل مونتاژ کنیم حداقل به چند ایستگاه کاری نیاز است؟",
+      "passage": null,
+      "options": [
+        "دو",
+        "سه",
+        "پنج",
+        "چهار"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 232 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.233",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 233,
+      "questionText": "۵ فروند هلی‌کوپتر در روز ۲۷۵ سال آماده ورود به آشیانه تعمیر هستند. جدول زیر زمان‌های تعمیر و موعد تحویل این هلی‌کوپترها را نشان می‌دهد (A: زمان ۸ روز، موعد روز ۳۱۳ | B: زمان ۱۶ روز، موعد روز ۳۱۲ | C: زمان ۴۰ روز، موعد روز ۳۲۵ | D: زمان ۵ روز، موعد روز ۳۱۴ | E: زمان ۳ روز، موعد روز ۳۱۴). در صورتی که بخواهیم برنامه‌ریزی زمان‌بندی تعمیر این هلی‌کوپترها را با روش «نسبت بحرانی» (CR) انجام دهیم هلی‌کوپتر B در چه روزی تعمیر و آماده تحویل خواهد شد؟",
+      "passage": null,
+      "options": [
+        "روز ۳۳۱",
+        "روز ۳۵۷",
+        "روز ۲۹۱",
+        "روز ۲۹۹"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 233 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.234",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 234,
+      "questionText": "با توجه به درخت (BOM) محصول A (A(1) شامل B(5), C(4), D(4)؛ B(5) شامل E(1), F(3), J(3)؛ D(4) شامل B(3), G(2)؛ C(4) شامل B(4), H(1)؛ G(2) شامل I(1), J(3)؛ H(1) شامل I(1), J(3)) چنانچه ۹۹۰۰۰ عدد از قطعه I موجود باشد چند محصول A را می‌توان تولید نمود؟",
+      "passage": null,
+      "options": [
+        "۱۵۰۰",
+        "۲۰۰۰",
+        "۵۰۰۰",
+        "۳۰۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 234 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.235",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 235,
+      "questionText": "زمان ساخت قطعه هشتم، سیزدهم، شانزدهم و بیستم به شرح جدول زیر است (هشتم: ۲۷/۶۳ دقیقه | سیزدهم: ۲۴/۶۶ دقیقه | شانزدهم: ۲۳/۴۹ دقیقه | بیستم: ۲۲/۲۷ دقیقه). ضریب یادگیری چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۹۰",
+        "۸۵",
+        "۷۰",
+        "۷۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 235 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.236",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 236,
+      "questionText": "هشت سفارش مختلف در روز صفر (جاری) دریافت شده است. جدول زیر زمان‌های پردازش این سفارشات و موعد تحویل آن‌ها را نشان می‌دهد. در صورتی که بخواهیم برنامه‌ریزی زمان‌بندی کار سفارشات را طوری انجام دهیم که حداقل سفارش انجام شده با دیرکرد را داشته باشیم چند سفارش با دیرکرد انجام می‌شود؟\nسفارشات | A | B | C | D | E | F | G | H\nزمان انجام | ۵ روز | ۸ روز | ۶ روز | ۳ روز | ۱۰ روز | ۱۴ روز | ۷ روز | ۳ روز\nموعد تحویل | روز ۱۰ | روز ۱۵ | روز ۱۵ | روز ۲۰ | روز ۲۵ | روز ۴۰ | روز ۴۵ | روز ۵۰",
+      "passage": null,
+      "options": [
+        "یک",
+        "دو",
+        "چهار",
+        "سه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 236 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.237",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 237,
+      "questionText": "عملکرد ماهانه ۲۵ روز کار ۸ ساعته یک ماشین‌کار که سه وظیفه مختلف را انجام می‌دهد در جدول زیر ارائه شده است (وظیفه ۱: تولید ۲۰۰۰ قطعه، زمان استاندارد ۲ دقیقه | وظیفه ۲: تولید ۲۰۰۰ قطعه، زمان استاندارد ۰/۵ دقیقه | وظیفه ۳: تولید ۱۵۰۰ قطعه، زمان استاندارد ۴ دقیقه). با توجه به استانداردهای زمانی انجام هر وظیفه بهره‌وری چند درصد خواهد بود؟",
+      "passage": null,
+      "options": [
+        "۷۰",
+        "۷۵",
+        "۹۰",
+        "۸۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 237 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.238",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 238,
+      "questionText": "یک شرکت تولیدکننده تجهیزات پزشکی سالانه ۱۸۰۰۰ کارتن از یک قطعه الکترونیکی خریداری می‌کند. در صورتی که این شرکت سالانه ۵ بار سفارش خرید بدهد و زمان انتظار دریافت سفارش ۹۰ روز باشد با در نظر گرفتن ذخیره ایمنی برابر ۱۰۰ کارتن نقطه سفارش مجدد برای این شرکت کدام است؟ (هر سال = ۳۶۰ روز کاری)",
+      "passage": null,
+      "options": [
+        "۴۶۰۰",
+        "۳۶۰۰",
+        "۱۰۰۰",
+        "۲۵۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 238 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.239",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 239,
+      "questionText": "تعدادی مشاهدات نمونه‌گیری از یک کارگر مونتاژکار در مدت ۴۰ ساعت کار نشان داده است که کارگر مذکور ۸۰٪ اوقات را مشغول کار با راندمان ۱۲۵٪ بوده است. در صورتی که میزان تولید این کارگر در مدت نمونه‌گیری ۳۲۰ واحد باشد و ۲۰٪ نیز برای اضافات مجاز استراحت و غیره در نظر بگیریم زمان استاندارد وظیفه مذکور چند دقیقه است؟",
+      "passage": null,
+      "options": [
+        "۷/۵",
+        "۸",
+        "۹/۵",
+        "۹"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 239 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.240",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 240,
+      "questionText": "فروش فصلی برای یک نوع اتومبیل در یک نمایشگاه فروش اتومبیل از معادله y = 10 + 2x پیروی می‌کند. در صورتی که در معادله پیش‌بینی فوق x نشان‌دهنده فصل‌ها باشد و دوره مبنا را اولین فصل سال ۱۳۸۲ در نظر بگیریم با توجه به ضرایب فصلی ارائه شده در جدول (فصل اول: ۰/۸، فصل دوم: ۱/۵، فصل سوم: ۱/۳، فصل چهارم: ۰/۹) پیش‌بینی فروش چهارمین فصل سال ۱۳۸۳ کدام است؟",
+      "passage": null,
+      "options": [
+        "۲۱/۶",
+        "۲۳/۴",
+        "۱۹/۲",
+        "۱۹/۸"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 240 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1392.221",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 221,
+      "questionText": "صد برگ نامه از هر ماشین‌نویس از میان ۲۰ نفر به عنوان نمونه تحت کنترل آماری فرآیند قرار گرفته است. حد بالا و پایین کنترل با سطح اطمینان ۹۹/۷٪ (Z = 3) چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۲ و ۰/۱",
+        "صفر و ۰/۱۵",
+        "۰/۱۵ و ۰/۰۵",
+        "صفر و ۰/۰۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 221 (docx-key-table+official-evidence-agree)."
+    }
+  ],
+  "referencePool": []
+}
