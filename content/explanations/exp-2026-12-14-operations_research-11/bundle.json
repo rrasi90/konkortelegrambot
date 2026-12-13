@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-operations_research-11",
+  "subject": "operations_research",
+  "queueBatch": "operations_research-11",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1391.56",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 56,
+      "questionText": "با توجه به شکل تغییر محدودیت سوم (2x1 + x2 ≤ 15) به کدام صورت زیر مسأله را به حالت خاص تبهگن (تباهیده - Degenerate) و منطقه موجه نامحدود تبدیل می‌کند؟ (محدودیت اول و دوم در نقطه (3, 3) متقاطع‌اند)",
+      "passage": null,
+      "options": [
+        "2x1 + x2 ≤ 9",
+        "2x1 + x2 ≥ 9",
+        "2x1 + x2 ≥ 15",
+        "2x1 + x2 = 9"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 56 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.57",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 57,
+      "questionText": "با توجه به شکل مقابل (ناحیه محدود به چهار خط x1 ≥ 4، خط ۱ با عرض از مبدأ ۴، خط ۲ و خط ۴ با تقاطع در ۱۵) برای هر یک از موارد الف، ب و ج کدام یک از گزینه‌ها صحیح است؟\nالف) مدل دارای چند متغیر است؟ ب) کدام حالت خاص در مدل وجود دارد؟ ج) متغیر R با چه مقداری وارد پایه خواهد شد؟",
+      "passage": null,
+      "options": [
+        "۲ متغیر، جواب بهینه چندگانه با مقدار ۱۵",
+        "۷ متغیر، حالت تباهیدگی با مقدار ۴",
+        "۶ متغیر، حالت تباهیدگی، با مقدار 15/4",
+        "۸ متغیر، جواب بهینه چندگانه با مقدار ۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 57 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.58",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 58,
+      "questionText": "یک مسأله دارای سه محدودیت به صورت کوچک‌تر مساوی و دو متغیر تصمیم غیرمنفی است و جواب بهینه آن مسأله به صورت زیر می‌باشد:\nx1 = 2 , x2 = 0 , s1 = s2 = 0 , s3 = 4\nجواب این مسأله کدام است؟",
+      "passage": null,
+      "options": [
+        "بهینه تبهگن",
+        "بهینه چندگانه",
+        "تبهگن موقت",
+        "دارای حالت خاصی نمی‌باشد."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 58 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.59",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 59,
+      "questionText": "جدول سیمپلکس زیر را در نظر بگیرید؛ همه متغیرها غیرمصنوعی هستند (سطر Z: x3=a, x4=b, RHS=2؛ سطر x1: x1=1, x4=d, RHS=1؛ سطر x2: x2=1, x3=1, x4=2, RHS=3؛ سطر x5: x3=c, x4=5, x5=1, RHS=e). به ازای چه مقادیری از پارامترها مسأله دارای جواب بهینه نامحدود است؟ (با فرض e > 0)",
+      "passage": null,
+      "options": [
+        "c ≤ 0 و a > 0",
+        "b ≤ 0 و d ≤ 0",
+        "a < 0 و c ≤ 0",
+        "یکی از a یا b صفر باشد و دیگری نامنفی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 59 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.63",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 63,
+      "questionText": "مقدار بهینه تابع هدف (Z*) مسأله زیر معادل ۱۸ و فقط بر روی معادله حدی محدودیت اول قرار دارد. عدد سمت راست محدودیت دوم (b2) کدام است؟\nMin Z = 3x1 + 15x2 ; s.t: 2x1 + 4x2 ≥ 12 ; 5x1 + 2x2 ≥ b2 ; x1, x2 ≥ 0",
+      "passage": null,
+      "options": [
+        "۱۰",
+        "۴۰",
+        "۳۵",
+        "۶۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 63 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.64",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 64,
+      "questionText": "با ورود کدام متغیر مقدار تابع هدف در جدول بعد بیشتر افزایش خواهد یافت؟ (سطر Z: x1=3, x2=0, x3=-1, x4=-3, s1=6, s2=0, RHS=10؛ سطر x2: x1=4, x2=1, x3=1, x4=6, s1=1, RHS=4؛ سطر s2: x1=1, x3=1/2, x4=2, s1=8, s2=1, RHS=2)",
+      "passage": null,
+      "options": [
+        "x1",
+        "s1",
+        "x3",
+        "x4"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 64 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.65",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 65,
+      "questionText": "مسأله و جدول نهایی یک مدل برنامه‌ریزی خطی به صورت زیر است:\nMax Z = x1 + 3x2 + 5x3 ; s.t: x1 + 3x2 + x3 ≤ 40 ; 2x1 + 2x2 ≤ 20 ; x1 + 4x2 ≤ 20 ; x1, x2, x3 ≥ 0\n(جدول نهایی: سطر Z: x1=4, s1=1, s2=2, RHS=160؛ سطر x2: x1=-1/4, x2=1, s1=1/2, s2=-1/4, RHS=5؛ سطر x3: x1=3/2, x3=1, s2=1/2, RHS=35؛ سطر s3: x1=2, s1=2, s2=1, s3=1, RHS=10)\nمعادلات معرف نقطه بهینه کدام است؟",
+      "passage": null,
+      "options": [
+        "x1 + 4x2 = 20 , x1 + 2x2 = 20 , x3 = 0",
+        "x1 + 2x2 = 20 , x1 + 3x2 + x3 = 20 , x1 = 0",
+        "2x1 + 2x2 = 20 , x1 + 3x2 + x3 = 40 , x1 = 0",
+        "x1 = x2 = s3 = 0 , s1 = 10 , x3 = 30 , x2 = 5"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 65 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.66",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 66,
+      "questionText": "با توجه به جدول بهینه زیر مقدار افزایش در عدد سمت راست محدودیت اول چقدر باید باشد تا مقدار s2 در جدول نهایی صفر گردد؟\nMax Z = 20x1 + 10x2 ; s.t: 5x1 + 4x2 ≤ 20 ; 3x1 + 5x2 ≤ 20 ; x1, x2 ≥ 0\n(جدول بهینه: سطر Z: x2=6, s1=4, RHS=80؛ سطر x1: x1=1, x2=4/5, s1=1/5, RHS=4؛ سطر s2: x2=9/5, s1=-4/5, s2=1, RHS=4)",
+      "passage": null,
+      "options": [
+        "۲",
+        "۴",
+        "۳",
+        "۵"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 66 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.67",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 67,
+      "questionText": "جدول نهایی یک مسأله برنامه‌ریزی خطی با تابع هدف بیشینه‌سازی به صورت زیر است (سطر Z: x1=3, s1=3/2, s2=3/2, RHS=9؛ سطر x3: x1=1, x3=1, s1=2/2, s2=-1/2, RHS=1؛ سطر x2: x1=2, x2=1, s1=-1/2, s2=1/2, RHS=2). هنگامی که سمت راست محدودیت دوم ۲ واحد افزایش یابد:",
+      "passage": null,
+      "options": [
+        "مقدار Z، ۳ واحد کاهش می‌یابد.",
+        "مقدار Z، ۳ واحد افزایش می‌یابد.",
+        "جواب حاصل تبهگن خواهد بود.",
+        "مسأله جواب موجه نخواهد داشت."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "adjudication:adjudicated-docx-conflicts-2026-12-01.json#q.k1391.67, exam-docx-keys.json",
+      "currentExplanation": "کلید بازداوری ۲۰۲۶-۱۲-۰۱ (docx-key-table-vs-evidence-registered): قیمت سایه‌ای 3/2؛ افزایش RHS به میزان 2 مقدار هدف را 3 واحد بالا می‌برد.؛ کلید جدول Word: گزینهٔ 1؛ کلید پیشین بانک: گزینهٔ 3؛ این پاسخ کلید رسمی نیست و از بازداوری مستقل با استدلال آمده است.."
+    },
+    {
+      "id": "q.k1391.68",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 68,
+      "questionText": "گره‌های نشان داده شده در شکل مراکز مخابراتی هستند که باید به نحوی به یکدیگر مرتبط گردند (گره ۱ به ۲: ۵۰، به ۳: ۲۰، به ۴: ۵۰ | گره ۲ به ۳: ۲۰، به ۵: ۳۰ | گره ۳ به ۴: ۳۰، به ۵: ۴۰ | گره ۴ به ۵: ۶۰). حداقل کابل مورد نیاز برای این منظور چقدر است؟",
+      "passage": null,
+      "options": [
+        "۶۰",
+        "۱۰۰",
+        "۸۰",
+        "۱۱۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 68 (docx-key-table+official-evidence-agree)."
+    }
+  ],
+  "referencePool": []
+}

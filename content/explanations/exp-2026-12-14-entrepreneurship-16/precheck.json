@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-13T22:28:53.916Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1835,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_development",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 72377,
+      "title": "Economic development - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transaction_cost",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46459,
+      "title": "Transaction cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Global_Entrepreneurship_Monitor",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21686,
+      "title": "Global Entrepreneurship Monitor - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/William_Baumol",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51330,
+      "title": "William Baumol - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33575,
+      "title": "Organizational ecology - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155571,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74854,
+      "title": "Business model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116789,
+      "title": "Innovation - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-13T22:28:51.491Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 1663,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Market_segmentation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 105160,
+      "title": "Market segmentation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sales_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36913,
+      "title": "Sales management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66526,
+      "title": "Product lifecycle - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_channel",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32273,
+      "title": "Marketing channel - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_line",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35163,
+      "title": "Product lining - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Specialty_store",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23866,
+      "title": "Specialty store - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 104375,
+      "title": "Diffusion of innovations - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 68935,
+      "title": "Brand management - Wikipedia"
+    }
+  ]
+}
