@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T14:01:10.959Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 4939,
+  "urlResults": [
+    {
+      "url": "https://www.elsevier.es/en-revista-tekhne-review-applied-management-350-articulo-an-assessment-diversificationperformance-linkage-an-S1645991113000406",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50409,
+      "title": "An assessment of the diversification&#8211;performance linkage&#58; An empirical comparison between Turkish and Italian "
+    },
+    {
+      "url": "https://www.mdpi.com/2071-1050/16/15/6607",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 215732,
+      "title": "Can Cashew Value Chain Industry Improve Food Security: An Empirical Study from The Gambia"
+    }
+  ]
+}

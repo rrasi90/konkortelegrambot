@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-13T14:01:23.843Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 12838,
+  "urlResults": [
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/adverbs-and-adverb-phrases",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43740,
+      "title": "Adverbs and adverb phrases: position - Cambridge Grammar"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/clauses-finite-and-non-finite",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40797,
+      "title": "Clauses: finite and non-finite - Cambridge Grammar"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/this-that-these-and-those",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44089,
+      "title": "This, that, these, those - Grammar - Cambridge Dictionary"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/there",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 42123,
+      "title": "Here and there - Grammar - Cambridge Dictionary"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/make",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40682,
+      "title": "Make - Grammar - Cambridge Dictionary"
+    }
+  ]
+}

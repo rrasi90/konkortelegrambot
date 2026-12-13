@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-13T14:06:29.993Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 5510,
+  "urlResults": [
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/12-3-the-five-step-procedure-for-establishing-pricing-policy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 215275,
+      "title": "12.3 The Five-Step Procedure for Establishing Pricing Policy - Principles of Marketing | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business-to-consumer",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20887,
+      "title": "Direct-to-consumer - Wikipedia"
+    },
+    {
+      "url": "https://www.mdpi.com/2071-1050/13/7/3887",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 265879,
+      "title": "The Concept of Strategic Control in Marketing Management in Connection to Measuring Marketing Performance"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Common_market",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38690,
+      "title": "Single market - Wikipedia"
+    }
+  ]
+}
