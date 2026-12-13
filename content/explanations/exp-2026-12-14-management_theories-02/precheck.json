@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-13T22:47:56.374Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 8210,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74225,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nominal_group_technique",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31638,
+      "title": "Nominal group technique - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delphi_method",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65210,
+      "title": "Delphi method - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83170,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Synergy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 69955,
+      "title": "Synergy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reductionism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56523,
+      "title": "Reductionism - Wikipedia"
+    }
+  ]
+}

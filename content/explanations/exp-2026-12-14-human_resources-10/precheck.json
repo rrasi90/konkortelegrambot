@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-13T22:47:58.651Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1820,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78364,
+      "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_human_resource_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39162,
+      "title": "Strategic human resource planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 151199,
+      "title": "Performance appraisal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Forced_ranking",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41970,
+      "title": "Vitality curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Training",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30857,
+      "title": "Training - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Recruitment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 61035,
+      "title": "Recruitment - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-13T22:48:00.293Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 1172,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Operating_leverage",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18343,
+      "title": "Operating leverage - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modified_internal_rate_of_return",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 16648,
+      "title": "Modified internal rate of return - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36158,
+      "title": "Rights issue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35180,
+      "title": "Modigliani–Miller theorem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Effective_interest_rate",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 28693,
+      "title": "Effective interest rate - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Share_repurchase",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43637,
+      "title": "Share repurchase - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Convertible_bond",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56244,
+      "title": "Convertible bond - Wikipedia"
+    }
+  ]
+}
