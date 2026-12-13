@@ -16,9 +16,9 @@
       "answer_conflict": 4,
       "answer_incorrect_or_invalid": 18,
       "answer_unverified": 2,
-      "complete": 1158,
+      "complete": 1167,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 3292,
+      "explanation_insufficient": 3283,
       "explanation_missing": 6,
       "missing_answer": 0,
       "not_measurable": 0,
@@ -39,18 +39,18 @@
   },
   "explanationDefectCounts": {
     "explanation_empty": 11,
-    "explanation_is_key_provenance": 4296,
-    "explanation_no_option_analysis": 4722,
-    "explanation_no_reasoning": 3147,
+    "explanation_is_key_provenance": 4287,
+    "explanation_no_option_analysis": 4713,
+    "explanation_no_reasoning": 3142,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 11,
-    "key_provenance": 4296,
+    "key_provenance": 4287,
     "not_in_bank": 55,
     "partial": 69,
     "shallow": 367,
-    "structured": 1898
+    "structured": 1907
   },
   "generatedAt": "2026-12-09T16:09:30.976Z",
   "listFiles": {
@@ -59,9 +59,9 @@
   },
   "rubricCounts": {
     "0": 11,
-    "1": 4663,
+    "1": 4654,
     "2": 69,
-    "3": 1898,
+    "3": 1907,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -69,10 +69,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 1849,
+    "healthyQuestions": 1858,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 4470,
+    "problemQuestions": 4461,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -80,9 +80,9 @@
     "answer_conflict": 10,
     "answer_incorrect_or_invalid": 41,
     "answer_unverified": 51,
-    "complete": 1849,
+    "complete": 1858,
     "explanation_incorrect_or_conflicting": 0,
-    "explanation_insufficient": 4357,
+    "explanation_insufficient": 4348,
     "explanation_missing": 11,
     "missing_answer": 0,
     "not_measurable": 0,

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T13:33:09.228Z",
+  "draftRows": 1,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 2402,
+  "urlResults": [
+    {
+      "url": "https://finsrise.com/formula-sheets/cfa-level-1/cfa-level-i-exam/the-return-and-risk-of-a-financial-portfolio",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17117,
+      "title": "CFA Level I Return &amp; Risk of a Financial Portfolio Formulas"
+    },
+    {
+      "url": "https://analystdojo.com/level-1/quantitative-methods/statistical-measures-of-returns/root-of-time-law-and-data-frequency",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 63962,
+      "title": "Root-of-Time Rule for Volatility | CFA Level 1 | Analyst Dojo"
+    }
+  ]
+}

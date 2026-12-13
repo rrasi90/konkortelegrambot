@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-13T13:17:55.743Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 20776,
+  "urlResults": [
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/enable",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39143,
+      "title": "Enable - Grammar - Cambridge Dictionary"
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 5337,
+      "title": "What is an EMS? | US EPA"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/frequent",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23656,
+      "title": "FREQUENT | English meaning - Cambridge Dictionary"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/erratic",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21481,
+      "title": "ERRATIC | English meaning - Cambridge Dictionary"
+    }
+  ]
+}

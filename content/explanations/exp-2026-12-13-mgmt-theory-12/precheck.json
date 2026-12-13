@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-13T13:25:08.041Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 6958,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Information_overload",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74746,
+      "title": "Information overload - Wikipedia"
+    },
+    {
+      "url": "https://www.regent.edu/journal/emerging-leadership-journeys/competing-values-framework-can-help-organizations-improve-global-strategic-performance/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 154900,
+      "title": "Competing Values Framework &amp; Global Strategic Performance | Regent University"
+    },
+    {
+      "url": "https://www.jaist.ac.jp/ks/labs/umemoto/km_e.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44447,
+      "title": "JAIST �~�{������ �i���b�W�}�l�W�����g�̌���"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SECI_model_of_knowledge_dimensions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31309,
+      "title": "SECI model of knowledge dimensions - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Emotional_intelligence",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 99567,
+      "title": "Emotional intelligence - Wikipedia"
+    }
+  ]
+}
