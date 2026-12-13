@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-13T23:46:39.645Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 1080,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Retention_ratio",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20906,
+      "title": "Retention ratio - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Working_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32753,
+      "title": "Working capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35180,
+      "title": "Modigliani–Miller theorem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systematic_risk",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38417,
+      "title": "Systematic risk - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Share_repurchase",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43637,
+      "title": "Share repurchase - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37822,
+      "title": "68–95–99.7 rule - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DuPont_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30106,
+      "title": "DuPont analysis - Wikipedia"
+    }
+  ]
+}
