@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-13T22:01:51.041Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 1600,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Monetary_policy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108368,
+      "title": "Monetary policy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Crowding_out_(economics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44337,
+      "title": "Crowding out (economics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantity_theory_of_money",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64069,
+      "title": "Quantity theory of money - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/IS%E2%80%93LM_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52950,
+      "title": "IS–LM model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50081,
+      "title": "Paradox of thrift - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marginal_revenue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31303,
+      "title": "Marginal revenue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monopoly",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 127696,
+      "title": "Monopoly - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Profit_maximization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47276,
+      "title": "Profit maximization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Income_elasticity_of_demand",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32356,
+      "title": "Income elasticity of demand - Wikipedia"
+    }
+  ]
+}
