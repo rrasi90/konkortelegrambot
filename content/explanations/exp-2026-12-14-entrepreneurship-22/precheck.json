@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-13T23:12:36.736Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 2856,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116789,
+      "title": "Innovation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 104375,
+      "title": "Diffusion of innovations - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155571,
+      "title": "Entrepreneurship - Wikipedia"
+    }
+  ]
+}

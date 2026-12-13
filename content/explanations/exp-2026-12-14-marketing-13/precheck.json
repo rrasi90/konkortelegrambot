@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-13T23:12:33.123Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 1,
+  "urlsOk": 1,
+  "urlsFailed": 0,
+  "urlCheckMs": 2965,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142705,
+      "title": "Strategic management - Wikipedia"
+    }
+  ]
+}
