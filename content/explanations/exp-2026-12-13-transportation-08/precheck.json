@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-13T16:09:05.701Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 5391,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Load_line_(watercraft)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41316,
+      "title": "Load line (watercraft) - Wikipedia"
+    },
+    {
+      "url": "https://www.liebherr.com/en-us/maritime-cranes/maritime-technologies/assistance-systems/tandem-lifting-assistance-sycratronic-4433346",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 109266,
+      "title": "Tandem lifting assistance Sycratronic - Liebherr"
+    },
+    {
+      "url": "https://xshipx.com/deeptanks/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27692,
+      "title": "Deeptanks &#8211; xSHIPx- Shipping News"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Single_buoy_mooring",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25070,
+      "title": "Single buoy mooring - Wikipedia"
+    },
+    {
+      "url": "https://transportgeography.org/contents/chapter1/emergence-of-mechanized-transportation-systems/suez-panama-canal-geography-impacts/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 127042,
+      "title": "Geographical Impacts of the Suez and Panama Canals | The Geography of Transport Systems"
+    }
+  ]
+}

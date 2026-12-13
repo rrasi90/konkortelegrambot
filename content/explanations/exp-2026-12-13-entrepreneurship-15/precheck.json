@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-13T00:00:00Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 15227,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Home_business",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60000,
+      "title": ""
+    },
+    {
+      "url": "https://openstax.org/books/entrepreneurship/pages/11-3-conducting-a-feasibility-analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60000,
+      "title": ""
+    },
+    {
+      "url": "https://openstax.org/books/introduction-business/pages/4-2-partnerships-sharing-the-load",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60000,
+      "title": ""
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/postmodernism/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60000,
+      "title": ""
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8322445/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21457,
+      "title": ""
+    },
+    {
+      "url": "https://walton.uark.edu/insights/confessions-buying-an-existing-business.php",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60000,
+      "title": ""
+    },
+    {
+      "url": "https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60000,
+      "title": ""
+    }
+  ]
+}

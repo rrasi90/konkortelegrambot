@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-13T17:37:51.358Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 3531,
+  "urlResults": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/outsourcing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18284,
+      "title": "OUTSOURCING | English meaning - Cambridge Dictionary"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Causality",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 128911,
+      "title": "Causality - Wikipedia"
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 5337,
+      "title": "What is an EMS? | US EPA"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/clauses-finite-and-non-finite",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40797,
+      "title": "Clauses: finite and non-finite - Cambridge Grammar"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/due-to",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 16423,
+      "title": "DUE TO SOMETHING definition | Cambridge English Dictionary"
+    }
+  ]
+}
