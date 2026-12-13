@@ -18,9 +18,9 @@
         "answer_conflict": 4,
         "answer_incorrect_or_invalid": 18,
         "answer_unverified": 2,
-        "complete": 1322,
+        "complete": 1356,
         "explanation_incorrect_or_conflicting": 1,
-        "explanation_insufficient": 3127,
+        "explanation_insufficient": 3093,
         "explanation_missing": 6,
         "missing_answer": 0,
         "not_measurable": 0,
@@ -43,15 +43,15 @@
       "1391": {
         "answer_conflict": 1,
         "answer_incorrect_or_invalid": 4,
-        "complete": 193,
-        "explanation_insufficient": 122,
+        "complete": 201,
+        "explanation_insufficient": 114,
         "total": 320
       },
       "1392": {
         "answer_conflict": 1,
         "answer_incorrect_or_invalid": 5,
-        "complete": 129,
-        "explanation_insufficient": 185,
+        "complete": 145,
+        "explanation_insufficient": 169,
         "total": 320
       },
       "1393": {
@@ -64,8 +64,8 @@
         "answer_conflict": 1,
         "answer_incorrect_or_invalid": 1,
         "answer_unverified": 2,
-        "complete": 94,
-        "explanation_insufficient": 213,
+        "complete": 104,
+        "explanation_insufficient": 203,
         "total": 311
       },
       "1395": {
@@ -154,29 +154,29 @@
     "explanationDefectCounts": {
       "explanation_contradicts_answer": 1,
       "explanation_empty": 11,
-      "explanation_is_key_provenance": 4127,
-      "explanation_no_option_analysis": 4553,
-      "explanation_no_reasoning": 3036,
+      "explanation_is_key_provenance": 4094,
+      "explanation_no_option_analysis": 4519,
+      "explanation_no_reasoning": 3007,
       "explanation_not_measurable": 55
     },
     "explanationKindCounts": {
       "absent": 11,
       "contradicts_answer": 1,
-      "key_provenance": 4127,
+      "key_provenance": 4094,
       "not_in_bank": 55,
       "partial": 69,
-      "shallow": 362,
-      "structured": 2071
+      "shallow": 361,
+      "structured": 2105
     },
-    "healthyQuestions": 2022,
+    "healthyQuestions": 2056,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 4297,
+    "problemQuestions": 4263,
     "rubricCounts": {
       "0": 11,
-      "1": 4490,
+      "1": 4456,
       "2": 69,
-      "3": 2071,
+      "3": 2105,
       "unscored": 55
     },
     "rubricNote": "صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.",
@@ -185,9 +185,9 @@
       "answer_conflict": 10,
       "answer_incorrect_or_invalid": 41,
       "answer_unverified": 51,
-      "complete": 2022,
+      "complete": 2056,
       "explanation_incorrect_or_conflicting": 1,
-      "explanation_insufficient": 4183,
+      "explanation_insufficient": 4149,
       "explanation_missing": 11,
       "missing_answer": 0,
       "not_measurable": 0,
