@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-13T15:25:54.707Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 13777,
+  "urlResults": [
+    {
+      "url": "https://thewholeu.uw.edu/2025/10/20/unlocking-personalities-understanding-yourself-and-others/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 42046,
+      "title": "Unlocking personalities: Understanding yourself and others &#8211; The Whole U"
+    },
+    {
+      "url": "https://openstax.org/books/organizational-behavior/pages/2-4-personality-and-work-behavior",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 182065,
+      "title": "2.4 Personality and Work Behavior - Organizational Behavior | OpenStax"
+    },
+    {
+      "url": "https://openstax.org/books/organizational-behavior/pages/8-1-performance-appraisal-systems",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 182499,
+      "title": "8.1 Performance Appraisal Systems - Organizational Behavior | OpenStax"
+    },
+    {
+      "url": "https://openstax.org/books/principles-management/pages/14-3-process-theories-of-motivation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 236580,
+      "title": "14.3 Process Theories of Motivation - Principles of Management | OpenStax"
+    }
+  ]
+}

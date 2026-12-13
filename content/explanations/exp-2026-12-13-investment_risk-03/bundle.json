@@ -1,0 +1,290 @@
+{
+  "batchId": "exp-2026-12-13-investment_risk-03",
+  "subject": "investment_risk",
+  "queueBatch": "investment_risk-03",
+  "phase": 3,
+  "count": 7,
+  "items": [
+    {
+      "id": "q.k1393.201",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 201,
+      "questionText": "در APT بازده مورد انتظار دارایی A برابر ۱۶/۴ درصد و بتای آن نسبت به عامل اول ۱/۴ و نسبت به عامل دوم ۵/۸ و صرف ریسک عامل اول برابر ۳ درصد و نرخ بازده بدون ریسک ۶ درصد است. صرف ریسک عامل دوم چند درصد باشد تا فرصت آربیتراژ ایجاد نشود؟",
+      "passage": null,
+      "options": [
+        "۲",
+        "۲/۲",
+        "۳",
+        "۷/۷۵"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۰۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 201 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.203",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 203,
+      "questionText": "در یک الگوی دو عاملی با ۲ عامل G و H داده‌های زیر در دست است (A: β_G=1.2, β_H=0.4 | B: β_G=0.8, β_H=1.6 | C: β_G=1.0, β_H=0.2). در پرتفوی متشکل از ۳ دارایی فوق با β_G = 1 و β_H = 0 وزن دارایی C چند درصد است؟",
+      "passage": null,
+      "options": [
+        "-۱۰۰",
+        "-۲۵",
+        "۲۵",
+        "۱۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 203 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.191",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 191,
+      "questionText": "در چارچوب CAPM در چه صورتی بتای دارایی کمتر از بتای بازار است؟",
+      "passage": null,
+      "options": [
+        "مجموع ریسک دارایی کمتر از ریسک بازار باشد.",
+        "ریسک غیرسیستماتیک دارایی کمتر از ریسک بازار باشد.",
+        "همبستگی بازده دارایی با بازده بازار منفی باشد.",
+        "صرف ریسک بازار منفی باشد."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۹۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 191 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.193",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 193,
+      "questionText": "در صورتی که بین بازده دو دارایی A و B همبستگی وجود نداشته باشد بازده مورد انتظار پرتفوی با حداقل واریانس متشکل از دارایی A و B چند درصد است؟ (A: بازده مورد انتظار ۲۸٪، انحراف معیار ۲۰٪ | B: بازده مورد انتظار ۲۴٪، انحراف معیار ۱۰٪)",
+      "passage": null,
+      "options": [
+        "۲۰",
+        "۲۱",
+        "۲۲/۵",
+        "۲۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 193 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.197",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 197,
+      "questionText": "اگر همبستگی بازده دو دارایی A و B معادل ۵۰ درصد و همبستگی بازده ۲ دارایی B و C صفر باشد کدام مورد ترکیب دارایی‌های مذکور را نشان می‌دهد؟ (در فضای σ - r̄، نقاط A, B, C)",
+      "passage": null,
+      "options": [
+        "نمودار ۱",
+        "نمودار ۲",
+        "نمودار ۳",
+        "نمودار ۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۹۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 197 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.203",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 203,
+      "questionText": "داده‌های زیر برای یک اقتصاد تک‌عاملی موجود است (پرتفوی کاملاً متنوع A: بازده مورد انتظار ۱۲٪، بتا ۱/۲ | F: بازده مورد انتظار ۶٪، بتا ۰). فرض کنید پرتفوی کاملاً متنوع دیگری وجود دارد که بتای آن برابر ۰/۶ و بازده مورد انتظار آن برابر ۸ درصد است. سود آربیتراژی این پرتفوی چند درصد است؟",
+      "passage": null,
+      "options": [
+        "صفر",
+        "۱۲",
+        "۸/۶",
+        "۹"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 203 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1395.209",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 209,
+      "questionText": "نمودار زیر (خط شکسته افقی در ناحیه زیان تا نقطه سر به سر و صعودی با شیب ۴۵ درجه پس از آن) مربوط است به:",
+      "passage": null,
+      "options": [
+        "خرید قرارداد اختیار معامله",
+        "خرید قرارداد آتی",
+        "فروش قرارداد آتی",
+        "فروش قرارداد اختیار معامله"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۰۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 209 (docx-key-table+official-evidence-agree)."
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 8
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 4
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 4
+    },
+    {
+      "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/methodology/corporate-actions-methodology.pdf",
+      "sampleTopic": "سود نقدی و افزایش سرمایه هر دو ارزش هر سهم را رقیق می‌کنند. قیمت تئوریک از جمع قیمت بازار و آوردهٔ نقدی هر سهم",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.nyse.com/publicdocs/nyse/indices/NYSE_Indices_Guide_to_Corporate_Actions_Handling.pdf",
+      "sampleTopic": "افزایش سرمایه از محل اندوخته‌ها تنها تعداد سهام را بیشتر و قیمت هر سهم را به همان نسبت کمتر می‌کند. ارزش کل شر",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.investopedia.com/terms/h/holdingperiodreturn-yield.asp",
+      "sampleTopic": "بازده دوره‌ای از نسبت قیمت پایان به قیمت آغاز ساخته می‌شود. برای دورهٔ چندساله، بازده کل همان نسبت منهای یک اس",
+      "usedCount": 3
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 3
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 3
+    },
+    {
+      "url": "https://biz.libretexts.org/Bookshelves/Finance/Risk_Management_for_Enterprises_and_Individuals/03%3A_Risk_Attitudes_-_Expected_Utility_Theory_and_Demand_for_Hedging/3.04%3A_Choice_under_Uncertainty_-_Expected_Utility_Theory",
+      "sampleTopic": "تابع مطلوبیت ثروت نشان می‌دهد فرد از ثروت بیشتر چه اندازه رضایت می‌گیرد. شیب این تابع در هر نقطه مطلوبیت نهایی",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-options/calculating-options-moneyness-and-intrinsic-value",
+      "sampleTopic": "پاداش اختیار از ارزش ذاتی و ارزش زمانی ساخته می‌شود. ارزش ذاتی برای اختیار در سود مثبت است و ارزش زمانی بخش با",
+      "usedCount": 3
+    },
+    {
+      "url": "https://analystprep.com/study-notes/frm/part-1/financial-markets-and-products/mechanics-of-futures-markets/",
+      "sampleTopic": "فروشندهٔ آتی از افزایش قیمت زیان می‌کند و از کاهش آن سود. اخطار وقتی صادر می‌شود که زیان، فاصلهٔ وجه تضمین اول",
+      "usedCount": 3
+    },
+    {
+      "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/1995/random-walks-in-stock-market-prices",
+      "sampleTopic": "گشت تصادفی می‌گوید تغییرهای قیمت یا بازده، حافظه ندارند و از هم مستقل‌اند. پیامد آن نبود الگوی قابل بهره‌بردار",
+      "usedCount": 3
+    },
+    {
+      "url": "https://ift.world/booklets/portfolio-management-portfolio-risk-and-return-part-i-part2",
+      "sampleTopic": "شیب منحنی بی‌تفاوتی نشان می‌دهد سرمایه‌گذار برای هر واحد ریسک بیشتر چه اندازه بازده می‌خواهد. فرد ریسک‌خنثی بر",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.investopedia.com/terms/p/putcallparity.asp",
+      "sampleTopic": "برابری اختیار خرید و فروش می‌گوید پرتفوی اختیار خرید به‌علاوهٔ وجه نقد تنزیل‌شده ارزشی برابر سهم به‌علاوهٔ اخت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.federalreserve.gov/pubs/bulletin/2007/articles/crossbordersecurities/default.htm",
+      "sampleTopic": "سواپ توافقی است برای تبادل دوره‌ای جریان نقدی بر پایهٔ مبلغ اسمی و نرخ ثابت. هر دوره، طرفین مبلغی را بر اساس ت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://finsrise.com/formula-sheets/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii",
+      "sampleTopic": "بازده مورد انتظار به صورت درصد بیان می‌شود و مبلغ آن از ضرب درصد در ارزش پرتفوی به دست می‌آید. ریسک پرتفوی به ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://lorenzonaranjo.com/teaching/fin5320-fall26a/class/class-08.html",
+      "sampleTopic": "در مدل بازار، بخشی از واریانس هر دارایی که با بازار مشترک نیست، ریسک غیرسیستماتیک است. این بخش برابر واریانس ک",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.investopedia.com/terms/i/interestrateparity.asp",
+      "sampleTopic": "برابری نرخ بهره می‌گوید نرخ آتی از نرخ آنی ضربدر نسبت یک به‌علاوهٔ نرخ داخلی به یک به‌علاوهٔ نرخ خارجی ساخته م",
+      "usedCount": 2
+    },
+    {
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781946442864.excerpt.pdf",
+      "sampleTopic": "نظریه‌های ساختار زمانی نرخ بهره سه دسته‌اند: انتظارات، عادات مرجح و بازارهای مجزا. تنها فرضیهٔ انتظارات نرخ آت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation",
+      "sampleTopic": "در مدل رشد گوردون، ارزش سهم برابر سود نقدی سال بعد تقسیم بر تفاوت نرخ تنزیل و نرخ رشد است. نرخ رشد پایدار از ض",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.aima.org/static/cb0c4b63-8104-4c7c-bfeda7cc0a77eba3/AIMA-Canada-Strategy-Paper-An-Overview-of-Short-2007.pdf",
+      "sampleTopic": "حساسیت پرتفوی به بازار از بتای آن می‌آید. برای کاهش بتا باید دارایی یا پوزیشنی با بتای منفی یا کم به پرتفوی اف",
+      "usedCount": 2
+    },
+    {
+      "url": "https://analystprep.com/study-notes/frm/part-1/financial-markets-and-products/commodity-futures-and-forwards",
+      "sampleTopic": "قیمت آتی دارایی با هزینهٔ حمل ساخته می‌شود. هزینهٔ حمل از نرخ بدون ریسک و هزینهٔ نگهداری تشکیل می‌شود و در قیم",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.stlouisfed.org/publications/regional-economist/april-1996/investment-improvement-adding-duration-to-the-toolbox",
+      "sampleTopic": "دیرش میانگین وزنی زمان دریافت جریان‌های نقدی است. در اوراق بدون کوپن تنها یک جریان نقدی در سررسید وجود دارد.",
+      "usedCount": 2
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-13T14:57:30.259Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 11737,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Beta_(finance)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 42080,
+      "title": "Beta (finance) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 81569,
+      "title": "Black–Scholes model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84436,
+      "title": "Modern portfolio theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41462,
+      "title": "Price–earnings ratio - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Downside_risk",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18564,
+      "title": "Downside risk - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_asset_pricing_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57204,
+      "title": "Capital asset pricing model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Effective_interest_rate",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 28736,
+      "title": "Effective interest rate - Wikipedia"
+    }
+  ]
+}

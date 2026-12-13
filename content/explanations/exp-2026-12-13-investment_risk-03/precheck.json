@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T14:36:12.606Z",
+  "draftRows": 1,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 2670,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Arbitrage_pricing_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43265,
+      "title": "Arbitrage pricing theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Beta_(finance)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 42080,
+      "title": "Beta (finance) - Wikipedia"
+    }
+  ]
+}
