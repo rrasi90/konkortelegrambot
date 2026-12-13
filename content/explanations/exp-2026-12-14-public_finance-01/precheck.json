@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-13T21:55:17.732Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 876,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Transfer_payment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30214,
+      "title": "Transfer payment - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Redistribution_of_income_and_wealth",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 80521,
+      "title": "Redistribution of income and wealth - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Classification_of_the_Functions_of_Government",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 14165,
+      "title": "Classification of the Functions of Government - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Khums",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 97379,
+      "title": "Khums - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70333,
+      "title": "Public finance - Wikipedia"
+    }
+  ]
+}
