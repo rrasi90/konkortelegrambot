@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-13T23:04:45.543Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 7174,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82077,
+      "title": "Marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 68935,
+      "title": "Brand management - Wikipedia"
+    }
+  ]
+}
