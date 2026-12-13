@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-13T12:54:37.030Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 15636,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33623,
+      "title": "Organizational ecology - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Institutional_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31416,
+      "title": "Institutional theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_network",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 92662,
+      "title": "Social network - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/entrepreneurship/pages/10-5-growth-signs-pains-and-cautions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 176710,
+      "title": "10.5 Growth: Signs, Pains, and Cautions - Entrepreneurship | OpenStax"
+    },
+    {
+      "url": "https://openstax.org/books/introduction-business-2e/pages/4-5-franchising-a-popular-trend",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 198283,
+      "title": "4.5 Franchising: A Popular Trend - Introduction to Business 2e | OpenStax"
+    },
+    {
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-71782-1_2",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 1376,
+      "title": "Client Challenge"
+    }
+  ]
+}
