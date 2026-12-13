@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-13T23:27:31.668Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 4811,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Industrial_relations",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 53248,
+      "title": "Industrial relations - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Iron_law_of_wages",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26911,
+      "title": "Iron law of wages - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flat_organization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26609,
+      "title": "Flat organization - Wikipedia"
+    },
+    {
+      "url": "https://ecampusontario.pressbooks.pub/humanresourcesmgmt/chapter/4-2-job-analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35429,
+      "title": "4.2 Job Analysis &#8211; Human Resources Management &#8211; 3rd Edition"
+    },
+    {
+      "url": "https://opentextbooks.concordia.ca/hrmcanadian/chapter/6-3-types-of-pay-systems",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39201,
+      "title": "6.3 Types of Pay Systems &#8211; Human Resources Management &#8211; Canadian Edition"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operant_conditioning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 96972,
+      "title": "Operant conditioning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Predictive_validity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 16151,
+      "title": "Predictive validity - Wikipedia"
+    },
+    {
+      "url": "https://newsroom.haas.berkeley.edu/magazine/fall-2017/strategic-thinker",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29014,
+      "title": "Strategic Thinker - Haas News | UC Berkeley Haas"
+    }
+  ]
+}
