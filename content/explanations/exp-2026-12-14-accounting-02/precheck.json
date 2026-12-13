@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-13T22:22:25.115Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1292,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Separate_legal_entity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17148,
+      "title": "Separate legal entity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66419,
+      "title": "Inventory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45003,
+      "title": "Cash flow statement - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57392,
+      "title": "Partnership - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Depreciation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48740,
+      "title": "Depreciation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gross_margin",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 28823,
+      "title": "Gross margin - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23339,
+      "title": "Process costing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21217,
+      "title": "Job costing - Wikipedia"
+    }
+  ]
+}

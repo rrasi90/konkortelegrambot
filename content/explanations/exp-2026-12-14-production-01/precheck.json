@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-13T22:23:06.878Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1925,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_shop_scheduling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37347,
+      "title": "Job-shop scheduling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cellular_manufacturing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44724,
+      "title": "Cellular manufacturing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Concurrent_engineering",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33754,
+      "title": "Concurrent engineering - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34309,
+      "title": "Economic order quantity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Control_chart",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56593,
+      "title": "Control chart - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_of_materials",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32467,
+      "title": "Bill of materials - Wikipedia"
+    }
+  ]
+}

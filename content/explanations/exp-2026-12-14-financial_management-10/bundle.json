@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-financial_management-10",
+  "subject": "financial_management",
+  "queueBatch": "financial_management-10",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1391.275",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 275,
+      "questionText": "پذیره‌نویسان حق تقدم سهام یک شرکت در بورس اوراق بهادار تهران در تاریخ مجمع عمومی عادی سالیانه مشمول دریافت سود نقدی خواهند بود اگر:",
+      "passage": null,
+      "options": [
+        "قبل از پایان سال مالی حق تقدم سهام را پذیره‌نویسی کرده باشند.",
+        "در تاریخ مجمع عمومی سالیانه افزایش سرمایه شرکت ثبت شده باشد.",
+        "مجمع عمومی عادی سالیانه پرداخت سود به آنان را تصویب نماید.",
+        "قبل از تاریخ مجمع عمومی عادی سالیانه حق تقدم سهام را پذیره‌نویسی کرده باشند."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 275 (official-evidence)."
+    },
+    {
+      "id": "q.k1391.277",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 277,
+      "questionText": "یک میلیون ریال با بهره سالانه ۱۰ درصد در یک حساب بانکی سپرده می‌شود؛ پس از ۳ سال از بهره تعلق گرفته به سپرده چند ریال آن ساده و چند ریال مرکب است؟ (به ترتیب از راست به چپ)",
+      "passage": null,
+      "options": [
+        "۳۰۰,۰۰۰ و ۳۱,۰۰۰",
+        "۱۰۰,۰۰۰ و ۳۳۱,۰۰۰",
+        "۱۰۰,۰۰۰ و ۳۰۰,۰۰۰",
+        "۳۰۰,۰۰۰ و ۳۳۱,۰۰۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 277 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.261",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 261,
+      "questionText": "با افزایش نسبت بدهی در ساختار سرمایه لزوماً:",
+      "passage": null,
+      "options": [
+        "ارزش شرکت کاهش می‌یابد.",
+        "جمع دارایی‌ها افزایش می‌یابد.",
+        "ارزش شرکت افزایش می‌یابد.",
+        "ریسک صاحبان سهام عادی افزایش می‌یابد."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 261 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.262",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 262,
+      "questionText": "شرکت الف قصد جایگزینی ماشین‌آلات موجود را با ماشین‌آلات جدید دارد. ماشین‌آلات جدید موجب صرفه‌جویی در هزینه‌های تولید به میزان سالانه ۱۰ میلیون ریال می‌باشد که ارزش فعلی تجمعی این صرفه‌جویی‌ها پس از مالیات معادل ۵۰ میلیون ریال است و در مقابل موجب افزایش هزینه استهلاک به میزان سالیانه ۵ میلیون ریال می‌شود که خالص ارزش فعلی تجمعی آثار این هزینه ها ۱۰ میلیون ریال است. قیمت تمام شده و استهلاک انباشته ماشین‌آلات موجود به ترتیب ۲۰۰ و ۵۰ میلیون ریال است که با تحمل زیانی معادل ۳۰ میلیون ریال قابل فروش است. شرکت برای خرید ماشین‌آلات جدید باید مبلغ ۱۶۰ میلیون ریال بپردازد. نرخ مالیات ۳۰ درصد است. NPV (ارزش فعلی خالص) طرح جایگزینی چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "-۱۰",
+        "۲۰",
+        "۲۹",
+        "۶۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 262 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.263",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 263,
+      "questionText": "در شرکت آلفا بدهی‌ها ۱/۵ برابر حقوق صاحبان سهام عادی است. اگر متوسط نرخ هزینه بدهی‌های شرکت ۲۰ درصد ناخالص و نرخ بازده مورد انتظار سهامداران (خالص) ۴۰ درصد و نرخ مالیات بر درآمد شرکت ۲۵ درصد باشد میانگین موزون هزینه سرمایه شرکت (خالص) چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۱۵",
+        "۲۵",
+        "بیش‌تر از ۲۵",
+        "کم‌تر از ۲۵ و بیش‌تر از ۱۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 263 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.265",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 265,
+      "questionText": "برای محاسبه مبلغ اقساط مساوی ماهیانه تسهیلات بانکی ۲ ساله به نرخ سود سالیانه ۱۲ درصد از کدام رابطه استفاده می‌شود؟",
+      "passage": null,
+      "options": [
+        "[1 - (1.01)^{-24}] / 0.01",
+        "[1 - (1.12)^{-2}] / 0.12",
+        "[(1.01)^{24} - 1]",
+        "[(1.12)^2 - 1]"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 265 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.266",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 266,
+      "questionText": "هزینه بهره در کدام یک از معیارهای زیر منظور می‌شود؟",
+      "passage": null,
+      "options": [
+        "NPV",
+        "IRR",
+        "دوره بازگشت سرمایه",
+        "نرخ بازده حسابداری"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 266 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.267",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 267,
+      "questionText": "در شرکتی تعداد سهام عادی موجود ۱۰۰,۰۰۰ سهم، قیمت بازار هر سهم ۵۰۰۰ ریال، اوراق مشارکت موجود با نرخ سود ۱۴٪ با قیمت اسمی ۲۰ میلیون ریال و نرخ مالیات ۵۰٪ است. شرکت قصد دارد ۸۰ میلیون ریال نیاز مالی خود را با انتشار سهام عادی به قیمت هر سهم ۱۰۰۰ ریال یا با انتشار اوراق مشارکت با نرخ سود ۱۴٪ تأمین نماید. در چه سطحی از EBIT دو راه تأمین مالی مشابه است؟",
+      "passage": null,
+      "options": [
+        "۱۰۰,۰۰۰,۰۰۰ ریال",
+        "۱۴,۰۰۰,۰۰۰ ریال",
+        "۲۲,۸۰۰,۰۰۰ ریال",
+        "۲۸,۰۰۰,۰۰۰ ریال"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 267 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.268",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 268,
+      "questionText": "با توجه به اطلاعات زیر دوره گردش وجه نقد چند روز است؟ (تمام فروش‌ها را اعتباری و سال را ۳۶۰ روز و ارقام را به میلیون ریال در نظر بگیرید)\nفروش خالص ۴۰۰ | بهای تمام شده کالای فروش رفته ۲۴۰ | میانگین موجودی کالا ۶۰ | میانگین حساب‌های دریافتنی ۸۰ | میانگین حساب‌های پرداختنی ۴۰",
+      "passage": null,
+      "options": [
+        "۲۲",
+        "۷۲",
+        "۹۰",
+        "۱۶۲"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 268 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.269",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 269,
+      "questionText": "با توجه به نظریه‌های تقسیم سود کدام گزینه با سیاست تقسیم سود ارتباط معینی ندارد؟",
+      "passage": null,
+      "options": [
+        "چرخه عمر",
+        "اندازه شرکت",
+        "محتوای اطلاعاتی",
+        "معافیت‌های مالیاتی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 269 (official-evidence)."
+    }
+  ],
+  "referencePool": []
+}

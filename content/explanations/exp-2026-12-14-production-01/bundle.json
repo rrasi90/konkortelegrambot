@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-production-01",
+  "subject": "production",
+  "queueBatch": "production-1",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1391.221",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 221,
+      "questionText": "با توجه به ماتریس هزینه راه‌اندازی هر سفارش به سفارش دیگر و با استفاده از روش برنامه‌ریزی با محدودیت CBP تعیین ترتیب سفارشات عبارت خواهد بود از (از چپ به راست):\nسفارش | A | B | C\nA | ۵ | ۵۰ | ۴۵\nB | ۶۵ | ۵ | ۷۰\nC | ۱۰ | ۶۰ | ۵",
+      "passage": null,
+      "options": [
+        "A - B - C",
+        "B - C - A",
+        "C - B - A",
+        "C - A - B"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 221 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.222",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 222,
+      "questionText": "سیستم تولید سلولی برای کدام نوع تولیدات مناسب‌تر است؟",
+      "passage": null,
+      "options": [
+        "تولید محصولات بسیار متفاوت به صورت واحد یا سری منقطع یا تکراری",
+        "تولید سری در حجم‌های کم و متوسط از محصولات متنوع و هم‌خانواده",
+        "انبوه‌سازی از یک خانواده از محصول",
+        "تولید واحدی یک محصول طی یک فرآیند منحصر به فرد"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "بر اساس ماتریس حجم-تنوع در کتاب مدیریت تولید دکتر متقی، «سیستم تولید سلولی (مبتنی بر تکنولوژی گروهی GT)» دقیقاً در حدفاصل سیستم کارگاهی و خط تولید قرار دارد و برای «تولید دسته‌ای/سری در حجم‌های کم تا متوسط از قطعات و محصولات متنوع اما هم‌خانواده (دارای تشابه هندسی یا فرآیند ساخت)» ایده‌آل است."
+    },
+    {
+      "id": "q.k1391.224",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 224,
+      "questionText": "کدام فعالیت در ارتباط با فرآیند مهندسی هم‌زمان صحیح نمی‌باشد؟",
+      "passage": null,
+      "options": [
+        "توجه به کاهش هزینه‌ها و افزایش کیفیت محصول با ساده کردن طراحی قطعات و کاهش تعداد قطعات و افزایش مدولاریتی آن‌ها",
+        "ادغام فعالیت‌های طراحی، مهندسی، توسعه، ساخت و فروش در یکدیگر به منظور کاهش سیکل تولید محصول",
+        "ادغام فعالیت‌های طراحی و مهندسی و توسعه محصول در یکدیگر به صورت هم‌زمان",
+        "همکاری بین دوایر ساخت، تأمین، فروش و طراحی و مهندسی در هنگام توسعه محصول"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 224 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.225",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 225,
+      "questionText": "یک شرکت سالانه نیاز به خرید ۲۰۰ دستگاه کامپیوتر (PC) دارد. تأمین‌کننده کامپیوترها قیمت‌های درج شده در جدول زیر را به منظور حجم‌های مختلف سفارش پیشنهاد کرده است (۱ الی ۴۹ دستگاه: ۱۴۰۰ دلار | ۵۰ الی ۸۹ دستگاه: ۱۱۰۰ دلار | ۹۰ دستگاه به بالا: ۹۰۰ دلار). در صورتی که هزینه هر بار سفارش ۲۵۰۰ دلار و هزینه نگهداری هر دستگاه کامپیوتر در سال ۱۹۰ دلار باشد بهترین حجم هر بار سفارش که هزینه کل انبار و خرید سالانه را حداقل کند چند دستگاه است؟",
+      "passage": null,
+      "options": [
+        "۵۰",
+        "۷۲",
+        "۱۰۰",
+        "۹۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 225 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.226",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 226,
+      "questionText": "حداقل مقدار x چقدر باشد تا در شبکه زیر مسیر 1 - 2 - 4 - 5 بحرانی شود؟ (1 به 2: 5، 1 به 3: 10، 2 به 4: x، 3 به 4: 4، 4 به 5: 12)",
+      "passage": null,
+      "options": [
+        "۱۱",
+        "۱۲",
+        "۱۵",
+        "۱۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 226 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.227",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 227,
+      "questionText": "در یک فرآیند یک مرحله‌ای N (تعداد ماشین‌آلات) ۸/۴۷ محاسبه شده است. با توجه به اینکه نرخ تولید روزانه ۷۷۰، زمان عملیاتی ۳ دقیقه، زمان تأخیر غیرقابل اجتناب ۱/۷ دقیقه و شیفت خالص کاری ۸ ساعت می‌باشد راندمان ماشین‌آلات چند درصد در نظر گرفته شده است؟",
+      "passage": null,
+      "options": [
+        "۷۰",
+        "۸۳",
+        "۹۵",
+        "۸۹"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 227 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.228",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 228,
+      "questionText": "کدام نمودار کنترل را نمی‌توان برای مشخصه‌های غیرقابل اندازه‌گیری توسط وسایل اندازه‌گیری به کار برد؟",
+      "passage": null,
+      "options": [
+        "C",
+        "P",
+        "X̄, R",
+        "np"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 228 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.229",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 229,
+      "questionText": "با فرض اینکه در سیستم زیر قابلیت اطمینان تک تک عناصر R باشد (ساختار پل ۵ عنصری) قابلیت اطمینان کل سیستم کدام است؟",
+      "passage": null,
+      "options": [
+        "R - 2R² - 2R³ + 2R⁴ - R⁵",
+        "R² + 2R³ - 2R⁴ + R⁵",
+        "R",
+        "2R² + 2R³"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 229 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.230",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 230,
+      "questionText": "چهار نوع درخت محصول (BOM) فهرست مواد را به ترتیب زیر در نظر بگیرید:\n۱- درخت همگرا (قطعات زیاد، محصولات نهایی کم)\n۲- درخت واگرا (قطعات کم، محصولات نهایی زیاد)\n۳- درخت دارای نقطه تجمع\n۴- درخت موازی\nبه ترتیب هر نوع درخت محصول (BOM) مربوط به کدام صنایع می‌شود؟",
+      "passage": null,
+      "options": [
+        "الکترونیک - پتروشیمی - خودروسازی - بسته‌بندی",
+        "صنعت نفت - صنعت الکترونیک - خودرو - بسته‌بندی",
+        "مکانیک - صنایع لبنی - صنایع بسته‌بندی - ساخت موتورسیکلت",
+        "صنایع بسته‌بندی - صنایع غذایی - الکترونیک - خودروسازی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 230 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1391.231",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 231,
+      "questionText": "مدیر تولید یک شرکت سازنده اسباب‌بازی فروش شش ماه را برای نوعی اسباب‌بازی پیش‌بینی کرده است (فروردین: ۴۰۰، اردیبهشت: ۵۰۰، خرداد: ۶۰۰، تیر: ۷۰۰، مرداد: ۵۰۰، شهریور: ۴۶۰ جعبه). در صورتی که این مدیر تولید بخواهد برنامه‌ریزی تولید را بر اساس سطح تولید ثابت ماهانه (MCP) انجام دهد باید حداقل چه تعداد جعبه در هر روز تولید نماید تا هرگز در هیچ ماهی با کمبود مواجه نشود؟ (هر ماه را ۲۰ روز کاری در نظر بگیرید)",
+      "passage": null,
+      "options": [
+        "۲۸",
+        "۲۹",
+        "۳۱",
+        "۳۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 231 (docx-key-table+official-evidence-agree)."
+    }
+  ],
+  "referencePool": []
+}

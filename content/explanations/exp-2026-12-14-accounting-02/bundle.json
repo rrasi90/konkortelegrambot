@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-accounting-02",
+  "subject": "accounting",
+  "queueBatch": "accounting-2",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1392.127",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 127,
+      "questionText": "صاحب یک تعمیرگاه برای مصارف شخصی خود در آبان ماه ۱۵ میلیون ریال از صندوق تعمیرگاه و ۱۰ میلیون ریال از حساب پس‌انداز خود نزد بانک برداشت کرده است. حسابدار شرکت فقط رقم ۱۵ میلیون ریال را ثبت کرده است. چرا؟",
+      "passage": null,
+      "options": [
+        "برای رعایت اصل تطابق",
+        "برای رعایت اصل بهای تمام شده تاریخی",
+        "برای رعایت فرض شخصیت واحد تجاری",
+        "به دلیل آنکه حساب دوم از نوع پس‌انداز بوده است."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 127 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.128",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 128,
+      "questionText": "در روزهای پایانی دوره مالی یک محموله کالای خریداری شده وارد انبار شرکت شده و در موجودی کالای پایان دوره منظور شده است اما خرید این کالا هنوز در دفاتر ثبت نشده است. در این وضعیت سود خالص:",
+      "passage": null,
+      "options": [
+        "صحیح گزارش می‌شود.",
+        "کمتر از واقع گزارش می‌شود.",
+        "بیشتر از واقع گزارش می‌شود.",
+        "با توجه به روش ارزشیابی موجودی کالا می‌تواند کمتر یا بیشتر از واقع گزارش شود."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 128 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.129",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 129,
+      "questionText": "ماشین‌آلاتی به بهای تمام شده ۵۰ میلیون ریال و استهلاک انباشته ۲۲ میلیون ریال نقداً به مبلغ ۳۵ میلیون ریال به فروش رسیده است. تأثیر این رویداد بر افزایش نقد حاصل از فعالیت‌های تأمین مالی و نقد حاصل از فعالیت‌های سرمایه‌گذاری به ترتیب از راست به چپ چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "صفر و ۳۵",
+        "صفر و ۵۰",
+        "۷ و ۲۸",
+        "۷ و ۳۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 129 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.130",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 130,
+      "questionText": "جمع سرمایه شرکت تضامنی الف و شرکاء معادل ۴۰۰ میلیون ریال است که به طور مساوی به الف و ب تعلق دارد. نسبت مشارکت الف و ب در سود و زیان به ترتیب ۶۰ و ۴۰ درصد است. شریک ج با پرداخت ۱۵۰ میلیون ریال وارد شرکت شده و به میزان ۲۰ درصد سرمایه در شرکت سهیم می‌شود. بلافاصله پس از ورود شریک جدید مانده حساب سرمایه الف، ب و ج به ترتیب از راست به چپ چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۲۰۰، ۲۰۰ و ۸۰",
+        "۲۰۰، ۲۰۰ و ۱۵۰",
+        "۲۲۰، ۲۲۰ و ۱۱۰",
+        "۲۲۴، ۲۱۶ و ۱۱۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 130 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.131",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 131,
+      "questionText": "بر اساس داده‌های زیر سود ناخالص چقدر است؟ (مبالغ به میلیون ریال)\nدرآمد فروش ۳۵۰، هزینه حمل کالای فروش رفته ۲۵، برگشت از فروش و تخفیفات ۶، تخفیفات نقدی فروش ۱۵، تخفیفات نقدی خرید ۱۲، هزینه حمل کالای خریداری شده ۱۵، بهای تمام شده کالای آماده برای فروش ۱۸۰، بهای تمام شده موجودی کالای پایان دوره ۵۰.",
+      "passage": null,
+      "options": [
+        "۱۲۹",
+        "۱۴۴",
+        "۱۴۲",
+        "۲۲۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 131 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.132",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 132,
+      "questionText": "شرکت الف در ابتدای سال ۱۳۸۱ ماشین‌آلاتی با عمر مفید ۱۰ سال را به مبلغ ۵۰ میلیون ریال خریده است. این ماشین‌آلات که باید به روش نزولی با نرخ مضاعف مستهلک می‌شد اشتباهاً به روش خط مستقیم مستهلک شده است. این اشتباه در ابتدای سال ۱۳۸۳ کشف و اصلاح شده است. با فرض نرخ مالیات ۲۰ درصد حساب سود انباشته چگونه اصلاح شده است؟",
+      "passage": null,
+      "options": [
+        "۶/۴ میلیون ریال بدهکار",
+        "۶/۴ میلیون ریال بستانکار",
+        "۸ میلیون ریال بدهکار",
+        "۱۰ میلیون ریال بستانکار"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 132 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.133",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 133,
+      "questionText": "نسبت سود ناخالص به بهای تمام شده کالای فروش رفته ۶۰ درصد و نسبت سود خالص به فروش ۲۰ درصد است. اگر بهای تمام شده کالای فروش رفته ۴۰ میلیون ریال باشد مبلغ فروش چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۲۴",
+        "۵۰",
+        "۶۴",
+        "۶۶/۶"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 133 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.134",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 134,
+      "questionText": "در شرکت تولیدی «الف» مواد مستقیم مصرفی در کارگاه دوم تولیدی حجم محصول را ۲۵ درصد افزایش می‌دهد. اگر کار تکمیل شده و انتقالی این کارگاه در دی ماه ۴۰۰۰ واحد و کار در جریان ساخت پایان دوره ۱۲۵۰ واحد باشد که از نظر دستمزد و سربار ۸۰٪ تکمیل شده است تعداد واحدهای دریافتی از کارگاه قبل در این دوره چقدر بوده است؟",
+      "passage": null,
+      "options": [
+        "۴۰۰۰",
+        "۴۲۰۰",
+        "۵۰۰۰",
+        "۵۲۵۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 134 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.135",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 135,
+      "questionText": "معادل آحاد تکمیل شده به روش میانگین موزون از لحاظ هزینه مواد و هزینه تبدیل به ترتیب ۱۰۰۰ و ۹۵۰ واحد بوده است. درصد تکمیل کالای در جریان ساخت ابتدا و پایان دوره به ترتیب ۵۰ و ۸۰ درصد بوده است. چنانچه مواد اولیه در ابتدای فرآیند تولید اضافه شود تعداد واحدهای تکمیل شده طی دوره چند واحد بوده است؟",
+      "passage": null,
+      "options": [
+        "۹۵۰",
+        "۷۵۰",
+        "۷۰۰",
+        "۶۲۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 135 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.136",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 136,
+      "questionText": "شرکت تولیدی «الف» برای تولید سفارش شماره ۱۰۰ در آبان ماه ۱۵ میلیون ریال مواد مستقیم و ۵ میلیون ریال مواد غیرمستقیم از انبار تحویل گرفته است. در صورتی که بهای تمام شده این محصول ۷۰ میلیون ریال و نرخ جذب سربار ۲۰۰٪ مواد مستقیم باشد دستمزد مستقیم برای تولید این محصول چقدر بوده و چه مبلغی به حساب کار در جریان این سفارش بدهکار شده است؟ (به میلیون ریال)",
+      "passage": null,
+      "options": [
+        "۲۵ و ۷۰",
+        "۲۵ و ۷۵",
+        "۱۰ و ۷۰",
+        "۱۰ و ۷۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 136 (official-evidence)."
+    }
+  ],
+  "referencePool": []
+}

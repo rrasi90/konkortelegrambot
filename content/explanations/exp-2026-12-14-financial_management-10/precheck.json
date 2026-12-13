@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-13T22:22:26.805Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 1628,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36158,
+      "title": "Rights issue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Compound_interest",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43903,
+      "title": "Compound interest - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59739,
+      "title": "Capital structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30327,
+      "title": "Weighted average cost of capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Annuity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39777,
+      "title": "Annuity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_rate_of_return",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26038,
+      "title": "Accounting rate of return - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Earnings_before_interest_and_taxes",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23747,
+      "title": "Earnings before interest and taxes - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_conversion_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26462,
+      "title": "Cash conversion cycle - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_policy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35351,
+      "title": "Dividend policy - Wikipedia"
+    }
+  ]
+}
