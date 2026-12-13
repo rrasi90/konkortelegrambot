@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-13T21:52:43.928Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1603,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Countertrade",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21116,
+      "title": "Countertrade - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Veblen_good",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37559,
+      "title": "Veblen good - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 196393,
+      "title": "1.4 Evolution of the Marketing Concept - Principles of Marketing | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 104375,
+      "title": "Diffusion of innovations - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass_marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39026,
+      "title": "Mass marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Relationship_marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54281,
+      "title": "Relationship marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Private_label",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38303,
+      "title": "Private label - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_concept",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 13044,
+      "title": "Product concept - Wikipedia"
+    }
+  ]
+}

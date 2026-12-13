@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-13T21:52:41.863Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 2284,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Diminishing_returns",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51344,
+      "title": "Diminishing returns - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_function",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49271,
+      "title": "Production function - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Perfect_competition",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74607,
+      "title": "Perfect competition - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marginal_cost",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43453,
+      "title": "Marginal cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Normal_profit",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48872,
+      "title": "Profit (economics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Natural_monopoly",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39283,
+      "title": "Natural monopoly - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Classical_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57166,
+      "title": "Classical economics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spending_multiplier",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40378,
+      "title": "Fiscal multiplier - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50081,
+      "title": "Paradox of thrift - Wikipedia"
+    }
+  ]
+}
