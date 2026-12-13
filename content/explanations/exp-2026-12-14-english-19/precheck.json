@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-13T22:54:56.810Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 3287,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Competition",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54679,
+      "title": "Competition - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88444,
+      "title": "Economic bubble - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114698,
+      "title": "English grammar - Wikipedia"
+    }
+  ]
+}
