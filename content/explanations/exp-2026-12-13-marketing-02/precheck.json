@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-13T21:44:30.579Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1148,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sales_promotion",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46149,
+      "title": "Sales promotion - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Societal_marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35156,
+      "title": "Societal marketing - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 196393,
+      "title": "1.4 Evolution of the Marketing Concept - Principles of Marketing | OpenStax"
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/12-5-pricing-strategies-and-tactics-for-existing-products",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 196454,
+      "title": "12.5 Pricing Strategies and Tactics for Existing Products - Principles of Marketing | OpenStax"
+    }
+  ]
+}

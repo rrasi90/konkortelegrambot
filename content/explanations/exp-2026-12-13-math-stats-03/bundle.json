@@ -1,0 +1,342 @@
+{
+  "batchId": "exp-2026-12-13-math-stats-03",
+  "subject": "math_stats",
+  "queueBatch": "math_stats-03",
+  "phase": 3,
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1392.193",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 193,
+      "questionText": "تابع احتمال دو متغیر تصادفی X و Y به صورت زیر است؛ cov(x, y) کدام است؟\n(x=1: y=2→0.2, y=5→0.15 | x=3: y=2→0.15, y=5→0.5)",
+      "passage": null,
+      "options": [
+        "۰/۴",
+        "۰/۲",
+        "۰/۴۴",
+        "۰/۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 193 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1392.194",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 194,
+      "questionText": "به طور متوسط در اثر حوادث رانندگی از هر ۱۰۰ هزار نفر ۲ نفر کشته می‌شوند. در شهری با جمعیت ۳۰۰ هزار نفر احتمال اینکه حداکثر ۲ نفر کشته شوند چند برابر احتمال اینکه درست ۳ نفر کشته شوند است؟",
+      "passage": null,
+      "options": [
+        "25/36",
+        "36/25",
+        "16/25",
+        "9/16"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 194 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1392.195",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 195,
+      "questionText": "طبق اطلاعات قبلی از بین افرادی که هر ساله به استخدام سازمانی درمی‌آیند 1/6 آن‌ها قبل از دو سال کار سازمان را ترک می‌کنند، 1/2 آن‌ها کارآیی متوسط و 1/3 آن‌ها کارآیی خوب دارند. اگر ۵ نفر استخدام شوند با کدام احتمال ۲ نفر کارآیی خوب و ۲ نفر متوسط و یک نفر سازمان را ترک می‌کند؟",
+      "passage": null,
+      "options": [
+        "2/15",
+        "3/20",
+        "5/36",
+        "5/72"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 195 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1392.197",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 197,
+      "questionText": "در یک جامعه ۳۶۰۱ عضوی واریانس نمونه ۲۵ تایی برابر ۱۴۹ می‌باشد. انحراف معیار تصحیح شده آن کدام است؟",
+      "passage": null,
+      "options": [
+        "√6",
+        "60√6 / 50",
+        "√149 / 5",
+        "149√6 / 150"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 197 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1392.200",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 200,
+      "questionText": "برای فرضیه یکسان بودن کیفیت آموزشی در دوره شبانه و روزانه از هر گروه یک نمونه تصادفی انتخاب و مصاحبه به عمل آمده است که در جدول زیر است (روزانه: خوب ۲۰، متوسط ۳۴، ضعیف ۱۶ | شبانه: خوب ۱۰، متوسط ۱۶، ضعیف ۱۴). آماره آزمون کدام است؟",
+      "passage": null,
+      "options": [
+        "۱/۲۲۲",
+        "۱/۳۱۱",
+        "۱/۲۵۲",
+        "۱/۱۱۱"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 200 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.31",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 31,
+      "questionText": "داده‌های آماری به صورت نمودار شاخه و برگ داده شده است (شاخه ۴ با برگ‌های ۱، ۱، ۲، ۴، ۸ | شاخه ۵ با برگ‌های ۲، ۲، ۳، ۵، ۶ | شاخه ۶ با برگ‌های ۱، ۴، ۵، ۹). با حذف ۲۵ درصدی پایین و ۲۵ درصدی بالا تفاضل میانه از میانگین پیراسته کدام است؟",
+      "passage": null,
+      "options": [
+        "۰/۱",
+        "۰/۲",
+        "۰/۳",
+        "۰/۴"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 31 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.35",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 35,
+      "questionText": "در ۶۰ داده آماری طبقه‌بندی شده داریم ∑f_i(x_i - 17) = 0، ∑f_i(x_i - 17)² = 240 و ∑f_i(x_i - 17)⁴ = 2760. ضریب کشیدگی گشتاوری آن کدام است؟",
+      "passage": null,
+      "options": [
+        "۰/۲۵",
+        "۰/۱۲۵",
+        "-۰/۱۲۵",
+        "-۰/۲۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 35 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.37",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 37,
+      "questionText": "تابع احتمال توأم دو متغیر تصادفی x و y در جدول زیر آمده است. با تعیین α مقدار کوواریانس x و y کدام است؟\n(y=4: x=9→0.12, x=15→0.18 | y=6: x=9→0.08, x=15→0.3 | y=10: x=9→α, x=15→0.12)",
+      "passage": null,
+      "options": [
+        "۱/۸",
+        "صفر",
+        "۰/۵۲",
+        "۱/۰۲"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 37 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.38",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 38,
+      "questionText": "امید ریاضی متغیر تصادفی X با تابع چگالی f(x) = { 1/64 x ; 0 < x < 8 , 0 جای دیگر } کدام است؟",
+      "passage": null,
+      "options": [
+        "۲۱/۲۵",
+        "۲۱/۵",
+        "۲۱/۷۵",
+        "۲۲/۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 38 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.42",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 42,
+      "questionText": "ضریب همبستگی رتبه‌ای اسپیرمن (r_s) برای داده‌های زوجی (x, y) کدام است؟\n(X: 10, 11, 8, 7, 9 | Y: 8, 6, 5, 11, 9)",
+      "passage": null,
+      "options": [
+        "۰/۴۵",
+        "۰/۴",
+        "۰/۳۵",
+        "۰/۳"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 42 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.44",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 44,
+      "questionText": "تابع با ضابطه f(x) = (|x| - |x + 4| + 4) / x در کدام بازه معکوس‌پذیر است؟",
+      "passage": null,
+      "options": [
+        "(-∞, +∞)",
+        "[0, 4)",
+        "(-∞, -4]",
+        "(-4, 0)"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 44 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.46",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 46,
+      "questionText": "برد تابع f(x) = [2/x] با دامنه R - {0} کدام است؟",
+      "passage": null,
+      "options": [
+        "{0}",
+        "{-1}",
+        "{-1, 0, 1}",
+        "(-1, 0, 1)"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 46 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.49",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 49,
+      "questionText": "با حروف کلمه METANAT چند رمز عبور چهارحرفی می‌توان ساخت؟",
+      "passage": null,
+      "options": [
+        "۲۳۶",
+        "۲۴۰",
+        "۲۵۶",
+        "۲۷۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 49 (docx-key-table+official-evidence-agree)."
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+      "sampleTopic": "قضیهٔ بنیادی حسابان، قسمت اول، مشتق انتگرال با کران متغیر را برابر زیرِ انتگرال در همان نقطه می‌کند (Fundament",
+      "usedCount": 2
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes",
+      "sampleTopic": "حد در بی‌نهایت برای کسرهایی با جملهٔ غالب از تقسیم صورت و مخرج بر بیشترین توان به دست می‌آید و قوانین جبری حد ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://mathworld.wolfram.com/GeometricSeries.html",
+      "sampleTopic": "سری نمایی ‎Σ x^k/k! = e^x‎ پایهٔ جداسازی جمله‌های این سری است و با تغییر اندیس نخستین جمله حذف می‌شود.",
+      "usedCount": 2
+    },
+    {
+      "url": "https://mathworld.wolfram.com/ParametricEquations.html",
+      "sampleTopic": "در نمایش پارامتری، مشتق نسبت x از خارج‌قسمت مشتق y نسبت به پارامتر بر مشتق x نسبت به پارامتر به دست می‌آید و م",
+      "usedCount": 2
+    },
+    {
+      "url": "https://tutorial.math.lamar.edu/classes/calciii/gradientvectortangentplane.aspx",
+      "sampleTopic": "بردار نرمال رویهٔ ضمنی در هر نقطه همان گرادیان تابع تعریف‌کنندهٔ سطح است (gradient) و بر سطح تراز قائم می‌ماند",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/1-4-inverse-functions",
+      "sampleTopic": "تابع معکوس (inverse function) عمل تابع را برمی‌گرداند و شرط آن برابری ترکیب دوستانه با تابع همانی است. پس برای",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+      "sampleTopic": "حد خارج‌قسمت تفاضلی در تعریف مشتق همان مشتق تابع در نقطهٔ دو است و قاعدهٔ زنجیره‌ای مشتق ترکیب را به حاصل‌ضرب ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-9-derivatives-of-exponential-and-logarithmic-functions",
+      "sampleTopic": "مشتق جزئی لگاریتم مرکب از قاعدهٔ زنجیره‌ای به دست می‌آید و در این تابع پس از باز کردن لگاریتم، جمله‌های کسری د",
+      "usedCount": 1
+    },
+    {
+      "url": "https://courses.ems.psu.edu/natureofgeoinfo/natureofgeoinfo/node/1713",
+      "sampleTopic": "در طبقه‌بندی چهارگانهٔ استیونس، مقیاس فاصله‌ای فاصله‌های برابر دارد ولی صفر آن قراردادی است و نبود مطلق صفت را",
+      "usedCount": 1
+    }
+  ]
+}

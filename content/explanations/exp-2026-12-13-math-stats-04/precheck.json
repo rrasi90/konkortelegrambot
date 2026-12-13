@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-13T21:44:32.670Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 815,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Common_logarithm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37335,
+      "title": "Common logarithm - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-3-maxima-and-minima",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 158207,
+      "title": "4.3 Maxima and Minima - Calculus Volume 1 | OpenStax"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 165839,
+      "title": "4.5 Derivatives and the Shape of a Graph - Calculus Volume 1 | OpenStax"
+    }
+  ]
+}

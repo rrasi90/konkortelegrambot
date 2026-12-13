@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-13T21:44:39.146Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1440,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113629,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Standard_error",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45645,
+      "title": "Standard error - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/1-4-inverse-functions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 158113,
+      "title": "1.4 Inverse Functions - Calculus Volume 1 | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89295,
+      "title": "Permutation - Wikipedia"
+    }
+  ]
+}

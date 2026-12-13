@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-13T21:44:31.765Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1117,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Contingency_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36646,
+      "title": "Contingency theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bureaucracy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 105637,
+      "title": "Bureaucracy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_effectiveness",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32306,
+      "title": "Organizational effectiveness - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Adhocracy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38413,
+      "title": "Adhocracy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74225,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Departmentalization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 24784,
+      "title": "Departmentalization - Wikipedia"
+    }
+  ]
+}

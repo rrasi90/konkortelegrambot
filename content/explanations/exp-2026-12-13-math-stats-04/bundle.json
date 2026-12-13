@@ -1,0 +1,320 @@
+{
+  "batchId": "exp-2026-12-13-math-stats-04",
+  "subject": "math_stats",
+  "queueBatch": "math_stats-04",
+  "phase": 3,
+  "count": 12,
+  "items": [
+    {
+      "id": "q.k1393.52",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 52,
+      "questionText": "اگر f(x) = (log_{10} x)^{-1} باشد نمودار تابع y = x^{f(x)} با منحنی y = -x² + 2x کدام وضعیت را دارد؟",
+      "passage": null,
+      "options": [
+        "غیرمتقاطع",
+        "دو نقطه تلاقی",
+        "یک نقطه تلاقی",
+        "مماس"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 52 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.53",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 53,
+      "questionText": "به ازای کدام مقادیر m منحنی تابع y = x^m - m x در نقطه‌ای به طول ۱ دارای ماکسیمم نسبی است؟",
+      "passage": null,
+      "options": [
+        "0 < m < 1",
+        "m < 0",
+        "m > 1",
+        "m < 1"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 53 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.54",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 54,
+      "questionText": "طول نقطه عطف نمودار تابع y = x / (1 + |x|) کدام است؟",
+      "passage": null,
+      "options": [
+        "-1",
+        "صفر",
+        "1",
+        "فاقد عطف"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 54 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.56",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 56,
+      "questionText": "مساحت ناحیه محدود به منحنی y = x ln x و محور x ها و دو خط به معادلات x = 1 و x = e کدام است؟",
+      "passage": null,
+      "options": [
+        "(1/4)(e² - 1)",
+        "(1/4)(e² + 1)",
+        "(1/2)(e² + 1)",
+        "(1/2)(e² - 1)"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 56 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.57",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 57,
+      "questionText": "اگر x مقدار کالا و y قیمت واحد آن باشد در وضعیت رقابت کامل معادلات عرضه و تقاضا به صورت‌های y = 2x + 6 و y = -x² + 2x + 18 است. مازاد مصرف‌کننده در نقطه تعادل کدام است؟",
+      "passage": null,
+      "options": [
+        "5 1/3",
+        "8 2/3",
+        "11",
+        "10"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 57 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1393.60",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 60,
+      "questionText": "رتبه (RANK) ماتریس A = [[1, 1, 2, 4], [2, 3, 5, 6], [0, 2, 1, 1], [1, 4, 4, 5]] کدام است؟",
+      "passage": null,
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 60 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.31",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 31,
+      "questionText": "مجموعه (A - B') ∪ (B - A') برابر کدام است؟",
+      "passage": null,
+      "options": [
+        "A ∩ B",
+        "A ∪ B",
+        "B ∪ A'",
+        "B' ∪ A"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 31 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.38",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 38,
+      "questionText": "نقاط ماکسیمم یا مینیمم نسبی تابع y = x² e^{1/x} در صورت وجود در کدام نقطه است؟",
+      "passage": null,
+      "options": [
+        "x = -1/2 مینیمم، x = 0 ماکسیمم",
+        "x = -1/2 ماکسیمم",
+        "x = 2 ماکسیمم",
+        "فاقد ماکسیمم یا مینیمم"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 38 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.42",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 42,
+      "questionText": "اگر A = [[2, 1, -1], [0, 2, 2], [1, 2, 0]] باشد درایه واقع در سطر دوم و ستون سوم معکوس ماتریس A کدام است؟",
+      "passage": null,
+      "options": [
+        "8/9",
+        "-8/9",
+        "2/3",
+        "-2/3"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 42 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.45",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 45,
+      "questionText": "میانگین هندسی داده‌های آماری 3/2, 27/16, 8/3, 3/24, 2 کدام است؟",
+      "passage": null,
+      "options": [
+        "1/6",
+        "1/5",
+        "1/4",
+        "1/2"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 45 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.46",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 46,
+      "questionText": "داده‌های آماری به صورت شاخه و برگ نشان داده شده‌اند (شاخه ۴ با برگ‌های ۱، ۱، ۲، ۴، ۸ | شاخه ۵ با برگ‌های ۲، ۲، ۳، ۵، ۶ | شاخه ۶ با برگ‌های ۱، ۴، ۵، ۹). در نمودار جعبه‌ای این داده‌ها واریانس داده‌های داخل جعبه تقریباً کدام است؟",
+      "passage": null,
+      "options": [
+        "۱۴/۹",
+        "۱۵/۱",
+        "۱۵/۳",
+        "۱۶/۲"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 46 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1394.47",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 47,
+      "questionText": "در جدول توزیع فراوانی داده‌های دسته‌بندی شده زیر انحراف چارکی کدام است؟\n(حدود دسته: <12 با فراوانی 5 | 12-14 با 7 | 14-16 با 10 | 16-18 با 12 | ≥18 با 6)",
+      "passage": null,
+      "options": [
+        "۱/۹۸",
+        "۲/۰۸",
+        "۲/۱۲",
+        "۲/۱۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 47 (docx-key-table+official-evidence-agree)."
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+      "sampleTopic": "قضیهٔ بنیادی حسابان، قسمت اول، مشتق انتگرال با کران متغیر را برابر زیرِ انتگرال در همان نقطه می‌کند (Fundament",
+      "usedCount": 2
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes",
+      "sampleTopic": "حد در بی‌نهایت برای کسرهایی با جملهٔ غالب از تقسیم صورت و مخرج بر بیشترین توان به دست می‌آید و قوانین جبری حد ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://mathworld.wolfram.com/GeometricSeries.html",
+      "sampleTopic": "سری نمایی ‎Σ x^k/k! = e^x‎ پایهٔ جداسازی جمله‌های این سری است و با تغییر اندیس نخستین جمله حذف می‌شود.",
+      "usedCount": 2
+    },
+    {
+      "url": "https://mathworld.wolfram.com/ParametricEquations.html",
+      "sampleTopic": "در نمایش پارامتری، مشتق نسبت x از خارج‌قسمت مشتق y نسبت به پارامتر بر مشتق x نسبت به پارامتر به دست می‌آید و م",
+      "usedCount": 2
+    },
+    {
+      "url": "https://tutorial.math.lamar.edu/classes/calciii/gradientvectortangentplane.aspx",
+      "sampleTopic": "بردار نرمال رویهٔ ضمنی در هر نقطه همان گرادیان تابع تعریف‌کنندهٔ سطح است (gradient) و بر سطح تراز قائم می‌ماند",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/1-4-inverse-functions",
+      "sampleTopic": "تابع معکوس (inverse function) عمل تابع را برمی‌گرداند و شرط آن برابری ترکیب دوستانه با تابع همانی است. پس برای",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+      "sampleTopic": "حد خارج‌قسمت تفاضلی در تعریف مشتق همان مشتق تابع در نقطهٔ دو است و قاعدهٔ زنجیره‌ای مشتق ترکیب را به حاصل‌ضرب ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-9-derivatives-of-exponential-and-logarithmic-functions",
+      "sampleTopic": "مشتق جزئی لگاریتم مرکب از قاعدهٔ زنجیره‌ای به دست می‌آید و در این تابع پس از باز کردن لگاریتم، جمله‌های کسری د",
+      "usedCount": 1
+    },
+    {
+      "url": "https://courses.ems.psu.edu/natureofgeoinfo/natureofgeoinfo/node/1713",
+      "sampleTopic": "در طبقه‌بندی چهارگانهٔ استیونس، مقیاس فاصله‌ای فاصله‌های برابر دارد ولی صفر آن قراردادی است و نبود مطلق صفت را",
+      "usedCount": 1
+    }
+  ]
+}
