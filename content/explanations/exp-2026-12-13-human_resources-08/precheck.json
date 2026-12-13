@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T14:25:53.348Z",
+  "draftRows": 1,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 1999,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Employee_leasing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27699,
+      "title": "Professional employer organization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Temporary_work",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64666,
+      "title": "Temporary work - Wikipedia"
+    }
+  ]
+}

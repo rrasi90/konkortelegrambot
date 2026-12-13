@@ -1,0 +1,290 @@
+{
+  "batchId": "exp-2026-12-13-public-finance-02",
+  "subject": "public_finance",
+  "queueBatch": "public_finance-02",
+  "phase": 3,
+  "count": 7,
+  "items": [
+    {
+      "id": "q.k1392.86",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 86,
+      "questionText": "کدام گزینه در ارتباط با اقتصاد اسلامی صحیح نمی‌باشد؟",
+      "passage": null,
+      "options": [
+        "در اقتصاد اسلامی مالکیت مشروع است.",
+        "در اقتصاد اسلامی انتقال مالیات وجود ندارد.",
+        "در اقتصاد اسلامی مخارج مصرفی بستگی به مالیات خواهد داشت.",
+        "در اقتصاد اسلامی تعیین میزان مالیات بر درآمد بستگی به مخارج مصرفی دارد."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 86 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.88",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 88,
+      "questionText": "معایب مالیات‌های غیرمستقیم در کدام گزینه منظور شده است؟",
+      "passage": null,
+      "options": [
+        "گریزناپذیری",
+        "باکشش بودن",
+        "تنازلی بودن",
+        "تخصیص مجدد عوامل تولید"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 88 (official-evidence)."
+    },
+    {
+      "id": "q.k1392.94",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 94,
+      "questionText": "اضافه‌رفاه مصرف‌کننده با کاهش شیب منحنی تقاضا:",
+      "passage": null,
+      "options": [
+        "کمتر می‌شود.",
+        "بیشتر می‌شود.",
+        "تغییر نمی‌کند.",
+        "ابتدا کاهش و سپس افزایش می‌یابد."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۹۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 94 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.102",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 102,
+      "questionText": "کدام یک نشانه سلامت اقتصادی عملکرد دولت است؟",
+      "passage": null,
+      "options": [
+        "تعادل بودجه‌ای",
+        "وحدت بودجه‌ای",
+        "تخصیص بودجه",
+        "تفصیل بودجه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۰۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 102 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.103",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 103,
+      "questionText": "ویلیام پتی در کتاب «رساله‌ای در باب مالیات و عوارض» معتقد است که:",
+      "passage": null,
+      "options": [
+        "گرفتن مالیات یک نوع ظلم و تعدی حکومتی است.",
+        "مخارج حکومت باید از طریق مالیات مستقیم و غیرمستقیم تأمین شود و نه از طریق فروش املاک دولتی.",
+        "افراد باید از گرسنگی بمیرند و دولت بایستی با گرفتن مالیات از افراد پردرآمد هزینه ارائه کالای عمومی را فراهم کند.",
+        "قوانین انسانی در صورتی مفید خواهند بود که منطبق با قوانین طبیعی باشند و دخالت دولت از طریق اخذ مالیات موجب شکست قوانین طبیعی می‌گردد."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 103 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.107",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 107,
+      "questionText": "ناهماهنگی میان برنامه و بودجه از نظر کارشناسان به عوامل مختلفی بستگی دارد؛ در کدام گزینه عوامل ناهماهنگی منظور نشده است؟",
+      "passage": null,
+      "options": [
+        "فقدان نظام ارزیابی عملکرد در تخصیص بودجه",
+        "فقدان اطلاعات و آمار تفصیلی خاص و بهنگام",
+        "فقدان روش‌های نوین پیش‌بینی هزینه‌ها و برآورد درآمدها",
+        "فقدان الگوی اقتصادسنجی مطلوب برای پیش‌بینی‌های کوتاه‌مدت (یک‌ساله) و کمتر سنجش و سیاست‌گذاری"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۰۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 107 (official-evidence)."
+    },
+    {
+      "id": "q.k1393.110",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 110,
+      "questionText": "مالیات‌های غیرمستقیم:",
+      "passage": null,
+      "options": [
+        "اغلب طبیعت تصاعدی دارند.",
+        "نقش کمتری در تغییر توزیع درآمد دارند.",
+        "نقش و تأثیری در تغییر توزیع درآمد ندارند.",
+        "ممکن است تأثیر نامطلوبی در توزیع درآمد داشته باشند."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۱۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 110 (official-evidence)."
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 5
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/3-5-demand-supply-and-efficiency",
+      "sampleTopic": "در بازار رقابتی تعادل، مقدار مبادله‌شده مقدار کاراست و مازاد کل بیشینه است. مالیات یا یارانه شکاف میان قیمت خر",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tax_incidence",
+      "sampleTopic": "وقوع مالیات («tax incidence») نشان می‌دهد بار واقعی مالیات چگونه میان خریدار و فروشنده تقسیم می‌شود. هر طرفی ک",
+      "usedCount": 3
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/30-4-using-fiscal-policy-to-fight-recession-unemployment-and-inflation",
+      "sampleTopic": "سیاست مالی انبساطی یعنی افزایش هزینه‌های عمومی یا کاهش مالیات‌ها، معمولاً هر دو با هم، تا مصرف و تقاضای کل بال",
+      "usedCount": 2
+    },
+    {
+      "url": "https://nezamat.ir/post-25653/",
+      "sampleTopic": "تخصیص اعتبار در نظام بودجهٔ ایران پیش از انجام هزینه و در جریان مراحل خرج انجام می‌شود. بر اساس مادهٔ ۵۲ قانون",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.econgraphs.org/courses/stanford/econ50/lecture23",
+      "sampleTopic": "شرط ساموئلسون برای کالای عمومی می‌گوید مجموع منافع نهایی افراد باید با هزینه نهایی تولید برابر شود (Samuelson ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.oecd.org/en/publications/quality-budget-institutions_8e811202-en/full-report/effective-budget-oversight_4d58ff32.html",
+      "sampleTopic": "عقلانیت بودجه‌ای یعنی ملاک سنجش درستی تصمیم‌های بودجه‌ای؛ وقتی تصمیم سیاسی در قالب قانون تصویب شده است، انطباق",
+      "usedCount": 2
+    },
+    {
+      "url": "https://publishing.lib.umn.edu/openmicro/13_positive_externalities.html",
+      "sampleTopic": "در پیامد خارجی مثبت، فعالیت برای دیگران منفعت ایجاد می‌کند اما تولیدکننده یا مصرف‌کننده همه آن منفعت را دریافت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9781589060944/ch08.xml",
+      "sampleTopic": "ماسگریو سه شاخه برای دولت قائل است؛ تخصیص درباره مقدار کالای عمومی در برابر کالای خصوصی تصمیم می‌گیرد، توزیع د",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9781557754905/Ch03.xml",
+      "sampleTopic": "مالیات بر ارزش افزوده («value added tax») بر مصرف کالا و خدمات وضع می‌شود و در قیمت پرداخت‌شدهٔ خریدار پنهان م",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_V/Chapter_2",
+      "sampleTopic": "بر پایهٔ اصل توانایی پرداخت («ability-to-pay principle»)، هر شهروند باید به نسبت توان اقتصادی و درآمد خود در ت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://open.oregonstate.education/intermediatemicroeconomics/chapter/module-15/",
+      "sampleTopic": "قدرت انحصاری یعنی بنگاه با محدود کردن مقدار تولید، قیمت را بالای هزینهٔ نهایی نگه می‌دارد و بخشی از معاملات سو",
+      "usedCount": 1
+    },
+    {
+      "url": "https://pressbooks.bccampus.ca/uvicecon103/chapter/5-1-externalities/",
+      "sampleTopic": "آثار بیرونی یعنی هزینه یا منفعتی که به اشخاص ثالث می‌رسد و در قیمت بازار نیامده است. هزینهٔ بیرونی منفی است و ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://shenasname.ir/doctrin/3166-article1",
+      "sampleTopic": "در روش سنجیده منظم، برآورد درآمد با روش‌های آماری و رابطه‌های علّی میان درآمد و متغیرهای اقتصادی انجام می‌شود.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://lawlex.ir/laws/mohasebat/12",
+      "sampleTopic": "مادهٔ ۱۲ قانون محاسبات عمومی کشور منابع تأمین اعتبار را برمی‌شمارد: درآمدهای وصولی، وام از بانک‌ها و مؤسسات اع",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      "sampleTopic": "کمیابی منابع (<bdi>scarcity</bdi>) یعنی منابع محدودند و نیازها نامحدود، پس انتخاب میان کاربردهای رقیب منابع نا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://nezamat.ir/post-773/",
+      "sampleTopic": "سند بودجه در ایران هم تابع قانون محاسبات عمومی برای اجرای هزینه و درآمد است و هم تابع قانون برنامه و بودجه برا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.imf.org/external/np/fad/tpaf/pages/vat.htm",
+      "sampleTopic": "پایهٔ مالیات بر ارزش افزوده مصرف نهایی است. هر بنگاه فقط روی ارزش افزودهٔ مرحلهٔ خود مالیات می‌پردازد و سرانجا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/12-2-command-and-control-regulation",
+      "sampleTopic": "برای پیامد بیرونی منفی، دولت سه ابزار اصلی دارد: تعیین سقف آلودگی (استاندارد)، گرفتن بهای مجوز انتشار، و بازار",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/12-3-market-oriented-environmental-tools",
+      "sampleTopic": "برای پیامد بیرونی منفی، دولت سه ابزار اصلی دارد: تعیین سقف آلودگی (استاندارد)، گرفتن بهای مجوز انتشار، و بازار",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "sampleTopic": "انحصارگر مقدار را جایی انتخاب می‌کند که درآمد نهایی با هزینهٔ نهایی برابر شود. مالیات ثابت بر سود، این برابری ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://courses.lumenlearning.com/wm-macroeconomics/chapter/supply-side-economics/",
+      "sampleTopic": "منحنی لفر رابطهٔ نرخ مالیات و درآمد مالیاتی را نشان می‌دهد. در نرخ صفر درآمد صفر است، با افزایش نرخ درآمد بالا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/GC.TAX.TOTL.GD.ZS",
+      "sampleTopic": "نقش دولت با سهم آن از اقتصاد سنجیده می‌شود، نه با مبلغ مطلق درآمد یا ترکیب یک قلم هزینه. نسبت مالیات به تولید ",
+      "usedCount": 1
+    }
+  ]
+}

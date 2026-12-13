@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T14:17:08.287Z",
+  "draftRows": 1,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 1660,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84436,
+      "title": "Modern portfolio theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Expected_return",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27561,
+      "title": "Expected return - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "batchId": "exp-2026-12-13-operations_research-10",
+  "subject": "operations_research",
+  "queueBatch": "operations_research-10",
+  "phase": 3,
+  "count": 5,
+  "items": [
+    {
+      "id": "q.k1405.146",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 146,
+      "questionText": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: x3=3/5, s1=26/5, R=M - 3/5, RHS=55؛ سطر x2: x2=1, x3=-1/5, s1=2/5, R=-1/5, RHS=3؛ سطر x1: x1=1, x3=7/5, s1=-1/5, R=3/5, RHS=6). اگر عدد سمت راست محدودیت اول ۳۵ افزایش و عدد سمت راست محدودیت دوم ۹ کاهش یابد به ازای چه مقدار M، مقدار Z تغییر نخواهد داشت؟",
+      "passage": null,
+      "options": [
+        "2/3",
+        "-2/3",
+        "3",
+        "2"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 146 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.147",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 147,
+      "questionText": "جدول نهایی حل مسئله حمل و نقل با هدف حداقل‌سازی هزینه به صورت زیر است (مبدأ ۱: به ۱ جریان ۹۰ هزینه ۱۲، به ۲ هزینه ۶، به ۳ هزینه ۴ | مبدأ ۲: به ۱ جریان ۴۰ هزینه ۱۰، به ۲ هزینه C_{22}، به ۳ جریان ۱۱۰ هزینه ۷ | مبدأ ۳: به ۱ هزینه ۹، به ۲ جریان ۱۵۰ هزینه ۵، به ۳ هزینه ۸). دامنه مجاز تغییرات هزینه انتقال از مبدأ ۲ به مقصد ۲ (C_{22}) کدام است؟",
+      "passage": null,
+      "options": [
+        "7 ≤ C_{22} ≤ 10",
+        "4 ≤ C_{22} ≤ 9",
+        "-1 ≤ C_{22} ≤ 8",
+        "0 ≤ C_{22} ≤ 8"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 147 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.148",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 148,
+      "questionText": "تعداد متغیر تبهگن در حل یک مسئله تخصیص با روش برنامه‌ریزی خطی و حمل و نقل به ترتیب از راست به چپ کدام است؟",
+      "passage": null,
+      "options": [
+        "n و n - 1",
+        "n - 1 و n",
+        "n - 1 و 2n - 1",
+        "2n - 1 و n - 1"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 148 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.149",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 149,
+      "questionText": "در برنامه‌ریزی سه پروژه ۱، ۲ و ۳ قید شده است: «اگر پروژه ۱ یا ۲ انتخاب شود پروژه ۳ انتخاب نمی‌شود.» محدودیت متناظر با این محدودیت کدام است؟ (x_j بیانگر انتخاب یا عدم انتخاب پروژه j ام است)",
+      "passage": null,
+      "options": [
+        "x3(x1 + x2) ≤ 2",
+        "x1 + x2 - 2x3 ≤ 1",
+        "x3(x1 + x2) ≤ 1",
+        "x1 + x2 + 2x3 ≤ 2"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 149 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.150",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 150,
+      "questionText": "در مدل برنامه‌ریزی عدد صحیح زیر محدودیت برش به صورت (3/5) s3 + (2/5) s4 ≥ 3/5 است. این محدودیت جدید به صورت کدام محدودیت در صورت مسئله اصلی ظاهر خواهد شد؟\nMax Z = 4x1 + 9x2 ; s.t: 2x1 + 7x2 ≤ 13 ; x1 + 4x2 ≤ 5 ; x1, x2 ≥ 0 عدد صحیح",
+      "passage": null,
+      "options": [
+        "3x1 + 5x2 ≥ 7",
+        "2x1 + 8x2 ≤ 13",
+        "x2 ≥ 5/3",
+        "x1 ≤ 13/3"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 150 (docx-key-table)."
+    }
+  ],
+  "referencePool": []
+}

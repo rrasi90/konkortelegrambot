@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-13T14:26:00.065Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 6672,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Indirect_tax",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58832,
+      "title": "Indirect tax - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Consumer_surplus",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46604,
+      "title": "Economic surplus - Wikipedia"
+    }
+  ]
+}
