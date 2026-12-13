@@ -67,7 +67,8 @@ interface BankRow {
 
 const args = process.argv.slice(2);
 const checkOnly = args.includes('--check');
-const onlyBatch = args.find((arg) => !arg.startsWith('--')) ?? null;
+const requestedBatches = args.filter((arg) => !arg.startsWith('--'));
+const onlyBatches = requestedBatches.length > 0 ? new Set(requestedBatches) : null;
 
 function readJson<T>(path: string): T {
   return JSON.parse(readFileSync(path, 'utf8')) as T;
@@ -129,7 +130,7 @@ const batchDirs = existsSync(EXPLANATION_ROOT)
   ? readdirSync(EXPLANATION_ROOT, { withFileTypes: true })
       .filter((entry) => entry.isDirectory())
       .map((entry) => entry.name)
-      .filter((name) => (onlyBatch ? name === onlyBatch : true))
+      .filter((name) => (onlyBatches ? onlyBatches.has(name) : true))
       .sort()
   : [];
 

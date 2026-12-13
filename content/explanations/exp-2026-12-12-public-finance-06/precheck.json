@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-12T22:00:44.863Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 11,
+  "urlsOk": 8,
+  "urlsFailed": 3,
+  "urlCheckMs": 9327,
+  "urlResults": [
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9781557754905/Ch03.xml",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 243225,
+      "title": "III: Domestic Consumption and Production Taxes in: Tax Policy Handbook"
+    },
+    {
+      "url": "https://www.econlib.org/book-chapters/chapter-bk-iiich-vii/",
+      "ok": false,
+      "status": 403,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 0,
+      "title": ""
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/3-5-demand-supply-and-efficiency",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 235543,
+      "title": "3.5 Demand, Supply, and Efficiency - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9781589060944/ch08.xml",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 94453,
+      "title": "8 Fiscal Policy and Macroeconomic Management in: Macroeconomic Management"
+    },
+    {
+      "url": "https://socialsci.libretexts.org/Bookshelves/Economics/Macroeconomics/Macroeconomics_1e_(Medeiros)/10%3A_Deficits_and_Debt/10.05%3A_Cyclical_vs._Structural_Deficits",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58182,
+      "title": "10.5: Cyclical vs. Structural Deficits - Social Sci LibreTexts"
+    },
+    {
+      "url": "https://blog-pfm.imf.org/en/pfmblog/2018/04/budget-development-in-a-medium-term-perspective",
+      "ok": false,
+      "status": 403,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 0,
+      "title": ""
+    },
+    {
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.GINI",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17998,
+      "title": "Glossary | DataBank"
+    },
+    {
+      "url": "https://legalinstruments.oecd.org/public/doc/319/body-text.en.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20567,
+      "title": ""
+    },
+    {
+      "url": "https://www.econlib.org/book-chapters/chapter-ch-10-the-fiscal-illusion/",
+      "ok": false,
+      "status": 403,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 0,
+      "title": ""
+    },
+    {
+      "url": "https://www.elibrary.imf.org/display/book/9781557758880/ch02.xml",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57415,
+      "title": "II Privatization Proceeds in: Fiscal and Macroeconomic Impact of Privatization"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/30-2-taxation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 229280,
+      "title": "30.2 Taxation - Principles of Economics 3e | OpenStax"
+    }
+  ]
+}

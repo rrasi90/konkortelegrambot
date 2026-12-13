@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-13T11:44:41.045Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 28730,
+  "urlResults": [
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 166632,
+      "title": "5.3 The Fundamental Theorem of Calculus - Calculus Volume 1 | OpenStax"
+    },
+    {
+      "url": "https://tutorial.math.lamar.edu/classes/calciii/gradientvectortangentplane.aspx",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 224562,
+      "title": "Calculus III - Gradient Vector, Tangent Planes and Normal Lines"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 189768,
+      "title": "4.6 Limits at Infinity and Asymptotes - Calculus Volume 1 | OpenStax"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/1-4-inverse-functions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 158113,
+      "title": "1.4 Inverse Functions - Calculus Volume 1 | OpenStax"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/GeometricSeries.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 4049,
+      "title": "Geometric Series -- from Wolfram MathWorld"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 159627,
+      "title": "3.6 The Chain Rule - Calculus Volume 1 | OpenStax"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/ParametricEquations.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 3907,
+      "title": "Parametric Equations -- from Wolfram MathWorld"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-9-derivatives-of-exponential-and-logarithmic-functions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155838,
+      "title": "3.9 Derivatives of Exponential and Logarithmic Functions - Calculus Volume 1 | OpenStax"
+    },
+    {
+      "url": "https://courses.ems.psu.edu/natureofgeoinfo/natureofgeoinfo/node/1713",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 6866,
+      "title": "10. Interval and Ratio Levels | The Nature of Geographic Information"
+    }
+  ]
+}

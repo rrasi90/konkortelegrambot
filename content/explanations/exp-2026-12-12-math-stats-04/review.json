@@ -1,0 +1,47 @@
+{
+  "batchId": "exp-2026-12-12-math-stats-04",
+  "reviewedAt": "2026-12-13",
+  "reviewer": "coordinator-independent-review-20261213",
+  "method": "حل دوبارهٔ کور از صورت و گزینه‌ها، تطبیق با کلید رسمی سرور (client-bank-keys.server.ts)، و بررسی دسترس‌پذیری و تناسب منابع در precheck.json",
+  "totalReviewed": 13,
+  "approved": 13,
+  "rejected": 0,
+  "checkedSources": [
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+      "opened": true
+    },
+    {
+      "url": "https://tutorial.math.lamar.edu/classes/calciii/gradientvectortangentplane.aspx",
+      "opened": true
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes",
+      "opened": true
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/1-4-inverse-functions",
+      "opened": true
+    },
+    {
+      "url": "https://mathworld.wolfram.com/GeometricSeries.html",
+      "opened": true
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+      "opened": true
+    },
+    {
+      "url": "https://mathworld.wolfram.com/ParametricEquations.html",
+      "opened": true
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-9-derivatives-of-exponential-and-logarithmic-functions",
+      "opened": true
+    },
+    {
+      "url": "https://courses.ems.psu.edu/natureofgeoinfo/natureofgeoinfo/node/1713",
+      "opened": true
+    }
+  ]
+}
