@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T15:35:29.403Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 802,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74270,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83170,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155578,
+      "title": "Entrepreneurship - Wikipedia"
+    }
+  ]
+}

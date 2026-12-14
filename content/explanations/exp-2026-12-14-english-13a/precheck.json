@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-12-14T11:59:00.037Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T15:35:33.969Z",
+  "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 3,
   "urlsOk": 3,
   "urlsFailed": 0,
-  "urlCheckMs": 1609,
+  "urlCheckMs": 605,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Orientalism",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 123066,
-      "title": "Orientalism - Wikipedia"
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/English_grammar",
@@ -27,13 +27,13 @@
       "title": "English grammar - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 108254,
-      "title": "Scientific management - Wikipedia"
+      "textLen": 78369,
+      "title": "Human resource management - Wikipedia"
     }
   ]
 }

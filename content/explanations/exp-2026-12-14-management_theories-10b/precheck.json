@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T15:35:28.540Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 1715,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74270,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78369,
+      "title": "Human resource management - Wikipedia"
+    }
+  ]
+}

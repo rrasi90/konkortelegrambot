@@ -1,66 +1,39 @@
 {
-  "checkedAt": "2026-12-14T10:10:01.807Z",
-  "draftRows": 8,
+  "checkedAt": "2026-12-14T15:35:33.314Z",
+  "draftRows": 6,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 6,
-  "urlsOk": 6,
+  "uniqueUrls": 3,
+  "urlsOk": 3,
   "urlsFailed": 0,
-  "urlCheckMs": 1388,
+  "urlCheckMs": 633,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Flag_of_convenience",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 85196,
-      "title": "Flag of convenience - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Transport",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 140983,
+      "textLen": 140989,
       "title": "Transport - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Fiedler_contingency_model",
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 36413,
-      "title": "Fiedler contingency model - Wikipedia"
+      "textLen": 74270,
+      "title": "Organizational structure - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Containerization",
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 101984,
-      "title": "Containerization - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Adhocracy",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 38407,
-      "title": "Adhocracy - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Problem_solving",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 121494,
-      "title": "Problem solving - Wikipedia"
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
     }
   ]
 }
