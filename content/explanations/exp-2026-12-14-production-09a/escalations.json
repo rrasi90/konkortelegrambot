@@ -1,14 +1,23 @@
-[
-  {
-    "id": "q.k1404.173",
-    "reason": "key disagreement: blind answer is that Gantt chart shows activity sequence/timing and does not itself show precedence relations or critical path; stored key selects precedence option",
-    "authoritativeOption1Based": 3,
-    "blindOption1Based": 1
-  },
-  {
-    "id": "q.k1404.175",
-    "reason": "key disagreement / no matching option: exponential smoothing gives 11 + 0.5*(10-11) = 10.5, which is not among options; stored key value 11.5 does not follow the stated data",
-    "authoritativeOption1Based": 3,
-    "blindComputed": 10.5
-  }
-]
+{
+  "batchId": "exp-2026-12-14-production-09a",
+  "subject": "production",
+  "escalatedIds": [
+    "q.k1404.173",
+    "q.k1404.175",
+    "q.k1405.178"
+  ],
+  "escalations": [
+    {
+      "id": "q.k1404.173",
+      "reason": "کلید رسمی گزینهٔ سوم یعنی مشخص‌شدن روابط پیش‌نیازی را می‌دهد اما نمودار گانت کلاسیک زمان‌بندی فعالیت‌ها روی محور زمان را نشان می‌دهد و روابط پیش‌نیازی و مسیر بحرانی مفاهیم شبکهٔ پرت و سی‌پی‌ام هستند؛ میان خوانش کلید و تعریف استاندارد گانت ناسازگاری وجود دارد و بدون تعیین ملاک کتاب درسی سؤال مبهم است، پس ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1404.175",
+      "reason": "محاسبهٔ نمو هموار با داده‌های سؤال مقدار ۱۰٫۵ می‌دهد؛ ۱۱ به‌علاوهٔ ۰٫۵ ضربدر منفی یک برابر ۱۰٫۵ است که در میان گزینه‌ها نیست و مقدار کلید یعنی ۱۱٫۵ از داده‌های اعلام‌شده به دست نمی‌آید؛ پس اختلاف کلید با محاسبه وجود دارد و ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.178",
+      "reason": "با راهبرد تولید ثابت مجموع تقاضای چهار ماه ۲۳۰۰۰ واحد و موجودی آغازین ۳۵۰۰ واحد است؛ نرخ خالص تولید ماهانه ۴۸۷۵ واحد می‌دهد و موجودی پایان ماه دوم ۱۲۵۰ واحد می‌شود و با نرخ میانگین تقاضا نیز ۳۰۰۰ واحد به دست می‌آید که هیچ‌کدام مقدار کلید یعنی ۵۰۰ واحد نیست؛ چون تفسیر استانداردی به مقدار کلید نمی‌رسد و ابهام در تعریف نرخ تولید ثابت وجود دارد، ردیف نوشته نشد."
+    }
+  ]
+}

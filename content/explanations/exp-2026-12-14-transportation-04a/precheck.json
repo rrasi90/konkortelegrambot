@@ -1,102 +1,57 @@
 {
-  "checkedAt": "2026-12-14T03:57:56.256Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T13:31:52.041Z",
+  "draftRows": 5,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 10,
-  "urlsOk": 10,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 2176,
+  "urlCheckMs": 1280,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+      "url": "https://en.wikipedia.org/wiki/History_of_rail_transport",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 192169,
-      "title": "Panama Canal - Wikipedia"
+      "textLen": 131866,
+      "title": "History of rail transport - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "url": "https://en.wikipedia.org/wiki/Clipper",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 153681,
-      "title": "Suez Canal - Wikipedia"
+      "textLen": 64055,
+      "title": "Clipper - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Transport",
+      "url": "https://en.wikipedia.org/wiki/Single_buoy_mooring",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 141691,
-      "title": "Transport - Wikipedia"
+      "textLen": 25032,
+      "title": "Single buoy mooring - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Grand_Canal_(China)",
+      "url": "https://en.wikipedia.org/wiki/Crude_oil_washing",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 94045,
-      "title": "Grand Canal (China) - Wikipedia"
+      "textLen": 18678,
+      "title": "Crude oil washing - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Roman_roads",
+      "url": "https://en.wikipedia.org/wiki/Intermodal_freight_transport",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 85704,
-      "title": "Roman roads - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Standard_gauge",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 80294,
-      "title": "Standard-gauge railway - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 108084,
-      "title": "Pacific Ocean - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Asphalt",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 11769,
-      "title": "Asphalt - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Pipeline",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 95477,
-      "title": "Pipeline - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Erie_Canal",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 138489,
-      "title": "Erie Canal - Wikipedia"
+      "textLen": 62164,
+      "title": "Intermodal freight transport - Wikipedia"
     }
   ]
 }

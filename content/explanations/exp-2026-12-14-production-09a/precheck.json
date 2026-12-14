@@ -1,21 +1,48 @@
 {
-  "checkedAt": "2026-12-14T09:01:44.519Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T13:31:53.893Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 10,
   "urlsOk": 10,
   "urlsFailed": 0,
-  "urlCheckMs": 1591,
+  "urlCheckMs": 1794,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
+      "url": "https://en.wikipedia.org/wiki/Failure_mode_and_effects_analysis",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 34309,
-      "title": "Economic order quantity - Wikipedia"
+      "textLen": 74206,
+      "title": "Failure mode and effects analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass_production",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 71739,
+      "title": "Mass production - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46179,
+      "title": "Learning curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Triple_bottom_line",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60338,
+      "title": "Triple bottom line - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Exponential_smoothing",
@@ -23,8 +50,35 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 48384,
+      "textLen": 48383,
       "title": "Exponential smoothing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Work_sampling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20203,
+      "title": "Work sampling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_study",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37176,
+      "title": "Time and motion study - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34308,
+      "title": "Economic order quantity - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Production_planning",
@@ -32,71 +86,17 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 19743,
+      "textLen": 19744,
       "title": "Production planning - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Reliability_engineering",
+      "url": "https://en.wikipedia.org/wiki/Cycle_time",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 134567,
-      "title": "Reliability engineering - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Control_chart",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 56593,
-      "title": "Control chart - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Weber_problem",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 37973,
-      "title": "Weber problem - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Break-even_analysis",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 31703,
-      "title": "Break-even point - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Single-machine_scheduling",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 36712,
-      "title": "Single-machine scheduling - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Scientific_management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 108255,
-      "title": "Scientific management - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 47413,
-      "title": "Program evaluation and review technique - Wikipedia"
+      "textLen": 16883,
+      "title": "Cycle time - Wikipedia"
     }
   ]
 }

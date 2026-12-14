@@ -1,57 +1,75 @@
 {
-  "checkedAt": "2026-12-14T02:17:49.237Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T13:40:10.438Z",
+  "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 5,
-  "urlsOk": 5,
+  "uniqueUrls": 7,
+  "urlsOk": 7,
   "urlsFailed": 0,
-  "urlCheckMs": 3799,
+  "urlCheckMs": 888,
   "urlResults": [
     {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 195457,
-      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+      "textLen": 36158,
+      "title": "Rights issue - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66457,
-      "title": "Inventory - Wikipedia"
+      "textLen": 31893,
+      "title": "Dividend discount model - Wikipedia"
     },
     {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "url": "https://en.wikipedia.org/wiki/Yield_curve",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 758593,
-      "title": "Capital Market Models"
+      "textLen": 76802,
+      "title": "Yield curve - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "url": "https://en.wikipedia.org/wiki/Operating_leverage",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 155564,
-      "title": "Entrepreneurship - Wikipedia"
+      "textLen": 18349,
+      "title": "Operating leverage - Wikipedia"
     },
     {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "url": "https://en.wikipedia.org/wiki/Debt-to-equity_ratio",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 109517,
-      "title": "Par and Forward Rates - AnalystPrep | CFA® Exam Study Notes"
+      "textLen": 26341,
+      "title": "Debt-to-equity ratio - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35744,
+      "title": "Cash flow - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_value_added",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34271,
+      "title": "Economic value added - Wikipedia"
     }
   ]
 }

@@ -1,30 +1,57 @@
 {
-  "checkedAt": "2026-12-14T02:32:33.286Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T13:40:07.746Z",
+  "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 11,
-  "urlsOk": 11,
+  "uniqueUrls": 9,
+  "urlsOk": 9,
   "urlsFailed": 0,
-  "urlCheckMs": 1477,
+  "urlCheckMs": 5737,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Elasticity_of_supply",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39170,
+      "title": "Price elasticity of supply - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Returns_to_scale",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33989,
+      "title": "Returns to scale - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Perfect_competition",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 74658,
+      "textLen": 74610,
       "title": "Perfect competition - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Leakage_%28economics%29",
+      "url": "https://en.wikipedia.org/wiki/Monopoly",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 18562,
-      "title": "Leakage (economics) - Wikipedia"
+      "textLen": 127689,
+      "title": "Monopoly - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monopolistic_competition",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48810,
+      "title": "Monopolistic competition - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Gross_national_product",
@@ -32,80 +59,35 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 69152,
+      "textLen": 69135,
       "title": "Gross national income - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inflation",
+      "url": "https://en.wikipedia.org/wiki/Liquidity_trap",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 158491,
-      "title": "Inflation - Wikipedia"
+      "textLen": 45009,
+      "title": "Liquidity trap - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Price_index",
+      "url": "https://en.wikipedia.org/wiki/Stock_and_flow",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 46818,
-      "title": "Price index - Wikipedia"
+      "textLen": 25148,
+      "title": "Stock and flow - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Real_wages",
+      "url": "https://en.wikipedia.org/wiki/GDP_deflator",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 25521,
-      "title": "Real wages - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Money_multiplier",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 48498,
-      "title": "Money multiplier - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Liquidity_preference",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 36841,
-      "title": "Liquidity preference - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Speculative_demand_for_money",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 14637,
-      "title": "Speculative demand for money - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production-possibility_frontier",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 41996,
-      "title": "Production-possibility frontier - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Free_market",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 123253,
-      "title": "Free market - Wikipedia"
+      "textLen": 18218,
+      "title": "GDP deflator - Wikipedia"
     }
   ]
 }

@@ -1,57 +1,30 @@
 {
-  "checkedAt": "2026-12-14T02:39:38.646Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T13:40:28.935Z",
+  "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 11,
-  "urlsOk": 11,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 1204,
+  "urlCheckMs": 2540,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Keynesian_economics",
+      "url": "https://en.wikipedia.org/wiki/Normative_economics",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 139936,
-      "title": "Keynesian economics - Wikipedia"
+      "textLen": 33587,
+      "title": "Positive and normative economics - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Fiscal_policy",
+      "url": "https://en.wikipedia.org/wiki/Opportunity_cost",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 54190,
-      "title": "Fiscal policy - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Liquidity_trap",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 45004,
-      "title": "Liquidity trap - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 50125,
-      "title": "Paradox of thrift - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Inflation",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 158491,
-      "title": "Inflation - Wikipedia"
+      "textLen": 53987,
+      "title": "Opportunity cost - Wikipedia"
     },
     {
       "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
@@ -63,49 +36,49 @@
       "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Isoquant",
+      "url": "https://en.wikipedia.org/wiki/Perfect_competition",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 23297,
-      "title": "Isoquant - Wikipedia"
+      "textLen": 74610,
+      "title": "Perfect competition - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Returns_to_scale",
+      "url": "https://en.wikipedia.org/wiki/Monopoly",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 34026,
-      "title": "Returns to scale - Wikipedia"
+      "textLen": 127689,
+      "title": "Monopoly - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_national_product",
+      "url": "https://en.wikipedia.org/wiki/Unemployment",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 17632,
-      "title": "Net national product - Wikipedia"
+      "textLen": 169897,
+      "title": "Unemployment - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Automatic_stabilizer",
+      "url": "https://en.wikipedia.org/wiki/Fiscal_policy",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 24931,
-      "title": "Automatic stabilizer - Wikipedia"
+      "textLen": 54191,
+      "title": "Fiscal policy - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Fiscal_multiplier",
+      "url": "https://en.wikipedia.org/wiki/Permanent_income_hypothesis",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 40208,
-      "title": "Fiscal multiplier - Wikipedia"
+      "textLen": 51374,
+      "title": "Permanent income hypothesis - Wikipedia"
     }
   ]
 }
