@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-14T16:02:07.403Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 1,
+  "urlsOk": 1,
+  "urlsFailed": 0,
+  "urlCheckMs": 911,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114700,
+      "title": "English grammar - Wikipedia"
+    }
+  ]
+}
