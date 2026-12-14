@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-14T03:30:34.037Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 11,
+  "urlsOk": 11,
+  "urlsFailed": 0,
+  "urlCheckMs": 1917,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56278,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponential_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67632,
+      "title": "Exponential distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52606,
+      "title": "Sample size determination - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statistical_power",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57930,
+      "title": "Power (statistics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 139814,
+      "title": "Statistical hypothesis test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_equation_system",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54436,
+      "title": "System of linear equations - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Limit_of_a_sequence",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 53172,
+      "title": "Limit of a sequence - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Floor_and_ceiling_functions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43977,
+      "title": "Floor and ceiling functions - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integral",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 106193,
+      "title": "Integral - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integration_by_substitution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50616,
+      "title": "Integration by substitution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Natural_logarithm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57521,
+      "title": "Natural logarithm - Wikipedia"
+    }
+  ]
+}

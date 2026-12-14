@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T03:32:19.448Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 1375,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Dangerous_goods",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59984,
+      "title": "Dangerous goods - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Containerization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 101982,
+      "title": "Containerization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intermodal_freight_transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62169,
+      "title": "Intermodal freight transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Twenty-foot_equivalent_unit",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33421,
+      "title": "Twenty-foot equivalent unit - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Logging_truck",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26569,
+      "title": "Logging truck - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/FIFO",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 12182,
+      "title": "FIFO - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142746,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Greiner%27s_growth_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23844,
+      "title": "Larry E. Greiner - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Postmodernism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 128452,
+      "title": "Postmodernism - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marx%27s_theory_of_alienation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66432,
+      "title": "Marx's theory of alienation - Wikipedia"
+    }
+  ]
+}
