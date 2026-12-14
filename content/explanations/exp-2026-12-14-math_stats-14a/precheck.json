@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T15:06:50.550Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1931,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Inequality_of_arithmetic_and_geometric_means",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54590,
+      "title": "AM–GM inequality - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Median",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82713,
+      "title": "Median - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83640,
+      "title": "Variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 77172,
+      "title": "Binomial distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113639,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Z-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44073,
+      "title": "Z-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Student%27s_t-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87888,
+      "title": "Student's t-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simple_linear_regression",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59584,
+      "title": "Simple linear regression - Wikipedia"
+    }
+  ]
+}

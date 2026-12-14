@@ -1,22 +1,13 @@
 {
-  "checkedAt": "2026-12-14T11:35:07.173Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T15:08:06.168Z",
+  "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 2,
-  "urlsOk": 2,
+  "uniqueUrls": 3,
+  "urlsOk": 3,
   "urlsFailed": 0,
-  "urlCheckMs": 982,
+  "urlCheckMs": 992,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 114700,
-      "title": "English grammar - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Human_resource_management",
       "ok": true,
@@ -25,6 +16,24 @@
       "isPdf": false,
       "textLen": 78369,
       "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83170,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114700,
+      "title": "English grammar - Wikipedia"
     }
   ]
 }

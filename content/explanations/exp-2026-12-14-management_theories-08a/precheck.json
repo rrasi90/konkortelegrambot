@@ -1,13 +1,31 @@
 {
-  "checkedAt": "2026-12-14T10:42:45.308Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T15:05:53.368Z",
+  "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 12,
-  "urlsOk": 12,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 18423,
+  "urlCheckMs": 3948,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Henry_Mintzberg",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38406,
+      "title": "Henry Mintzberg - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Corporate_governance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 129052,
+      "title": "Corporate governance - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Kohlberg%27s_stages_of_moral_development",
       "ok": true,
@@ -18,67 +36,31 @@
       "title": "Lawrence Kohlberg's stages of moral development - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Confirmation_bias",
+      "url": "https://en.wikipedia.org/wiki/Thomas%E2%80%93Kilmann_Conflict_Mode_Instrument",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 139419,
-      "title": "Confirmation bias - Wikipedia"
+      "textLen": 24118,
+      "title": "Thomas–Kilmann Conflict Mode Instrument - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Power_distance",
+      "url": "https://en.wikipedia.org/wiki/Hofstede%27s_cultural_dimensions_theory",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 77687,
-      "title": "Power distance - Wikipedia"
+      "textLen": 63605,
+      "title": "Hofstede's cultural dimensions theory - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "url": "https://en.wikipedia.org/wiki/Social_constructivism",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 142747,
-      "title": "Strategic management - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Control_(management)",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 69000,
-      "title": "Control (management) - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Chester_Barnard",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 31797,
-      "title": "Chester Barnard - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Group_decision-making",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 53550,
-      "title": "Group decision-making - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Garbage_can_model",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 50559,
-      "title": "Garbage can model - Wikipedia"
+      "textLen": 43675,
+      "title": "Social constructivism - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
@@ -90,31 +72,13 @@
       "title": "Organizational structure - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Social_capital",
+      "url": "https://en.wikipedia.org/wiki/Goal_setting",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 152270,
-      "title": "Social capital - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Functionalism_(sociology)",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 85257,
-      "title": "Structural functionalism - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Talcott_Parsons",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 189644,
-      "title": "Talcott Parsons - Wikipedia"
+      "textLen": 101889,
+      "title": "Goal setting - Wikipedia"
     }
   ]
 }

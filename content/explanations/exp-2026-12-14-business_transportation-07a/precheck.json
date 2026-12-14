@@ -1,102 +1,84 @@
 {
-  "checkedAt": "2026-12-14T09:59:46.007Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T15:08:04.309Z",
+  "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 10,
-  "urlsOk": 10,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 2272,
+  "urlCheckMs": 2718,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Panamax",
+      "url": "https://en.wikipedia.org/wiki/Roll-on/roll-off",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 49230,
-      "title": "Panamax - Wikipedia"
+      "textLen": 55343,
+      "title": "Roll-on/roll-off - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Bulk_carrier",
+      "url": "https://en.wikipedia.org/wiki/Floating_production_storage_and_offloading",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 90453,
-      "title": "Bulk carrier - Wikipedia"
+      "textLen": 38347,
+      "title": "Floating production storage and offloading - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Cargo_ship",
+      "url": "https://en.wikipedia.org/wiki/Oil_tanker",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 119936,
-      "title": "Cargo ship - Wikipedia"
+      "textLen": 101929,
+      "title": "Oil tanker - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Coal",
+      "url": "https://en.wikipedia.org/wiki/Flag_of_convenience",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 130533,
-      "title": "Coal - Wikipedia"
+      "textLen": 85195,
+      "title": "Flag of convenience - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/MARPOL_73/78",
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Solid_Bulk_Cargoes_Code",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66975,
-      "title": "MARPOL 73/78 - Wikipedia"
+      "textLen": 24178,
+      "title": "International Maritime Solid Bulk Cargoes Code - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Container_ship",
+      "url": "https://en.wikipedia.org/wiki/Build%E2%80%93operate%E2%80%93transfer",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 94054,
-      "title": "Container ship - Wikipedia"
+      "textLen": 33262,
+      "title": "Build–operate–transfer - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "url": "https://en.wikipedia.org/wiki/Transport",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 39109,
-      "title": "International Maritime Dangerous Goods Code - Wikipedia"
+      "textLen": 140989,
+      "title": "Transport - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+      "url": "https://en.wikipedia.org/wiki/Livestock_carrier",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 44395,
-      "title": "Port of Rotterdam - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Chemical_tanker",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 25899,
-      "title": "Chemical tanker - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Confined_space",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 29105,
-      "title": "Confined space - Wikipedia"
+      "textLen": 44739,
+      "title": "Livestock carrier - Wikipedia"
     }
   ]
 }

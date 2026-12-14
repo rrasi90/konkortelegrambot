@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T10:55:58.669Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T15:05:52.551Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 11,
-  "urlsOk": 11,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 1545,
+  "urlCheckMs": 3106,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
@@ -18,12 +18,21 @@
       "title": "Organizational structure - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Taylorism",
+      "url": "https://en.wikipedia.org/wiki/Goal_setting",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 108409,
+      "textLen": 101889,
+      "title": "Goal setting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
       "title": "Scientific management - Wikipedia"
     },
     {
@@ -59,7 +68,7 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 31416,
+      "textLen": 31415,
       "title": "Institutional theory - Wikipedia"
     },
     {
@@ -70,42 +79,6 @@
       "isPdf": false,
       "textLen": 36032,
       "title": "Henri Fayol - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_culture",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 89633,
-      "title": "Organizational culture - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Conflict_resolution",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 92801,
-      "title": "Conflict resolution - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Hofstede%27s_cultural_dimensions_theory",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 63605,
-      "title": "Hofstede's cultural dimensions theory - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Social_constructivism",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 43675,
-      "title": "Social constructivism - Wikipedia"
     }
   ]
 }

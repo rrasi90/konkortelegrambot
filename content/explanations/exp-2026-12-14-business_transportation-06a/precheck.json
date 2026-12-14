@@ -1,75 +1,84 @@
 {
-  "checkedAt": "2026-12-14T09:01:46.929Z",
-  "draftRows": 9,
+  "checkedAt": "2026-12-14T15:05:52.227Z",
+  "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 7,
-  "urlsOk": 7,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 1710,
+  "urlCheckMs": 2794,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/International_Convention_on_Load_Lines",
+      "url": "https://en.wikipedia.org/wiki/Manifest_(transportation)",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 43373,
-      "title": "International Convention on Load Lines - Wikipedia"
+      "textLen": 31617,
+      "title": "Manifest (transportation) - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Ton",
+      "url": "https://en.wikipedia.org/wiki/Incoterms",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 40315,
-      "title": "Ton - Wikipedia"
+      "textLen": 60829,
+      "title": "Incoterms - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "url": "https://en.wikipedia.org/wiki/Commercial_invoice",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 50032,
-      "title": "Marketing management - Wikipedia"
+      "textLen": 24577,
+      "title": "Commercial invoice - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/MARPOL_73/78",
+      "url": "https://en.wikipedia.org/wiki/Letter_of_credit",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66975,
-      "title": "MARPOL 73/78 - Wikipedia"
+      "textLen": 65582,
+      "title": "Letter of credit - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Hague%E2%80%93Visby_Rules",
+      "url": "https://en.wikipedia.org/wiki/Transshipment",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 53912,
-      "title": "Hague–Visby Rules - Wikipedia"
+      "textLen": 19404,
+      "title": "Transshipment - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Term_(contract_law)",
+      "url": "https://en.wikipedia.org/wiki/World_Customs_Organization",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 49077,
-      "title": "Contractual term - Wikipedia"
+      "textLen": 44712,
+      "title": "World Customs Organization - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Supply_chain_management",
+      "url": "https://en.wikipedia.org/wiki/Cabotage",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 144261,
-      "title": "Supply chain management - Wikipedia"
+      "textLen": 29246,
+      "title": "Cabotage - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dangerous_goods",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59999,
+      "title": "Dangerous goods - Wikipedia"
     }
   ]
 }
