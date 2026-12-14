@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-financial_management-07a",
+  "subject": "financial_management",
+  "queueBatch": "financial_management-07",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1401.174",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 174,
+      "questionText": "در شرکتی فروش ۱/۵ برابر جمع دارایی‌ها و بازده دارایی‌ها ۱۵ درصد و نسبت مالکانه ۲۰۰ درصد [نسبت بدهی به حقوق مالکانه یا دارایی به حقوق مالکانه ۲] است. نسبت حاشیه فروش چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۵",
+        "۱۰",
+        "۲۰",
+        "۲۲/۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۱۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1401.175",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 175,
+      "questionText": "سرمایه در گردش خالص شرکت بازرگانی A صفر است. کدام مورد می‌تواند نسبت جاری شرکت را تغییر دهد؟\nالف) پرداخت مزایای پایان خدمت کارکنان ب) فروش کالا به بهای تمام شده ج) پرداخت بدهی به یکی از فروشندگان کالا د) افزایش سرمایه نقدی",
+      "passage": null,
+      "options": [
+        "الف - ب - ج - د",
+        "الف - د",
+        "ب - ج",
+        "د"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۱۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.151",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 151,
+      "questionText": "کدام یک در محاسبه NPV پروژه منظور می‌شود؟\nالف - بهره پرداختی ب - سود تقسیمی ج - مالیات د - اثرات جانبی",
+      "passage": null,
+      "options": [
+        "«ب» - «د»",
+        "«ج» - «د»",
+        "«الف» - «ب» - «ج»",
+        "«الف» - «ب» - «ج» - «د»"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.152",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 152,
+      "questionText": "شرکتی در دوره مالی تجهیزات جدیدی به مبلغ ۲۲ میلیارد ریال خریداری و تجهیزات قدیمی خود را که بهای تمام شده‌ای معادل ۸ میلیارد ریال و استهلاک انباشته‌ای برابر ۴ میلیارد ریال داشت به مبلغ ۱ میلیارد ریال فروخت. هزینه استهلاک دوره مالی ۶ میلیارد ریال است. خالص مخارج سرمایه‌ای این دوره چند میلیارد ریال بوده است؟",
+      "passage": null,
+      "options": [
+        "۱۶",
+        "۱۸",
+        "۲۱",
+        "۲۷"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.153",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 153,
+      "questionText": "استفاده از قاعده ۷۲ برای محاسبه مدت زمان لازم برای ۲ برابر شدن سرمایه‌گذاری اولیه مبتنی بر کدام فرض است؟",
+      "passage": null,
+      "options": [
+        "بهره به صورت مرکب محاسبه می‌شود.",
+        "بهره به صورت ساده محاسبه می‌شود.",
+        "بهره به صورت پیوسته محاسبه می‌شود.",
+        "بهره به صورت کمتر از ۲۰ درصد محاسبه می‌شود."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.154",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 154,
+      "questionText": "شرکتی در ساختار سرمایه خود بدهی ندارد. اگر این شرکت 1/3 از ساختار سرمایه خود را به بدهی تبدیل کند متحمل هزینه بهره‌ای معادل ۱۰۰,۰۰۰ میلیون ریال خواهد شد. EBIT شرکت در نقطه بی‌تفاوتی چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۱۰۰,۰۰۰",
+        "۲۰۰,۰۰۰",
+        "۳۰۰,۰۰۰",
+        "۴۰۰,۰۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.155",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 155,
+      "questionText": "شرکت «الف» فاقد بدهی و ارزش دارایی‌هایش ۱۰ میلیارد ریال است و در حال حاضر ۲۰۰ هزار سهم منتشره دارد. شرکت تمایل دارد ۴ میلیارد ریال اوراق قرضه ۲۰ درصد منتشر کند و منابع آن را صرف بازخرید سهام عادی نماید. حداقل سود قبل از بهره و مالیات که این تغییر ساختار را توجیه می‌کند چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "صفر",
+        "۸۰۰",
+        "۱۶۰۰",
+        "۲۰۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.156",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 156,
+      "questionText": "پیش‌بینی تحلیلگران در پایان سال ۱۳۸۱ نشان می‌دهد که سود سهام نقدی شرکت آلفا در سال ۱۳۸۲ و ۱۳۸۳ به ازای هر سهم ۲۰۰ ریال است اما پس از آن همواره با نرخ ثابت ۴ درصد رشد می‌کند. اگر نرخ بازده مورد انتظار سهامداران شرکت ۲۰ درصد باشد ارزش ذاتی هر سهم در انتهای سال ۱۳۸۳ چند ریال برآورد می‌شود؟",
+      "passage": null,
+      "options": [
+        "۱۰۴۰",
+        "۱۰۸۳",
+        "۱۲۵۰",
+        "۱۳۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.157",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 157,
+      "questionText": "اگر شرکتی از نرخ متوسط هزینه سرمایه شرکت برای ارزیابی پروژه‌های با ریسک متفاوت استفاده کند در نتیجه ................... .",
+      "passage": null,
+      "options": [
+        "منابع بیشتری به پروژه‌های پرریسک تخصیص می‌یابد.",
+        "منابع بیشتری به پروژه‌های کم‌ریسک تخصیص می‌یابد.",
+        "تخصیص منابع بین پروژه‌ها به درستی صورت می‌گیرد.",
+        "منابع متناسب با حجم ریالی پروژه‌ها تخصیص می‌یابد."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.158",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 158,
+      "questionText": "مانده جبرانی وثیقه تسهیلات بانکی ۲۰ درصد و نرخ سود آن تسهیلات ۲۰ درصد است. نرخ بهره مؤثر چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۱۶",
+        "۲۵",
+        "۲۰",
+        "۴۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.159",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 159,
+      "questionText": "کدام مورد در خصوص شرکت «الف» که اقدام به تجزیه ۱ به ۴ سهام نموده و شرکت «ب» که از محل سود انباشته ۴۰ درصد افزایش سرمایه داده است درست است؟",
+      "passage": null,
+      "options": [
+        "حقوق صاحبان سهام هر دو شرکت افزایش می‌یابد، ارزش اسمی سهام هر دو شرکت تغییر نمی‌کند.",
+        "حقوق صاحبان سهام هر دو شرکت افزایش می‌یابد، ارزش اسمی سهام «الف» کاهش و سهام «ب» افزایش می‌یابد.",
+        "حقوق صاحبان سهام و ارزش اسمی هر دو شرکت تغییر نمی‌کند، ارزش اسمی هر سهم «الف» و هر سهم «ب» کاهش می‌یابد.",
+        "حقوق صاحبان سهام هر دو شرکت بدون تغییر می‌ماند، ارزش اسمی هر سهم «الف» کاهش و ارزش اسمی هر سهم «ب» تغییر نمی‌کند."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.160",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 160,
+      "questionText": "در یک شرکت تولید داشبورد خودرو جمع هزینه‌های ثابت سالانه ۱۰۰ میلیارد ریال است که ۴۰ درصد آن هزینه استهلاک است. قیمت فروش هر داشبورد ۱۰۰ میلیون ریال و هزینه‌های متغیر ۶۰ درصد قیمت فروش است. نقاط سربه‌سر حسابداری و نقدی به ترتیب معادل چند واحد فروش است؟",
+      "passage": null,
+      "options": [
+        "۲۵۰۰ و ۲۵۰۰",
+        "۲۵۰۰ و ۱۵۰۰",
+        "۱۶۶۶ و ۱۰۰۰",
+        "۱۵۰۰ و ۲۵۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1402.161",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 161,
+      "questionText": "کدام یک از موارد زیر ریسک مالی شرکت را تحت تأثیر قرار می‌دهد؟\nالف - انتشار سهام عادی با صرف ب - انتشار سهام عادی با کسر ج - انتشار اوراق مشارکت د - اجاره به شرط تملیک دارایی سرمایه‌ای",
+      "passage": null,
+      "options": [
+        "«ب» - «ج» - «د»",
+        "«الف» - «ب» - «ج»",
+        "«ج» - «د»",
+        "«د» - «ب»"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "usedCount": 49
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 41
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
+      "usedCount": 39
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 29
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
+      "usedCount": 28
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 24
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "نظریهٔ منبع‌محور مزیت پایدار را در منابع کمیاب و غیرقابل تقلید و نامتجانس می‌جوید.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
+      "usedCount": 19
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
+      "usedCount": 14
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 7
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 6
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 6
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "usedCount": 6
+    },
+    {
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 5
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
+      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
+      "usedCount": 5
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
+      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_management",
+      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
+      "usedCount": 5
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
+      "sampleTopic": "دیدگاه محصول (product concept) یعنی سازمان محصول برتر با کیفیت و عملکرد و ویژگی نوآورانه می‌سازد و فرض می‌کند ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 4
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/outsourcing",
+      "sampleTopic": "واژهٔ «outsourcing» یعنی پرداخت پول به شرکت دیگر برای انجام بخشی از کار شرکت؛ متن میان کارهای واگذارشده به فرو",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "sampleTopic": "رهیافت جامعه‌شناسی به کارآفرینی پدیده را از زاویهٔ ساختار اجتماعی، نهادها و شبکه‌ها بررسی می‌کند، نه از زاویهٔ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "usedCount": 4
+    }
+  ]
+}

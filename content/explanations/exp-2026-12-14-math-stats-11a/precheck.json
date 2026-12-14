@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T02:37:55.597Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 1141,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25134,
+      "title": "Law of total probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Probability_density_function",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49353,
+      "title": "Probability density function - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Covariance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55491,
+      "title": "Covariance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83685,
+      "title": "Variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52606,
+      "title": "Sample size determination - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/F-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40154,
+      "title": "F-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coefficient_of_determination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62607,
+      "title": "Coefficient of determination - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polynomial_long_division",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33937,
+      "title": "Polynomial long division - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integration_by_substitution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50616,
+      "title": "Integration by substitution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50924,
+      "title": "Invertible matrix - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T02:37:24.562Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 1159,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Return_on_assets",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21858,
+      "title": "Return on assets - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Current_ratio",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19261,
+      "title": "Current ratio - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67423,
+      "title": "Net present value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_expenditure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34291,
+      "title": "Capital expenditure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rule_of_72",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 24533,
+      "title": "Rule of 72 - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59734,
+      "title": "Capital structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31899,
+      "title": "Dividend discount model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stock_split",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33243,
+      "title": "Stock split - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Break-even_(economics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31393,
+      "title": "Break-even point - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Leverage_(finance)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38762,
+      "title": "Leverage (finance) - Wikipedia"
+    }
+  ]
+}

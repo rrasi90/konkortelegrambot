@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T02:39:39.228Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 540,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57437,
+      "title": "Partnership - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Current_asset",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45678,
+      "title": "Asset - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Going_concern",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38355,
+      "title": "Going concern - Wikipedia"
+    }
+  ]
+}

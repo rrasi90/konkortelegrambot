@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-14T02:39:38.646Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 11,
+  "urlsOk": 11,
+  "urlsFailed": 0,
+  "urlCheckMs": 1204,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Keynesian_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 139936,
+      "title": "Keynesian economics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiscal_policy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54190,
+      "title": "Fiscal policy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Liquidity_trap",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45004,
+      "title": "Liquidity trap - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Paradox_of_thrift",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50125,
+      "title": "Paradox of thrift - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inflation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 158491,
+      "title": "Inflation - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248616,
+      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Isoquant",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23297,
+      "title": "Isoquant - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Returns_to_scale",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34026,
+      "title": "Returns to scale - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_national_product",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17632,
+      "title": "Net national product - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Automatic_stabilizer",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 24931,
+      "title": "Automatic stabilizer - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiscal_multiplier",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40208,
+      "title": "Fiscal multiplier - Wikipedia"
+    }
+  ]
+}
