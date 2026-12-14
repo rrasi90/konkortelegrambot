@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T14:51:31.241Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 2137,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74270,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83170,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SWOT_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64419,
+      "title": "SWOT analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    }
+  ]
+}

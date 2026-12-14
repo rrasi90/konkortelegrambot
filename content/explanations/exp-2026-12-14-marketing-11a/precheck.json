@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T11:08:06.090Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T14:51:29.049Z",
+  "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 7,
-  "urlsOk": 7,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 5290,
+  "urlCheckMs": 1082,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Marketing",
@@ -18,22 +18,13 @@
       "title": "Marketing - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "url": "https://en.wikipedia.org/wiki/Penetration_pricing",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 116790,
-      "title": "Innovation - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Competition",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 54678,
-      "title": "Competition - Wikipedia"
+      "textLen": 19549,
+      "title": "Penetration pricing - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Marketing_management",
@@ -45,31 +36,31 @@
       "title": "Marketing management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Boston_Consulting_Group_matrix",
+      "url": "https://en.wikipedia.org/wiki/Service_quality",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 45280,
-      "title": "Growth–share matrix - Wikipedia"
+      "textLen": 26378,
+      "title": "Service quality - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing_research",
+      "url": "https://en.wikipedia.org/wiki/Net_promoter_score",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 78257,
-      "title": "Marketing research - Wikipedia"
+      "textLen": 24391,
+      "title": "Net promoter score - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "url": "https://en.wikipedia.org/wiki/Fear_appeal",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66526,
-      "title": "Product lifecycle - Wikipedia"
+      "textLen": 53732,
+      "title": "Fear appeal - Wikipedia"
     }
   ]
 }

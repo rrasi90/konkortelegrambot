@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T14:42:30.367Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 904,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Partial_derivative",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52978,
+      "title": "Partial derivative - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Control_variable",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18302,
+      "title": "Control variable - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46591,
+      "title": "Chi-squared test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Analysis_of_variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87665,
+      "title": "Analysis of variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Covariance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55497,
+      "title": "Covariance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fisher_transformation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36109,
+      "title": "Fisher transformation - Wikipedia"
+    }
+  ]
+}

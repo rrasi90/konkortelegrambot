@@ -1,147 +1,93 @@
 {
-  "checkedAt": "2026-12-14T03:52:34.474Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T14:46:04.426Z",
+  "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 15,
-  "urlsOk": 15,
+  "uniqueUrls": 9,
+  "urlsOk": 9,
   "urlsFailed": 0,
-  "urlCheckMs": 1582,
+  "urlCheckMs": 3043,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Demurrage",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 34906,
-      "title": "Demurrage - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/EDIFACT",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 25639,
-      "title": "EDIFACT - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Intermodal_container",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 117521,
+      "textLen": 117514,
       "title": "Intermodal container - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Twenty-foot_equivalent_unit",
+      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 33421,
-      "title": "Twenty-foot equivalent unit - Wikipedia"
+      "textLen": 34308,
+      "title": "Economic order quantity - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Cruise_ship",
+      "url": "https://en.wikipedia.org/wiki/Reverse_logistics",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 95209,
-      "title": "Cruise ship - Wikipedia"
+      "textLen": 42623,
+      "title": "Reverse logistics - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Roll-on/roll-off",
+      "url": "https://en.wikipedia.org/wiki/Ship_classification_society",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 55342,
-      "title": "Roll-on/roll-off - Wikipedia"
+      "textLen": 35689,
+      "title": "Ship classification society - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Lift-on/lift-off",
+      "url": "https://en.wikipedia.org/wiki/General_Agreement_on_Tariffs_and_Trade",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 24255,
-      "title": "Lift-on/lift-off - Wikipedia"
+      "textLen": 77908,
+      "title": "General Agreement on Tariffs and Trade - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Lighter_aboard_ship",
+      "url": "https://en.wikipedia.org/wiki/Safety_stock",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 40619,
-      "title": "Lighter aboard ship - Wikipedia"
+      "textLen": 35320,
+      "title": "Safety stock - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Cargo_liner",
+      "url": "https://en.wikipedia.org/wiki/Demurrage",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 25517,
-      "title": "Cargo liner - Wikipedia"
+      "textLen": 34911,
+      "title": "Demurrage - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Transshipment",
+      "url": "https://en.wikipedia.org/wiki/Bill_of_lading",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 19403,
-      "title": "Transshipment - Wikipedia"
+      "textLen": 47667,
+      "title": "Bill of lading - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Stowage",
+      "url": "https://en.wikipedia.org/wiki/General_average",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 17195,
-      "title": "Stowage - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Cabotage",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 29245,
-      "title": "Cabotage - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 39109,
-      "title": "International Maritime Dangerous Goods Code - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Coal",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 130526,
-      "title": "Coal - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Athens_Convention",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 23364,
-      "title": "Athens Convention - Wikipedia"
+      "textLen": 43293,
+      "title": "General average - Wikipedia"
     }
   ]
 }

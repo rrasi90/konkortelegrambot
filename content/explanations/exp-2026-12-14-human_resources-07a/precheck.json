@@ -1,13 +1,31 @@
 {
-  "checkedAt": "2026-12-14T11:35:54.294Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T14:46:01.312Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 12,
-  "urlsOk": 12,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 2674,
+  "urlCheckMs": 7383,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_(psychology)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 104076,
+      "title": "Reinforcement (psychology) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60454,
+      "title": "Job analysis - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
       "ok": true,
@@ -16,42 +34,6 @@
       "isPdf": false,
       "textLen": 151242,
       "title": "Performance appraisal - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Cognitive_development",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 94836,
-      "title": "Cognitive development - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Job_enrichment",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 28420,
-      "title": "Job enrichment - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Gainsharing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 27960,
-      "title": "Profit sharing - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Stress_management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 84224,
-      "title": "Stress management - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Human_resource_management",
@@ -63,58 +45,22 @@
       "title": "Human resource management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Job_design",
+      "url": "https://en.wikipedia.org/wiki/Job_enrichment",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 79506,
-      "title": "Work design - Wikipedia"
+      "textLen": 28420,
+      "title": "Job enrichment - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Validity_(statistics)",
+      "url": "https://en.wikipedia.org/wiki/Reliability_(statistics)",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 43761,
-      "title": "Validity (statistics) - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Competency_model",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 63962,
-      "title": "Competence (human resources) - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_commitment",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 53993,
-      "title": "Organizational commitment - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Job_satisfaction",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 83657,
-      "title": "Job satisfaction - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Experiential_learning",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 53233,
-      "title": "Experiential learning - Wikipedia"
+      "textLen": 41945,
+      "title": "Reliability (statistics) - Wikipedia"
     }
   ]
 }

@@ -1,48 +1,21 @@
 {
-  "checkedAt": "2026-12-14T11:30:15.171Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T14:45:53.862Z",
+  "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 8,
-  "urlsOk": 8,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 3864,
+  "urlCheckMs": 1237,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "url": "https://en.wikipedia.org/wiki/Employee_benefits",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 151242,
-      "title": "Performance appraisal - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Offshoring",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 68879,
-      "title": "Offshoring - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Employee_recruitment",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 61200,
-      "title": "Recruitment - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Job_evaluation",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 60606,
-      "title": "Job analysis - Wikipedia"
+      "textLen": 51746,
+      "title": "Employee benefits - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Human_resource_management",
@@ -54,31 +27,40 @@
       "title": "Human resource management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Experiential_learning",
+      "url": "https://en.wikipedia.org/wiki/Downsizing",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 53233,
-      "title": "Experiential learning - Wikipedia"
+      "textLen": 11349,
+      "title": "Downsizing - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Institutional_theory",
+      "url": "https://en.wikipedia.org/wiki/Career_management",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 31416,
-      "title": "Institutional theory - Wikipedia"
+      "textLen": 28576,
+      "title": "Career management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Job_characteristics_model",
+      "url": "https://en.wikipedia.org/wiki/Coaching",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 44124,
-      "title": "Job characteristic theory - Wikipedia"
+      "textLen": 55922,
+      "title": "Coaching - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 151242,
+      "title": "Performance appraisal - Wikipedia"
     }
   ]
 }
