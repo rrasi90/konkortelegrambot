@@ -1,0 +1,14 @@
+[
+  {
+    "id": "q.k1404.173",
+    "reason": "key disagreement: blind answer is that Gantt chart shows activity sequence/timing and does not itself show precedence relations or critical path; stored key selects precedence option",
+    "authoritativeOption1Based": 3,
+    "blindOption1Based": 1
+  },
+  {
+    "id": "q.k1404.175",
+    "reason": "key disagreement / no matching option: exponential smoothing gives 11 + 0.5*(10-11) = 10.5, which is not among options; stored key value 11.5 does not follow the stated data",
+    "authoritativeOption1Based": 3,
+    "blindComputed": 10.5
+  }
+]

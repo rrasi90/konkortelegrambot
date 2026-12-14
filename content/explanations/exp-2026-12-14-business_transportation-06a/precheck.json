@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T09:01:46.929Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 1710,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Convention_on_Load_Lines",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43373,
+      "title": "International Convention on Load Lines - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ton",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40315,
+      "title": "Ton - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MARPOL_73/78",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66975,
+      "title": "MARPOL 73/78 - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hague%E2%80%93Visby_Rules",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 53912,
+      "title": "Hague–Visby Rules - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Term_(contract_law)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49077,
+      "title": "Contractual term - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supply_chain_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 144261,
+      "title": "Supply chain management - Wikipedia"
+    }
+  ]
+}

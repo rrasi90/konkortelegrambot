@@ -1,9 +1,13 @@
 {
-  "batchId": "exp-2026-12-14-governmental_accounting-01b",
-  "subject": "governmental_accounting",
-  "ids": [
-    "q.k1392.249",
-    "q.k1392.252"
-  ],
-  "note": "دو ردیف با حل مستقل منطبق با کلید نوشته شد. چهار ردیف ناسازگار یا مبهم در escalations.json ارجاع شدند و برای آن‌ها ردیف آموزشی ساخته نشد."
+ "batchId": "exp-2026-12-14-governmental_accounting-01b",
+ "subject": "governmental_accounting",
+ "ids": [
+  "q.k1392.241"
+ ],
+ "escalatedIds": [
+  "q.k1392.247",
+  "q.k1392.248",
+  "q.k1392.250",
+  "q.k1392.251"
+ ]
 }
