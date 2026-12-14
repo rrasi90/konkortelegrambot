@@ -1,75 +1,30 @@
 {
-  "checkedAt": "2026-12-14T10:03:24.768Z",
+  "checkedAt": "2026-12-14T15:14:13.905Z",
   "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 8,
-  "urlsOk": 8,
+  "uniqueUrls": 7,
+  "urlsOk": 7,
   "urlsFailed": 0,
-  "urlCheckMs": 1978,
+  "urlCheckMs": 2177,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Transport",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 140983,
-      "title": "Transport - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Automated_System_for_Customs_Data",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 13762,
-      "title": "Automated System for Customs Data - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 142703,
+      "textLen": 142747,
       "title": "Strategic management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Solid_Bulk_Cargoes_Code",
+      "url": "https://en.wikipedia.org/wiki/Transport",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 24177,
-      "title": "International Maritime Solid Bulk Cargoes Code - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Problem_solving",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 121494,
-      "title": "Problem solving - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 39109,
-      "title": "International Maritime Dangerous Goods Code - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Fathom",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 41428,
-      "title": "Fathom - Wikipedia"
+      "textLen": 140989,
+      "title": "Transport - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
@@ -77,8 +32,44 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 74226,
+      "textLen": 74270,
       "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Automated_System_for_Customs_Data",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 13768,
+      "title": "Automated System for Customs Data - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78369,
+      "title": "Human resource management - Wikipedia"
     }
   ]
 }

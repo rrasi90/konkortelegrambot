@@ -1,13 +1,40 @@
 {
-  "checkedAt": "2026-12-14T11:28:16.772Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T15:14:53.577Z",
+  "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 7,
-  "urlsOk": 7,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 2130,
+  "urlCheckMs": 2035,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78369,
+      "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Systems_theory",
       "ok": true,
@@ -25,51 +52,6 @@
       "isPdf": false,
       "textLen": 74270,
       "title": "Organizational structure - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 142747,
-      "title": "Strategic management - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Negotiation",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 121483,
-      "title": "Negotiation - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Training_and_development",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 73371,
-      "title": "Training and development - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 155578,
-      "title": "Entrepreneurship - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_communication",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 77476,
-      "title": "Organizational communication - Wikipedia"
     }
   ]
 }

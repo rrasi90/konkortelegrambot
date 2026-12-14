@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T15:15:19.372Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1174,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Asymptote",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46632,
+      "title": "Asymptote - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Skewness",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55038,
+      "title": "Skewness - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83640,
+      "title": "Variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stars_and_bars_(combinatorics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36071,
+      "title": "Stars and bars (combinatorics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113639,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57200,
+      "title": "Confidence interval - Wikipedia"
+    }
+  ]
+}

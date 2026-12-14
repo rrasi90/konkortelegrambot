@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T10:05:15.656Z",
-  "draftRows": 9,
+  "checkedAt": "2026-12-14T15:18:52.973Z",
+  "draftRows": 7,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 9,
-  "urlsOk": 9,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 2128,
+  "urlCheckMs": 1128,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
@@ -14,80 +14,53 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 74226,
+      "textLen": 74270,
       "title": "Organizational structure - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Bill_of_lading",
+      "url": "https://en.wikipedia.org/wiki/Containerization",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 47666,
-      "title": "Bill of lading - Wikipedia"
+      "textLen": 101984,
+      "title": "Containerization - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Dangerous_goods",
+      "url": "https://en.wikipedia.org/wiki/Organizational_culture",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 59934,
-      "title": "Dangerous goods - Wikipedia"
+      "textLen": 89633,
+      "title": "Organizational culture - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Creativity",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 179263,
-      "title": "Creativity - Wikipedia"
+      "textLen": 192181,
+      "title": "Panama Canal - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Plimsoll_line",
+      "url": "https://en.wikipedia.org/wiki/Suez_Canal",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 41479,
-      "title": "Load line (watercraft) - Wikipedia"
+      "textLen": 153675,
+      "title": "Suez Canal - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Bulk_carrier",
+      "url": "https://en.wikipedia.org/wiki/Fiedler_contingency_model",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 90453,
-      "title": "Bulk carrier - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Planning",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 42828,
-      "title": "Planning - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Inerting_system",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 35659,
-      "title": "Inerting system - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 67991,
-      "title": "Management - Wikipedia"
+      "textLen": 36455,
+      "title": "Fiedler contingency model - Wikipedia"
     }
   ]
 }

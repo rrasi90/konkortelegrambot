@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T15:15:18.139Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 2192,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57713,
+      "title": "Power (statistics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Z-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44073,
+      "title": "Z-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Box_plot",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44508,
+      "title": "Box plot - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 77172,
+      "title": "Binomial distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67503,
+      "title": "Chi-squared distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/F-distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36399,
+      "title": "F-distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Covariance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55497,
+      "title": "Covariance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_regression",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87584,
+      "title": "Linear regression - Wikipedia"
+    }
+  ]
+}
