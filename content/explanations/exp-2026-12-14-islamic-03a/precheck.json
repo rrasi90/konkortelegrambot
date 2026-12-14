@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T10:49:31.462Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1456,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Al-Kahf",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57078,
+      "title": "Al-Kahf - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70202,
+      "title": "Organizational citizenship behavior - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conflict_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60481,
+      "title": "Conflict management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/An-Nur",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38555,
+      "title": "An-Nur - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T10:41:51.718Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 3791,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155578,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Self-efficacy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 94266,
+      "title": "Self-efficacy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Douglass_North",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58948,
+      "title": "Douglass North - Wikipedia"
+    }
+  ]
+}

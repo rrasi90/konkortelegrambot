@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T10:42:19.796Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 2983,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82075,
+      "title": "Marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Growth%E2%80%93share_matrix",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45084,
+      "title": "Growth–share matrix - Wikipedia"
+    }
+  ]
+}
