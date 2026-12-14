@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-14T11:19:28.873Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 5250,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Emotional_intelligence",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 99577,
+      "title": "Emotional intelligence - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_effectiveness",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32311,
+      "title": "Organizational effectiveness - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Negotiation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121483,
+      "title": "Negotiation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Two-factor_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31929,
+      "title": "Two-factor theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SWOT_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64419,
+      "title": "SWOT analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Garbage_can_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50559,
+      "title": "Garbage can model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Span_of_control",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 28642,
+      "title": "Span of control - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67260,
+      "title": "Maslow's hierarchy of needs - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Resource_dependence_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30836,
+      "title": "Resource dependence theory - Wikipedia"
+    }
+  ]
+}

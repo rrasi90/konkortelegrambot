@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T11:06:56.328Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 2553,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66526,
+      "title": "Product lifecycle - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Team_building",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44197,
+      "title": "Team building - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155578,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ishikawa_diagram",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33762,
+      "title": "Ishikawa diagram - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Austrian_school_of_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87860,
+      "title": "Austrian school of economics - Wikipedia"
+    }
+  ]
+}
