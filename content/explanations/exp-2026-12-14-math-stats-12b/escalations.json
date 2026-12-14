@@ -1,0 +1,10 @@
+{
+  "batchId": "exp-2026-12-14-math-stats-12b",
+  "items": [
+    {
+      "id": "q.phd2162.1400.325B.1",
+      "authoritativeOption1Based": 3,
+      "reason": "stem is broken/ambiguous: frequencies a-1, a-2, a, a-5 are negative for a=2,3,4, and only a=5 gives 4,3,5,0 whose median is the class midpoint 11, not 10; no row written rather than guessing."
+    }
+  ]
+}

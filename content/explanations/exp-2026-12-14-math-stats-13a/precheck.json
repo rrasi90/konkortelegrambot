@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T03:10:02.360Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 1310,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57200,
+      "title": "Confidence interval - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Analysis_of_variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87665,
+      "title": "Analysis of variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Covariance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55491,
+      "title": "Covariance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_regression",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87584,
+      "title": "Linear regression - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 77215,
+      "title": "Binomial distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Geometric_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 53309,
+      "title": "Geometric distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25134,
+      "title": "Law of total probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponential_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67632,
+      "title": "Exponential distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Unbiased_estimator",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54374,
+      "title": "Bias of an estimator - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52606,
+      "title": "Sample size determination - Wikipedia"
+    }
+  ]
+}

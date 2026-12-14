@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T03:09:49.754Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 775,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57200,
+      "title": "Confidence interval - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 139814,
+      "title": "Statistical hypothesis test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coefficient_of_determination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62607,
+      "title": "Coefficient of determination - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83898,
+      "title": "Pearson correlation coefficient - Wikipedia"
+    }
+  ]
+}

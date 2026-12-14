@@ -1,0 +1,20 @@
+{
+  "batchId": "exp-2026-12-14-math-stats-13a",
+  "items": [
+    {
+      "id": "q.phd2162.1400.325B.2",
+      "authoritativeOption1Based": 2,
+      "reason": "blind recomputation disagrees with the key: Pearson skewness 3(5-3)/sd = 1 gives sd(x) = 6; y = 2x - 2 gives mean 8 and sd 12; CV = 1.5, which is absent from the options (keyed option 2 is 0.5); node recomputation confirms."
+    },
+    {
+      "id": "q.phd2162.1400.325B.11",
+      "authoritativeOption1Based": 3,
+      "reason": "blind recomputation disagrees with the key: F statistic = 8^2/9^2 = 0.7901 does not match keyed option 3 (0.75); node recomputation confirms and no standard statistic yields 0.75."
+    },
+    {
+      "id": "q.phd2162.1400.325B.16",
+      "authoritativeOption1Based": 3,
+      "reason": "blind recomputation disagrees with the key: chi-square independence statistic on [[25,20],[30,25]] = 0.0102, while keyed option 3 carries the value 2; node recomputation confirms."
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T03:02:20.610Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 877,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 134955,
+      "title": "Islamic economics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29873,
+      "title": "Governmental accounting - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248616,
+      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
+    }
+  ]
+}
