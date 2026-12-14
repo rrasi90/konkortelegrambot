@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T11:53:58.185Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 1042,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113639,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113113,
+      "title": "Nahj al-balagha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Continuous_uniform_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49482,
+      "title": "Continuous uniform distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_loyalty",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56546,
+      "title": "Brand loyalty - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
+    }
+  ]
+}

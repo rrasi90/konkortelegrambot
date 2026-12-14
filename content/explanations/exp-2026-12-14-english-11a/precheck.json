@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T11:46:56.676Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 1602,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114700,
+      "title": "English grammar - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78369,
+      "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36032,
+      "title": "Henri Fayol - Wikipedia"
+    }
+  ]
+}

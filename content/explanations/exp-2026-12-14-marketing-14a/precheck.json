@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T11:46:47.394Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1928,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66526,
+      "title": "Product lifecycle - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82075,
+      "title": "Marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116790,
+      "title": "Innovation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
+    }
+  ]
+}

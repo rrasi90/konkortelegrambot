@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-phd_specialized-05a",
+  "subject": "phd_specialized",
+  "queueBatch": "phd_specialized-05",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.phd2162.1403.620C.3",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 3,
+      "questionText": "میانگین و واریانس تعداد کالای معیوب تولید شده به وسیله یک دستگاه برابر ۴ است. احتمال اینکه در یک محموله ۲۰۰ تایی از تولیدات این دستگاه حداقل ۲ محصول معیوب باشد چقدر است؟",
+      "passage": null,
+      "options": [
+        "e^{-0.04}",
+        "5 e^{-4}",
+        "1 - e^{-0.04}",
+        "1 - 5 e^{-4}"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.30",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 30,
+      "questionText": "عجله مذموم و عجله ممدوح در کدام مورد از اصول برنامه‌ریزی مبتنی بر آموزه‌های قرآن کریم مطرح می‌شود؟",
+      "passage": null,
+      "options": [
+        "پیش‌بینی",
+        "سهولت یا سماحت",
+        "استمرار توأم با تأمل",
+        "فرصت‌گرایی و تهدیدزدایی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.31",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 31,
+      "questionText": "اینکه دولت همواره باید در بودجه سالیانه خود مبلغی را برای جبران خسارت ناشی از فعالیت‌های خود برای حمایت از قربانیان بی‌گناه پیش‌بینی کند بیانگر کدام قاعده حکومتی در مدیریت اسلامی است؟",
+      "passage": null,
+      "options": [
+        "لا حرج",
+        "لا ضرر",
+        "دفع افسد به فاسد",
+        "الخراج بالضمان"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.32",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 32,
+      "questionText": "رفتار کارکنانی که ضمن دارا بودن نیت صادقانه برای خدمت به اهداف سازمان از انگیزه کافی نیز برخوردار هستند چگونه رفتاری است؟",
+      "passage": null,
+      "options": [
+        "احرار گونه",
+        "عبیدانه",
+        "بهیمانه",
+        "نوابت گونه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.33",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 33,
+      "questionText": "کدام مورد در خصوص «منطقة الفراغ» که شهید صدر مطرح می‌کند درست است؟",
+      "passage": null,
+      "options": [
+        "جایی که حکم شرعی واجب یا حرام داشته باشیم.",
+        "جایی که تعارض و یا تزاحم بین دو حکم پیش می‌آید.",
+        "خالی از حکم شرعی الزامی و نه خالی از هرگونه حکم",
+        "جایی که بین مصالح عام با مصالح شخصی تعارضی باشد."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.34",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 34,
+      "questionText": "به کار بردن خرد در ارزیابی مشاهدات در مهارت دیداری اصطلاحاً چه نامیده می‌شود؟",
+      "passage": null,
+      "options": [
+        "قاسیه",
+        "چشم بصیرت",
+        "عدالت بصری",
+        "قول سدید"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.35",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 35,
+      "questionText": "مدیر پرهیزکاری را در نظر بگیرید که بر اثر تقوا و مجاهدت راه‌حل برخی چالش‌های سازمانش به صورت ناخودآگاه به او الهام شده است؛ در این راهگشایی او را مشمول کدام یک از انواع هدایت الهیه می‌دانید؟",
+      "passage": null,
+      "options": [
+        "تقدیرگرایی",
+        "تشریعی",
+        "افعالی",
+        "خاص (پاداشی)"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.37",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 37,
+      "questionText": "در کدام یک از استراتژی‌های مدیریت تعارض بر اساس دیدگاه خواجه نصیرالدین طوسی علاوه بر اینکه در روابط سیاسی خود با دیگران دوراندیش بوده‌ایم به نقاط ضعف دشمن آگاه می‌شویم؟",
+      "passage": null,
+      "options": [
+        "تعارض مهربانانه",
+        "مقاوله‌ای یا معاهده‌ای",
+        "احترام متقابل",
+        "روانکاوی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.38",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 38,
+      "questionText": "انتصاب عتاب بن اسید به فرمانداری مکه و انتصاب اسامه بن زید به فرماندهی لشکر مسلمین دو تجربه در دسترس ما از مدیریت نبوی است. وجه اشتراک این دو مورد کدام است؟",
+      "passage": null,
+      "options": [
+        "هر دو مورد بیانگر آن است که پیامبر قائل به تقدم فضائل بر ارشدیت سنواتی بودند.",
+        "هر دو مورد بیانگر این است که پیامبر اصرار داشت مدیران ارشد از بین جوانان منصوب شوند.",
+        "هر دو بیانگر این است که پیامبر اصرار داشت از برده‌زادگان و طبقات فرودست اشخاصی را به حکمرانی برگزیند.",
+        "آنچه که در هر دو مورد مطرح است این است که این افراد هم‌زمان مسئولیت دولتی مهم دیگری هم داشتند، لذا ملامت کردن افراد چندشغله روا نیست."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.39",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 39,
+      "questionText": "کدام مورد بیانگر ابعاد منظومه فکری آیت‌الله خامنه‌ای در خصوص نظریه‌پردازی در عرصه مدیریت اسلامی است؟",
+      "passage": null,
+      "options": [
+        "رویکرد اجتهادی - تبادل علمی متوازن - اسلامی‌سازی دانش - فقه حکومتی",
+        "اجتهاد علمی - دو ساحتی بودن انسان - قرآن‌پژوهی و سیره‌پژوهی - فقه حکومتی",
+        "اجتهاد علمی - دو ساحتی بودن انسان - قرآن‌پژوهی و سیره‌پژوهی - تبادل علمی متوازن",
+        "اسلامی‌سازی دانش - قرآن‌پژوهی و سیره‌پژوهی - اجتهاد فقهی - دو ساحتی بودن انسان"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۳۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.4",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 4,
+      "questionText": "اگر تابع توزیع کمیت تصادفی X به صورت F(x) = x/10 - 2 باشد حداقل مقداری که X می‌تواند بپذیرد کدام است؟",
+      "passage": null,
+      "options": [
+        "صفر",
+        "۱۰",
+        "۲۰",
+        "۳۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.41",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 41,
+      "questionText": "مصرف‌کنندگانی که نسبت به دو یا سه برند مختلف وفادارند چه نام دارند؟",
+      "passage": null,
+      "options": [
+        "وفاداران انتقالی",
+        "وفاداران یکپارچه",
+        "وفاداران انشعابی",
+        "وفاداران تغییر دهنده"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۴۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.42",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 42,
+      "questionText": "بمباران تبلیغاتی مصرف‌کنندگان به گونه‌ای که قدرت تصمیم‌گیری واقعی از آن‌ها سلب شود با کدام نگرش مرتبط‌تر به نظر می‌رسد؟",
+      "passage": null,
+      "options": [
+        "کالا",
+        "فروش",
+        "بازاریابی",
+        "واحد بازاریابی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۴۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "usedCount": 84
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 65
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "ترکیب ثابت <bdi>devoted to</bdi> یعنی «وقف‌شده به» و بعد از آن حرف اضافهٔ <bdi>to</bdi> می‌خواهد، نه مصدر یا ف",
+      "usedCount": 56
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 52
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 38
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 32
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 31
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 29
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
+      "usedCount": 29
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
+      "usedCount": 28
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 20
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "متن در جملهٔ نخست مدیریت منابع انسانی پایدار را چالش‌برانگیز مدل‌های مسلط مدیریت راهبردی منابع انسانی می‌خواند",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 10
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 7
+    }
+  ]
+}

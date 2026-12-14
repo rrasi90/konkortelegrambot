@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T11:46:56.027Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1961,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Venture_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 102288,
+      "title": "Venture capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116790,
+      "title": "Innovation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Corporate_spin-off",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37928,
+      "title": "Corporate spin-off - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Delta_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19372,
+      "title": "Delta model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Henry_Mintzberg",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38406,
+      "title": "Henry Mintzberg - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porter%27s_five_forces_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47932,
+      "title": "Porter's five forces analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scenario_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54735,
+      "title": "Scenario planning - Wikipedia"
+    }
+  ]
+}
