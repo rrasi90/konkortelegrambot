@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T15:44:17.063Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 832,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114700,
+      "title": "English grammar - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
+    }
+  ]
+}

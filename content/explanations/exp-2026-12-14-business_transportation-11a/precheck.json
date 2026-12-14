@@ -1,30 +1,21 @@
 {
-  "checkedAt": "2026-12-14T10:10:58.147Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T15:44:18.179Z",
+  "draftRows": 7,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 7,
-  "urlsOk": 7,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 2312,
+  "urlCheckMs": 1063,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Transport",
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 140983,
-      "title": "Transport - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Scientific_management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 108255,
-      "title": "Scientific management - Wikipedia"
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
@@ -32,26 +23,26 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 74226,
+      "textLen": 74270,
       "title": "Organizational structure - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Expectancy_theory",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 34767,
-      "title": "Expectancy theory - Wikipedia"
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 39109,
-      "title": "International Maritime Dangerous Goods Code - Wikipedia"
+      "textLen": 83170,
+      "title": "Systems theory - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Decision-making",
@@ -61,15 +52,6 @@
       "isPdf": false,
       "textLen": 95247,
       "title": "Decision-making - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Stere",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 24253,
-      "title": "Stere - Wikipedia"
     }
   ]
 }
