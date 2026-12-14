@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T09:59:46.007Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 2272,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Panamax",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49230,
+      "title": "Panamax - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bulk_carrier",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 90453,
+      "title": "Bulk carrier - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cargo_ship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 119936,
+      "title": "Cargo ship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 130533,
+      "title": "Coal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MARPOL_73/78",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66975,
+      "title": "MARPOL 73/78 - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Container_ship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 94054,
+      "title": "Container ship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39109,
+      "title": "International Maritime Dangerous Goods Code - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Port_of_Rotterdam",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44395,
+      "title": "Port of Rotterdam - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chemical_tanker",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25899,
+      "title": "Chemical tanker - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confined_space",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29105,
+      "title": "Confined space - Wikipedia"
+    }
+  ]
+}

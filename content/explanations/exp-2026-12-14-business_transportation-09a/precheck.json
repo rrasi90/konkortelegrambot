@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-14T10:05:15.656Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 2128,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74226,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_of_lading",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47666,
+      "title": "Bill of lading - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dangerous_goods",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59934,
+      "title": "Dangerous goods - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Creativity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 179263,
+      "title": "Creativity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Plimsoll_line",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41479,
+      "title": "Load line (watercraft) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bulk_carrier",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 90453,
+      "title": "Bulk carrier - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 42828,
+      "title": "Planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inerting_system",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35659,
+      "title": "Inerting system - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67991,
+      "title": "Management - Wikipedia"
+    }
+  ]
+}

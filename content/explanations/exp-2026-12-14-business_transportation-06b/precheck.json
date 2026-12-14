@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T10:03:26.613Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 1794,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Euclidean_distance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45968,
+      "title": "Euclidean distance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Laytime",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31531,
+      "title": "Laytime - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flag_of_convenience",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 85196,
+      "title": "Flag of convenience - Wikipedia"
+    }
+  ]
+}

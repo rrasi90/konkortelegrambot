@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T09:59:53.194Z",
+  "draftRows": 1,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 1552,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Palm_kernel_oil",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32073,
+      "title": "Palm kernel oil - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Palm_oil",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 99527,
+      "title": "Palm oil - Wikipedia"
+    }
+  ]
+}
