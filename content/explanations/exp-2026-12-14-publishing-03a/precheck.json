@@ -1,48 +1,21 @@
 {
-  "checkedAt": "2026-12-14T03:46:47.759Z",
-  "draftRows": 5,
+  "checkedAt": "2026-12-14T12:36:07.557Z",
+  "draftRows": 1,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 4,
-  "urlsOk": 4,
+  "uniqueUrls": 1,
+  "urlsOk": 1,
   "urlsFailed": 0,
-  "urlCheckMs": 815,
+  "urlCheckMs": 578,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Digital_object_identifier",
+      "url": "https://en.wikipedia.org/wiki/Rotogravure",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 59724,
-      "title": "Digital object identifier - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 65616,
-      "title": "Publishing - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Preprint",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 34059,
-      "title": "Preprint - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Flexography",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 48392,
-      "title": "Flexography - Wikipedia"
+      "textLen": 31039,
+      "title": "Rotogravure - Wikipedia"
     }
   ]
 }

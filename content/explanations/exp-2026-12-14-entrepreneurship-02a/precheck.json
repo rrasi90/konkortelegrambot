@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T12:52:01.869Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 755,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Franchising",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 95689,
+      "title": "Franchising - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57368,
+      "title": "Partnership - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33580,
+      "title": "Organizational ecology - Wikipedia"
+    }
+  ]
+}

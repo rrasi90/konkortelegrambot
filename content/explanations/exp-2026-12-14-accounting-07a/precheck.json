@@ -1,21 +1,48 @@
 {
-  "checkedAt": "2026-12-14T02:32:31.762Z",
-  "draftRows": 9,
+  "checkedAt": "2026-12-14T12:37:43.241Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 5,
-  "urlsOk": 5,
+  "uniqueUrls": 7,
+  "urlsOk": 7,
   "urlsFailed": 0,
-  "urlCheckMs": 873,
+  "urlCheckMs": 1674,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "url": "https://en.wikipedia.org/wiki/Variable_cost",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 67423,
-      "title": "Net present value - Wikipedia"
+      "textLen": 27599,
+      "title": "Variable cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_of_goods_sold",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41873,
+      "title": "Cost of goods sold - Wikipedia"
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 195457,
+      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66414,
+      "title": "Inventory - Wikipedia"
     },
     {
       "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
@@ -27,15 +54,6 @@
       "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 57437,
-      "title": "Partnership - Wikipedia"
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Accounting_equation",
       "ok": true,
       "status": 200,
@@ -45,13 +63,13 @@
       "title": "Accounting equation - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "url": "https://en.wikipedia.org/wiki/Partnership",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66457,
-      "title": "Inventory - Wikipedia"
+      "textLen": 57368,
+      "title": "Partnership - Wikipedia"
     }
   ]
 }

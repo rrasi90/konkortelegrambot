@@ -1,66 +1,48 @@
 {
-  "checkedAt": "2026-12-14T03:54:19.111Z",
-  "draftRows": 10,
+  "checkedAt": "2026-12-14T12:52:01.060Z",
+  "draftRows": 7,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 9,
-  "urlsOk": 9,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 910,
+  "urlCheckMs": 1310,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "url": "https://en.wikipedia.org/wiki/Assembly_line",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 19744,
-      "title": "Production planning - Wikipedia"
+      "textLen": 55262,
+      "title": "Assembly line - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Acceptance_sampling",
+      "url": "https://en.wikipedia.org/wiki/Capacity_planning",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 18399,
-      "title": "Acceptance sampling - Wikipedia"
+      "textLen": 24218,
+      "title": "Capacity planning - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/M/M/1_queue",
+      "url": "https://en.wikipedia.org/wiki/Supply_chain_management",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 35155,
-      "title": "M/M/1 queue - Wikipedia"
+      "textLen": 144213,
+      "title": "Supply chain management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Johnson%27s_rule",
+      "url": "https://en.wikipedia.org/wiki/Reorder_point",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 17623,
-      "title": "Johnson's rule - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/SERVQUAL",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 32448,
-      "title": "SERVQUAL - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Bill_of_materials",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 32466,
-      "title": "Bill of materials - Wikipedia"
+      "textLen": 19272,
+      "title": "Reorder point - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
@@ -68,26 +50,17 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 34309,
+      "textLen": 34308,
       "title": "Economic order quantity - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Material_handling",
+      "url": "https://en.wikipedia.org/wiki/Quality_costs",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 34979,
-      "title": "Material handling - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Cellular_manufacturing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 44769,
-      "title": "Cellular manufacturing - Wikipedia"
+      "textLen": 24055,
+      "title": "Quality costs - Wikipedia"
     }
   ]
 }

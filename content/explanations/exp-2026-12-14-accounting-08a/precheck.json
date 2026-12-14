@@ -1,39 +1,57 @@
 {
-  "checkedAt": "2026-12-14T02:39:37.392Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T12:37:49.571Z",
+  "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 7,
-  "urlsOk": 7,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 1228,
+  "urlCheckMs": 1050,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Dividend",
+      "url": "https://en.wikipedia.org/wiki/Break-even_point",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 65065,
-      "title": "Dividend - Wikipedia"
+      "textLen": 31225,
+      "title": "Break-even point - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "url": "https://en.wikipedia.org/wiki/Variable_cost",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 57437,
-      "title": "Partnership - Wikipedia"
+      "textLen": 27599,
+      "title": "Variable cost - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Share_capital",
+      "url": "https://en.wikipedia.org/wiki/Joint_cost",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 24662,
-      "title": "Share capital - Wikipedia"
+      "textLen": 17821,
+      "title": "Joint cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23345,
+      "title": "Process costing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66414,
+      "title": "Inventory - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Accounting_equation",
@@ -45,31 +63,22 @@
       "title": "Accounting equation - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Joint-stock_company",
+      "url": "https://en.wikipedia.org/wiki/Accounts_receivable",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 78379,
-      "title": "Joint-stock company - Wikipedia"
+      "textLen": 32924,
+      "title": "Accounts receivable - Wikipedia"
     },
     {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "url": "https://en.wikipedia.org/wiki/Partnership",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 195457,
-      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Bank_reconciliation",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 33531,
-      "title": "Reconciliation (accounting) - Wikipedia"
+      "textLen": 57368,
+      "title": "Partnership - Wikipedia"
     }
   ]
 }

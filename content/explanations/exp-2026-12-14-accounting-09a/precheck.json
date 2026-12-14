@@ -1,22 +1,13 @@
 {
-  "checkedAt": "2026-12-14T02:54:00.883Z",
+  "checkedAt": "2026-12-14T12:37:49.179Z",
   "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 6,
-  "urlsOk": 6,
+  "uniqueUrls": 3,
+  "urlsOk": 3,
   "urlsFailed": 0,
-  "urlCheckMs": 1098,
+  "urlCheckMs": 657,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 57437,
-      "title": "Partnership - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Accounting_equation",
       "ok": true,
@@ -32,35 +23,17 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 23339,
+      "textLen": 23345,
       "title": "Process costing - Wikipedia"
     },
     {
-      "url": "https://www.accountingtools.com/articles/what-is-a-nominal-account.html",
+      "url": "https://en.wikipedia.org/wiki/Cost_of_goods_sold",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 62082,
-      "title": "Nominal account definition &mdash; AccountingTools"
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 248666,
-      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 195457,
-      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+      "textLen": 41873,
+      "title": "Cost of goods sold - Wikipedia"
     }
   ]
 }

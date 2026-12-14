@@ -1,21 +1,48 @@
 {
-  "checkedAt": "2026-12-14T03:46:46.896Z",
+  "checkedAt": "2026-12-14T12:52:20.355Z",
   "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 7,
-  "urlsOk": 7,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 1448,
+  "urlCheckMs": 981,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Exponential_smoothing",
+      "url": "https://en.wikipedia.org/wiki/Time_and_motion_study",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 48689,
-      "title": "Exponential smoothing - Wikipedia"
+      "textLen": 37019,
+      "title": "Time and motion study - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Service_(economics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44254,
+      "title": "Service (economics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Johnson%27s_rule",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17621,
+      "title": "Johnson's rule - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supply_chain_resilience",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30602,
+      "title": "Supply chain resilience - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Production_planning",
@@ -27,22 +54,22 @@
       "title": "Production planning - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Gantt_chart",
+      "url": "https://en.wikipedia.org/wiki/Inventory",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 41647,
-      "title": "Gantt chart - Wikipedia"
+      "textLen": 66414,
+      "title": "Inventory - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Quality_function_deployment",
+      "url": "https://en.wikipedia.org/wiki/Job_shop_scheduling",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 30108,
-      "title": "Quality function deployment - Wikipedia"
+      "textLen": 37391,
+      "title": "Job-shop scheduling - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Control_chart",
@@ -50,26 +77,8 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 56643,
+      "textLen": 56595,
       "title": "Control chart - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Center_of_mass",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 56964,
-      "title": "Center of mass - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Learning_curve",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 46179,
-      "title": "Learning curve - Wikipedia"
     }
   ]
 }
