@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T12:02:01.883Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1395,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nasir_al-Din_al-Tusi",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 93726,
+      "title": "Nasir al-Din al-Tusi - Wikipedia"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ibn-sina/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82076,
+      "title": "Ibn Sina [Avicenna] (Stanford Encyclopedia of Philosophy)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maslahah",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62278,
+      "title": "Maslaha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guardianship_of_the_Islamic_Jurist",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 188200,
+      "title": "Guardianship of the Islamic Jurist - Wikipedia"
+    }
+  ]
+}

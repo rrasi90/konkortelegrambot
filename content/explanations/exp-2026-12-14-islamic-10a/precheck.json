@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T12:01:52.977Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1310,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Maslahah",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62278,
+      "title": "Maslaha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Muhammad_Husayn_Tabataba%27i",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64373,
+      "title": "Muhammad Husayn Tabataba'i - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113113,
+      "title": "Nahj al-balagha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70202,
+      "title": "Organizational citizenship behavior - Wikipedia"
+    }
+  ]
+}
