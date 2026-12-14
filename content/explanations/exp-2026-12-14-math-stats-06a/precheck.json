@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T00:46:32.610Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 1620,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84416,
+      "title": "Modern portfolio theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 151199,
+      "title": "Performance appraisal - Wikipedia"
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 758593,
+      "title": "Capital Market Models"
+    }
+  ]
+}

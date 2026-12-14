@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T00:51:24.360Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 2155,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23339,
+      "title": "Process costing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66419,
+      "title": "Inventory - Wikipedia"
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 195457,
+      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statement_of_cash_flows",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45183,
+      "title": "Cash flow statement - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65065,
+      "title": "Dividend - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57392,
+      "title": "Partnership - Wikipedia"
+    }
+  ]
+}

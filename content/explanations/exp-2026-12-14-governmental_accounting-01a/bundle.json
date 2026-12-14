@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-governmental_accounting-01a",
+  "subject": "governmental_accounting",
+  "queueBatch": "governmental_accounting-01",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1391.241",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 241,
+      "questionText": "تراز مانده حساب‌های حساب مستقل اعتبار هزینه یک مؤسسه دولتی در پایان سال ۱۳۸۹ پس از بستن حساب‌های موقت به شرح زیر است (ارقام به میلیارد ریال): بانک ۵۰۰ | پیش‌پرداخت سال جاری ۱۰۰ | موجودی ملزومات ۱۵۰ | حساب‌های پرداختنی ۱۵۰ | علی‌الحساب سال جاری ۱۲۰. مازاد تخصیص نیافته حساب مستقل در پایان سال ۱۳۸۹ چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۴۳۰",
+        "۲۸۰",
+        "۱۸۰",
+        "۹۳۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.242",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 242,
+      "questionText": "تراز مانده حساب‌های حساب مستقل اعتبارات هزینه یک مؤسسه دولتی در پایان سال ۱۳۸۹ پس از بستن حساب‌های موقت به شرح زیر است (ارقام به میلیارد ریال): بانک ۴۵۰ | پیش‌پرداخت سال جاری ۳۵۰ | علی‌الحساب سال جاری ۱۵۰ | تنخواه گردان پرداخت ۲۰۰ | حساب‌های پرداختنی ۱۰۰ | موجودی ملزومات ۵۰. این مؤسسه مبلغ ۵۰ میلیارد ریال نیز برای خرید کالا و خدمات تأمین اعتبار کرده است که تا پایان سال مالی تحویل نشده است. با فرض اینکه مؤسسه مذکور مجاز به انتقال مانده وجوه مصرف نشده به سال بعد باشد جمع مبلغ اندوخته‌ها در ترازنامه سال ۸۹ حساب مستقل چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۶۵۰",
+        "۵۵۰",
+        "۵۰۰",
+        "۷۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.243",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 243,
+      "questionText": "با استفاده از اطلاعات سؤال ۲۴۲ مازاد تخصیص نیافته سال مالی ۸۹ حساب مستقل اعتبارات هزینه چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۳۰۰",
+        "۲۵۰",
+        "۲۰۰",
+        "۴۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.244",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 244,
+      "questionText": "یک مؤسسه دولتی از مبنای حسابداری تعهدی تعدیل شده استفاده می‌کند و مجاز به انتقال مانده وجوه مصرف نشده حساب مستقل اعتبارات هزینه به سال بعد است. اگر مانده حساب‌های این حساب مستقل در پایان سال ۸۹ به شرح زیر باشد (ارقام به میلیارد ریال: دریافتی از خزانه ۸۰۰ | پیش‌پرداخت سال جاری ۱۰۰ | بانک پرداخت ۲۰۰ | هزینه سال جاری ۵۰۰ | علی‌الحساب سال جاری ۵۰ | حساب‌های پرداختنی ۵۰) مانده وجوه مصرف نشده قابل انتقال و اندوخته‌های قابل انتقال به سال بعد به ترتیب چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۱۵۰، ۲۰۰",
+        "۲۰۰، ۱۰۰",
+        "۲۰۰، ۱۵۰",
+        "۱۵۰، ۱۵۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.245",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 245,
+      "questionText": "با توجه به اطلاعات سؤال ۲۴۴ نحوه ثبت آرتیکل ایجاد اندوخته برای پیش‌پرداخت در پایان سال مالی کدام است؟",
+      "passage": null,
+      "options": [
+        "دریافتی از خزانه (بدهکار) ۱۰۰ / اندوخته پیش‌پرداخت سنواتی (بستانکار) ۱۰۰",
+        "پیش‌پرداخت سنواتی (بدهکار) ۱۰۰ / اندوخته پیش‌پرداخت سنواتی (بستانکار) ۱۰۰",
+        "پیش‌پرداخت سنواتی (بدهکار) ۱۰۰ / پیش‌پرداخت سال جاری (بستانکار) ۱۰۰",
+        "دریافتی از خزانه (بدهکار) ۱۰۰ / پیش‌پرداخت سال جاری (بستانکار) ۱۰۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.246",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 246,
+      "questionText": "در صورتی که دریافت‌های سال مالی ۸۹ حساب مستقل وجوه عمومی مبلغ ۵۰,۰۰۰ میلیارد ریال و پرداخت‌های همان سال مبلغ ۴۰,۰۰۰ میلیارد ریال باشد و مانده حساب‌های دریافتنی ابتدا و پایان سال مالی به ترتیب مبلغ ۱۰,۰۰۰ و ۱۵,۰۰۰ میلیارد و مانده حساب‌های پرداختنی ابتدا و پایان دوره مالی نیز به ترتیب ۷,۰۰۰ و ۱۰,۰۰۰ میلیارد ریال باشد درآمد و هزینه سال مالی ۸۹ در مبنای تعهدی تعدیل شده به ترتیب چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۵۵,۰۰۰ و ۳۷,۰۰۰",
+        "۴۵,۰۰۰ و ۴۳,۰۰۰",
+        "۵۰,۰۰۰ و ۴۰,۰۰۰",
+        "۶۵,۰۰۰ و ۵۰,۰۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.247",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 247,
+      "questionText": "مانده برخی حساب‌های مستقل وجوه عمومی دولت در پایان سال مالی ۸۹ بر اساس مبنای تعهدی تعدیل شده به شرح زیر است (ارقام به میلیارد ریال): درآمدهای عمومی ۷۵,۰۰۰ | مالیات دریافتنی اول سال ۱۳,۰۰۰ | حساب‌های پرداختنی اول سال ۱۷,۰۰۰ | علی‌الحساب سال جاری ۵,۰۰۰ | هزینه سال جاری ۶۰,۰۰۰ | مالیات دریافتنی پایان سال ۲۰,۰۰۰ | حساب‌های پرداختنی پایان سال ۲۵,۰۰۰ | پیش‌پرداخت سال جاری ۱۰,۰۰۰. اگر برای مالیات‌های دریافتنی مشکوک‌الوصول مبلغ ۵,۰۰۰ ذخیره ایجاد شده باشد و در سال مالی ۸۹ مبلغ ۲,۰۰۰ آن به دلیل اطمینان از عدم پرداخت سوخت شده و مطالبات مربوط از دفاتر حذف شده باشد درآمد سال ۸۹ حساب مستقل مذکور در مبنای نقدی چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۶۸,۰۰۰",
+        "۶۶,۰۰۰",
+        "۶۳,۰۰۰",
+        "۷۳,۰۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.249",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 249,
+      "questionText": "مانده برخی حساب‌های حساب مستقل اختصاصی یک مؤسسه دولتی در پایان سال ۸۹ به شرح زیر است (ارقام به میلیون ریال): درآمد پیش‌بینی شده ۲۰,۰۰۰ | درآمد وصولی ۲۵,۰۰۰ | اعتبارات مصوب ۱۸,۰۰۰ | بانک پرداخت ۲,۵۰۰ | هزینه سال جاری ۱۳,۰۰۰ | پیش‌پرداخت ۲,۰۰۰ | خزانه تمرکز وجوه ۷,۰۰۰ | دریافتی از خزانه ۱۸,۰۰۰. مانده وجوه مصرف نشده سال مالی مؤسسه چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۵,۰۰۰",
+        "۷,۵۰۰",
+        "۱۰,۰۰۰",
+        "۳,۰۰۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.250",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 250,
+      "questionText": "با توجه به اطلاعات سؤال ۲۴۹ جمع مبلغ درآمد اختصاصی سال ۸۹ مؤسسه که باید به حساب درآمد عمومی کشور منظور شود چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۷,۰۰۰",
+        "۵,۰۰۰",
+        "۳,۰۰۰",
+        "۱۰,۰۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.255",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 255,
+      "questionText": "مانده برخی حساب‌های حساب مستقل اعتبارات هزینه یک مؤسسه دولتی در پایان بهمن ماه به شرح زیر است (ارقام به میلیون ریال): علی‌الحساب سال جاری ۲۰۰ | پیش‌پرداخت سال جاری ۳۰۰ | تنخواه گردان پرداخت ۳۰۰. اگر این مؤسسه تا پایان بهمن ماه ۵۰۰ میلیون ریال برای کالا و خدمات سفارشی تأمین اعتبار کرده باشد مانده اندوخته‌ها در پایان بهمن ماه در حساب‌های بودجه‌ای چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "اندوخته اعتبار پرداخت‌های غیرقطعی ۶۰۰ و اندوخته اعتبار تعهدات احتمالی ۷۰۰",
+        "اندوخته اعتبار تعهدات احتمالی ۸۰۰ و اندوخته اعتبار پرداخت‌های غیرقطعی ۵۰۰",
+        "اندوخته اعتبار پرداخت‌های غیرقطعی ۸۰۰ و اندوخته اعتبار تعهدات احتمالی ۵۰۰",
+        "اندوخته اعتبار تعهدات احتمالی ۶۰۰ و اندوخته اعتبار پرداخت‌های غیرقطعی ۷۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.256",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 256,
+      "questionText": "مانده برخی حساب‌های مالی حساب مستقل اعتبارات هزینه یک مؤسسه دولتی در پایان آذر ماه ۹۰ به شرح زیر است (ارقام به میلیون ریال): پیش‌پرداخت سال جاری ۷۰۰ | علی‌الحساب سال جاری ۴۰۰ | هزینه سال جاری ۱۳۰۰ | تنخواه گردان پرداخت ۲۰۰. مانده حساب‌های بودجه‌ای مرتبط با اقلام فوق به میلیون ریال کدام است؟",
+      "passage": null,
+      "options": [
+        "اندوخته اعتبار پرداخت‌های غیرقطعی ۹۰۰ و اعتبارات مصرف شده ۱۷۰۰",
+        "اندوخته اعتبار پرداخت‌های غیرقطعی ۱۳۰۰ و اعتبارات مصرف شده ۱۳۰۰",
+        "اندوخته اعتبار پرداخت‌های غیرقطعی ۱۱۰۰ و اعتبارات مصرف شده ۱۵۰۰",
+        "اندوخته اعتبار پرداخت‌های تعهدات احتمالی ۹۰۰ و اندوخته اعتبار پرداخت‌های غیرقطعی ۱۷۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.257",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 257,
+      "questionText": "حساب مستقل وجوه اختصاصی یک مؤسسه دولتی از مبنای حسابداری تعهدی تعدیل شده استفاده می‌کند و مجاز به انتقال مانده وجوه مصرف نشده به سال بعد نیست. اگر از جمع درآمدهای تحقق یافته سال مالی ۸۹ مؤسسه مبلغ ۵,۰۰۰ میلیون ریال وصول نشده باشد این بخش از درآمد اختصاصی در عملیات بستن حساب‌های موقت در پایان سال مالی بستانکار چه حسابی منظور و بسته می‌شود؟",
+      "passage": null,
+      "options": [
+        "مازاد درآمد وصولی به پیش‌بینی",
+        "مازاد تخصیص نیافته",
+        "دریافتی از خزانه",
+        "اندوخته درآمد قابل انتقال به خزانه"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.260",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 260,
+      "questionText": "مانده حساب‌های سنواتی حساب مستقل اعتبار هزینه یک مؤسسه دولتی در پایان سال مالی ۸۹ به شرح زیر از دفاتر استخراج شده است: هزینه از محل اعتبار سنواتی ۸۰۰ | علی‌الحساب سنواتی ۴۰۰ | پیش‌پرداخت سنواتی ۵۰۰ | اندوخته پیش‌پرداخت و علی‌الحساب سنواتی ۱,۸۰۰. اگر مبلغ ۲۰۰ میلیون ریال از هزینه‌های سال جاری اشتباهاً به حساب هزینه از محل اعتبار سنواتی منظور شده باشد مبلغ پیش‌پرداخت‌هایی که با وجه نقد واریز شده اما به حساب خزانه انتقال نیافته چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۶۰۰",
+        "۵۰۰",
+        "۳۰۰",
+        "۷۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "هستهٔ خودارزیابی سازه‌ای در روان‌شناسی کارآفرینی است و از چهار عنصر ساخته می‌شود: کفایت نفس، احترام به خود، کا",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
+      "usedCount": 39
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "نظریهٔ منبع‌محور مزیت پایدار را در منابع کمیاب و غیرقابل تقلید و نامتجانس می‌جوید.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "usedCount": 15
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "usedCount": 9
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "usedCount": 6
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
+      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
+      "usedCount": 5
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
+      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_management",
+      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
+      "usedCount": 5
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 4
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
+      "sampleTopic": "دیدگاه محصول (product concept) یعنی سازمان محصول برتر با کیفیت و عملکرد و ویژگی نوآورانه می‌سازد و فرض می‌کند ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 4
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/outsourcing",
+      "sampleTopic": "واژهٔ «outsourcing» یعنی پرداخت پول به شرکت دیگر برای انجام بخشی از کار شرکت؛ متن میان کارهای واگذارشده به فرو",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "sampleTopic": "رهیافت جامعه‌شناسی به کارآفرینی پدیده را از زاویهٔ ساختار اجتماعی، نهادها و شبکه‌ها بررسی می‌کند، نه از زاویهٔ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_model",
+      "sampleTopic": "مدل کسب و کار نشان می‌دهد شرکت چگونه ارزش برای مشتری می‌سازد، آن را به مشتری می‌رساند و بخشی از آن ارزش را به ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Justice",
+      "sampleTopic": "در سخنان امام علی، عدالت پایهٔ پایداری حکومت و جامعه است و ظلم مایهٔ نابودی آن. برکت نیز در گرو برپایی عدالت د",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "نظریهٔ سیستم‌ها ویژگی‌هایی دارد: کل‌گرایی، هدف‌جویی، آنتروپی و هم‌پایانی. کل‌گرایی می‌گوید کل بیش از جمع اجزا ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan",
+      "sampleTopic": "طرح کسب‌وکار سند رسمی اهداف کسب‌وکار، چرایی دست‌یافتنی بودن آن‌ها و برنامهٔ رسیدن به اهداف است و برای ساختارده",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/methodology/corporate-actions-methodology.pdf",
+      "sampleTopic": "سود نقدی و افزایش سرمایه هر دو ارزش هر سهم را رقیق می‌کنند. قیمت تئوریک از جمع قیمت بازار و آوردهٔ نقدی هر سهم",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.nyse.com/publicdocs/nyse/indices/NYSE_Indices_Guide_to_Corporate_Actions_Handling.pdf",
+      "sampleTopic": "افزایش سرمایه از محل اندوخته‌ها تنها تعداد سهام را بیشتر و قیمت هر سهم را به همان نسبت کمتر می‌کند. ارزش کل شر",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.investopedia.com/terms/h/holdingperiodreturn-yield.asp",
+      "sampleTopic": "بازده دوره‌ای از نسبت قیمت پایان به قیمت آغاز ساخته می‌شود. برای دورهٔ چندساله، بازده کل همان نسبت منهای یک اس",
+      "usedCount": 3
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 3
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 3
+    },
+    {
+      "url": "https://biz.libretexts.org/Bookshelves/Finance/Risk_Management_for_Enterprises_and_Individuals/03%3A_Risk_Attitudes_-_Expected_Utility_Theory_and_Demand_for_Hedging/3.04%3A_Choice_under_Uncertainty_-_Expected_Utility_Theory",
+      "sampleTopic": "تابع مطلوبیت ثروت نشان می‌دهد فرد از ثروت بیشتر چه اندازه رضایت می‌گیرد. شیب این تابع در هر نقطه مطلوبیت نهایی",
+      "usedCount": 3
+    }
+  ]
+}
