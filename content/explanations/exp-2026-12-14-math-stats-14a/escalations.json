@@ -1,0 +1,17 @@
+{
+  "batchId": "exp-2026-12-14-math-stats-14a",
+  "writer": "waveJ-writer-1",
+  "verified": false,
+  "escalations": [
+    {
+      "id": "q.k1401.47",
+      "authoritativeOption1Based": 3,
+      "reason": "computed value absent from options and disagrees with key: from cos^4x - sin^4x = 0.4 one gets cos^2x - sin^2x = 0.4 and cos^6x - sin^6x = 0.316, but the options are 0.84, 0.52, 0.504, 0.312 and the key points to 0.504. No row written; needs key/stem adjudication."
+    },
+    {
+      "id": "q.k1401.48",
+      "authoritativeOption1Based": 2,
+      "reason": "computed value absent from options and disagrees with key: with the corrected stem lim(x->2) [(x^3-8)(x^2+ax+b)/(x^2-4)^2] = 3, the numerator condition 4+2a+b = 0 and the remaining limit 12(4+a)/16 = 3 give a = 0, b = -4, so a+b = -4; the options are -10, 10, -8, 8 and the key points to 10. No row written; needs key/stem adjudication."
+    }
+  ]
+}

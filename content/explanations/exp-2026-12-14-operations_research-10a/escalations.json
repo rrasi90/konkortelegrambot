@@ -1,0 +1,27 @@
+{
+  "batchId": "exp-2026-12-14-operations_research-10a",
+  "writer": "waveJ-writer-1",
+  "verified": false,
+  "escalations": [
+    {
+      "id": "q.k1405.146",
+      "authoritativeOption1Based": 4,
+      "reason": "unresolved tableau-to-constraint mapping: the stem gives the final simplex tableau only in compressed text and does not identify which tableau rows correspond to constraint 1 and constraint 2 (shadow prices), so the condition that the objective value stay unchanged after RHS1 +35 and RHS2 -9 cannot be derived uniquely; trial re-solves did not reproduce the keyed option 2 (option 4). No row written; needs full tableau/adjudication."
+    },
+    {
+      "id": "q.k1405.147",
+      "authoritativeOption1Based": 3,
+      "reason": "degenerate basic cell not given in the stem: only four positive flows are listed for a 3x3 transportation problem, so one zero-valued basic cell is required and the outcome depends on which cell it is; the computed allowable range for C22 differs by choice of degenerate cell and did not reproduce the keyed range -1 <= C22 <= 8. No row written; needs the degenerate cell specification."
+    },
+    {
+      "id": "q.k1405.148",
+      "authoritativeOption1Based": 1,
+      "reason": "ambiguous phrasing: the stem asks for the number of degenerate variables in assignment (LP) and transportation problems 'in order from right to left' without defining problem sizes (assignment order n versus transportation m+n-1 basis), so the count pairing cannot be derived uniquely and did not reproduce the keyed option 1. No row written; needs stem adjudication."
+    },
+    {
+      "id": "q.k1405.150",
+      "authoritativeOption1Based": 2,
+      "reason": "computed value absent from options and disagrees with key: substituting s3 = 13 - 2x1 - 7x2 and s4 = 5 - x1 - 4x2 into (3/5)s3 + (2/5)s4 >= 3/5 gives 8x1 + 29x2 <= 46, which is not among the options (3x1+5x2>=7, 2x1+8x2<=13, x2>=5/3, x1<=13/3) and the key points to option 2. No row written; needs key/stem adjudication."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T03:15:59.469Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 3188,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ABC_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19086,
+      "title": "ABC analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_design",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38592,
+      "title": "Process design - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Build_to_order",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25852,
+      "title": "Build to order - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Facility_location_problem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 10029,
+      "title": "Facility location problem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_path_method",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40415,
+      "title": "Critical path method - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_leveling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34118,
+      "title": "Production leveling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lean_manufacturing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51393,
+      "title": "Lean manufacturing - Wikipedia"
+    }
+  ]
+}

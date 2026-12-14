@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T03:15:10.683Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 658,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_debt",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62044,
+      "title": "Government debt - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Deficit_spending",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62621,
+      "title": "Deficit spending - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70333,
+      "title": "Public finance - Wikipedia"
+    }
+  ]
+}
