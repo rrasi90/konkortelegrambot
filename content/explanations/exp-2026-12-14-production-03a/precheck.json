@@ -1,66 +1,39 @@
 {
-  "checkedAt": "2026-12-14T03:23:14.442Z",
-  "draftRows": 10,
+  "checkedAt": "2026-12-14T12:31:40.281Z",
+  "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 8,
-  "urlsOk": 8,
+  "uniqueUrls": 9,
+  "urlsOk": 9,
   "urlsFailed": 0,
-  "urlCheckMs": 8055,
+  "urlCheckMs": 7905,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Therblig",
+      "url": "https://en.wikipedia.org/wiki/SMED",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 26941,
-      "title": "Therblig - Wikipedia"
+      "textLen": 9168,
+      "title": "SMED - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Mass_customization",
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 32500,
-      "title": "Mass customization - Wikipedia"
+      "textLen": 46179,
+      "title": "Learning curve - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Gantt_chart",
+      "url": "https://en.wikipedia.org/wiki/Cost_of_quality",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 41647,
-      "title": "Gantt chart - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 19744,
-      "title": "Production planning - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 34309,
-      "title": "Economic order quantity - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Time_study",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 37174,
-      "title": "Time and motion study - Wikipedia"
+      "textLen": 24209,
+      "title": "Quality costs - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Assembly_line",
@@ -68,17 +41,53 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 55305,
+      "textLen": 55262,
       "title": "Assembly line - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Supply_chain",
+      "url": "https://en.wikipedia.org/wiki/Single-machine_scheduling",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66578,
-      "title": "Supply chain - Wikipedia"
+      "textLen": 36756,
+      "title": "Single-machine scheduling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Facility_location",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 9593,
+      "title": "Facility location - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_study",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37176,
+      "title": "Time and motion study - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cellular_manufacturing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44770,
+      "title": "Cellular manufacturing - Wikipedia"
     }
   ]
 }

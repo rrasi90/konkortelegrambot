@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T03:36:53.693Z",
-  "draftRows": 3,
+  "checkedAt": "2026-12-14T12:27:35.333Z",
+  "draftRows": 5,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 1,
-  "urlsOk": 1,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 602,
+  "urlCheckMs": 2379,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Publishing",
@@ -14,8 +14,44 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 65616,
+      "textLen": 65617,
       "title": "Publishing - Wikipedia"
+    },
+    {
+      "url": "https://www.wipo.int/treaties/en/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62588,
+      "title": "WIPO-Administered Treaties"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Computer_to_film",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 14506,
+      "title": "Computer to film - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Copyright",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113996,
+      "title": "Copyright - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/CONTU",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 22096,
+      "title": "CONTU - Wikipedia"
     }
   ]
 }

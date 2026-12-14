@@ -1,13 +1,40 @@
 {
-  "checkedAt": "2026-12-14T02:17:50.112Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T12:31:13.182Z",
+  "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 3,
-  "urlsOk": 3,
+  "uniqueUrls": 4,
+  "urlsOk": 4,
   "urlsFailed": 0,
-  "urlCheckMs": 827,
+  "urlCheckMs": 1078,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23345,
+      "title": "Process costing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57368,
+      "title": "Partnership - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
+    },
     {
       "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
       "ok": true,
@@ -16,24 +43,6 @@
       "isPdf": false,
       "textLen": 195457,
       "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 155564,
-      "title": "Entrepreneurship - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 23339,
-      "title": "Process costing - Wikipedia"
     }
   ]
 }

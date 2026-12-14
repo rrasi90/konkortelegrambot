@@ -3,79 +3,13 @@
   "subject": "production",
   "queueBatch": "production-03",
   "phase": 3,
-  "remainingFresh": 25,
+  "remainingFresh": 15,
   "slice": [
     0,
     13
   ],
   "count": 13,
   "items": [
-    {
-      "id": "q.k1393.175",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1393,
-      "bookletQuestionNumber": 175,
-      "questionText": "در روش‌های کارسنجی از کدام نمودار برای مستندسازی فعالیت‌هایی که اپراتور مونتاژکار انجام می‌دهد استفاده می‌شود؟",
-      "passage": null,
-      "options": [
-        "سیمو",
-        "فراگرد عملیات",
-        "ایشیکاوا",
-        "فراوانی رفت و آمد"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.161",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 161,
-      "questionText": "کدام یک از سیستم‌های تولیدی زیر به منظور تولید محصولی به صورت انبوه سازی سفارشی مناسب‌تر است؟",
-      "passage": null,
-      "options": [
-        "پیوسته",
-        "پروژه‌ای",
-        "گسسته و کارگاهی",
-        "سلولی و تکنولوژی گروهی"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.162",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 162,
-      "questionText": "از میان فنون کنترل پروژه زیر به ترتیب اولین و آخرین تکنیک ابداع شده در جهان کدام‌اند؟",
-      "passage": null,
-      "options": [
-        "گانت و PERT",
-        "PMBOK و CPM",
-        "گانت و PMBOK",
-        "CPM و PERT"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
     {
       "id": "q.k1394.163",
       "subject": "production",
@@ -121,116 +55,6 @@
       "currentExplanation": ""
     },
     {
-      "id": "q.k1394.165",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 165,
-      "questionText": "شرکتی ماشین‌آلات تخصصی که چرخ‌ها را به تخته اسکیت غلطک پیچ و مهره می‌کند را خریداری کرده است. این ماشین می‌تواند در هر دقیقه چهار عدد چرخ را با کارآیی ۸۵٪ مونتاژ کند. کار در این کارخانه در یک نوبت هشت ساعته انجام می‌گیرد و تولید مورد نیاز هزار چرخ در روز است. این شرکت چند ماشین را باید خریداری کند؟",
-      "passage": null,
-      "options": [
-        "۱",
-        "۲",
-        "۳",
-        "۴"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.166",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 166,
-      "questionText": "یک کلینیک سالانه به ۲۰,۰۰۰ کارتن از یک نوع سرنگ نیاز دارد. در صورتی که هزینه هر بار سفارش را ۵۰ دلار و هزینه نگهداری هر کارتن در سال را ۲ دلار در نظر بگیریم محاسبه بهترین و اقتصادی‌ترین فاصله زمانی بین هر دو سفارش (دوره سفارش) چند روز است؟ (هر سال را ۳۰۰ روز کاری در نظر بگیرید)",
-      "passage": null,
-      "options": [
-        "۱۰",
-        "۱۵",
-        "۲۰",
-        "۲۵"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.167",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 167,
-      "questionText": "تقاضای فصلی برای یک محصول به صورت جدول زیر است (فصل ۱: ۸۰۰ کارتن، ۸۰ روز | فصل ۲: ۲۴۰۰ کارتن، ۸۰ روز | فصل ۳: ۱۰۰۰ کارتن، ۸۰ روز | فصل ۴: ۶۰۰ کارتن، ۸۰ روز). حداقل میزان تولید ثابت روزانه که بتواند در همه فصل‌ها جوابگوی تقاضا باشد و هرگز با کمبود مواجه نشویم چند کارتن است؟",
-      "passage": null,
-      "options": [
-        "۱۰",
-        "۱۵",
-        "۲۰",
-        "۲۵"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.168",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 168,
-      "questionText": "یک کارگر برش‌کار در مدت ۲۰۰ دقیقه کار، ۸۰ درصد اوقات را مشغول برش بوده و مابقی اوقات را صرف سرویس و آماده‌سازی ماشین برش کرده است. در صورتی که وی در همان مدت ۱۰۰۰ قطعه را با راندمان ۹۰ درصد پردازش کرده باشد زمان استاندارد برش هر قطعه با در نظر گرفتن ۳۰ درصد اضافات مجاز حدوداً چند ثانیه است؟",
-      "passage": null,
-      "options": [
-        "۸/۶",
-        "۱۰",
-        "۱۱/۲",
-        "۱۵"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.169",
-      "subject": "production",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 169,
-      "questionText": "جدول زیر فعالیت‌های انجام شده بر روی یک خط مونتاژ را همراه با زمان‌های پردازش این فعالیت‌ها و توالی انجام آن‌ها نشان می‌دهد (A: ۱۰ دقیقه، بدون پیش‌نیاز | B: ۱۲ دقیقه، پس از A | C: ۱۱ دقیقه، پس از A | D: ۷ دقیقه، پس از B | E: ۲ دقیقه، پس از B | F: ۳ دقیقه، پس از D, E | G: ۸ دقیقه، پس از C | H: ۲ دقیقه، پس از F, G). در صورتی که سیکل زمانی مونتاژ را کمترین زمان ممکنه در نظر بگیریم تعیین کنید تعداد حداقل ایستگاه‌های کاری مورد نیاز برای مونتاژ با کارایی بالای ۹۰ درصد چند ایستگاه کاری خواهد بود؟",
-      "passage": null,
-      "options": [
-        "۴",
-        "۵",
-        "۶",
-        "۷"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
       "id": "q.k1394.170",
       "subject": "production",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
@@ -253,75 +77,296 @@
       "currentExplanation": ""
     },
     {
-      "id": "q.k1394.171",
+      "id": "q.k1394.173",
       "subject": "production",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1394,
-      "bookletQuestionNumber": 171,
-      "questionText": "جریان‌های زیر در طول یک زنجیره تأمین به صورت پسرو و پیشرو جریان دارند؛ چه جریان‌هایی صرفاً پسرو هستند؟",
+      "bookletQuestionNumber": 173,
+      "questionText": "SMED در روش‌های نوین تولید کدام مورد را سبب می‌گردد؟",
       "passage": null,
       "options": [
-        "تولیدی و خدماتی",
-        "اطلاعاتی",
-        "مالی",
-        "تقاضا"
+        "زمان راه‌اندازی را به کمتر از ۱۰ دقیقه می‌رساند.",
+        "زمان راه‌اندازی را به کمتر از ۲۰ دقیقه می‌رساند.",
+        "تعداد تعویض‌ها را کاهش می‌دهد.",
+        "میزان موجودی‌ها را کاهش می‌دهد."
       ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1394.172",
+      "id": "q.k1394.174",
       "subject": "production",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1394,
-      "bookletQuestionNumber": 172,
-      "questionText": "چنانچه راهبرد اصلی یک زنجیره تأمین چابک‌سازی باشد (Agility) کدام مورد از اهمیت کمتری نسبت به سایرین برخوردار است؟",
+      "bookletQuestionNumber": 174,
+      "questionText": "اگر دهمین تنظیم موتور اتومبیل توسط آقای A، ۸۰ دقیقه و بیستمین تنظیم موتور توسط او ۶۴ دقیقه زمان ببرد سرعت یادگیری او چند درصد است؟",
       "passage": null,
       "options": [
-        "افزایش پاسخ‌گویی",
-        "افزایش انعطاف‌پذیری",
-        "کاهش زمان تحویل به مشتری",
-        "کاهش قیمت تمام شده محصول"
+        "۹۰",
+        "۸۰",
+        "۷۰",
+        "۶۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.175",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 175,
+      "questionText": "از میان چهار نوع هزینه کیفیت زیر کدام هزینه ضروری است و نمی‌توان آن را حذف کرد؟",
+      "passage": null,
+      "options": [
+        "کنترل و بازرسی",
+        "پیشگیرانه (طراحی و مهندسی)",
+        "شکست داخلی",
+        "شکست خارجی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.176",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 176,
+      "questionText": "جدول زیر نشان‌دهنده زمان‌های پردازش و همچنین توالی پردازش هشت فعالیت روی یک خط مونتاژ می‌باشند. در صورتی که سیکل زمانی مونتاژ را کوتاه‌ترین زمان ممکنه در نظر بگیریم کارایی این خط پس از بالانس چقدر است؟\nفعالیت‌ها | زمان پردازش | فعالیت‌های قبلی\nA | ۲ دقیقه | -\nB | ۱ دقیقه | A\nC | ۳ دقیقه | A\nD | ۲ دقیقه | B\nE | ۲ دقیقه | B\nF | ۲ دقیقه | C\nG | ۳ دقیقه | D, E\nH | ۱ دقیقه | F, G",
+      "passage": null,
+      "options": [
+        "۶۰ درصد",
+        "۶۹ درصد",
+        "۷۰ درصد",
+        "۸۹ درصد"
       ],
       "bankCorrectOption": 3,
       "serverCorrectOption": 3,
       "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.177",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 177,
+      "questionText": "هفت بالگرد برای تعمیر در روز صفر (روز جاری) آماده ورود به یک آشیانه تعمیر هستند. در صورتی که زمان‌های تعمیر و موعدهای تحویل آن‌ها در جدول زیر نشان داده شده باشند و بخواهیم حداکثر بالگردهای تعمیر شده بدون دیرکرد را داشته باشیم چند بالگرد با دیرکرد تعمیر می‌شوند؟\nبالگرد | زمان‌های تعمیر | موعدهای تحویل\nA | ۳ روز | روز ۶\nB | ۵ روز | روز ۱۰\nC | ۲ روز | روز ۵\nD | ۴ روز | روز ۷\nE | ۶ روز | روز ۱۵\nF | ۸ روز | روز ۲۵\nG | ۷ روز | روز ۲۰",
+      "passage": null,
+      "options": [
+        "یک",
+        "دو",
+        "سه",
+        "چهار"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.178",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 178,
+      "questionText": "درخت قطعات تشکیل‌دهنده محصول P به شکل زیر است (P(1) شامل A(1) و B(2)؛ A(1) شامل C(2) و D(1)؛ B(2) شامل C(1), E(2), F(3)؛ D(1) شامل C(1), E(3)). تقاضا برای محصول P، ۵۰ واحد می‌باشد که ۱۵ واحد آن در انبار موجود است. اگر از سایر قطعات نیز به میزان ده واحد از هر قطعه در انبار موجود باشد چند واحد قطعه C نیاز است؟",
+      "passage": null,
+      "options": [
+        "۹۰",
+        "۹۵",
+        "۸۵",
+        "۷۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.179",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 179,
+      "questionText": "در تعیین مکان سازمان کدام مورد نقش ندارد؟",
+      "passage": null,
+      "options": [
+        "برنامه‌ریزی احتیاجات مواد",
+        "نزدیکی به عرضه‌کنندگان",
+        "ملاحظات زیست‌محیطی و اجتماعی",
+        "هزینه حمل و نقل به بازارهای پایین‌دست"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.180",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 180,
+      "questionText": "چنانچه در کارخانه‌ای ۵۰۰ واحد محصول تولید کنیم مجموع هزینه‌ها ۳۵,۰۰۰ واحد و چنانچه ۶۰۰ واحد تولید شود هزینه کل ۴۰,۰۰۰ خواهد شد. با فرض خطی بودن تابع هزینه، هزینه ثابت کدام است؟",
+      "passage": null,
+      "options": [
+        "۱۰,۰۰۰",
+        "۲۰,۰۰۰",
+        "۳۰,۰۰۰",
+        "۱۵,۰۰۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۸۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.181",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 181,
+      "questionText": "چنانچه ضریب عملکرد کارگری ۹۰ درصد، زمان مشاهده شده ۴ دقیقه و تأخیرات مجاز ۱۰ درصد باشد زمان استاندارد فعالیت به چه میزان است؟",
+      "passage": null,
+      "options": [
+        "۳/۲۵",
+        "۴/۴",
+        "۳/۶",
+        "۳/۹۶"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.182",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 182,
+      "questionText": "در سیستم تولید سلولی با استفاده از تکنولوژی گروهی مشاغل به چه صورت طراحی می‌شوند؟",
+      "passage": null,
+      "options": [
+        "به صورت گام به گام و خطی",
+        "به صورت گروهی و فرایندی",
+        "به صورت انفرادی با سیکل‌های کوتاه‌مدت",
+        "به صورت تک‌تخصصی و تکراری"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "ساختار موازی در فهرست وظایف دوگانه، جزء دوم را هم‌ردیف جزء نخست با مصدر می‌آورد، پس پیش از فعل اصلی <bdi>to</b",
+      "usedCount": 107
+    },
+    {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
       "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "usedCount": 105
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 69
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
       "usedCount": 49
     },
     {
       "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
       "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 41
+      "usedCount": 37
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
-      "usedCount": 39
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 36
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 35
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 32
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 29
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
+      "usedCount": 28
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "متن در هر پاراگراف پیامد تازه‌ای از واگذاری اختیار را شرح می‌دهد و از پرورش استعداد تا سرعت پاسخ‌گویی و مشروعی",
+      "usedCount": 28
     },
     {
       "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
       "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 31
+      "usedCount": 26
     },
     {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
+      "usedCount": 26
     },
     {
       "url": "https://en.wikipedia.org/wiki/Linear_programming",
@@ -329,48 +374,53 @@
       "usedCount": 26
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
       "usedCount": 25
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 24
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 25
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
       "usedCount": 20
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "sampleTopic": "نظریهٔ منبع‌محور مزیت پایدار را در منابع کمیاب و غیرقابل تقلید و نامتجانس می‌جوید.",
-      "usedCount": 19
     },
     {
       "url": "https://plato.stanford.edu/entries/public-goods/",
       "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
-      "usedCount": 17
+      "usedCount": 18
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
-      "usedCount": 15
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
-      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
-      "usedCount": 14
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 18
     },
     {
       "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
       "usedCount": 13
     },
     {
@@ -379,13 +429,13 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
       "usedCount": 12
     },
     {
@@ -394,18 +444,38 @@
       "usedCount": 11
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
-      "usedCount": 9
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 10
     },
     {
       "url": "https://analystprep.com/blog/beta-and-capm",
       "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
-      "usedCount": 8
+      "usedCount": 9
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 9
     },
     {
       "url": "https://en.wikipedia.org/wiki/Partnership",
       "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 8
     },
     {
@@ -424,79 +494,9 @@
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
       "usedCount": 7
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
-      "usedCount": 7
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
-      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
-      "usedCount": 6
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
-      "usedCount": 6
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
-      "usedCount": 6
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "در محاسبهٔ تعداد ماشین‌آلات، نرخ تولید روزانه در زمان استاندارد هر قطعه ضرب می‌شود و بر زمان کاری در دسترس تقس",
-      "usedCount": 6
-    },
-    {
-      "url": "https://acct229.com/guides/bad-debts",
-      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
-      "usedCount": 5
-    },
-    {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
-      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
-      "usedCount": 5
-    },
-    {
-      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
-      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
-      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
-      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Brand_management",
-      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
-      "usedCount": 5
-    },
-    {
-      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
-      "sampleTopic": "دیدگاه محصول (product concept) یعنی سازمان محصول برتر با کیفیت و عملکرد و ویژگی نوآورانه می‌سازد و فرض می‌کند ",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 4
     }
   ]
 }

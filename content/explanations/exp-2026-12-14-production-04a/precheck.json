@@ -1,13 +1,58 @@
 {
-  "checkedAt": "2026-12-14T03:36:53.042Z",
+  "checkedAt": "2026-12-14T12:31:41.827Z",
   "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 5,
-  "urlsOk": 5,
+  "uniqueUrls": 7,
+  "urlsOk": 7,
   "urlsFailed": 0,
-  "urlCheckMs": 989,
+  "urlCheckMs": 1467,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Triple_bottom_line",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60338,
+      "title": "Triple bottom line - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Control_chart",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56595,
+      "title": "Control chart - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46179,
+      "title": "Learning curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Acceptance_sampling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18399,
+      "title": "Acceptance sampling - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Production_planning",
       "ok": true,
@@ -18,40 +63,13 @@
       "title": "Production planning - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Reliability_engineering",
+      "url": "https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 134605,
-      "title": "Reliability engineering - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 116790,
-      "title": "Innovation - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 66457,
-      "title": "Inventory - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Queueing_theory",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 53939,
-      "title": "Queueing theory - Wikipedia"
+      "textLen": 47414,
+      "title": "Program evaluation and review technique - Wikipedia"
     }
   ]
 }

@@ -1,20 +1,29 @@
 {
-  "checkedAt": "2026-12-14T02:01:14.244Z",
+  "checkedAt": "2026-12-14T12:31:12.049Z",
   "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 3,
-  "urlsOk": 3,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 837,
+  "urlCheckMs": 1052,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23345,
+      "title": "Process costing - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Inventory",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66457,
+      "textLen": 66414,
       "title": "Inventory - Wikipedia"
     },
     {
@@ -27,13 +36,22 @@
       "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 23339,
-      "title": "Process costing - Wikipedia"
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57368,
+      "title": "Partnership - Wikipedia"
     }
   ]
 }
