@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T03:23:41.759Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 9632,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Tax",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 105106,
+      "title": "Tax - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45351,
+      "title": "Government budget - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70333,
+      "title": "Public finance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_security",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114735,
+      "title": "Welfare spending - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29873,
+      "title": "Governmental accounting - Wikipedia"
+    }
+  ]
+}

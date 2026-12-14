@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T03:23:30.131Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 3069,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 77215,
+      "title": "Binomial distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46591,
+      "title": "Chi-squared test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Analysis_of_variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87927,
+      "title": "Analysis of variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Covariance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55491,
+      "title": "Covariance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_regression",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87584,
+      "title": "Linear regression - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41672,
+      "title": "Mode (statistics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Skewness",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55078,
+      "title": "Skewness - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56278,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponential_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67632,
+      "title": "Exponential distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sampling_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31260,
+      "title": "Sampling distribution - Wikipedia"
+    }
+  ]
+}

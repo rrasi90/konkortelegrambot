@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-14T03:25:55.555Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 1,
+  "urlsOk": 1,
+  "urlsFailed": 0,
+  "urlCheckMs": 859,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65616,
+      "title": "Publishing - Wikipedia"
+    }
+  ]
+}

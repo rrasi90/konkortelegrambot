@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T03:23:14.442Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 8055,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Therblig",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26941,
+      "title": "Therblig - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass_customization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32500,
+      "title": "Mass customization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gantt_chart",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41647,
+      "title": "Gantt chart - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34309,
+      "title": "Economic order quantity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_study",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37174,
+      "title": "Time and motion study - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assembly_line",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55305,
+      "title": "Assembly line - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supply_chain",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66578,
+      "title": "Supply chain - Wikipedia"
+    }
+  ]
+}
