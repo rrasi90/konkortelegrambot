@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T11:28:16.772Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 2130,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83170,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74270,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Negotiation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121483,
+      "title": "Negotiation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Training_and_development",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 73371,
+      "title": "Training and development - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155578,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_communication",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 77476,
+      "title": "Organizational communication - Wikipedia"
+    }
+  ]
+}

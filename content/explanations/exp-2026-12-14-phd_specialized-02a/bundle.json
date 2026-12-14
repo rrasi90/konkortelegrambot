@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-phd_specialized-02a",
+  "subject": "phd_specialized",
+  "queueBatch": "phd_specialized-02",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.phd2162.1403.620C.177",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 177,
+      "questionText": "ماتریس فضا - مکان در همکاری و ابزار اجتماعی شامل کدام موارد است؟",
+      "passage": null,
+      "options": [
+        "فضاهای تیمی - نمایش عمومی - فضای جهانی - طبقه‌بندی اطلاعات",
+        "تعامل چهره به چهره - وظایف مستمر - تعامل از راه دور - ارتباط - هماهنگی",
+        "هوشمندسازی - فضای غیرمتمرکز - تعامل چهره به چهره - شناسایی کاربران فعال",
+        "درگیر ساختن افراد داخل سازمان - درگیر ساختن افراد خارج از سازمان - وظایف غیرمستمر - طبقه‌بندی اطلاعات"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۷۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.178",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 178,
+      "questionText": "کدام مورد تضمین می‌کند که با مشارکت دادن کاربران در هر مرحله از توسعه سیستم، فناوری نیازهای کاربران را برآورده می‌کند؟",
+      "passage": null,
+      "options": [
+        "SSADM",
+        "Waterfall Approach",
+        "People-First Approach",
+        "Information Engineering"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۷۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.179",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 179,
+      "questionText": "تفاوت اصلی کامپیوترهای معمولی با کامپیوترهای کوانتومی در بخش محاسبات در کدام مورد است؟",
+      "passage": null,
+      "options": [
+        "کامپیوترهای معمولی از ۰ یا ۱ استفاده می‌کنند ولی کامپیوترهای کوانتومی از محاسبات فرافیزیکی",
+        "کامپیوترهای معمولی از ۰ یا ۱ استفاده می‌کنند ولی کامپیوترهای کوانتومی از ۰، ۱ یا هر دو به طور هم‌زمان",
+        "کامپیوترهای معمولی از محاسبات غیرباینری نیز استفاده می‌کنند ولی کامپیوترهای کوانتومی از منطق غیرریاضی",
+        "کامپیوترهای معمولی از محاسبات غیرباینری نیز استفاده می‌کنند ولی کامپیوترهای کوانتومی از محاسبات ماورای فیزیک"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۷۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.18",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 18,
+      "questionText": "در مورد تبعات غیرکارکردی بوروکراسی چه کسی بیان داشت که قوانین و مقررات نه تنها رفتارهای غیرقابل قبول بلکه سطوح حداقل رفتارهای قابل قبول را نیز تعیین می‌کند؟",
+      "passage": null,
+      "options": [
+        "رابرت مرتون",
+        "فیلیپ سلزنیک",
+        "ویکتور تامپسون",
+        "آلوین گولدنر"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.180",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 180,
+      "questionText": "کدام مورد زیر اصطلاحی است که برای توصیف داده‌های مهم سازمان در مورد مشتریان، محصولات و خدمات، فروشندگان، مکان‌ها، کارکنان و سایر موارد مورد نیاز برای عملیات و تراکنش‌های کسب و کار استفاده می‌شود؟",
+      "passage": null,
+      "options": [
+        "Master Data",
+        "Data Virtualization",
+        "Data Center",
+        "Big Data"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.181",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 181,
+      "questionText": "کدام نوع از دانش شامل بینش، شهود و پیش‌بینی‌ها می‌شود؟",
+      "passage": null,
+      "options": [
+        "صریح",
+        "مدیریتی",
+        "ضمنی",
+        "مستخرج از مستندات"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.182",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 182,
+      "questionText": "کدام مورد در خصوص مدیریت دانش درست است؟",
+      "passage": null,
+      "options": [
+        "خروجی آن اطلاعات به طریقه کاربرپسندانه است.",
+        "ورودی‌های آن اطلاعات و دانش است.",
+        "خروجی آن داده جدید و بهنگام است.",
+        "ورودی‌های آن داده و اطلاعات است."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.183",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 183,
+      "questionText": "کدام یک از موارد زیر تسهیل‌کننده درونی‌سازی است؟",
+      "passage": null,
+      "options": [
+        "کنفرانس‌ها",
+        "طوفان مغزی",
+        "دستورالعمل‌ها",
+        "یادگیری از طریق مشاهده"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.184",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 184,
+      "questionText": "یکی از مهم‌ترین دلایل گرایش به سمت مدیریت دانش در سازمان‌ها کدام است؟",
+      "passage": null,
+      "options": [
+        "افزایش فوق‌العاده حجم اطلاعات سازمان‌ها، تخصصی‌تر شدن فعالیت‌ها و تغییرات نیروی انسانی",
+        "عدم تمرکز در فعالیت‌های سازمانی و نیاز به برقراری ارتباط مستمر بین کارکنان",
+        "کاهش میانگین سنی کارکنان و افزایش تنوع ویژگی‌های جمعیت‌شناختی",
+        "تعدد فرایندهای سازمانی و کاهش زمان تبادل اطلاعات در پایگاه‌های داده"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.185",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 185,
+      "questionText": "مزیت رقابتی پایدار جزو کدام نوع اثربخشی مدیریت دانش است؟",
+      "passage": null,
+      "options": [
+        "تجربه مشترک",
+        "توسعه تولید",
+        "داخلی‌سازی",
+        "عملکرد سازمانی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.186",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 186,
+      "questionText": "در طبقه‌بندی دانش، دانش رویه‌ای جزو کدام دسته‌بندی است؟",
+      "passage": null,
+      "options": [
+        "دانش صریح، تجربه‌ای، دانش کلی",
+        "دانش ضمنی، دانش فنی خاص",
+        "دانش ضمنی یا صریح، دانش کلی یا خاص",
+        "دانش مربوط به زمینه، دانش فنی خاص"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.187",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 187,
+      "questionText": "کدام مورد جزو فناوری برای سیستم‌های کاربردی دانش است؟",
+      "passage": null,
+      "options": [
+        "استدلال نموداری",
+        "سیستم‌های بدون قاعده",
+        "استدلال مبتنی بر کارکرد",
+        "استدلال کاربردی گسترده"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.188",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 188,
+      "questionText": "مشکلات فرهنگی عدم انجام مدیریت دانش در سازمان‌ها کدام‌اند؟",
+      "passage": null,
+      "options": [
+        "حمایت مدیران در جمع‌آوری - عمر کوتاه مدیریتی در سازمان‌ها - عدم وجود فضای رقابتی",
+        "عدم همکاری کارکنان با یکدیگر در جمع‌آوری - ساختار ناهنجار دانش در سازمان - عدم ایجاد عادت یا روتین",
+        "ناتوانی در اندازه‌گیری منافع مالی حاصل - عدم اعتماد کارکنان از انجام - دید ناصحیح مدیران از مدیریت دانش",
+        "نبود زمان کافی برای کارکنان جهت انجام - نبود فرهنگ تشویقی در این خصوص در سازمان - درک ناکافی از مدیریت دانش و مزایای آن"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "usedCount": 69
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 52
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "ترکیب ثابت <bdi>devoted to</bdi> یعنی «وقف‌شده به» و بعد از آن حرف اضافهٔ <bdi>to</bdi> می‌خواهد، نه مصدر یا ف",
+      "usedCount": 43
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 33
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 32
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 31
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
+      "usedCount": 29
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
+      "usedCount": 28
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 22
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 20
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 10
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 7
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 7
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 6
+    }
+  ]
+}

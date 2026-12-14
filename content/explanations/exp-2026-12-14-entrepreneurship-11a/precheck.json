@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T11:30:11.259Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1267,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Lateral_thinking",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36450,
+      "title": "Lateral thinking - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74854,
+      "title": "Business model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Six_Thinking_Hats",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 28246,
+      "title": "Six Thinking Hats - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Technological_evolution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18730,
+      "title": "Technological evolution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation_district",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50319,
+      "title": "Innovation district - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scenario_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54735,
+      "title": "Scenario planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Competitive_exclusion_principle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47284,
+      "title": "Competitive exclusion principle - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T11:28:51.972Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 7058,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_thinking",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 81016,
+      "title": "Critical thinking - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hamiltonian_path",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33259,
+      "title": "Hamiltonian path - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Profit",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 12971,
+      "title": "Profit - Wikipedia"
+    }
+  ]
+}

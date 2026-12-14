@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T11:28:18.390Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1566,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Collaborative_software",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46817,
+      "title": "Collaborative software - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/User-centered_design",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37286,
+      "title": "User-centered design - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Qubit",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59594,
+      "title": "Qubit - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Master_data",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17768,
+      "title": "Master data - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tacit_knowledge",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43926,
+      "title": "Tacit knowledge - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82784,
+      "title": "Knowledge management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SECI_model_of_knowledge_dimensions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31309,
+      "title": "SECI model of knowledge dimensions - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Procedural_knowledge",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59347,
+      "title": "Procedural knowledge - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T11:30:15.171Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 3864,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 151242,
+      "title": "Performance appraisal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Offshoring",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 68879,
+      "title": "Offshoring - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Employee_recruitment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 61200,
+      "title": "Recruitment - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_evaluation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60606,
+      "title": "Job analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78369,
+      "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Experiential_learning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 53233,
+      "title": "Experiential learning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Institutional_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31416,
+      "title": "Institutional theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_characteristics_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44124,
+      "title": "Job characteristic theory - Wikipedia"
+    }
+  ]
+}
