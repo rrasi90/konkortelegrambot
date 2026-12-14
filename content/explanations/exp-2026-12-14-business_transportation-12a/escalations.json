@@ -1,1 +1,52 @@
-{"batchId": "exp-2026-12-14-business_transportation-12a", "escalations": [{"id": "q.k1403.264", "reason": "key disagreement: authoritativeOption1Based=1 but blind-solve gives option 3 (increased market dominance and reduced competition), option 1 contradicts the claimed result of strategic alliances in air transport"}, {"id": "q.k1403.265", "reason": "key disagreement: authoritativeOption1Based=2 (decisional) but blind-solve gives option 1 candidate (interpersonal) for chaos-dealing? actually disturbance handler is a decisional role while listed options are interpersonal/decisional/command/informational; evidence insufficient to confirm without source text, escalated to avoid guessing"}]}
+[
+  {
+    "id": "q.k1403.264",
+    "key": 1,
+    "reason": "حل کور افزایش حاکمیت و کاهش رقابت را نتیجهٔ ائتلاف درست می‌داند، ولی کلید افزایش رقابت را می‌خواهد؛ اختلاف با کلید و نبود منبع مستقیم؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.265",
+    "key": 2,
+    "reason": "حل کور نقش تصمیم‌گیری را محتمل می‌داند، اما منبع مستقیم نقش‌های مدیران مینتزبرگ و آشوب‌زدایی در referencePool نیست؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.266",
+    "key": 4,
+    "reason": "حل کور هویت سازمانی را درست می‌داند، اما منبع مستقیم کارکردهای فرهنگ سازمانی در referencePool نیست؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.267",
+    "key": 4,
+    "reason": "حل کور حرکت بار در انبار را محتمل می‌داند، اما منبع مستقیم خطر حمل مواد معدنی کشتی در referencePool نیست؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.270",
+    "key": 3,
+    "reason": "حل کور نشت آب را محتمل می‌داند، اما منبع مستقیم خسارت بار کشتی‌های فله‌بر در referencePool نیست؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.271",
+    "key": 1,
+    "reason": "حل کور برای عبارت اتحاد اجباری دو فکر قطعی نیست و منبع مستقیم روش‌های خلاقیت در referencePool نیست؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.272",
+    "key": 4,
+    "reason": "حل کور اساسنامه را نخستین سند پس از رسمیت می‌داند، ولی کلید نمودار سازمانی را می‌خواهد؛ اختلاف و ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.273",
+    "key": 3,
+    "reason": "حل کور بادبانی و پارویی را برای Galley محتمل می‌داند، اما منبع مستقیم این اصطلاح دریایی در referencePool نیست؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.274",
+    "key": 3,
+    "reason": "حل کور عدالت توزیعی را قطعی نمی‌داند و با انصاف هم می‌تواند خوانده شود؛ منبع مستقیم اصل مربوط در referencePool نیست؛ ردیف نوشته نشد."
+  },
+  {
+    "id": "q.k1403.276",
+    "key": 2,
+    "reason": "حل کور کشورهای بدون دسترسی به دریا را محتمل می‌داند، اما منبع مستقیم انکلیوهای دریایی در referencePool نیست؛ ردیف نوشته نشد."
+  }
+]
