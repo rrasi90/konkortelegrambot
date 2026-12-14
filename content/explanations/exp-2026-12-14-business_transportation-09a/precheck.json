@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T15:18:52.973Z",
-  "draftRows": 7,
+  "checkedAt": "2026-12-14T15:25:02.397Z",
+  "draftRows": 2,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 6,
-  "urlsOk": 6,
+  "uniqueUrls": 1,
+  "urlsOk": 1,
   "urlsFailed": 0,
-  "urlCheckMs": 1128,
+  "urlCheckMs": 540,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
@@ -16,51 +16,6 @@
       "isPdf": false,
       "textLen": 74270,
       "title": "Organizational structure - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Containerization",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 101984,
-      "title": "Containerization - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_culture",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 89633,
-      "title": "Organizational culture - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 192181,
-      "title": "Panama Canal - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Suez_Canal",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 153675,
-      "title": "Suez Canal - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Fiedler_contingency_model",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 36455,
-      "title": "Fiedler contingency model - Wikipedia"
     }
   ]
 }
