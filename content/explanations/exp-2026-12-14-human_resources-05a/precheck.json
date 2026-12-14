@@ -1,13 +1,31 @@
 {
-  "checkedAt": "2026-12-14T11:06:59.291Z",
+  "checkedAt": "2026-12-14T14:37:01.020Z",
   "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 9,
-  "urlsOk": 9,
+  "uniqueUrls": 3,
+  "urlsOk": 3,
   "urlsFailed": 0,
-  "urlCheckMs": 2910,
+  "urlCheckMs": 747,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78369,
+      "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Graphology",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58568,
+      "title": "Graphology - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
       "ok": true,
@@ -16,78 +34,6 @@
       "isPdf": false,
       "textLen": 151242,
       "title": "Performance appraisal - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Compensation_and_benefits",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 26923,
-      "title": "Compensation and benefits - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Role-playing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 31541,
-      "title": "Role-playing - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 142747,
-      "title": "Strategic management - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Career_development",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 30895,
-      "title": "Career development - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 74270,
-      "title": "Organizational structure - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Realistic_job_preview",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 36590,
-      "title": "Realistic job preview - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 19744,
-      "title": "Production planning - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Experiential_learning",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 53233,
-      "title": "Experiential learning - Wikipedia"
     }
   ]
 }

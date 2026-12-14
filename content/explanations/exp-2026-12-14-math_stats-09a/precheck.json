@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T14:30:26.709Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 2156,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Pie_chart",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49490,
+      "title": "Pie chart - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113639,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Student%27s_t-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87888,
+      "title": "Student's t-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/F-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40155,
+      "title": "F-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46591,
+      "title": "Chi-squared test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Correlation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64107,
+      "title": "Correlation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_regression",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87584,
+      "title": "Linear regression - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Median",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82713,
+      "title": "Median - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83640,
+      "title": "Variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67733,
+      "title": "Chebyshev's inequality - Wikipedia"
+    }
+  ]
+}

@@ -1,22 +1,13 @@
 {
-  "checkedAt": "2026-12-14T10:42:19.796Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T14:37:03.318Z",
+  "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 3,
-  "urlsOk": 3,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 2983,
+  "urlCheckMs": 1929,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 82075,
-      "title": "Marketing - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Marketing_management",
       "ok": true,
@@ -27,13 +18,40 @@
       "title": "Marketing management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Growth%E2%80%93share_matrix",
+      "url": "https://en.wikipedia.org/wiki/Marketing",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 45084,
-      "title": "Growth–share matrix - Wikipedia"
+      "textLen": 82075,
+      "title": "Marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66526,
+      "title": "Product lifecycle - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Graphic_design",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 72396,
+      "title": "Graphic design - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capitalism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 162036,
+      "title": "Capitalism - Wikipedia"
     }
   ]
 }

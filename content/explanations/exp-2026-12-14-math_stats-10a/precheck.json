@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T14:30:27.801Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 1037,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83640,
+      "title": "Variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67733,
+      "title": "Chebyshev's inequality - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56230,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Geometric_mean",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54376,
+      "title": "Geometric mean - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Median",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82713,
+      "title": "Median - Wikipedia"
+    }
+  ]
+}
