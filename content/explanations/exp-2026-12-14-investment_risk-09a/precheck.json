@@ -1,31 +1,13 @@
 {
-  "checkedAt": "2026-12-14T00:49:51.457Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T08:48:34.060Z",
+  "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 3,
-  "urlsOk": 3,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 2935,
+  "urlCheckMs": 4334,
   "urlResults": [
-    {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 758593,
-      "title": "Capital Market Models"
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 101594,
-      "title": "Macaulay, Modified, and Effective Durations | CFA Level 1"
-    },
     {
       "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
       "ok": true,
@@ -34,6 +16,42 @@
       "isPdf": false,
       "textLen": 18710,
       "title": "Systematic vs Nonsystematic Risk | CFA Level I | FinsRise"
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 118540,
+      "title": "CAPM Beta Explained and Formula Examples"
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 102003,
+      "title": "Macaulay, Modified, and Effective Durations | CFA Level 1"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84411,
+      "title": "Modern portfolio theory - Wikipedia"
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 758593,
+      "title": "Capital Market Models"
     }
   ]
 }

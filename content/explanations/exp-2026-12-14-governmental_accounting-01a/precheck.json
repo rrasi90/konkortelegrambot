@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T00:50:55.047Z",
-  "draftRows": 6,
+  "checkedAt": "2026-12-14T08:54:58.483Z",
+  "draftRows": 5,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 2,
-  "urlsOk": 2,
+  "uniqueUrls": 1,
+  "urlsOk": 1,
   "urlsFailed": 0,
-  "urlCheckMs": 1266,
+  "urlCheckMs": 516,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
@@ -14,17 +14,8 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 29873,
+      "textLen": 29868,
       "title": "Governmental accounting - Wikipedia"
-    },
-    {
-      "url": "https://acct229.com/guides/bad-debts",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 84818,
-      "title": "Bad Debt Expense - Acct 229, Texas A&amp;M"
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T08:46:42.902Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 1002,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57199,
+      "title": "Confidence interval - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Student%27s_t-distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 80808,
+      "title": "Student's t-distribution - Wikipedia"
+    }
+  ]
+}

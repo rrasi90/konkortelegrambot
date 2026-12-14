@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T08:46:44.055Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1108,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70334,
+      "title": "Public finance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance-based_budgeting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17053,
+      "title": "Performance-based budgeting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45308,
+      "title": "Government budget - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29868,
+      "title": "Governmental accounting - Wikipedia"
+    }
+  ]
+}

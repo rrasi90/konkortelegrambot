@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T08:54:57.921Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 1175,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Safety_Management_Code",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29155,
+      "title": "International Safety Management Code - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Load_line_(watercraft)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41316,
+      "title": "Load line (watercraft) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Convention_on_Maritime_Search_and_Rescue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30195,
+      "title": "International Convention on Maritime Search and Rescue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Labour_Organization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 126769,
+      "title": "International Labour Organization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Organization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 93509,
+      "title": "International Maritime Organization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/TIR_Convention",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37647,
+      "title": "TIR Convention - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Containerization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 101984,
+      "title": "Containerization - Wikipedia"
+    }
+  ]
+}
