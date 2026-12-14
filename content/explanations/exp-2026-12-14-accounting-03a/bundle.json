@@ -3,13 +3,233 @@
   "subject": "accounting",
   "queueBatch": "accounting-03",
   "phase": 3,
-  "remainingFresh": 14,
+  "remainingFresh": 15,
   "slice": [
     0,
     13
   ],
   "count": 13,
   "items": [
+    {
+      "id": "q.k1393.232",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 232,
+      "questionText": "برای شرکت‌های تولیدکننده محصولات در حجم انبوه کدام یک از سیستم‌های هزینه‌یابی زیر تناسب بیشتری دارد؟",
+      "passage": null,
+      "options": [
+        "ادواری",
+        "مرحله‌ای",
+        "مستقیم",
+        "سفارش کار"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.233",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 233,
+      "questionText": "عوامل تشکیل‌دهنده بهای تمام شده محصول در روش هزینه‌یابی نرمال (عادی) به چه نرخی به حساب کالای در جریان ساخت منظور می‌شود؟",
+      "passage": null,
+      "options": [
+        "مواد مستقیم و دستمزد مستقیم واقعی و سربار کارخانه استاندارد",
+        "مواد مستقیم و دستمزد مستقیم واقعی و سربار کارخانه جذب شده",
+        "مواد مستقیم، دستمزد مستقیم و سربار کارخانه استاندارد",
+        "مواد مستقیم، دستمزد مستقیم و سربار کارخانه واقعی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.234",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 234,
+      "questionText": "کالای تکمیل شده شرکت بتا ۵,۰۰۰ واحد و کالای در جریان ساخت ابتدا و پایان دوره به ترتیب ۸۰۰ واحد (بابت تبدیل ۶۰ درصد تکمیل) و ۱,۰۰۰ واحد بوده است. هزینه‌های مواد مستقیم و تبدیل طی دوره به ترتیب ۱۰۴,۰۰۰ ریال و ۴۸,۷۰۰ ریال بوده است. همچنین بهای تمام شده هر واحد کالای تکمیل شده به روش فایفو معادل ۳۰ ریال است و مواد مستقیم نیز در ابتدای عملیات وارد فرآیند ساخت می‌شود. بهای تمام شده هر واحد کالای تکمیل شده طبق روش فایفو بابت هزینه تبدیل چند ریال است؟",
+      "passage": null,
+      "options": [
+        "۸",
+        "۱۲",
+        "۱۰",
+        "۲۲"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.235",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 235,
+      "questionText": "با توجه به اطلاعات سؤال ۲۳۴، درصد تکمیل کالای در جریان ساخت پایان دوره از لحاظ تبدیل چقدر است؟",
+      "passage": null,
+      "options": [
+        "۳۵",
+        "۴۰",
+        "۴۵",
+        "۵۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.221",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 221,
+      "questionText": "بهای تمام شده موجودی کالا در پایان اولین سال مالی بر اساس سه روش ارزشیابی به شرح زیر است: فایفو ۵۰۰ ریال، لایفو ۴۵۵ ریال، میانگین موزون ۴۹۰ ریال. اگر سود ناخالص شرکت با استفاده از روش میانگین موزون ۳۰۰ ریال باشد سود ناخالص بر مبنای روش فایفو چند ریال است؟",
+      "passage": null,
+      "options": [
+        "۲۵۵",
+        "۲۹۰",
+        "۳۱۰",
+        "۵۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.222",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 222,
+      "questionText": "پس از تهیه صورت‌های مالی حسابدار شرکت دریافته است مبلغ ۱۰۰۰ ریال هزینه استهلاک تجهیزات در حساب‌ها منظور نشده و نیز موجودی کالای پایان دوره ۱۳۰۰ ریال بیشتر از واقع ارزشیابی شده است. این رویدادها چه تأثیری بر سود خالص دوره مالی داشته است؟",
+      "passage": null,
+      "options": [
+        "۲۳۰۰ ریال بیشتر از واقع گزارش شده است.",
+        "۳۰۰ ریال بیشتر از واقع گزارش شده است.",
+        "۲۳۰۰ ریال کمتر از واقع گزارش شده است.",
+        "۳۰۰ ریال کمتر از واقع گزارش شده است."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.223",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 223,
+      "questionText": "یکی از اقلام دارایی ثابت شرکت الف به بهای تمام شده ۱۰۰۰ و استهلاک انباشته ۶۰۰، نقداً به مبلغ ۶۰۰ ریال به فروش رسیده است. تأثیر این رویداد بر جریان نقد حاصل از فعالیت‌های عملیاتی و سرمایه‌گذاری به ترتیب کدام است؟",
+      "passage": null,
+      "options": [
+        "۲۰۰ و ۶۰۰",
+        "صفر و ۴۰۰",
+        "۲۰۰ و ۴۰۰",
+        "صفر و ۶۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.224",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 224,
+      "questionText": "پس از تهیه صورت‌های مالی شرکت الف در پایان سال ۱۳۸۹ اشتباهات زیر کشف شده است:\n۱) فروش کالا به مبلغ ۵۴ میلیون ریال به طور نسیه در حساب‌ها به مبلغ ۴۵ میلیون ریال ثبت شده است.\n۲) سهام عادی منتشر شده به مبلغ ۱۰۰ میلیون ریال در بستانکار حساب درآمد ثبت شده است.\n۳) حقوق پرداخت نشده کارکنان برای سال ۱۳۸۹ به مبلغ ۱۲ میلیون ریال در حساب‌ها ثبت نشده است.\nدارایی‌ها، بدهی‌ها و حقوق صاحبان سهام در ترازنامه به ترتیب چند میلیون ریال کمتر یا بیشتر از واقع نشان داده است؟",
+      "passage": null,
+      "options": [
+        "۹ کمتر، ۱۲ کمتر، ۳ بیشتر",
+        "۹ کمتر، ۱۲ کمتر، ۹۷ کمتر",
+        "۱۲ کمتر، ۹ کمتر، ۱۰۳ بیشتر",
+        "۹ بیشتر، ۱۲ بیشتر، ۱۰۰ کمتر"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.225",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 225,
+      "questionText": "ساختار سرمایه شرکت سهامی الف شامل ۵۰۰۰۰۰ سهم عادی به ارزش اسمی هر سهم ۱۰۰۰ ریال و ۱۰۰۰۰ سهم ممتاز ۸٪ جمع‌شونده به ارزش اسمی هر سهم ۲۰۰ ریال است. شرکت طی ۳ سال اخیر سودی توزیع نکرده است. با فرض تقسیم ۹۰۰۰۰۰ ریال سود در پایان سال چهارم سود سهام متعلق به سهامداران عادی چند ریال است؟",
+      "passage": null,
+      "options": [
+        "صفر",
+        "۲۶۰۰۰۰",
+        "۴۲۰۰۰۰",
+        "۷۴۰۰۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.226",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 226,
+      "questionText": "آقای الف با انتقال دارایی‌ها و بدهی‌های خود به شرح زیر به عنوان شریک جدید وارد شرکت تضامنی می‌شود: نقد ۱۵۰۰۰ ریال، حساب‌های دریافتنی ۴۵۰۰ ریال، ماشین‌آلات به بهای تمام شده ۳۰۰۰ ریال، حساب‌های پرداختنی ۱۲۰۰ ریال. با فرض اینکه ارزش بازار ماشین‌آلات ۲۱۲۵ ریال باشد حساب سرمایه شریک جدید در دفاتر شرکت تضامنی چند ریال است؟",
+      "passage": null,
+      "options": [
+        "۲۲۵۰۰",
+        "۲۱۳۰۰",
+        "۲۰۴۲۵",
+        "۲۱۶۲۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
     {
       "id": "q.k1394.227",
       "subject": "accounting",
@@ -33,6 +253,28 @@
       "currentExplanation": ""
     },
     {
+      "id": "q.k1394.228",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 228,
+      "questionText": "موجودی کالای ابتدای شهریور شرکتی شامل ۱۵ واحد به بهای تمام شده هر واحد ۳۰۰۰ ریال بوده است. تغییرات طی شهریور عبارتست از: ۶/۳ فروش ۵ واحد به قیمت هر واحد ۳۳۰۰ ریال | ۶/۸ خرید ۱۰ واحد به بهای تمام شده هر واحد ۳۵۰۰ ریال | ۶/۱۲ فروش ۸ واحد به قیمت هر واحد ۴۰۰۰ ریال. بر مبنای روش فایفو بهای تمام شده موجودی کالای پایان شهریور چند ریال است؟",
+      "passage": null,
+      "options": [
+        "۳۹۰۰۰",
+        "۴۱۰۰۰",
+        "۳۸۴۰۰",
+        "۳۴۰۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
       "id": "q.k1394.229",
       "subject": "accounting",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
@@ -53,340 +295,98 @@
       "verificationStatus": "official_key_cited_in_reference",
       "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.230",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 230,
-      "questionText": "مانده حساب ذخیره مطالبات مشکوک‌الوصول در تاریخ ۱۳۸۵/۱۲/۲۹ قبل از تعدیل ۱۰۰ ریال بستانکار است. مانده حساب‌های دریافتنی که همه‌ساله ۵٪ ذخیره برای آن منظور می‌شود ۵۰۰۰ ریال است. خالص حساب‌های دریافتنی در ترازنامه پایان سال چند ریال گزارش می‌شود؟",
-      "passage": null,
-      "options": [
-        "۴۸۵۰",
-        "۴۷۵۰",
-        "۴۹۰۰",
-        "۵۰۰۰"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.231",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 231,
-      "questionText": "شرکت تولیدی الف در آذرماه سال جاری ۲۰ واحد محصول تولید کرده و فروخته است. اطلاعات زیر در این رابطه در دسترس است: موجودی کالای ساخته شده اول دوره ۴۸,۰۰۰، مواد مستقیم ۱۲۵,۰۰۰، دستمزد مستقیم ۵۵,۰۰۰، سربار تولید ۶۰,۰۰۰، هزینه فروش ۲۵,۰۰۰، موجودی کالای ساخته شده پایان دوره ۳۰,۰۰۰. بهای تمام شده ساخت هر واحد محصول چند ریال است؟",
-      "passage": null,
-      "options": [
-        "۱۲۹۰۰",
-        "۱۲۰۰۰",
-        "۹۰۰۰",
-        "۶۲۵۰"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.232",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 232,
-      "questionText": "نسبت سود ناخالص به بهای تمام شده کالای فروش رفته 2/3 و نسبت سود عملیاتی به سود ناخالص 3/4 است. اگر فروش ۱۰۰ میلیون ریال باشد هزینه‌های عملیاتی چند میلیون ریال است؟",
-      "passage": null,
-      "options": [
-        "۵",
-        "۱۰",
-        "۱۵",
-        "۲۰"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.233",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 233,
-      "questionText": "نمودارهای زیر محور افقی حجم فعالیت و محور عمودی مبلغ را نشان می‌دهد. چنانچه استهلاک ماشین‌آلات به روش خط مستقیم محاسبه شود کدام نمودار هزینه استهلاک یک واحد محصول را نشان می‌دهد؟ (A خط صعودی، B خط افقی، C منحنی نزولی محدب، D منحنی صعودی مقعر)",
-      "passage": null,
-      "options": [
-        "C",
-        "D",
-        "B",
-        "A"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.234",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 234,
-      "questionText": "بهای تمام شده کالای تکمیل شده در سال ۹۲ معادل ۷۰۰ میلیون ریال و هزینه‌های عملیاتی ۱۰۰ میلیون ریال گزارش شده است. هیچ‌گونه موجودی کالا در اول سال وجود نداشته است. چنانچه ۸۰ درصد مقدار تولید دوره فروش رفته باشد مبلغ موجودی کالا که در آخر دوره در ترازنامه گزارش خواهد شد چند میلیون ریال است؟",
-      "passage": null,
-      "options": [
-        "۱۴۰",
-        "۱۶۰",
-        "۱۸۰",
-        "۵۶۰"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.235",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 235,
-      "questionText": "کالای در جریان ساخت اول دوره شرکت الف ۱۰۰ واحد (1/2 تکمیل) به ارزش ۶۶۰,۰۰۰ ریال، محصول تکمیل شده ۱,۰۰۰ واحد و کالای در جریان ساخت آخر دوره ۲۰۰ واحد (1/2 تکمیل) است. موجودی‌های در جریان ساخت اول و آخر دوره تماماً از نظر مواد کامل و از نظر تبدیل تکمیل هستند. هزینه مواد مصرف شده در این دوره ۱,۱۰۰,۰۰۰ ریال و هزینه‌های تبدیل ۲,۰۵۰,۰۰۰ ریال است. بهای تمام شده محصول تکمیل شده چند ریال است؟",
-      "passage": null,
-      "options": [
-        "۲,۷۰۰,۰۰۰",
-        "۳,۵۵۵,۰۰۰",
-        "۳,۳۵۰,۰۰۰",
-        "۳,۵۱۰,۰۰۰"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1395.236",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1395,
-      "bookletQuestionNumber": 236,
-      "questionText": "موجودی کالای ابتدای دوره، خرید خالص، فروش خالص و نسبت سود ناخالص به بهای تمام شده کالای فروش رفته شرکت بتا در سال جاری به ترتیب ۱۰۰,۰۰۰ ریال، ۳۰۰,۰۰۰ ریال، ۶۰۰,۰۰۰ ریال و 2/3 بوده است. در تاریخ ۲۰ بهمن انبار شرکت دچار آتش‌سوزی شد و تنها کالاهایی به بهای تمام شده ۶۰۰۰ ریال از بین نرفت. با استفاده از روش سود ناخالص بهای تمام شده کالاهای از بین رفته در آتش‌سوزی چند ریال است؟",
-      "passage": null,
-      "options": [
-        "۴۰,۰۰۰",
-        "۳۴,۰۰۰",
-        "۱۵۴,۰۰۰",
-        "۱۶۰,۰۰۰"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1395.237",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1395,
-      "bookletQuestionNumber": 237,
-      "questionText": "سال مالی شرکت آلفا منتهی به پایان اسفند می‌باشد. این شرکت در تاریخ ۱۳۹۳/۲/۱ اقدام به انتشار ۴ میلیون ریال اوراق قرضه ۱۰ ساله با نرخ سود ۱۲٪ نموده است. سود این اوراق در ابتدای فروردین و مهر هر سال قابل پرداخت است. با فرض اینکه هر ورقه قرضه ۱۰۰۰ ریالی به قیمت ۹۷۰ ریال فروخته شده باشد مبلغ دریافتی از خریداران اوراق قرضه در تاریخ انتشار چند ریال بوده است؟",
-      "passage": null,
-      "options": [
-        "۴,۱۶۰,۰۰۰",
-        "۴,۰۰۰,۰۰۰",
-        "۳,۸۸۰,۰۰۰",
-        "۳,۹۲۰,۰۰۰"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1395.238",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1395,
-      "bookletQuestionNumber": 238,
-      "questionText": "عمر مفید برآوردی تجهیزات ۴ سال و ارزش اسقاط آن ۲۰ میلیون ریال است. اگر هزینه استهلاک سال دوم تجهیزات با استفاده از روش نزولی با نرخ مضاعف ۶۰ میلیون ریال باشد بهای تمام شده تجهیزات چند میلیون ریال است؟",
-      "passage": null,
-      "options": [
-        "۱۴۰",
-        "۱۸۰",
-        "۲۲۰",
-        "۲۴۰"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1395.239",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1395,
-      "bookletQuestionNumber": 239,
-      "questionText": "شرکت بتا ۸۰,۰۰۰ سهم عادی ۲۰۰۰ ریالی منتشر شده دارد. در مجمع عمومی عادی شرکت مقرر گردید ۱۵٪ سود سهمی بین سهامداران توزیع شود. اگر ارزش بازار هر سهم عادی در تاریخ‌های مجمع عمومی و توزیع سود سهمی به ترتیب ۲۵۰۰ ریال و ۲۸۰۰ ریال باشد جمع حقوق صاحبان سهام پس از اعلام و توزیع سود سهمی چند میلیون ریال تحت تأثیر قرار می‌گیرد؟",
-      "passage": null,
-      "options": [
-        "صفر",
-        "۲۴",
-        "۳۰",
-        "۳۳/۶"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1395.240",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1395,
-      "bookletQuestionNumber": 240,
-      "questionText": "علی و رضا شرکای یک شرکت تضامنی هستند. سرمایه و نسبت سود و زیان شرکا قبل از ورود محمد به شرح زیر است: علی (سرمایه ۴,۰۰۰,۰۰۰ ریال، نسبت ۳۰٪) | رضا (سرمایه ۶,۰۰۰,۰۰۰ ریال، نسبت ۷۰٪). محمد با پرداخت ۳,۰۰۰,۰۰۰ ریال به علی و ۴,۰۰۰,۰۰۰ ریال به رضا معادل ۸۰٪ سهم علی و ۵۰٪ سهم رضا را خریداری می‌نماید. پس از ورود محمد مبلغ سرمایه و نسبت سود و زیان وی به ترتیب کدام است؟",
-      "passage": null,
-      "options": [
-        "۵,۰۰۰,۰۰۰ ریال، ۳۳/۳٪",
-        "۷,۰۰۰,۰۰۰ ریال، ۶۵٪",
-        "۶,۲۰۰,۰۰۰ ریال، ۵۹٪",
-        "۸,۵۰۰,۰۰۰ ریال، ۵۰٪"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
-      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
-      "usedCount": 105
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "ترکیب ثابت <bdi>devoted to</bdi> یعنی «وقف‌شده به» و بعد از آن حرف اضافهٔ <bdi>to</bdi> می‌خواهد، نه مصدر یا ف",
-      "usedCount": 102
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 152
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
-      "usedCount": 77
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 116
     },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
-      "usedCount": 69
+      "usedCount": 91
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
-      "usedCount": 49
-    },
-    {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 37
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
-      "usedCount": 35
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Transport",
-      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
-      "usedCount": 32
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 31
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
     },
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
       "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 31
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
-      "usedCount": 30
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 29
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 25
+      "usedCount": 70
     },
     {
       "url": "https://en.wikipedia.org/wiki/Human_resource_management",
-      "sampleTopic": "متن در جملهٔ نخست مدیریت منابع انسانی پایدار را چالش‌برانگیز مدل‌های مسلط مدیریت راهبردی منابع انسانی می‌خواند",
-      "usedCount": 25
+      "sampleTopic": "دانش مدیریت هم با آموزش نظری و هم با تمرین و انجام کار در عمل آموخته می‌شود.",
+      "usedCount": 70
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 50
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 36
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
     },
     {
       "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
       "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
       "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 23
     },
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
       "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
-      "usedCount": 21
+      "usedCount": 22
     },
     {
       "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
@@ -394,43 +394,58 @@
       "usedCount": 21
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Public_finance",
-      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
       "usedCount": 20
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
-      "usedCount": 18
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Government_budget",
-      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
-      "usedCount": 18
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
-      "usedCount": 16
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 19
     },
     {
       "url": "https://en.wikipedia.org/wiki/Inventory",
       "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 18
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
       "usedCount": 16
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
-      "usedCount": 15
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
       "usedCount": 14
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
       "usedCount": 13
     },
     {
@@ -439,23 +454,13 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 11
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
       "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
-      "usedCount": 11
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
-      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
       "usedCount": 10
     },
     {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
       "usedCount": 9
     },
     {
@@ -464,13 +469,13 @@
       "usedCount": 9
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
       "usedCount": 9
     },
     {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
       "usedCount": 8
     },
     {
@@ -479,23 +484,18 @@
       "usedCount": 7
     },
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
-      "usedCount": 7
-    },
-    {
       "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
       "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
       "usedCount": 7
     }
   ]
