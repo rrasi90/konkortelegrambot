@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T10:10:03.232Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 1374,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Multimodal_transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20468,
+      "title": "Multimodal transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74226,
+      "title": "Organizational structure - Wikipedia"
+    }
+  ]
+}

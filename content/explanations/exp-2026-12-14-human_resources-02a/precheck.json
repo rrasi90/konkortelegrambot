@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T10:34:45.722Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 4586,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Discipline",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40972,
+      "title": "Discipline - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 151242,
+      "title": "Performance appraisal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Contingent_work",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45235,
+      "title": "Contingent work - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Equity_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36057,
+      "title": "Equity theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reliability_(statistics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41945,
+      "title": "Reliability (statistics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_socialization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 73953,
+      "title": "Onboarding - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coaching",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55922,
+      "title": "Coaching - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Compensation_and_benefits",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26923,
+      "title": "Compensation and benefits - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bloom%27s_taxonomy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47908,
+      "title": "Bloom's taxonomy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_design",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 79506,
+      "title": "Work design - Wikipedia"
+    }
+  ]
+}

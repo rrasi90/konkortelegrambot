@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T10:10:01.807Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1388,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Flag_of_convenience",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 85196,
+      "title": "Flag of convenience - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 140983,
+      "title": "Transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiedler_contingency_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36413,
+      "title": "Fiedler contingency model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Containerization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 101984,
+      "title": "Containerization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Adhocracy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38407,
+      "title": "Adhocracy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Problem_solving",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121494,
+      "title": "Problem solving - Wikipedia"
+    }
+  ]
+}
