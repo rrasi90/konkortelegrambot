@@ -1,13 +1,22 @@
 {
-  "checkedAt": "2026-12-14T00:58:18.291Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T12:19:35.437Z",
+  "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 5,
-  "urlsOk": 5,
+  "uniqueUrls": 4,
+  "urlsOk": 4,
   "urlsFailed": 0,
-  "urlCheckMs": 4458,
+  "urlCheckMs": 1234,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66414,
+      "title": "Inventory - Wikipedia"
+    },
     {
       "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
       "ok": true,
@@ -18,13 +27,13 @@
       "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
     },
     {
-      "url": "https://acct229.com/guides/bad-debts",
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 84818,
-      "title": "Bad Debt Expense - Acct 229, Texas A&amp;M"
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Process_costing",
@@ -32,26 +41,8 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 23339,
+      "textLen": 23345,
       "title": "Process costing - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 66419,
-      "title": "Inventory - Wikipedia"
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 54363,
-      "title": "Exam 9 Study Notes - BKM Chapter 7"
     }
   ]
 }

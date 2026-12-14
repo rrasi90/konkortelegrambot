@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T03:25:55.555Z",
-  "draftRows": 10,
+  "checkedAt": "2026-12-14T12:17:19.188Z",
+  "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 1,
-  "urlsOk": 1,
+  "uniqueUrls": 2,
+  "urlsOk": 2,
   "urlsFailed": 0,
-  "urlCheckMs": 859,
+  "urlCheckMs": 1318,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Publishing",
@@ -14,8 +14,17 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 65616,
+      "textLen": 65617,
       "title": "Publishing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Censorship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 120173,
+      "title": "Censorship - Wikipedia"
     }
   ]
 }

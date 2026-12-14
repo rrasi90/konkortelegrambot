@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T12:17:22.469Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 3222,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 109820,
+      "title": "Reinforcement learning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Crowdsourcing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 166102,
+      "title": "Crowdsourcing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82784,
+      "title": "Knowledge management - Wikipedia"
+    }
+  ]
+}

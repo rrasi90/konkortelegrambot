@@ -1,30 +1,39 @@
 {
-  "checkedAt": "2026-12-14T00:51:24.360Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T12:19:34.145Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 6,
   "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 2155,
+  "urlCheckMs": 20413,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 23339,
-      "title": "Process costing - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Inventory",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66419,
+      "textLen": 66414,
       "title": "Inventory - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54363,
+      "title": "Exam 9 Study Notes - BKM Chapter 7"
     },
     {
       "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
@@ -36,22 +45,13 @@
       "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Statement_of_cash_flows",
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 45183,
-      "title": "Cash flow statement - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Dividend",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 65065,
-      "title": "Dividend - Wikipedia"
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Partnership",
@@ -59,7 +59,7 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 57392,
+      "textLen": 57368,
       "title": "Partnership - Wikipedia"
     }
   ]

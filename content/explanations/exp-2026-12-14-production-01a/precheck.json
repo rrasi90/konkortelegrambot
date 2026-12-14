@@ -1,13 +1,40 @@
 {
-  "checkedAt": "2026-12-14T03:02:21.255Z",
-  "draftRows": 5,
+  "checkedAt": "2026-12-14T12:23:29.283Z",
+  "draftRows": 4,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 1,
-  "urlsOk": 1,
+  "uniqueUrls": 4,
+  "urlsOk": 4,
   "urlsFailed": 0,
-  "urlCheckMs": 597,
+  "urlCheckMs": 1241,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Group_technology",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 12558,
+      "title": "Group technology - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maintenance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48796,
+      "title": "Maintenance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quality_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 69694,
+      "title": "Quality management - Wikipedia"
+    },
     {
       "url": "https://en.wikipedia.org/wiki/Production_planning",
       "ok": true,
