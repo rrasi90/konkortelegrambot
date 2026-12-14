@@ -3,320 +3,323 @@
   "subject": "human_resources",
   "queueBatch": "human_resources-03",
   "phase": 3,
-  "remainingFresh": 25,
+  "remainingFresh": 12,
   "slice": [
     0,
     13
   ],
-  "count": 13,
+  "count": 12,
   "items": [
     {
-      "id": "q.k1397.136",
+      "id": "q.k1398.134",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
+      "bookletQuestionNumber": 134,
+      "questionText": "کدام بعد مدل ویژگی‌های شغلی بر عبارت «وظایف شغلی به نحوی معین شده‌اند که کار از ابتدا تا انتها برای مشاغل مشخص باشد و خود بخش مهمی از کار تلقی شود» تأکید دارد؟",
+      "passage": null,
+      "options": [
+        "اهمیت وظایف",
+        "تنوع مهارت",
+        "استقلال و اختیار در کار",
+        "معنی‌دار بودن وظیفه"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1398.135",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 135,
+      "questionText": "کدام ویژگی پاداش مؤثر حاکی از آن است که بدون کاستن از ارزش و اهمیت سیستم پاداش بتوان برای مدت طولانی از آن استفاده کرد؟",
+      "passage": null,
+      "options": [
+        "اهمیت",
+        "انعطاف",
+        "فراوانی",
+        "توزیع منصفانه"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1398.136",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
       "bookletQuestionNumber": 136,
-      "questionText": "زمانی که راهبرد سازمان تمایز است سیستم جبران خدمات باید بر چه اساسی پاداش دهد؟",
+      "questionText": "هنگامی که حق تصمیم‌گیری و اختیارات به شغل واگذار می‌شود چه اقدامی روی شغل انجام داده‌ایم؟",
       "passage": null,
       "options": [
-        "کمیت",
-        "کیفیت",
-        "نوآوری",
-        "کارایی"
+        "اثربخش کرده‌ایم.",
+        "غنی کرده‌ایم.",
+        "کارا کرده‌ایم.",
+        "توسعه داده‌ایم."
       ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.137",
+      "id": "q.k1398.137",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 137,
-      "questionText": "حالت روان‌شناختی «احساس مسئولیت بیشتر در قبال نتایج کار» کدام ویژگی محوری شغل است؟",
+      "questionText": "در کدام روش ارزیابی عملکرد نقش ارزیابی‌کننده بیشتر تقویت است و ارزیابی‌کننده به جای قضاوت نقش مشاوره‌ای دارد؟",
       "passage": null,
       "options": [
-        "استقلال",
-        "بازخور",
-        "هویت",
-        "تنوع"
+        "توصیفی",
+        "عامل‌سنجی",
+        "مقیاسی گسسته",
+        "مدیریت بر مبنای هدف"
       ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.138",
+      "id": "q.k1398.138",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 138,
-      "questionText": "انجام وظایف کاری از طریق همکاری با یک گروه با استعداد نمونه‌ای از کدام نوع جبران خدمات است؟",
+      "questionText": "روش‌های «بازی‌های مدیریتی»، «مربیگری» و «سمینار» به ترتیب جزو کدام روش‌های اصلی آموزش هستند؟",
       "passage": null,
       "options": [
-        "پولی",
-        "بیرونی",
-        "درونی",
-        "جبران خدمات جامع"
+        "ضمن خدمت، ارائه اطلاعات، شبیه‌سازی",
+        "ضمن خدمت، شبیه‌سازی، ارائه اطلاعات",
+        "شبیه‌سازی، ضمن خدمت، ارائه اطلاعات",
+        "ارائه اطلاعات، ضمن خدمت، شبیه‌سازی"
       ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.139",
+      "id": "q.k1398.139",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 139,
-      "questionText": "کدام شیوه مؤثرترین شیوه ارزیابی عملکرد برای سازمان بزرگی که پراکندگی جغرافیایی و مشاغل مشابه زیادی داشته است محسوب می‌شود؟",
+      "questionText": "عدم تجانس میان اتحادیه‌های کارگری و نوآوری از ویژگی‌های روابط کار در کدام استراتژی منابع انسانی است؟",
       "passage": null,
       "options": [
-        "وقایع بحرانی",
-        "بازبینی میدانی",
-        "امتیازدهی رفتاری",
-        "توزیع اجباری"
+        "سرباز وفادار",
+        "نیروی قراردادی",
+        "پیمانکارانه",
+        "متخصص متعهد"
       ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.140",
+      "id": "q.k1398.140",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 140,
-      "questionText": "در کدام نوع جلسه بازخور مدیر نمره کارمند را به وی می‌گوید و این نمره را توجیه می‌کند؟",
+      "questionText": "بیمه درمانی جزو کدام نوع سیستم جبران خدمات است؟",
       "passage": null,
       "options": [
-        "استیناف",
-        "حل مسئله",
-        "گفتن و متقاعد کردن",
-        "گفتن و گوش دادن"
+        "مالی غیرمستقیم",
+        "مالی مستقیم نقدی",
+        "مالی مستقیم غیرنقدی",
+        "غیرمالی سازمانی"
       ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.141",
+      "id": "q.k1398.141",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 141,
-      "questionText": "هر یک از روش‌های امتیازی و رتبه‌بندی مشاغل برای ارزشیابی مشاغل به ترتیب از کدام عامل برای مقایسه مشاغل استفاده می‌کنند؟",
+      "questionText": "ثبت وقایع حساس و مقیاس رتبه‌بندی توصیفی به ترتیب جزو کدام نوع استانداردهای ارزیابی هستند؟",
       "passage": null,
       "options": [
-        "کل شغل - کل شغل",
-        "کل شغل - عوامل کلیدی",
-        "عوامل کلیدی - کل شغل",
-        "عوامل کلیدی - عوامل کلیدی"
+        "مطلق - مقایسه‌ای",
+        "مقایسه‌ای - مطلق",
+        "مطلق - مطلق",
+        "مقایسه‌ای - مقایسه‌ای"
       ],
       "bankCorrectOption": 2,
       "serverCorrectOption": 2,
       "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.142",
+      "id": "q.k1398.142",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 142,
-      "questionText": "روش‌های توصیفی و مقایسه زوجی به ترتیب در شمار کدام رویکردهای ارزیابی عملکرد قرار می‌گیرند؟",
+      "questionText": "طبق کدام رویکرد سازمان‌ها اقدامات مدیریت منابع انسانی را در جهت کسب مشروعیت‌های درونی و بیرونی به منظور اخذ منابع محیطی کمیاب و حفظ خویش و کسب حمایت اجتماعی در محیط برنامه‌ریزی می‌کنند؟",
       "passage": null,
       "options": [
-        "نسبی - نسبی",
-        "مطلق - مطلق",
-        "نسبی - مطلق",
-        "مطلق - نسبی"
+        "نهادگرایی",
+        "مبتنی بر منابع",
+        "قدرت - وابستگی منابع",
+        "هزینه‌های مبادله - نمایندگی"
       ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.143",
+      "id": "q.k1398.143",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 143,
-      "questionText": "ارزیابی میزان تناسب سوالات آزمون استخدامی با ماهیت وظایف و مسئولیت‌های شغلی به کدام نوع اعتبار این آزمون اشاره دارد؟",
+      "questionText": "کدام استراتژی منابع انسانی متناظر با استراتژی تدافعی در سطح کسب و کار است؟",
       "passage": null,
       "options": [
-        "روایی معیار",
-        "روایی محتوا",
-        "روایی واگرا",
-        "روایی همگرا"
+        "نیروهای آزاد",
+        "سرباز وفادار",
+        "نخبگان متعهد",
+        "کارکنان مزدور"
       ],
       "bankCorrectOption": 1,
       "serverCorrectOption": 1,
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.144",
+      "id": "q.k1398.144",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 144,
-      "questionText": "کدام سبک یادگیری برای مشاغلی همچون فروش و بازاریابی بسیار مناسب هستند؟",
+      "questionText": "در کدام خطا فرد به دنبال جمع‌آوری اطلاعات هم‌راستا با تصمیمات گذشته است؟",
       "passage": null,
       "options": [
-        "ادغام‌کننده‌ها",
-        "تطبیق‌دهنده‌ها",
-        "واگراها",
-        "همگراها"
+        "دسترسی",
+        "تشدید تعهد",
+        "تمایل به تأیید",
+        "تکیه‌گاه - تعدیل"
       ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.145",
+      "id": "q.k1398.145",
       "subject": "human_resources",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
+      "examYear": 1398,
       "bookletQuestionNumber": 145,
-      "questionText": "مشارکت کارکنان در تصمیمات شغلی و توجه کم به آموزش و توسعه به ترتیب جزو اقدامات کدام استراتژی‌های منابع انسانی است؟",
+      "questionText": "در استراتژی کارکنان مزدور فرایند توسعه چگونه است؟",
       "passage": null,
       "options": [
-        "بهره‌برداری - بهره‌برداری",
-        "بهره‌برداری - تجمیع",
-        "تسهیل‌کنندگی - بهره‌برداری",
-        "تجمیع - بهره‌برداری"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1398.131",
-      "subject": "human_resources",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1398,
-      "bookletQuestionNumber": 131,
-      "questionText": "اگر از مدیر بخواهیم در ارزیابی کارکنان آن‌ها را در سه دسته ضعیف (۱۰ درصد)، قوی (۱۰ درصد) و متوسط (۸۰ درصد) دسته‌بندی کرده و امتیاز دهد چه روشی را مبنا قرار داده‌ایم؟",
-      "passage": null,
-      "options": [
-        "انتخاب اجباری",
-        "توزیع اجباری",
-        "رتبه‌بندی",
-        "مقایسه عوامل"
+        "یادگیری مستمر",
+        "کاهش هزینه‌های توسعه",
+        "توسعه برای مشاغل آینده",
+        "توسعه برای افراد با عملکرد بالا"
       ],
       "bankCorrectOption": 1,
       "serverCorrectOption": 1,
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1398.132",
-      "subject": "human_resources",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1398,
-      "bookletQuestionNumber": 132,
-      "questionText": "در کدام یک از روش‌های ارزشیابی مشاغل ابتدا بر اساس ماهیت مشاغل عواملی مانند مهارت، مسئولیت، تلاش فکری و شرایط کاری را انتخاب نموده و سپس آن‌ها را به عوامل جزئی‌تر تقسیم و برای آن‌ها وزن و درجاتی معین می‌نماییم؟",
-      "passage": null,
-      "options": [
-        "امتیازی",
-        "رتبه‌بندی",
-        "درجه‌بندی",
-        "مقایسه عوامل"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1398.133",
-      "subject": "human_resources",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1398,
-      "bookletQuestionNumber": 133,
-      "questionText": "در کدام دو سبک یادگیری، مشاهده تأملی وجود دارد؟",
-      "passage": null,
-      "options": [
-        "واگرا - ادغام‌کننده",
-        "واگرا - تطبیق‌یابنده",
-        "همگرا - ادغام‌کننده",
-        "همگرا - تطبیق‌یابنده"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
-      "usedCount": 49
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 110
     },
     {
       "url": "https://en.wikipedia.org/wiki/Marketing_management",
       "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 69
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 49
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
       "usedCount": 41
     },
     {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 37
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 36
     },
     {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 31
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 34
     },
     {
       "url": "https://en.wikipedia.org/wiki/Transport",
@@ -324,34 +327,34 @@
       "usedCount": 29
     },
     {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "در محاسبهٔ تعداد ماشین‌آلات، نرخ تولید روزانه در زمان استاندارد هر قطعه ضرب می‌شود و بر زمان کاری در دسترس تقس",
-      "usedCount": 28
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
       "usedCount": 25
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 25
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
       "usedCount": 22
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
+      "usedCount": 20
     },
     {
       "url": "https://en.wikipedia.org/wiki/Public_finance",
@@ -359,8 +362,18 @@
       "usedCount": 20
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
       "usedCount": 18
     },
     {
@@ -374,43 +387,18 @@
       "usedCount": 16
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
-      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
       "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
-      "usedCount": 15
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 14
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
-      "usedCount": 14
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
       "usedCount": 13
     },
     {
@@ -421,21 +409,41 @@
     {
       "url": "https://en.wikipedia.org/wiki/Net_present_value",
       "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
       "usedCount": 11
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
-      "usedCount": 10
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 11
     },
     {
       "url": "https://en.wikipedia.org/wiki/Conditional_probability",
       "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
-      "usedCount": 10
+      "usedCount": 11
     },
     {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
       "usedCount": 9
     },
     {
@@ -444,18 +452,13 @@
       "usedCount": 8
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
-      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
-      "usedCount": 8
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
       "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
       "usedCount": 7
     },
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
       "usedCount": 7
     },
     {
@@ -464,39 +467,14 @@
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
-      "usedCount": 7
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
-      "usedCount": 7
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
       "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
       "usedCount": 7
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "sampleTopic": "وحدت فرماندهی می‌گوید هر کارمند از یک رئیس دستور بگیرد در حالی که ساخت ماتریسی کارمند را میان دو رئیس قرار می‌",
       "usedCount": 7
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
-      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
-      "usedCount": 6
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
-      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
-      "usedCount": 6
-    },
-    {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
-      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
-      "usedCount": 5
     }
   ]
 }

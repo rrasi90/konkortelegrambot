@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T14:20:12.395Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1545,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 139815,
+      "title": "Statistical hypothesis test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89252,
+      "title": "Permutation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113639,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56230,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155727,
+      "title": "Normal distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57200,
+      "title": "Confidence interval - Wikipedia"
+    }
+  ]
+}

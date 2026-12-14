@@ -1,9 +1,18 @@
-{
-  "batchId": "exp-2026-12-14-financial_management-08a",
-  "items": [
-    {
-      "id": "q.k1403.164",
-      "reason": "با داده‌های صورت، جریان نقد عملیاتی ۴۵۰ می‌شود (۱۰۰۰ منهای ۱۵۰ مالیات نقدی منهای ۴۰۰ سود نقدی) ولی کلید رسمی ۸۵۰ می‌دهد؛ اختلاف کلید با محاسبه، رد شد بدون حدس."
-    }
-  ]
-}
+[
+ {
+  "id": "q.k1404.160",
+  "reason": "Blind solve: payback of 1 year forces IRR >= 0 for conventional inflows, so cases with negative IRR and 1-year payback are impossible; only case (ج) is possible and no such option exists. Key says option 2 (الف و ج). Key disagreement."
+ },
+ {
+  "id": "q.k1404.161",
+  "reason": "Blind solve: g=ROE*b*(E/A) => 0.20=0.25*0.40*(E/A) => E/A=2, impossible since equity share cannot exceed assets. No valid option; key option 3 (2) unsupported. Key disagreement."
+ },
+ {
+  "id": "q.k1405.151",
+  "reason": "Blind solve: 50% stock dividend cuts price by 1/3; 2-for-3 split (5/3 total shares) cuts price by 40%. Not equal, larger cut is the split (option 3), key says option 1 (equal). Key disagreement / ambiguous split ratio reading."
+ },
+ {
+  "id": "q.k1405.153",
+  "reason": "Blind solve: g0 solves 4400=200*(1+g0)/(0.15-g0) => g0=0.10; halved g=0.05, D0 doubled to 400 => P=400*1.05/0.10=4200, change is 200 decrease, which is not among options. Key option 3 (1250 decrease) disagrees."
+ }
+]

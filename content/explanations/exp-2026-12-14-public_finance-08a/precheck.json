@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T08:40:48.956Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T14:12:45.280Z",
+  "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 4,
   "urlsOk": 4,
   "urlsFailed": 0,
-  "urlCheckMs": 1142,
+  "urlCheckMs": 759,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Government_budget",
@@ -14,7 +14,7 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 45308,
+      "textLen": 45352,
       "title": "Government budget - Wikipedia"
     },
     {
@@ -27,22 +27,22 @@
       "title": "Public finance - Wikipedia"
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 70355,
-      "title": "Public Goods (Stanford Encyclopedia of Philosophy)"
+      "textLen": 29869,
+      "title": "Governmental accounting - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Budget_constraint",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 27187,
-      "title": "Budget constraint - Wikipedia"
+      "textLen": 248616,
+      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
     }
   ]
 }

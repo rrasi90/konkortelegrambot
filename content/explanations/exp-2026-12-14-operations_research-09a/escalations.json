@@ -2,34 +2,29 @@
   "batchId": "exp-2026-12-14-operations_research-09a",
   "items": [
     {
-      "id": "q.k1404.137",
-      "authoritativeOption1Based": 4,
-      "reason": "standard-form counting is ambiguous: epigraph variable + split of free x2 + absolute-value constraint give different variable/constraint counts under standard conventions; keyed option 4 (5 variables / 8 constraints) is not derivable cleanly from the stem; no row written rather than guessing."
-    },
-    {
-      "id": "q.k1404.138",
+      "id": "q.k1404.149",
       "authoritativeOption1Based": 3,
-      "reason": "blind vertex enumeration disagrees with the key: the LP Max x1+x2 subject to x1+2x2<=6, x1-a*x2<=2, x1,x2>=0 has a unique optimum for a=-2, 0, 4, 5, 10 (checked by brute force); keyed option 3 (a>4) is wrong."
+      "reason": "حل کور با شمارش رأس‌ها نشان می‌دهد بهینهٔ آرام‌سازی خطی برابر نقطهٔ (۰، ۸، ۱۰/۵) با مقدار ۱۰۳ است و متغیر دوم در آن صحیح است؛ بهینهٔ صحیح نیز متغیر دوم برابر ۸ دارد، نه ۱۱. پس خط برش برای متغیر دوم و مقدار صحیح کلید از صورت سؤال استخراج نمی‌شود و ردیفی نوشته نشد."
     },
     {
-      "id": "q.k1404.140",
+      "id": "q.k1405.140",
       "authoritativeOption1Based": 1,
-      "reason": "blind recomputation: pivot step theta = 20/2 = 10, RHS change = [1/2, 2, -1/2] * 10 = [5, 20, -5], which is absent from the options; keyed option 1 does not match."
+      "reason": "بازسازی تابع هدف از سطر هدف جدول با قرارداد استاندارد سیمپلکس ضریب متغیر نخست را ۳- می‌دهد، نه ۴-ی درج‌شده در صورت سؤال؛ جدول با هیچ‌یک از گزینه‌ها به‌طور سازگار خوانده نمی‌شود و حدس زده نشد."
     },
     {
-      "id": "q.k1404.141",
-      "authoritativeOption1Based": 3,
-      "reason": "blind recomputation disagrees with the key: LP optimum by vertex enumeration is (15, 0, 45) with Z=-45, absent from the options; the final-tableau description in the stem is garbled/incomplete (RHS 420/120/120); no row written rather than guessing."
+      "id": "q.k1405.141",
+      "authoritativeOption1Based": 4,
+      "reason": "شمارش رأس‌های مسئلهٔ درج‌شده بهینهٔ (۳، ۰، ۰) با مقدار ۱۲ را می‌دهد، در حالی که جدول نهایی صورت سؤال پایهٔ (۱، ۲، ۰) را نشان می‌دهد؛ قیمت‌های سایهٔ بازسازی‌شده نیز با گزینهٔ کلید نمی‌خواند. صورت جدول ناقص یا ناسازگار است و ردیفی نوشته نشد."
     },
     {
-      "id": "q.k1404.145",
-      "authoritativeOption1Based": 3,
-      "reason": "blind recomputation disagrees with the key: B^-1*b = [10, 190/7], Z = 1840/7 ~= 262.86, absent from the options (keyed option 3 mismatches); node/fraction recomputation confirms."
+      "id": "q.k1405.142",
+      "authoritativeOption1Based": 1,
+      "reason": "حل کور: ضریب متغیر دوم پایه چون مقدار هدف ۱۵ و مقدار پایه ۵ است برابر ۳ می‌شود و قیمت سایهٔ منبع نخست برابر ۳ ضرب در ۱/۴ یعنی ۳/۴ به دست می‌آید؛ رکود قید دوگانگی برابر ۳ منهای ۲ ضرب در ۳/۴ یعنی ۱/۵ می‌شود، نه گزینهٔ کلید ۰/۵. ردیفی نوشته نشد."
     },
     {
-      "id": "q.k1404.146",
+      "id": "q.k1405.145",
       "authoritativeOption1Based": 2,
-      "reason": "blind recomputation disagrees with the key: basic feasibility [1+theta, 3-theta] >= 0 gives theta>=-1, theta<=3, and reduced-cost optimality gives theta<=6; keyed option 2 upper bound 2 disagrees with the recomputed range."
+      "reason": "در جدول درج‌شده متغیر کمکی دوم اساسی است اما ضریب کاهش‌یافتهٔ آن در سطر هدف صفر نیست و ضریب متغیر نخست در سطر دوم نیز با علامت سؤال آمده است؛ شرط انتخاب متغیر ورودی به‌صورت سازگار بازسازی نمی‌شود و ردیفی نوشته نشد."
     }
   ]
 }

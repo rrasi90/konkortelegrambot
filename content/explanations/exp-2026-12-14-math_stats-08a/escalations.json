@@ -1,0 +1,30 @@
+[
+ {
+  "id": "q.phd2169.1397.133E.2",
+  "reason": "Blind solve: right-skew histogram implies mode < median < mean (option 2). Key says option 4, which asserts no mode. Key disagreement."
+ },
+ {
+  "id": "q.phd2169.1397.133E.4",
+  "reason": "Blind solve: median(y)=median(x)/2+5; median(x) is not determined by mean/mode/variance without an empirical-relation assumption; textbook empirical relation gives 8.75 (option 4), key says option 3 (8.5). Ambiguity + key disagreement."
+ },
+ {
+  "id": "q.k1398.46",
+  "reason": "Blind solve: grouped mean = 206/16 = 12.875; grouped mode = 12 + 6/7 = 12.857; difference = 0.018, not among options (smallest 0.325). Key option 1 unsupported. Key disagreement / missing definition."
+ },
+ {
+  "id": "q.k1398.48",
+  "reason": "Blind solve: sigma = CV*mean = 4; m4 = 960/30 = 32; kurtosis ratio = 32/256 = 0.125, not among options (0.15/0.25/0.5/0). Key option 2 unsupported."
+ },
+ {
+  "id": "q.k1398.50",
+  "reason": "Blind solve: uniform with mean 16, variance 3 => half-width 3 => [13,19]; P(X<=15)=2/6=1/3 (option 1). Key says option 3 (1/2). Key disagreement."
+ },
+ {
+  "id": "q.phd2169.1397.133E.7",
+  "reason": "Blind solve: integral (4+2k)/9=1 => k=2.5 (option 2). Authoritative key says option 1 (2.75). Key disagreement."
+ },
+ {
+  "id": "q.k1398.49",
+  "reason": "Blind solve: hypergeometric variance = 3*(4/7)*(3/7)*(4/6)=24/49 (option 1). Authoritative key says option 4 (12/49). Key disagreement."
+ }
+]

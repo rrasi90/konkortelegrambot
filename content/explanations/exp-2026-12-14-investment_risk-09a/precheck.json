@@ -1,30 +1,21 @@
 {
-  "checkedAt": "2026-12-14T08:48:34.060Z",
-  "draftRows": 8,
+  "checkedAt": "2026-12-14T14:09:15.612Z",
+  "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 5,
-  "urlsOk": 5,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 4334,
+  "urlCheckMs": 25549,
   "urlResults": [
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "url": "https://en.wikipedia.org/wiki/Option_(finance)",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 18710,
-      "title": "Systematic vs Nonsystematic Risk | CFA Level I | FinsRise"
-    },
-    {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 118540,
-      "title": "CAPM Beta Explained and Formula Examples"
+      "textLen": 75738,
+      "title": "Option (finance) - Wikipedia"
     },
     {
       "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
@@ -32,17 +23,8 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 102003,
+      "textLen": 101628,
       "title": "Macaulay, Modified, and Effective Durations | CFA Level 1"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 84411,
-      "title": "Modern portfolio theory - Wikipedia"
     },
     {
       "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
@@ -52,6 +34,33 @@
       "isPdf": false,
       "textLen": 758593,
       "title": "Capital Market Models"
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "ok": true,
+      "status": 200,
+      "contentType": "application/rss+xml",
+      "isPdf": false,
+      "textLen": 418246,
+      "title": "CFA Program Articles &amp; Resources | AnalystPrep"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84410,
+      "title": "Modern portfolio theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Interest_rate_parity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33459,
+      "title": "Interest rate parity - Wikipedia"
     }
   ]
 }

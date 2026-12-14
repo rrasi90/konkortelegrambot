@@ -1,66 +1,84 @@
 {
-  "checkedAt": "2026-12-14T02:53:59.736Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T14:20:22.069Z",
+  "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 6,
-  "urlsOk": 6,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 790,
+  "urlCheckMs": 873,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Sustainable_growth_rate",
+      "url": "https://en.wikipedia.org/wiki/Dividend_yield",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 39369,
-      "title": "Sustainable growth rate - Wikipedia"
+      "textLen": 33592,
+      "title": "Dividend yield - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Book_value",
+      "url": "https://en.wikipedia.org/wiki/Future_value",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 29933,
-      "title": "Book value - Wikipedia"
+      "textLen": 22668,
+      "title": "Future value - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "url": "https://en.wikipedia.org/wiki/Profitability_index",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 67423,
-      "title": "Net present value - Wikipedia"
+      "textLen": 21545,
+      "title": "Profitability index - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "url": "https://en.wikipedia.org/wiki/Operating_leverage",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 21406,
-      "title": "Accounting equation - Wikipedia"
+      "textLen": 18349,
+      "title": "Operating leverage - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Preferred_stock",
+      "url": "https://en.wikipedia.org/wiki/Days_sales_outstanding",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 54465,
-      "title": "Preferred stock - Wikipedia"
+      "textLen": 20946,
+      "title": "Days sales outstanding - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Cost_of_capital",
+      "url": "https://en.wikipedia.org/wiki/Equivalent_annual_cost",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 40919,
-      "title": "Cost of capital - Wikipedia"
+      "textLen": 20639,
+      "title": "Equivalent annual cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31893,
+      "title": "Dividend discount model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59734,
+      "title": "Capital structure - Wikipedia"
     }
   ]
 }

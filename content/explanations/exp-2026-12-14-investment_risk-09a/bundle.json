@@ -3,13 +3,189 @@
   "subject": "investment_risk",
   "queueBatch": "investment_risk-09",
   "phase": 3,
-  "remainingFresh": 13,
+  "remainingFresh": 16,
   "slice": [
     0,
     13
   ],
   "count": 13,
   "items": [
+    {
+      "id": "q.k1403.207",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 207,
+      "questionText": "با کاهش قیمت دارایی پایه کدام یک منتفع می‌شود؟",
+      "passage": null,
+      "options": [
+        "خریدار اختیار فروش",
+        "فروشنده اختیار فروش",
+        "خریدار اختیار خرید و فروشنده اختیار فروش",
+        "فروشنده اختیار خرید و خریدار اختیار فروش"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۰۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.208",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 208,
+      "questionText": "میزان تغییر در ارزش قرضه‌ای با نرخ کوپن ۲۰ درصد در هر یک از حالت‌های «الف» و «ب» چگونه است؟\nالف - نرخ بهره بازار از ۲۰ به ۲۲ درصد افزایش یابد.\nب - نرخ بهره بازار از ۲۰ به ۱۸ درصد کاهش یابد.",
+      "passage": null,
+      "options": [
+        "کاهش ارزش در حالت «الف» کمتر از افزایش ارزش در حالت «ب» است.",
+        "افزایش ارزش در حالت «الف» کمتر از کاهش ارزش در حالت «ب» است.",
+        "کاهش ارزش در حالت «الف» بیشتر از افزایش ارزش در حالت «ب» است.",
+        "افزایش ارزش در حالت «الف» بیشتر از افزایش ارزش در حالت «ب» است."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۰۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.209",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 209,
+      "questionText": "بازده مازاد سبد دارایی‌ها نسبت به بازده تعادلی آن قسمت از بازده سبد دارایی می‌باشد که ................... .",
+      "passage": null,
+      "options": [
+        "مربوط به ریسک سیستماتیک است.",
+        "مربوط به ریسک غیرسیستماتیک است.",
+        "مربوط به تنوع‌بخشی مطلوب است.",
+        "توسط تغییرات کل بازار قابل توضیح نیست."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۰۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.210",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 210,
+      "questionText": "در مورد اختیار خرید اوراق قرضه انتظار می‌رود کاهش قیمت دارایی پایه و کاهش نرخ تنزیل به ترتیب موجب چه تغییری در قیمت اختیار خرید شود؟",
+      "passage": null,
+      "options": [
+        "کاهش - کاهش",
+        "افزایش - افزایش",
+        "کاهش - افزایش",
+        "افزایش - کاهش"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۱۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.196",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 196,
+      "questionText": "بازده مورد انتظار سبد سرمایه‌گذاری «الف» با بتای ۱/۲ معادل ۴۲ درصد است. اگر بازده مورد انتظار سبد بازار ۴۰ درصد باشد با کاهش بتای این سبد به ۰/۸ میزان کاهش در بازده مورد انتظار آن چند درصد خواهد شد؟",
+      "passage": null,
+      "options": [
+        "۱۲",
+        "۱۶",
+        "۴",
+        "۲"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.197",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 197,
+      "questionText": "ویژگی هر سبد سرمایه‌گذاری روی خط بازار سرمایه که بازده بیشتری از بازده سبد سرمایه‌گذاری بازار دارد کدام است؟",
+      "passage": null,
+      "options": [
+        "غیرقابل دستیابی است.",
+        "شامل وام‌دهی است.",
+        "نامطلوب است.",
+        "شامل وام‌گیری است."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.198",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 198,
+      "questionText": "طبق نظریه بازار سرمایه کدام ریسک در بازار قیمت‌گذاری می‌شود؟",
+      "passage": null,
+      "options": [
+        "غیرسیستماتیک",
+        "سیستماتیک",
+        "سیستماتیک و غیرسیستماتیک",
+        "قابل تنوع‌بخشی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.199",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 199,
+      "questionText": "کدام معیار عملکرد نیاز به مقایسه با مقدار دیگری ندارد؟",
+      "passage": null,
+      "options": [
+        "آلفای جنسن",
+        "نسبت شارپ",
+        "نسبت ترینور",
+        "نسبت سورتینو"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
     {
       "id": "q.k1404.200",
       "subject": "investment_risk",
@@ -30,6 +206,50 @@
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
       "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.201",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 201,
+      "questionText": "نرخ بهره بدون ریسک مربوط به اوراق دولتی یک‌ساله در ایران و آمریکا به ترتیب ۳۲ و ۱۰ درصد است. اگر هر دلار آمریکا معادل ۶۰۰,۰۰۰ ریال باشد نرخ فوروارد (آتی) یک‌ساله هر دلار آمریکا چند هزار ریال است؟",
+      "passage": null,
+      "options": [
+        "۷۹۲",
+        "۷۳۲",
+        "۷۲۰",
+        "۶۶۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.202",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 202,
+      "questionText": "انحراف معیار سبد سرمایه‌گذاری ۱/۵ برابر انحراف معیار سبد بازار (M) است. اگر بتای سبد ۰/۳۰ باشد نسبت واریانس غیرسیستماتیک به کل واریانس سبد چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۹۶",
+        "۲۰/۲۵",
+        "۹",
+        "۴"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
@@ -55,313 +275,133 @@
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.205",
+      "id": "q.k1404.204",
       "subject": "investment_risk",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1404,
-      "bookletQuestionNumber": 205,
-      "questionText": "مقدار شاخص شارپ سبد سرمایه‌گذاری P برابر یک، واریانس غیرسیستماتیک ۳۰ و واریانس کل آن ۴۰ درصد است. همبستگی بازده این سبد با سبد بازار (M) چند درصد است؟",
+      "bookletQuestionNumber": 204,
+      "questionText": "به کدام دلیل سبد سرمایه‌گذاری متشکل از یک دارایی بدون ریسک و دارایی ریسکی A مطلوب‌تر از سرمایه‌گذاری در دارایی A است؟",
       "passage": null,
       "options": [
-        "۱۰۰",
-        "۵۰",
-        "۲۵",
-        "۱۰"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.206",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 206,
-      "questionText": "کدام مورد در خصوص بتا نادرست است؟",
-      "passage": null,
-      "options": [
-        "تغییرپذیری قیمت یک سهم در رابطه با کل بازار را منعکس می‌کند.",
-        "ریسک‌های سیستماتیک تجاری و مالی یک سهم را منعکس می‌کند.",
-        "نسبت کوواریانس بین بازده سهم و بازار را به واریانس بازده بازار می‌سنجد.",
-        "ریسک کل شامل ریسک سیستماتیک و غیرسیستماتیک را منعکس می‌کند."
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.207",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 207,
-      "questionText": "قیمت جاری قرضه‌ای با کوپن ۲۴ درصد و دیرش ۶/۲ سال معادل قیمت اسمی آن ۱,۰۰۰,۰۰۰ ریال است. برای اینکه نرخ بازده تا سررسید به میزان ۲ (۰/۰۲) واحد درصد افزایش یابد قیمت قرضه باید چند هزار ریال باشد؟",
-      "passage": null,
-      "options": [
-        "۱۰۲۰",
-        "۱۱۰۰",
-        "۹۰۰",
-        "۹۸۰"
+        "بازده بیشتری دارد.",
+        "همبستگی بین دارایی بدون ریسک و دارایی ریسکی مثبت است.",
+        "همبستگی بین دارایی بدون ریسک و دارایی ریسکی صفر است.",
+        "همبستگی بین دارایی بدون ریسک و دارایی ریسکی منفی است."
       ],
       "bankCorrectOption": 2,
       "serverCorrectOption": 2,
       "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.208",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 208,
-      "questionText": "بر اساس داده‌های تاریخی ۵ ساله میانگین بازده و انحراف معیار هر سه دارایی A، B و C به ترتیب ۴۰ و ۱۵ درصد است. در عین حال در یک دوره دارایی A بازده ۲۰ درصد و دارایی B بازده ۵۰ درصد و دارایی C بازده ۵ درصدی داشته است؛ کدام یک برای سرمایه‌گذاری اولویت دارد؟",
-      "passage": null,
-      "options": [
-        "هر ۳ یکسان هستند.",
-        "A",
-        "B",
-        "C"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.209",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 209,
-      "questionText": "در شرایطی که بازار انتظار افزایش نرخ بهره را داشته باشد نسبت:",
-      "passage": null,
-      "options": [
-        "افزایش قیمت سهام کمتر از نسبت افزایش قیمت اوراق قرضه است.",
-        "افزایش قیمت سهام بیشتر از نسبت افزایش قیمت اوراق قرضه است.",
-        "کاهش قیمت اوراق قرضه کمتر از نسبت افزایش قیمت سهام است.",
-        "کاهش قیمت اوراق قرضه بیشتر از نسبت کاهش قیمت سهام است."
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.210",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 210,
-      "questionText": "در طرح A بلافاصله پس از بازنشستگی ۲۰ میلیارد ریال به شما پرداخت می‌شود؛ در طرح B پس از بازنشستگی به طور دائم ماهیانه ۱۰۰ میلیون ریال پرداخت می‌شود. با این فرض که ریسک و مبلغ سرمایه‌گذاری شما در هر دو طرح یکسان و نرخ تورم انتظاری ۸ درصد است کدام را ترجیح می‌دهید؟",
-      "passage": null,
-      "options": [
-        "B",
-        "A",
-        "تفاوتی ندارد.",
-        "اطلاعات برای پاسخگویی کافی نیست."
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۱۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1405.196",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1405,
-      "bookletQuestionNumber": 196,
-      "questionText": "بر اساس داده‌های زیر صرف ریسک نقدشوندگی چند درصد است؟ (قرضه A: سررسید ۲ سال، نقدشوندگی زیاد، ریسک نکول کم، نرخ کوپن ۱۰٪ | قرضه B: سررسید ۲ سال، نقدشوندگی کم، ریسک نکول زیاد، نرخ کوپن ۱۲/۵٪ | قرضه C: سررسید ۵ سال، نقدشوندگی کم، ریسک نکول کم، نرخ کوپن ۲۰٪ | قرضه D: سررسید ۵ سال، نقدشوندگی زیاد، ریسک نکول کم، نرخ کوپن ۱۸٪)",
-      "passage": null,
-      "options": [
-        "۲/۵",
-        "۱۰",
-        "۰/۵",
-        "۲"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1405.197",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1405,
-      "bookletQuestionNumber": 197,
-      "questionText": "واریانس بازده فصلی دارایی A یک درصد است. انحراف معیار سالانه بازده این دارایی چند درصد است؟",
-      "passage": null,
-      "options": [
-        "۴۰",
-        "۲۰",
-        "۴",
-        "۲"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1405.198",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1405,
-      "bookletQuestionNumber": 198,
-      "questionText": "با توجه به اطلاعات زیر ضریب P/E شرکت کدام است؟ (سود مورد انتظار هر سهم ۱۰۰ ریال | سود نقدی مورد انتظار هر سهم ۶۰ ریال | نرخ رشد ثابت سود نقدی ۱۰ درصد | نرخ تنزیل مناسب ۴۰ درصد)",
-      "passage": null,
-      "options": [
-        "۲",
-        "۲/۱",
-        "۲/۵",
-        "۳/۳۳"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1405.199",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1405,
-      "bookletQuestionNumber": 199,
-      "questionText": "کدام مورد از جمله مزیت‌های سرمایه‌گذاری مستقیم در املاک در مقایسه با سرمایه‌گذاری در صندوق سرمایه‌گذاری املاک و مستغلات است؟",
-      "passage": null,
-      "options": [
-        "تنوع‌بخشی درون طبقه‌ای",
-        "نقدشوندگی بالاتر",
-        "ریسک کمتر",
-        "کنترل بیشتر"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۹۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1405.200",
-      "subject": "investment_risk",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1405,
-      "bookletQuestionNumber": 200,
-      "questionText": "شخصی در ۳ قرارداد آتی با مشخصات زیر در موقعیت خرید قرار دارد (ارزش هر قرارداد ۵۰,۰۰۰ ریال | وجه تضمین اولیه به ازای هر قرارداد ۳,۰۰۰ ریال | حداقل وجه تضمین به ازای هر قرارداد ۲,۰۰۰ ریال | موجودی حساب تضمین ۹,۰۰۰ ریال). اگر قیمت آتی ۲ درصد کاهش یابد حساب تضمین وی باید چند ریال افزایش یابد؟",
-      "passage": null,
-      "options": [
-        "۱,۰۰۰",
-        "۲,۰۰۰",
-        "۳,۰۰۰",
-        "صفر"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۰۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
-      "usedCount": 49
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 116
     },
     {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 41
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 110
     },
     {
       "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
-      "usedCount": 39
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 31
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 24
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
-      "usedCount": 22
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 77
     },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
-      "usedCount": 20
+      "usedCount": 69
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 49
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 41
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 36
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 34
     },
     {
       "url": "https://en.wikipedia.org/wiki/Transport",
-      "sampleTopic": "مفهوم انتخاب وجه حمل‌ونقل بر تناسب کالا با زیرساخت و فناوری و نیز مبدأ و مقصد و فاصله استوار است؛ هیچ‌یک از ای",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 29
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 25
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 22
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
       "usedCount": 20
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
       "usedCount": 18
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "در محاسبهٔ تعداد ماشین‌آلات، نرخ تولید روزانه در زمان استاندارد هر قطعه ضرب می‌شود و بر زمان کاری در دسترس تقس",
-      "usedCount": 17
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 18
     },
     {
       "url": "https://en.wikipedia.org/wiki/Process_costing",
@@ -369,38 +409,18 @@
       "usedCount": 16
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Government_budget",
-      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
       "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
-      "usedCount": 15
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
-      "usedCount": 15
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
-      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
-      "usedCount": 14
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
       "usedCount": 13
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Public_finance",
-      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
       "usedCount": 13
     },
     {
@@ -409,38 +429,48 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 11
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
-      "usedCount": 10
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
-      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
-      "usedCount": 10
-    },
-    {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
-      "usedCount": 9
-    },
-    {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
-      "usedCount": 8
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
+      "usedCount": 12
     },
     {
       "url": "https://en.wikipedia.org/wiki/Partnership",
       "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 8
     },
     {
@@ -449,54 +479,24 @@
       "usedCount": 7
     },
     {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 7
+    },
+    {
       "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
       "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
       "usedCount": 7
     },
     {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "sampleTopic": "وحدت فرماندهی می‌گوید هر کارمند از یک رئیس دستور بگیرد در حالی که ساخت ماتریسی کارمند را میان دو رئیس قرار می‌",
       "usedCount": 7
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
-      "usedCount": 7
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
-      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
-      "usedCount": 6
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
-      "usedCount": 6
-    },
-    {
-      "url": "https://acct229.com/guides/bad-debts",
-      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
-      "usedCount": 5
-    },
-    {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
-      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
-      "usedCount": 5
-    },
-    {
-      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 5
     }
   ]
 }
