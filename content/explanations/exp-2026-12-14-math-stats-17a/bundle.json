@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-math-stats-17a",
+  "subject": "math_stats",
+  "queueBatch": "math_stats-17",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1402.60",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 60,
+      "questionText": "به منظور بررسی وجود رابطه خطی بین دو متغیر ۱۶ نمونه تصادفی انتخاب شده است که بر اساس آن‌ها میانگین مجذورات تغییرات ناشی از خطا و آماره آزمون به ترتیب ۶ و ۲۱ به دست آمده است؛ چند درصد از تغییرات متغیر وابسته به وسیله متغیر مستقل تبیین می‌شود؟",
+      "passage": null,
+      "options": [
+        "36",
+        "45",
+        "60",
+        "67"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.1",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 1,
+      "questionText": "مد (نما)، ضریب چولگی و ضریب تغییرات متغیر X به ترتیب ۶، ۲ و ۰/۲ است. واریانس متغیر آن کدام است؟",
+      "passage": null,
+      "options": [
+        "۲",
+        "۴",
+        "۱۰",
+        "۱۶"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.10",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 10,
+      "questionText": "به منظور بررسی رابطه خطی بین متغیر مستقل X و متغیر وابسته Y، ۱۰ نمونه به طور تصادفی انتخاب شده است که بر اساس آن‌ها داریم: ∑y_i² = 3092، ∑y_i = 820، ∑x_i y_i = 160، b = 3 و a = 76. خطای معیار برآورد (S_e) رابطه بین این دو متغیر کدام است؟",
+      "passage": null,
+      "options": [
+        "2.73",
+        "3",
+        "2.2",
+        "2"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.2",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 2,
+      "questionText": "در کیسه اول ۸ توپ وجود دارد که ۳ عدد آن قرمز است و در کیسه دوم ۹ توپ وجود دارد که ۴ عدد آن قرمز است. به طور تصادفی یک توپ از کیسه اول انتخاب و به کیسه دوم اضافه می‌کنیم؛ سپس از کیسه دوم به طور تصادفی یک توپ انتخاب می‌کنیم. احتمال اینکه توپ انتخاب شده قرمز باشد کدام است؟",
+      "passage": null,
+      "options": [
+        "3/8",
+        "7/16",
+        "15/34",
+        "9/17"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.3",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 3,
+      "questionText": "درصد مشتریان ناراضی از خدمات یک بانک ۲۵٪ است. احتمال اینکه یک مشتری ناراضی از مشتریان ساعت ۱۰ - ۷ داخل این بانک باشد ۳۰٪ و احتمال اینکه یک مشتری از مشتریان ساعت ۱۰ - ۷ از مشتریان ناراضی باشد ۶۰٪ است. احتمال اینکه یک مشتری انتخاب شده به طور تصادفی ناراضی یا از مشتریان ساعت ۱۰ - ۷ باشد چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۳۵",
+        "۵۰",
+        "۶۰",
+        "۶۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.4",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 4,
+      "questionText": "اگر برآوردگر نااریب θ̂_1 و برآوردگر اریب θ̂_2 با اریبی (۳) برای پارامتر θ با واریانس‌های به ترتیب ۱۶ و ۹ باشند کارایی نسبی θ̂_1 نسبت به θ̂_2 کدام است؟",
+      "passage": null,
+      "options": [
+        "3/4",
+        "1/9",
+        "9/8",
+        "4/3"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.5",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 5,
+      "questionText": "کدام مورد نادرست است؟",
+      "passage": null,
+      "options": [
+        "احتمال پذیرش H0 در حالی که H1 درست است بیانگر توان آزمون است.",
+        "احتمال رد فرض H0 در حالی که H0 درست است بیانگر خطای نوع اول است.",
+        "احتمال پذیرش فرض H0 در حالی که H0 نادرست است بیانگر خطای نوع دوم است.",
+        "احتمال پذیرش H0 در حالی که H1 نادرست است بیانگر فاصله اطمینان است."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.6",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 6,
+      "questionText": "بر اساس نمونه تصادفی ۳۶ تایی از جامعه‌ای با انحراف معیار مشخص، فاصله اطمینان دو انحراف معیار برای میانگین جامعه (10 ≤ μ ≤ 12) محاسبه شده است. انحراف معیار جامعه چه ضریبی از σ است؟",
+      "passage": null,
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.7",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 7,
+      "questionText": "ادعا شده است انحراف معیار متغیر X حداکثر ۴ است. به منظور بررسی این ادعا نمونه تصادفی ۱۶ تایی از این جامعه نرمال انتخاب شده است. اگر سطح زیر منحنی دنباله سمت راست توزیع χ² به صورت زیر باشد به ازای چه مقادیری برای واریانس نمونه‌های انتخاب شده فرضیه پژوهشی در سطح اطمینان ۹۰٪ تأیید می‌شود؟\ndf \\ α | 0.95 | 0.9 | 0.1 | 0.05\n15 | 7 | 9 | 22 | 25\n16 | 8.5 | 9 | 26 | 23",
+      "passage": null,
+      "options": [
+        "s² ≥ 8.5",
+        "s² ≥ 9.60",
+        "s² ≤ 26.7",
+        "s² ≤ 23.5"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.8",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 8,
+      "questionText": "ادعا شده است پراکندگی هزینه خانوارهای شهری و روستایی با هم برابر نیست. به منظور بررسی این ادعا به طور تصادفی ۱۰ خانوار شهری و ۸ خانوار روستایی انتخاب شده‌اند و هزینه‌های آن‌ها محاسبه شده است. اگر سطح زیر منحنی دنباله سمت راست توزیع F در سطح معناداری مورد نظر به صورت جدول زیر باشد به ازای چه مقادیری برای آماره آزمون ادعا را نمی‌توان پذیرفت؟\ndf1 \\ df2 | 7 | 8 | 9 | 10\n7 | 8.9 | 8.7 | 8.5 | 8.4\n8 | 7.7 | 7.5 | 7.3 | 7.2\n9 | 6.9 | 6.7 | 6.5 | 6.4\n10 | 6.3 | 6.1 | 6 | 5.8",
+      "passage": null,
+      "options": [
+        "0.13 ≤ F ≤ 6.9",
+        "0.14 ≤ F ≤ 6.9",
+        "0.14 ≤ F ≤ 6.1",
+        "0.16 ≤ F ≤ 6.1"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.9",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 9,
+      "questionText": "می‌خواهیم میانگین k جامعه نرمال که واریانس آن‌ها با هم مساوی است را با یکدیگر مقایسه کنیم. در صورتی که از هر جامعه نمونه‌های تصادفی n تایی انتخاب کرده باشیم آماره آزمون مناسب دارای کدام توزیع است؟",
+      "passage": null,
+      "options": [
+        "F_{n - 1, k(n - 1)}",
+        "F_{k - 1, n(k - 1)}",
+        "F_{n - 1, n(k - 1)}",
+        "F_{k - 1, k(n - 1)}"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1402.332F.1",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 1,
+      "questionText": "مد (نما)، ضریب چولگی و ضریب تغییرات متغیر X به ترتیب ۶، ۲ و ۰/۲ است. واریانس متغیر آن کدام است؟",
+      "passage": null,
+      "options": [
+        "۲",
+        "۴",
+        "۱۰",
+        "۱۶"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1402 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332F) — سؤال ۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1402.332F.10",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 10,
+      "questionText": "به منظور بررسی رابطه خطی بین متغیر مستقل X و متغیر وابسته Y، ۱۰ نمونه به طور تصادفی انتخاب شده است که بر اساس آن‌ها داریم: ∑y_i² = 3092، ∑y_i = 820، ∑x_i y_i = 160، b = 3 و a = 76. خطای معیار برآورد (S_e) رابطه بین این دو متغیر کدام است؟",
+      "passage": null,
+      "options": [
+        "2.73",
+        "3",
+        "2.2",
+        "2"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1402 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332F) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "usedCount": 49
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 41
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
+      "usedCount": 39
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 31
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
+      "usedCount": 28
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
+      "usedCount": 26
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
+      "usedCount": 22
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 20
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "در محاسبهٔ تعداد ماشین‌آلات، نرخ تولید روزانه در زمان استاندارد هر قطعه ضرب می‌شود و بر زمان کاری در دسترس تقس",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "usedCount": 10
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "مفهوم انتخاب وجه حمل‌ونقل بر تناسب کالا با زیرساخت و فناوری و نیز مبدأ و مقصد و فاصله استوار است؛ هیچ‌یک از ای",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 6
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "usedCount": 6
+    },
+    {
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 5
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
+      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
+      "usedCount": 5
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
+      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_management",
+      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
+      "usedCount": 5
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T03:45:51.603Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 826,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coefficient_of_determination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62607,
+      "title": "Coefficient of determination - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Skewness",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55078,
+      "title": "Skewness - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56278,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Efficiency_(statistics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46905,
+      "title": "Efficiency (statistics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57200,
+      "title": "Confidence interval - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67503,
+      "title": "Chi-squared distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/F-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40154,
+      "title": "F-test - Wikipedia"
+    }
+  ]
+}

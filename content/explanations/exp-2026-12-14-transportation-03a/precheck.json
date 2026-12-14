@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T03:49:10.470Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1065,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58926,
+      "title": "Freedoms of the air - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pipeline",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 95477,
+      "title": "Pipeline - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 141691,
+      "title": "Transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 153681,
+      "title": "Suez Canal - Wikipedia"
+    }
+  ]
+}

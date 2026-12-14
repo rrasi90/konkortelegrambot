@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T03:49:11.599Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1082,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Foreign_direct_investment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52615,
+      "title": "Foreign direct investment - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Advertising",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 133037,
+      "title": "Advertising - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83215,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74278,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Information_quality",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31610,
+      "title": "Information quality - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 111383,
+      "title": "World Trade Organization - Wikipedia"
+    }
+  ]
+}
