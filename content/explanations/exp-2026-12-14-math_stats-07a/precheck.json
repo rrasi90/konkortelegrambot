@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T14:03:58.406Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 889,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Correlation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64107,
+      "title": "Correlation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 139613,
+      "title": "Statistical hypothesis test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46591,
+      "title": "Chi-squared test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Variance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83640,
+      "title": "Variance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Median",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82713,
+      "title": "Median - Wikipedia"
+    }
+  ]
+}

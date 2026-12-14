@@ -3,369 +3,407 @@
   "subject": "economics",
   "queueBatch": "economics-07",
   "phase": 3,
-  "remainingFresh": 25,
+  "remainingFresh": 12,
   "slice": [
     0,
     13
   ],
-  "count": 13,
+  "count": 12,
   "items": [
     {
-      "id": "q.k1404.102",
+      "id": "q.k1404.96",
       "subject": "economics",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1404,
+      "bookletQuestionNumber": 96,
+      "questionText": "تولید ناخالص ملی از تولید ناخالص داخلی در چه صورت کوچک‌تر است؟",
+      "passage": null,
+      "options": [
+        "مجموع استهلاک و مالیات‌ها صفر باشد.",
+        "درآمد عوامل تولید از خارج صفر باشد.",
+        "خالص درآمد عوامل تولید از خارج منفی باشد.",
+        "خالص درآمد عوامل تولید از خارج مثبت باشد."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.97",
+      "subject": "economics",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 97,
+      "questionText": "تصور کنید که در اقتصادی خرید و فروش اتومبیل دست دوم رواج دارد. در محاسبات ملی این اقتصاد کدام مورد محاسبه می‌شود؟",
+      "passage": null,
+      "options": [
+        "ارزش تولید اتومبیل دست دوم",
+        "فقط ارزش افزوده فروش اتومبیل نو",
+        "ارزش افزوده ناشی از خرید و فروش اتومبیل نو",
+        "ارزش افزوده ناشی از خرید و فروش اتومبیل دست دوم"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.98",
+      "subject": "economics",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 98,
+      "questionText": "جامعه‌ای را تصور کنید که توابع و اقلام مربوط به حساب‌های کلان آن به شرح زیر باشد؛ ضریب افزایش بودجه متوازن کدام است؟\nمخارج دولت و مالیات‌ها در حد متوازن به میزان ۳۲ واحد پولی؛ C = 5 + 0.68 Y_d , I = 9 , X = 17 , M = 14",
+      "passage": null,
+      "options": [
+        "یک",
+        "۰/۶۸",
+        "کوچک‌تر از یک",
+        "بزرگ‌تر از یک"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.99",
+      "subject": "economics",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 99,
+      "questionText": "با توجه به نرخ تورم برای کشور «الف» به شرح زیر (سال ۱: ۲۰٪، سال ۲: ۱۸٪، سال ۳: ۱۴٪) کدام مورد درست نیست؟",
+      "passage": null,
+      "options": [
+        "رشد تورم منفی است.",
+        "رشد تورم مثبت است.",
+        "تورم مثبت است.",
+        "سطح عمومی قیمت‌ها افزایشی است."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.100",
+      "subject": "economics",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 100,
+      "questionText": "کدام مورد برای کنترل تورم مناسب است؟",
+      "passage": null,
+      "options": [
+        "کاهش نرخ تنزیل مجدد",
+        "افزایش مخارج دولتی",
+        "کاهش مالیات یکجا",
+        "افزایش مالیات‌ها"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.101",
+      "subject": "economics",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 101,
+      "questionText": "چنانچه مالیات و واردات تابعی از درآمد ملی باشد و دولت قصد داشته باشد هم مالیات مستقل و هم هزینه‌های خود را به اندازه یک تومان افزایش دهد درآمد ملی چه تغییری می‌کند؟",
+      "passage": null,
+      "options": [
+        "تغییر نمی‌کند.",
+        "یک تومان افزایش می‌یابد.",
+        "کمتر از یک تومان افزایش می‌یابد.",
+        "بیشتر از یک تومان افزایش می‌یابد."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.102",
+      "subject": "economics",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
       "bookletQuestionNumber": 102,
-      "questionText": "کدام نوع بیکاری بر اثر ادوار تجاری تغییر می‌کند؟",
+      "questionText": "کدام مورد برای خروج از رکود مناسب است؟",
       "passage": null,
       "options": [
-        "فصلی",
-        "ساختاری",
-        "سیکلی",
-        "اصطکاکی"
+        "افزایش نرخ ذخیره قانونی",
+        "کاهش نرخ تنزیل مجدد",
+        "کاهش مخارج دولتی",
+        "افزایش مالیات یکجا"
       ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۰۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.103",
+      "id": "q.k1405.103",
       "subject": "economics",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
+      "examYear": 1405,
       "bookletQuestionNumber": 103,
-      "questionText": "با توزیع عادلانه درآمد میل نهایی به مصرف جامعه چه تغییری می‌کند؟",
+      "questionText": "بر اساس نظریه پول‌گرایان کدام مورد در خصوص رابطه بین عرضه پول و متغیرهای اقتصاد کلان درست‌تر است؟",
       "passage": null,
       "options": [
-        "افزایش می‌یابد.",
-        "کاهش می‌یابد.",
-        "از میل متوسط به مصرف جامعه دورتر می‌شود.",
-        "از میل متوسط به مصرف جامعه نزدیک‌تر می‌شود."
+        "تغییرات در عرضه پول تنها بر سطح قیمت‌ها تأثیر می‌گذارد و تأثیر ناچیزی بر تولید واقعی در بلندمدت دارد.",
+        "تغییرات در عرضه پول تأثیرات غیرقابل پیش‌بینی و نامنظمی بر اقتصاد دارد و باید از مداخله فعال اجتناب کرد.",
+        "سیاست پولی فعال و هدفمند برای تثبیت اقتصاد در کوتاه‌مدت ضروری است.",
+        "افزایش عرضه پول به طور مداوم منجر به افزایش بیکاری در بلندمدت می‌شود."
       ],
       "bankCorrectOption": 0,
       "serverCorrectOption": 0,
       "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.104",
+      "id": "q.k1405.104",
       "subject": "economics",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
+      "examYear": 1405,
       "bookletQuestionNumber": 104,
-      "questionText": "افزایش قیمت‌ها چه تغییری در منحنی‌های IS و LM ایجاد می‌کند؟",
+      "questionText": "کدام مورد می‌تواند منجر به تله نقدینگی در مدل IS-LM شود؟",
       "passage": null,
       "options": [
-        "انتقال به راست هر دو منحنی",
-        "انتقال به چپ هر دو منحنی",
-        "انتقال به چپ LM و به راست IS",
-        "انتقال به چپ IS و به راست LM"
+        "سیاست پولی انبساطی شدید در حالی که منحنی IS بسیار شیب‌دار باشد.",
+        "سیاست پولی انبساطی شدید در حالی که منحنی LM بسیار افقی باشد.",
+        "سیاست مالی انقباضی شدید همراه با عرضه پول ثابت",
+        "کاهش عرضه پول همراه با افزایش مصرف مستقل"
       ],
       "bankCorrectOption": 1,
       "serverCorrectOption": 1,
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۰۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.105",
+      "id": "q.k1405.105",
       "subject": "economics",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
+      "examYear": 1405,
       "bookletQuestionNumber": 105,
-      "questionText": "تقاضای سوداگری پول در کدام حالت افقی است؟",
+      "questionText": "منحنی فیلیپس بلندمدت در دیدگاه کینزین‌های جدید و نئوکلاسیک‌ها چگونه است؟",
       "passage": null,
       "options": [
-        "IS عمودی باشد.",
-        "IS افقی باشد.",
-        "LM عمودی باشد.",
-        "LM افقی باشد."
+        "در هر دو دیدگاه عمودی است.",
+        "در هر دو دیدگاه شیب منفی است.",
+        "از نظر کینزین‌های جدید دارای شیب منفی و از نظر نئوکلاسیک‌ها عمودی",
+        "از نظر کینزین‌های جدید دارای شیب مثبت و از نظر نئوکلاسیک‌ها عمودی"
       ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۰۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۰۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.86",
+      "id": "q.k1405.86",
       "subject": "economics",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
+      "examYear": 1405,
       "bookletQuestionNumber": 86,
-      "questionText": "وقتی مطلوبیت کل یک کالا به حداکثر می‌رسد نشانه کدام مورد است؟",
+      "questionText": "با فرض ثابت بودن تقاضا افزایش قیمت مواد اولیه موجب می‌شود در تعادل جدید قیمت ................... و مقدار ................... یابد.",
       "passage": null,
       "options": [
-        "کالا مطلوبیتی ندارد.",
-        "تقاضای کالا بی‌کشش شده است.",
-        "مطلوبیت نهایی آن به صفر رسیده است.",
-        "تعادل مصرف‌کننده برقرار شده است."
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.87",
-      "subject": "economics",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 87,
-      "questionText": "کالایی که اثر جانشینی و اثر درآمدی تغییر در قیمت آن برخلاف یکدیگر بر مصرف آن اثر گذارند و اثر جانشینی آن کالا از اثر درآمدی آن کمتر باشد چه منحنی تقاضایی دارد؟",
-      "passage": null,
-      "options": [
-        "شیب مثبت",
-        "شیب منفی",
-        "شیب صفر",
-        "شیب بی‌نهایت"
+        "افزایش - کاهش",
+        "افزایش - افزایش",
+        "کاهش - افزایش",
+        "کاهش - کاهش"
       ],
       "bankCorrectOption": 0,
       "serverCorrectOption": 0,
       "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۸۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.88",
+      "id": "q.k1405.88",
       "subject": "economics",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
+      "examYear": 1405,
       "bookletQuestionNumber": 88,
-      "questionText": "قدر مطلق کشش قیمتی تقاضا در قیمت ۱۴۰ ریال چقدر است؟ (با توجه به نمودار خط تقاضا با عرض از مبدأ P = 210)",
+      "questionText": "کشش متقاطع متقابل بین ماهی و میگو کدام است؟",
       "passage": null,
       "options": [
-        "یک سوم",
-        "دو",
-        "دو سوم",
-        "سه دوم"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.89",
-      "subject": "economics",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 89,
-      "questionText": "اگر قیمت یک کالا از ۵ به ۶ واحد پول افزایش یابد و مقدار تقاضا از ۸ به ۱۰ کیلو تغییر کند آن کالا چگونه کالایی است؟",
-      "passage": null,
-      "options": [
-        "لوکس",
-        "گیفن",
-        "پست",
-        "ضروری"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۸۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.90",
-      "subject": "economics",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 90,
-      "questionText": "توابع تقاضای دو کالای a و b را به شرح زیر در نظر بگیرید: P_a = 140 - 1.2 Q , P_b = 140 - 1.3 Q. در قیمت ۷۰ ریال کدام مورد درست است؟",
-      "passage": null,
-      "options": [
-        "هر دو تقاضای a و b بی‌کشش هستند.",
-        "تقاضای b باکشش‌تر از تقاضای a است.",
-        "تقاضای a باکشش‌تر از تقاضای b است.",
-        "هر دو تابع تقاضا دارای کشش برابر هستند."
+        "بین صفر و یک",
+        "صفر",
+        "منفی",
+        "مثبت"
       ],
       "bankCorrectOption": 3,
       "serverCorrectOption": 3,
       "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.91",
-      "subject": "economics",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 91,
-      "questionText": "در توابع تولید همگن از درجه یک به ترتیب بازدهی نسبت به مقیاس و نسبت هزینه نهایی به هزینه متوسط کدام است؟",
-      "passage": null,
-      "options": [
-        "یک - یک",
-        "یک - نامعین",
-        "صفر - یک",
-        "صفر - نامعین"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.92",
-      "subject": "economics",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 92,
-      "questionText": "اگر کشش منحنی عرضه برابر یک باشد وضعیت منحنی عرضه چگونه خواهد بود؟",
-      "passage": null,
-      "options": [
-        "محور عمودی را قطع می‌کند.",
-        "محور افقی را قطع می‌کند.",
-        "خطی است و از مبدأ مختصات می‌گذرد.",
-        "دارای شیب فزاینده است و از مبدأ مختصات می‌گذرد."
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.93",
-      "subject": "economics",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 93,
-      "questionText": "با وضع مالیات مقطوع کدام هزینه‌ها تغییر نمی‌کند؟",
-      "passage": null,
-      "options": [
-        "نهایی",
-        "نهایی و ثابت کل",
-        "متوسط ثابت و کل",
-        "ثابت کل و متغیر کل"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.95",
-      "subject": "economics",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 95,
-      "questionText": "در کدام نوع بازار به راحتی می‌توان نشان داد که شیب درآمد نهایی غیرصفر و دو برابر شیب منحنی تقاضا است؟",
-      "passage": null,
-      "options": [
-        "رقابت کامل",
-        "انحصار کامل فروش",
-        "رقابت انحصاری",
-        "رقابت کامل و انحصار کامل فروش"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 115
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 110
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 69
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
       "usedCount": 49
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 36
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 30
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 23
     },
     {
       "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
       "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 41
+      "usedCount": 21
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
-      "usedCount": 39
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
     },
     {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 30
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
     },
     {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 20
     },
     {
       "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
       "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 24
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 22
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "sampleTopic": "نظریهٔ منبع‌محور مزیت پایدار را در منابع کمیاب و غیرقابل تقلید و نامتجانس می‌جوید.",
       "usedCount": 19
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
       "usedCount": 19
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
-      "usedCount": 17
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 18
     },
     {
       "url": "https://en.wikipedia.org/wiki/Process_costing",
       "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
       "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
       "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
-      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
       "usedCount": 14
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
       "usedCount": 14
     },
     {
@@ -374,19 +412,44 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
-      "usedCount": 12
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 11
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
       "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 8
     },
     {
       "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
@@ -399,104 +462,19 @@
       "usedCount": 7
     },
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
-      "usedCount": 7
-    },
-    {
       "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
       "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
       "usedCount": 7
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
-      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "sampleTopic": "وحدت فرماندهی می‌گوید هر کارمند از یک رئیس دستور بگیرد در حالی که ساخت ماتریسی کارمند را میان دو رئیس قرار می‌",
       "usedCount": 7
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
-      "usedCount": 7
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
-      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
-      "usedCount": 6
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
-      "usedCount": 6
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 6
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
-      "usedCount": 6
-    },
-    {
-      "url": "https://acct229.com/guides/bad-debts",
-      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
-      "usedCount": 5
-    },
-    {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
-      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
-      "usedCount": 5
-    },
-    {
-      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
-      "usedCount": 5
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
-      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
-      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
-      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Brand_management",
-      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
-      "usedCount": 5
-    },
-    {
-      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
-      "sampleTopic": "دیدگاه محصول (product concept) یعنی سازمان محصول برتر با کیفیت و عملکرد و ویژگی نوآورانه می‌سازد و فرض می‌کند ",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 4
-    },
-    {
-      "url": "https://dictionary.cambridge.org/dictionary/english/outsourcing",
-      "sampleTopic": "واژهٔ «outsourcing» یعنی پرداخت پول به شرکت دیگر برای انجام بخشی از کار شرکت؛ متن میان کارهای واگذارشده به فرو",
-      "usedCount": 4
     }
   ]
 }

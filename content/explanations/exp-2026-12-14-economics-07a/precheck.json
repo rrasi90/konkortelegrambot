@@ -1,39 +1,57 @@
 {
-  "checkedAt": "2026-12-14T02:57:00.692Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T13:53:55.140Z",
+  "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 12,
-  "urlsOk": 12,
+  "uniqueUrls": 9,
+  "urlsOk": 9,
   "urlsFailed": 0,
-  "urlCheckMs": 1452,
+  "urlCheckMs": 1334,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Unemployment",
+      "url": "https://en.wikipedia.org/wiki/Gross_domestic_product",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 169897,
-      "title": "Unemployment - Wikipedia"
+      "textLen": 105525,
+      "title": "Gross domestic product - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marginal_propensity_to_consume",
+      "url": "https://en.wikipedia.org/wiki/Fiscal_multiplier",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 21641,
-      "title": "Marginal propensity to consume - Wikipedia"
+      "textLen": 40165,
+      "title": "Fiscal multiplier - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/IS–LM_model",
+      "url": "https://en.wikipedia.org/wiki/Inflation",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 52955,
-      "title": "IS–LM model - Wikipedia"
+      "textLen": 158486,
+      "title": "Inflation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monetary_policy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108369,
+      "title": "Monetary policy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monetarism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58276,
+      "title": "Monetarism - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Liquidity_trap",
@@ -41,80 +59,35 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 45004,
+      "textLen": 45009,
       "title": "Liquidity trap - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Utility",
+      "url": "https://en.wikipedia.org/wiki/Phillips_curve",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 59723,
-      "title": "Utility - Wikipedia"
+      "textLen": 86815,
+      "title": "Phillips curve - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Substitution_effect",
+      "url": "https://en.wikipedia.org/wiki/Supply_shock",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 27777,
-      "title": "Substitution effect - Wikipedia"
+      "textLen": 38511,
+      "title": "Supply shock - Wikipedia"
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "url": "https://en.wikipedia.org/wiki/Cross_elasticity_of_demand",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 248616,
-      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Giffen_good",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 37102,
-      "title": "Giffen good - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Returns_to_scale",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 34026,
-      "title": "Returns to scale - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_supply",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 38989,
-      "title": "Price elasticity of supply - Wikipedia"
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 248666,
-      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Monopoly",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 127734,
-      "title": "Monopoly - Wikipedia"
+      "textLen": 48101,
+      "title": "Cross elasticity of demand - Wikipedia"
     }
   ]
 }

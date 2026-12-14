@@ -1,75 +1,93 @@
 {
-  "checkedAt": "2026-12-14T02:27:48.585Z",
+  "checkedAt": "2026-12-14T13:53:58.337Z",
   "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 7,
-  "urlsOk": 7,
+  "uniqueUrls": 9,
+  "urlsOk": 9,
   "urlsFailed": 0,
-  "urlCheckMs": 877,
+  "urlCheckMs": 3147,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Leverage_(finance)",
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 38762,
-      "title": "Leverage (finance) - Wikipedia"
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio",
+      "url": "https://en.wikipedia.org/wiki/Share_repurchase",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 41462,
-      "title": "Price–earnings ratio - Wikipedia"
+      "textLen": 43638,
+      "title": "Share repurchase - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Flotation_cost",
+      "url": "https://en.wikipedia.org/wiki/Statement_of_cash_flows",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 16833,
-      "title": "Flotation cost - Wikipedia"
+      "textLen": 45184,
+      "title": "Cash flow statement - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Equivalent_annual_cost",
+      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 20638,
-      "title": "Equivalent annual cost - Wikipedia"
+      "textLen": 31893,
+      "title": "Dividend discount model - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Rights_issue",
+      "url": "https://en.wikipedia.org/wiki/Yield_curve",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 36151,
-      "title": "Rights issue - Wikipedia"
+      "textLen": 76802,
+      "title": "Yield curve - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Compound_interest",
+      "url": "https://en.wikipedia.org/wiki/Dividend",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 43952,
-      "title": "Compound interest - Wikipedia"
+      "textLen": 65064,
+      "title": "Dividend - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Cash_conversion_cycle",
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 26526,
-      "title": "Cash conversion cycle - Wikipedia"
+      "textLen": 758593,
+      "title": "Capital Market Models"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35180,
+      "title": "Modigliani–Miller theorem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Break-even",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 16399,
+      "title": "Break-even - Wikipedia"
     }
   ]
 }

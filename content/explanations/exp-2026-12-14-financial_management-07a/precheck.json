@@ -1,30 +1,84 @@
 {
-  "checkedAt": "2026-12-14T02:37:24.562Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T13:54:16.934Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 10,
   "urlsOk": 10,
   "urlsFailed": 0,
-  "urlCheckMs": 1159,
+  "urlCheckMs": 1498,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Return_on_assets",
+      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 21858,
-      "title": "Return on assets - Wikipedia"
+      "textLen": 31893,
+      "title": "Dividend discount model - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Current_ratio",
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 19261,
-      "title": "Current ratio - Wikipedia"
+      "textLen": 36158,
+      "title": "Rights issue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Financial_leverage",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38936,
+      "title": "Leverage (finance) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yield_curve",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 76802,
+      "title": "Yield curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Takeover",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45160,
+      "title": "Takeover - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Working_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32741,
+      "title": "Working capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Free_cash_flow",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37352,
+      "title": "Free cash flow - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_conversion_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26526,
+      "title": "Cash conversion cycle - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Net_present_value",
@@ -32,71 +86,17 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 67423,
+      "textLen": 67429,
       "title": "Net present value - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Capital_expenditure",
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 34291,
-      "title": "Capital expenditure - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Rule_of_72",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 24533,
-      "title": "Rule of 72 - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Capital_structure",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 59734,
-      "title": "Capital structure - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 31899,
-      "title": "Dividend discount model - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Stock_split",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 33243,
-      "title": "Stock split - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Break-even_(economics)",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 31393,
-      "title": "Break-even point - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Leverage_(finance)",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 38762,
-      "title": "Leverage (finance) - Wikipedia"
+      "textLen": 155578,
+      "title": "Entrepreneurship - Wikipedia"
     }
   ]
 }

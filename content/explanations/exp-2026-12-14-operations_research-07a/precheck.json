@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T02:37:23.301Z",
-  "draftRows": 4,
+  "checkedAt": "2026-12-14T14:04:23.473Z",
+  "draftRows": 7,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 1,
-  "urlsOk": 1,
+  "uniqueUrls": 2,
+  "urlsOk": 2,
   "urlsFailed": 0,
-  "urlCheckMs": 814,
+  "urlCheckMs": 617,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Linear_programming",
@@ -14,8 +14,17 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 93944,
+      "textLen": 93946,
       "title": "Linear programming - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45451,
+      "title": "Integer programming - Wikipedia"
     }
   ]
 }

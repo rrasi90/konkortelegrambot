@@ -1,57 +1,21 @@
 {
-  "checkedAt": "2026-12-14T08:41:44.578Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T13:54:27.073Z",
+  "draftRows": 7,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 9,
-  "urlsOk": 9,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 1897,
+  "urlCheckMs": 1043,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Draft_survey",
+      "url": "https://en.wikipedia.org/wiki/Chief_mate",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 12746,
-      "title": "Draft survey - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Air_waybill",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 26170,
-      "title": "Air waybill - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Refrigerated_container",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 28201,
-      "title": "Refrigerated container - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Liquefied_natural_gas",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 120666,
-      "title": "Liquefied natural gas - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Intermodal_container",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 117514,
-      "title": "Intermodal container - Wikipedia"
+      "textLen": 44201,
+      "title": "Chief mate - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Intermodal_freight_transport",
@@ -63,31 +27,40 @@
       "title": "Intermodal freight transport - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
+      "url": "https://en.wikipedia.org/wiki/Bulk_carrier",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 58926,
-      "title": "Freedoms of the air - Wikipedia"
+      "textLen": 90453,
+      "title": "Bulk carrier - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Transport",
+      "url": "https://en.wikipedia.org/wiki/Cofferdam",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 140983,
-      "title": "Transport - Wikipedia"
+      "textLen": 29594,
+      "title": "Cofferdam - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Hazardous_materials",
+      "url": "https://en.wikipedia.org/wiki/Intermodal_container",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 60145,
-      "title": "Dangerous goods - Wikipedia"
+      "textLen": 117514,
+      "title": "Intermodal container - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Oil_tanker",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 101929,
+      "title": "Oil tanker - Wikipedia"
     }
   ]
 }

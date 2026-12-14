@@ -1,39 +1,30 @@
 {
-  "checkedAt": "2026-12-14T08:54:56.699Z",
-  "draftRows": 3,
+  "checkedAt": "2026-12-14T13:54:27.863Z",
+  "draftRows": 2,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 3,
-  "urlsOk": 3,
+  "uniqueUrls": 2,
+  "urlsOk": 2,
   "urlsFailed": 0,
-  "urlCheckMs": 882,
+  "urlCheckMs": 737,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Cabotage",
+      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 29246,
-      "title": "Cabotage - Wikipedia"
+      "textLen": 58925,
+      "title": "Freedoms of the air - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Autoignition_temperature",
+      "url": "https://en.wikipedia.org/wiki/Palm_oil",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 27459,
-      "title": "Autoignition temperature - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Roll-on/roll-off",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 55343,
-      "title": "Roll-on/roll-off - Wikipedia"
+      "textLen": 99527,
+      "title": "Palm oil - Wikipedia"
     }
   ]
 }
