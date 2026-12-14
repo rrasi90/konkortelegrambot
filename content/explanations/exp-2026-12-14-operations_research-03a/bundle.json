@@ -3,35 +3,13 @@
   "subject": "operations_research",
   "queueBatch": "operations_research-03",
   "phase": 3,
-  "remainingFresh": 25,
+  "remainingFresh": 18,
   "slice": [
     0,
     13
   ],
   "count": 13,
   "items": [
-    {
-      "id": "q.k1393.142",
-      "subject": "operations_research",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1393,
-      "bookletQuestionNumber": 142,
-      "questionText": "مسأله زیر را در نظر بگیرید: Z^1 = { max ∑ c_j x_j | ∑ a_{ij} x_j ≤ b_i , x_j ≥ 0 } که در آن c_j, b_i, a_{ij} اعداد صحیح هستند و y_i^* جواب بهینه ثانویه این مسأله است. حال فرض کنید که Z^2 = { max ∑ c_j x_j | ∑ a_{ij} x_j ≤ k b_i + λ_i , x_j ≥ 0 }. چنانچه جواب مسأله اخیر موجه باشد در مورد رابطه بین Z^1 و Z^2 کدام گزینه درست است؟",
-      "passage": null,
-      "options": [
-        "Z^2 < Z^1",
-        "Z^2 = k Z^1 + ∑ λ_i y_i^*",
-        "Z^2 ≥ k Z^1 + ∑ λ_i y_i^*",
-        "Z^2 ≤ k Z^1 + ∑ λ_i y_i^*"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
     {
       "id": "q.k1393.143",
       "subject": "operations_research",
@@ -52,72 +30,6 @@
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
       "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1393.144",
-      "subject": "operations_research",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1393,
-      "bookletQuestionNumber": 144,
-      "questionText": "اگر در مسأله برنامه‌ریزی خطی زیر Min Z = c^T x ; s.t: A x ≥ b باشد و A = [A1; A2]^T و b = [b1; b2]^T باشد و y1, y2 به ترتیب به عنوان متغیرهای دوگان متناظر با قیود اول و دوم در نظر گرفته شود و x* نیز جواب بهینه این مسأله باشد به گونه‌ای که A1 x* > b1 و A2 x* = b2 باشد در این صورت کدام گزینه صحیح است؟",
-      "passage": null,
-      "options": [
-        "y1^* ≥ 0, y2^* = 0",
-        "y1^* ≥ 0, y2^* ≥ 0",
-        "y1^* = 0, y2^* ≥ 0",
-        "y1^* = 0, y2^* ≤ 0"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1393.145",
-      "subject": "operations_research",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1393,
-      "bookletQuestionNumber": 145,
-      "questionText": "در مسأله برنامه‌ریزی ریاضی زیر با فرض مثبت بودن سه پارامتر α, β, γ:\nMax{ Min(α β x1, β^2 x2) } ; s.t: α x1 + β x2 = γ ; x_j ≥ 0 , j = 1, 2\nمقدار تابع هدف کدام است؟",
-      "passage": null,
-      "options": [
-        "α γ / 2",
-        "β γ / 2",
-        "γ / (2α)",
-        "γ / (2β)"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.131",
-      "subject": "operations_research",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 131,
-      "questionText": "دو مسأله P1 و P2 را در نظر بگیرید: (P1) Min Cx ; s.t: b1 ≤ Ax ≤ b2 | (P2) Min Cx ; s.t: Ax + S = b2. متغیر S در P2 باید چه شرایطی داشته باشد تا این دو مسأله معادل باشند؟",
-      "passage": null,
-      "options": [
-        "0 ≤ S ≤ b2 - b1",
-        "0 ≤ S ≤ b1 - b2",
-        "0 ≤ S ≤ -(b1 + b2)",
-        "0 ≤ S ≤ b1 + b2"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     },
     {
@@ -187,50 +99,6 @@
       "currentExplanation": ""
     },
     {
-      "id": "q.k1394.135",
-      "subject": "operations_research",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 135,
-      "questionText": "مسأله بیشینه‌سازی Z = CX با محدودیت‌های AX = P_0 را که در آن P_0 > 0 و X ≥ 0 می‌باشد را در نظر بگیرید. فرض کنید بردار وارد شونده P_j به صورتی است که در آن حداقل یک عنصر y_{ij} بزرگ‌تر از صفر است. اگر β P_j که در آن β مقداری مثبت است به جای P_j قرار گیرد با این فرض که x_j متغیر وارد شونده باقی بماند رابطه بین x_j جدید و x_j قدیم کدام است؟",
-      "passage": null,
-      "options": [
-        "x_j جدید = x_j قدیم / β",
-        "x_j جدید = x_j قدیم",
-        "x_j قدیم = β × x_j جدید",
-        "x_j جدید = β × x_j قدیم"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1394.136",
-      "subject": "operations_research",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1394,
-      "bookletQuestionNumber": 136,
-      "questionText": "کشاوری در مزرعه خود سه محصول پنبه (۱)، جو (۲) و ذرت (۳) را کشت می‌کند. کشاورز تمایل دارد درصد زمین تخصیص یافته به کشت پنبه در مزرعه اول حداقل ۶۰ درصد باشد. اگر x_{ij} را میزان محصول کشت شده از نوع i ام در مزرعه j ام بدانیم کدام مورد خواسته کشاورز را به صورت ریاضی مدل کرده است؟",
-      "passage": null,
-      "options": [
-        "0.4 x_{11} - 0.6 x_{21} - 0.6 x_{31} ≥ 0",
-        "0.4 x_{11} - 0.6 x_{21} - 0.6 x_{31} ≤ 0",
-        "0.6 x_{11} - 0.4 x_{21} - 0.4 x_{31} ≤ 0",
-        "0.6 x_{11} - 0.4 x_{21} - 0.4 x_{31} ≥ 0"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
       "id": "q.k1394.137",
       "subject": "operations_research",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
@@ -275,53 +143,290 @@
       "currentExplanation": ""
     },
     {
-      "id": "q.k1394.139",
+      "id": "q.k1394.140",
       "subject": "operations_research",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1394,
-      "bookletQuestionNumber": 139,
-      "questionText": "در روش صفحات برش هدف از اضافه کردن محدودیت صفحه برش کدام مورد است؟",
+      "bookletQuestionNumber": 140,
+      "questionText": "در یک برنامه‌ریزی خطی به فرم ماکزیمم‌سازی ضرایب هدف C = (2, 1, 3) و مقادیر سمت راست b = (10, 10, 20)^T می‌باشد. در یکی از تکرارهای روش سیمپلکس قیمت‌های سایه‌ای عبارت‌اند از y = (1, -1, 0). اگر مقدار بهینه هدف Z* باشد کدام مورد درست است؟",
       "passage": null,
       "options": [
-        "تعدادی از جواب‌های صحیح غیربهینه حذف شوند.",
-        "قسمتی از ناحیه امکان‌پذیر غیرصحیح حذف شود.",
-        "یک کرانه برای تابع هدف به دست آید.",
-        "جواب فعلی بنابر تابع هدف بهبود یابد."
+        "Z* ≥ 0",
+        "Z* ≥ 1",
+        "Z* ≤ 0",
+        "Z* ≤ 1"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.141",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 141,
+      "questionText": "جدول بهینه یک برنامه‌ریزی خطی به صورت زیر داده شده است که در آن R_2 متغیر مصنوعی محدودیت دوم است (سطر Z: x1=3, s1=1, RHS=16؛ سطر x1: x1=1, s1=-1, R2=1, RHS=2؛ سطر x2: x1=2, s1=1, s2=2, R2=2, RHS=4). اگر ضریب x1 در تابع هدف اولیه ۴ واحد اضافه شود در این صورت کدام گزینه درست است؟",
+      "passage": null,
+      "options": [
+        "Z* = 22",
+        "Z* = 20",
+        "Z* = 18",
+        "Z* = 16 (بدون تغییر می‌ماند.)"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.142",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 142,
+      "questionText": "برنامه‌ریزی خطی مربوط به تولید سه محصول را به صورت زیر در نظر بگیرید:\nMax Z = 12 x1 + 4 x2 + 12 x3\ns.t: 5 x1 + 2 x2 + 2 x3 ≤ 60 ; 2 x1 + 2 x2 + 5 x3 ≥ 60 ; x1, x2, x3 ≥ 0\nاگر هر دو محدودیت الزام‌آور و هزینه تقلیل‌یافته محصول سوم (-4) باشد y1 و y2 قیمت‌های سایه‌ای محدودیت‌ها کدام‌اند؟",
+      "passage": null,
+      "options": [
+        "y2 = 8",
+        "y2 = 4",
+        "y1 = 8, y2 = -8",
+        "y2 = -4"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.143",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 143,
+      "questionText": "ماتریس عایدی یک بازی با دو بازیگر به صورت زیر است (بازیگر ۱: سطر ۱ [1, 5, 3, 1]، سطر ۲ [2, 3, 2, 4]، سطر ۳ [3, 2, 2, 4]). با توجه به معیار Minimax برای به دست آوردن استراتژی‌های بهینه مرکب مدل‌سازی مسأله در قالب یک مدل برنامه‌ریزی خطی برای بازیگر اول کدام است؟",
+      "passage": null,
+      "options": [
+        "Max x_4 ; s.t: 5x1 + 2x2 + 3x3 - x4 ≥ 0 ; 3x1 + 3x2 + 2x3 - x4 ≥ 0 ; x1 + 2x2 + 2x3 - x4 ≥ 0 ; x1 + 4x2 + 4x3 - x4 ≥ 0 ; x1 + x2 + x3 = 1 ; x_j ≥ 0",
+        "Max x_4 ; s.t: 5x1 + 2x2 + 3x3 - x4 ≤ 0 ; 3x1 + 3x2 + 2x3 - x4 ≤ 0 ; x1 + 2x2 + 2x3 - x4 ≤ 0 ; x1 + 4x2 + 4x3 - x4 ≤ 0 ; x1 + x2 + x3 = 1 ; x_j ≥ 0",
+        "Max x_4 ; s.t: 5x1 + 2x2 + 3x3 - x4 ≥ 0 ; 3x1 + 3x2 + 2x3 - x4 ≥ 0 ; x1 + 2x2 + 2x3 - x4 ≥ 0 ; x1 + 4x2 + 4x3 - x4 ≥ 0 ; x_j ≥ 0",
+        "Max x_4 ; s.t: 5x1 + 2x2 + 3x3 - x4 ≤ 0 ; 3x1 + 3x2 + 2x3 - x4 ≤ 0 ; x1 + 2x2 + 2x3 - x4 ≤ 0 ; x1 + 4x2 + 4x3 - x4 ≤ 0 ; x_j ≥ 0"
       ],
       "bankCorrectOption": 1,
       "serverCorrectOption": 1,
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.144",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 144,
+      "questionText": "برنامه‌ریزی خطی زیر را نظر بگیرید: Max Z = c1 x1 + c2 x2 ; s.t: a11 x1 + a12 x2 ≤ b1 ; a21 x1 + a22 x2 ≤ b2 ; x1, x2 ≥ 0. اگر c1 ≤ 2, 3 ≤ c2, a11 ≤ 2, a12 ≤ 3, a21 ≤ 5, a22 ≤ 6, b1 ≤ 10, b2 ≤ 14 باشد کران‌های بالا و پایین مقدار بهینه Z کدام است؟",
+      "passage": null,
+      "options": [
+        "10 ≤ Z ≤ 15",
+        "10 ≤ Z ≤ 21",
+        "22/5 ≤ Z ≤ 21",
+        "22/5 ≤ Z ≤ 15"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.145",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 145,
+      "questionText": "در رابطه با مجموعه محدودیت‌های زیر کدام عبارت صحیح است؟\n{ x1 + x2 ≤ 2 + M y ; x1 - x2 ≥ 4 - M(1 - y) } که y = 0, 1 و M بزرگ‌ترین مقدار ممکن است.",
+      "passage": null,
+      "options": [
+        "هر دو محدودیت همواره زائد هستند.",
+        "هر دو محدودیت همواره ناموجه هستند.",
+        "یکی از محدودیت‌ها همواره ناموجه است.",
+        "یکی از محدودیت‌ها همواره زائد است."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.146",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 146,
+      "questionText": "قسمتی از حل یک مدل برنامه‌ریزی خطی مینیمم‌سازی از روش سیمپلکس ثانویه به صورت زیر است (سطر Z: s1=a, s2=b, RHS=20؛ سطر x1: s1=2, s2=2, RHS=-10؛ سطر s1: s1=4, s2=-1, RHS=20) که در آن a, b < 0. مسأله دارای کدام حالت خاص است؟",
+      "passage": null,
+      "options": [
+        "تبهگن",
+        "فاقد منطقه موجه",
+        "منطقه موجه نامحدود",
+        "تبهگن و منطقه موجه نامحدود"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "هستهٔ خودارزیابی سازه‌ای در روان‌شناسی کارآفرینی است و از چهار عنصر ساخته می‌شود: کفایت نفس، احترام به خود، کا",
-      "usedCount": 46
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 110
     },
     {
       "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
-      "usedCount": 39
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 69
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 49
     },
     {
       "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
       "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 36
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 31
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 29
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
       "usedCount": 25
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "sampleTopic": "نظریهٔ منبع‌محور مزیت پایدار را در منابع کمیاب و غیرقابل تقلید و نامتجانس می‌جوید.",
-      "usedCount": 19
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 25
     },
     {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
-      "usedCount": 15
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 22
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 20
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 14
     },
     {
       "url": "https://www.epa.gov/ems/what-ems",
@@ -329,19 +434,44 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 12
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 11
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
-      "usedCount": 12
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 11
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 10
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
       "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 8
     },
     {
       "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
@@ -354,149 +484,19 @@
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
       "usedCount": 7
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
-      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
-      "usedCount": 7
-    },
-    {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
-      "usedCount": 6
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
-      "usedCount": 6
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
-      "usedCount": 6
-    },
-    {
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
-      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
-      "usedCount": 5
-    },
-    {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
-      "usedCount": 5
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
-      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
-      "usedCount": 5
-    },
-    {
-      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
-      "usedCount": 5
-    },
-    {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
-      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
-      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
-      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
-      "usedCount": 5
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Brand_management",
-      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
-      "usedCount": 5
-    },
-    {
-      "url": "https://acct229.com/guides/bad-debts",
-      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
-      "usedCount": 4
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 4
-    },
-    {
-      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
-      "sampleTopic": "دیدگاه محصول (product concept) یعنی سازمان محصول برتر با کیفیت و عملکرد و ویژگی نوآورانه می‌سازد و فرض می‌کند ",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 4
     },
     {
       "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
       "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
-      "usedCount": 4
+      "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
-      "usedCount": 4
-    },
-    {
-      "url": "https://dictionary.cambridge.org/dictionary/english/outsourcing",
-      "sampleTopic": "واژهٔ «outsourcing» یعنی پرداخت پول به شرکت دیگر برای انجام بخشی از کار شرکت؛ متن میان کارهای واگذارشده به فرو",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
-      "sampleTopic": "رهیافت جامعه‌شناسی به کارآفرینی پدیده را از زاویهٔ ساختار اجتماعی، نهادها و شبکه‌ها بررسی می‌کند، نه از زاویهٔ",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Business_model",
-      "sampleTopic": "مدل کسب و کار نشان می‌دهد شرکت چگونه ارزش برای مشتری می‌سازد، آن را به مشتری می‌رساند و بخشی از آن ارزش را به ",
-      "usedCount": 4
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Justice",
-      "sampleTopic": "در سخنان امام علی، عدالت پایهٔ پایداری حکومت و جامعه است و ظلم مایهٔ نابودی آن. برکت نیز در گرو برپایی عدالت د",
-      "usedCount": 4
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "sampleTopic": "نظریهٔ سیستم‌ها ویژگی‌هایی دارد: کل‌گرایی، هدف‌جویی، آنتروپی و هم‌پایانی. کل‌گرایی می‌گوید کل بیش از جمع اجزا ",
-      "usedCount": 4
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
+      "usedCount": 7
     }
   ]
 }

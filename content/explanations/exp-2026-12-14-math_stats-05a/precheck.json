@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T13:25:28.010Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1548,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Multinomial_theorem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32834,
+      "title": "Multinomial theorem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Expected_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 71434,
+      "title": "Expected value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Complement_(set_theory)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36934,
+      "title": "Complement (set theory) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integral",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 106192,
+      "title": "Integral - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89252,
+      "title": "Permutation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inverse_hyperbolic_functions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41930,
+      "title": "Inverse hyperbolic functions - Wikipedia"
+    }
+  ]
+}

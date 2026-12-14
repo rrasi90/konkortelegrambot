@@ -18,9 +18,9 @@
         "answer_conflict": 4,
         "answer_incorrect_or_invalid": 18,
         "answer_unverified": 2,
-        "complete": 2881,
+        "complete": 2938,
         "explanation_incorrect_or_conflicting": 3,
-        "explanation_insufficient": 1566,
+        "explanation_insufficient": 1509,
         "explanation_missing": 6,
         "missing_answer": 0,
         "not_measurable": 0,
@@ -66,42 +66,42 @@
         "answer_conflict": 1,
         "answer_incorrect_or_invalid": 1,
         "answer_unverified": 2,
-        "complete": 198,
-        "explanation_insufficient": 109,
+        "complete": 214,
+        "explanation_insufficient": 93,
         "total": 311
       },
       "1395": {
         "answer_unverified": 1,
-        "complete": 213,
-        "explanation_insufficient": 97,
+        "complete": 218,
+        "explanation_insufficient": 92,
         "total": 311
       },
       "1396": {
         "answer_conflict": 1,
         "answer_incorrect_or_invalid": 2,
         "answer_unverified": 1,
-        "complete": 280,
-        "explanation_insufficient": 107,
+        "complete": 283,
+        "explanation_insufficient": 104,
         "total": 391
       },
       "1397": {
         "answer_incorrect_or_invalid": 1,
         "answer_unverified": 1,
-        "complete": 325,
-        "explanation_insufficient": 129,
+        "complete": 339,
+        "explanation_insufficient": 115,
         "total": 456
       },
       "1398": {
         "answer_unverified": 1,
-        "complete": 286,
-        "explanation_insufficient": 169,
+        "complete": 292,
+        "explanation_insufficient": 163,
         "total": 456
       },
       "1399": {
         "answer_incorrect_or_invalid": 3,
         "answer_unverified": 1,
-        "complete": 322,
-        "explanation_insufficient": 130,
+        "complete": 325,
+        "explanation_insufficient": 127,
         "total": 456
       },
       "1400": {
@@ -121,24 +121,24 @@
       },
       "1402": {
         "answer_unverified": 1,
-        "complete": 256,
+        "complete": 257,
         "explanation_incorrect_or_conflicting": 1,
-        "explanation_insufficient": 168,
+        "explanation_insufficient": 167,
         "total": 426
       },
       "1403": {
         "answer_conflict": 2,
         "answer_incorrect_or_invalid": 7,
-        "complete": 422,
+        "complete": 429,
         "explanation_incorrect_or_conflicting": 2,
-        "explanation_insufficient": 237,
+        "explanation_insufficient": 230,
         "total": 670
       },
       "1404": {
         "answer_conflict": 4,
         "answer_incorrect_or_invalid": 12,
-        "complete": 414,
-        "explanation_insufficient": 235,
+        "complete": 416,
+        "explanation_insufficient": 233,
         "explanation_missing": 5,
         "total": 670
       },
@@ -157,29 +157,29 @@
     "explanationDefectCounts": {
       "explanation_contradicts_answer": 5,
       "explanation_empty": 11,
-      "explanation_is_key_provenance": 2122,
-      "explanation_no_option_analysis": 2535,
-      "explanation_no_reasoning": 1695,
+      "explanation_is_key_provenance": 2065,
+      "explanation_no_option_analysis": 2478,
+      "explanation_no_reasoning": 1665,
       "explanation_not_measurable": 55
     },
     "explanationKindCounts": {
       "absent": 11,
       "contradicts_answer": 5,
-      "key_provenance": 2122,
+      "key_provenance": 2065,
       "not_in_bank": 55,
       "partial": 60,
       "shallow": 320,
-      "structured": 4123
+      "structured": 4180
     },
-    "healthyQuestions": 4074,
+    "healthyQuestions": 4131,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 2245,
+    "problemQuestions": 2188,
     "rubricCounts": {
       "0": 11,
-      "1": 2447,
+      "1": 2390,
       "2": 60,
-      "3": 4123,
+      "3": 4180,
       "unscored": 55
     },
     "rubricNote": "صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.",
@@ -188,9 +188,9 @@
       "answer_conflict": 10,
       "answer_incorrect_or_invalid": 41,
       "answer_unverified": 51,
-      "complete": 4074,
+      "complete": 4131,
       "explanation_incorrect_or_conflicting": 5,
-      "explanation_insufficient": 2127,
+      "explanation_insufficient": 2070,
       "explanation_missing": 11,
       "missing_answer": 0,
       "not_measurable": 0,

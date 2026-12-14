@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-14T08:48:49.197Z",
+  "checkedAt": "2026-12-14T13:12:33.989Z",
   "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 2,
-  "urlsOk": 2,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 786,
+  "urlCheckMs": 908,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Production_planning",
@@ -14,8 +14,35 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 19743,
+      "textLen": 19744,
       "title": "Production planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_flow_diagram",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20430,
+      "title": "Process flow diagram - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56230,
+      "title": "Conditional probability - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Inventory",
@@ -23,7 +50,7 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66457,
+      "textLen": 66414,
       "title": "Inventory - Wikipedia"
     }
   ]

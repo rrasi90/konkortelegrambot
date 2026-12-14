@@ -1,30 +1,21 @@
 {
-  "checkedAt": "2026-12-14T00:57:32.951Z",
-  "draftRows": 7,
+  "checkedAt": "2026-12-14T13:25:29.041Z",
+  "draftRows": 4,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 2,
-  "urlsOk": 2,
+  "uniqueUrls": 1,
+  "urlsOk": 1,
   "urlsFailed": 0,
-  "urlCheckMs": 9131,
+  "urlCheckMs": 882,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 84416,
-      "title": "Modern portfolio theory - Wikipedia"
-    },
-    {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 758593,
-      "title": "Capital Market Models"
+      "textLen": 93946,
+      "title": "Linear programming - Wikipedia"
     }
   ]
 }

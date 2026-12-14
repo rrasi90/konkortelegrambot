@@ -1,30 +1,57 @@
 {
-  "checkedAt": "2026-12-14T02:18:13.400Z",
+  "checkedAt": "2026-12-14T13:16:43.202Z",
   "draftRows": 6,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 2,
-  "urlsOk": 2,
+  "uniqueUrls": 5,
+  "urlsOk": 5,
   "urlsFailed": 0,
-  "urlCheckMs": 650,
+  "urlCheckMs": 1386,
   "urlResults": [
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "url": "https://en.wikipedia.org/wiki/Monopoly",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 236498,
-      "title": "13.3 Public Goods - Principles of Economics 3e | OpenStax"
+      "textLen": 127689,
+      "title": "Monopoly - Wikipedia"
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "url": "https://en.wikipedia.org/wiki/Returns_to_scale",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 248616,
-      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
+      "textLen": 34283,
+      "title": "Returns to scale - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Elasticity_(economics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55759,
+      "title": "Elasticity (economics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Consumer_choice",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67188,
+      "title": "Consumer choice - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
     }
   ]
 }

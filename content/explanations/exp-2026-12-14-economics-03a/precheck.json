@@ -1,21 +1,84 @@
 {
-  "checkedAt": "2026-12-14T01:52:56.108Z",
+  "checkedAt": "2026-12-14T13:16:41.758Z",
   "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 1,
-  "urlsOk": 1,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 633,
+  "urlCheckMs": 1710,
   "urlResults": [
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 248616,
-      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monopoly",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 127689,
+      "title": "Monopoly - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monetary_policy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108369,
+      "title": "Monetary policy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Circular_flow_of_income",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48756,
+      "title": "Circular flow of income - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nominal_GDP",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 105758,
+      "title": "Gross domestic product - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantity_theory_of_money",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64069,
+      "title": "Quantity theory of money - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Phillips_curve",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 86815,
+      "title": "Phillips curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aggregate_demand",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56526,
+      "title": "Aggregate demand - Wikipedia"
     }
   ]
 }

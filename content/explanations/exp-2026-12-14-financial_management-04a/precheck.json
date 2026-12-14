@@ -1,30 +1,21 @@
 {
-  "checkedAt": "2026-12-14T02:01:13.353Z",
-  "draftRows": 13,
+  "checkedAt": "2026-12-14T13:16:44.620Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 3,
-  "urlsOk": 3,
+  "uniqueUrls": 8,
+  "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 2121,
+  "urlCheckMs": 1353,
   "urlResults": [
     {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "url": "https://en.wikipedia.org/wiki/Internal_rate_of_return",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 758593,
-      "title": "Capital Market Models"
-    },
-    {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 122529,
-      "title": "CAPM Beta Explained and Formula Examples"
+      "textLen": 47355,
+      "title": "Internal rate of return - Wikipedia"
     },
     {
       "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
@@ -34,6 +25,60 @@
       "isPdf": false,
       "textLen": 195457,
       "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31893,
+      "title": "Dividend discount model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30327,
+      "title": "Weighted average cost of capital - Wikipedia"
+    },
+    {
+      "url": "https://exinfm.com/board/effective_interest_rates.htm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 2282,
+      "title": "What are Effective Interest Rates"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Working_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32741,
+      "title": "Working capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Leverage_(finance)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38762,
+      "title": "Leverage (finance) - Wikipedia"
     }
   ]
 }
