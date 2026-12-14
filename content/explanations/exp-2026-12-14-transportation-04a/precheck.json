@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-14T03:57:56.256Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 2176,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 192169,
+      "title": "Panama Canal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 153681,
+      "title": "Suez Canal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 141691,
+      "title": "Transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grand_Canal_(China)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 94045,
+      "title": "Grand Canal (China) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Roman_roads",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 85704,
+      "title": "Roman roads - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Standard_gauge",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 80294,
+      "title": "Standard-gauge railway - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108084,
+      "title": "Pacific Ocean - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Asphalt",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 11769,
+      "title": "Asphalt - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pipeline",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 95477,
+      "title": "Pipeline - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Erie_Canal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 138489,
+      "title": "Erie Canal - Wikipedia"
+    }
+  ]
+}

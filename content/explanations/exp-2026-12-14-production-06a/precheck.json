@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-14T03:54:19.111Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 910,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 19744,
+      "title": "Production planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Acceptance_sampling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18399,
+      "title": "Acceptance sampling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/M/M/1_queue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35155,
+      "title": "M/M/1 queue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Johnson%27s_rule",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17623,
+      "title": "Johnson's rule - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SERVQUAL",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32448,
+      "title": "SERVQUAL - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_of_materials",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32466,
+      "title": "Bill of materials - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34309,
+      "title": "Economic order quantity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Material_handling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34979,
+      "title": "Material handling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cellular_manufacturing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44769,
+      "title": "Cellular manufacturing - Wikipedia"
+    }
+  ]
+}

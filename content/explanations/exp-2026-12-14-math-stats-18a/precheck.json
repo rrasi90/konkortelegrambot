@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-14T03:54:17.537Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 2137,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Limit_of_a_function",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82765,
+      "title": "Limit of a function - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Implicit_function_theorem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40287,
+      "title": "Implicit function theorem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partial_derivative",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52976,
+      "title": "Partial derivative - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Second_derivative_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 24693,
+      "title": "Derivative test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inflection_point",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25900,
+      "title": "Inflection point - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56278,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bias_of_an_estimator",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54204,
+      "title": "Bias of an estimator - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67503,
+      "title": "Chi-squared distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 139814,
+      "title": "Statistical hypothesis test - Wikipedia"
+    }
+  ]
+}
