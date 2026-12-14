@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T08:41:42.630Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 706,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Work_sampling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20198,
+      "title": "Work sampling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Humanitarian_logistics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41168,
+      "title": "Humanitarian logistics - Wikipedia"
+    }
+  ]
+}

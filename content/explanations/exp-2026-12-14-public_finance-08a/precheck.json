@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-14T08:40:48.956Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 1142,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45308,
+      "title": "Government budget - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70334,
+      "title": "Public finance - Wikipedia"
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70355,
+      "title": "Public Goods (Stanford Encyclopedia of Philosophy)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Budget_constraint",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27187,
+      "title": "Budget constraint - Wikipedia"
+    }
+  ]
+}

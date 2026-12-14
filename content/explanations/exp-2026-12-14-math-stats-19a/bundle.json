@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-math-stats-19a",
+  "subject": "math_stats",
+  "queueBatch": "math_stats-19",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1404.54",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 54,
+      "questionText": "میانه، ضریب چولگی و ضریب تغییرات متغیری به ترتیب ۴، ۵/۵ و ۰/۴ است؛ واریانس این متغیر چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۲۵",
+        "۰/۵",
+        "۱/۵",
+        "۲/۲۵"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.55",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 55,
+      "questionText": "در یک شرکت تولیدی ۸۰٪ محصولات در زمان عادی تولید می‌شود. ۲۵٪ محصولات تولید شده معیوب و ۱۵٪ محصولات تولیدی سالم و از محصولات تولید شده در زمان اضافه‌کاری است. محصولی را به صورت تصادفی انتخاب کرده‌ایم که معیوب است. احتمال اینکه این محصول از تولیدات زمان عادی باشد چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۶۰",
+        "۸۰",
+        "۱۸/۷",
+        "۲۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.56",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 56,
+      "questionText": "یک تاس را دو بار پرتاب می‌کنیم. اگر در یکی از پرتاب‌ها عدد ۳ آمده باشد احتمال اینکه پرتاب دیگر عددی زوج آمده باشد چقدر است؟",
+      "passage": null,
+      "options": [
+        "۱/۲",
+        "۱۱/۳۶",
+        "۶/۱۱",
+        "۱۲/۳۶"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.57",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 57,
+      "questionText": "متغیر تصادفی Z دارای توزیع نرمال با میانگین صفر و انحراف معیار ۱ است. اگر P(Z ≤ 2.5) = 0.9798 باشد، P(-2.5 ≤ Z ≤ 0) چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۴۷۹۸",
+        "۰/۴۸۹۹",
+        "۰/۵۲۰۲",
+        "۰/۰۱۰۱"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.58",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 58,
+      "questionText": "یک مأمور ارزیابی کیفیت با فرض اینکه درصد کالای معیوب تولیدات کارخانه حداکثر ۲۰ درصد است، در سطح خطای ۵ درصد حداقل حجم نمونه برای برآورد درصد کالاهای معیوب را ۳۸۵ تعیین کرده است. دقت برآورد در تعیین حجم نمونه چقدر لحاظ شده است؟ (Z_(0.025) = 1.96)",
+      "passage": null,
+      "options": [
+        "۰/۰۲۵",
+        "۰/۰۳",
+        "۰/۰۴",
+        "۰/۰۶۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.59",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 59,
+      "questionText": "از محصولات کارخانه A و B به ترتیب ۹ و ۱۰ نمونه تصادفی انتخاب و نسبت واریانس وزن محصولات کارخانه A به کارخانه B در سطح خطای α درصد در بازه (0/33, 11/4) برآورد گردیده است. اگر انحراف معیار وزن نمونه‌های انتخاب شده از محصولات کارخانه A برابر ۵ باشد، واریانس وزن نمونه‌های انتخاب شده از محصولات کارخانه B چقدر است؟ (جدول توزیع F در سطح α/2 مفروض است)",
+      "passage": null,
+      "options": [
+        "۱۷",
+        "۱۶",
+        "۱۵",
+        "۱۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.42",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 42,
+      "questionText": "فرض کنید A = {1, 2, 3} و B = {1, 3, 5}؛ تعداد توابع یک به یک با دامنه A و برد B کدام است؟",
+      "passage": null,
+      "options": [
+        "۱۲",
+        "۷",
+        "۶",
+        "۱"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.43",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 43,
+      "questionText": "اگر α و β دو عدد حقیقی و lim_{x→+∞} ((x² + 1)/(x + 1) - α x - β) = 0 باشد آنگاه مقدار α β کدام است؟",
+      "passage": null,
+      "options": [
+        "۴",
+        "۱",
+        "-۱",
+        "-۴"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.44",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 44,
+      "questionText": "به ازای کدام مقدار a تابع f(x) = { x² + 3x + 1 : x ≥ 0 ; 4^{ax} : x < 0 } در R مشتق‌پذیر است؟",
+      "passage": null,
+      "options": [
+        "ln 2",
+        "2 / ln 2",
+        "3 / (2 ln 2)",
+        "1 / ln 2"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.45",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 45,
+      "questionText": "تابع f(x) = (x - 1/2) e^{-x²} در کدام بازه اکیداً صعودی است؟",
+      "passage": null,
+      "options": [
+        "(-1/2, 1)",
+        "(-1, 1/2)",
+        "(-1, 1)",
+        "(-1, 2)"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.46",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 46,
+      "questionText": "هر خط موازی با محور x دو خط 4y = x + 4 و x + 2y = 10 را به ترتیب در نقاط A و B قطع می‌کند. اگر پاره‌خط‌های AB در ربع اول صفحه مختصات واقع باشند آنگاه اندازه بلندترین پاره‌خط AB کدام است؟",
+      "passage": null,
+      "options": [
+        "۳",
+        "5/2",
+        "2/3",
+        "3/2"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.47",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 47,
+      "questionText": "کدام مورد برای منحنی xy(x + y) = -2 در نقطه A(-1, -1) درست است؟",
+      "passage": null,
+      "options": [
+        "A نقطه بحرانی منحنی است.",
+        "A نقطه عطف منحنی است.",
+        "تقعر منحنی در نقطه A به سمت بالا است.",
+        "تقعر منحنی در نقطه A به سمت پایین است."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.48",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 48,
+      "questionText": "حاصل ∫ (tan² √x / √x) dx کدام است؟",
+      "passage": null,
+      "options": [
+        "2(√x + tan √x) + c",
+        "2(-√x + tan √x) + c",
+        "x + 2 tan √x + c",
+        "-x + 2 tan √x + c"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "usedCount": 49
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 41
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
+      "usedCount": 39
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 31
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
+      "usedCount": 28
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
+      "usedCount": 22
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "مفهوم انتخاب وجه حمل‌ونقل بر تناسب کالا با زیرساخت و فناوری و نیز مبدأ و مقصد و فاصله استوار است؛ هیچ‌یک از ای",
+      "usedCount": 19
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "در محاسبهٔ تعداد ماشین‌آلات، نرخ تولید روزانه در زمان استاندارد هر قطعه ضرب می‌شود و بر زمان کاری در دسترس تقس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "usedCount": 10
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 6
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "usedCount": 6
+    },
+    {
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 5
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
+      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
+      "usedCount": 5
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 5
+    }
+  ]
+}

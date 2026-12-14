@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T08:39:18.238Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 3520,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56273,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155727,
+      "title": "Normal distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52563,
+      "title": "Sample size determination - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89295,
+      "title": "Permutation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Asymptote",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46676,
+      "title": "Asymptote - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Derivative",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74647,
+      "title": "Derivative - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inflection_point",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25984,
+      "title": "Inflection point - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integral",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 106192,
+      "title": "Integral - Wikipedia"
+    }
+  ]
+}

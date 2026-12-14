@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T08:42:47.031Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1256,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Porter",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 14872,
+      "title": "Porter - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Research_and_development",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65800,
+      "title": "Research and development - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Export",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 42204,
+      "title": "Export - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 111329,
+      "title": "World Trade Organization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jamaica_Accords",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18115,
+      "title": "Jamaica Accords - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Balance_of_trade",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51151,
+      "title": "Balance of trade - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 130783,
+      "title": "1997 Asian financial crisis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grey_market",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 68379,
+      "title": "Grey market - Wikipedia"
+    }
+  ]
+}

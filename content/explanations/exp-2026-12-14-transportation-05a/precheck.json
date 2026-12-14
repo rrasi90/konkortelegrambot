@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-14T08:41:44.578Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 1897,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Draft_survey",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 12746,
+      "title": "Draft survey - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Air_waybill",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26170,
+      "title": "Air waybill - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Refrigerated_container",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 28201,
+      "title": "Refrigerated container - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Liquefied_natural_gas",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 120666,
+      "title": "Liquefied natural gas - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intermodal_container",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 117514,
+      "title": "Intermodal container - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intermodal_freight_transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62164,
+      "title": "Intermodal freight transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58926,
+      "title": "Freedoms of the air - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 140983,
+      "title": "Transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hazardous_materials",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60145,
+      "title": "Dangerous goods - Wikipedia"
+    }
+  ]
+}
