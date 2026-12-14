@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T02:27:48.585Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 877,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Leverage_(finance)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38762,
+      "title": "Leverage (finance) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Price%E2%80%93earnings_ratio",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41462,
+      "title": "Price–earnings ratio - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flotation_cost",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 16833,
+      "title": "Flotation cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Equivalent_annual_cost",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20638,
+      "title": "Equivalent annual cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36151,
+      "title": "Rights issue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Compound_interest",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43952,
+      "title": "Compound interest - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_conversion_cycle",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26526,
+      "title": "Cash conversion cycle - Wikipedia"
+    }
+  ]
+}

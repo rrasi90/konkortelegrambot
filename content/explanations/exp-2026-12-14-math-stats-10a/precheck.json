@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-12-14T02:20:59.516Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 12,
+  "urlsOk": 12,
+  "urlsFailed": 0,
+  "urlCheckMs": 2242,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Multinomial_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65208,
+      "title": "Multinomial distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56278,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bias_of_an_estimator",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54204,
+      "title": "Bias of an estimator - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Margin_of_error",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26961,
+      "title": "Margin of error - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pie_chart",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49541,
+      "title": "Pie chart - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113635,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Student%27s_t-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87894,
+      "title": "Student's t-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/F-test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40154,
+      "title": "F-test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46591,
+      "title": "Chi-squared test - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83898,
+      "title": "Pearson correlation coefficient - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simple_linear_regression",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59630,
+      "title": "Simple linear regression - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Median",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82714,
+      "title": "Median - Wikipedia"
+    }
+  ]
+}
