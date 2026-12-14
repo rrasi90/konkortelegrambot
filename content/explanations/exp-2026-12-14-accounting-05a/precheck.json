@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-14T02:01:14.244Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 837,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66457,
+      "title": "Inventory - Wikipedia"
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 195457,
+      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23339,
+      "title": "Process costing - Wikipedia"
+    }
+  ]
+}

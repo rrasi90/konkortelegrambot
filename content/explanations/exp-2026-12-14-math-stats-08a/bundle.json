@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-math-stats-08a",
+  "subject": "math_stats",
+  "queueBatch": "math_stats-08",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.phd2162.1397.126D.8",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 8,
+      "questionText": "از هر ۱۵ محصول تولیدی کارخانه‌ای ۹ محصول توسط ماشین شماره یک و بقیه توسط ماشین شماره دو تولید می‌شود. ۹۵ درصد محصولات ماشین شماره یک و ۹۰ درصد محصولات ماشین شماره دو سالم است. اگر یک کالا از محصولات کارخانه به صورت تصادفی انتخاب شود احتمال معیوب بودن آن چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۰۶۵",
+        "۰/۰۷",
+        "۰/۰۸",
+        "۰/۱۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1397.126D.9",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 9,
+      "questionText": "می‌دانیم توزیع قد دانش‌آموزان یک مدرسه با میانگین ۱۷۰ سانتی‌متر و انحراف معیار ۵ سانتی‌متر نرمال است. اگر به صورت تصادفی با یکی از دانش‌آموزان این مدرسه برخورد کنیم احتمال اینکه قد او بین ۱۶۰ تا ۱۷۰ سانتی‌متر باشد چقدر است؟ (در توزیع نرمال استاندارد P(Z ≤ 1) ≈ 0.84 و P(Z ≥ 2) ≈ 0.023)",
+      "passage": null,
+      "options": [
+        "۰/۴۵",
+        "۰/۴۷",
+        "۰/۸۲",
+        "۰/۸۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.1",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 1,
+      "questionText": "پژوهشگری قصد دارد تحلیلی در خصوص تفاوت توزیع درآمد شرکت‌های فعال در سه صنعت مختلف ارائه کند. سود شرکت‌ها را در بازه‌های پیوسته دسته‌بندی کرده و می‌خواهد در یک نمودار تفاوت توزیع درآمد در این سه صنعت را ارائه کند؛ بدین منظور کدام نمودار مناسب‌تر است؟",
+      "passage": null,
+      "options": [
+        "بافت‌نگار",
+        "پاره‌تو",
+        "چندضلعی",
+        "فراوانی تجمعی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.10",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 10,
+      "questionText": "قصد داریم میانگین زمان مطالعه مردم ایران را در سطح اطمینان ۹۵ درصد تخمین بزنیم. اگر دقت برآورد ۲ دقیقه پیش‌بینی شود و انحراف معیار جامعه دارای تقریب ۲۰ دقیقه باشد حداقل حجم نمونه مورد نیاز چقدر است؟ (Z_{0.05} = 1.64, Z_{0.025} = 1.96)",
+      "passage": null,
+      "options": [
+        "۲۶۹",
+        "۳۲۷",
+        "۳۸۵",
+        "۴۰۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.11",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 11,
+      "questionText": "رابطه بین کارایی سه برآوردکننده زیر کدام است؟ (X1, X2, X3 نمونه‌ای تصادفی از یک جامعه هستند)\nT1 = (4/8)X1 + (1/8)X2 + (9/24)X3 | T2 = (1/3)X1 + (2/3)X2 | T3 = (1/3)X1 + (1/3)X2 + (1/3)X3",
+      "passage": null,
+      "options": [
+        "کارایی T1 > کارایی T2 > کارایی T3",
+        "کارایی T3 > کارایی T1 > کارایی T2",
+        "کارایی T3 > کارایی T2 > کارایی T1",
+        "کارایی T2 > کارایی T1 > کارایی T3"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.12",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 12,
+      "questionText": "می‌دانیم افراد جامعه از لحاظ نوع نگرش به خوش‌بین و بدبین تقسیم می‌شوند. فرضیه‌ای مطرح شده است که بین افراد جامعه نوع نگرش غالب وجود ندارد. جهت آزمون فرضیه یک نمونه ۱۰۰ نفره انتخاب شد و مشخص گردید ۵۵ نفر آن‌ها خوش‌بین هستند؛ مقدار آماره آزمون چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰",
+        "۰/۵",
+        "۱",
+        "۱/۶۴"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.13",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 13,
+      "questionText": "فرضیه‌ای به این صورت بیان شده است: «ریسک (واریانس) بازده سهام شرکت‌های بورس اوراق بهادار تهران حداقل ۱۰۰ است.» برای بررسی این فرضیه ۳۶ شرکت به صورت تصادفی انتخاب شد که میانگین و انحراف معیار بازده آن‌ها به ترتیب ۸۱ و ۸ است. با فرض نرمال بودن توزیع بازده سهام شرکت‌ها مقدار آماره آزمون این فرضیه کدام است؟",
+      "passage": null,
+      "options": [
+        "۲۲/۴",
+        "۲۷/۶",
+        "۳۱/۵",
+        "۴۷/۳"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.14",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 14,
+      "questionText": "برای آزمون فرض میانگین ناحیه رد فرض صفر به صورت شکل زیر است (ناحیه بحرانی α در دنباله سمت راست در Z_α). در این صورت فرض صفر این آزمون کدام است؟",
+      "passage": null,
+      "options": [
+        "H0 : μ = μ0",
+        "H0 : μ ≠ μ0",
+        "H0 : μ ≤ μ0",
+        "H0 : μ ≥ μ0"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.15",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 15,
+      "questionText": "دو متغیر تصادفی X و Y با توزیع احتمال زیر در اختیار است (X=0, Y=1 → 1/2 | X=-1, Y=0 → 1/4 | X=1, Y=0 → 1/4)؛ در این صورت کدام عبارت صحیح است؟",
+      "passage": null,
+      "options": [
+        "X و Y مستقل نیستند و کوواریانس آن‌ها صفر است.",
+        "X و Y مستقل هستند و کوواریانس آن‌ها صفر است.",
+        "X و Y مستقل نیستند و کوواریانس آن‌ها مثبت است.",
+        "X و Y مستقل نیستند و کوواریانس آن‌ها منفی است."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.16",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 16,
+      "questionText": "در یک مدل رگرسیون که به صورت ŷ = -1.5 + 2x برآورد شده است واریانس نمونه‌ای داده‌های X و Y به ترتیب ۴ و ۲۵ محاسبه شده‌اند. ضریب همبستگی X و Y کدام است؟",
+      "passage": null,
+      "options": [
+        "۰/۷۵",
+        "۰/۲۵",
+        "۱",
+        "۰/۸"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۱۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.2",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 2,
+      "questionText": "بر اساس هیستوگرام زیر (توزیع دارای چولگی به راست با قله در بازه ۶ تا ۸ و دنباله کشیده تا ۱۸) کدام رابطه صحیح است؟",
+      "passage": null,
+      "options": [
+        "میانگین < میانه < نما (مد)",
+        "نما (مد) < میانه < میانگین",
+        "میانه < نما (مد)، میانگین ندارد",
+        "میانگین < میانه، نما (مد) ندارد"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.3",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 3,
+      "questionText": "کدام عبارت نادرست است؟",
+      "passage": null,
+      "options": [
+        "مجموع انحرافات حول میانگین همواره برابر صفر است.",
+        "مجموع قدر مطلق انحرافات حول میانه در مقایسه با هر نقطه دیگر کمترین است.",
+        "مجموع توان دوم مشاهدات حول میانگین در مقایسه با هر نقطه دیگر کمترین است.",
+        "مجموع توان دوم مشاهدات از n برابر توان دوم میانگین مشاهدات کوچک‌تر است."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2169.1397.133E.4",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 4,
+      "questionText": "متغیر y مطابق رابطه y = x/2 + 5 از صفت x تبعیت می‌کند. اگر صفت x دارای میانگین ۶، نما (مد) ۹ و واریانس ۴ باشد میانه y کدام است؟",
+      "passage": null,
+      "options": [
+        "۷",
+        "۷/۵",
+        "۸/۵",
+        "۸/۷۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "هستهٔ خودارزیابی سازه‌ای در روان‌شناسی کارآفرینی است و از چهار عنصر ساخته می‌شود: کفایت نفس، احترام به خود، کا",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
+      "usedCount": 39
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "نظریهٔ منبع‌محور مزیت پایدار را در منابع کمیاب و غیرقابل تقلید و نامتجانس می‌جوید.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "usedCount": 15
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
+      "usedCount": 14
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "usedCount": 12
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 6
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "usedCount": 6
+    },
+    {
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 5
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
+      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
+      "usedCount": 5
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 5
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 5
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
+      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_management",
+      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
+      "usedCount": 5
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
+      "sampleTopic": "دیدگاه محصول (product concept) یعنی سازمان محصول برتر با کیفیت و عملکرد و ویژگی نوآورانه می‌سازد و فرض می‌کند ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 4
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/outsourcing",
+      "sampleTopic": "واژهٔ «outsourcing» یعنی پرداخت پول به شرکت دیگر برای انجام بخشی از کار شرکت؛ متن میان کارهای واگذارشده به فرو",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "sampleTopic": "رهیافت جامعه‌شناسی به کارآفرینی پدیده را از زاویهٔ ساختار اجتماعی، نهادها و شبکه‌ها بررسی می‌کند، نه از زاویهٔ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_model",
+      "sampleTopic": "مدل کسب و کار نشان می‌دهد شرکت چگونه ارزش برای مشتری می‌سازد، آن را به مشتری می‌رساند و بخشی از آن ارزش را به ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Justice",
+      "sampleTopic": "در سخنان امام علی، عدالت پایهٔ پایداری حکومت و جامعه است و ظلم مایهٔ نابودی آن. برکت نیز در گرو برپایی عدالت د",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "نظریهٔ سیستم‌ها ویژگی‌هایی دارد: کل‌گرایی، هدف‌جویی، آنتروپی و هم‌پایانی. کل‌گرایی می‌گوید کل بیش از جمع اجزا ",
+      "usedCount": 4
+    }
+  ]
+}
