@@ -16,9 +16,9 @@
       "answer_conflict": 4,
       "answer_incorrect_or_invalid": 18,
       "answer_unverified": 2,
-      "complete": 3366,
+      "complete": 3370,
       "explanation_incorrect_or_conflicting": 3,
-      "explanation_insufficient": 1081,
+      "explanation_insufficient": 1077,
       "explanation_missing": 6,
       "missing_answer": 0,
       "not_measurable": 0,
@@ -40,19 +40,19 @@
   "explanationDefectCounts": {
     "explanation_contradicts_answer": 5,
     "explanation_empty": 11,
-    "explanation_is_key_provenance": 1478,
-    "explanation_no_option_analysis": 1893,
-    "explanation_no_reasoning": 1248,
+    "explanation_is_key_provenance": 1474,
+    "explanation_no_option_analysis": 1889,
+    "explanation_no_reasoning": 1244,
     "explanation_not_measurable": 55
   },
   "explanationKindCounts": {
     "absent": 11,
     "contradicts_answer": 5,
-    "key_provenance": 1478,
+    "key_provenance": 1474,
     "not_in_bank": 55,
     "partial": 59,
     "shallow": 319,
-    "structured": 4769
+    "structured": 4773
   },
   "generatedAt": "2026-12-09T16:09:30.976Z",
   "listFiles": {
@@ -61,9 +61,9 @@
   },
   "rubricCounts": {
     "0": 11,
-    "1": 1802,
+    "1": 1798,
     "2": 59,
-    "3": 4769,
+    "3": 4773,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -71,10 +71,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 4720,
+    "healthyQuestions": 4724,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 1599,
+    "problemQuestions": 1595,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -82,9 +82,9 @@
     "answer_conflict": 10,
     "answer_incorrect_or_invalid": 41,
     "answer_unverified": 51,
-    "complete": 4720,
+    "complete": 4724,
     "explanation_incorrect_or_conflicting": 5,
-    "explanation_insufficient": 1481,
+    "explanation_insufficient": 1477,
     "explanation_missing": 11,
     "missing_answer": 0,
     "not_measurable": 0,
