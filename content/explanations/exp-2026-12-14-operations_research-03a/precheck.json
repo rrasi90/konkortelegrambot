@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T00:57:32.951Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 9131,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84416,
+      "title": "Modern portfolio theory - Wikipedia"
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 758593,
+      "title": "Capital Market Models"
+    }
+  ]
+}

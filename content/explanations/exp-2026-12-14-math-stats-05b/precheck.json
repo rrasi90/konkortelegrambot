@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T00:57:23.236Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 1235,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84416,
+      "title": "Modern portfolio theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 151199,
+      "title": "Performance appraisal - Wikipedia"
+    }
+  ]
+}

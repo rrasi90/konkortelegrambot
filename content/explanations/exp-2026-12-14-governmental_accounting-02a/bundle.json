@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-governmental_accounting-02a",
+  "subject": "governmental_accounting",
+  "queueBatch": "governmental_accounting-02",
+  "phase": 3,
+  "remainingFresh": 23,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1392.253",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 253,
+      "questionText": "درآمد پیش‌بینی شده و اعتبارات مصوب تخصیص یافته حساب مستقل اختصاصی یک مؤسسه دولتی در سال ۱۳۹۰ به ترتیب مبلغ ۴۰۰ و ۴۰۰ میلیارد ریال است. این مؤسسه فاقد مجوز قانونی برای انتقال مانده وجوه مصرف نشده به سال بعد است و از مبنای نقدی تعدیل شده در حسابداری این حساب مستقل استفاده می‌کند. درآمدهای وصولی سال ۱۳۹۰ و وجوه دریافتی از خزانه به ترتیب ۴۵۰ و ۳۹۵ میلیارد ریال و هزینه و سایر پرداخت‌های همان سال نیز ۳۶۰ میلیارد ریال است. اگر این مؤسسه در اسفندماه سال مذکور مبلغ ۲۰ میلیارد ریال کالا خریداری کرده باشد اما وجه آن را تا پایان دوره مالی پرداخت نکرده باشد مانده وجوه مصرف نشده قابل انتقال به حساب خزانه چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۱۵",
+        "۲۰",
+        "۳۵",
+        "۴۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.254",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 254,
+      "questionText": "کدام معیار اندازه‌گیری و مبنای حسابداری بر شناسایی، ثبت و گزارشگری مالی دارایی‌های سرمایه‌ای واحدهای بخش عمومی تأکید دارد؟",
+      "passage": null,
+      "options": [
+        "جریان منابع اقتصادی و مبنای تعهدی کامل",
+        "جریان منابع مالی و مبنای تعهدی تعدیل شده",
+        "جریان منابع مالی و مبنای تعهدی کامل",
+        "جریان منابع اقتصادی و مبنای نقدی تعدیل شده"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.255",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 255,
+      "questionText": "در حسابداری حساب مستقل تملک دارایی‌های سرمایه‌ای وزارتخانه‌ها و مؤسسات دولتی، کارکرد صورت وضعیت طرح‌ها و پروژه‌های عمرانی بر اساس استانداردهای حسابداری دولتی آمریکا باید با کدام معیار اندازه‌گیری و در چه حسابی ثبت و گزارش شود؟",
+      "passage": null,
+      "options": [
+        "جریان منابع اقتصادی و دارایی در جریان تکمیل",
+        "جریان منابع مالی و دارایی در جریان تکمیل",
+        "جریان منابع اقتصادی و هزینه طرح عمرانی",
+        "جریان منابع مالی و هزینه طرح عمرانی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.256",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 256,
+      "questionText": "دستگاه‌های اجرایی بر طبق مقررات طرح‌های عمرانی و در طول اجرای طرح یا پروژه برای حصول اطمینان از کمیت و کیفیت اجرای مفاد قرارداد تضمین‌هایی از پیمانکار دریافت می‌کنند. اگر پیمانکار بابت این تضمین‌ها وجه نقد پرداخت کند این قبیل وجوه تحت چه عناوینی در حساب‌ها منعکس می‌شود؟",
+      "passage": null,
+      "options": [
+        "سپرده انجام تعهدات",
+        "سپرده حسن انجام کار",
+        "به ترتیب سپرده حسن انجام کار و سپرده انجام تعهدات",
+        "به ترتیب سپرده انجام تعهدات و سپرده حسن انجام کار"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.257",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 257,
+      "questionText": "مبلغ آخرین صورت وضعیت یک پروژه عمرانی مؤسسه دولتی مبلغ ۲۰۰ میلیارد ریال و صورت وضعیت قطعی این پروژه به مبلغ ۲۰۵ میلیارد ریال ارائه شده است. اگر مشاورین طرح مبلغ صورت وضعیت قطعی را با ۱۹۵ میلیارد ریال مورد تأیید قرار دهند کارکرد ناخالص این صورت وضعیت چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "-۵",
+        "۵",
+        "۱۹۵",
+        "۲۰۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.258",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 258,
+      "questionText": "مؤسسه دولتی (ج) در سال ۱۳۸۹ مبلغ ۳۰۰ میلیارد ریال برای اجرای یک پروژه عمرانی از خزانه دریافت کرده است. این مؤسسه در حسابداری حساب مستقل تملک دارایی‌های سرمایه‌ای از مبنای تعهدی تعدیل شده و معیار جریان منابع مالی استفاده می‌کند و مجاز به انتقال مانده وجوه مصرف نشده به سال بعد است. مانده حساب‌های این حساب مستقل در پایان دوره مالی و پس از بستن حساب‌های موقت به شرح زیر است (ارقام به میلیارد ریال): بانک پرداخت ۲۵، پیش‌پرداخت ۱۵، موجودی مصالح ۳۵، بدهی به پیمانکار ۱۰، حساب‌های دریافتنی ۵. مانده مازاد تخصیص نیافته قابل انتقال به سال بعد این حساب مستقل چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۷۵",
+        "۵۵",
+        "۳۵",
+        "۲۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.259",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 259,
+      "questionText": "در حسابداری تعهدی کدام مراحل خرج (هزینه) قبل از پرداخت مشمول ثبت حسابداری است؟",
+      "passage": null,
+      "options": [
+        "تعهد",
+        "تأمین اعتبار و تعهد",
+        "تشخیص و تأمین اعتبار",
+        "تأمین اعتبار و تعهد همراه با تسجیل و نظارت مالی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.260",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 260,
+      "questionText": "حساب‌های مستقل فعالیت‌های از نوع دولتی مصوب هیأت استانداردهای حسابداری دولتی آمریکا (GASB) عبارتند از:",
+      "passage": null,
+      "options": [
+        "عمومی، اختصاصی و خدمات و تدارکات داخلی",
+        "عمومی، پروژه‌های سرمایه‌ای و بازپرداخت بدهی‌های بلندمدت عمومی",
+        "عمومی، اختصاصی، پروژه‌های سرمایه‌ای، بازپرداخت بدهی‌های بلندمدت عمومی",
+        "عمومی، خدمات و تدارکات داخلی و بازپرداخت بدهی‌های بلندمدت عمومی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.116",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 116,
+      "questionText": "کدام مفهوم در حسابداری و گزارشگری مالی از جهت نظری بر این موضوع تأکید می‌کند که چه چیزی باید اندازه‌گیری و در گزارش‌های مالی منعکس شود؟",
+      "passage": null,
+      "options": [
+        "مبنای حسابداری",
+        "معیار اندازه‌گیری",
+        "مبانی ارزش‌گذاری",
+        "معیار اندازه‌گیری و مبنای حسابداری"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۱۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.117",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 117,
+      "questionText": "مفهوم معیار اندازه‌گیری و مفهوم مبنای حسابداری در گزارشگری مالی چه ارتباطی با یکدیگر دارند؟",
+      "passage": null,
+      "options": [
+        "اولی جزء جدایی‌ناپذیر دومی است.",
+        "دومی جزء جدایی‌ناپذیر اولی است.",
+        "اولی هنگامی می‌تواند وظیفه خود را انجام دهد که با دومی همراه شود.",
+        "دومی جزء جدایی‌ناپذیر اولی است و اولی هنگامی می‌تواند وظیفه خود را انجام دهد که با دومی همراه شود."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۱۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.118",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 118,
+      "questionText": "یک مؤسسه دولتی ساختمانی به مبلغ ۲۰ میلیارد ریال به صورت نقد خریداری می‌کند. این رویداد مالی با معیار اندازه‌گیری جریان منابع اقتصادی با بدهکار کردن ................... و بستانکار کردن ................... به مبلغ فوق در دفاتر مؤسسه ثبت می‌شود.",
+      "passage": null,
+      "options": [
+        "هزینه - بانک پرداخت",
+        "مخارج - بانک پرداخت",
+        "ساختمان - بانک پرداخت",
+        "علی‌الحساب - بانک پرداخت"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۱۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.119",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 119,
+      "questionText": "جمع درآمدهای وصولی یک مؤسسه دولتی در سال مالی ۹۱ مبلغ ۲۵۰ میلیارد ریال بوده است. از این مبلغ ۵۰ میلیارد ریال مربوط به درآمدهای تحقق یافته سال قبل و مبلغ ۲۰ میلیارد ریال نیز مربوط به درآمدهایی است که در سال بعد تحقق می‌یابد. مانده حساب‌های دریافتنی اول سال مالی و پایان سال مالی به ترتیب مبلغ ۳۰ و ۶۰ میلیارد ریال است. اگر در سال مالی ۹۱ برای درآمدهای مشکوک‌الوصول ۱۰ میلیارد ریال ذخیره پیش‌بینی شده باشد و ۵ میلیارد ریال از درآمدهای همان سال نیز در ۶۰ روز بعد از سال مالی قابل وصول نباشد درآمد سال مالی ۹۱ در مبنای تعهدی کامل چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۱۹۵",
+        "۲۵۵",
+        "۲۱۰",
+        "۲۶۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.120",
+      "subject": "governmental_accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 120,
+      "questionText": "با توجه به اطلاعات سؤال ۱۱۹، درآمد سال ۹۱ مؤسسه در مبنای تعهدی تعدیل شده و نقدی تعدیل شده به ترتیب چند میلیارد ریال است؟",
+      "passage": null,
+      "options": [
+        "۱۹۵ و ۲۵۰",
+        "۲۰۰ و ۲۰۰",
+        "۲۱۰ و ۱۸۰",
+        "۲۱۰ و ۲۵۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۲۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "هستهٔ خودارزیابی سازه‌ای در روان‌شناسی کارآفرینی است و از چهار عنصر ساخته می‌شود: کفایت نفس، احترام به خود، کا",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "پرسش موضوع اصلی، اندیشهٔ کل متن را می‌خواهد نه یک جزئیات. متن دربارهٔ قدرت گوگل و پیامد اخلاقی آن بحث می‌کند.",
+      "usedCount": 39
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "نظریهٔ منبع‌محور مزیت پایدار را در منابع کمیاب و غیرقابل تقلید و نامتجانس می‌جوید.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "برای شمارش افراد با عدد رو به افزایش، ساختار an increasing number of به‌علاوهٔ اسم جمع به کار می‌رود. این گروه",
+      "usedCount": 15
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "مشتری‌مداری یعنی سازمان از نیاز مشتری آغاز کند و کالا و خدمت را بر پایهٔ آن بسازد. این نگاه با محصول‌مداری و ف",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری در تعریف شومپیتر پنج شکل دارد: کالای تازه، روش تولید تازه، بازار تازه، منبع تأمین تازه و سازمان‌دهی تاز",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 7
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "در روش مقایسهٔ زوجی هر دو نفر یک بار با هم سنجیده می‌شوند. شمار مقایسه‌ها برابر است با n ضرب در n منهای یک، تق",
+      "usedCount": 7
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 6
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 6
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "usedCount": 6
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10232769/",
+      "sampleTopic": "در نظریهٔ علوم رفتاری، بیشتر فعالیت سازمان‌های خدماتی تصمیم‌گیری و فرایندهای اطلاعاتی است و عامل تعیین‌کننده ت",
+      "usedCount": 5
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 5
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 5
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_bubble",
+      "sampleTopic": "پرسش هدف نویسنده، کارکرد کل متن را می‌خواهد. متن دربارهٔ حباب قیمت و سازوکار بازخورد بحث می‌کند.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+      "sampleTopic": "فرایند اشاعهٔ نوآوری نزد راجرز پنج مرحله دارد و از آگاهی تا تثبیت رفتار ادامه می‌یابد.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده، وجوه مصرف‌نشده از کسر هزینه و ذخیره‌های پایان دوره از دریافتی خزانه به دست می‌آید و ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "در نامهٔ ۵۳ نهج‌البلاغه، امام علی مدیر را به مهربانی با مردم و احسان به زیردستان سفارش می‌کند و همین رفتار را ",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brand_management",
+      "sampleTopic": "در مدیریت برند چند آسیب شناخته‌شده وجود دارد. جنون برند یعنی شرکت بیش از اندازه به رقبا واکنش می‌دهد و با هر ح",
+      "usedCount": 5
+    },
+    {
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 4
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/1-4-evolution-of-the-marketing-concept",
+      "sampleTopic": "دیدگاه محصول (product concept) یعنی سازمان محصول برتر با کیفیت و عملکرد و ویژگی نوآورانه می‌سازد و فرض می‌کند ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 4
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/outsourcing",
+      "sampleTopic": "واژهٔ «outsourcing» یعنی پرداخت پول به شرکت دیگر برای انجام بخشی از کار شرکت؛ متن میان کارهای واگذارشده به فرو",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "sampleTopic": "رهیافت جامعه‌شناسی به کارآفرینی پدیده را از زاویهٔ ساختار اجتماعی، نهادها و شبکه‌ها بررسی می‌کند، نه از زاویهٔ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_model",
+      "sampleTopic": "مدل کسب و کار نشان می‌دهد شرکت چگونه ارزش برای مشتری می‌سازد، آن را به مشتری می‌رساند و بخشی از آن ارزش را به ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Justice",
+      "sampleTopic": "در سخنان امام علی، عدالت پایهٔ پایداری حکومت و جامعه است و ظلم مایهٔ نابودی آن. برکت نیز در گرو برپایی عدالت د",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "نظریهٔ سیستم‌ها ویژگی‌هایی دارد: کل‌گرایی، هدف‌جویی، آنتروپی و هم‌پایانی. کل‌گرایی می‌گوید کل بیش از جمع اجزا ",
+      "usedCount": 4
+    }
+  ]
+}
