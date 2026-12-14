@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T11:41:51.260Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 2252,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Contingency_plan",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60387,
+      "title": "Contingency plan - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Web3",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32101,
+      "title": "Web3 - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155578,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248616,
+      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116790,
+      "title": "Innovation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sustainable_development",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89181,
+      "title": "Sustainable development - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_effectiveness",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32311,
+      "title": "Organizational effectiveness - Wikipedia"
+    }
+  ]
+}

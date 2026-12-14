@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-phd_specialized-03a",
+  "subject": "phd_specialized",
+  "queueBatch": "phd_specialized-03",
+  "phase": 3,
+  "remainingFresh": 25,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.phd2162.1403.620C.20",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 20,
+      "questionText": "در کدام نوع برنامه‌ریزی حوادث و شرایط جدید پیش‌بینی می‌گردند و عکس‌العمل‌ها و پاسخ‌های مناسب برای آن‌ها در نظر گرفته می‌شوند؟",
+      "passage": null,
+      "options": [
+        "اقتضایی",
+        "اضطراری",
+        "مبتنی بر هدف",
+        "مبتنی بر استثنا"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.200",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 200,
+      "questionText": "کدام فناوری زیر بر افراد، شخصی‌سازی، جستجوی هوشمند و تبلیغات رفتاری هدف‌گذاری مخاطب تمرکز دارد؟",
+      "passage": null,
+      "options": [
+        "شبکه‌های اجتماعی",
+        "سازمان ۲",
+        "وب ۲",
+        "وب ۳"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.201",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 201,
+      "questionText": "از دیدگاه شومپیتر تخریب خلاق در کدام بستر (زمینه) شکل می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "نظام سوسیالیستی",
+        "نظام سرمایه‌داری",
+        "ساختار انحصار کامل",
+        "ساختار رقابت کامل"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.202",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 202,
+      "questionText": "کدام مکتب زیر هر دو جنبه عرضه و تقاضا را در تجزیه و تحلیل اقتصادی وارد می‌کند؟",
+      "passage": null,
+      "options": [
+        "کلاسیک",
+        "نهادگرایی",
+        "نئوکلاسیک",
+        "شیکاگو"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.203",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 203,
+      "questionText": "کدام نظریه به عنوان رهیافت شومپیتری جدید مطرح شد؟",
+      "passage": null,
+      "options": [
+        "تکاملی",
+        "کشف کارآفرینانه",
+        "بوم‌شناسی جمعیت",
+        "هوشیاری کارآفرینانه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.204",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 204,
+      "questionText": "غایت و هدف کارآفرینی پایدار کدام است؟",
+      "passage": null,
+      "options": [
+        "خلق ارزش در قلمرو محیطی",
+        "خلق سرمایه اجتماعی و ارزش‌های اجتماعی",
+        "خلق ارزش‌های اقتصادی، اجتماعی و محیطی به صورت توأمان",
+        "توجه به پیامدهای محیطی و اجتماعی و اطمینان از موفقیت شرکت به صورت توأمان"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.205",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 205,
+      "questionText": "در مدل فرصت‌گرای کارآفرینی سازمانی «منابع» و «مالکیت سازمانی» به ترتیب چگونه هستند؟",
+      "passage": null,
+      "options": [
+        "اختصاصی - پراکنده",
+        "اختصاصی - متمرکز",
+        "برنامه‌ریزی شده - متمرکز",
+        "برنامه‌ریزی نشده - پراکنده"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.206",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 206,
+      "questionText": "کدام مورد جزء منابع فرصت نیست؟",
+      "passage": null,
+      "options": [
+        "تغییرات در نرخ ارز",
+        "عدم تقارن اطلاعات",
+        "عوامل ارتقادهنده بهره‌وری",
+        "تغییرات تقاضا در برابر عرضه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.207",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 207,
+      "questionText": "نظریه اثرسازی (Effectuation) بیشترین همخوانی را با کدام نظریه دارد؟",
+      "passage": null,
+      "options": [
+        "تخصیص منابع",
+        "خلق فرصت",
+        "کشف فرصت",
+        "تشخیص فرصت"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.208",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 208,
+      "questionText": "کارایی مالی، مزیت نسبی در منابع و مزیت رقابتی در بازار از عناصر کدام نظریه هستند؟",
+      "passage": null,
+      "options": [
+        "بنگاه کارآفرینانه",
+        "منبع محور",
+        "قابلیت پویا",
+        "مزیت منابع"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.209",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 209,
+      "questionText": "با توجه به مراحل توسعه کسب و کار به ترتیب کدام روش‌های تأمین مالی مورد استفاده قرار می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "منابع شخصی - دوستان - فرشتگان کسب و کار - عرضه عمومی - سرمایه‌گذاری مخاطره پذیر - بانک‌های تجاری",
+        "منابع شخصی - دوستان - فرشتگان کسب و کار - سرمایه‌گذاری مخاطره پذیر - بانک‌های تجاری",
+        "سرمایه‌گذاری مخاطره پذیر - فرشتگان کسب و کار - منابع شخصی - دوستان - عرضه عمومی",
+        "فرشتگان کسب و کار - عرضه عمومی - بانک‌های تجاری - جمع‌سپاری"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۰۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.21",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 21,
+      "questionText": "در کدام سبک‌های تصمیم‌گیری مدیران تحمل ابهام زیاد است؟",
+      "passage": null,
+      "options": [
+        "رفتاری - آمرانه",
+        "تحلیلی - آمرانه",
+        "رفتاری - ادراکی",
+        "تحلیلی - ادراکی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.210",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 210,
+      "questionText": "بر اساس فرضیه محلی‌سازی در نظریه سرریز دانش کارآفرینی کدام مورد درست است؟",
+      "passage": null,
+      "options": [
+        "سرریز دانش کارآفرینی بیشتر در فضای جغرافیایی نزدیک منبع واقعی تولید دانش اتفاق می‌افتد.",
+        "فعالیت‌های کارآفرینی در بسترهایی بیشتر رشد می‌کنند که سرمایه‌گذاری روی دانش جدید بیشتر است.",
+        "شرکت‌های جدید با استفاده از دانشی ایجاد می‌شوند که از منبع تولید آن دانش جدید سرازیر شده باشند.",
+        "شرکت‌هایی که به صورت کارآمدتر از جریان دانش بهره‌برداری می‌کنند کمتر تحت تأثیر دانش قرار می‌گیرند."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
+      "usedCount": 70
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 57
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 49
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "ترکیب ثابت <bdi>devoted to</bdi> یعنی «وقف‌شده به» و بعد از آن حرف اضافهٔ <bdi>to</bdi> می‌خواهد، نه مصدر یا ف",
+      "usedCount": 46
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 33
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 32
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 31
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
+      "usedCount": 29
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
+      "usedCount": 28
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 20
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
+      "usedCount": 14
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 10
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "امتیازدهی رفتاری رفتارهای قابل مشاهده را با مقیاس مشترک می‌سنجد و برای مقایسه در مقیاس بزرگ مناسب است.",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
+      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 7
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
+      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
+      "usedCount": 7
+    }
+  ]
+}
