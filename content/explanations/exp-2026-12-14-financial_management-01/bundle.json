@@ -1,0 +1,249 @@
+{
+  "batchId": "exp-2026-12-14-financial_management-01",
+  "subject": "financial_management",
+  "queueBatch": "financial_management-01",
+  "phase": 3,
+  "remainingTotal": 4,
+  "slice": [
+    0,
+    4
+  ],
+  "count": 4,
+  "items": [
+    {
+      "id": "q.k1392.262",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 262,
+      "questionText": "شرکت الف قصد جایگزینی ماشین‌آلات موجود را با ماشین‌آلات جدید دارد. ماشین‌آلات جدید موجب صرفه‌جویی در هزینه‌های تولید به میزان سالانه ۱۰ میلیون ریال می‌باشد که ارزش فعلی تجمعی این صرفه‌جویی‌ها پس از مالیات معادل ۵۰ میلیون ریال است و در مقابل موجب افزایش هزینه استهلاک به میزان سالیانه ۵ میلیون ریال می‌شود که خالص ارزش فعلی تجمعی آثار این هزینه ها ۱۰ میلیون ریال است. قیمت تمام شده و استهلاک انباشته ماشین‌آلات موجود به ترتیب ۲۰۰ و ۵۰ میلیون ریال است که با تحمل زیانی معادل ۳۰ میلیون ریال قابل فروش است. شرکت برای خرید ماشین‌آلات جدید باید مبلغ ۱۶۰ میلیون ریال بپردازد. نرخ مالیات ۳۰ درصد است. NPV (ارزش فعلی خالص) طرح جایگزینی چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "-۱۰",
+        "۲۰",
+        "۲۹",
+        "۶۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.270",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 270,
+      "questionText": "حجم هزینه‌های ثابت شرکت الف ۱۰۰ میلیون ریال است که ۲۰ درصد آن هزینه استهلاک می‌باشد. قیمت فروش هر واحد محصول شرکت ۱۰۰ هزار ریال و هزینه‌های متغیر هر واحد محصول ۶۰ درصد قیمت فروش است. تعداد فروش برای دستیابی به نقطه سربه‌سر حسابداری و نقطه سربه‌سر نقدی به ترتیب از راست به چپ چند هزار واحد است؟",
+      "passage": null,
+      "options": [
+        "۲۰ و ۲۵",
+        "۲۵ و ۲۰",
+        "۶۰ و ۱۰۰",
+        "۱۰۰ و ۶۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.278",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 278,
+      "questionText": "سه پروژه سرمایه‌گذاری با جریان‌های نقدی زیر در دست است (پروژه A: زمان 0 (-10)، زمان 1 (+12) | پروژه B: زمان 0 (-5)، زمان 1 (+6) | پروژه C: زمان 0 (-10)، زمان 1 (+12)). با فرض اینکه هر سه پروژه دارای ریسک یکسان باشد کدام گزینه مناسب‌تر است؟",
+      "passage": null,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "بدون نرخ تنزیل قابل تعیین نیست."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.147",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 147,
+      "questionText": "دوره گردش موجودی کالا، دوره وصول حساب‌های دریافتنی و دوره پرداخت حساب‌های پرداختنی یک شرکت به ترتیب ۸۰، ۴۰ و ۵۰ روز است. دوره عملیاتی و دوره گردش وجه نقد به ترتیب از راست به چپ چند روز است؟",
+      "passage": null,
+      "options": [
+        "۷۰ و ۱۱۰",
+        "۷۰ و ۱۲۰",
+        "۱۲۰ و ۷۰",
+        "۱۲۰ و ۳۲۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
+      "sampleTopic": "حق تقدم سهام حق خرید سهم جدید است و خودش سهم نیست. تا وقتی افزایش سرمایه در مرجع ثبت شرکت‌ها ثبت نشده، دارندهٔ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operating_leverage",
+      "sampleTopic": "درجهٔ اهرم مرکب، درصد تغییر سود هر سهم را در برابر درصد تغییر فروش می‌سنجد. رابطهٔ آن ضرب درجهٔ اهرم عملیاتی د",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+      "sampleTopic": "قضیهٔ میلر و مودیلیانی با مالیات می‌گوید ارزش شرکت اهرمی برابر ارزش شرکت بی بدهی به‌علاوهٔ سپر مالیاتی بدهی اس",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Share_repurchase",
+      "sampleTopic": "بازخرید سهام خرید سهام خود شرکت از بازار است. این کار شمار سهام را کم می‌کند و اگر سهام زیر ارزش واقعی خریداری",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Present_value",
+      "sampleTopic": "ارزش فعلی یک مبلغ یک واحدی در پایان پنج دوره با نرخ تنزیل سالانهٔ ده درصد، از تنزیل مبلغ آینده با عامل تنزیل ب",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pecking_order_theory",
+      "sampleTopic": "نظریهٔ سلسله مراتب تأمین مالی بر پایهٔ اطلاعات نامتقارن بنا شده است و ترتیب ترجیح منابع مالی را سود انباشته، س",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-finance/pages/11-2-dividend-discount-models-ddms",
+      "sampleTopic": "ارزش سهم برابر با ارزش فعلی همهٔ سودهای نقدی آینده است؛ شرکت در پایان سال چهارم برای نخستین بار نیمی از سود خا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Internal_rate_of_return",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Double_taxation",
+      "sampleTopic": "وقتی سود شرکت پس از مالیات شرکتی میان سهامداران تقسیم می‌شود، سود نقدی دوباره مشمول مالیات می‌شود و مالیات مؤث",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Free_cash_flow",
+      "sampleTopic": "جریان نقد آزاد برابر است با جریان نقد حاصل از فعالیت‌های عملیاتی منهای مخارج سرمایه‌ای؛ مخارج سرمایه‌ای در صور",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_of_capital",
+      "sampleTopic": "هزینهٔ سهام ممتاز چون از سود پس از مالیات پرداخت می‌شود، سپر مالیاتی ندارد و برابر با سی درصد است؛ هزینهٔ بدهی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Geometric_mean",
+      "sampleTopic": "میانگین هندسی بازده همواره کمتر یا مساوی میانگین حسابی است؛ برابری فقط وقتی رخ می‌دهد که همهٔ بازده‌ها برابر ب",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Compound_interest",
+      "sampleTopic": "بهرهٔ ساده فقط بر اصل سپرده در هر سال حساب می‌شود. بهرهٔ مرکب بر اصل به‌علاوهٔ بهرهٔ انباشته حساب می‌شود، پس د",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_structure",
+      "sampleTopic": "بدهی بیشتر یعنی بهرهٔ ثابت بیشتر و فشار بیش‌تر بر سود باقی‌مانده برای سهامداران عادی. این فشار، ریسک مالی سهام",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital",
+      "sampleTopic": "میانگین موزون هزینهٔ سرمایه، هزینهٔ هر منبع را به وزن سهم آن منبع در ساختار سرمایه ضرب می‌کند و جمع می‌زند. هز",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Annuity",
+      "sampleTopic": "اقساط مساوی ماهیانه یک مستمری است. مبلغ وام برابر است با قسط ضرب در ضریب ارزش فعلی مستمری، یعنی یک منهای یک به",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_rate_of_return",
+      "sampleTopic": "نرخ بازده حسابداری از سود حسابداری و سرمایه‌گذاری اولیه یا متوسط محاسبه می‌شود و هزینهٔ بهره در سود حسابداری ه",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Earnings_before_interest_and_taxes",
+      "sampleTopic": "نقطهٔ بی‌تفاوتی جایی است که سود هر سهم در دو ساختار سرمایه برابر شود. سود هر سهم برابر است با سود پس از مالیات",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_conversion_cycle",
+      "sampleTopic": "دورهٔ گردش وجه نقد برابر است با دورهٔ گردش موجودی به‌علاوهٔ دورهٔ وصول مطالبات منهای دورهٔ پرداخت بدهی. هر دور",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_policy",
+      "sampleTopic": "نظریه‌های تقسیم سود دربارهٔ اثر علامت‌دهی سود، اثر مالیات و مرحلهٔ چرخهٔ عمر شرکت بر سیاست سود بحث می‌کنند. مت",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modified_internal_rate_of_return",
+      "sampleTopic": "در نرخ بازده داخلی تعدیل‌شده، جریان‌های نقدی میان‌دوره‌ای با نرخ هزینهٔ سرمایه به پایان دوره می‌رسند و سپس باز",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Effective_interest_rate",
+      "sampleTopic": "نرخ مؤثر، نرخ اسمی را با کسر کارمزد و هزینهٔ جانبی از مبلغ دریافتی تعدیل می‌کند. مخرج کوچک‌تر می‌شود و نرخ بال",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Convertible_bond",
+      "sampleTopic": "اوراق قابل تبدیل به سهام عادی تبدیل می‌شود. این ویژگی دارنده را به سهامدار آینده پیوند می‌دهد و انگیزهٔ نظارت ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Retention_ratio",
+      "sampleTopic": "ارزش سهم برابر است با سود نقدی سال بعد تقسیم بر تفاضل نرخ تنزیل و نرخ رشد پایدار.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Working_capital",
+      "sampleTopic": "سرمایه در گردش خالص تفاضل دارایی جاری و بدهی جاری است و بخش پایدار دارایی جاری را نشان می‌دهد.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systematic_risk",
+      "sampleTopic": "ریسک سیستماتیک همهٔ بازار را می‌گیرد و با تنوع‌بخشی از میان نمی‌رود، ولی ریسک خاص شرکت قابل حذف است.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/68%E2%80%9395%E2%80%9399.7_rule",
+      "sampleTopic": "در توزیع نرمال، حدود ۶۸ درصد مقادیر در فاصلهٔ یک انحراف معیار از میانگین می‌افتند.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DuPont_analysis",
+      "sampleTopic": "بازده حقوق صاحبان سهام سود خالص را به حقوق صاحبان سهام نسبت می‌دهد و ضریب اهرم جمع دارایی را می‌سازد.",
+      "usedCount": 1
+    }
+  ]
+}

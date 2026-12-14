@@ -1,0 +1,305 @@
+{
+  "batchId": "exp-2026-12-14-operations_research-01a",
+  "subject": "operations_research",
+  "queueBatch": "operations_research-01",
+  "phase": 3,
+  "remainingTotal": 19,
+  "slice": [
+    0,
+    12
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.k1391.56",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 56,
+      "questionText": "با توجه به شکل تغییر محدودیت سوم (2x1 + x2 ≤ 15) به کدام صورت زیر مسأله را به حالت خاص تبهگن (تباهیده - Degenerate) و منطقه موجه نامحدود تبدیل می‌کند؟ (محدودیت اول و دوم در نقطه (3, 3) متقاطع‌اند)",
+      "passage": null,
+      "options": [
+        "2x1 + x2 ≤ 9",
+        "2x1 + x2 ≥ 9",
+        "2x1 + x2 ≥ 15",
+        "2x1 + x2 = 9"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.57",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 57,
+      "questionText": "با توجه به شکل مقابل (ناحیه محدود به چهار خط x1 ≥ 4، خط ۱ با عرض از مبدأ ۴، خط ۲ و خط ۴ با تقاطع در ۱۵) برای هر یک از موارد الف، ب و ج کدام یک از گزینه‌ها صحیح است؟\nالف) مدل دارای چند متغیر است؟ ب) کدام حالت خاص در مدل وجود دارد؟ ج) متغیر R با چه مقداری وارد پایه خواهد شد؟",
+      "passage": null,
+      "options": [
+        "۲ متغیر، جواب بهینه چندگانه با مقدار ۱۵",
+        "۷ متغیر، حالت تباهیدگی با مقدار ۴",
+        "۶ متغیر، حالت تباهیدگی، با مقدار 15/4",
+        "۸ متغیر، جواب بهینه چندگانه با مقدار ۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.59",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 59,
+      "questionText": "جدول سیمپلکس زیر را در نظر بگیرید؛ همه متغیرها غیرمصنوعی هستند (سطر Z: x3=a, x4=b, RHS=2؛ سطر x1: x1=1, x4=d, RHS=1؛ سطر x2: x2=1, x3=1, x4=2, RHS=3؛ سطر x5: x3=c, x4=5, x5=1, RHS=e). به ازای چه مقادیری از پارامترها مسأله دارای جواب بهینه نامحدود است؟ (با فرض e > 0)",
+      "passage": null,
+      "options": [
+        "c ≤ 0 و a > 0",
+        "b ≤ 0 و d ≤ 0",
+        "a < 0 و c ≤ 0",
+        "یکی از a یا b صفر باشد و دیگری نامنفی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.65",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 65,
+      "questionText": "مسأله و جدول نهایی یک مدل برنامه‌ریزی خطی به صورت زیر است:\nMax Z = x1 + 3x2 + 5x3 ; s.t: x1 + 3x2 + x3 ≤ 40 ; 2x1 + 2x2 ≤ 20 ; x1 + 4x2 ≤ 20 ; x1, x2, x3 ≥ 0\n(جدول نهایی: سطر Z: x1=4, s1=1, s2=2, RHS=160؛ سطر x2: x1=-1/4, x2=1, s1=1/2, s2=-1/4, RHS=5؛ سطر x3: x1=3/2, x3=1, s2=1/2, RHS=35؛ سطر s3: x1=2, s1=2, s2=1, s3=1, RHS=10)\nمعادلات معرف نقطه بهینه کدام است؟",
+      "passage": null,
+      "options": [
+        "x1 + 4x2 = 20 , x1 + 2x2 = 20 , x3 = 0",
+        "x1 + 2x2 = 20 , x1 + 3x2 + x3 = 20 , x1 = 0",
+        "2x1 + 2x2 = 20 , x1 + 3x2 + x3 = 40 , x1 = 0",
+        "x1 = x2 = s3 = 0 , s1 = 10 , x3 = 30 , x2 = 5"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.69",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 69,
+      "questionText": "برنامه‌ریزی تولید ۳ محصول را در یک کارگاه با در نظر گرفتن دو محدودیت مربوط به ماده اولیه و ساعت کار نیروی انسانی مورد نیاز به ترتیب به صورت زیر در نظر بگیرید:\nMax Z = 3x1 + x2 + 5x3 ; s.t: 6x1 + 3x2 + 5x3 ≤ 45 (ماده اولیه) ; 3x1 + 4x2 + 5x3 ≤ 30 (ساعت کار) ; x1, x2, x3 ≥ 0\nاگر جدول بهینه سیمپلکس برای آن به صورت زیر بوده (سطر Z: x2=3, s2=1, RHS=35؛ سطر x1: x1=1, x2=-1/3, s1=1/3, s2=-1/3, RHS=5؛ سطر x3: x2=1, x3=1, s1=-1/5, s2=2/5, RHS=3) و قرار باشد یک محصول جدید در برنامه‌ریزی تولید قرار گیرد کدام یک از گزینه‌های زیر صحیح بوده و اقتصادی بودن تولید محصول را نشان می‌دهد؟ محصول x4 که هر واحد آن سود ................... واحد پولی دارد و به ................... واحد ماده اولیه و ................... ساعت کار نیروی انسانی احتیاج دارد.",
+      "passage": null,
+      "options": [
+        "۴، ۳، ۵ و ۲",
+        "۶، ۵، ۱ و ۶",
+        "۵، ۴، ۲ و ۵",
+        "۷، ۲، ۱ و ۳"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.70",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 70,
+      "questionText": "در مسأله سؤال ۶۹، اگر جدول بهینه سیمپلکس برای آن به قرار زیر باشد برای سود C_2 = 5 از محصول دوم:",
+      "passage": null,
+      "options": [
+        "تولید محصول دوم همچنان غیراقتصادی است.",
+        "تولید محصول دوم اقتصادی و تولید محصول سوم قطع می‌شود.",
+        "هر سه محصول اول، دوم و سوم تولید خواهند شد.",
+        "تولید محصول دوم اقتصادی و تولید محصول اول قطع می‌شود."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.71",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 71,
+      "questionText": "در یک مسأله برنامه‌ریزی خطی پارامتری یکی از تکرارها به صورت جدول زیر است (سطر Z: x3 = 20 - 3θ, s1 = 9 - θ؛ سطر x1: x1=1, s1=1, s2=1, RHS = 15 - 2θ؛ سطر x2: x2=1, x3=8, s1=3, s2=2, RHS = 25 + 3θ). با فرض θ ≥ 0 در ادامه مسأله:",
+      "passage": null,
+      "options": [
+        "مسأله ادامه ندارد.",
+        "از روش سیمپلکس ثانویه استفاده می‌شود.",
+        "از روش سیمپلکس استفاده می‌شود.",
+        "از هر یک از روش‌های سیمپلکس استفاده می‌شود."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.72",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 72,
+      "questionText": "تعداد متغیرهای اساسی در یک مسأله حمل و نقل با ۵ مبدأ و ۶ مقصد که مجموع عرضه و تقاضا برابر نباشد کدام است؟",
+      "passage": null,
+      "options": [
+        "۹",
+        "۱۱",
+        "۱۰",
+        "۱۲"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.73",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 73,
+      "questionText": "با توجه به جدول حمل و نقل زیر که Z بیانگر هزینه کل است (Z = 9200) چنانچه x_{11} = 100 شود با فرض اینکه ضریب a = 20 باشد مقدار تابع هدف چه مقدار تغییر می‌کند؟ (مبدأ ۱: عرضه ۱۰۰ [به ۱ هزینه a، به ۲ هزینه ۱۴، به ۳ جریان ۱۰۰ هزینه ۰، به ۴ هزینه ۲۲] | مبدأ ۲: عرضه ۳۰۰ [به ۱ جریان ۱۵۰ هزینه ۱۵، به ۲ جریان ۱۰۰ هزینه ۱۰، به ۳ جریان ۵۰ هزینه ۱۵، به ۴ هزینه ۸] | مبدأ ۳: عرضه ۲۰۰ [به ۱ هزینه ۰، به ۲ هزینه ۱۵، به ۳ جریان ۵۰ هزینه ۰، به ۴ جریان ۱۵۰ هزینه ۱۸])",
+      "passage": null,
+      "options": [
+        "۲۰۰۰ واحد کاهش می‌یابد.",
+        "۲۹۰۰ واحد کاهش می‌یابد.",
+        "۲۰۰۰ واحد افزایش می‌یابد.",
+        "۲۹۰۰ واحد افزایش می‌یابد."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.74",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 74,
+      "questionText": "چنانچه در یک مدل حمل و نقل U2 = V2 = K باشد در آن صورت جواب بهینه چندگانه کدام است؟",
+      "passage": null,
+      "options": [
+        "C_{22} = 2K",
+        "C_{22} = K + 2",
+        "X_{22} = 2K",
+        "X_{22} = 2K + 2"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.75",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 75,
+      "questionText": "جدول مقابل مربوط به یک مسأله حمل و نقل با هدف حداقل کردن هزینه می‌باشد (از ۱ با عرضه ۹۵: به ۱ هزینه ۰، به ۲ هزینه ۲ | از ۲ با عرضه ۵۵: به ۱ هزینه ۱، به ۲ هزینه ۳ | تقاضا: به ۱=۸۵، به ۲=۶۵). با فرض آنکه u_i و v_j متغیرهای ثانویه متناظر با محدودیت‌های عرضه و تقاضا باشند مسأله ثانویه این مسأله در کدام یک از مجموعه‌های زیر است؟",
+      "passage": null,
+      "options": [
+        "Min Z' = 95 u1 + 55 u2 + 85 v1 + 65 v2 ; s.t: u1+v1 ≥ 0, u1+v2 ≥ 2, u2+v1 ≥ 1, u2+v2 ≥ 3 ; u_i, v_j ≥ 0",
+        "Max Z' = 5 u1 + 3 u2 + v1 + 2 v2 ; s.t: u1+v1 ≤ 20, u2+v1 ≤ 55, u1+v2 ≤ 15, u2+v2 ≤ 20 ; u_i, v_j ≥ 0",
+        "Min Z = 95 u1 + 55 u2 + 85 v1 + 65 v2 ; s.t: u1+v1 = 0, u1+v2 = 2, u2+v1 = 1, u2+v2 = 3 ; u_i, v_j آزاد در علامت",
+        "Max Z = 95 u1 + 55 u2 + 85 v1 + 65 v2 ; s.t: u1+v1 ≤ 0, u1+v2 ≤ 2, u2+v1 ≤ 1, u2+v2 ≤ 3 ; u_i, v_j آزاد در علامت"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.76",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 76,
+      "questionText": "محصول A یکی از محصولاتی است که امکان تولید آن وجود دارد؛ در صورت تولید مقدار آن باید ۲، ۵ یا ۸ عدد باشد. کدام یک از موارد زیر نشان‌دهنده این محدودیت است؟ (x_A عبارتست از مقدار تولید محصول A)",
+      "passage": null,
+      "options": [
+        "x_A = 2y1 + 5y2 + 8y3 ; y1 + y2 + y3 = 1 ; y_i = 0, 1",
+        "x_A = 2y1 + 5y2 + 8y3 ; y1 + y2 + y3 = 0 ; y_i = 0, 1",
+        "x_A = 2y1 + 5y2 + 8y3 ; y1 + y2 + y3 ≥ 1 ; y_i = 0, 1",
+        "x_A = 2y1 + 5y2 + 8y3 ; y1 + y2 + y3 ≤ 1 ; y_i = 0, 1"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جواب پایه، شمار متغیرهای پایه برابر شمار محدودیت‌ها است. اگر یکی از متغیرهای پایه در جواب بهینه صفر شود، جو",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sensitivity_analysis",
+      "sampleTopic": "در جدول نهایی، ستون هر متغیر کمبود نشان می‌دهد تغییر یک واحد در سمت راست محدودیت مربوط با چه ضریبی به متغیرهای",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "وقتی جواب بهینه فقط روی مرز یک محدودیت می‌نشیند، آن نقطه برخورد خط تابع هدف با همان محدودیت است و محدودیت‌های ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kruskal%27s_algorithm",
+      "sampleTopic": "کم‌ترین شبکهٔ پیونددهندهٔ همهٔ گره‌ها همان درخت فراگیر کمینه است. الگوریتم کروسکال یال‌ها را از ارزان به گران ",
+      "usedCount": 1
+    }
+  ]
+}

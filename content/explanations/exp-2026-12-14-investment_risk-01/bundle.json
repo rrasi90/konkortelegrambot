@@ -1,0 +1,254 @@
+{
+  "batchId": "exp-2026-12-14-investment_risk-01",
+  "subject": "investment_risk",
+  "queueBatch": "investment_risk-01",
+  "phase": 3,
+  "remainingTotal": 4,
+  "slice": [
+    0,
+    4
+  ],
+  "count": 4,
+  "items": [
+    {
+      "id": "q.k1391.102",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 102,
+      "questionText": "ماتریس کوواریانس سه دارایی A، B و C به صورت زیر است (Cov(A,B)=-2, Cov(A,C)=2.5, Cov(B,C)=1). در صورتی که وزن سرمایه‌گذاری در هر سه برابر و انحراف معیار این سه دارایی به ترتیب ۳، ۲ و ۴ باشد ریسک (واریانس) بازده پرتفوی کدام است؟",
+      "passage": null,
+      "options": [
+        "۴",
+        "۲",
+        "۳",
+        "۱"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۰۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1391.117",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 117,
+      "questionText": "با فرض ثبات سایر عوامل رابطه بین بازده پیش‌بینی شده یک سهم و ریسک بازار کدام است؟",
+      "passage": null,
+      "options": [
+        "نامشخص",
+        "مستقیم",
+        "بی‌ارتباط",
+        "معکوس"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۱۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.104",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 104,
+      "questionText": "اگر π نرخ تورم و i نرخ بازده اسمی باشد کدام گزینه نرخ بازده واقعی (Real) را نشان می‌دهد؟",
+      "passage": null,
+      "options": [
+        "i / π",
+        "r + i",
+        "(1 + r)/(1 + i) - 1",
+        "-(1 + i)"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۰۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.105",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 105,
+      "questionText": "کدام یک از گزینه‌ها نشانگر نمای بازده (payoff profile) استراتژی اختیار خرید پوشش یافته (Covered call) است؟ (نمودار ۴ خط افقی ثابت برای قیمت‌های پایین و کاهنده پس از قیمت اعمال)",
+      "passage": null,
+      "options": [
+        "نمودار ۱",
+        "نمودار ۲",
+        "نمودار ۳",
+        "نمودار ۴"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۰۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 8
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "http://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "با همبستگی منهای یک، ریسک پرتفوی را می‌توان به صفر رساند. وزن هر دارایی در این نقطه از نسبت انحراف معیار دارای",
+      "usedCount": 5
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 4
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 4
+    },
+    {
+      "url": "https://www.lseg.com/content/dam/ftse-russell/en_us/documents/methodology/corporate-actions-methodology.pdf",
+      "sampleTopic": "سود نقدی و افزایش سرمایه هر دو ارزش هر سهم را رقیق می‌کنند. قیمت تئوریک از جمع قیمت بازار و آوردهٔ نقدی هر سهم",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.nyse.com/publicdocs/nyse/indices/NYSE_Indices_Guide_to_Corporate_Actions_Handling.pdf",
+      "sampleTopic": "افزایش سرمایه از محل اندوخته‌ها تنها تعداد سهام را بیشتر و قیمت هر سهم را به همان نسبت کمتر می‌کند. ارزش کل شر",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.investopedia.com/terms/h/holdingperiodreturn-yield.asp",
+      "sampleTopic": "بازده دوره‌ای از نسبت قیمت پایان به قیمت آغاز ساخته می‌شود. برای دورهٔ چندساله، بازده کل همان نسبت منهای یک اس",
+      "usedCount": 3
+    },
+    {
+      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
+      "usedCount": 3
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
+      "usedCount": 3
+    },
+    {
+      "url": "https://biz.libretexts.org/Bookshelves/Finance/Risk_Management_for_Enterprises_and_Individuals/03%3A_Risk_Attitudes_-_Expected_Utility_Theory_and_Demand_for_Hedging/3.04%3A_Choice_under_Uncertainty_-_Expected_Utility_Theory",
+      "sampleTopic": "تابع مطلوبیت ثروت نشان می‌دهد فرد از ثروت بیشتر چه اندازه رضایت می‌گیرد. شیب این تابع در هر نقطه مطلوبیت نهایی",
+      "usedCount": 3
+    },
+    {
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-options/calculating-options-moneyness-and-intrinsic-value",
+      "sampleTopic": "پاداش اختیار از ارزش ذاتی و ارزش زمانی ساخته می‌شود. ارزش ذاتی برای اختیار در سود مثبت است و ارزش زمانی بخش با",
+      "usedCount": 3
+    },
+    {
+      "url": "https://analystprep.com/study-notes/frm/part-1/financial-markets-and-products/mechanics-of-futures-markets/",
+      "sampleTopic": "فروشندهٔ آتی از افزایش قیمت زیان می‌کند و از کاهش آن سود. اخطار وقتی صادر می‌شود که زیان، فاصلهٔ وجه تضمین اول",
+      "usedCount": 3
+    },
+    {
+      "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/1995/random-walks-in-stock-market-prices",
+      "sampleTopic": "گشت تصادفی می‌گوید تغییرهای قیمت یا بازده، حافظه ندارند و از هم مستقل‌اند. پیامد آن نبود الگوی قابل بهره‌بردار",
+      "usedCount": 3
+    },
+    {
+      "url": "https://ift.world/booklets/portfolio-management-portfolio-risk-and-return-part-i-part2",
+      "sampleTopic": "شیب منحنی بی‌تفاوتی نشان می‌دهد سرمایه‌گذار برای هر واحد ریسک بیشتر چه اندازه بازده می‌خواهد. فرد ریسک‌خنثی بر",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.investopedia.com/terms/p/putcallparity.asp",
+      "sampleTopic": "برابری اختیار خرید و فروش می‌گوید پرتفوی اختیار خرید به‌علاوهٔ وجه نقد تنزیل‌شده ارزشی برابر سهم به‌علاوهٔ اخت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.federalreserve.gov/pubs/bulletin/2007/articles/crossbordersecurities/default.htm",
+      "sampleTopic": "سواپ توافقی است برای تبادل دوره‌ای جریان نقدی بر پایهٔ مبلغ اسمی و نرخ ثابت. هر دوره، طرفین مبلغی را بر اساس ت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://finsrise.com/formula-sheets/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii",
+      "sampleTopic": "بازده مورد انتظار به صورت درصد بیان می‌شود و مبلغ آن از ضرب درصد در ارزش پرتفوی به دست می‌آید. ریسک پرتفوی به ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://lorenzonaranjo.com/teaching/fin5320-fall26a/class/class-08.html",
+      "sampleTopic": "در مدل بازار، بخشی از واریانس هر دارایی که با بازار مشترک نیست، ریسک غیرسیستماتیک است. این بخش برابر واریانس ک",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.investopedia.com/terms/i/interestrateparity.asp",
+      "sampleTopic": "برابری نرخ بهره می‌گوید نرخ آتی از نرخ آنی ضربدر نسبت یک به‌علاوهٔ نرخ داخلی به یک به‌علاوهٔ نرخ خارجی ساخته م",
+      "usedCount": 2
+    },
+    {
+      "url": "https://catalogimages.wiley.com/images/db/pdf/9781946442864.excerpt.pdf",
+      "sampleTopic": "نظریه‌های ساختار زمانی نرخ بهره سه دسته‌اند: انتظارات، عادات مرجح و بازارهای مجزا. تنها فرضیهٔ انتظارات نرخ آت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/discounted-dividend-valuation",
+      "sampleTopic": "در مدل رشد گوردون، ارزش سهم برابر سود نقدی سال بعد تقسیم بر تفاوت نرخ تنزیل و نرخ رشد است. نرخ رشد پایدار از ض",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.aima.org/static/cb0c4b63-8104-4c7c-bfeda7cc0a77eba3/AIMA-Canada-Strategy-Paper-An-Overview-of-Short-2007.pdf",
+      "sampleTopic": "حساسیت پرتفوی به بازار از بتای آن می‌آید. برای کاهش بتا باید دارایی یا پوزیشنی با بتای منفی یا کم به پرتفوی اف",
+      "usedCount": 2
+    },
+    {
+      "url": "https://analystprep.com/study-notes/frm/part-1/financial-markets-and-products/commodity-futures-and-forwards",
+      "sampleTopic": "قیمت آتی دارایی با هزینهٔ حمل ساخته می‌شود. هزینهٔ حمل از نرخ بدون ریسک و هزینهٔ نگهداری تشکیل می‌شود و در قیم",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.stlouisfed.org/publications/regional-economist/april-1996/investment-improvement-adding-duration-to-the-toolbox",
+      "sampleTopic": "دیرش میانگین وزنی زمان دریافت جریان‌های نقدی است. در اوراق بدون کوپن تنها یک جریان نقدی در سررسید وجود دارد.",
+      "usedCount": 2
+    },
+    {
+      "url": "https://analystprep.com/study-notes/frm/part-1/financial-markets-and-products/hedging-strategies-using-futures",
+      "sampleTopic": "برای صفر کردن ریسک بازار با قرارداد آتی شاخص، تعداد قرارداد از نسبت ارزش پرتفوی ضربدر بتا به ارزش هر قرارداد ب",
+      "usedCount": 2
+    },
+    {
+      "url": "https://nscpolteksby.ac.id/ebook/files/Ebook/Accounting/Principles%20of%20Corporate%20Finance%2010edition%20(2011)/11.%20Chapter%208%20-%20Portfolio%20Theory%20and%20the%20Capital%20Asset%20Pricing%20Model.pdf",
+      "sampleTopic": "کوواریانس یک دارایی با پرتفوی بازار از میانگین وزنی کوواریانس آن با اجزای بازار به دست می‌آید. وزن هر جزء از ا",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.fidelity.com/learning-center/investment-products/options/options-strategy-guide/protective-put",
+      "sampleTopic": "خرید هم‌زمان سهم و اختیار فروش، پوزیشن پوشش‌داده‌شده می‌سازد. سود و زیان به نقطهٔ سربه‌سر و کف زیان محدود می‌ش",
+      "usedCount": 2
+    },
+    {
+      "url": "https://analystdojo.com/level-1/quantitative-methods/portfolio-risk-and-return/capital-allocation-line-cml-and-capm",
+      "sampleTopic": "در ترکیب دارایی بدون ریسک با دارایی ریسکی، بازده میانگین وزنی و ریسک متناسب وزن دارایی ریسکی است. وزن از بازده",
+      "usedCount": 2
+    }
+  ]
+}

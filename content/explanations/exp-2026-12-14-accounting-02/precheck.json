@@ -1,39 +1,66 @@
 {
-  "checkedAt": "2026-12-13T22:22:25.115Z",
+  "checkedAt": "2026-12-14T00:39:02.169Z",
   "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 8,
   "urlsOk": 8,
   "urlsFailed": 0,
-  "urlCheckMs": 1292,
+  "urlCheckMs": 2961,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Separate_legal_entity",
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 17148,
-      "title": "Separate legal entity - Wikipedia"
+      "textLen": 23339,
+      "title": "Process costing - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "url": "https://acct229.com/guides/bad-debts",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66419,
-      "title": "Inventory - Wikipedia"
+      "textLen": 84818,
+      "title": "Bad Debt Expense - Acct 229, Texas A&amp;M"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "url": "https://www.accountingcoach.com/bank-reconciliation/explanation",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 45003,
-      "title": "Cash flow statement - Wikipedia"
+      "textLen": 208082,
+      "title": "Bank Reconciliation: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://www.accountingcoach.com/inventory-and-cost-of-goods-sold/explanation/4",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 213526,
+      "title": "Inventory and Cost of Goods Sold: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 195457,
+      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://www.accountingcoach.com/terms/D/depreciation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 94803,
+      "title": "depreciation definition and meaning | AccountingCoach"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Partnership",
@@ -45,40 +72,13 @@
       "title": "Partnership - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Depreciation",
+      "url": "https://en.wikipedia.org/wiki/Inventory",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 48740,
-      "title": "Depreciation - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Gross_margin",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 28823,
-      "title": "Gross margin - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 23339,
-      "title": "Process costing - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Job_costing",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 21217,
-      "title": "Job costing - Wikipedia"
+      "textLen": 66419,
+      "title": "Inventory - Wikipedia"
     }
   ]
 }

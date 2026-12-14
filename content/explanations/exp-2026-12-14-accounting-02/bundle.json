@@ -1,98 +1,15 @@
 {
   "batchId": "exp-2026-12-14-accounting-02",
   "subject": "accounting",
-  "queueBatch": "accounting-2",
+  "queueBatch": "accounting-02",
   "phase": 3,
+  "remainingTotal": 10,
+  "slice": [
+    0,
+    10
+  ],
   "count": 10,
   "items": [
-    {
-      "id": "q.k1392.127",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 127,
-      "questionText": "صاحب یک تعمیرگاه برای مصارف شخصی خود در آبان ماه ۱۵ میلیون ریال از صندوق تعمیرگاه و ۱۰ میلیون ریال از حساب پس‌انداز خود نزد بانک برداشت کرده است. حسابدار شرکت فقط رقم ۱۵ میلیون ریال را ثبت کرده است. چرا؟",
-      "passage": null,
-      "options": [
-        "برای رعایت اصل تطابق",
-        "برای رعایت اصل بهای تمام شده تاریخی",
-        "برای رعایت فرض شخصیت واحد تجاری",
-        "به دلیل آنکه حساب دوم از نوع پس‌انداز بوده است."
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 127 (official-evidence)."
-    },
-    {
-      "id": "q.k1392.128",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 128,
-      "questionText": "در روزهای پایانی دوره مالی یک محموله کالای خریداری شده وارد انبار شرکت شده و در موجودی کالای پایان دوره منظور شده است اما خرید این کالا هنوز در دفاتر ثبت نشده است. در این وضعیت سود خالص:",
-      "passage": null,
-      "options": [
-        "صحیح گزارش می‌شود.",
-        "کمتر از واقع گزارش می‌شود.",
-        "بیشتر از واقع گزارش می‌شود.",
-        "با توجه به روش ارزشیابی موجودی کالا می‌تواند کمتر یا بیشتر از واقع گزارش شود."
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 128 (official-evidence)."
-    },
-    {
-      "id": "q.k1392.129",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 129,
-      "questionText": "ماشین‌آلاتی به بهای تمام شده ۵۰ میلیون ریال و استهلاک انباشته ۲۲ میلیون ریال نقداً به مبلغ ۳۵ میلیون ریال به فروش رسیده است. تأثیر این رویداد بر افزایش نقد حاصل از فعالیت‌های تأمین مالی و نقد حاصل از فعالیت‌های سرمایه‌گذاری به ترتیب از راست به چپ چند میلیون ریال است؟",
-      "passage": null,
-      "options": [
-        "صفر و ۳۵",
-        "صفر و ۵۰",
-        "۷ و ۲۸",
-        "۷ و ۳۵"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 129 (official-evidence)."
-    },
-    {
-      "id": "q.k1392.130",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 130,
-      "questionText": "جمع سرمایه شرکت تضامنی الف و شرکاء معادل ۴۰۰ میلیون ریال است که به طور مساوی به الف و ب تعلق دارد. نسبت مشارکت الف و ب در سود و زیان به ترتیب ۶۰ و ۴۰ درصد است. شریک ج با پرداخت ۱۵۰ میلیون ریال وارد شرکت شده و به میزان ۲۰ درصد سرمایه در شرکت سهیم می‌شود. بلافاصله پس از ورود شریک جدید مانده حساب سرمایه الف، ب و ج به ترتیب از راست به چپ چند میلیون ریال است؟",
-      "passage": null,
-      "options": [
-        "۲۰۰، ۲۰۰ و ۸۰",
-        "۲۰۰، ۲۰۰ و ۱۵۰",
-        "۲۲۰، ۲۲۰ و ۱۱۰",
-        "۲۲۴، ۲۱۶ و ۱۱۰"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 130 (official-evidence)."
-    },
     {
       "id": "q.k1392.131",
       "subject": "accounting",
@@ -112,119 +29,358 @@
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 131 (official-evidence)."
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
     },
     {
-      "id": "q.k1392.132",
+      "id": "q.k1392.137",
       "subject": "accounting",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1392,
-      "bookletQuestionNumber": 132,
-      "questionText": "شرکت الف در ابتدای سال ۱۳۸۱ ماشین‌آلاتی با عمر مفید ۱۰ سال را به مبلغ ۵۰ میلیون ریال خریده است. این ماشین‌آلات که باید به روش نزولی با نرخ مضاعف مستهلک می‌شد اشتباهاً به روش خط مستقیم مستهلک شده است. این اشتباه در ابتدای سال ۱۳۸۳ کشف و اصلاح شده است. با فرض نرخ مالیات ۲۰ درصد حساب سود انباشته چگونه اصلاح شده است؟",
+      "bookletQuestionNumber": 137,
+      "questionText": "کار در جریان ساخت ابتدای دوره مرحله اول از سه مرحله تولید در شرکت الف که ۵۰ درصد تکمیل است از ۴۲۰۰ ریال مواد مستقیم، ۸۰۰ ریال دستمزد مستقیم و ۱۶۰۰ ریال سربار تولید تشکیل شده است. در صورتی که کار در جریان مزبور از 100 واحد محصول تشکیل شده باشد و بهای تمام شده هر واحد از محصولات این مرحله در دوره جاری ۱۱۲/۵ ریال باشد آیا بهای تمام شده هر واحد محصول در این دوره افزایش یافته است یا کاهش و چند درصد؟",
       "passage": null,
       "options": [
-        "۶/۴ میلیون ریال بدهکار",
-        "۶/۴ میلیون ریال بستانکار",
-        "۸ میلیون ریال بدهکار",
-        "۱۰ میلیون ریال بستانکار"
+        "کاهش ۱۷/۳٪",
+        "کاهش ۲۵٪",
+        "افزایش، بیش از ۷۰٪",
+        "افزایش ۲۵٪"
       ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 132 (official-evidence)."
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
     },
     {
-      "id": "q.k1392.133",
+      "id": "q.k1393.221",
       "subject": "accounting",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 133,
-      "questionText": "نسبت سود ناخالص به بهای تمام شده کالای فروش رفته ۶۰ درصد و نسبت سود خالص به فروش ۲۰ درصد است. اگر بهای تمام شده کالای فروش رفته ۴۰ میلیون ریال باشد مبلغ فروش چند میلیون ریال است؟",
+      "examYear": 1393,
+      "bookletQuestionNumber": 221,
+      "questionText": "مانده حساب ذخیره مطالبات مشکوک‌الوصول در ابتدای سال ۱۳۸۵، ۱۰۰,۰۰۰ ریال بستانکار بوده است. طی سال ۱۳۸۵ مبلغ ۸۰,۰۰۰ ریال از حساب‌های دریافتنی سوخت شده و ۱۰,۰۰۰ ریال از مطالبات سوخت شده سال‌های قبل وصول شده است. فروش نسیه سال جاری ۱۰,۰۰۰,۰۰۰ ریال و وجوه دریافتی از مشتریان ۸,۰۰۰,۰۰۰ ریال می‌باشد. مانده حساب‌های دریافتنی در ابتدای سال ۲,۰۰۰,۰۰۰ ریال بوده است. شرکت هر ساله معادل ۵٪ مانده حساب‌های دریافتنی را به حساب ذخیره مطالبات مشکوک‌الوصول منظور می‌نماید. هزینه مطالبات مشکوک‌الوصول سال ۱۳۸۵ چند ریال است؟",
       "passage": null,
       "options": [
-        "۲۴",
-        "۵۰",
-        "۶۴",
-        "۶۶/۶"
+        "۱۵۶,۰۰۰",
+        "۱۶۶,۰۰۰",
+        "۱۷۰,۰۰۰",
+        "۱۹۶,۰۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.222",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 222,
+      "questionText": "در تاریخ ۱۳۸۱/۷/۳۰ تنها تفاوت مانده حساب بانک در دفاتر شرکت «الف» صرفاً ناشی از چک‌های معوق بوده است. در آبان سال ۱۳۸۱ اطلاعات زیر برای تهیه صورت مغایرت بانکی استخراج شده است:\n(۱) از چک‌های صادره فقط یک فقره به مبلغ ۵,۰۰۰ ریال تا پایان ماه هنوز جهت وصول ارائه نشده اما چک‌های معوق ماه قبل تصفیه شده است.\n(۲) در آخرین روز ماه آبان بانک بابت بهره وام مبلغ ۵,۰۰۰ ریال از حساب شرکت برداشت نموده که هنوز اعلامیه آن به شرکت نرسیده است.\n(۳) حسابدار شرکت اشتباهاً مبلغ واریزی معادل ۱,۲۰۰ ریال را به حساب بانکی دیگر شرکت منظور نموده است.\nدر پایان آبان ماه مانده این حساب بانکی در دفاتر چند ریال کمتر یا بیشتر از صورتحساب بانک است؟",
+      "passage": null,
+      "options": [
+        "۲۰۰ بیشتر",
+        "۱,۷۰۰ بیشتر",
+        "۱,۲۰۰ کمتر",
+        "۲,۲۰۰ کمتر"
       ],
       "bankCorrectOption": 2,
       "serverCorrectOption": 2,
       "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 133 (official-evidence)."
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۲۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
     },
     {
-      "id": "q.k1392.134",
+      "id": "q.k1393.226",
       "subject": "accounting",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 134,
-      "questionText": "در شرکت تولیدی «الف» مواد مستقیم مصرفی در کارگاه دوم تولیدی حجم محصول را ۲۵ درصد افزایش می‌دهد. اگر کار تکمیل شده و انتقالی این کارگاه در دی ماه ۴۰۰۰ واحد و کار در جریان ساخت پایان دوره ۱۲۵۰ واحد باشد که از نظر دستمزد و سربار ۸۰٪ تکمیل شده است تعداد واحدهای دریافتی از کارگاه قبل در این دوره چقدر بوده است؟",
+      "examYear": 1393,
+      "bookletQuestionNumber": 226,
+      "questionText": "اطلاعات زیر از شرکت «الف» در دست است (ارقام به میلیون ریال): موجودی کالا (۱۳۸۲/۱/۱: ۵۶، ۱۳۸۲/۱۲/۲۹: ۴۵)، حساب‌های دریافتنی (۵۰ و ۵۳)، حساب‌های پرداختنی (۴۲ و ۳۷). با فرض اینکه بهای تمام شده کالای فروش رفته در سال ۱۳۸۲ معادل ۷۲۵ میلیون ریال باشد وجه نقد پرداختی برای خرید کالا طی سال مزبور چند میلیون ریال است؟",
       "passage": null,
       "options": [
-        "۴۰۰۰",
-        "۴۲۰۰",
-        "۵۰۰۰",
-        "۵۲۵۰"
+        "۷۱۴",
+        "۷۱۹",
+        "۷۳۱",
+        "۷۳۶"
       ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 134 (official-evidence)."
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
     },
     {
-      "id": "q.k1392.135",
+      "id": "q.k1393.227",
       "subject": "accounting",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 135,
-      "questionText": "معادل آحاد تکمیل شده به روش میانگین موزون از لحاظ هزینه مواد و هزینه تبدیل به ترتیب ۱۰۰۰ و ۹۵۰ واحد بوده است. درصد تکمیل کالای در جریان ساخت ابتدا و پایان دوره به ترتیب ۵۰ و ۸۰ درصد بوده است. چنانچه مواد اولیه در ابتدای فرآیند تولید اضافه شود تعداد واحدهای تکمیل شده طی دوره چند واحد بوده است؟",
+      "examYear": 1393,
+      "bookletQuestionNumber": 227,
+      "questionText": "حسابدار شرکت «الف» در تنظیم حساب خلاصه سود و زیان مرتکب اشتباهات زیر شده است: مانده حساب‌های برگشت از خرید و برگشت از فروش به ترتیب ۱۰۰ و ۱۵۰ ریال می‌باشد که اشتباهاً به جای یکدیگر منظور گردیده است. همچنین مانده حساب هزینه حمل به مبلغ ۲۵۰ ریال نیز به بستانکار خلاصه سود و زیان منظور شده است. اگر سود ناخالص محاسبه شده توسط حسابدار ۵,۰۰۰ ریال باشد سود ناخالص صحیح چند ریال است؟",
       "passage": null,
       "options": [
-        "۹۵۰",
-        "۷۵۰",
-        "۷۰۰",
-        "۶۲۵"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 135 (official-evidence)."
-    },
-    {
-      "id": "q.k1392.136",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1392,
-      "bookletQuestionNumber": 136,
-      "questionText": "شرکت تولیدی «الف» برای تولید سفارش شماره ۱۰۰ در آبان ماه ۱۵ میلیون ریال مواد مستقیم و ۵ میلیون ریال مواد غیرمستقیم از انبار تحویل گرفته است. در صورتی که بهای تمام شده این محصول ۷۰ میلیون ریال و نرخ جذب سربار ۲۰۰٪ مواد مستقیم باشد دستمزد مستقیم برای تولید این محصول چقدر بوده و چه مبلغی به حساب کار در جریان این سفارش بدهکار شده است؟ (به میلیون ریال)",
-      "passage": null,
-      "options": [
-        "۲۵ و ۷۰",
-        "۲۵ و ۷۵",
-        "۱۰ و ۷۰",
-        "۱۰ و ۷۵"
+        "۴,۴۰۰",
+        "۴,۷۰۰",
+        "۵,۳۰۰",
+        "۵,۶۰۰"
       ],
       "bankCorrectOption": 0,
       "serverCorrectOption": 0,
       "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "exam-docx-keys.json",
-      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 136 (official-evidence)."
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۲۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.228",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 228,
+      "questionText": "هزینه استهلاک سال جاری ماشین‌آلاتی که بهای تمام شده آن ۶,۰۰۰ میلیون ریال است به روش خط مستقیم معادل ۹۰۰ میلیون ریال محاسبه شده است. ارزش اسقاط ماشین‌آلات ۱۰٪ بهای تمام شده آن است. عمر مفید برآوردی ماشین‌آلات چند سال است؟",
+      "passage": null,
+      "options": [
+        "۳",
+        "۴",
+        "۵",
+        "۶"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.229",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 229,
+      "questionText": "شرکای یک شرکت تضامنی تصمیم به انحلال شرکت می‌گیرند. در این تاریخ دارایی‌های شرکت شامل ۲,۰۰۰ ریال نقد، ۲,۰۰۰ ریال موجودی کالا و ۱,۵۰۰ ریال حساب‌های دریافتنی می‌باشد. تنها بدهی شرکت حساب‌های پرداختنی به مبلغ ۸۰۰ ریال می‌باشد. سرمایه شرکاء شامل «الف» ۲,۲۰۰ ریال و «ب» ۲,۵۰۰ ریال می‌باشد و شرکاء به نسبت مساوی در سود و زیان سهیم هستند. در عملیات تصفیه حساب‌های دریافتنی به مبلغ ۱,۲۰۰ ریال به «الف» و موجودی کالا به مبلغ ۲,۵۰۰ ریال به «ب» واگذار می‌شود. بدهی شرکت نیز با ۱۰ درصد تخفیف نقداً تسویه می‌شود. سود یا زیان تصفیه چند ریال است؟",
+      "passage": null,
+      "options": [
+        "صفر",
+        "۲۰ زیان",
+        "۸۰ سود",
+        "۲۸۰ سود"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.230",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 230,
+      "questionText": "با توجه به اطلاعات سؤال ۲۲۹، مبالغ پرداختی به شرکای «الف» و «ب» به ترتیب از راست به چپ بابت تسویه نهایی چند ریال است؟",
+      "passage": null,
+      "options": [
+        "صفر، ۱,۰۰۰",
+        "۸۴۰، ۶۴۰",
+        "۱,۱۰۰، ۱۰۰",
+        "۱,۱۴۰، ۱۴۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.231",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 231,
+      "questionText": "شرکت آلفا ۸۰ تن کالا تولید و به فروش رسانده و سود ناخالصی معادل ۱۴,۰۰۰,۰۰۰ ریال کسب کرده است. اگر نسبت سود ناخالص به بهای تمام شده ۲۰ درصد باشد قیمت فروش هر کیلو محصول چند ریال بوده است؟",
+      "passage": null,
+      "options": [
+        "۸۷۵",
+        "۱,۰۰۰",
+        "۱,۰۵۰",
+        "۱,۲۶۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
     }
   ],
-  "referencePool": []
+  "referencePool": [
+    {
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 2
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/5-1-compare-and-contrast-job-order-costing-and-process-costing",
+      "sampleTopic": "بهای اولیه از مواد مستقیم و دستمزد مستقیم ساخته می‌شود و بهای تبدیل از دستمزد مستقیم و سربار تولیدی. برابری ای",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "سود ناخالص از کسر بهای تمام شدهٔ کالای فروش رفته از فروش به دست می‌آید و بهای تمام شده برابر است با موجودی ابت",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "sampleTopic": "خرید و فروش دارایی ثابت در بخش سرمایه‌گذاری صورت جریان وجوه نقد می‌آید. بخش تأمین مالی به تغییر سرمایه و وام‌ه",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Depreciation",
+      "sampleTopic": "تغییر روش استهلاک که پیش از آن اشتباه بوده، اصلاح دورهٔ پیشین است و از طریق سود انباشته انجام می‌شود. اثر مالی",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "در بهایابی مرحله‌ای، واحدهایی که از مرحلهٔ قبل می‌آید با افزودن مواد به آن‌ها حجم می‌گیرد. جمع واحدهای انتقالی",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_costing",
+      "sampleTopic": "سربار جذب‌شده از نرخ جذب ضرب در مبنا به دست می‌آید. مواد غیرمستقیم به کنترل سربار می‌رود و کار در جریان ساخت ف",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Financial_accounting",
+      "sampleTopic": "هزینه‌ها را با معیارهای گوناگون دسته‌بندی می‌کنند. معیار دورهٔ انتفاع به زمان بهره‌مندی از هزینه می‌پردازد و ه",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.accountingcoach.com/terms/D/depreciation",
+      "sampleTopic": "استهلاک، بهای تمام‌شدهٔ دارایی را به شکل نظام‌مند در طول عمر مفید آن به دوره‌های استفاده تخصیص می‌دهد. این فرآ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/accounting-equation/explanation",
+      "sampleTopic": "ترازنامه بر پایهٔ رابطهٔ حسابداری بسته می‌شود: دارایی‌ها برابر بدهی‌ها به‌علاوهٔ حقوق صاحبان سهام. حقوق صاحبان",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/inventory-and-cost-of-goods-sold/explanation/4",
+      "sampleTopic": "در سیستم ادواری، بهای تمام‌شدهٔ فروش پایان دوره یک‌جا حساب می‌شود؛ در سیستم دائمی، پس از هر فروش. نتیجهٔ عددی ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/bank-reconciliation/explanation",
+      "sampleTopic": "در تطبیق بانکی، اقلامی که به دفتر شرکت مربوط‌اند ماندهٔ دفاتر را اصلاح می‌کنند؛ چک معوق و اشتباه بانک در صورت‌",
+      "usedCount": 1
+    },
+    {
+      "url": "https://accountingbody.com/articles/assertions-and-designing-substantive-procedures",
+      "sampleTopic": "حسابرس خطر را در سطح اظهارنامه می‌سنجد. برای دارایی‌ها و درآمدها خطر بیش‌نمایی و برای بدهی‌ها و هزینه‌ها خطر ک",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/blog/what-is-retained-earnings",
+      "sampleTopic": "سود انباشتهٔ پایان دوره برابر سود انباشتهٔ آغاز دوره به‌علاوهٔ سود خالص منهای سود تقسیمی است. با معلوم بودن سه",
+      "usedCount": 1
+    },
+    {
+      "url": "https://resource.cdn.icai.org/82162bos66211-cp10-u2.pdf",
+      "sampleTopic": "وقتی شریک جدید برای سهم خود بیش از ارزش دفتری می‌پردازد، سرقفلی پدید می‌آید. سرقفلی به نسبت سود و زیان قدیمی ب",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/blog/dividends-in-arrears",
+      "sampleTopic": "سود سهام ممتاز جمع‌شونده هر سال تعلق می‌گیرد، حتی اگر پرداخت نشود. سود معوق سال‌های قبل باید پیش از هر پرداختی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-4-explain-and-demonstrate-the-impact-of-inventory-valuation-errors-on-the-income-statement-and-balance-sheet",
+      "sampleTopic": "خطای موجودی پایان دوره در سال بعد با آغاز دوره جبران می‌شود، اما خطای استهلاک در سود همان سال می‌ماند. اثر هر ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://nscpolteksby.ac.id/ebook/files/Ebook/Accounting/Cost%20Accounting%20(2012)/Chapter18-%20Spoilage-Rework%20and%20Scrap.pdf",
+      "sampleTopic": "ضایعات غیرعادی هزینهٔ همان دوره است و باید به سود و زیان برود. تنها ضایعات عادی بخشی از بهای تولید محسوب می‌شو",
+      "usedCount": 1
+    },
+    {
+      "url": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/3e5fcf2c768746049b5627bd5a42f720/703dde531ed3424de10000000a174cb4.html",
+      "sampleTopic": "هزینهٔ سربار متغیر با حجم فعالیت تغییر می‌کند. روش استهلاک باید هزینه را به میزان استفاده یا تولید گره بزند تا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://uni.sulicihan.edu.krd/qa/user_upload/lecture_materials/6563976a0b91c1701025642.pdf",
+      "sampleTopic": "مبالغ ثبت‌شده در کار در جریان، بهای کار انجام‌شده است، نه بهای کامل واحد. مواد صد درصد کامل شده، پس مبلغ مواد ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/4-4-compute-a-predetermined-overhead-rate-and-apply-overhead-to-production",
+      "sampleTopic": "در هزینه‌یابی سفارش کار، بهای سفارش از مواد مستقیم، دستمزد مستقیم و سربار جذب‌شده ساخته می‌شود. سود ۶۰ درصد نس",
+      "usedCount": 1
+    },
+    {
+      "url": "https://ecampusontario.pressbooks.pub/fundamentalsofbusinessmath/chapter/section-4-2-markup",
+      "sampleTopic": "در هزینه‌یابی سفارش کار، بهای سفارش از مواد مستقیم، دستمزد مستقیم و سربار جذب‌شده ساخته می‌شود. سود ۶۰ درصد نس",
+      "usedCount": 1
+    },
+    {
+      "url": "https://ucincinnatipress.pressbooks.pub/principlesaccounting/chapter/budgeting",
+      "sampleTopic": "بودجهٔ جامع از بودجهٔ فروش آغاز می‌شود، چون همهٔ بودجه‌های دیگر به حجم فروش پیش‌بینی‌شده وابسته‌اند.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 1
+    },
+    {
+      "url": "https://understandingaccounting.org/concepts/accounts-receivable",
+      "sampleTopic": "ماندهٔ حساب‌های دریافتنی از رابطهٔ گردش آن به دست می‌آید: ماندهٔ آغاز به‌علاوهٔ فروش نسیه منهای وصولی و منهای ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/06%3A_Mathematics_of_Finance/6.01%3A_Simple_Interest_and_Discount",
+      "sampleTopic": "در تنزیل سفته، بانک بهرهٔ مدت باقی‌مانده تا سررسید را از مبلغ اسمی کسر می‌کند و باقی را می‌پردازد.",
+      "usedCount": 1
+    },
+    {
+      "url": "http://www.csun.edu/acct350/pdfs/ACCT351notesS11ch5.pdf",
+      "sampleTopic": "اصل تحقق درآمد دو شرط دارد: کار لازم برای کسب درآمد انجام شده باشد و دریافت وجه آن به‌احتمال بالا ممکن باشد.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/14-2-analyze-and-record-transactions-for-the-issuance-and-repurchase-of-stock",
+      "sampleTopic": "فروش سهام بالاتر از ارزش اسمی، سرمایهٔ ثبت‌شده را به اندازهٔ ارزش اسمی و صرف سهام را به اندازهٔ مازاد افزایش م",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Separate_legal_entity",
+      "sampleTopic": "فرض شخصیت واحد تجاری، واحد اقتصادی را از مالک یا مالکان آن جدا می‌کند. دارایی‌ها و بدهی‌های واحد در دفاتر می‌آ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "با ورود شریک جدید، سرمایهٔ کل برابر مبلغ آوردهٔ او تقسیم بر سهم درصدی او می‌شود. مبلغی که شریک جدید بابت سهم م",
+      "usedCount": 1
+    }
+  ]
 }

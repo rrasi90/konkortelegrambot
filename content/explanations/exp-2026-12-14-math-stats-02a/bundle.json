@@ -1,0 +1,355 @@
+{
+  "batchId": "exp-2026-12-14-math-stats-02a",
+  "subject": "math_stats",
+  "queueBatch": "math_stats-02",
+  "phase": 3,
+  "remainingTotal": 18,
+  "slice": [
+    0,
+    12
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.k1392.168",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 168,
+      "questionText": "تابع با ضابطه f(x) = { (sin π x) / (x² - x) برای x ≠ 0, 1 ; a برای x = 0, 1 } به ازای کدام مقدار a بر روی R پیوسته است؟",
+      "passage": null,
+      "options": [
+        "-π",
+        "π",
+        "-π و π",
+        "هیچ مقدار a"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.169",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 169,
+      "questionText": "با کدام مجموعه مقادیر k خط به معادله y = k نمودار تابع y = x³ - 12x را در سه نقطه قطع می‌کند؟",
+      "passage": null,
+      "options": [
+        "-16 < k < 16",
+        "-12 < k < 12",
+        "|k| < 12",
+        "|k| > 16"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.171",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 171,
+      "questionText": "نسبت تغییرات عبارت x² + x به تغییر √x در لحظه x = 4 کدام است؟",
+      "passage": null,
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.172",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 172,
+      "questionText": "مشتق مرتبه سوم تابع f(x) = (2x - 1)² · (2x + 1) / ∛(2x - 6) در نقطه x = 1/2 کدام است؟",
+      "passage": null,
+      "options": [
+        "-48",
+        "-36",
+        "-24",
+        "12"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.174",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 174,
+      "questionText": "مساحت ناحیه محدود به منحنی y = x e^{2x} و محور x ها و خط به معادله x = 2 کدام است؟",
+      "passage": null,
+      "options": [
+        "(1/4)(e⁴ + 1)",
+        "(1/4)(3e⁴ + 1)",
+        "(1/4)(3e⁴ - 1)",
+        "(1/2)(2e⁴ - 1)"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.175",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 175,
+      "questionText": "حاصل انتگرال ∫_{0}^{2} (dx / (x² - 6x + 8)) کدام است؟",
+      "passage": null,
+      "options": [
+        "π/8",
+        "π/4",
+        "3/8",
+        "3/4"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.177",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 177,
+      "questionText": "اگر z = ln(x² + 2y²) + (x + y)/(x - y) مقدار x(∂z/∂x) + y(∂z/∂y) در نقطه (1, 2) کدام است؟",
+      "passage": null,
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۷۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.178",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 178,
+      "questionText": "از رابطه z³ - xz + e^{2 - 3x} = 4 مقدار z'_x در نقطه (2, 2, -1) کدام است؟",
+      "passage": null,
+      "options": [
+        "-1/3",
+        "1/6",
+        "1/3",
+        "-1/6"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.179",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 179,
+      "questionText": "دیفرانسیل کامل تابع z = x² y + tan⁻¹(y/x) به ازای x = 1 و y = -1 کدام است؟",
+      "passage": null,
+      "options": [
+        "(2/3)(dy - dx)",
+        "(3/2)(dx - dy)",
+        "(1/2)(2dx - dy)",
+        "(1/2)(2dy - dx)"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.180",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 180,
+      "questionText": "نقطه بحرانی تابع f(x, y) = x³ + 2x² + 4xy + y² چگونه است؟",
+      "passage": null,
+      "options": [
+        "(1/2, -2/3) ماکسیمم",
+        "(2/3, -4/3) مینیمم",
+        "(1/2, -2/3) مینیمم",
+        "(2/3, -4/3) ماکسیمم"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۸۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.181",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 181,
+      "questionText": "در وضعیت رقابت کامل تابع تقاضا y = -x² - x + 21 و تابع عرضه y = 2x + 3 که در آن x مقدار کالا و y قیمت واحد کالا است، مازاد مصرف‌کننده کدام است؟",
+      "passage": null,
+      "options": [
+        "28 1/3",
+        "25 2/3",
+        "26 1/2",
+        "27 1/3"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.182",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 182,
+      "questionText": "شیب خط مماس بر منحنی y = f(x) در هر نقطه M(x, y) واقع بر آن به صورت (2x - 1)/y است. اگر این منحنی محور y ها را با عرض ۲ قطع کند آنگاه f(2) کدام است؟",
+      "passage": null,
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+      "sampleTopic": "قضیهٔ بنیادی حسابان، قسمت اول، مشتق انتگرال با کران متغیر را برابر زیرِ انتگرال در همان نقطه می‌کند (Fundament",
+      "usedCount": 2
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-6-limits-at-infinity-and-asymptotes",
+      "sampleTopic": "حد در بی‌نهایت برای کسرهایی با جملهٔ غالب از تقسیم صورت و مخرج بر بیشترین توان به دست می‌آید و قوانین جبری حد ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/1-4-inverse-functions",
+      "sampleTopic": "تابع معکوس (inverse function) عمل تابع را برمی‌گرداند و شرط آن برابری ترکیب دوستانه با تابع همانی است. پس برای",
+      "usedCount": 2
+    },
+    {
+      "url": "https://mathworld.wolfram.com/GeometricSeries.html",
+      "sampleTopic": "سری نمایی ‎Σ x^k/k! = e^x‎ پایهٔ جداسازی جمله‌های این سری است و با تغییر اندیس نخستین جمله حذف می‌شود.",
+      "usedCount": 2
+    },
+    {
+      "url": "https://mathworld.wolfram.com/ParametricEquations.html",
+      "sampleTopic": "در نمایش پارامتری، مشتق نسبت x از خارج‌قسمت مشتق y نسبت به پارامتر بر مشتق x نسبت به پارامتر به دست می‌آید و م",
+      "usedCount": 2
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-5-derivatives-and-the-shape-of-a-graph",
+      "sampleTopic": "نقطهٔ بحرانی جایی است که مشتق اول صفر می‌شود یا وجود ندارد و بیشینه یا کمینهٔ نسبی فقط در چنین نقطه‌ای می‌توان",
+      "usedCount": 2
+    },
+    {
+      "url": "https://tutorial.math.lamar.edu/classes/calciii/gradientvectortangentplane.aspx",
+      "sampleTopic": "بردار نرمال رویهٔ ضمنی در هر نقطه همان گرادیان تابع تعریف‌کنندهٔ سطح است (gradient) و بر سطح تراز قائم می‌ماند",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule",
+      "sampleTopic": "حد خارج‌قسمت تفاضلی در تعریف مشتق همان مشتق تابع در نقطهٔ دو است و قاعدهٔ زنجیره‌ای مشتق ترکیب را به حاصل‌ضرب ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-9-derivatives-of-exponential-and-logarithmic-functions",
+      "sampleTopic": "مشتق جزئی لگاریتم مرکب از قاعدهٔ زنجیره‌ای به دست می‌آید و در این تابع پس از باز کردن لگاریتم، جمله‌های کسری د",
+      "usedCount": 1
+    },
+    {
+      "url": "https://courses.ems.psu.edu/natureofgeoinfo/natureofgeoinfo/node/1713",
+      "sampleTopic": "در طبقه‌بندی چهارگانهٔ استیونس، مقیاس فاصله‌ای فاصله‌های برابر دارد ولی صفر آن قراردادی است و نبود مطلق صفت را",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Standard_error",
+      "sampleTopic": "انحراف معیار نمونه پراکندگی داده‌ها را می‌سنجد و انحراف معیار میانگین از تقسیم آن بر جذر حجم نمونه به دست می‌آ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "sampleTopic": "در شمردن ترتیب حروف یک کلمه با حرف تکراری، هر ترتیب متمایز از رابطهٔ فاکتوریل کل حروف تقسیم بر حاصل‌ضرب فاکتور",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Common_logarithm",
+      "sampleTopic": "مفهوم اصلی، ساده‌سازی توان با نماد لگاریتم است. لگاریتم ده‌پایهٔ عدد مثبت، نمای لازم برای رسیدن از یک به آن عد",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-3-maxima-and-minima",
+      "sampleTopic": "نقطهٔ بحرانی جایی است که مشتق اول صفر می‌شود یا وجود ندارد و بیشینه یا کمینهٔ نسبی فقط در چنین نقطه‌ای می‌توان",
+      "usedCount": 1
+    }
+  ]
+}
