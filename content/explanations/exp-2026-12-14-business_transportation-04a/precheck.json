@@ -1,84 +1,66 @@
 {
-  "checkedAt": "2026-12-14T08:42:47.031Z",
-  "draftRows": 9,
+  "checkedAt": "2026-12-14T14:58:33.441Z",
+  "draftRows": 7,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 8,
-  "urlsOk": 8,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 1256,
+  "urlCheckMs": 1395,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Porter",
+      "url": "https://en.wikipedia.org/wiki/Electronic_business",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 14872,
-      "title": "Porter - Wikipedia"
+      "textLen": 52727,
+      "title": "Electronic business - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Research_and_development",
+      "url": "https://en.wikipedia.org/wiki/Positioning_(marketing)",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 65800,
-      "title": "Research and development - Wikipedia"
+      "textLen": 46830,
+      "title": "Positioning (marketing) - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Export",
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 42204,
-      "title": "Export - Wikipedia"
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/World_Trade_Organization",
+      "url": "https://en.wikipedia.org/wiki/Diversification_(marketing_strategy)",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 111329,
-      "title": "World Trade Organization - Wikipedia"
+      "textLen": 27325,
+      "title": "Diversification (marketing strategy) - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Jamaica_Accords",
+      "url": "https://en.wikipedia.org/wiki/Globalization",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 18115,
-      "title": "Jamaica Accords - Wikipedia"
+      "textLen": 197382,
+      "title": "Globalization - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Balance_of_trade",
+      "url": "https://en.wikipedia.org/wiki/Certificate_of_origin",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 51151,
-      "title": "Balance of trade - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/1997_Asian_financial_crisis",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 130783,
-      "title": "1997 Asian financial crisis - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Grey_market",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 68379,
-      "title": "Grey market - Wikipedia"
+      "textLen": 43543,
+      "title": "Certificate of origin - Wikipedia"
     }
   ]
 }

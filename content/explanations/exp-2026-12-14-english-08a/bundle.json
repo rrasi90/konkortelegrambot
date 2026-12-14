@@ -3,389 +3,382 @@
   "subject": "english",
   "queueBatch": "english-08",
   "phase": 3,
-  "remainingFresh": 25,
+  "remainingFresh": 12,
   "slice": [
     0,
     13
   ],
-  "count": 13,
+  "count": 12,
   "items": [
     {
-      "id": "q.k1399.19",
+      "id": "q.k1399.8",
       "subject": "english",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1399,
+      "bookletQuestionNumber": 8,
+      "questionText": "The doctor has advised him to ............... adhere to the prescribed regimen; otherwise, there is a danger of relapse of the illness.",
+      "passage": null,
+      "options": [
+        "sequentially",
+        "strictly",
+        "ineptly",
+        "selectively"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1399.9",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 9,
+      "questionText": "The ............... in her speech can put off almost anyone; she urgently needs to tone down the harsh words she uses.",
+      "passage": null,
+      "options": [
+        "explicitness",
+        "enigma",
+        "shortsightedness",
+        "acerbity"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.11",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 11,
+      "questionText": "For some time now, medical scientists have noted an alarming increase in diseases of the heart and circulation among people who smoke cigarettes. .......(11)....... in the bloodstream causes blood vessels to contract, thus .......(12)....... circulation, which eventually leads to hardening of the arteries. .......(13)....... the arteries stiffen, less blood reaches the brain, and the end result of this slowdown is a cerebral hemorrhage, commonly .......(14)....... to as a \"stroke\". In addition, .......(15)....... reduces the ability of the hemoglobin to release oxygen, resulting in shortness of breath.\n\nجای خالی (۱۱) در متن بالا با کدام گزینه کامل می‌شود؟",
+      "passage": null,
+      "options": [
+        "The presence of tobacco is found",
+        "The presence of tobacco it is found",
+        "To be found the presence of tobacco",
+        "It has been found that the presence of tobacco"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.12",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 12,
+      "questionText": "For some time now, medical scientists have noted an alarming increase in diseases of the heart and circulation among people who smoke cigarettes. .......(11)....... in the bloodstream causes blood vessels to contract, thus .......(12)....... circulation, which eventually leads to hardening of the arteries. .......(13)....... the arteries stiffen, less blood reaches the brain, and the end result of this slowdown is a cerebral hemorrhage, commonly .......(14)....... to as a \"stroke\". In addition, .......(15)....... reduces the ability of the hemoglobin to release oxygen, resulting in shortness of breath.\n\nجای خالی (۱۲) در متن بالا با کدام گزینه کامل می‌شود؟",
+      "passage": null,
+      "options": [
+        "slows",
+        "to slow",
+        "slowing",
+        "it slows"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.13",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 13,
+      "questionText": "For some time now, medical scientists have noted an alarming increase in diseases of the heart and circulation among people who smoke cigarettes. .......(11)....... in the bloodstream causes blood vessels to contract, thus .......(12)....... circulation, which eventually leads to hardening of the arteries. .......(13)....... the arteries stiffen, less blood reaches the brain, and the end result of this slowdown is a cerebral hemorrhage, commonly .......(14)....... to as a \"stroke\". In addition, .......(15)....... reduces the ability of the hemoglobin to release oxygen, resulting in shortness of breath.\n\nجای خالی (۱۳) در متن بالا با کدام گزینه کامل می‌شود؟",
+      "passage": null,
+      "options": [
+        "So",
+        "As",
+        "Afterwards",
+        "Due to"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.14",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 14,
+      "questionText": "For some time now, medical scientists have noted an alarming increase in diseases of the heart and circulation among people who smoke cigarettes. .......(11)....... in the bloodstream causes blood vessels to contract, thus .......(12)....... circulation, which eventually leads to hardening of the arteries. .......(13)....... the arteries stiffen, less blood reaches the brain, and the end result of this slowdown is a cerebral hemorrhage, commonly .......(14)....... to as a \"stroke\". In addition, .......(15)....... reduces the ability of the hemoglobin to release oxygen, resulting in shortness of breath.\n\nجای خالی (۱۴) در متن بالا با کدام گزینه کامل می‌شود؟",
+      "passage": null,
+      "options": [
+        "referred",
+        "that referred",
+        "referring",
+        "it is referred"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.15",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 15,
+      "questionText": "For some time now, medical scientists have noted an alarming increase in diseases of the heart and circulation among people who smoke cigarettes. .......(11)....... in the bloodstream causes blood vessels to contract, thus .......(12)....... circulation, which eventually leads to hardening of the arteries. .......(13)....... the arteries stiffen, less blood reaches the brain, and the end result of this slowdown is a cerebral hemorrhage, commonly .......(14)....... to as a \"stroke\". In addition, .......(15)....... reduces the ability of the hemoglobin to release oxygen, resulting in shortness of breath.\n\nجای خالی (۱۵) در متن بالا با کدام گزینه کامل می‌شود؟",
+      "passage": null,
+      "options": [
+        "bloodstream's tobacco",
+        "the tobacco in bloodstream it",
+        "tobacco in the bloodstream which",
+        "tobacco in the bloodstream"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.16",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 16,
+      "questionText": "If you're involved in risk management at your organization, there's sure to be a great deal of responsibility placed on your shoulders to ensure that not only threats to your organization are managed, but that your company is positioned to meet its objectives and make informed decisions.\nAll businesses have a reputation to maintain, with their stakeholders, including investors, employees and of course, customers. Decisions made by organizations, as well as incidents where they are liable, can create negative press and significantly affect brand perception. Reputational risk has become of even greater concern for organizations in recent years due in large part to the rise of social media, which allows for almost immediate global communications that make it more challenging for companies to control how they are perceived. Understanding threats to your reputation and how to manage those situations is a must.\nAlthough day-to-day operations are often tried and tested to minimize dangers, incidents or unexpected circumstances could still take place, as the last several months have made blatantly clear. Operational risk refers to the risk of loss resulting from failed internal processes, people or systems or external events. Examples include global crises, IT systems failure, data breaches, fraud, loss of people and litigation, among others. Organizations, therefore, must know the daily functions, processes and systems that are critical to their business operating normally and have plans and procedures in place to manage those risks and ensure 'business as usual'. Software like Risk Ware can be incredibly helpful in identifying these critical functions and improving your risk management plans.\nWhile the day-to-day operations of your organization are important, managing your organization's strategic goals is just as fundamental to future success. Strategic risks refer to external causes or circumstances that, if they were to occur, would be serious enough to alter the strategic direction of your business, impacting its future success or failure. All organizations are open in varying degrees to strategic opportunities and threats. Exploring how such changes might affect your organization will help mitigate the issues that might be created.\n\nWhat does the passage primarily discuss?",
+      "passage": null,
+      "options": [
+        "Managing business risks",
+        "Managers' responsibilities",
+        "Reputational risk management",
+        "Making informed decisions about business"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.17",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 17,
+      "questionText": "If you're involved in risk management at your organization, there's sure to be a great deal of responsibility placed on your shoulders to ensure that not only threats to your organization are managed, but that your company is positioned to meet its objectives and make informed decisions.\nAll businesses have a reputation to maintain, with their stakeholders, including investors, employees and of course, customers. Decisions made by organizations, as well as incidents where they are liable, can create negative press and significantly affect brand perception. Reputational risk has become of even greater concern for organizations in recent years due in large part to the rise of social media, which allows for almost immediate global communications that make it more challenging for companies to control how they are perceived. Understanding threats to your reputation and how to manage those situations is a must.\nAlthough day-to-day operations are often tried and tested to minimize dangers, incidents or unexpected circumstances could still take place, as the last several months have made blatantly clear. Operational risk refers to the risk of loss resulting from failed internal processes, people or systems or external events. Examples include global crises, IT systems failure, data breaches, fraud, loss of people and litigation, among others. Organizations, therefore, must know the daily functions, processes and systems that are critical to their business operating normally and have plans and procedures in place to manage those risks and ensure 'business as usual'. Software like Risk Ware can be incredibly helpful in identifying these critical functions and improving your risk management plans.\nWhile the day-to-day operations of your organization are important, managing your organization's strategic goals is just as fundamental to future success. Strategic risks refer to external causes or circumstances that, if they were to occur, would be serious enough to alter the strategic direction of your business, impacting its future success or failure. All organizations are open in varying degrees to strategic opportunities and threats. Exploring how such changes might affect your organization will help mitigate the issues that might be created.\n\nWhy does the author mention social media in paragraph 2?",
+      "passage": null,
+      "options": [
+        "They have a wide range of business users.",
+        "They increase the chances of reputational risk.",
+        "They have made it easier for companies to get connected.",
+        "They offer great potential for building up business reputation."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.18",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 18,
+      "questionText": "If you're involved in risk management at your organization, there's sure to be a great deal of responsibility placed on your shoulders to ensure that not only threats to your organization are managed, but that your company is positioned to meet its objectives and make informed decisions.\nAll businesses have a reputation to maintain, with their stakeholders, including investors, employees and of course, customers. Decisions made by organizations, as well as incidents where they are liable, can create negative press and significantly affect brand perception. Reputational risk has become of even greater concern for organizations in recent years due in large part to the rise of social media, which allows for almost immediate global communications that make it more challenging for companies to control how they are perceived. Understanding threats to your reputation and how to manage those situations is a must.\nAlthough day-to-day operations are often tried and tested to minimize dangers, incidents or unexpected circumstances could still take place, as the last several months have made blatantly clear. Operational risk refers to the risk of loss resulting from failed internal processes, people or systems or external events. Examples include global crises, IT systems failure, data breaches, fraud, loss of people and litigation, among others. Organizations, therefore, must know the daily functions, processes and systems that are critical to their business operating normally and have plans and procedures in place to manage those risks and ensure 'business as usual'. Software like Risk Ware can be incredibly helpful in identifying these critical functions and improving your risk management plans.\nWhile the day-to-day operations of your organization are important, managing your organization's strategic goals is just as fundamental to future success. Strategic risks refer to external causes or circumstances that, if they were to occur, would be serious enough to alter the strategic direction of your business, impacting its future success or failure. All organizations are open in varying degrees to strategic opportunities and threats. Exploring how such changes might affect your organization will help mitigate the issues that might be created.\n\nThe word \"that\" in paragraph 3 refers to ............... .",
+      "passage": null,
+      "options": [
+        "systems",
+        "business",
+        "organizations",
+        "functions, processes, and systems"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.19",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
       "bookletQuestionNumber": 19,
-      "questionText": "For the first century or so of the industrial revolution, increased productivity led to decreases in working hours. Employees who had been putting in 12-hour days, six days a week, found their time on the job shrinking to 10 hours daily, then finally to eight hours, five days a week. Only a generation ago social planners worried about what people would do with all this new-found free time. In the U.S. at least it seems they need not have bothered.\nAlthough the output per hour of work has more than doubled since 1945, leisure seems reserved largely for the unemployed and underemployed. Those who work full-time spend as much time on the job as they did at the end of World War II. In fact, working hours have increased noticeably since 1970—perhaps because real wages have stagnated since that year. Bookstores now abound with manuals describing how to manage time and cope with stress.\nThere are several reasons for lost leisure. Since 1979, companies have responded to improvements in the business climate by having employees work overtime rather than by hiring extra personnel, says economist Juliet B. Schor of Harvard University. Indeed, the current economic recovery has gained a certain amount of notoriety for its \"jobless\" nature: increased production has been almost entirely decoupled from employment. Some firms are even downsizing as their profits climb. \"All things being equal, we'd be better off spreading around the work,\" observes labour economist Ronald G. Ehrenberg of Cornell University.\nYet a host of factors pushes employers to hire fewer workers for more hours and at the same time compels workers to spend more time on the job. Most of those incentives involve what Ehrenberg calls the structure of compensation: quirks in the way salaries and benefits are organised that make it more profitable to ask 40 employees to labour an extra hour each than to hire one more worker to do the same 40-hour job.\n\nA reason for lost leisure is that ............... .",
+      "questionText": "If you're involved in risk management at your organization, there's sure to be a great deal of responsibility placed on your shoulders to ensure that not only threats to your organization are managed, but that your company is positioned to meet its objectives and make informed decisions.\nAll businesses have a reputation to maintain, with their stakeholders, including investors, employees and of course, customers. Decisions made by organizations, as well as incidents where they are liable, can create negative press and significantly affect brand perception. Reputational risk has become of even greater concern for organizations in recent years due in large part to the rise of social media, which allows for almost immediate global communications that make it more challenging for companies to control how they are perceived. Understanding threats to your reputation and how to manage those situations is a must.\nAlthough day-to-day operations are often tried and tested to minimize dangers, incidents or unexpected circumstances could still take place, as the last several months have made blatantly clear. Operational risk refers to the risk of loss resulting from failed internal processes, people or systems or external events. Examples include global crises, IT systems failure, data breaches, fraud, loss of people and litigation, among others. Organizations, therefore, must know the daily functions, processes and systems that are critical to their business operating normally and have plans and procedures in place to manage those risks and ensure 'business as usual'. Software like Risk Ware can be incredibly helpful in identifying these critical functions and improving your risk management plans.\nWhile the day-to-day operations of your organization are important, managing your organization's strategic goals is just as fundamental to future success. Strategic risks refer to external causes or circumstances that, if they were to occur, would be serious enough to alter the strategic direction of your business, impacting its future success or failure. All organizations are open in varying degrees to strategic opportunities and threats. Exploring how such changes might affect your organization will help mitigate the issues that might be created.\n\nAccording to the passage, which of the following types of risk can be minimized by Risk Ware?",
       "passage": null,
       "options": [
-        "the economy has a jobless nature",
-        "extra work is offered to existing employees",
-        "employees value a career more than a family",
-        "many books try to help employees to manage stress"
+        "Strategic",
+        "Procedural",
+        "Operational",
+        "Reputational"
       ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1399.20",
+      "id": "q.k1400.20",
       "subject": "english",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
+      "examYear": 1400,
       "bookletQuestionNumber": 20,
-      "questionText": "For the first century or so of the industrial revolution, increased productivity led to decreases in working hours. Employees who had been putting in 12-hour days, six days a week, found their time on the job shrinking to 10 hours daily, then finally to eight hours, five days a week. Only a generation ago social planners worried about what people would do with all this new-found free time. In the U.S. at least it seems they need not have bothered.\nAlthough the output per hour of work has more than doubled since 1945, leisure seems reserved largely for the unemployed and underemployed. Those who work full-time spend as much time on the job as they did at the end of World War II. In fact, working hours have increased noticeably since 1970—perhaps because real wages have stagnated since that year. Bookstores now abound with manuals describing how to manage time and cope with stress.\nThere are several reasons for lost leisure. Since 1979, companies have responded to improvements in the business climate by having employees work overtime rather than by hiring extra personnel, says economist Juliet B. Schor of Harvard University. Indeed, the current economic recovery has gained a certain amount of notoriety for its \"jobless\" nature: increased production has been almost entirely decoupled from employment. Some firms are even downsizing as their profits climb. \"All things being equal, we'd be better off spreading around the work,\" observes labour economist Ronald G. Ehrenberg of Cornell University.\nYet a host of factors pushes employers to hire fewer workers for more hours and at the same time compels workers to spend more time on the job. Most of those incentives involve what Ehrenberg calls the structure of compensation: quirks in the way salaries and benefits are organised that make it more profitable to ask 40 employees to labour an extra hour each than to hire one more worker to do the same 40-hour job.\n\nThe word \"incentives\" in paragraph 4 is closest in meaning to ............... .",
+      "questionText": "If you're involved in risk management at your organization, there's sure to be a great deal of responsibility placed on your shoulders to ensure that not only threats to your organization are managed, but that your company is positioned to meet its objectives and make informed decisions.\nAll businesses have a reputation to maintain, with their stakeholders, including investors, employees and of course, customers. Decisions made by organizations, as well as incidents where they are liable, can create negative press and significantly affect brand perception. Reputational risk has become of even greater concern for organizations in recent years due in large part to the rise of social media, which allows for almost immediate global communications that make it more challenging for companies to control how they are perceived. Understanding threats to your reputation and how to manage those situations is a must.\nAlthough day-to-day operations are often tried and tested to minimize dangers, incidents or unexpected circumstances could still take place, as the last several months have made blatantly clear. Operational risk refers to the risk of loss resulting from failed internal processes, people or systems or external events. Examples include global crises, IT systems failure, data breaches, fraud, loss of people and litigation, among others. Organizations, therefore, must know the daily functions, processes and systems that are critical to their business operating normally and have plans and procedures in place to manage those risks and ensure 'business as usual'. Software like Risk Ware can be incredibly helpful in identifying these critical functions and improving your risk management plans.\nWhile the day-to-day operations of your organization are important, managing your organization's strategic goals is just as fundamental to future success. Strategic risks refer to external causes or circumstances that, if they were to occur, would be serious enough to alter the strategic direction of your business, impacting its future success or failure. All organizations are open in varying degrees to strategic opportunities and threats. Exploring how such changes might affect your organization will help mitigate the issues that might be created.\n\nWhich of the following is true about strategic risks according to paragraph 4?",
       "passage": null,
       "options": [
-        "cases",
-        "contests",
-        "elements",
-        "motivators"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.21",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 21,
-      "questionText": "All our business communication becomes useful only when it is written down and when people agree to use the written documents and treat them as authoritative. We all like to believe that our memories are clear and that there was mutual understanding at meetings. The truth—revealed by psychological experiments and studies—is that even people regarded as having excellent memories often do not, in fact, remember things correctly. To avoid confusion, disappointment, and rework, put everything in writing.\nThe specification is the written statement of expectations. We should adhere to it and make sure that the customers understand that they will adhere to it as well. This is a strict rule, but we can present it in a very friendly way and be friendly and cooperative throughout the process. For example, adhering to the written specification doesn't mean it is set in stone. If, during the doing stage, a customer wants a change and we can do it and if we agree on a time and a price, then we agree, we change the written plan, and we deliver.\nOur ultimate goal is to provide the greatest value we can for the customer. We are strict not because we're selfish or we want to do less. We are strict because we understand that, to deliver any value at all, the project must succeed. And project management is risky. In doing communications management, we bring expectations under control, so that we can meet them and deliver customer delight.\n\nAccording to paragraph 1, in business communication, people with excellent memories ............... .",
-      "passage": null,
-      "options": [
-        "should be more careful to avoid confusion",
-        "can make better deals according to studies",
-        "should put everything in writing as well",
-        "should be present at meetings"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.22",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 22,
-      "questionText": "All our business communication becomes useful only when it is written down and when people agree to use the written documents and treat them as authoritative. We all like to believe that our memories are clear and that there was mutual understanding at meetings. The truth—revealed by psychological experiments and studies—is that even people regarded as having excellent memories often do not, in fact, remember things correctly. To avoid confusion, disappointment, and rework, put everything in writing.\nThe specification is the written statement of expectations. We should adhere to it and make sure that the customers understand that they will adhere to it as well. This is a strict rule, but we can present it in a very friendly way and be friendly and cooperative throughout the process. For example, adhering to the written specification doesn't mean it is set in stone. If, during the doing stage, a customer wants a change and we can do it and if we agree on a time and a price, then we agree, we change the written plan, and we deliver.\nOur ultimate goal is to provide the greatest value we can for the customer. We are strict not because we're selfish or we want to do less. We are strict because we understand that, to deliver any value at all, the project must succeed. And project management is risky. In doing communications management, we bring expectations under control, so that we can meet them and deliver customer delight.\n\nThe example provided in the second half of paragraph 2 ............... .",
-      "passage": null,
-      "options": [
-        "illustrates a statement made in the previous sentence",
-        "prepares readers for the following paragraph",
-        "describes that revisions are necessary to any agreement",
-        "clarifies that a written agreement should be followed under any circumstances"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.23",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 23,
-      "questionText": "All our business communication becomes useful only when it is written down and when people agree to use the written documents and treat them as authoritative. We all like to believe that our memories are clear and that there was mutual understanding at meetings. The truth—revealed by psychological experiments and studies—is that even people regarded as having excellent memories often do not, in fact, remember things correctly. To avoid confusion, disappointment, and rework, put everything in writing.\nThe specification is the written statement of expectations. We should adhere to it and make sure that the customers understand that they will adhere to it as well. This is a strict rule, but we can present it in a very friendly way and be friendly and cooperative throughout the process. For example, adhering to the written specification doesn't mean it is set in stone. If, during the doing stage, a customer wants a change and we can do it and if we agree on a time and a price, then we agree, we change the written plan, and we deliver.\nOur ultimate goal is to provide the greatest value we can for the customer. We are strict not because we're selfish or we want to do less. We are strict because we understand that, to deliver any value at all, the project must succeed. And project management is risky. In doing communications management, we bring expectations under control, so that we can meet them and deliver customer delight.\n\nThe author believes that being strict in project management ............... .",
-      "passage": null,
-      "options": [
-        "is the ultimate aim of the customer",
-        "may pose some risks to the whole process",
-        "indicates the selfishness of project managers",
-        "increases the chances of carrying out a successful project"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.24",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 24,
-      "questionText": "All our business communication becomes useful only when it is written down and when people agree to use the written documents and treat them as authoritative. We all like to believe that our memories are clear and that there was mutual understanding at meetings. The truth—revealed by psychological experiments and studies—is that even people regarded as having excellent memories often do not, in fact, remember things correctly. To avoid confusion, disappointment, and rework, put everything in writing.\nThe specification is the written statement of expectations. We should adhere to it and make sure that the customers understand that they will adhere to it as well. This is a strict rule, but we can present it in a very friendly way and be friendly and cooperative throughout the process. For example, adhering to the written specification doesn't mean it is set in stone. If, during the doing stage, a customer wants a change and we can do it and if we agree on a time and a price, then we agree, we change the written plan, and we deliver.\nOur ultimate goal is to provide the greatest value we can for the customer. We are strict not because we're selfish or we want to do less. We are strict because we understand that, to deliver any value at all, the project must succeed. And project management is risky. In doing communications management, we bring expectations under control, so that we can meet them and deliver customer delight.\n\nThe word \"them\" in paragraph 3 refers to ............... .",
-      "passage": null,
-      "options": [
-        "projects",
-        "expectations",
-        "customers",
-        "communications"
+        "They can easily turn into many opportunities.",
+        "They are not about the internal functions or events.",
+        "They are related to the day-to-day operations in an organization.",
+        "They refer to trivial matters that happen outside the organization."
       ],
       "bankCorrectOption": 1,
       "serverCorrectOption": 1,
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.25",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 25,
-      "questionText": "All our business communication becomes useful only when it is written down and when people agree to use the written documents and treat them as authoritative. We all like to believe that our memories are clear and that there was mutual understanding at meetings. The truth—revealed by psychological experiments and studies—is that even people regarded as having excellent memories often do not, in fact, remember things correctly. To avoid confusion, disappointment, and rework, put everything in writing.\nThe specification is the written statement of expectations. We should adhere to it and make sure that the customers understand that they will adhere to it as well. This is a strict rule, but we can present it in a very friendly way and be friendly and cooperative throughout the process. For example, adhering to the written specification doesn't mean it is set in stone. If, during the doing stage, a customer wants a change and we can do it and if we agree on a time and a price, then we agree, we change the written plan, and we deliver.\nOur ultimate goal is to provide the greatest value we can for the customer. We are strict not because we're selfish or we want to do less. We are strict because we understand that, to deliver any value at all, the project must succeed. And project management is risky. In doing communications management, we bring expectations under control, so that we can meet them and deliver customer delight.\n\nThe author's attitude towards writing down a statement of expectations in business meetings can be best described as ............... .",
-      "passage": null,
-      "options": [
-        "mainly negative",
-        "partially approving",
-        "deeply sceptical",
-        "highly positive"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.26",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 26,
-      "questionText": "Although management principles have been implemented since ancient times, most management scholars trace the beginning of modern management thought back to the early 1900s, beginning with the pioneering work of Frederick Taylor (1856-1915). Taylor was the first person to study work scientifically. He is most famous for introducing techniques of time and motion study, differential piece rate systems, and for systematically specializing the work of operating employees and managers. Along with other pioneers such as Frank and Lillian Gilbreth, Taylor set the stage, labeling his philosophy and methods \"scientific management\". At that time, his philosophy, which was concerned with productivity, but which was often misinterpreted as promoting worker interests at the expense of management, was in marked contrast to the prevailing industrial norms of worker exploitation.\nThe time and motion study concepts were popularized by Frank and Lillian Gilbreth. The Gilbreths had 12 children. By analyzing his children's dishwashing and bedmaking chores, this pioneer efficiency expert, Frank Gilbreth, hit on principles whereby workers could eliminate waste motion. He was memorialized by two of his children in their 1949 book called \"Cheaper by the Dozen\".\nThe Gilbreth methods included using stop watches to time worker movements and special tools (cameras and special clocks) to monitor and study worker performance, and also involved identification of \"therbligs\" (Gilbreth spelled backwards)—basic motions used in production jobs. Many of these motions and accompanying times have been used to determine how long it should take a skilled worker to perform a given job. In this way an industrial engineer can get a handle on the approximate time it should take to produce a product or provide a service. However, use of work analysis in this way is unlikely to lead to useful results unless all five work dimensions are considered: physical, psychological, social, cultural, and power.\n\nThe passage primarily discusses ............... .",
-      "passage": null,
-      "options": [
-        "the pioneering works of Taylor",
-        "the beginnings of modern management thought",
-        "the development of time and motion studies in the 19th century",
-        "the first application of the scientific method to examining human behavior"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.27",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 27,
-      "questionText": "Although management principles have been implemented since ancient times, most management scholars trace the beginning of modern management thought back to the early 1900s, beginning with the pioneering work of Frederick Taylor (1856-1915). Taylor was the first person to study work scientifically. He is most famous for introducing techniques of time and motion study, differential piece rate systems, and for systematically specializing the work of operating employees and managers. Along with other pioneers such as Frank and Lillian Gilbreth, Taylor set the stage, labeling his philosophy and methods \"scientific management\". At that time, his philosophy, which was concerned with productivity, but which was often misinterpreted as promoting worker interests at the expense of management, was in marked contrast to the prevailing industrial norms of worker exploitation.\nThe time and motion study concepts were popularized by Frank and Lillian Gilbreth. The Gilbreths had 12 children. By analyzing his children's dishwashing and bedmaking chores, this pioneer efficiency expert, Frank Gilbreth, hit on principles whereby workers could eliminate waste motion. He was memorialized by two of his children in their 1949 book called \"Cheaper by the Dozen\".\nThe Gilbreth methods included using stop watches to time worker movements and special tools (cameras and special clocks) to monitor and study worker performance, and also involved identification of \"therbligs\" (Gilbreth spelled backwards)—basic motions used in production jobs. Many of these motions and accompanying times have been used to determine how long it should take a skilled worker to perform a given job. In this way an industrial engineer can get a handle on the approximate time it should take to produce a product or provide a service. However, use of work analysis in this way is unlikely to lead to useful results unless all five work dimensions are considered: physical, psychological, social, cultural, and power.\n\nAccording to paragraph 1, Taylor's scientific management ............... .",
-      "passage": null,
-      "options": [
-        "was different from the industrial norms of worker exploitation of its time",
-        "was based on the works of Frank and Lilian Gilbreth",
-        "primarily intended to promote worker interests",
-        "was warmly welcomed by workers"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.28",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 28,
-      "questionText": "Although management principles have been implemented since ancient times, most management scholars trace the beginning of modern management thought back to the early 1900s, beginning with the pioneering work of Frederick Taylor (1856-1915). Taylor was the first person to study work scientifically. He is most famous for introducing techniques of time and motion study, differential piece rate systems, and for systematically specializing the work of operating employees and managers. Along with other pioneers such as Frank and Lillian Gilbreth, Taylor set the stage, labeling his philosophy and methods \"scientific management\". At that time, his philosophy, which was concerned with productivity, but which was often misinterpreted as promoting worker interests at the expense of management, was in marked contrast to the prevailing industrial norms of worker exploitation.\nThe time and motion study concepts were popularized by Frank and Lillian Gilbreth. The Gilbreths had 12 children. By analyzing his children's dishwashing and bedmaking chores, this pioneer efficiency expert, Frank Gilbreth, hit on principles whereby workers could eliminate waste motion. He was memorialized by two of his children in their 1949 book called \"Cheaper by the Dozen\".\nThe Gilbreth methods included using stop watches to time worker movements and special tools (cameras and special clocks) to monitor and study worker performance, and also involved identification of \"therbligs\" (Gilbreth spelled backwards)—basic motions used in production jobs. Many of these motions and accompanying times have been used to determine how long it should take a skilled worker to perform a given job. In this way an industrial engineer can get a handle on the approximate time it should take to produce a product or provide a service. However, use of work analysis in this way is unlikely to lead to useful results unless all five work dimensions are considered: physical, psychological, social, cultural, and power.\n\nThe word \"eliminate\" in paragraph 2 is closest in meaning to ............... .",
-      "passage": null,
-      "options": [
-        "advance",
-        "exhibit",
-        "remove",
-        "prohibit"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.29",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 29,
-      "questionText": "Although management principles have been implemented since ancient times, most management scholars trace the beginning of modern management thought back to the early 1900s, beginning with the pioneering work of Frederick Taylor (1856-1915). Taylor was the first person to study work scientifically. He is most famous for introducing techniques of time and motion study, differential piece rate systems, and for systematically specializing the work of operating employees and managers. Along with other pioneers such as Frank and Lillian Gilbreth, Taylor set the stage, labeling his philosophy and methods \"scientific management\". At that time, his philosophy, which was concerned with productivity, but which was often misinterpreted as promoting worker interests at the expense of management, was in marked contrast to the prevailing industrial norms of worker exploitation.\nThe time and motion study concepts were popularized by Frank and Lillian Gilbreth. The Gilbreths had 12 children. By analyzing his children's dishwashing and bedmaking chores, this pioneer efficiency expert, Frank Gilbreth, hit on principles whereby workers could eliminate waste motion. He was memorialized by two of his children in their 1949 book called \"Cheaper by the Dozen\".\nThe Gilbreth methods included using stop watches to time worker movements and special tools (cameras and special clocks) to monitor and study worker performance, and also involved identification of \"therbligs\" (Gilbreth spelled backwards)—basic motions used in production jobs. Many of these motions and accompanying times have been used to determine how long it should take a skilled worker to perform a given job. In this way an industrial engineer can get a handle on the approximate time it should take to produce a product or provide a service. However, use of work analysis in this way is unlikely to lead to useful results unless all five work dimensions are considered: physical, psychological, social, cultural, and power.\n\nWhich of the following is true of \"therbligs\"?",
-      "passage": null,
-      "options": [
-        "They refer to special tools.",
-        "They are introduced by Gilbreth's children.",
-        "They are the actions done to monitor workers.",
-        "Their name is derived from Frank Gilbreth's name."
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.30",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 30,
-      "questionText": "Although management principles have been implemented since ancient times, most management scholars trace the beginning of modern management thought back to the early 1900s, beginning with the pioneering work of Frederick Taylor (1856-1915). Taylor was the first person to study work scientifically. He is most famous for introducing techniques of time and motion study, differential piece rate systems, and for systematically specializing the work of operating employees and managers. Along with other pioneers such as Frank and Lillian Gilbreth, Taylor set the stage, labeling his philosophy and methods \"scientific management\". At that time, his philosophy, which was concerned with productivity, but which was often misinterpreted as promoting worker interests at the expense of management, was in marked contrast to the prevailing industrial norms of worker exploitation.\nThe time and motion study concepts were popularized by Frank and Lillian Gilbreth. The Gilbreths had 12 children. By analyzing his children's dishwashing and bedmaking chores, this pioneer efficiency expert, Frank Gilbreth, hit on principles whereby workers could eliminate waste motion. He was memorialized by two of his children in their 1949 book called \"Cheaper by the Dozen\".\nThe Gilbreth methods included using stop watches to time worker movements and special tools (cameras and special clocks) to monitor and study worker performance, and also involved identification of \"therbligs\" (Gilbreth spelled backwards)—basic motions used in production jobs. Many of these motions and accompanying times have been used to determine how long it should take a skilled worker to perform a given job. In this way an industrial engineer can get a handle on the approximate time it should take to produce a product or provide a service. However, use of work analysis in this way is unlikely to lead to useful results unless all five work dimensions are considered: physical, psychological, social, cultural, and power.\n\nUsing the Gilbreth's method can increase productivity only if ............... .",
-      "passage": null,
-      "options": [
-        "all work dimensions are taken into account",
-        "skilled workers perform the jobs",
-        "its theoretical foundation is well understood",
-        "the monitoring is performed by industrial engineers"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1399.7",
-      "subject": "english",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1399,
-      "bookletQuestionNumber": 7,
-      "questionText": "The employee did not believe the implausible story that Janet ............... to justify her absence from work.",
-      "passage": null,
-      "options": [
-        "concocted",
-        "scrutinized",
-        "manipulated",
-        "reassured"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۲۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
-      "usedCount": 64
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 117
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
-      "usedCount": 50
-    },
-    {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 37
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 107
     },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
-      "usedCount": 36
+      "usedCount": 78
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Transport",
-      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
-      "usedCount": 32
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 74
     },
     {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 31
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "ترکیب ثابت <bdi>devoted to</bdi> یعنی «وقف‌شده به» و بعد از آن حرف اضافهٔ <bdi>to</bdi> می‌خواهد، نه مصدر یا ف",
-      "usedCount": 30
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "در محاسبهٔ تعداد ماشین‌آلات، نرخ تولید روزانه در زمان استاندارد هر قطعه ضرب می‌شود و بر زمان کاری در دسترس تقس",
-      "usedCount": 28
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 25
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 45
     },
     {
       "url": "https://en.wikipedia.org/wiki/Organizational_structure",
       "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 20
+      "usedCount": 42
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 40
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 33
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 30
     },
     {
       "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
       "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
-      "usedCount": 20
+      "usedCount": 27
     },
     {
       "url": "https://en.wikipedia.org/wiki/Public_finance",
       "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
       "usedCount": 20
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
       "usedCount": 18
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Government_budget",
-      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
       "usedCount": 18
     },
     {
@@ -394,28 +387,28 @@
       "usedCount": 16
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
       "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
       "usedCount": 14
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
       "usedCount": 14
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
       "usedCount": 13
     },
     {
@@ -424,38 +417,38 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 11
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
-      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
-      "usedCount": 10
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
-      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
-      "usedCount": 10
-    },
-    {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
-      "usedCount": 9
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
-      "usedCount": 8
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار جریان کار رخدادها و گام‌ها را به ترتیب وقوع واقعی یا مطلوب نشان می‌دهد و محور زمان ندارد.",
+      "usedCount": 12
     },
     {
       "url": "https://en.wikipedia.org/wiki/Partnership",
       "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
-      "usedCount": 8
+      "usedCount": 11
     },
     {
       "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "در رشد تقاضا سریع بالا می‌رود و سد ورود کم است، پس تازه‌واردان جذب سود می‌شوند.",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "sampleTopic": "وحدت فرماندهی می‌گوید هر کارمند از یک رئیس دستور بگیرد در حالی که ساخت ماتریسی کارمند را میان دو رئیس قرار می‌",
       "usedCount": 8
     },
     {
@@ -464,39 +457,24 @@
       "usedCount": 7
     },
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
-      "usedCount": 7
-    },
-    {
       "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
       "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
       "usedCount": 7
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
       "usedCount": 7
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
-      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
-      "usedCount": 7
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
-      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
-      "usedCount": 6
     }
   ]
 }

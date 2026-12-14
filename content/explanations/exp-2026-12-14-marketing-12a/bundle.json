@@ -3,145 +3,13 @@
   "subject": "marketing",
   "queueBatch": "marketing-12",
   "phase": 3,
-  "remainingFresh": 25,
+  "remainingFresh": 13,
   "slice": [
     0,
     13
   ],
   "count": 13,
   "items": [
-    {
-      "id": "q.phd2162.1402.325A.51",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 51,
-      "questionText": "در کدام مورد برخط (Online) تغییر قیمت بر حسب دقیقه است؟",
-      "passage": null,
-      "options": [
-        "خریدار سیستمی",
-        "هم‌پیمانی خرید",
-        "وب‌سایت کاتالوگ‌ها",
-        "بازار نقطه‌ای"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1402.325A.52",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 52,
-      "questionText": "بسته به نیازهای مشتریان یک پیشنهاد می‌تواند در سه حوزه مالی، روان‌شناختی و ................... خلق ارزش کند.",
-      "passage": null,
-      "options": [
-        "عملکردی / کارکردی",
-        "احساسی",
-        "اجتماعی",
-        "منطقی"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1402.325A.53",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 53,
-      "questionText": "در کدام نوع استراتژی بازاریابی رقابتی شرکت می‌تواند در بخش‌هایی از بازار، گروهی از مشتریان، محصول یا آمیخته‌ای از بازاریابی تخصص ویژه پیدا کند؟",
-      "passage": null,
-      "options": [
-        "پیشرو",
-        "چالش‌گر",
-        "کاوشگر",
-        "دنباله‌رو"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1402.325A.54",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 54,
-      "questionText": "سطح وفاداری مشتریانی که علی‌رغم دلبستگی قوی به یک برند اما به طور مداوم از آن خرید نمی‌کنند در کدام دسته از انواع وفاداری برند قرار می‌گیرد؟",
-      "passage": null,
-      "options": [
-        "واقعی",
-        "ممتاز",
-        "پنهان",
-        "کاذب"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1402.325A.55",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 55,
-      "questionText": "در تقسیم‌بندی صنعتی متغیر مخاطره‌پذیری در ذیل کدام خصوصیت جمعیت‌شناختی قرار می‌گیرد؟",
-      "passage": null,
-      "options": [
-        "ویژگی‌های شخصی",
-        "عوامل وضعیتی",
-        "متغیرهای عملیاتی",
-        "شیوه‌های خرید"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1402.325A.56",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 56,
-      "questionText": "کدام استراتژی تکوین یافته در دانشگاه MIT مشتری را در مرکز سیستم مدیریت قرار داده و به دنبال پیوند عمیق با مشتری از طریق اتخاذ استراتژی بهترین محصول، استراتژی راه‌حل جامع مشتریان و استراتژی قفل کردن سیستم است؟",
-      "passage": null,
-      "options": [
-        "مدل دلتا",
-        "مدل پی ۵ (5P)",
-        "مدل ساعت استراتژیک باومن",
-        "مدل هفت درجه آزادی رشد مکنزی"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
     {
       "id": "q.phd2162.1402.325A.57",
       "subject": "marketing",
@@ -165,227 +33,374 @@
       "currentExplanation": ""
     },
     {
-      "id": "q.phd2162.1402.325A.58",
+      "id": "q.phd2162.1402.325A.64",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_phd.json",
       "examYear": 1402,
-      "bookletQuestionNumber": 58,
-      "questionText": "اصطلاح «طراحی هنرمندانه استراتژی» به کدام یک از جنبه‌های استراتژی اطلاق می‌شود؟",
+      "bookletQuestionNumber": 64,
+      "questionText": "تدوین برنامه‌ریزی مبتنی بر سناریو و تهیه نیروهای پیشران از طریق بررسی کدام یک از عوامل کلیدی به دست می‌آید؟",
       "passage": null,
       "options": [
-        "جایگاه‌یابی برای آینده",
-        "درگیری عمیق با کسب و کار",
-        "عنصری از رهبری",
-        "ایجاد قابلیت"
-      ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1402.325A.59",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 59,
-      "questionText": "کدام یک از توانایی‌های اساسی سبب می‌شود که سازمان بتواند تغییرات موجود در محیط کسب و کار را احساس، تجزیه و تحلیل، درک و پیش‌بینی کند؟",
-      "passage": null,
-      "options": [
-        "انعطاف‌پذیری",
-        "شایستگی",
-        "پویایی",
-        "چابکی"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1402.325A.60",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1402,
-      "bookletQuestionNumber": 60,
-      "questionText": "اینکه گفته می‌شود اهداف نباید مبهم و کلی باشند بلکه باید به گونه‌ای باشند که افراد بدانند در نهایت به چیزی دست خواهند یافت به کدام ویژگی شاخص‌های تدوین اهداف اشاره دارد؟",
-      "passage": null,
-      "options": [
-        "مشخص بودن",
-        "قابل فهم بودن",
-        "قابل اندازه‌گیری بودن",
-        "واقع‌بینانه بودن"
+        "محیط کلان سازمان",
+        "محیط درون سازمان",
+        "دیدگاه مدیران ارشد",
+        "محیط درون و بیرون سازمان"
       ],
       "bankCorrectOption": 0,
       "serverCorrectOption": 0,
       "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.phd2162.1402.325A.61",
+      "id": "q.phd2162.1402.325A.65",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_phd.json",
       "examYear": 1402,
-      "bookletQuestionNumber": 61,
-      "questionText": "کدام یک از موارد زیر از دام‌های تحلیل صنعت نیست؟",
+      "bookletQuestionNumber": 65,
+      "questionText": "کدام یک از انواع کنترل زیر برای رسیدگی نظام‌مند و مداوم این است که آیا فرضیه‌های تعیین شده در زمان برنامه‌ریزی و اجرا هنوز اعتبار دارند؟",
       "passage": null,
       "options": [
-        "نرخ رشد صنعت",
-        "موقعیت هزینه‌ای",
-        "کالاها و خدمات مکمل",
-        "تکنولوژی و نوآوری"
+        "اجرا",
+        "پیش‌فرض",
+        "نظارت استراتژیک",
+        "آگاهی‌های ویژه"
       ],
       "bankCorrectOption": 1,
       "serverCorrectOption": 1,
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.phd2162.1402.325A.62",
+      "id": "q.phd2162.1402.325A.66",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_phd.json",
       "examYear": 1402,
-      "bookletQuestionNumber": 62,
-      "questionText": "در کدام دیدگاه استراتژی ابزاری برای ایجاد تناسب بین محیط و سازمان است؟",
+      "bookletQuestionNumber": 66,
+      "questionText": "شرکتی که در شرایط ورود به یک صنعت در مرحله اشباع چرخه عمرش قرار دارد کدام استراتژی ورود را مدنظر قرار می‌دهد؟",
       "passage": null,
       "options": [
-        "الگو",
-        "دیدگاه",
-        "جایگاه",
-        "برنامه"
+        "اکتساب",
+        "قرارداد بلندمدت",
+        "سرمایه‌گذاری مشترک",
+        "سرمایه‌گذاری مخاطره آمیز جدید"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.67",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 67,
+      "questionText": "استمرار و حفظ مزیت رقابتی شامل کدام یک از موارد زیر نیست؟",
+      "passage": null,
+      "options": [
+        "توانایی رقبا",
+        "پویایی عمومی محیط صنعتی",
+        "مقاومت سازمان در برابر تغییر",
+        "بالا بودن محدودیت‌های تقلید"
       ],
       "bankCorrectOption": 2,
       "serverCorrectOption": 2,
       "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     },
     {
-      "id": "q.phd2162.1402.325A.63",
+      "id": "q.phd2162.1402.325A.68",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_phd.json",
       "examYear": 1402,
-      "bookletQuestionNumber": 63,
-      "questionText": "بررسی دقیق‌تر چارچوب پنج نیروی پورتر نشان می‌دهد که جذابیت صنعت اغلب ناشی از کدام عامل است؟",
+      "bookletQuestionNumber": 68,
+      "questionText": "کدام مورد زیر بیشترین هزینه‌های بوروکراتیک را ایجاد می‌کند؟",
       "passage": null,
       "options": [
-        "دانش تخصصی",
-        "بهره انحصاری",
-        "سود ناشی از قدرت بازار",
-        "مالکیت منابع استراتژیک"
+        "استراتژی جهانی",
+        "استراتژی فراملیتی",
+        "استراتژی بین‌المللی",
+        "استراتژی چند منطقه‌ای"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.69",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 69,
+      "questionText": "در شرایط محیط پیچیده و غیرقابل پیش‌بینی استفاده از کدام مکاتب استراتژی توصیه می‌شود؟",
+      "passage": null,
+      "options": [
+        "موضعی و اجتماعی",
+        "کارآفرینانه و قدرت",
+        "طراحی و برنامه‌ریزی",
+        "شناختی و یادگیری"
       ],
       "bankCorrectOption": 3,
       "serverCorrectOption": 3,
       "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۶۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1402.325A.70",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 70,
+      "questionText": "منظور از مکانیسم‌های جداسازی کدام سازوکارها هستند؟",
+      "passage": null,
+      "options": [
+        "برای بخش‌بندی بازارها استفاده می‌شوند.",
+        "برای شناسایی رقبای اصلی به کار می‌روند.",
+        "مانع تقلید رقبا از مزیت یک شرکت می‌شوند.",
+        "برای شناسایی تأمین‌کنندگان کلیدی استفاده می‌شوند."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۷۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.181",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 181,
+      "questionText": "متمایزسازی محصولات و برندینگ در کدام بازار زمینه مهیاتری دارد؟",
+      "passage": null,
+      "options": [
+        "رقابت کامل",
+        "انحصار کامل",
+        "رقابت انحصاری",
+        "انحصار چندجانبه"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.182",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 182,
+      "questionText": "توجیه پذیری و امکان‌پذیری پروژه تولید محصول در کدام مرحله توسعه محصول جدید رخ می‌دهد؟",
+      "passage": null,
+      "options": [
+        "تدوین چارچوب تجاری",
+        "آزمایش و تأیید",
+        "ارزیابی ایده‌ها",
+        "تجاری‌سازی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.183",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 183,
+      "questionText": "نتیجه نهایی بازاریابی رابطه‌مند کدام است؟",
+      "passage": null,
+      "options": [
+        "سود پایدار",
+        "سود بیشتر",
+        "یک شبکه بازاریابی با روابط سودآور متقابل",
+        "هزینه‌های بازاریابی کمتر از طریق اشتراک هزینه‌ها با شرکای شبکه"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.184",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 184,
+      "questionText": "در تدوین یک برنامه ارتباط بازاریابی مؤثر اولین گام کدام است؟",
+      "passage": null,
+      "options": [
+        "تعیین اهداف",
+        "شناسایی مخاطب",
+        "توسعه رویکرد خلاق",
+        "ایجاد و ساخت پیام"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1403.185",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 185,
+      "questionText": "ایجاد باشگاه مشتریان و طرح‌های تشویقی امتیازی برای ترغیب به خرید بیشتر زیرمجموعه کدام استراتژی بازاریابی است؟",
+      "passage": null,
+      "options": [
+        "توسعه بازار",
+        "نفوذ در بازار",
+        "توسعه محصول",
+        "توسعه بازار و محصول (تنوع)"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
-      "usedCount": 69
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
-      "usedCount": 52
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 117
     },
     {
       "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "ترکیب ثابت <bdi>devoted to</bdi> یعنی «وقف‌شده به» و بعد از آن حرف اضافهٔ <bdi>to</bdi> می‌خواهد، نه مصدر یا ف",
-      "usedCount": 43
-    },
-    {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 37
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 107
     },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
-      "usedCount": 37
+      "usedCount": 78
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 45
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 42
     },
     {
       "url": "https://en.wikipedia.org/wiki/Marketing",
       "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 40
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
       "usedCount": 33
     },
     {
       "url": "https://en.wikipedia.org/wiki/Transport",
       "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
-      "usedCount": 32
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 31
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
-      "usedCount": 29
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 25
+      "usedCount": 30
     },
     {
       "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
       "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
-      "usedCount": 22
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 21
+      "usedCount": 27
     },
     {
       "url": "https://en.wikipedia.org/wiki/Public_finance",
       "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
       "usedCount": 20
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
       "usedCount": 18
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Government_budget",
-      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
       "usedCount": 18
     },
     {
@@ -394,28 +409,28 @@
       "usedCount": 16
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
       "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
-      "usedCount": 15
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
       "usedCount": 14
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
       "usedCount": 13
     },
     {
@@ -424,13 +439,18 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 11
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
-      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار جریان کار رخدادها و گام‌ها را به ترتیب وقوع واقعی یا مطلوب نشان می‌دهد و محور زمان ندارد.",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
       "usedCount": 11
     },
     {
@@ -439,23 +459,18 @@
       "usedCount": 10
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
-      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
-      "usedCount": 10
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 9
     },
     {
       "url": "https://analystprep.com/blog/beta-and-capm",
       "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
-      "usedCount": 9
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 8
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
-      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "sampleTopic": "وحدت فرماندهی می‌گوید هر کارمند از یک رئیس دستور بگیرد در حالی که ساخت ماتریسی کارمند را میان دو رئیس قرار می‌",
       "usedCount": 8
     },
     {
@@ -464,39 +479,24 @@
       "usedCount": 7
     },
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
-      "usedCount": 7
-    },
-    {
       "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
       "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
       "usedCount": 7
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
       "usedCount": 7
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
-      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
-      "usedCount": 7
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
-      "sampleTopic": "قیمت اوراق بدون کوپن برابر ارزش اسمی تنزیل‌شده با نرخ‌های آتی سررسیدهای آن است. هر سال با نرخ آتی همان سال تنز",
-      "usedCount": 6
     }
   ]
 }

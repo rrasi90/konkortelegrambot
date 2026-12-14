@@ -1,0 +1,502 @@
+{
+  "batchId": "exp-2026-12-14-math_stats-12a",
+  "subject": "math_stats",
+  "queueBatch": "math_stats-12",
+  "phase": 3,
+  "remainingFresh": 13,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.phd2162.1399.125D.5",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 5,
+      "questionText": "قانون توزیع متغیر تصادفی X در جامعه‌ای به صورت زیر حاصل شده است: f(x) = C(8, x) (3/4)^x (1/4)^{8-x}. ضریب تغییرات متغیر تصادفی X کدام است؟",
+      "passage": null,
+      "options": [
+        "3/2",
+        "1/2",
+        "1/6",
+        "2/3"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1399.125D.6",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 6,
+      "questionText": "فرض کنید متغیر تصادفی X دارای تابع چگالی احتمال زیر باشد: f(x) = (1/100) e^{-x/100} ; x > 0. مقدار P(X < 1000 | X > 800) کدام است؟",
+      "passage": null,
+      "options": [
+        "1 - e^{-2}",
+        "1 - e^{-18/2}",
+        "e^{-2}",
+        "e^{-18/2}"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.49",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 49,
+      "questionText": "مقدار حد تابع (√(x+1) - √(x-1) + 2 ∛(x-2)) / (∛(x+1) + ∛(x-1)) در x → +∞ کدام است؟",
+      "passage": null,
+      "options": [
+        "صفر",
+        "1/2",
+        "3/2",
+        "+∞"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.50",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 50,
+      "questionText": "ضریب x³ در بسط مکلورن تابع f(x) = ∛(1 - x) کدام است؟",
+      "passage": null,
+      "options": [
+        "10/243",
+        "-10/243",
+        "80/81",
+        "-80/81"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.52",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 52,
+      "questionText": "فرض کنید دستگاه‌های معادلات خطی زیر جواب یکسان داشته باشند. مقدار a + b کدام است؟\nدستگاه اول: { 2x + y - 5z = 9 ; bx + 3z = 21 ; y - 2z = 6 }\nدستگاه دوم: { ax + 2y + z = -7 ; 3x - y + 2z = -1 ; 5x + y - z = 8 }",
+      "passage": null,
+      "options": [
+        "۹",
+        "۱۰",
+        "۱۴",
+        "۲۱"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.53",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 53,
+      "questionText": "اگر A = [[2, 0, 0, 0], [1, 2, 0, 0], [0, 1, 2, 0], [0, 0, 1, 2]] و B = (b_ij) معکوس ماتریس A باشد مقدار b_32 کدام است؟",
+      "passage": null,
+      "options": [
+        "1/4",
+        "-1/4",
+        "-1/8",
+        "صفر"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.55",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 55,
+      "questionText": "اگر میانگین حسابی (μ_x)، میانگین هارمونیک (μ_H) و میانگین هندسی (μ_G) باشد کدام مورد درست است؟",
+      "passage": null,
+      "options": [
+        "μ_x ≤ μ_H ≤ μ_G",
+        "μ_x ≤ μ_G ≤ μ_H",
+        "μ_G ≤ μ_H ≤ μ_x",
+        "μ_H ≤ μ_G ≤ μ_x"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.56",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 56,
+      "questionText": "اگر میانگین و انحراف معیار متغیر x برابر ۵ و ۲ باشد و میانگین و واریانس متغیر y برابر با ۱۵ و ۴ باشد، در صورتی که رابطه این دو متغیر به صورت y = ax + b باشد مقدار a و b چقدر است؟",
+      "passage": null,
+      "options": [
+        "a = 1, b = 10",
+        "a = 2, b = 5",
+        "a = -1, b = 20",
+        "a = 4, b = -5"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.57",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 57,
+      "questionText": "اگر P(A ∩ B) = 1/10، P(B) = 3/10 و P(A) = 1/5 باشد مقدار P(B | A') چقدر است؟",
+      "passage": null,
+      "options": [
+        "2/3",
+        "2/5",
+        "1/4",
+        "4/25"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.58",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 58,
+      "questionText": "تابع چگالی احتمال متغیر تصادفی x به صورت p(x) = 2x/k + 1/k ; 0 < x < 5 بیان شده است. پارامتر k چقدر است؟",
+      "passage": null,
+      "options": [
+        "۱۵",
+        "۲۵",
+        "۳۰",
+        "۳۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.59",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 59,
+      "questionText": "فرض کنید توزیع ضخامت پاک‌کن‌های تولیدی یک دستگاه به صورت X ~ N(11, 2) است. ضخامت ۹۰ درصد پاک‌کن‌های تولیدی در چه دامنه‌ای در دو طرف میانگین قرار می‌گیرد؟\n(در توزیع نرمال استاندارد: P(Z ≤ -1.64) = 0.05 , P(Z ≥ 1.28) = 0.1)",
+      "passage": null,
+      "options": [
+        "[7/72, 14/28]",
+        "[8/44, 13/56]",
+        "[9/36, 12/64]",
+        "[9/72, 12/28]"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.60",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 60,
+      "questionText": "به منظور برآورد پارامتری از جامعه از دو برآوردکننده استفاده شده است. برآوردکننده اول دارای اریبی صفر و انحراف معیار ۲ و برآوردکننده دوم دارای اریبی ۱ و انحراف معیار ۲ می‌باشد؛ کارایی برآوردکننده دوم به اول چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۸",
+        "۰/۹",
+        "۱",
+        "۱/۲۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1400.61",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 61,
+      "questionText": "فاصله اطمینان برای میانگین وزن محصولات یک شرکت با احتمال ۹۵٪ براساس نمونه‌های تصادفی (30.2, 49.8) محاسبه شده است. اگر توزیع وزن محصولات این شرکت نرمال باشد و انحراف معیار وزن محصولات این شرکت ۳۰ باشد حجم نمونه تصادفی این تخمین چقدر بوده است؟\n(راهنمایی: Z_(α=0.05) = 1.64 ; Z_(α=0.025) = 1.96)",
+      "passage": null,
+      "options": [
+        "۲۵",
+        "۳۶",
+        "۶۴",
+        "۱۴۴"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 117
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 107
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 78
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 45
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 42
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 40
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "usedCount": 33
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
+      "usedCount": 30
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 16
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار جریان کار رخدادها و گام‌ها را به ترتیب وقوع واقعی یا مطلوب نشان می‌دهد و محور زمان ندارد.",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 9
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "sampleTopic": "وحدت فرماندهی می‌گوید هر کارمند از یک رئیس دستور بگیرد در حالی که ساخت ماتریسی کارمند را میان دو رئیس قرار می‌",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
+      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
+      "usedCount": 7
+    },
+    {
+      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
+      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
+      "usedCount": 7
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
+      "usedCount": 7
+    }
+  ]
+}

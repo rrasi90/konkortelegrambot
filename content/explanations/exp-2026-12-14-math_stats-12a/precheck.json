@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T14:57:08.254Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1377,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/AM%E2%80%93GM_inequality",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54303,
+      "title": "AM–GM inequality - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56230,
+      "title": "Conditional probability - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Probability_density_function",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49352,
+      "title": "Probability density function - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155727,
+      "title": "Normal distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mean_squared_error",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39119,
+      "title": "Mean squared error - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57200,
+      "title": "Confidence interval - Wikipedia"
+    }
+  ]
+}

@@ -3,389 +3,382 @@
   "subject": "marketing",
   "queueBatch": "marketing-13",
   "phase": 3,
-  "remainingFresh": 25,
+  "remainingFresh": 12,
   "slice": [
     0,
     13
   ],
-  "count": 13,
+  "count": 12,
   "items": [
     {
-      "id": "q.k1403.187",
+      "id": "q.k1404.185",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
+      "examYear": 1404,
+      "bookletQuestionNumber": 185,
+      "questionText": "بر اساس موازین اسلامی کدام مورد جزو شرایط ورود به یک مبادله نیست؟",
+      "passage": null,
+      "options": [
+        "قصد",
+        "نیابت",
+        "اهلیت",
+        "رضایت"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.186",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 186,
+      "questionText": "اگر مشتریان مروج معادل ۳۰٪، مشتریان منفعل معادل ۵۰٪ و مشتریان بدگو معادل ۲۰٪ از کل مشتریان مورد مطالعه باشند آنگاه امتیاز خالص مروج (NPS) چند است؟",
+      "passage": null,
+      "options": [
+        "+۱۰",
+        "-۱۰%",
+        "۲۰",
+        "-۲۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.187",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
       "bookletQuestionNumber": 187,
-      "questionText": "شرکت‌هایی که در جایگاه متخصص بازارهای ویژه فعالیت می‌کنند کالا و خدمات خود را به شکلی خاص به کدام گروه از مشتریان ارائه می‌دهند و در برابر رهبر بازار از کدام مورد استفاده نمی‌کنند؟",
+      "questionText": "در تبلیغ پیام زیر از کدام استراتژی جایگاه‌یابی استفاده شده است؟ «تنظیم عملکرد دستگاه گوارش برای معرفی ماست لاکتیویا از سوی شرکت کاله»",
       "passage": null,
       "options": [
-        "محدود - حمله مخفیانه",
-        "خاص - حمله بزرگ",
-        "محدود - مهندسی معکوس",
-        "خاص - رویارویی مستقیم"
+        "رقیب",
+        "کاربری",
+        "طبقه محصول",
+        "منفعت محصول"
       ],
       "bankCorrectOption": 3,
       "serverCorrectOption": 3,
       "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1403.188",
+      "id": "q.k1404.188",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
+      "examYear": 1404,
       "bookletQuestionNumber": 188,
-      "questionText": "با پیشرفت اقتصاد کشورها بخش فزاینده‌ای از فعالیت‌های اقتصاد بر تولید چه چیزهایی متمرکز می‌شود؟",
+      "questionText": "استفاده از نام دلپذیر برای نام‌گذاری برند در صنعت مواد غذایی ذیل کدام استراتژی نام‌گذاری قرار می‌گیرد؟",
       "passage": null,
       "options": [
-        "کالاهای لوکس",
-        "رویدادها",
-        "خدمات",
-        "محصولات"
+        "کارکردی",
+        "مهیج",
+        "تجربی",
+        "ابداعی"
       ],
       "bankCorrectOption": 2,
       "serverCorrectOption": 2,
       "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1403.189",
+      "id": "q.k1404.189",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
+      "examYear": 1404,
       "bookletQuestionNumber": 189,
-      "questionText": "مفهوم هزینه فرصت زیربنای کدام نظریه صادرات است؟",
+      "questionText": "کدام مورد به میزان اعتقاد مشتریان به توانایی شرکت در طراحی و ارائه محصولات و خدماتی که نیازها و خواسته‌های آن‌ها را برآورده کند اشاره دارد؟",
       "passage": null,
       "options": [
-        "مزیت نسبی",
-        "مزیت مطلق",
-        "عوامل تولید",
-        "بهره‌وری نیروی کار"
+        "پاسخگویی",
+        "اعتبار شرکت",
+        "وفاداری به برند",
+        "اعتماد به تأمین‌کننده"
       ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۸۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1403.190",
+      "id": "q.k1404.190",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
+      "examYear": 1404,
       "bookletQuestionNumber": 190,
-      "questionText": "اگر قیمت یک محصول افزایش یا کاهش یابد و در نتیجه تقاضا به شدت تغییر یابد این تقاضا به کدام معنا است؟",
+      "questionText": "اگر شرکت صد درصد بازار را داشته باشد کدام مورد ظرفیت فروش شرکت را نشان می‌دهد؟",
       "passage": null,
       "options": [
-        "مشترک",
-        "باکشش",
-        "بدون کشش",
-        "کشیده شده"
+        "ظرفیت بازار",
+        "ظرفیت فروش",
+        "تقاضای رقابتی",
+        "تقاضای مورد انتظار بازار"
       ],
-      "bankCorrectOption": 1,
-      "serverCorrectOption": 1,
-      "authoritativeOption1Based": 2,
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1403.191",
+      "id": "q.k1404.191",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
+      "examYear": 1404,
       "bookletQuestionNumber": 191,
-      "questionText": "کدام مورد زیر شامل انواع کانال‌های بازاریابی نمی‌شود؟",
+      "questionText": "کدام مدل تحلیلی برای پیش‌بینی رفتار آینده مشتریان استفاده می‌شود؟",
       "passage": null,
       "options": [
-        "ارتباطی",
-        "توزیع",
-        "خرید",
-        "فروش"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۹۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1403.192",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
-      "bookletQuestionNumber": 192,
-      "questionText": "کدام مورد مناسب‌ترین روش برای تقسیم‌بندی بازار است؟",
-      "passage": null,
-      "options": [
-        "متفاوت بودن نیازهای خریداران در قسمت‌های گوناگون بازار",
-        "مشابه بودن نیازهای خریداران در هر قسمت",
-        "قابلیت افزایش سود و بازده سرمایه‌گذاری",
-        "سادگی و هزینه تقسیم بازار"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۹۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1403.193",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
-      "bookletQuestionNumber": 193,
-      "questionText": "القای حس امنیت در مشتری مربوط به کدام یک از ابعاد مدل سروکوال است؟",
-      "passage": null,
-      "options": [
-        "قابلیت اطمینان",
-        "پاسخ‌گویی",
-        "همدلی",
-        "دلگرمی"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1403.194",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
-      "bookletQuestionNumber": 194,
-      "questionText": "در کدام رویکرد استراتژی‌های بازاریابی بر بهبود مستمر کالا یا خدمات متمرکز است؟",
-      "passage": null,
-      "options": [
-        "تولید",
-        "فروش",
-        "بازاریابی",
-        "محصول"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۹۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1403.195",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1403,
-      "bookletQuestionNumber": 195,
-      "questionText": "کدام یک از کانال‌های توزیع برای توزیع محصولات مصرفی و توزیع خدمات مشترک است؟",
-      "passage": null,
-      "options": [
-        "تولیدکننده - مصرف‌کننده",
-        "تولیدکننده - کارگزار - مصرف‌کننده",
-        "تولیدکننده - عمده‌فروش - مصرف‌کننده",
-        "تولیدکننده - خرده‌فروش - مصرف‌کننده"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.k1404.181",
-      "subject": "marketing",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1404,
-      "bookletQuestionNumber": 181,
-      "questionText": "بازی حباب در کدام روش رسوخ در ذهن مصرف‌کنندگان استفاده می‌شود؟",
-      "passage": null,
-      "options": [
-        "تجسم",
-        "فرافکنی",
-        "آزمون تداعی واژه‌ها",
-        "شخصیت‌بخشی به نام‌های تجاری"
+        "PEST",
+        "تحلیل رگرسیون",
+        "ماتریس BCG",
+        "ماتریس SWOT"
       ],
       "bankCorrectOption": 1,
       "serverCorrectOption": 1,
       "authoritativeOption1Based": 2,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.182",
+      "id": "q.k1404.192",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1404,
-      "bookletQuestionNumber": 182,
-      "questionText": "هنگامی که خریدار شرایط سفارش خود را براساس تصمیمات جدید بازار تغییر می‌دهد از کدام موقعیت‌های خرید صنعتی استفاده می‌کند؟",
+      "bookletQuestionNumber": 192,
+      "questionText": "شرکت آلفا یک تولیدکننده مشهور در زمینه محصولات تکنولوژیکی است که تصمیم به توسعه یک محصول جدید در زمینه تجهیزات هوشمند خانگی دارد. با توجه به رقبای متعدد شرکت باید جایگاه‌یابی مناسبی انجام دهد. کدام استراتژی برای جایگاه‌یابی این محصول جدید می‌تواند اثربخش باشد؟",
       "passage": null,
       "options": [
-        "خرید مجدد",
-        "خرید جدید",
-        "خرید مجدد مستقیم",
-        "خرید مجدد اصلاحی"
+        "تمرکز بر قیمت پایین",
+        "تمرکز بر بازار عمومی و فروش عمده",
+        "تمرکز بر تخفیف‌های فروش ویژه",
+        "تمرکز بر ویژگی‌های منحصربه‌فرد و نوآورانه"
       ],
       "bankCorrectOption": 3,
       "serverCorrectOption": 3,
       "authoritativeOption1Based": 4,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.183",
+      "id": "q.k1404.193",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1404,
-      "bookletQuestionNumber": 183,
-      "questionText": "زمانی که رهبران بازار برای دفاع از موضع نام تجاری خود پاسگاه‌های مرزی قوی در مرزهای خود تأسیس می‌کنند از کدام رویکرد بازاریابی تدافعی بهره می‌گیرند؟",
+      "bookletQuestionNumber": 193,
+      "questionText": "یک شرکت تولیدکننده چمدان‌های مسافرتی با برند سفر آسان تصمیم گرفته به طور ویژه در بازار خانواده‌ها و جوانان فعال باشد. هدف شرکت ایجاد محصولات با طراحی شیک و دوام بالا است. با توجه به این هدف کدام ابزار ترفیعی برای معرفی محصول به بازار مناسب‌تر است؟",
       "passage": null,
       "options": [
-        "دفاع از جناحین",
-        "دفاع همه‌جانبه",
-        "دفاع از موضع",
-        "حمله متقابل"
+        "همکاری با اینفلوئنسرهای (تأثیرگذاران) مرتبط با سفر و گردشگری",
+        "ارسال ایمیل‌های تبلیغاتی به صورت گسترده",
+        "تبلیغات چاپی در روزنامه‌ها",
+        "تبلیغات تلویزیونی"
       ],
       "bankCorrectOption": 0,
       "serverCorrectOption": 0,
       "authoritativeOption1Based": 1,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
       "currentExplanation": ""
     },
     {
-      "id": "q.k1404.184",
+      "id": "q.k1404.194",
       "subject": "marketing",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
       "examYear": 1404,
-      "bookletQuestionNumber": 184,
-      "questionText": "پاسخ به سؤال زیر در کدام مکتب بازاریابی وجود دارد؟ «هر گروه از محصولات را چگونه باید بازاریابی نمود؟»",
+      "bookletQuestionNumber": 194,
+      "questionText": "شرکت گاما در حال توسعه یک نرم‌افزار مدیریت مالی برای شرکت‌های کوچک و متوسط است. این شرکت قصد دارد این نرم‌افزار را با قیمت بالاتری نسبت به رقبا ارائه دهد و بر مزایای کیفیت و قابلیت‌های منحصربه‌فرد تمرکز دارد. کدام استراتژی قیمت‌گذاری با هدف متمایزسازی شرکت گاما در بازار مناسب‌تر است؟",
       "passage": null,
       "options": [
-        "کارکردهای بازاریابی",
-        "سیستم‌های بازاریابی",
-        "کالاهای همگن",
-        "مبادله"
+        "رقابتی",
+        "بر اساس هزینه",
+        "روان‌شناختی",
+        "براساس ارزش ادراک‌شده"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1404.195",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 195,
+      "questionText": "شرکت بتا تولیدکننده لوازم جانبی خودرو در حال توسعه یک سیستم جدید ناوبری خودرو است. این سیستم ویژگی‌های منحصربه‌فردی دارد و قیمت آن نیز نسبت به رقبا بالاتر است. کدام کانال توزیع می‌تواند برای فروش این محصول مناسب‌تر باشد؟",
+      "passage": null,
+      "options": [
+        "فروشگاه‌های زنجیره‌ای",
+        "فروشگاه‌های تخصصی لوازم خودرو",
+        "فروش مستقیم به مشتریان از طریق سایت",
+        "فروش به واسطه فروشگاه‌های آنلاین عمومی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1405.181",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 181,
+      "questionText": "کدام روش قیمت‌گذاری بر اساس ارزش ادراک شده توسط مشتری است؟",
+      "passage": null,
+      "options": [
+        "قیمت‌گذاری نفوذی",
+        "قیمت‌گذاری روان‌شناختی",
+        "قیمت‌گذاری مبتنی بر ارزش",
+        "قیمت‌گذاری مبتنی بر هزینه"
       ],
       "bankCorrectOption": 2,
       "serverCorrectOption": 2,
       "authoritativeOption1Based": 3,
       "keyMatch": true,
       "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "شرکت تضامنی میان دو یا چند شریک برای فعالیت تجاری با مسئولیت تضامنی آنان تشکیل می‌شود.",
-      "usedCount": 70
+      "sampleTopic": "کارآفرینی با ایجاد بنگاه‌های تازه و نوآوری نیروی محرک رشد اقتصادی کشورهای توسعه‌یافته است.",
+      "usedCount": 117
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
-      "usedCount": 57
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 107
     },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
-      "usedCount": 49
+      "usedCount": 78
     },
     {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "ترکیب ثابت <bdi>devoted to</bdi> یعنی «وقف‌شده به» و بعد از آن حرف اضافهٔ <bdi>to</bdi> می‌خواهد، نه مصدر یا ف",
-      "usedCount": 46
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "بازاریابی بر مبادلهٔ ارزش میان طرف‌ها استوار است و نیاز و تقاضا نقطهٔ شروع آن‌اند.",
+      "usedCount": 74
     },
     {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 37
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "گزارش‌های موردی در متن خواندن کارکرد استدلالی دارند و وقتی چند نمونهٔ مستقل کنار هم می‌آیند دامنهٔ پدیده را نش",
+      "usedCount": 45
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 42
     },
     {
       "url": "https://en.wikipedia.org/wiki/Marketing",
       "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
+      "usedCount": 40
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
       "usedCount": 33
     },
     {
       "url": "https://en.wikipedia.org/wiki/Transport",
       "sampleTopic": "ترافیک پدیده‌ای ناخواسته است و وقتی هزینهٔ استفاده از زیرساخت برای کاربر خیلی پایین باشد، تقاضای سفر بیش از ظر",
-      "usedCount": 32
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 31
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "رگرسیون روند گذشته را به آینده تعمیم می‌دهد و رابطهٔ خطی میان متغیرها را فرض می‌گیرد، پس جهش ناگهانی را نمی‌بی",
-      "usedCount": 29
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "صرف اوراق قرضه مازاد مبلغ دریافتی بر مبلغ اسمی است و با روش خط مستقیم در طول عمر اوراق مستهلک می‌شود. مبلغ دفت",
-      "usedCount": 28
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در روش توزیع تعدیل‌یافته، هزینهٔ کاهیدهٔ هر خانهٔ غیرپایه از رابطهٔ هزینهٔ خانه منهای مجموع <bdi dir=ltr>U</bd",
-      "usedCount": 26
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 25
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 25
+      "usedCount": 30
     },
     {
       "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
       "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
-      "usedCount": 24
+      "usedCount": 27
     },
     {
       "url": "https://en.wikipedia.org/wiki/Public_finance",
       "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "سود سهمی فقط اجزای حقوق صاحبان سهام را جابه‌جا می‌کند؛ سود انباشته به سرمایه و صرف سهام منتقل می‌شود و جمع حقو",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "در مبنای تعهدی تعدیل‌شده و با اجازهٔ انتقال، وجوه مصرف‌نشده پس از کسر هزینه و اقلام پرداخت‌نشدهٔ ذخیره‌شده به ",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
       "usedCount": 20
     },
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "اوراق قرضه ممکن است میان دو تاریخ پرداخت سود منتشر شود و خریدار برای فاصلهٔ انتشار تا نخستین موعد پرداخت، سود ",
       "usedCount": 18
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Government_budget",
-      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
       "usedCount": 18
     },
     {
@@ -394,28 +387,28 @@
       "usedCount": 16
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
-      "usedCount": 16
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "نوآوری سازمانی شیوهٔ سازمان‌دهی فعالیت و همکاری را تغییر می‌دهد و عملیات، طراحی، اطلاعات و فرایند را در بر می‌",
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
       "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم گروه‌های ویراستاری در مؤسسهٔ انتشاراتی را باید از قالب‌های محتوایی کتاب جدا کرد؛ ویراستار مرجع، علمی‌فنی",
-      "usedCount": 15
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "در مبنای نقدی، مازاد از دریافت نقدی منهای پرداخت نقدی می‌آید؛ در مبنای تعهدی تعدیل‌شده، تغییر دریافتنی و پرداخ",
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
       "usedCount": 14
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "سرمایه برابر دارایی منهای بدهی است و سود دوره از تغییر سرمایه به‌علاوهٔ برداشت منهای سرمایه‌گذاری مجدد به دست ",
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
       "usedCount": 13
     },
     {
@@ -424,13 +417,18 @@
       "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 11
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 12
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
-      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار جریان کار رخدادها و گام‌ها را به ترتیب وقوع واقعی یا مطلوب نشان می‌دهد و محور زمان ندارد.",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
       "usedCount": 11
     },
     {
@@ -439,33 +437,18 @@
       "usedCount": 10
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
-      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
-      "usedCount": 10
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 9
     },
     {
       "url": "https://analystprep.com/blog/beta-and-capm",
       "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
-      "usedCount": 9
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
-      "usedCount": 9
-    },
-    {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 8
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
-      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
-      "usedCount": 8
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
-      "sampleTopic": "امتیازدهی رفتاری رفتارهای قابل مشاهده را با مقیاس مشترک می‌سنجد و برای مقایسه در مقیاس بزرگ مناسب است.",
+      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
+      "sampleTopic": "وحدت فرماندهی می‌گوید هر کارمند از یک رئیس دستور بگیرد در حالی که ساخت ماتریسی کارمند را میان دو رئیس قرار می‌",
       "usedCount": 8
     },
     {
@@ -474,28 +457,23 @@
       "usedCount": 7
     },
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
-      "sampleTopic": "ریسک سیستماتیک سبد برابر بتای سبد به توان دو ضربدر واریانس بازده بازار است. بتای سبد میانگین وزنی بتای دارایی‌",
-      "usedCount": 7
-    },
-    {
       "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
       "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods",
-      "sampleTopic": "کالای عمومی خالص دو ویژگی دارد: مصرف آن برای یک نفر از مصرف دیگران نمی‌کاهد و نمی‌توان کسی را از بهره‌مندی از ",
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
       "usedCount": 7
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
       "usedCount": 7
     },
     {
-      "url": "https://en.wikipedia.org/wiki/International_Maritime_Dangerous_Goods_Code",
-      "sampleTopic": "کد بین‌المللی کالاهای خطرناک دریایی چارچوب طبقه‌بندی، بسته‌بندی، نشانه‌گذاری و چیدمان کالای خطرناک در کشتی را ",
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
       "usedCount": 7
     }
   ]

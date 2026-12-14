@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T14:59:45.070Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 1673,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/DIKW_pyramid",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57340,
+      "title": "DIKW pyramid - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Images_of_Organization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21707,
+      "title": "Images of Organization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intellectual_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36298,
+      "title": "Intellectual capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Technology_forecasting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46140,
+      "title": "Technology forecasting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_characteristic_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43934,
+      "title": "Job characteristic theory - Wikipedia"
+    }
+  ]
+}

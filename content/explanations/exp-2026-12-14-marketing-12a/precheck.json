@@ -1,22 +1,13 @@
 {
-  "checkedAt": "2026-12-14T11:26:08.137Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T14:59:41.876Z",
+  "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 2,
-  "urlsOk": 2,
+  "uniqueUrls": 3,
+  "urlsOk": 3,
   "urlsFailed": 0,
-  "urlCheckMs": 1049,
+  "urlCheckMs": 1467,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 50032,
-      "title": "Marketing management - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
       "ok": true,
@@ -25,6 +16,24 @@
       "isPdf": false,
       "textLen": 142747,
       "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monopolistic_competition",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48810,
+      "title": "Monopolistic competition - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
     }
   ]
 }
