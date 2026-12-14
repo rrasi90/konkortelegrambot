@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-14T12:58:30.510Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 1394,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_entity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23734,
+      "title": "Economic entity - Wikipedia"
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 195457,
+      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45005,
+      "title": "Cash flow statement - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57368,
+      "title": "Partnership - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Depreciation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48746,
+      "title": "Depreciation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66414,
+      "title": "Inventory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23345,
+      "title": "Process costing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_accounting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56144,
+      "title": "Cost accounting - Wikipedia"
+    }
+  ]
+}

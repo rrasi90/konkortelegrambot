@@ -1,21 +1,21 @@
 {
-  "checkedAt": "2026-12-14T03:32:18.025Z",
-  "draftRows": 6,
+  "checkedAt": "2026-12-14T13:08:01.993Z",
+  "draftRows": 2,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 8,
-  "urlsOk": 8,
+  "uniqueUrls": 2,
+  "urlsOk": 2,
   "urlsFailed": 0,
-  "urlCheckMs": 1724,
+  "urlCheckMs": 806,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Transport",
+      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 141691,
-      "title": "Transport - Wikipedia"
+      "textLen": 58925,
+      "title": "Freedoms of the air - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/TGV",
@@ -23,62 +23,8 @@
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 80398,
+      "textLen": 80404,
       "title": "TGV - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/High-speed_rail",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 200710,
-      "title": "High-speed rail - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 58926,
-      "title": "Freedoms of the air - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Airline_alliance",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 48178,
-      "title": "Airline alliance - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Intermodal_freight_transport",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 62169,
-      "title": "Intermodal freight transport - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Containerization",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 101982,
-      "title": "Containerization - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Packet_boat",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 38302,
-      "title": "Packet boat - Wikipedia"
     }
   ]
 }

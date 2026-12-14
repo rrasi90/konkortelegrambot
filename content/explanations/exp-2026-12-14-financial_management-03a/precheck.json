@@ -1,13 +1,40 @@
 {
-  "checkedAt": "2026-12-14T00:58:45.418Z",
+  "checkedAt": "2026-12-14T13:02:57.844Z",
   "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 2,
-  "urlsOk": 2,
+  "uniqueUrls": 6,
+  "urlsOk": 6,
   "urlsFailed": 0,
-  "urlCheckMs": 4410,
+  "urlCheckMs": 4176,
   "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30327,
+      "title": "Weighted average cost of capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67429,
+      "title": "Net present value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
+    },
     {
       "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
       "ok": true,
@@ -18,13 +45,22 @@
       "title": "Exam 9 Study Notes - BKM Chapter 7"
     },
     {
-      "url": "https://finsrise.com/learn/cfa-level-1/cfa-level-i-exam/portfolio-risk-and-return-part-ii/systematic-and-nonsystematic-risk",
+      "url": "https://en.wikipedia.org/wiki/Cumulative_voting",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 18710,
-      "title": "Systematic vs Nonsystematic Risk | CFA Level I | FinsRise"
+      "textLen": 42606,
+      "title": "Cumulative voting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Break-even_(economics)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31656,
+      "title": "Break-even point - Wikipedia"
     }
   ]
 }

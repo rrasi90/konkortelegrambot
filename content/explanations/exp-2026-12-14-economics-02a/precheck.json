@@ -1,21 +1,75 @@
 {
-  "checkedAt": "2026-12-14T01:06:44.897Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T12:58:31.946Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 1,
-  "urlsOk": 1,
+  "uniqueUrls": 7,
+  "urlsOk": 7,
   "urlsFailed": 0,
-  "urlCheckMs": 1431,
+  "urlCheckMs": 1382,
   "urlResults": [
     {
-      "url": "https://plato.stanford.edu/entries/public-goods/",
+      "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_demand",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 70355,
-      "title": "Public Goods (Stanford Encyclopedia of Philosophy)"
+      "textLen": 68241,
+      "title": "Price elasticity of demand - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_function",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49228,
+      "title": "Production function - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Consumer_choice",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67188,
+      "title": "Consumer choice - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production-possibility_frontier",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 42003,
+      "title": "Production-possibility frontier - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_surplus",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46383,
+      "title": "Economic surplus - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/IS%E2%80%93LM_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52950,
+      "title": "IS–LM model - Wikipedia"
     }
   ]
 }

@@ -1,39 +1,21 @@
 {
-  "checkedAt": "2026-12-14T00:28:00.675Z",
-  "draftRows": 4,
+  "checkedAt": "2026-12-14T13:02:59.365Z",
+  "draftRows": 3,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 3,
-  "urlsOk": 3,
+  "uniqueUrls": 1,
+  "urlsOk": 1,
   "urlsFailed": 0,
-  "urlCheckMs": 1238,
+  "urlCheckMs": 989,
   "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 61751,
-      "title": "Simplex algorithm - Wikipedia"
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Linear_programming",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 93944,
+      "textLen": 93946,
       "title": "Linear programming - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Integer_programming",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 45452,
-      "title": "Integer programming - Wikipedia"
     }
   ]
 }
