@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T02:49:23.853Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 1189,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67727,
+      "title": "Chebyshev's inequality - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Standard_error",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45690,
+      "title": "Standard error - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mean_squared_error",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39118,
+      "title": "Mean squared error - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_coefficient",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 79833,
+      "title": "Binomial coefficient - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Determinant",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 105638,
+      "title": "Determinant - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Absolute_convergence",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44545,
+      "title": "Absolute convergence - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integral",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 106193,
+      "title": "Integral - Wikipedia"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-12-14T02:57:00.692Z",
+  "draftRows": 13,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 12,
+  "urlsOk": 12,
+  "urlsFailed": 0,
+  "urlCheckMs": 1452,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Unemployment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 169897,
+      "title": "Unemployment - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marginal_propensity_to_consume",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21641,
+      "title": "Marginal propensity to consume - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/IS–LM_model",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52955,
+      "title": "IS–LM model - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Liquidity_trap",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45004,
+      "title": "Liquidity trap - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Utility",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59723,
+      "title": "Utility - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Substitution_effect",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27777,
+      "title": "Substitution effect - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248616,
+      "title": "5.3 Elasticity and Pricing - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Giffen_good",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37102,
+      "title": "Giffen good - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Returns_to_scale",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34026,
+      "title": "Returns to scale - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Price_elasticity_of_supply",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38989,
+      "title": "Price elasticity of supply - Wikipedia"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248666,
+      "title": "7.3 Costs in the Short Run - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Monopoly",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 127734,
+      "title": "Monopoly - Wikipedia"
+    }
+  ]
+}

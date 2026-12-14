@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T02:57:01.509Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 768,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Merit_good",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27735,
+      "title": "Merit good - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zero-based_budgeting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39828,
+      "title": "Zero-based budgeting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45351,
+      "title": "Government budget - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Deadweight_loss",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43609,
+      "title": "Deadweight loss - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ramsey_problem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20259,
+      "title": "Ramsey problem - Wikipedia"
+    }
+  ]
+}

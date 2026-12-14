@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T02:53:59.736Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 790,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sustainable_growth_rate",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39369,
+      "title": "Sustainable growth rate - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Book_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29933,
+      "title": "Book value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 67423,
+      "title": "Net present value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21406,
+      "title": "Accounting equation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Preferred_stock",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54465,
+      "title": "Preferred stock - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_of_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40919,
+      "title": "Cost of capital - Wikipedia"
+    }
+  ]
+}
