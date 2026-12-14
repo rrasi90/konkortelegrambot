@@ -1,48 +1,11 @@
 {
-  "checkedAt": "2026-12-14T12:27:37.020Z",
-  "draftRows": 5,
+  "checkedAt": "2026-12-14T16:21:31.746Z",
+  "draftRows": 0,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 4,
-  "urlsOk": 4,
+  "uniqueUrls": 0,
+  "urlsOk": 0,
   "urlsFailed": 0,
-  "urlCheckMs": 1518,
-  "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Walmart",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 287341,
-      "title": "Walmart - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 155578,
-      "title": "Entrepreneurship - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Family_business",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 49767,
-      "title": "Family business - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Force-field_analysis",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 21771,
-      "title": "Force-field analysis - Wikipedia"
-    }
-  ]
+  "urlCheckMs": 0,
+  "urlResults": []
 }
