@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-14T02:17:49.237Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 3799,
+  "urlResults": [
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 195457,
+      "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66457,
+      "title": "Inventory - Wikipedia"
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 758593,
+      "title": "Capital Market Models"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155564,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 109517,
+      "title": "Par and Forward Rates - AnalystPrep | CFA® Exam Study Notes"
+    }
+  ]
+}

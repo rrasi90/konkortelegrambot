@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-14T02:17:45.387Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 814,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 93944,
+      "title": "Linear programming - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66457,
+      "title": "Inventory - Wikipedia"
+    }
+  ]
+}

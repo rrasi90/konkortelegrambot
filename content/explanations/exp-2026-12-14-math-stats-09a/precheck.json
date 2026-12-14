@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-14T02:17:43.241Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 1690,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155724,
+      "title": "Normal distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 77215,
+      "title": "Binomial distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113635,
+      "title": "Poisson distribution - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binomial_theorem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 63120,
+      "title": "Binomial theorem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Permutation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89301,
+      "title": "Permutation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tangent_space",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35276,
+      "title": "Tangent space - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Taylor_series",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82639,
+      "title": "Taylor series - Wikipedia"
+    }
+  ]
+}
