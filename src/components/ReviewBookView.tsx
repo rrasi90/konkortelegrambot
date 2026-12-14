@@ -18,8 +18,12 @@ export const ReviewBookView: React.FC<{
 }> = ({ onOpenLessonNode, onExit }) => {
   const [tab, setTab] = useState<ReviewTab>('review');
   return (
-    <div>
-      <div className="panel max-w-xl mx-auto mt-4 flex gap-1 p-1">
+    <div className="mx-auto w-full max-w-xl">
+      <div
+        role="tablist"
+        aria-label="بخش‌های مرور کتاب و فلش‌کارت"
+        className="ael-surface mt-2 flex gap-1 p-1.5"
+      >
         {TABS.map((item) => {
           const Icon = item.icon;
           const active = tab === item.id;
@@ -27,14 +31,17 @@ export const ReviewBookView: React.FC<{
             <button
               key={item.id}
               type="button"
+              role="tab"
+              aria-selected={active}
               onClick={() => setTab(item.id)}
-              className={`flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-[var(--card-radius-sm)] px-3 text-xs font-bold cursor-pointer transition-colors ${
+              className={`flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-[var(--radius-sm)] px-3 text-xs font-bold transition-colors ${
                 active
-                  ? 'bg-[var(--brand)] text-white'
-                  : 'text-slate-500 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+                  ? 'border border-[var(--border-strong)] bg-[var(--surface-2)] text-[var(--text)]'
+                  : 'border border-transparent text-[var(--text-2)] hover:bg-[var(--surface-2)]/60 hover:text-[var(--text)]'
               }`}
             >
-              <Icon className="w-4 h-4" /> {item.label}
+              <Icon className="h-4 w-4" aria-hidden="true" />
+              <span>{item.label}</span>
             </button>
           );
         })}

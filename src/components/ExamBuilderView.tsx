@@ -146,7 +146,7 @@ export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
                 aria-current={item.id === step ? 'step' : undefined}
                 className={`block rounded-lg px-2 py-1.5 text-center text-xs font-bold ${
                   item.id === step
-                    ? 'bg-[var(--brand)] text-white'
+                    ? 'bg-[var(--brand)] text-[var(--brand-ink)]'
                     : index < stepIndex
                       ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
                       : 'bg-[var(--paper)] text-slate-500 dark:text-slate-400'
@@ -327,7 +327,7 @@ export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
             type="button"
             disabled={!canAdvanceBuilder(step, draft, eligibility)}
             onClick={() => setStep(nextBuilderStep(step))}
-            className="min-h-[44px] rounded-xl bg-[var(--brand)] px-4 text-xs font-bold text-white disabled:opacity-40"
+            className="min-h-[44px] rounded-xl bg-[var(--brand)] px-4 text-xs font-bold text-[var(--brand-ink)] disabled:opacity-40"
           >
             گام بعد
             <ChevronLeft className="mr-1 inline h-4 w-4" aria-hidden="true" />

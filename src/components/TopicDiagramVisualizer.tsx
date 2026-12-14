@@ -327,8 +327,8 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
             <text x="320" y="185" textAnchor="middle" fill="currentColor" className="text-[10px]">+1σ</text>
 
             {/* Percentages */}
-            <text x="250" y="105" textAnchor="middle" fill="#0d9488" className="text-xs font-bold">۶۸.۲۶٪ (در بازه ±1σ)</text>
-            <text x="250" y="130" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-500">۹۵.۴۴٪ (در بازه ±2σ) · ۹۹.۷۳٪ (در بازه ±3σ)</text>
+            <text x="250" y="105" textAnchor="middle" fill="#0d9488" className="text-xs font-bold">۶۸٫۲۶٪ (در بازه ±۱σ)</text>
+            <text x="250" y="130" textAnchor="middle" fill="currentColor" className="text-xs text-slate-500">۹۵٫۴۴٪ (در بازه ±۲σ) · ۹۹٫۷۳٪ (در بازه ±۳σ)</text>
           </svg>
         </div>
       </div>

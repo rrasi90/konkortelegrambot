@@ -35,6 +35,7 @@ import {
 } from './data/konkorData';
 import {
   initTelegramMiniApp,
+  syncTelegramThemeColors,
   syncTelegramBackButton,
   setTelegramClosingConfirmation,
   parseTelegramStartParam,
@@ -44,7 +45,7 @@ import {
   clearTelegramZeroStateStorage,
   tmaHaptic,
 } from './utils/telegramBridge';
-import { DashboardView } from './components/DashboardView';
+import { ProgressScreen } from './components/ProgressScreen';
 import { StudySessionView } from './components/StudySessionView';
 import { gradeAnswerOnServer, GradingUnavailableError } from './lib/serverGrading';
 import { LessonsLibraryView } from './components/LessonsLibraryView';
@@ -280,6 +281,7 @@ export default function App() {
       // ذخیرهٔ تم نباید تجربه را بشکند
     }
     initTelegramMiniApp(isDark);
+    syncTelegramThemeColors(isDark);
   }, [isDark]);
 
   // ۲. فقط پس از پایان بازیابی، snapshot کامل ذخیره می‌شود تا Zero-State روی backup ننویسد.
@@ -869,92 +871,116 @@ export default function App() {
     />
   );
 
+  const isDevToolsEnabled =
+    typeof window !== 'undefined' &&
+    (import.meta.env.DEV || new URLSearchParams(window.location.search).get('dev') === '1');
+
   return (
-    <div className="min-h-screen flex flex-col ambient-bento-bg text-slate-900 dark:text-slate-100 transition-colors pb-28">
+    <div className="min-h-screen flex flex-col ambient-bento-bg text-[var(--text)] transition-colors">
       {!learnerStateHydrated && (
         <div
           role="status"
           aria-live="polite"
           className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-950/70 p-6 text-center text-white backdrop-blur-sm"
         >
-          <div className="max-w-sm rounded-2xl border border-white/15 bg-slate-900 p-6 shadow-2xl">
-            <div className="mx-auto mb-3 h-7 w-7 animate-spin rounded-full border-2 border-white/25 border-t-blue-400" />
+          <div className="max-w-sm rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] p-6 text-[var(--text)]">
+            <div className="mx-auto mb-3 h-7 w-7 animate-spin rounded-full border-2 border-[var(--border-strong)] border-t-[var(--brand)]" />
             <p className="font-bold">در حال بازیابی پیشرفت شما</p>
-            <p className="mt-2 text-sm text-slate-300">تا پایان بررسی نسخهٔ محلی و ابری، جلسهٔ آموزشی آغاز نمی‌شود.</p>
+            <p className="mt-2 text-sm text-[var(--text-2)]">تا پایان بررسی نسخهٔ محلی و ابری، جلسهٔ آموزشی آغاز نمی‌شود.</p>
           </div>
         </div>
       )}
       {storageRecoveryNotice && learnerStateHydrated && (
         <div
           role="status"
-          className="fixed top-14 left-4 right-4 z-[90] mx-auto max-w-md rounded-xl border border-amber-500/40 bg-amber-50 px-4 py-2.5 text-xs text-amber-950 shadow-lg dark:bg-amber-950 dark:text-amber-100"
+          className="fixed top-16 inset-x-4 z-[90] mx-auto max-w-md rounded-xl border border-[var(--attention-border)] bg-[var(--surface)] px-4 py-2.5 text-xs text-[var(--text)]"
         >
           {storageRecoveryNotice}
           <button
             type="button"
             onClick={() => setStorageRecoveryNotice(null)}
-            className="mr-3 font-bold underline"
+            className="ms-3 font-bold text-[var(--attention)] underline"
           >
             بستن
           </button>
         </div>
       )}
-      {/* نوار بالای ael: بازگشت + سلام + آمار روزانه + تنظیمات */}
-      <header className="sticky top-0 z-40 glass-header w-full">
+      {/* نوار بالای یکپارچه: بازگشت + نام صفحه + پیوستگی + تم + تنظیمات */}
+      <header className="ael-header w-full">
         <div className="ael-topbar">
-          {activeTab !== 'home' && (
-            <button
-              type="button"
-              onClick={handleShellBack}
-              className="ael-icon-btn"
-              aria-label="بازگشت"
-              title="بازگشت"
-            >
-              <ArrowRight className="w-5 h-5" />
-            </button>
-          )}
-          <span className="ael-avatar" aria-hidden="true">م</span>
-          <div className="min-w-0 flex-1">
-            <div className="text-[11px] font-medium text-slate-500 dark:text-slate-400 truncate">
-              {greeting}
-            </div>
-            <div className="text-sm font-extrabold text-slate-900 dark:text-white truncate">
-              {SHELL_TAB_TITLES[activeTab]}
+          <div className="flex min-w-0 flex-1 items-center gap-2.5">
+            {activeTab !== 'home' ? (
+              <button
+                type="button"
+                onClick={handleShellBack}
+                className="ael-icon-btn"
+                aria-label="بازگشت"
+                title="بازگشت"
+              >
+                <ArrowRight className="h-5 w-5" aria-hidden="true" />
+              </button>
+            ) : (
+              <span className="ael-brand-mark" aria-hidden="true">م</span>
+            )}
+            <div className="min-w-0 flex-1">
+              <div className="truncate text-xs text-[var(--text-3)]">
+                {greeting}
+              </div>
+              <div className="truncate text-sm font-extrabold text-[var(--text)]">
+                {SHELL_TAB_TITLES[activeTab]}
+              </div>
             </div>
           </div>
-          <button
-            type="button"
-            onClick={() => {
-              tmaHaptic.selection();
-              setActiveTab('map');
-            }}
-            className="ael-rank-pill"
-            title="روزهای پیاپی مطالعه"
-          >
-            ★ {toFaDigits(stats.streakDays)} روز
-          </button>
-          <button
-            type="button"
-            onClick={() => {
-              tmaHaptic.selection();
-              setResetArmed(false);
-              setIsSettingsOpen(true);
-            }}
-            className="ael-icon-btn"
-            aria-label="تنظیمات"
-            title="تنظیمات"
-          >
-            <Settings className="w-5 h-5" />
-          </button>
+
+          <div className="flex shrink-0 items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => {
+                tmaHaptic.selection();
+                setActiveTab('map');
+              }}
+              className="ael-rank-pill"
+              title="روزهای پیاپی مطالعه"
+            >
+              ★ {toFaDigits(stats.streakDays)} روز
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                tmaHaptic.selection();
+                setIsDark((prev) => !prev);
+              }}
+              className="ael-icon-btn"
+              aria-label={isDark ? 'تغییر به تم روشن' : 'تغییر به تم تیره'}
+              title={isDark ? 'تم روشن' : 'تم تیره'}
+            >
+              {isDark ? <Sun className="h-4 w-4" aria-hidden="true" /> : <Moon className="h-4 w-4" aria-hidden="true" />}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                tmaHaptic.selection();
+                setResetArmed(false);
+                setIsSettingsOpen(true);
+              }}
+              className="ael-icon-btn"
+              aria-label="تنظیمات"
+              title="تنظیمات"
+            >
+              <Settings className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </div>
         </div>
       </header>
 
-      {/* Main Content Container (Supports both Full Width and 430px Telegram Mini-App Frame Mode) */}
+      {/* Main Content Container */}
       <main
-        className={`flex-1 w-full min-w-0 mx-auto transition-all duration-200 overflow-x-hidden ${
+        className={`flex-1 w-full min-w-0 mx-auto overflow-x-clip ${
+          isDockVisible ? 'ael-main-with-nav' : 'ael-main-focus'
+        } ${
           isTmaMobileFrame
-            ? 'max-w-[440px] my-4 border-4 border-slate-800 dark:border-slate-700 rounded-[24px] shadow-2xl overflow-hidden bg-slate-50 dark:bg-[#12100d] px-3.5 py-4'
-            : 'max-w-[1240px] px-2.5 sm:px-6 md:px-8 py-3 sm:py-6'
+            ? 'max-w-[440px] my-4 border-4 border-[var(--border-strong)] rounded-[24px] bg-[var(--ink)] px-3.5 py-4'
+            : 'max-w-[960px] px-3 sm:px-6 py-3 sm:py-5'
         }`}
       >
         {/* نوار بالای اختصاصی در حالت پیش‌نمایش قاب موبایل مینی‌اپ تلگرام */}
@@ -991,6 +1017,7 @@ export default function App() {
             dueReview={dailyQueue.filter((card) => !isRepairCard(card) && !isFreshCard(card)).length}
             fresh={dailyQueue.filter((card) => !isRepairCard(card) && isFreshCard(card)).length}
             repair={dailyQueue.filter(isRepairCard).length}
+            dueMistakeCards={dueMistakeCards}
             dailyBudgetMinutes={budgetMinutes}
             streakDays={stats.streakDays}
             onStartReview={() =>
@@ -1000,6 +1027,7 @@ export default function App() {
             }
             onStartPractice={() => setActiveTab('exams')}
             onStartNightQuiz={handleStartNightQuiz}
+            onOpenFlashcards={() => setActiveTab('flashcards')}
             onSelectCourses={() => setActiveTab('preferences')}
             onOpenProgress={() => setActiveTab('map')}
             onChangeScope={() => setIsSettingsOpen(true)}
@@ -1007,39 +1035,41 @@ export default function App() {
         )}
 
         {activeTab === 'map' && (
-          <div className="space-y-4">
-          {isFlagEnabled('ia.week_plan') && (
-            <StudyPlanCard
-              plan={weeklyPlan}
-              dailyMinutes={budgetMinutes}
-              onApply={(minutes) => {
-                try {
-                  saveStudySettings({ ...loadStudySettings(), dailyMinutes: minutes });
-                  setSettingsVersion((value) => value + 1);
-                } catch {
-                  // ذخیرهٔ محلی نشد؛ برنامهٔ نمایشی دست‌نخورده می‌ماند.
-                }
-              }}
-            />
-          )}
-          <DashboardView
+          <ProgressScreen
             examDate={onboarding?.examDate ?? null}
-            initialSubTab={homeSection}
-            hideTodayTab
             onExamDateChange={(iso) => {
               const next = onboarding ? { ...onboarding, examDate: iso } : null;
               setOnboarding(next);
-              try { window.localStorage.setItem('ael.onboarding', JSON.stringify(next)); } catch { /* ignore */ }
+              try {
+                window.localStorage.setItem('ael.onboarding', JSON.stringify(next));
+              } catch {
+                /* ignore */
+              }
+            }}
+            showWeeklyPlan={isFlagEnabled('ia.week_plan')}
+            weeklyPlan={weeklyPlan}
+            budgetMinutes={budgetMinutes}
+            onApplyDailyMinutes={(minutes) => {
+              try {
+                saveStudySettings({ ...loadStudySettings(), dailyMinutes: minutes });
+                setSettingsVersion((value) => value + 1);
+              } catch {
+                // ذخیرهٔ محلی نشد؛ برنامهٔ نمایشی دست‌نخورده می‌ماند.
+              }
             }}
             nodes={nodes}
+            dependencies={dependencies}
+            questions={questions}
+            lessons={lessons}
             stats={stats}
             nodeStates={nodeStates}
             queue={dailyQueue}
             dueMistakeCards={dueMistakeCards}
-            onStartFlashcardReview={handleStartFlashcardReview}
             roiRankings={roiRankings}
             examFrequencyList={examFrequencyList}
+            examFrequencyMap={examFrequencyMap}
             onStartDailySession={handleStartDailySession}
+            onStartFlashcardReview={handleStartFlashcardReview}
             onStartNightQuiz={handleStartNightQuiz}
             onOpenPlacementModal={() => setIsPlacementOpen(true)}
             onOpenTelegramBotSimulator={() => setIsBotSimulatorOpen(true)}
@@ -1093,7 +1123,6 @@ export default function App() {
             }}
             onResetToZeroState={handleResetToZeroState}
           />
-          </div>
         )}
 
         {activeTab === 'study' && (
@@ -1224,110 +1253,6 @@ export default function App() {
                 : undefined
             }
           />
-        )}
-
-        {activeTab === 'map' && (
-          <div className="space-y-4">
-            {isFlagEnabled('ia.week_plan') && (
-              <StudyPlanCard
-                plan={weeklyPlan}
-                dailyMinutes={budgetMinutes}
-                onApply={(minutes) => {
-                  try {
-                    saveStudySettings({ ...loadStudySettings(), dailyMinutes: minutes });
-                    setSettingsVersion((value) => value + 1);
-                  } catch {
-                    // ذخیرهٔ محلی نشد؛ برنامهٔ نمایشی دست‌نخورده می‌ماند.
-                  }
-                }}
-              />
-            )}
-            <div className="grid grid-cols-2 gap-3">
-              <div className="glass-panel p-4">
-                <span className="block text-xs text-slate-500 dark:text-slate-400">میانگین تسلط</span>
-                <strong className="mt-1 block text-2xl text-slate-900 dark:text-white tabular-nums">
-                  {toFaDigits(Math.round(nodes.reduce((sum, node) => sum + (nodeStates[node.id]?.masteryScore ?? 0), 0) / Math.max(nodes.length, 1)))}٪
-                </strong>
-              </div>
-              <div className="glass-panel p-4">
-                <span className="block text-xs text-slate-500 dark:text-slate-400">دقت پاسخ‌ها</span>
-                <strong className="mt-1 block text-2xl text-slate-900 dark:text-white tabular-nums">
-                  {toFaDigits(Math.round((stats.correctCount / Math.max(stats.correctCount + stats.wrongCount, 1)) * 100))}٪
-                </strong>
-              </div>
-            </div>
-            <div className="space-y-2">
-              <div className="flex items-center justify-between px-1">
-                <h2 className="text-sm font-bold text-slate-600 dark:text-slate-300">وضعیت درس به درس</h2>
-                <span className="text-xs text-slate-500 dark:text-slate-400">میانگین تسلط</span>
-              </div>
-              {SUBJECT_COURSE_DEFINITIONS.map((subject) => {
-                const subjectNodes = nodes.filter((node) => getCourseSectionForNode(node) === subject.id);
-                if (subjectNodes.length === 0) return null;
-                const subjectMastery = Math.round(
-                  subjectNodes.reduce((sum, node) => sum + (nodeStates[node.id]?.masteryScore ?? 0), 0) /
-                    subjectNodes.length
-                );
-                return (
-                  <button
-                    key={subject.id}
-                    type="button"
-                    data-subject={subject.id}
-                    onClick={() => {
-                      setSelectedSubjectId(subject.id);
-                      setActiveTab('subject_hub');
-                    }}
-                    className="subject-row"
-                  >
-                    <span className="mb-1.5 flex items-center justify-between gap-2 text-sm font-bold text-slate-900 dark:text-white">
-                      <span className="inline-flex min-w-0 items-center gap-2">
-                        <span className="subj-dot" aria-hidden="true" />
-                        <span className="truncate">{subject.shortTitle}</span>
-                      </span>
-                      <span className="shrink-0 text-xs font-bold tabular-nums text-slate-500 dark:text-slate-300">
-                        {toFaDigits(subjectMastery)}٪
-                      </span>
-                    </span>
-                    <span className="pbar-track block">
-                      <span
-                        className="pbar-fill block"
-                        style={{ width: `${subjectMastery}%`, background: 'var(--subject-line)' }}
-                      />
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-            <div className="glass-panel p-4">
-              <h2 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">روند تسلط</h2>
-              <MasteryVelocityChart
-                nodes={nodes}
-                nodeStates={nodeStates}
-                stats={stats}
-                onStartDailySession={handleStartDailySession}
-                onOpenPlacementModal={() => setIsPlacementOpen(true)}
-              />
-            </div>
-            <div className="glass-panel p-4">
-              <h2 className="mb-3 text-sm font-extrabold text-slate-900 dark:text-white">نقشهٔ مهارت</h2>
-              <Suspense fallback={<ViewLoading />}>
-                <SkillTreeGraph
-                  nodes={nodes}
-                  dependencies={dependencies}
-                  questions={questions}
-                  lessons={lessons}
-                  nodeStates={nodeStates}
-                  roiRankings={roiRankings}
-                  examFrequencyMap={examFrequencyMap}
-                  onStartPracticeNode={handleStartPracticeNode}
-                  onOpenLessonNode={(nodeId) => {
-                    setSelectedLessonNodeId(nodeId);
-                    setActiveTab('lessons');
-                  }}
-                />
-              </Suspense>
-            </div>
-          </div>
         )}
 
         {activeTab === 'lessons' && (
@@ -1520,9 +1445,34 @@ export default function App() {
 
         {activeTab === 'subject_hub' && (
           <div className="space-y-3">
-            <div className="grid grid-cols-2 gap-2">
-              <button type="button" onClick={() => setActiveTab('lessons')} className="ael-row-card min-h-[44px] justify-center text-xs font-bold text-slate-700 dark:text-slate-200">کتابخانهٔ درسنامه</button>
-              <button type="button" onClick={() => { setActiveTab('home'); setHomeSection('settings'); }} className="ael-row-card min-h-[44px] justify-center text-xs font-bold text-slate-700 dark:text-slate-200">هدف و تنظیم مسیر</button>
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+              <button
+                type="button"
+                onClick={() => setActiveTab('lessons')}
+                className="ael-list-row min-h-[48px] justify-center text-xs font-bold"
+              >
+                <BookOpen className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
+                <span>کتابخانهٔ درسنامه</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('flashcards')}
+                className="ael-list-row min-h-[48px] justify-center text-xs font-bold"
+              >
+                <Layers className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
+                <span>مرور کتاب و فلش‌کارت</span>
+                {dueMistakeCards > 0 && (
+                  <span className="chip chip-warn">{toFaDigits(dueMistakeCards)}</span>
+                )}
+              </button>
+              <button
+                type="button"
+                onClick={() => setActiveTab('preferences')}
+                className="ael-list-row min-h-[48px] justify-center text-xs font-bold"
+              >
+                <Target className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
+                <span>هدف و انتخاب درس</span>
+              </button>
             </div>
             <SubjectDedicatedHubView
               initialSubjectId={selectedSubjectId ?? undefined}
@@ -1589,178 +1539,174 @@ export default function App() {
         )}
       </main>
 
-      {/* داک شناور ael: چهار مقصد + اقدام سریع طلایی */}
+      {/* نوار ناوبری پایین: چهار مقصد ثابت بدون FAB مزاحم */}
       {isDockVisible && (
-        <nav className="ael-dock" aria-label="ناوبری اصلی">
-          {[
-            { id: 'home' as ActiveTab, label: 'امروز', icon: Home },
-            { id: 'subject_hub' as ActiveTab, label: 'مطالعه', icon: BookOpen },
-            { id: 'exams' as ActiveTab, label: 'تمرین', icon: Target },
-            { id: 'map' as ActiveTab, label: 'پیشرفت', icon: BarChart3 },
-          ].map((item) => {
-            const Icon = item.icon;
-            return (
-              <button
-                key={item.id}
-                type="button"
-                data-active={activeTab === item.id}
-                aria-current={activeTab === item.id ? 'page' : undefined}
-                onClick={() => {
-                  tmaHaptic.selection();
-                  // داک «مطالعه» همیشه از فهرست دروس باز می‌شود، نه از آخرین درس باز‌شده
-                  if (item.id === 'subject_hub') setSelectedSubjectId(null);
-                  setActiveTab(item.id);
-                }}
-                className="ael-dock-btn"
-              >
-                <Icon aria-hidden="true" />
-                <span>{item.label}</span>
-              </button>
-            );
-          })}
-          <button
-            type="button"
-            onClick={handleQuickReview}
-            className="ael-fab"
-            aria-label="مرور سریع"
-            title={dueMistakeCards > 0 ? `مرور سریع — ${toFaDigits(dueMistakeCards)} کارت خطا` : 'مرور سریع امروز'}
-          >
-            <Zap className="w-6 h-6" aria-hidden="true" />
-          </button>
+        <nav className="ael-nav" aria-label="ناوبری اصلی">
+          <div className="ael-nav-inner">
+            {[
+              { id: 'home' as ActiveTab, label: 'امروز', icon: Home },
+              { id: 'subject_hub' as ActiveTab, label: 'مطالعه', icon: BookOpen },
+              { id: 'exams' as ActiveTab, label: 'تمرین', icon: Target },
+              { id: 'map' as ActiveTab, label: 'پیشرفت', icon: BarChart3 },
+            ].map((item) => {
+              const Icon = item.icon;
+              const isActive =
+                activeTab === item.id ||
+                (item.id === 'subject_hub' && (activeTab === 'lessons' || activeTab === 'flashcards')) ||
+                (item.id === 'exams' && activeTab === 'notebook');
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  data-active={isActive}
+                  aria-current={isActive ? 'page' : undefined}
+                  onClick={() => {
+                    tmaHaptic.selection();
+                    if (item.id === 'subject_hub') setSelectedSubjectId(null);
+                    setActiveTab(item.id);
+                  }}
+                  className="ael-nav-btn"
+                >
+                  <Icon aria-hidden="true" />
+                  <span>{item.label}</span>
+                </button>
+              );
+            })}
+          </div>
         </nav>
       )}
 
-      {/* شیت تنظیمات ael */}
+      {/* شیت تنظیمات */}
       <dialog
         ref={settingsDialogRef}
         aria-labelledby="settings-title"
         onClose={() => setIsSettingsOpen(false)}
         className="ael-settings-dialog"
       >
-          <div className="ael-sheet">
-            <div className="ael-sheet-handle" aria-hidden="true" />
-            <div className="flex items-center justify-between pb-2">
-              <h2 id="settings-title" className="text-sm font-extrabold text-slate-900 dark:text-white">
-                تنظیمات
-              </h2>
-              <button
-                type="button"
-                onClick={() => setIsSettingsOpen(false)}
-                aria-label="بستن"
-                autoFocus
-                className="ael-icon-btn"
-              >
-                <X className="w-4 h-4" />
-              </button>
+        <div className="ael-sheet">
+          <div className="ael-sheet-handle" aria-hidden="true" />
+          <div className="flex items-center justify-between pb-3">
+            <h2 id="settings-title" className="text-base font-extrabold text-[var(--text)]">
+              تنظیمات
+            </h2>
+            <button
+              type="button"
+              onClick={() => setIsSettingsOpen(false)}
+              aria-label="بستن"
+              autoFocus
+              className="ael-icon-btn"
+            >
+              <X className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </div>
+
+          <div className="space-y-5 text-sm">
+            <div className="space-y-2">
+              <span className="block text-xs font-bold text-[var(--text-2)]">
+                تم ظاهری
+              </span>
+              <div className="flex gap-2">
+                {[
+                  { id: 'dark', label: 'تیره', icon: Moon },
+                  { id: 'light', label: 'روشن', icon: Sun },
+                ].map((option) => {
+                  const Icon = option.icon;
+                  const active = (option.id === 'dark') === isDark;
+                  return (
+                    <button
+                      key={option.id}
+                      type="button"
+                      data-active={active}
+                      onClick={() => {
+                        tmaHaptic.selection();
+                        setIsDark(option.id === 'dark');
+                      }}
+                      className="seg-pill flex items-center gap-1.5"
+                    >
+                      <Icon className="h-4 w-4" aria-hidden="true" />
+                      {option.label}
+                    </button>
+                  );
+                })}
+              </div>
             </div>
 
-            <div className="space-y-4 text-xs">
-              <div className="space-y-2">
-                <span className="block font-bold text-slate-700 dark:text-slate-200">
-                  تم ظاهری
+            <div className="space-y-2">
+              <label
+                htmlFor="ael-budget"
+                className="flex items-center justify-between text-xs font-bold text-[var(--text-2)]"
+              >
+                <span>بودجهٔ مطالعهٔ روزانه</span>
+                <span className="tabular-nums text-[var(--brand)]">
+                  {toFaDigits(budgetMinutes)} دقیقه
                 </span>
-                <div className="flex gap-1.5">
-                  {[
-                    { id: 'dark', label: 'تیره', icon: Moon },
-                    { id: 'light', label: 'روشن', icon: Sun },
-                  ].map((option) => {
-                    const Icon = option.icon;
-                    const active = (option.id === 'dark') === isDark;
-                    return (
-                      <button
-                        key={option.id}
-                        type="button"
-                        data-active={active}
-                        onClick={() => {
-                          tmaHaptic.selection();
-                          setIsDark(option.id === 'dark');
-                        }}
-                        className="seg-pill flex items-center gap-1.5"
-                      >
-                        <Icon className="w-3.5 h-3.5" aria-hidden="true" />
-                        {option.label}
-                      </button>
-                    );
-                  })}
-                </div>
+              </label>
+              <input
+                id="ael-budget"
+                type="range"
+                min={15}
+                max={90}
+                step={15}
+                value={budgetMinutes}
+                onChange={(e) => {
+                  const minutes = Number(e.target.value);
+                  setStats((prev) => ({
+                    ...prev,
+                    dailyTargetQuestions: Math.round(minutes / 3),
+                    dailyStudyHours: Math.round((minutes / 60) * 10) / 10,
+                  }));
+                }}
+                className="w-full accent-[var(--brand)]"
+              />
+            </div>
+
+            <div className="space-y-2">
+              <span className="block text-xs font-bold text-[var(--text-2)]">
+                برنامه و مرور
+              </span>
+              <div className="grid grid-cols-1 gap-2">
+                {[
+                  {
+                    label: 'هدف دوم و یادآور روزانه',
+                    icon: Target,
+                    onClick: () => {
+                      setIsSettingsOpen(false);
+                      setActiveTab('preferences');
+                    },
+                  },
+                  {
+                    label: 'مرور کتاب و فلش‌کارت',
+                    icon: Layers,
+                    onClick: () => {
+                      setIsSettingsOpen(false);
+                      setActiveTab('flashcards');
+                    },
+                  },
+                ].map((item) => {
+                  const Icon = item.icon;
+                  return (
+                    <button
+                      key={item.label}
+                      type="button"
+                      onClick={() => {
+                        tmaHaptic.selection();
+                        item.onClick();
+                      }}
+                      className="ael-list-row"
+                    >
+                      <Icon className="h-4 w-4 shrink-0 text-[var(--brand)]" aria-hidden="true" />
+                      <span className="text-sm font-bold text-[var(--text)]">{item.label}</span>
+                    </button>
+                  );
+                })}
               </div>
 
-              <div className="space-y-2">
-                <label
-                  htmlFor="ael-budget"
-                  className="flex items-center justify-between font-bold text-slate-700 dark:text-slate-200"
-                >
-                  <span>بودجهٔ مطالعهٔ روزانه</span>
-                  <span className="text-blue-600 dark:text-blue-400 tabular-nums">
-                    {toFaDigits(budgetMinutes)} دقیقه
-                  </span>
-                </label>
-                <input
-                  id="ael-budget"
-                  type="range"
-                  min={15}
-                  max={90}
-                  step={15}
-                  value={budgetMinutes}
-                  onChange={(e) => {
-                    const minutes = Number(e.target.value);
-                    setStats((prev) => ({
-                      ...prev,
-                      dailyTargetQuestions: Math.round(minutes / 3),
-                      dailyStudyHours: Math.round((minutes / 60) * 10) / 10,
-                    }));
-                  }}
-                  className="w-full accent-blue-600"
-                />
-              </div>
-
-              <div className="space-y-2">
-                <span className="block font-bold text-slate-700 dark:text-slate-200">
-                  میانبرها
-                </span>
-                <div className="grid grid-cols-1 gap-1.5">
-                  {[
-                    {
-                      label: 'هدف دوم و یادآور روزانه',
-                      icon: Target,
-                      onClick: () => {
-                        setIsSettingsOpen(false);
-                        setActiveTab('preferences');
-                      },
-                    },
-                    {
-                      label: 'مرور کتاب و فلش‌کارت',
-                      icon: Layers,
-                      onClick: () => {
-                        setIsSettingsOpen(false);
-                        setActiveTab('flashcards');
-                      },
-                    },
-                  ].map((item) => {
-                    const Icon = item.icon;
-                    return (
-                      <button
-                        key={item.label}
-                        type="button"
-                        onClick={() => {
-                          tmaHaptic.selection();
-                          item.onClick();
-                        }}
-                        className="flex min-h-[44px] w-full items-center gap-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper)] p-3 text-right text-xs font-bold text-slate-800 transition-colors hover:border-[var(--card-outline-hover)] dark:text-slate-200 cursor-pointer"
-                      >
-                        <Icon className="w-4 h-4 text-blue-600 dark:text-blue-400" aria-hidden="true" />
-                        <span>{item.label}</span>
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {/* ابزار توسعه از مسیر روزمرهٔ داوطلب جدا شد. */}
-                <details className="rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper)] p-3">
-                  <summary className="min-h-[44px] cursor-pointer text-xs font-bold text-slate-600 dark:text-slate-300">
-                    ابزار توسعه
+              {isDevToolsEnabled && (
+                <details className="rounded-xl border border-[var(--border)] bg-[var(--surface-2)] p-3">
+                  <summary className="min-h-[40px] cursor-pointer text-xs font-bold text-[var(--text-2)]">
+                    ابزار توسعه (dev)
                   </summary>
-                  <div className="mt-2 grid grid-cols-1 gap-1.5">
+                  <div className="mt-2 grid grid-cols-1 gap-2">
                     {[
                       {
                         label: 'شبیه‌ساز ربات تلگرام',
@@ -1794,53 +1740,54 @@ export default function App() {
                           key={item.label}
                           type="button"
                           onClick={item.onClick}
-                          className="flex min-h-[44px] w-full items-center gap-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper-raised)] p-3 text-right text-xs font-bold text-slate-700 transition-colors hover:border-[var(--card-outline-hover)] dark:text-slate-300 cursor-pointer"
+                          className="ael-list-row"
                         >
-                          <Icon className="h-4 w-4 text-slate-500" aria-hidden="true" />
-                          <span>{item.label}</span>
+                          <Icon className="h-4 w-4 shrink-0 text-[var(--text-3)]" aria-hidden="true" />
+                          <span className="text-xs font-bold text-[var(--text)]">{item.label}</span>
                         </button>
                       );
                     })}
                   </div>
                 </details>
-              </div>
-
-              {!stats.isZeroStateNewUser && (
-                <button
-                  type="button"
-                  onClick={() => {
-                    if (!resetArmed) {
-                      setResetArmed(true);
-                      return;
-                    }
-                    tmaHaptic.notify('warning');
-                    handleResetToZeroState();
-                    setResetArmed(false);
-                    setIsSettingsOpen(false);
-                    showToast('پیشرفت به صفر بازنشانی شد');
-                  }}
-                  className="w-full flex items-center justify-center gap-2 p-3 rounded-xl border border-rose-300/60 dark:border-rose-900/60 text-rose-600 dark:text-rose-400 font-bold cursor-pointer hover:bg-rose-500/10 transition-colors"
-                >
-                  <RotateCcw className="w-4 h-4" aria-hidden="true" />
-                  <span>
-                    {resetArmed ? 'برای تأیید دوباره بزنید' : 'بازنشانی پیشرفت به صفر'}
-                  </span>
-                </button>
               )}
+            </div>
 
+            {!stats.isZeroStateNewUser && (
               <button
                 type="button"
                 onClick={() => {
-                  tmaHaptic.impact('light');
+                  if (!resetArmed) {
+                    setResetArmed(true);
+                    return;
+                  }
+                  tmaHaptic.notify('warning');
+                  handleResetToZeroState();
+                  setResetArmed(false);
                   setIsSettingsOpen(false);
-                  showToast('تنظیمات ذخیره شد');
+                  showToast('پیشرفت به صفر بازنشانی شد');
                 }}
-                className="w-full min-h-[48px] rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold transition-colors cursor-pointer"
+                className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl border border-[var(--danger)]/35 p-3 text-xs font-bold text-[var(--danger)] transition-colors hover:bg-[var(--danger-soft)]"
               >
-                ذخیره و بستن
+                <RotateCcw className="h-4 w-4" aria-hidden="true" />
+                <span>
+                  {resetArmed ? 'برای تأیید دوباره بزنید' : 'بازنشانی پیشرفت به صفر'}
+                </span>
               </button>
-            </div>
+            )}
+
+            <button
+              type="button"
+              onClick={() => {
+                tmaHaptic.impact('light');
+                setIsSettingsOpen(false);
+                showToast('تنظیمات ذخیره شد');
+              }}
+              className="cta"
+            >
+              ذخیره و بستن
+            </button>
           </div>
+        </div>
       </dialog>
 
       {toast && (

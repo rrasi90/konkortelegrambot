@@ -1,11 +1,10 @@
 import React from 'react';
 import {
-  ArrowLeft,
   CalendarClock,
   ChevronLeft,
   Clock3,
+  Layers,
   Moon,
-  RotateCcw,
   Sparkles,
   Target,
   TrendingUp,
@@ -20,6 +19,7 @@ import { TRACK_LABELS, TrackId } from '../data/konkorData';
 import { isFlagEnabled } from '../lib/flags';
 import { toFaDigits } from '../utils/persianDigits';
 import { formatJalaliFa } from '../utils/jalali';
+import { ListRow, Page, Section, StatStrip, Surface } from './ui';
 
 interface TodayDecisionViewProps {
   examDate: string | null;
@@ -27,12 +27,14 @@ interface TodayDecisionViewProps {
   dueReview: number;
   fresh: number;
   repair: number;
+  dueMistakeCards?: number;
   dailyBudgetMinutes: number;
   streakDays: number;
   scopePending?: boolean;
   onStartReview: () => void;
   onStartPractice: () => void;
   onStartNightQuiz: () => void;
+  onOpenFlashcards?: () => void;
   onSelectCourses: () => void;
   onOpenProgress: () => void;
   onChangeScope: () => void;
@@ -62,10 +64,8 @@ function countdownLabel(examDate: string | null): string | null {
 }
 
 /**
- * خانهٔ واحد تصمیم.
- *
- * یک بلوک تصمیم، یک CTA اصلی، و تفکیک صف به مرور، تازه و ترمیم. تحلیل و
- * اولویت‌ها در مقصد «پیشرفت» است و این صفحه فقط می‌گوید قدم بعدی چیست.
+ * صفحهٔ «امروز» — خانهٔ واحد تصمیم مطابق ael-today-v2.html.
+ * یک کارت تمرکز با یک CTA اصلی، نوار ۳ ستونه صف، و حداکثر ۳ میان‌بر آرام.
  */
 export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
   examDate,
@@ -73,12 +73,14 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
   dueReview,
   fresh,
   repair,
+  dueMistakeCards = 0,
   dailyBudgetMinutes,
   streakDays,
   scopePending = false,
   onStartReview,
   onStartPractice,
   onStartNightQuiz,
+  onOpenFlashcards,
   onSelectCourses,
   onOpenProgress,
   onChangeScope,
@@ -87,27 +89,28 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
   const hasCourses = hasSelectedCourses(scope);
   const hasTrack = Boolean(scope.subGroupId);
   const levelLabel = scope.level ? SCOPE_LEVEL_LABELS[scope.level] ?? scope.level : 'مقطع ثبت نشده';
-  const domainLabel = hasCourses || hasTrack
-    ? `${levelLabel} · ${trackLabel(scope.subGroupId)}`
-    : 'درس‌های من انتخاب نشده';
+  const domainLabel =
+    hasCourses || hasTrack
+      ? `${levelLabel} · ${trackLabel(scope.subGroupId)}`
+      : 'درس‌های من انتخاب نشده است';
   const completeness = SCOPE_COMPLETENESS_LABELS[scope.completeness];
   const countdown = countdownLabel(examDate);
-  // پرچم فقط برای بازگشت سریع تفکیک صف؛ خاموشی، خانهٔ تصمیم را حذف نمی‌کند.
   const showQueueSplit = isFlagEnabled('ia.queue_split');
 
   const reason = !hasCourses
     ? totalWork > 0
-      ? `${toFaDigits(totalWork)} کار بر پایهٔ گرایش انتخاب‌شده آماده است؛ انتخاب درس، برنامه را دقیق‌تر می‌کند.`
-      : 'برای دیدن برنامهٔ شخصی، اول درس‌های خودت را انتخاب کن.'
+      ? `${toFaDigits(totalWork)} مورد بر پایهٔ گرایش شما آماده است؛ با انتخاب درس‌ها برنامه دقیق‌تر می‌شود.`
+      : 'برای ساخت برنامهٔ شخصی، ابتدا درس‌های خودتان را انتخاب کنید.'
     : totalWork > 0
-      ? `${toFaDigits(totalWork)} کار آماده است: ${toFaDigits(dueReview)} مرور، ${toFaDigits(fresh)} تازه و ${toFaDigits(repair)} ترمیم.`
-      : 'مرور امروز کامل است؛ یک تمرین کوتاه برای تثبیت کافی است.';
+      ? `${toFaDigits(dueReview)} مرور، ${toFaDigits(fresh)} تازه و ${toFaDigits(repair)} ترمیم در صف امروز قرار دارد.`
+      : 'مرور امروز کامل شده است؛ یک تمرین کوتاه برای تثبیت کافی است.';
 
-  const primaryLabel = !hasCourses && totalWork === 0
-    ? 'انتخاب درس‌های من'
-    : totalWork > 0
-      ? 'شروع مرور امروز'
-      : 'شروع تمرین کوتاه';
+  const primaryLabel =
+    !hasCourses && totalWork === 0
+      ? 'انتخاب درس‌های من'
+      : totalWork > 0
+        ? 'شروع مرور امروز'
+        : 'شروع تمرین کوتاه';
 
   const handlePrimary = () => {
     if (!hasCourses && totalWork === 0) {
@@ -119,131 +122,152 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
   };
 
   return (
-    <div className="space-y-3">
-      <section aria-label="دامنهٔ فعال">
+    <Page className="px-0 pt-1">
+      {/* ردیف دامنهٔ فعال و شمارش معکوس */}
+      <section aria-label="دامنهٔ فعال" className="mb-4">
         <button
           type="button"
           onClick={onChangeScope}
-          className="ael-row-card min-h-[48px] w-full text-right"
+          className="ael-list-row"
         >
-          <Target className="ael-icon-chip" aria-hidden="true" />
+          <span className="ael-icon-chip" aria-hidden="true">
+            <Target className="h-4 w-4" />
+          </span>
           <span className="min-w-0 flex-1">
-            <span className="block text-xs text-slate-500 dark:text-slate-400">دامنهٔ فعال</span>
-            <strong className="block truncate text-sm text-slate-900 dark:text-white">
+            <span className="block text-xs text-[var(--text-3)]">دامنهٔ فعال</span>
+            <strong className="mt-0.5 block truncate text-sm font-bold text-[var(--text)]">
               {domainLabel}
             </strong>
           </span>
-          <span className="shrink-0 text-[11px] text-slate-500 dark:text-slate-400">
-            {hasCourses ? completeness : hasTrack ? 'گرایش انتخاب‌شده' : 'تنظیم نشده'}
+          <span className="chip shrink-0">
+            {hasCourses ? completeness : hasTrack ? 'گرایش فعال' : 'تنظیم نشده'}
           </span>
-          <ChevronLeft className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
+          <ChevronLeft className="h-4 w-4 shrink-0 text-[var(--text-3)]" aria-hidden="true" />
         </button>
+
         {scopePending && (
-          <p className="mt-1 px-1 text-[11px] leading-5 text-amber-700 dark:text-amber-300">
-            انتخاب ذخیره شد و هنوز به سرور نرسیده؛ با اتصال بعدی همگام می‌شود.
+          <p className="mt-2 px-1 text-xs leading-relaxed text-[var(--attention)]">
+            انتخاب شما ذخیره شد و با اتصال بعدی همگام می‌شود.
           </p>
         )}
       </section>
 
-      <section className="glass-panel panel-hero p-4" aria-labelledby="today-decision-title">
+      {/* کارت تمرکز اصلی: تنها یک CTA پررنگ در صفحه */}
+      <Surface tone="focus" className="mb-4">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
-            <span className="text-xs text-slate-500 dark:text-slate-400">قدم بعدی</span>
-            <h2
+            <span className="text-xs font-semibold text-[var(--brand)]">قدم بعدی</span>
+            <h1
               id="today-decision-title"
-              className="mt-1 text-lg font-extrabold leading-7 text-slate-900 dark:text-white"
+              className="mt-1 text-[22px] font-extrabold leading-snug text-[var(--text)]"
             >
               {!hasCourses && totalWork === 0
-                ? 'درس‌های خودت را انتخاب کن'
+                ? 'درس‌هایتان را انتخاب کنید'
                 : totalWork > 0
-                  ? `${toFaDigits(totalWork)} کار برای امروز`
-                  : 'امروز تمام شد'}
-            </h2>
+                  ? `${toFaDigits(totalWork)} مورد برای امروز`
+                  : 'برنامهٔ امروز کامل شد'}
+            </h1>
           </div>
-          <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-600 dark:bg-slate-800 dark:text-slate-300">
+          <span className="chip shrink-0">
             <Clock3 className="h-3.5 w-3.5" aria-hidden="true" />
             {toFaDigits(dailyBudgetMinutes)} دقیقه
           </span>
         </div>
-        <p className="mb-4 mt-2 text-sm leading-6 text-slate-600 dark:text-slate-300">{reason}</p>
+
+        <p className="mb-5 mt-2.5 text-base leading-relaxed text-[var(--text-2)]">{reason}</p>
+
         <button type="button" onClick={handlePrimary} className="cta">
           {primaryLabel}
         </button>
+
         {!hasCourses && totalWork > 0 && (
           <button
             type="button"
             onClick={onSelectCourses}
-            className="mt-3 min-h-[44px] text-xs font-bold text-teal-700 dark:text-teal-300"
+            className="mt-2.5 inline-flex min-h-[44px] w-full items-center justify-center rounded-lg text-xs font-bold text-[var(--brand)] transition-colors hover:bg-[var(--brand-soft)]"
           >
             انتخاب درس‌های من برای برنامهٔ دقیق‌تر
           </button>
         )}
         {!hasCourses && totalWork === 0 && (
-          <p className="mt-3 text-[11px] leading-5 text-slate-500 dark:text-slate-400">
-            تا انتخاب درس، کاتالوگ کامل نمایش داده نمی‌شود؛ فقط آنچه خودت انتخاب می‌کنی.
+          <p className="mt-3 text-xs leading-relaxed text-[var(--text-3)]">
+            تا پیش از انتخاب درس، فقط موارد انتخابی خودتان در برنامه قرار می‌گیرد.
           </p>
         )}
-      </section>
+      </Surface>
 
+      {/* نوار ۳ ستونه آمار صف امروز */}
       {showQueueSplit && (
-      <section className="grid grid-cols-3 gap-2" aria-label="تفکیک کار امروز">
-        <div className="glass-subcard min-h-[72px] p-3">
-          <span className="block text-[11px] text-slate-500 dark:text-slate-400">مرور</span>
-          <strong className="mt-1 block text-xl text-slate-900 dark:text-white tabular-nums">
-            {toFaDigits(dueReview)}
-          </strong>
-        </div>
-        <div className="glass-subcard min-h-[72px] p-3">
-          <span className="block text-[11px] text-slate-500 dark:text-slate-400">تازه</span>
-          <strong className="mt-1 block text-xl text-slate-900 dark:text-white tabular-nums">
-            {toFaDigits(fresh)}
-          </strong>
-        </div>
-        <div className="glass-subcard min-h-[72px] p-3">
-          <span className="block text-[11px] text-slate-500 dark:text-slate-400">ترمیم</span>
-          <strong className="mt-1 block text-xl text-slate-900 dark:text-white tabular-nums">
-            {toFaDigits(repair)}
-          </strong>
-        </div>
-      </section>
-
+        <section aria-label="تفکیک کار امروز" className="mb-5">
+          <StatStrip
+            items={[
+              { label: 'مرور', value: toFaDigits(dueReview), tone: dueReview > 0 ? 'brand' : 'default' },
+              { label: 'تازه', value: toFaDigits(fresh) },
+              { label: 'ترمیم', value: toFaDigits(repair), tone: repair > 0 ? 'attention' : 'default' },
+            ]}
+          />
+        </section>
       )}
 
-      <section className="space-y-2" aria-label="میان‌برهای امروز">
-        <button type="button" onClick={onOpenProgress} className="ael-row-card min-h-[56px] w-full">
-          <TrendingUp className="ael-icon-chip" aria-hidden="true" />
-          <span className="min-w-0 flex-1 text-sm font-bold text-slate-900 dark:text-white">
-            تحلیل و اولویت‌های مطالعه
-          </span>
-          <ArrowLeft className="h-4 w-4 shrink-0 text-slate-400" aria-hidden="true" />
-        </button>
-        <button type="button" onClick={onStartNightQuiz} className="ael-row-card min-h-[56px] w-full">
-          <Moon className="ael-icon-chip" aria-hidden="true" />
-          <span className="min-w-0 flex-1 text-sm font-bold text-slate-900 dark:text-white">
-            آزمون کوتاه شبانه
-          </span>
-          <span className="shrink-0 text-xs text-slate-500 dark:text-slate-400">۱۰ سؤال</span>
-        </button>
-      </section>
+      {/* مسیرهای مکمل امروز (حداکثر ۳ ردیف تمیز) */}
+      <Section title="مسیرهای سریع">
+        <div className="space-y-2.5">
+          <ListRow
+            title="آزمون کوتاه شبانه"
+            subtitle="سنجش سریع برای تثبیت حافظه پیش از خواب"
+            meta="۱۰ سؤال"
+            leading={
+              <span className="ael-icon-chip" aria-hidden="true">
+                <Moon className="h-4 w-4" />
+              </span>
+            }
+            onClick={onStartNightQuiz}
+          />
 
-      <footer className="flex flex-wrap items-center gap-2 px-1 text-[11px] text-slate-500 dark:text-slate-400">
-        <span className="inline-flex items-center gap-1">
-          <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+          {onOpenFlashcards && (
+            <ListRow
+              title="مرور کتاب و فلش‌کارت"
+              subtitle="کارت‌های مفهومی، ورق‌زدن کتاب و کارت‌های شخصی"
+              badge={
+                dueMistakeCards > 0 ? (
+                  <span className="chip chip-warn">{toFaDigits(dueMistakeCards)} سررسید</span>
+                ) : undefined
+              }
+              leading={
+                <span className="ael-icon-chip" aria-hidden="true">
+                  <Layers className="h-4 w-4" />
+                </span>
+              }
+              onClick={onOpenFlashcards}
+            />
+          )}
+
+          <ListRow
+            title="تحلیل و اولویت‌های مطالعه"
+            subtitle="تسلط درس به درس، روند پیشرفت و نقشهٔ مهارت"
+            leading={
+              <span className="ael-icon-chip" aria-hidden="true">
+                <TrendingUp className="h-4 w-4" />
+              </span>
+            }
+            onClick={onOpenProgress}
+          />
+        </div>
+      </Section>
+
+      {/* اطلاعات آرام پایین صفحه */}
+      <footer className="mt-5 flex flex-wrap items-center gap-3 px-1 text-xs text-[var(--text-3)]">
+        <span className="inline-flex items-center gap-1.5">
+          <Sparkles className="h-3.5 w-3.5 text-[var(--attention)]" aria-hidden="true" />
           {toFaDigits(streakDays)} روز پیوسته
         </span>
         {countdown && (
-          <span className="inline-flex items-center gap-1">
-            <CalendarClock className="h-3.5 w-3.5" aria-hidden="true" />
+          <span className="inline-flex items-center gap-1.5">
+            <CalendarClock className="h-3.5 w-3.5 text-[var(--text-2)]" aria-hidden="true" />
             {countdown}
           </span>
         )}
-        {repair > 0 && (
-          <span className="inline-flex items-center gap-1">
-            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-            {toFaDigits(repair)} کار ترمیم
-          </span>
-        )}
       </footer>
-    </div>
+    </Page>
   );
 };

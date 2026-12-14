@@ -1,159 +1,219 @@
 /* AEL Design Tokens — SINGLE SOURCE OF TRUTH
-   مرجع: زبان بصری ael.html (تأیید مالک) + docs/design/AEL_VISUAL_LANGUAGE_SPEC.md
-   مصرف‌کننده‌ها:
-     - React/Vite: از طریق @import در src/index.css
-     - Mini App: همان باندل بیلدشده از src (sync:miniapp)
-   قانون: تم تیرهٔ پیش‌فرض Slate سرد است؛ تم روشن Paper گرم.
-   اعداد: ارقام فارسی در HTML/JS، نه در این فایل. */
+   مرجع: docs/design/MINIAPP_REDESIGN_PLAN_FA.md §5.2 و docs/design/prototypes/ael-today-v2.html
+   قانون ۶۰-۳۰-۱۰:
+     - ۶۰٪ بوم و سطح‌های خنثی (Ink / Surface / Surface-2)
+     - ۳۰٪ متن، خطوط و ساختار (Text / Text-2 / Text-3 / Border)
+     - ۱۰٪ اقدام و توجه (Mint برای کروم، Mango فقط برای توجه، سبز/قرمز فقط برای بازخورد پاسخ)
+   قانون رنگ درس: رنگ هویتی درس فقط در بستر محتوای همان درس می‌آید؛ در جلسهٔ فلش‌کارت Mint خاموش می‌شود.
+   کنتراست: همهٔ جفت‌های متن ≥ ۴.۵:۱ (WCAG AA) در هر دو تم روشن و تیره. */
 
 :root {
-  /* Background — Paper گرم (تم روشن) */
-  --app-bg: #f6f4ee;
-  --app-bg-deep: #ece9e0;
+  color-scheme: light;
 
-  /* Surfaces */
-  --ael-surface-primary: #fdfdfb;
-  --ael-surface-secondary: #ece9e0;
-  --ael-surface-elevated: #ffffff;
+  /* 60%: بوم کاغذی گرم و سطح‌های خنثی (تم روشن) */
+  --ink: #f7f3ea;
+  --surface: #fffdf8;
+  --surface-2: #f0eadd;
+  --surface-elevated: #ffffff;
 
-  /* Borders */
-  --ael-border-subtle: rgba(25, 30, 38, 0.1);
-  --ael-border-active: rgba(25, 30, 38, 0.22);
+  /* 30%: متن، خطوط و ساختار — کنتراست همهٔ سطوح ≥ ۴.۵:۱ */
+  --text: #1e1c19;
+  --text-2: #524b40;
+  --text-3: #635b4e;
+  --border: rgba(30, 28, 25, 0.1);
+  --border-strong: rgba(30, 28, 25, 0.2);
 
-  /* Text */
-  --ael-text-primary: #191e26;
-  --ael-text-secondary: #525b69;
-  --ael-text-muted: #747d8c;
+  /* 10%: اقدام و توجه — کنتراست دکمهٔ اصلی (#fff روی #0c7461) = ۵.۵:۱ */
+  --brand: #0c7461;
+  --brand-hover: #096151;
+  --brand-ink: #ffffff;
+  --brand-soft: rgba(12, 116, 97, 0.1);
+  --brand-border: rgba(12, 116, 97, 0.26);
 
-  /* Accents — معنای ثابت:
-     teal = اقدام اصلی / مرور امروز (Focus Teal)
-     blue = آزمون
-     purple = مرور / FSRS
-     green = تسلط / صحیح
-     amber = هشدار / طلای گرم (streak و توجه)
-     orange = رویداد / کوییز شبانه */
-  --ael-accent-teal: #0e8a6e;
-  --ael-accent-blue: #2563eb;
-  --ael-accent-purple: #7c3aed;
-  --ael-accent-green: #15803d;
-  --ael-accent-amber: #b0770f;
-  --ael-accent-orange: #c2410c;
+  /* Attention (Mango) — کنتراست روی #fffdf8 = ۵.۳:۱ */
+  --attention: #8f600a;
+  --attention-soft: rgba(143, 96, 10, 0.11);
+  --attention-border: rgba(143, 96, 10, 0.26);
 
-  /* Radius (ael.html: کارت ۱۸، کوچک ۱۲، شیت ۲۲، pill) */
-  --radius-card-lg: 22px;
-  --radius-card-md: 18px;
-  --radius-card-sm: 12px;
+  /* Semantic — فقط برای بازخورد صحیح/غلط و هشدار تخریبی */
+  --success: #15803d;
+  --success-soft: rgba(21, 128, 61, 0.1);
+  --danger: #b42318;
+  --danger-soft: rgba(180, 35, 24, 0.09);
+
+  /* Focus ring */
+  --focus-ring: #0c7461;
+
+  /* Radius — مقیاس دو سطحی ۱۲/۸ + pill */
+  --radius: 12px;
+  --radius-sm: 8px;
   --radius-pill: 999px;
+  --radius-sheet: 20px;
 
-  /* Elevation — Shadow نرم + Border ظریف + اختلاف روشنایی */
-  --ael-shadow-card: 0 1px 2px rgba(25, 30, 38, 0.05);
-  --ael-shadow-raised: 0 12px 32px rgba(25, 30, 38, 0.16);
+  /* Spacing (8px base, 4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
 
-  /* =========================================================
-     مقیاس کارت (۲۰۲۶) — سه شعاع، یک پدینگ، سه سطح ارتفاع
-     کارت ۱۸ / داخلی ۱۲ / ریز ۸ / شیت ۲۲ / pill
-     ========================================================= */
-  --card-radius: 18px;
-  --card-radius-sm: 12px;
-  --card-radius-xs: 8px;
-  --card-radius-sheet: 22px;
-  --card-pad: 16px;
-  --card-pad-sm: 12px;
-  --card-gap: 12px;
+  /* Type scale (6 levels, body >= 16px, no text < 12px) */
+  --fs-micro: 0.75rem;     /* 12px */
+  --fs-caption: 0.8125rem; /* 13px */
+  --fs-row: 0.9375rem;     /* 15px */
+  --fs-body: 1rem;         /* 16px */
+  --fs-title: 1.375rem;    /* 22px */
+  --fs-page: 1.5rem;       /* 24px */
+  --fs-metric: 1.75rem;    /* 28px */
+  --fs-reading: 1.0625rem; /* 17px */
 
-  --card-outline: rgba(25, 30, 38, 0.1);
-  --card-outline-hover: rgba(14, 138, 110, 0.42);
-  --card-el-1: 0 1px 2px rgba(25, 30, 38, 0.05);
-  --card-el-2: 0 8px 20px -14px rgba(25, 30, 38, 0.32);
-  --card-lift: -2px;
+  /* Shadows — کارت‌ها بدون سایه؛ سایه فقط برای نوار پایین و شیت */
+  --shadow-nav: 0 -4px 20px rgba(30, 28, 25, 0.08);
+  --shadow-sheet: 0 -12px 36px rgba(30, 28, 25, 0.18);
 
-  /* گرادیان‌های کارت — فقط از فیروزه‌ای برند و کهربای گرم */
-  --card-sheen: linear-gradient(158deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0) 58%);
-  --card-sheen-brand: linear-gradient(152deg, rgba(14, 138, 110, 0.14), rgba(14, 138, 110, 0) 64%);
-  --card-edge: inset 0 1px 0 rgba(255, 255, 255, 0.7);
-  --grad-cta: linear-gradient(145deg, #2bb695, #0e8a6e 58%, #0b6f59);
-  --grad-progress: linear-gradient(90deg, #0e8a6e, #3ec9a7);
-  --grad-dock: linear-gradient(155deg, rgba(253, 253, 251, 0.95), rgba(236, 233, 224, 0.92));
-  --grad-gold: linear-gradient(145deg, #f2d694, #e4b963 58%, #cf9c3c);
-
-  /* Typography */
+  /* Font */
   --ael-font: 'Dastkhat FaNum', 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
 
-  /* Spacing (4px Grid) */
-  --ael-space-1: 4px;
-  --ael-space-2: 8px;
-  --ael-space-3: 12px;
-  --ael-space-4: 16px;
-  --ael-space-5: 20px;
-  --ael-space-6: 24px;
-  --ael-space-8: 32px;
+  /* Safe areas (Telegram + iOS/Android WebView) */
+  --safe-top: max(env(safe-area-inset-top, 0px), var(--tg-safe-area-inset-top, 0px));
+  --safe-content-top: var(--tg-content-safe-area-inset-top, 0px);
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px));
+
+  /* =========================================================
+     Aliasهای سازگار با کامپوننت‌های قدیمی (بدون تغییر ظاهر ناگهانی)
+     ========================================================= */
+  --app-bg: var(--ink);
+  --app-bg-deep: var(--surface-2);
+  --paper: var(--ink);
+  --paper-raised: var(--surface);
+  --paper-line: var(--border);
+  --ink-soft: var(--text-2);
+  --highlight: var(--attention);
+
+  --ael-surface-primary: var(--surface);
+  --ael-surface-secondary: var(--surface-2);
+  --ael-surface-elevated: var(--surface-elevated);
+  --ael-border-subtle: var(--border);
+  --ael-border-active: var(--border-strong);
+  --ael-text-primary: var(--text);
+  --ael-text-secondary: var(--text-2);
+  --ael-text-muted: var(--text-3);
+
+  --ael-accent-teal: var(--brand);
+  --ael-accent-blue: var(--brand);
+  --ael-accent-purple: var(--brand);
+  --ael-accent-green: var(--success);
+  --ael-accent-amber: var(--attention);
+  --ael-accent-orange: var(--attention);
+
+  --radius-card-lg: var(--radius);
+  --radius-card-md: var(--radius);
+  --radius-card-sm: var(--radius-sm);
+  --card-radius: var(--radius);
+  --card-radius-sm: var(--radius-sm);
+  --card-radius-xs: var(--radius-sm);
+  --card-radius-sheet: var(--radius-sheet);
+  --card-pad: var(--space-4);
+  --card-pad-sm: var(--space-3);
+  --card-gap: var(--space-3);
+  --card-outline: var(--border);
+  --card-outline-hover: var(--brand-border);
+  --card-el-1: none;
+  --card-el-2: none;
+  --card-lift: 0px;
+  --card-sheen: none;
+  --card-sheen-brand: none;
+  --card-edge: none;
+  --grad-cta: none;
+  --grad-progress: none;
+  --grad-dock: none;
+  --grad-gold: none;
+  --ael-shadow-card: none;
+  --ael-shadow-raised: var(--shadow-sheet);
+
+  --ael-space-1: var(--space-1);
+  --ael-space-2: var(--space-2);
+  --ael-space-3: var(--space-3);
+  --ael-space-4: var(--space-4);
+  --ael-space-5: var(--space-5);
+  --ael-space-6: var(--space-6);
+  --ael-space-8: var(--space-8);
 }
 
-/* تم تیره — Slate سرد (پیش‌فرض مینی‌اپ) */
+/* تم تیره (پیش‌فرض مینی‌اپ) — Ink سبز-زغالی عمیق از ael-today-v2.html */
 .dark {
-  --app-bg: #12151a;
-  --app-bg-deep: #0c0e12;
+  color-scheme: dark;
 
-  --ael-surface-primary: #1b1f27;
-  --ael-surface-secondary: #252a34;
-  --ael-surface-elevated: #303643;
+  /* 60%: بوم و سطح‌های خنثی */
+  --ink: #0b1412;
+  --surface: #14201d;
+  --surface-2: #1d2c28;
+  --surface-elevated: #233530;
 
-  --ael-border-subtle: rgba(255, 255, 255, 0.08);
-  --ael-border-active: rgba(255, 255, 255, 0.16);
+  /* 30%: متن، خطوط و ساختار — کنتراست همه ≥ ۴.۸:۱ */
+  --text: #f3faf6;
+  --text-2: #a8bbb4;
+  --text-3: #8da69e;
+  --border: rgba(180, 255, 235, 0.1);
+  --border-strong: rgba(180, 255, 235, 0.18);
 
-  --ael-text-primary: #e5e9f0;
-  --ael-text-secondary: #a6aebc;
-  --ael-text-muted: #747d8c;
+  /* 10%: Mint اقدام + Mango توجه — کنتراست #04231b روی #2fe0b0 = ۱۰.۹:۱ */
+  --brand: #2fe0b0;
+  --brand-hover: #4be8bd;
+  --brand-ink: #04231b;
+  --brand-soft: rgba(47, 224, 176, 0.12);
+  --brand-border: rgba(47, 224, 176, 0.34);
 
-  --ael-accent-teal: #3ec9a7;
-  --ael-accent-blue: #60a5fa;
-  --ael-accent-purple: #a78bfa;
-  --ael-accent-green: #4cc38a;
-  --ael-accent-amber: #e4b963;
-  --ael-accent-orange: #e08a5a;
+  --attention: #ffb45e;
+  --attention-soft: rgba(255, 180, 94, 0.12);
+  --attention-border: rgba(255, 180, 94, 0.3);
 
-  --ael-shadow-card: 0 8px 24px rgba(0, 0, 0, 0.3);
-  --ael-shadow-raised: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.14);
+  --danger: #ff8a7a;
+  --danger-soft: rgba(255, 138, 122, 0.14);
 
-  /* در تیره ارتفاع با روشنایی سطح بیان می‌شود، نه سایه */
-  --card-outline: rgba(255, 255, 255, 0.08);
-  --card-outline-hover: rgba(62, 201, 167, 0.42);
-  --card-el-1: 0 1px 0 rgba(255, 255, 255, 0.03);
-  --card-el-2: 0 12px 26px -18px rgba(0, 0, 0, 0.8);
-  --card-sheen: linear-gradient(160deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0) 54%);
-  --card-sheen-brand: linear-gradient(152deg, rgba(62, 201, 167, 0.22), rgba(62, 201, 167, 0) 66%);
-  --card-edge: inset 0 1px 0 rgba(255, 255, 255, 0.05);
-  --grad-cta: linear-gradient(145deg, #7ce7cd, #3ec9a7 56%, #23ae8d);
-  --grad-progress: linear-gradient(90deg, #23ae8d, #6fe0c6);
-  --grad-dock: linear-gradient(155deg, rgba(37, 42, 52, 0.92), rgba(27, 31, 39, 0.9));
-  --grad-gold: linear-gradient(145deg, #f7e1a8, #e4b963 58%, #d19e3f);
+  --focus-ring: #2fe0b0;
+
+  --shadow-nav: 0 -6px 24px rgba(0, 0, 0, 0.45);
+  --shadow-sheet: 0 -14px 40px rgba(0, 0, 0, 0.65);
+
+  --app-bg: var(--ink);
+  --app-bg-deep: #080f0e;
+  --paper: var(--ink);
+  --paper-raised: var(--surface);
+  --paper-line: var(--border);
+  --ink-soft: var(--text-2);
+  --highlight: var(--attention);
 }
 
-/* ساختار پایه کارت — همه Variantها از این ارث می‌برند */
+/* ساختار پایهٔ کارت — یک سیستم کارت واحد */
 .ael-card {
-  background-color: var(--ael-surface-primary);
-  background-image: var(--card-sheen);
-  border: 1px solid var(--ael-border-subtle);
-  border-radius: var(--radius-card-md);
-  padding: var(--ael-space-4);
-  box-shadow: var(--ael-shadow-card);
-  min-width: 0; /* ضد Overflow در 320px */
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  min-width: 0;
 }
-.ael-card--lg { border-radius: var(--radius-card-lg); padding: var(--ael-space-5); }
-.ael-card--sm { border-radius: var(--radius-card-sm); padding: 14px; }
+.ael-card--lg { padding: var(--space-5); }
+.ael-card--sm { border-radius: var(--radius-sm); padding: var(--space-3); }
 
-/* کارت تعاملی — Keyboard Accessible واقعی */
 .ael-card--clickable {
   cursor: pointer;
-  transition: transform 120ms ease, border-color 180ms ease, background 180ms ease;
+  transition: transform 120ms ease, border-color 150ms ease, background-color 150ms ease;
 }
-.ael-card--clickable:hover { border-color: var(--ael-border-active); transform: translateY(-1px); }
-.ael-card--clickable:active { transform: scale(0.98); }
+.ael-card--clickable:hover {
+  border-color: var(--border-strong);
+  background-color: var(--surface-2);
+}
+.ael-card--clickable:active { transform: scale(0.985); }
 .ael-card--clickable:focus-visible {
-  outline: 2px solid var(--ael-accent-teal);
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
-/* کارت غیرتعاملی نباید ظاهر کلیک داشته باشد */
 .ael-card--static { cursor: default; }
 
 @media (prefers-reduced-motion: reduce) {

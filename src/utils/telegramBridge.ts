@@ -115,6 +115,24 @@ export function getTelegramUserInfo(): TelegramUser {
   };
 }
 
+export const AEL_DARK_BG_HEX = '#0b1412';
+export const AEL_LIGHT_BG_HEX = '#f7f3ea';
+
+/**
+ * همگام‌سازی رنگ هدر و پس‌زمینه تلگرام با تم فعال مینی‌اپ
+ */
+export function syncTelegramThemeColors(isDark: boolean) {
+  const tg = getTelegramWebApp();
+  if (!tg) return;
+  const bgHex = isDark ? AEL_DARK_BG_HEX : AEL_LIGHT_BG_HEX;
+  try {
+    tg.setHeaderColor?.(bgHex);
+    tg.setBackgroundColor?.(bgHex);
+  } catch {
+    // نادیده گرفتن در نسخه‌های قدیمی‌تر
+  }
+}
+
 /**
  * راه‌اندازی اولیه مینی‌اپ تلگرام (گسترش کامل صفحه، قفل اسوایپ عمودی ناخواسته، تنظیم رنگ هدر)
  */
@@ -125,7 +143,6 @@ export function initTelegramMiniApp(isDark: boolean): {
   user: TelegramUser;
 } {
   const tg = getTelegramWebApp();
-  const bgHex = isDark ? '#0b0f19' : '#f8fafc';
 
   if (tg) {
     try {
@@ -133,8 +150,7 @@ export function initTelegramMiniApp(isDark: boolean): {
       tg.expand?.();
       // در تلگرام 7.7+ مانع بسته شدن ناگهانی مینی‌اپ هنگام اسکرول کارت‌ها و درخت مهارت می‌شود
       tg.disableVerticalSwipes?.();
-      tg.setHeaderColor?.(bgHex);
-      tg.setBackgroundColor?.(bgHex);
+      syncTelegramThemeColors(isDark);
 
       // همگام‌سازی ابعاد واقعی ویوپورت تلگرام در تغییر اندازه یا چرخش گوشی
       const syncViewport = () => {

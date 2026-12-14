@@ -337,7 +337,7 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
                     <button
                       type="button"
                       onClick={() => onStartMistakeSession([entry.questionId])}
-                      className="min-h-[44px] px-3 py-2 rounded-[12px] bg-[var(--brand)] hover:opacity-90 text-white text-[11px] font-bold flex items-center gap-1.5 cursor-pointer"
+                      className="min-h-[44px] px-3 py-2 rounded-[12px] bg-[var(--brand)] hover:opacity-90 text-[var(--brand-ink)] text-xs font-bold flex items-center gap-1.5 cursor-pointer"
                     >
                       <Target className="w-3.5 h-3.5" />
                       تمرین دوباره همین سؤال

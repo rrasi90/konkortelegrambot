@@ -68,3 +68,6 @@ paddle-env/
 
 # Raw konkor source PDFs stay local; only owner DOCX transcriptions are tracked (phd precedent)
 konkor/master/**/pdf/
+
+# Local MCP/tool config with machine-absolute paths
+.perch/

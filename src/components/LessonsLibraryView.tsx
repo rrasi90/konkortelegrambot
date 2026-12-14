@@ -317,7 +317,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                 onClick={() => setLibrarySection(tab.id)}
                 className={`inline-flex min-h-[44px] items-center gap-2 px-3.5 rounded-[var(--card-radius-sm)] text-xs font-bold transition-colors cursor-pointer ${
                   isActive
-                    ? 'bg-[var(--brand)] text-white'
+                    ? 'bg-[var(--brand)] text-[var(--brand-ink)]'
                     : 'bg-[var(--paper)] text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
@@ -412,7 +412,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                         onClick={() => setExamYear(y)}
                         className={`px-2.5 py-1 rounded-[var(--card-radius-xs)] text-[11px] font-bold border transition-colors cursor-pointer ${
                           examYear === y
-                            ? 'bg-[var(--brand)] text-white border-emerald-600'
+                            ? 'bg-[var(--brand)] text-[var(--brand-ink)] border-emerald-600'
                             : 'bg-[var(--paper-raised)] text-slate-600 dark:text-slate-300 border-[var(--card-outline)] hover:border-emerald-400'
                         }`}
                       >
@@ -1669,7 +1669,7 @@ export const LessonsLibraryView: React.FC<LessonsLibraryViewProps> = ({
                   </div>
 
                   {ratingFeedback && (
-                    <div className="p-3.5 rounded-[var(--card-radius-sm)] bg-[var(--brand)] text-white text-xs font-medium flex items-center justify-between gap-3">
+                    <div className="p-3.5 rounded-[var(--card-radius-sm)] bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-medium flex items-center justify-between gap-3">
                       <div className="flex items-center gap-2">
                         <CheckCircle2 className="w-4 h-4 shrink-0" />
                         <span>{ratingFeedback}</span>
