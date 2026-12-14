@@ -1,21 +1,48 @@
 {
-  "checkedAt": "2026-12-14T11:01:32.009Z",
-  "draftRows": 1,
+  "checkedAt": "2026-12-14T16:07:01.439Z",
+  "draftRows": 4,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 1,
-  "urlsOk": 1,
+  "uniqueUrls": 4,
+  "urlsOk": 4,
   "urlsFailed": 0,
-  "urlCheckMs": 1298,
+  "urlCheckMs": 704,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Organization",
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 57810,
-      "title": "Organization - Wikipedia"
+      "textLen": 74270,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50032,
+      "title": "Marketing management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83170,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108254,
+      "title": "Scientific management - Wikipedia"
     }
   ]
 }

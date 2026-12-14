@@ -1,102 +1,11 @@
 {
-  "checkedAt": "2026-12-14T11:01:30.657Z",
-  "draftRows": 11,
+  "checkedAt": "2026-12-14T16:06:36.886Z",
+  "draftRows": 0,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 10,
-  "urlsOk": 10,
+  "uniqueUrls": 0,
+  "urlsOk": 0,
   "urlsFailed": 0,
-  "urlCheckMs": 11016,
-  "urlResults": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Globalization",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 197179,
-      "title": "Globalization - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 74270,
-      "title": "Organizational structure - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Airline",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 119871,
-      "title": "Airline - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Planning",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 42827,
-      "title": "Planning - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 83170,
-      "title": "Systems theory - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Leadership",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 166574,
-      "title": "Leadership - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 67004,
-      "title": "Maslow's hierarchy of needs - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Achievement_motivation",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 30014,
-      "title": "Need for achievement - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Transport",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 140989,
-      "title": "Transport - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Corporate_social_responsibility",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 166694,
-      "title": "Corporate social responsibility - Wikipedia"
-    }
-  ]
+  "urlCheckMs": 0,
+  "urlResults": []
 }

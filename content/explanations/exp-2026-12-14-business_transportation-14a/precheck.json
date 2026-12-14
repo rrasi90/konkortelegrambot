@@ -1,30 +1,21 @@
 {
-  "checkedAt": "2026-12-14T10:49:29.952Z",
-  "draftRows": 12,
+  "checkedAt": "2026-12-14T16:07:02.190Z",
+  "draftRows": 4,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 9,
-  "urlsOk": 9,
+  "uniqueUrls": 3,
+  "urlsOk": 3,
   "urlsFailed": 0,
-  "urlCheckMs": 6423,
+  "urlCheckMs": 690,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Containerization",
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 101984,
-      "title": "Containerization - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Financial_management",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 39132,
-      "title": "Financial management - Wikipedia"
+      "textLen": 74270,
+      "title": "Organizational structure - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
@@ -36,33 +27,6 @@
       "title": "Entrepreneurship - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Transportation_engineering",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 41323,
-      "title": "Transportation engineering - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Henri_Fayol",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 36032,
-      "title": "Henri Fayol - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Theory_of_justice",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 113094,
-      "title": "Justice - Wikipedia"
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Transport",
       "ok": true,
       "status": 200,
@@ -70,24 +34,6 @@
       "isPdf": false,
       "textLen": 140989,
       "title": "Transport - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Rumour",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 35875,
-      "title": "Rumor - Wikipedia"
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "ok": true,
-      "status": 200,
-      "contentType": "text/html",
-      "isPdf": false,
-      "textLen": 74270,
-      "title": "Organizational structure - Wikipedia"
     }
   ]
 }
