@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-14T12:05:35.468Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 1699,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Mulla_Sadra",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59512,
+      "title": "Mulla Sadra - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Negotiation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121483,
+      "title": "Negotiation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Appeal_to_emotion",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51942,
+      "title": "Appeal to emotion - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al-Farabi",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121449,
+      "title": "al-Farabi - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Free_will",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 211953,
+      "title": "Free will - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Self-control",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78216,
+      "title": "Self-control - Wikipedia"
+    }
+  ]
+}
