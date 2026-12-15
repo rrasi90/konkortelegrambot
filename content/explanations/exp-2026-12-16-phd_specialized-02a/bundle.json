@@ -1,0 +1,480 @@
+{
+  "batchId": "exp-2026-12-16-phd_specialized-02a",
+  "subject": "phd_specialized",
+  "queueBatch": "phd_specialized-02",
+  "phase": 3,
+  "remainingFresh": 12,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.phd2162.1403.620C.189",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 189,
+      "questionText": "عوامل مهم و مؤثر که موجب سوق و اجبار در بهره‌گیری از مدیریت دانش می‌شود کدام‌اند؟",
+      "passage": null,
+      "options": [
+        "قدرت توزیع شده - حق تصمیم‌سازی توزیع شده - مدل کسب و کار مناسب - استانداردسازی",
+        "افزایش پیچیدگی دامنه مدیریت دانش - سرعت نوسانات بازار - تشدید سرعت پاسخ‌گویی - جابه‌جایی کارمندان",
+        "فرهنگ سازمانی حمایتی در بهینه‌سازی - فرایندهای سازمانی بهینه - تیم توسعه قوی سیستم‌های اطلاعاتی - زیرساخت‌های ارتباطی و اینترنت",
+        "استانداردسازی - ایجاد قوانین و دستورالعمل‌ها - برنامه‌های آموزشی قوی در حوزه فناوری اطلاعات برای کارکنان - فرهنگ مدیریتی در تصمیم‌گیری‌های دانش‌محور"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.190",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 190,
+      "questionText": "پارامترهای مهم اثرگذاری مدیریت دانش بر کارکنان کدام‌اند؟",
+      "passage": null,
+      "options": [
+        "یادگیری کارکنان - سازگاری کارکنان - رضایت شغلی",
+        "تنوع شغلی - یادگیری محیطی - یادگیری ضمنی",
+        "توسعه شغلی - تنوع شغلی - کسب درآمد بیشتر",
+        "دانش عملی - جامه عمل - کسب درآمد بیشتر"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.191",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 191,
+      "questionText": "درونی‌سازی (Internalization) در مبحث ضبط دانش تبدیل چه دانشی است و بیانگر کدام مفهوم است؟",
+      "passage": null,
+      "options": [
+        "ضمنی به آشکار - مفهوم تبدیل ساختاریافته",
+        "آشکار به ضمنی - مفهوم سنتی یادگیری",
+        "عملی به غیرعملی - مفهوم داخلی‌سازی دانش",
+        "خارج سازمانی به داخل سازمانی - مفهوم نوآوری و توسعه"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.192",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 192,
+      "questionText": "اثر ساختار سازمانی در اشتراک‌گذاری یا مدیریت دانش در کدام نوع سازمان‌ها به وضوح دیده می‌شود؟",
+      "passage": null,
+      "options": [
+        "با تعدد دپارتمان‌ها یا سطوح مختلف",
+        "دارای ساختار سلسله مراتبی",
+        "غیرمتمرکز",
+        "غیرمسطح"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.193",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 193,
+      "questionText": "کاربرد سیستم GenAID چگونه است؟",
+      "passage": null,
+      "options": [
+        "کارکرد سیستم در صنعت خودرو",
+        "سیستم دانش تشخیصی در صنایع مختلف",
+        "سیستم پیشنهاده تولید در صنایع تولیدی",
+        "کارکرد سیستم سؤال کننده در ارزیابی خدمات پس از فروش"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.194",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 194,
+      "questionText": "اجزای مهم پایه (بنیاد) دانش کدام‌اند؟",
+      "passage": null,
+      "options": [
+        "اشتراک مدیریت دانش - بهبود مدیریت دانش - بازخورد مدیریت دانش",
+        "سیستم‌های مدیریت دانش - فرایند مدیریت دانش - رویه‌های مدیریت دانش",
+        "فناوری‌های مدیریت دانش - مکانیسم مدیریت دانش - زیرساخت مدیریت دانش",
+        "ورودی مدیریت دانش - توسعه فناوری‌های مدیریت دانش - بازخورد مدیریت دانش"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.195",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 195,
+      "questionText": "جامعه عمل (Community of Practice) در موضوع دانش در جوامع عملی به کدام معناست؟",
+      "passage": null,
+      "options": [
+        "گروهی از مدیران با تجربه هستند که در راستای جامعه علمی و عملی در یک سازمان در کنار یکدیگر قرار می‌گیرند.",
+        "به گروهی از دانشمندان و محققان گفته می‌شود که جهت ارائه آخرین دستاوردهای خود در یک همایش جمع می‌شوند.",
+        "گروهی از فعالان خاص سازمانی همانند سرمایه‌گذاران هستند که در راستای اجرای دقیق وظایف سازمان‌ها بر آن‌ها نظارت می‌کنند.",
+        "گروهی ارگانیک و خودسازمان‌یافته از افراد است که از نظر جغرافیایی یا سازمانی پراکنده هستند اما به طور منظم برای بحث در مورد موضوعات مورد علاقه متقابل ارتباط برقرار می‌کنند."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.196",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 196,
+      "questionText": "«دانش نهادینه شده» و «تجربه» مدون شده مستقر در پایگاه داده جزو کدام مورد است؟",
+      "passage": null,
+      "options": [
+        "سرمایه سازمانی",
+        "سرمایه اجتماعی",
+        "سرمایه انسانی",
+        "سرمایه فکری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.197",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 197,
+      "questionText": "نوع دانش یک تکنسین که می‌بایست از طریق علائمی برای تعمیر دستگاه تلویزیون معیوب به دنبال آن باشد به ترتیب جزو کدام مورد است و از چه منظر؟",
+      "passage": null,
+      "options": [
+        "صریح - فنی خاص",
+        "ضمنی - فنی خاص",
+        "عمومی - زمینه‌ای خاص",
+        "رویه‌ای - زمینه‌ای خاص"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.198",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 198,
+      "questionText": "ابزارهای سازمانی یا ساختاری که برای ارتقای مدیریت دانش استفاده می‌شوند چه نام دارد؟",
+      "passage": null,
+      "options": [
+        "مکانیزم‌های مدیریت دانش",
+        "سیستم‌های مدیریت دانش",
+        "زیرساخت مدیریت دانش",
+        "فناوری‌های مدیریت دانش"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.199",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 199,
+      "questionText": "کدام مورد زیر یک تکنیک هوش مصنوعی است که برای تقلید حل مسئله انسان طراحی شده است؟",
+      "passage": null,
+      "options": [
+        "Concept Maps",
+        "Rule-based Systems",
+        "Case-based Reasoning",
+        "Knowledge Capture Systems"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.2",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 2,
+      "questionText": "در یک شرکت ۶۰ درصد از اسناد مالی در ۱۰ روز آخر ماه ثبت می‌شود و ۲۰ درصد ثبت‌های انجام شده اشتباه می‌باشد. اگر احتمال اینکه یکی از سندهای ثبت شده در ۱۰ روز آخر ماه اشتباه ثبت شده باشد ۱۵ درصد باشد احتمال اینکه یک سند اشتباه ثبت شده از اسناد ثبت شده در ۱۰ روز آخر ماه نباشد چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۶۵",
+        "۰/۲۵",
+        "۰/۴۰",
+        "۰/۵۵"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "تخریب خلاق نزد شومپیتر فرایندی است که در آن نوآوری شرکت‌های تازه‌وارد ساختارهای قدیمی بازار را از میان برمی‌دا",
+      "usedCount": 18
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نظریهٔ تکاملی که با اقتصاد تکاملی پیوند دارد، تغییر فناوری و رفتار بنگاه‌ها را فرایندی تدریجی و انتخابی می‌بین",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "سازمان تهاجمی فرصت‌های تازه را پیشاپیش می‌جوید، ساختار خود را برای محیط متغیر بازپیکربندی می‌کند و انعطاف چندل",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "در اصول برنامه‌ریزی مبتنی بر قرآن، فرصت‌گرایی یعنی شکار فرصت پیش از دست رفتن و تهدیدزدایی یعنی دور کردن آسیب پ",
+      "usedCount": 9
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "پیش‌اعلام محصول مشخصات و کاربرد آینده را زودتر آشکار می‌کند تا بازار و رقیبان فرصت سازگاری داشته باشند و عدم ق",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "نگرش فروش بر میل فروشنده و فشار تبلیغی برای فروش محصول موجود تکیه دارد؛ وقتی تبلیغات پی‌درپی قدرت تصمیم واقعی ",
+      "usedCount": 8
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "سازمان دوسوتوان هم‌زمان ساختارهای جدا برای اکتشاف و بهره‌برداری نگه می‌دارد و با سازوکارهای یکپارچه‌سازی دانش ",
+      "usedCount": 6
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_management",
+      "sampleTopic": "مدیریت دانش داده را به اطلاعات تبدیل می‌کند و سپس با ترکیب اطلاعات و دانش موجود، دانش تازه و قابل به‌کارگیری م",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "در هرم مازلو نیازهای پایین‌تر جسمانی و ایمنی و اجتماعی‌اند و نیاز احترام بالاتر از آن‌ها احساس کامیابی و منزلت",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_effectiveness",
+      "sampleTopic": "مدل سبک تصمیم‌گیری راو بر دو محور شیوهٔ تفکر و تحمل ابهام می‌چرخد؛ سبک تحلیلی اطلاعات بیشتری می‌شود و سبک ادرا",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/National_innovation_system",
+      "sampleTopic": "سیاست سیستمی بر پیوند میان بازیگران نظام نوآوری و تقویت تعامل دانشگاه و صنعت و دولت تکیه می‌کند.",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation_ecosystem",
+      "sampleTopic": "بوم مرز نوآوری ناحیهٔ هم‌پوشانی اکوسیستم کسب‌وکار و اکوسیستم دانش است که در آن دانش به ارزش اقتصادی بدل می‌شود",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_government",
+      "sampleTopic": "حکم حکومتی حکمی است که ولی فقیه بر پایهٔ مصلحت و شرایط زمان و آمادگی مردم صادر می‌کند و دامنهٔ آن تابع این زمی",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.elsevier.es/en-revista-tekhne-review-applied-management-350-articulo-an-assessment-diversificationperformance-linkage-an-S1645991113000406",
+      "sampleTopic": "هزینه‌های بوروکراتیک (bureaucratic costs) در تنوع‌سازی از دو راه بالا می‌روند: با زیاد شدن تعداد واحدهای کسب‌و",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.mdpi.com/2071-1050/16/15/6607",
+      "sampleTopic": "ماتریس داخلی و خارجی (Internal-External Matrix) موقعیت سازمان را در نه خانه می‌چیند و خانه‌ها را در سه ناحیه م",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_intelligence",
+      "sampleTopic": "هوشمندی کسب‌وکار مجموعه‌ای از راهکارها و فناوری‌ها برای گردآوری، یکپارچه‌سازی، تحلیل و نمایش داده‌های کسب‌وکار",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Enterprise_resource_planning",
+      "sampleTopic": "سامانه‌های سازمانی، سامانه‌های یکپارچه‌ای هستند که فرایندهای اصلی کسب‌وکار را در سطح کل سازمان به هم پیوند می‌",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.management-square.com/en/glossary/it-master-plan/",
+      "sampleTopic": "برنامه‌ریزی فناوری اطلاعات معمولاً در سه افق انجام می‌شود: افق بلندمدت یا راهبردی که جهت‌گیری کلی را تعیین می‌",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.slideserve.com/basil-nash/lecture-3-title-business-process-types-of-is-tps-mis-dss-and-ess-erp-system-powerpoint-ppt-presentation",
+      "sampleTopic": "معماری اپلیکیشن سازمانی یا سامانه‌های اپلیکیشنی سازمانی، فرایندهایی را خودکار می‌کنند که از مرز یک وظیفه یا یک",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Enterprise_application_integration",
+      "sampleTopic": "معماری اپلیکیشن سازمانی یا سامانه‌های اپلیکیشنی سازمانی، فرایندهایی را خودکار می‌کنند که از مرز یک وظیفه یا یک",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_life_cycle",
+      "sampleTopic": "در چرخهٔ حیات سازمان، مرحلهٔ شکل‌گیری یا تولد با خلاقیت، نوآوری و روحیهٔ کارآفرینی شناخته می‌شود. در مقابل، مر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://mab-online.nl/article/97221/",
+      "sampleTopic": "در چرخهٔ حیات سازمان، مرحلهٔ شکل‌گیری یا تولد با خلاقیت، نوآوری و روحیهٔ کارآفرینی شناخته می‌شود. در مقابل، مر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Database",
+      "sampleTopic": "پایگاه‌های دادهٔ رابطه‌ای در قالب جدول‌های سازمان‌یافته با سطر و ستون و زبان <bdi>SQL</bdi> کار می‌کنند و کنتر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
+      "sampleTopic": "کوکی یک قطعه دادهٔ کوچک است که وب‌سایت در مرورگر کاربر ذخیره می‌کند. این داده می‌تواند شناسهٔ نشست، نشانهٔ احر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.bauer.uh.edu/jaana/class/c336908/tsld005.htm",
+      "sampleTopic": "در کتاب مدیریت سیستم‌های اطلاعاتی لاودون، پنج بُعد اخلاقی عصر اطلاعات چنین نام دارند: حقوق و تعهدات اطلاعاتی، ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.bauer.uh.edu/jaana/class/c336908/tsld006.htm",
+      "sampleTopic": "در کتاب مدیریت سیستم‌های اطلاعاتی لاودون، پنج بُعد اخلاقی عصر اطلاعات چنین نام دارند: حقوق و تعهدات اطلاعاتی، ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chief_security_officer",
+      "sampleTopic": "سمت <bdi>CSO</bdi> یا مدیر ارشد امنیت، مسئولیت کلی سیاست‌ها و برنامه‌های امنیتی سازمان را در برابر خطرهای عملی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Software-defined_storage",
+      "sampleTopic": "ذخیره‌سازی نرم‌افزاری تعریف‌شده یا <bdi>SDS</bdi> اصطلاحی برای نرم‌افزار ذخیره‌سازی داده است که فراهم‌سازی و م",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Edge_computing",
+      "sampleTopic": "محاسبات لبه یا <bdi>Edge Computing</bdi> الگویی توزیع‌شده است که محاسبه و ذخیره‌سازی داده را به نزدیکی منبع دا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Collaborative_software",
+      "sampleTopic": "ماتریس فضا و مکان همکاری را بر پایهٔ هم‌مکانی یا دوربودن اعضا و هم‌زمانی یا ناهم‌زمانی فعالیت‌ها دسته‌بندی می‌",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/User-centered_design",
+      "sampleTopic": "در رویکرد مردم‌محور کاربران در همهٔ مراحل تحلیل و طراحی و اجرا مشارکت می‌کنند و فناوری بر نیاز واقعی آنان سوار",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Qubit",
+      "sampleTopic": "واحد معمولی بیت است که در هر لحظه صفر یا یک است، اما واحد کوانتومی کیوبیت است که برهم‌نهی حالت‌ها را دارد و می",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Master_data",
+      "sampleTopic": "داده‌های مرجع واقعیت‌های پایدار و مشترک سازمان مانند مشتری و محصول و فروشنده و مکان را نگهداری می‌کنند و همهٔ ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tacit_knowledge",
+      "sampleTopic": "دانش ضمنی در ذهن و تجربهٔ فرد نهفته است و به‌صورت شهود و بینش و پیش‌بینی عمل می‌کند و به‌سادگی به متن و قاعده ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SECI_model_of_knowledge_dimensions",
+      "sampleTopic": "درونی‌سازی یعنی تبدیل دانش صریح به دانش ضمنی فرد و این کار بیشتر وقتی رخ می‌دهد که فرد کار را در عمل مشاهده و ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Procedural_knowledge",
+      "sampleTopic": "دانش رویه‌ای دانستنِ چگونگی انجام کار است و بسته به موقعیت هم در ذهن فرد ضمنی می‌ماند و هم در دستورالعمل صریح ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Contingency_plan",
+      "sampleTopic": "برنامه‌ریزی اقتضایی رویدادهای ممکن آینده را پیش‌بینی می‌کند و برای هر وضعیتی نقشهٔ پاسخ مشخص دارد، برخلاف برنا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Web3",
+      "sampleTopic": "وب ۳ نسل هوشمند و معنایی اینترنت است که داده را می‌فهمد، تجربه را برای هر فرد شخصی‌سازی می‌کند و تبلیغات را بر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "در مکتب نئوکلاسیک قیمت در نقطهٔ تقاطع منحنی عرضه و تقاضا تعیین می‌شود و رفتار مصرف‌کننده و بنگاه هر دو در تحلی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sustainable_development",
+      "sampleTopic": "کارآفرینی پایدار می‌کوشد سود اقتصادی را با ارزش اجتماعی و سلامت محیط‌زیست هم‌زمان بسازد، نه اینکه یکی را فدای ",
+      "usedCount": 1
+    }
+  ]
+}
