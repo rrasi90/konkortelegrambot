@@ -3,12 +3,12 @@
   "subject": "accounting",
   "queueBatch": "accounting-05",
   "phase": 3,
-  "remainingFresh": 13,
+  "remainingFresh": 12,
   "slice": [
     0,
     13
   ],
-  "count": 13,
+  "count": 12,
   "items": [
     {
       "id": "q.k1397.237",
@@ -165,28 +165,6 @@
       "currentExplanation": ""
     },
     {
-      "id": "q.k1397.244",
-      "subject": "accounting",
-      "bankFile": "content/questions/bank-official_traced_arshad.json",
-      "examYear": 1397,
-      "bookletQuestionNumber": 244,
-      "questionText": "در یک شرکت تضامنی (الف) دو برابر (ب)، (ج) برابر با (د)، (هـ) نصف (الف) و (الف) نصف (د) سود می‌برد. میزان سود (ج) نسبت به کل سود کدام است؟",
-      "passage": null,
-      "options": [
-        "1/2",
-        "1/4",
-        "1/5",
-        "1/6"
-      ],
-      "bankCorrectOption": 0,
-      "serverCorrectOption": 0,
-      "authoritativeOption1Based": 1,
-      "keyMatch": true,
-      "verificationStatus": "official_key_cited_in_reference",
-      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
-      "currentExplanation": ""
-    },
-    {
       "id": "q.k1397.245",
       "subject": "accounting",
       "bankFile": "content/questions/bank-official_traced_arshad.json",
@@ -299,109 +277,9 @@
   ],
   "referencePool": [
     {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
-      "usedCount": 152
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
-      "usedCount": 122
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
-      "usedCount": 91
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
-      "usedCount": 74
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 70
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
-      "sampleTopic": "دانش مدیریت هم با آموزش نظری و هم با تمرین و انجام کار در عمل آموخته می‌شود.",
-      "usedCount": 70
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Transport",
-      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
-      "usedCount": 50
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
-      "usedCount": 37
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
-      "usedCount": 37
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
-      "usedCount": 36
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
-      "usedCount": 34
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Scientific_management",
-      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
-      "usedCount": 27
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Accounting_equation",
       "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
-      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
-      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
-      "usedCount": 25
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
-      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
-      "usedCount": 25
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Public_finance",
-      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
-      "usedCount": 24
-    },
-    {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 23
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
-      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
       "usedCount": 22
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 20
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 19
     },
     {
       "url": "https://en.wikipedia.org/wiki/Process_costing",
@@ -409,94 +287,184 @@
       "usedCount": 19
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
-      "usedCount": 19
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 16
     },
     {
       "url": "https://en.wikipedia.org/wiki/Inventory",
       "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
-      "usedCount": 18
-    },
-    {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
-      "usedCount": 17
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
       "usedCount": 16
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 13
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
-      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
-      "usedCount": 13
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Government_budget",
-      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
-      "usedCount": 13
-    },
-    {
-      "url": "https://www.epa.gov/ems/what-ems",
-      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
-      "usedCount": 12
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
-      "usedCount": 12
     },
     {
       "url": "https://en.wikipedia.org/wiki/Partnership",
       "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
-      "usedCount": 10
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
-      "usedCount": 10
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
-      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
-      "usedCount": 9
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
-      "usedCount": 9
-    },
-    {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
       "usedCount": 8
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
-      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
-      "usedCount": 7
+      "url": "https://en.wikipedia.org/wiki/Cost_of_goods_sold",
+      "sampleTopic": "سود ناخالص از کسر بهای تمام‌شدهٔ کالای فروخته‌شده از فروش خالص به دست می‌آید و هزینه‌های عملیاتی در محاسبهٔ آن",
+      "usedCount": 4
     },
     {
-      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
-      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
-      "usedCount": 7
+      "url": "https://acct229.com/guides/bad-debts",
+      "sampleTopic": "در روش درصدی از حساب‌های دریافتنی، نخست ماندهٔ لازم ذخیره محاسبه می‌شود و سپس هزینه برابر مبلغی است که ذخیره ر",
+      "usedCount": 3
     },
     {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
-      "usedCount": 7
+      "url": "https://en.wikipedia.org/wiki/Variable_cost",
+      "sampleTopic": "بهای اولیه از مواد مستقیم و دستمزد مستقیم ساخته می‌شود و بهای تبدیل از دستمزد مستقیم و سربار ساخت تشکیل می‌شود",
+      "usedCount": 3
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 7
+      "url": "https://www.accountingcoach.com/terms/D/depreciation",
+      "sampleTopic": "استهلاک، بهای تمام‌شدهٔ دارایی را به شکل نظام‌مند در طول عمر مفید آن به دوره‌های استفاده تخصیص می‌دهد. این فرآ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.accountingcoach.com/inventory-and-cost-of-goods-sold/explanation/4",
+      "sampleTopic": "در سیستم ادواری، بهای تمام‌شدهٔ فروش پایان دوره یک‌جا حساب می‌شود؛ در سیستم دائمی، پس از هر فروش. نتیجهٔ عددی ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.accountingcoach.com/bank-reconciliation/explanation",
+      "sampleTopic": "در تطبیق بانکی، اقلامی که به دفتر شرکت مربوط‌اند ماندهٔ دفاتر را اصلاح می‌کنند؛ چک معوق و اشتباه بانک در صورت‌",
+      "usedCount": 2
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/5-1-compare-and-contrast-job-order-costing-and-process-costing",
+      "sampleTopic": "بهای اولیه از مواد مستقیم و دستمزد مستقیم ساخته می‌شود و بهای تبدیل از دستمزد مستقیم و سربار تولیدی. برابری ای",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Financial_accounting",
+      "sampleTopic": "هزینه‌ها را با معیارهای گوناگون دسته‌بندی می‌کنند. معیار دورهٔ انتفاع به زمان بهره‌مندی از هزینه می‌پردازد و ه",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.accountingcoach.com/accounting-equation/explanation",
+      "sampleTopic": "ترازنامه بر پایهٔ رابطهٔ حسابداری بسته می‌شود: دارایی‌ها برابر بدهی‌ها به‌علاوهٔ حقوق صاحبان سهام. حقوق صاحبان",
+      "usedCount": 1
+    },
+    {
+      "url": "https://accountingbody.com/articles/assertions-and-designing-substantive-procedures",
+      "sampleTopic": "حسابرس خطر را در سطح اظهارنامه می‌سنجد. برای دارایی‌ها و درآمدها خطر بیش‌نمایی و برای بدهی‌ها و هزینه‌ها خطر ک",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/blog/what-is-retained-earnings",
+      "sampleTopic": "سود انباشتهٔ پایان دوره برابر سود انباشتهٔ آغاز دوره به‌علاوهٔ سود خالص منهای سود تقسیمی است. با معلوم بودن سه",
+      "usedCount": 1
+    },
+    {
+      "url": "https://resource.cdn.icai.org/82162bos66211-cp10-u2.pdf",
+      "sampleTopic": "وقتی شریک جدید برای سهم خود بیش از ارزش دفتری می‌پردازد، سرقفلی پدید می‌آید. سرقفلی به نسبت سود و زیان قدیمی ب",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.accountingcoach.com/blog/dividends-in-arrears",
+      "sampleTopic": "سود سهام ممتاز جمع‌شونده هر سال تعلق می‌گیرد، حتی اگر پرداخت نشود. سود معوق سال‌های قبل باید پیش از هر پرداختی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-4-explain-and-demonstrate-the-impact-of-inventory-valuation-errors-on-the-income-statement-and-balance-sheet",
+      "sampleTopic": "خطای موجودی پایان دوره در سال بعد با آغاز دوره جبران می‌شود، اما خطای استهلاک در سود همان سال می‌ماند. اثر هر ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://nscpolteksby.ac.id/ebook/files/Ebook/Accounting/Cost%20Accounting%20(2012)/Chapter18-%20Spoilage-Rework%20and%20Scrap.pdf",
+      "sampleTopic": "ضایعات غیرعادی هزینهٔ همان دوره است و باید به سود و زیان برود. تنها ضایعات عادی بخشی از بهای تولید محسوب می‌شو",
+      "usedCount": 1
+    },
+    {
+      "url": "https://help.sap.com/docs/SAP_S4HANA_CLOUD/3e5fcf2c768746049b5627bd5a42f720/703dde531ed3424de10000000a174cb4.html",
+      "sampleTopic": "هزینهٔ سربار متغیر با حجم فعالیت تغییر می‌کند. روش استهلاک باید هزینه را به میزان استفاده یا تولید گره بزند تا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://uni.sulicihan.edu.krd/qa/user_upload/lecture_materials/6563976a0b91c1701025642.pdf",
+      "sampleTopic": "مبالغ ثبت‌شده در کار در جریان، بهای کار انجام‌شده است، نه بهای کامل واحد. مواد صد درصد کامل شده، پس مبلغ مواد ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/4-4-compute-a-predetermined-overhead-rate-and-apply-overhead-to-production",
+      "sampleTopic": "در هزینه‌یابی سفارش کار، بهای سفارش از مواد مستقیم، دستمزد مستقیم و سربار جذب‌شده ساخته می‌شود. سود ۶۰ درصد نس",
+      "usedCount": 1
+    },
+    {
+      "url": "https://ecampusontario.pressbooks.pub/fundamentalsofbusinessmath/chapter/section-4-2-markup",
+      "sampleTopic": "در هزینه‌یابی سفارش کار، بهای سفارش از مواد مستقیم، دستمزد مستقیم و سربار جذب‌شده ساخته می‌شود. سود ۶۰ درصد نس",
+      "usedCount": 1
+    },
+    {
+      "url": "https://ucincinnatipress.pressbooks.pub/principlesaccounting/chapter/budgeting",
+      "sampleTopic": "بودجهٔ جامع از بودجهٔ فروش آغاز می‌شود، چون همهٔ بودجه‌های دیگر به حجم فروش پیش‌بینی‌شده وابسته‌اند.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://understandingaccounting.org/concepts/accounts-receivable",
+      "sampleTopic": "ماندهٔ حساب‌های دریافتنی از رابطهٔ گردش آن به دست می‌آید: ماندهٔ آغاز به‌علاوهٔ فروش نسیه منهای وصولی و منهای ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://math.libretexts.org/Bookshelves/Applied_Mathematics/Applied_Finite_Mathematics_(Sekhon_and_Bloom)/06%3A_Mathematics_of_Finance/6.01%3A_Simple_Interest_and_Discount",
+      "sampleTopic": "در تنزیل سفته، بانک بهرهٔ مدت باقی‌مانده تا سررسید را از مبلغ اسمی کسر می‌کند و باقی را می‌پردازد.",
+      "usedCount": 1
+    },
+    {
+      "url": "http://www.csun.edu/acct350/pdfs/ACCT351notesS11ch5.pdf",
+      "sampleTopic": "اصل تحقق درآمد دو شرط دارد: کار لازم برای کسب درآمد انجام شده باشد و دریافت وجه آن به‌احتمال بالا ممکن باشد.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/14-2-analyze-and-record-transactions-for-the-issuance-and-repurchase-of-stock",
+      "sampleTopic": "فروش سهام بالاتر از ارزش اسمی، سرمایهٔ ثبت‌شده را به اندازهٔ ارزش اسمی و صرف سهام را به اندازهٔ مازاد افزایش م",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Depreciation",
+      "sampleTopic": "هزینهٔ استهلاک یک دارایی مشترک بر پایهٔ سطح استفاده به بخش تولیدی و اداری تقسیم می‌شود. سهم تولید به بهای تمام",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_costing",
+      "sampleTopic": "بهای تمام شدهٔ کالای ساخته شده شامل مواد مستقیم، دستمزد مستقیم و سربار تولید است. هزینه‌های فروش و ضمانت پس از",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "sampleTopic": "روش غیرمستقیم از سود عملیاتی آغاز می‌شود و هزینهٔ غیرنقدی را می‌افزاید و تغییر سرمایهٔ در گردش را تعدیل می‌کند",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ متغیر با تغییر سطح فعالیت تغییر می‌کند، اما سهم هر واحد از آن در دامنهٔ مربوط ثابت می‌ماند.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Current_asset",
+      "sampleTopic": "دارایی جاری به سرعت به نقد تبدیل می‌شود یا در چرخهٔ عادی عملیات مصرف می‌شود، ولی حق امتیاز دارایی نامشهود و بل",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Going_concern",
+      "sampleTopic": "تداوم فعالیت یعنی فرض بر این است که واحد تجاری در آیندهٔ قابل پیش‌بینی به کار خود ادامه می‌دهد و نه فروخته می‌",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Break-even_point",
+      "sampleTopic": "در نقطهٔ سربه‌سر، حاشیهٔ فروش هر واحد دقیقاً هزینه‌های ثابت کل را پوشش می‌دهد و سود صفر می‌شود.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joint_cost",
+      "sampleTopic": "محصولات مشترک تا نقطه‌ای مشترک با هم تولید می‌شوند و هزینه‌های مشترک آن مرحله پیش از جدا شدن محصولات پدید می‌آ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounts_receivable",
+      "sampleTopic": "در روش ذخیره، هزینهٔ مطالبات مشکوک‌الوصول به حساب ذخیره بستانکار می‌شود و ماندهٔ ناخالص حساب دریافتنی فقط با ف",
+      "usedCount": 1
     }
   ]
 }

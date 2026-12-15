@@ -1,111 +1,138 @@
 {
-  "checkedAt": "2026-12-14T11:19:32.468Z",
+  "checkedAt": "2026-12-15T22:09:40.805Z",
   "draftRows": 11,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 11,
-  "urlsOk": 11,
+  "uniqueUrls": 14,
+  "urlsOk": 14,
   "urlsFailed": 0,
-  "urlCheckMs": 3466,
+  "urlCheckMs": 4859,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Average_speed",
+      "url": "https://en.wikipedia.org/wiki/Business_intelligence",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 45070,
-      "title": "Speed - Wikipedia"
+      "textLen": 56803,
+      "title": "Business intelligence - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+      "url": "https://en.wikipedia.org/wiki/Enterprise_resource_planning",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 46591,
-      "title": "Chi-squared test - Wikipedia"
+      "textLen": 70254,
+      "title": "Enterprise resource planning - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Structuration_theory",
+      "url": "https://www.management-square.com/en/glossary/it-master-plan/",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 75893,
-      "title": "Structuration theory - Wikipedia"
+      "textLen": 22398,
+      "title": "IT master plan: definition, content and horizons | Management Square"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Environmental_scanning",
+      "url": "https://www.slideserve.com/basil-nash/lecture-3-title-business-process-types-of-is-tps-mis-dss-and-ess-erp-system-powerpoint-ppt-presentation",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 41535,
-      "title": "Market environment - Wikipedia"
+      "textLen": 61228,
+      "title": "PPT - Lecture 3 Title: Business Process Types of IS: TPS, MIS, DSS, and ESS ERP System | Free Download - ID: 7014529"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Motivation",
+      "url": "https://en.wikipedia.org/wiki/Enterprise_application_integration",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 132507,
-      "title": "Motivation - Wikipedia"
+      "textLen": 39050,
+      "title": "Enterprise application integration - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Sociotechnical_system",
+      "url": "https://en.wikipedia.org/wiki/Organizational_life_cycle",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 68856,
-      "title": "Sociotechnical system - Wikipedia"
+      "textLen": 49650,
+      "title": "Organizational life cycle - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/DIKW_pyramid",
+      "url": "https://mab-online.nl/article/97221/",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 57340,
-      "title": "DIKW pyramid - Wikipedia"
+      "textLen": 21893,
+      "title": "Organizational life cycles and management control systems design"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Decision_support_system",
+      "url": "https://en.wikipedia.org/wiki/Database",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 54645,
-      "title": "Decision support system - Wikipedia"
+      "textLen": 110297,
+      "title": "Database - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/90-90_rule",
+      "url": "https://en.wikipedia.org/wiki/HTTP_cookie",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 17217,
-      "title": "Ninety–ninety rule - Wikipedia"
+      "textLen": 107699,
+      "title": "HTTP cookie - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/ACID",
+      "url": "https://www.bauer.uh.edu/jaana/class/c336908/tsld005.htm",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 38975,
-      "title": "ACID - Wikipedia"
+      "textLen": 781,
+      "title": "Five Moral Dimensions of the Information Age"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+      "url": "https://www.bauer.uh.edu/jaana/class/c336908/tsld006.htm",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 110447,
-      "title": "Amazon Web Services - Wikipedia"
+      "textLen": 530,
+      "title": "Five Moral Dimensions of the Information Age"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chief_security_officer",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26838,
+      "title": "Chief security officer - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Software-defined_storage",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33042,
+      "title": "Software-defined storage - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Edge_computing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44909,
+      "title": "Edge computing - Wikipedia"
     }
   ]
 }

@@ -1,30 +1,39 @@
 {
-  "checkedAt": "2026-12-14T12:31:12.049Z",
+  "checkedAt": "2026-12-15T22:09:33.826Z",
   "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 5,
-  "urlsOk": 5,
+  "uniqueUrls": 11,
+  "urlsOk": 11,
   "urlsFailed": 0,
-  "urlCheckMs": 1052,
+  "urlCheckMs": 4755,
   "urlResults": [
     {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "url": "https://www.accountingcoach.com/inventory-and-cost-of-goods-sold/explanation/4",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 23345,
-      "title": "Process costing - Wikipedia"
+      "textLen": 213526,
+      "title": "Inventory and Cost of Goods Sold: In-Depth Explanation with Examples | AccountingCoach"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "url": "https://www.accountingcoach.com/blog/what-is-lifo",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 66414,
-      "title": "Inventory - Wikipedia"
+      "textLen": 99233,
+      "title": "What is LIFO?"
+    },
+    {
+      "url": "https://sarayehesabdar.ir/closing-the-document/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 311580,
+      "title": "تراز اختتامیه | بستن حساب های موقت | بستن حساب های دائمی"
     },
     {
       "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
@@ -36,22 +45,67 @@
       "title": "Adjusting Entries: In-Depth Explanation with Examples | AccountingCoach"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "url": "https://www.accountingcoach.com/terms/N/notes-receivable",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 21406,
-      "title": "Accounting equation - Wikipedia"
+      "textLen": 94525,
+      "title": "notes receivable definition and meaning | AccountingCoach"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "url": "https://www.accountingcoach.com/blog/what-is-notes-receivable",
       "ok": true,
       "status": 200,
       "contentType": "text/html",
       "isPdf": false,
-      "textLen": 57368,
-      "title": "Partnership - Wikipedia"
+      "textLen": 98029,
+      "title": "What is notes receivable?"
+    },
+    {
+      "url": "https://www.accountingcoach.com/stockholders-equity/explanation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 233106,
+      "title": "Stockholders' Equity: In-Depth Explanation with Examples | AccountingCoach"
+    },
+    {
+      "url": "https://www.accountingtools.com/articles/abnormal-spoilage",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 63668,
+      "title": "Abnormal spoilage definition &mdash; AccountingTools"
+    },
+    {
+      "url": "https://www.accountingcoach.com/blog/what-is-a-fixed-cost",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 99537,
+      "title": "What is a fixed cost?"
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/5-1-compare-and-contrast-job-order-costing-and-process-costing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 191866,
+      "title": "5.1 Compare and Contrast Job Order Costing and Process Costing - Principles of Accounting, Volume 2: Managerial Accounti"
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/4-4-compute-a-predetermined-overhead-rate-and-apply-overhead-to-production",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 173298,
+      "title": "4.4 Compute a Predetermined Overhead Rate and Apply Overhead to Production - Principles of Accounting, Volume 2: Manager"
     }
   ]
 }

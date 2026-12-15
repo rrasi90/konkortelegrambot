@@ -1,18 +1,22 @@
 {
   "batchId": "exp-2026-12-14-accounting-05a",
-  "reviewedAt": "2026-12-13",
-  "reviewer": "coordinator-independent-review-20261213",
-  "method": "تطبیق کلید رسمی سرور، پیش‌چک ساختاری/HTTP صفرخطا و لینت فارسی صفرخطا؛ حل کور نویسندهٔ مستقل و بازبینی هماهنگ‌کننده",
+  "reviewedAt": "2026-12-15",
+  "reviewer": "coordinator-independent-review-20261216",
+  "method": "تطبیق کلید رسمی سرور، پیش‌چک ساختاری و HTTP صفرخطا و بازبینی مستقل ردیف‌ها؛ نویسنده و بازبین جدا.",
   "totalReviewed": 12,
   "approved": 12,
   "rejected": 0,
   "checkedSources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "url": "https://www.accountingcoach.com/inventory-and-cost-of-goods-sold/explanation/4",
       "opened": true
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "url": "https://www.accountingcoach.com/blog/what-is-lifo",
+      "opened": true
+    },
+    {
+      "url": "https://sarayehesabdar.ir/closing-the-document/",
       "opened": true
     },
     {
@@ -20,11 +24,31 @@
       "opened": true
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "url": "https://www.accountingcoach.com/terms/N/notes-receivable",
       "opened": true
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "url": "https://www.accountingcoach.com/blog/what-is-notes-receivable",
+      "opened": true
+    },
+    {
+      "url": "https://www.accountingcoach.com/stockholders-equity/explanation",
+      "opened": true
+    },
+    {
+      "url": "https://www.accountingtools.com/articles/abnormal-spoilage",
+      "opened": true
+    },
+    {
+      "url": "https://www.accountingcoach.com/blog/what-is-a-fixed-cost",
+      "opened": true
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/5-1-compare-and-contrast-job-order-costing-and-process-costing",
+      "opened": true
+    },
+    {
+      "url": "https://openstax.org/books/principles-managerial-accounting/pages/4-4-compute-a-predetermined-overhead-rate-and-apply-overhead-to-production",
       "opened": true
     }
   ]

@@ -3,57 +3,13 @@
   "subject": "phd_specialized",
   "queueBatch": "phd_specialized-01",
   "phase": 3,
-  "remainingFresh": 14,
+  "remainingFresh": 12,
   "slice": [
     0,
     13
   ],
-  "count": 13,
+  "count": 12,
   "items": [
-    {
-      "id": "q.phd2162.1403.620C.13",
-      "subject": "phd_specialized",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1403,
-      "bookletQuestionNumber": 13,
-      "questionText": "«پیشی گرفتن رقبا» و «انحراف از برنامه تنظیم شده» به ترتیب جزو کدام روش‌های رسمی مسئله‌یابی است؟",
-      "passage": null,
-      "options": [
-        "مستقیم - غیرمستقیم",
-        "غیرمستقیم - مستقیم",
-        "مستقیم - مستقیم",
-        "غیرمستقیم - غیرمستقیم"
-      ],
-      "bankCorrectOption": 2,
-      "serverCorrectOption": 2,
-      "authoritativeOption1Based": 3,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
-    {
-      "id": "q.phd2162.1403.620C.14",
-      "subject": "phd_specialized",
-      "bankFile": "content/questions/bank-official_traced_phd.json",
-      "examYear": 1403,
-      "bookletQuestionNumber": 14,
-      "questionText": "«پراکندگی جغرافیایی» و «هیئت مدیره تلفیقی» به ترتیب جزء کدام استراتژی‌های مدیریت محیط هستند؟",
-      "passage": null,
-      "options": [
-        "خارجی - داخلی",
-        "داخلی - داخلی",
-        "خارجی - خارجی",
-        "داخلی - خارجی"
-      ],
-      "bankCorrectOption": 3,
-      "serverCorrectOption": 3,
-      "authoritativeOption1Based": 4,
-      "keyMatch": true,
-      "verificationStatus": "transcribed_pending_key_review",
-      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
-      "currentExplanation": ""
-    },
     {
       "id": "q.phd2162.1403.620C.166",
       "subject": "phd_specialized",
@@ -295,208 +251,230 @@
       "verificationStatus": "transcribed_pending_key_review",
       "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۷۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
       "currentExplanation": ""
+    },
+    {
+      "id": "q.phd2162.1403.620C.176",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 176,
+      "questionText": "محاسبات لبه (Edge Computing) چیست؟",
+      "passage": null,
+      "options": [
+        "روشی در محاسبات سرورهای محلی جهت قرار دادن داده‌ها بر روی لبه شبکه",
+        "بهره‌گیری از لبه شبکه محاسبات محلی و شبکه‌های توزیع شده جهت تأمین امنیت",
+        "مدیریت محاسبات به صورت توزیع شده و در سراسر شبکه‌های کامپیوتری و حجم زیاد داده",
+        "روشی در محاسبات ابری با انجام برخی پردازش داده‌ها بر روی مجموعه‌ای از سرورهای مرتبط در لبه شبکه در نزدیکی منبع داده"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۷۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": ""
     }
   ],
   "referencePool": [
     {
-      "url": "https://en.wikipedia.org/wiki/English_grammar",
-      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
-      "usedCount": 152
-    },
-    {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
-      "usedCount": 122
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
-      "usedCount": 91
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing_management",
-      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
-      "usedCount": 74
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
-      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
-      "usedCount": 70
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
-      "sampleTopic": "دانش مدیریت هم با آموزش نظری و هم با تمرین و انجام کار در عمل آموخته می‌شود.",
-      "usedCount": 70
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Transport",
-      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
-      "usedCount": 50
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Innovation",
-      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
-      "usedCount": 37
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Linear_programming",
-      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
-      "usedCount": 37
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Marketing",
-      "sampleTopic": "بازار سازمانی با بازار مصرف‌کننده در ساختار بازار و ماهیت تقاضا و شمار و رفتار خریداران تفاوت دارد و تقاضای سا",
-      "usedCount": 36
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
-      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
-      "usedCount": 34
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Scientific_management",
-      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
-      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
-      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
-      "usedCount": 27
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
-      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
-      "usedCount": 25
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
-      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
-      "usedCount": 25
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Public_finance",
-      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
-      "usedCount": 24
-    },
-    {
-      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
-      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
-      "usedCount": 23
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
-      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
-      "usedCount": 22
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
-      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
-      "usedCount": 20
-    },
-    {
-      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
-      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
-      "usedCount": 19
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
-      "usedCount": 19
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Systems_theory",
-      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
-      "usedCount": 19
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Inventory",
-      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "sampleTopic": "تخریب خلاق نزد شومپیتر فرایندی است که در آن نوآوری شرکت‌های تازه‌وارد ساختارهای قدیمی بازار را از میان برمی‌دا",
       "usedCount": 18
     },
     {
-      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
-      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
-      "usedCount": 17
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Production_planning",
-      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "نظریهٔ تکاملی که با اقتصاد تکاملی پیوند دارد، تغییر فناوری و رفتار بنگاه‌ها را فرایندی تدریجی و انتخابی می‌بین",
       "usedCount": 16
     },
     {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
-      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
-      "usedCount": 13
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "سازمان تهاجمی فرصت‌های تازه را پیشاپیش می‌جوید، ساختار خود را برای محیط متغیر بازپیکربندی می‌کند و انعطاف چندل",
+      "usedCount": 15
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
-      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
-      "usedCount": 13
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Government_budget",
-      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
-      "usedCount": 13
-    },
-    {
-      "url": "https://www.epa.gov/ems/what-ems",
-      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
-      "usedCount": 12
-    },
-    {
-      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
-      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
-      "usedCount": 12
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Partnership",
-      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
-      "usedCount": 10
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
-      "usedCount": 10
-    },
-    {
-      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
-      "sampleTopic": "توزیع پواسون شمار رخدادهای نادر و مستقل را در یک بازه می‌شمارد و احتمال هر شمار با رابطهٔ <bdi dir=ltr>P(X=k) ",
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "در اصول برنامه‌ریزی مبتنی بر قرآن، فرصت‌گرایی یعنی شکار فرصت پیش از دست رفتن و تهدیدزدایی یعنی دور کردن آسیب پ",
       "usedCount": 9
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Publishing",
-      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
-      "usedCount": 9
-    },
-    {
-      "url": "https://analystprep.com/blog/beta-and-capm",
-      "sampleTopic": "بتا برابر همبستگی بازده دارایی با بازار ضربدر نسبت انحراف معیار دارایی به انحراف معیار بازار است. با معلوم بود",
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "پیش‌اعلام محصول مشخصات و کاربرد آینده را زودتر آشکار می‌کند تا بازار و رقیبان فرصت سازگاری داشته باشند و عدم ق",
       "usedCount": 8
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Critical_chain_project_management",
-      "sampleTopic": "قلاب هدف در متن این است که <bdi>CCPM</bdi> به‌عنوان کاربرد نظریهٔ محدودیت‌ها در پروژه، جریان پروژه‌ها را بیشتر",
-      "usedCount": 7
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "نگرش فروش بر میل فروشنده و فشار تبلیغی برای فروش محصول موجود تکیه دارد؛ وقتی تبلیغات پی‌درپی قدرت تصمیم واقعی ",
+      "usedCount": 8
     },
     {
-      "url": "https://riskhub.org/blogs/capm-and-market-risk-modeling",
-      "sampleTopic": "واریانس پرتفوی از بخش سیستماتیک و بخش غیرسیستماتیک ساخته می‌شود. بخش غیرسیستماتیک از باقی‌مانده‌های مدل عاملی ",
-      "usedCount": 7
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "سازمان دوسوتوان هم‌زمان ساختارهای جدا برای اکتشاف و بهره‌برداری نگه می‌دارد و با سازوکارهای یکپارچه‌سازی دانش ",
+      "usedCount": 6
     },
     {
-      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
-      "sampleTopic": "دیرش با سررسید بالا می‌رود، با کوپن بیشتر و با بازده تا سررسید بالاتر پایین می‌آید. نرخ رشد دیرش نسبت به سررسی",
-      "usedCount": 7
+      "url": "https://en.wikipedia.org/wiki/Knowledge_management",
+      "sampleTopic": "مدیریت دانش داده را به اطلاعات تبدیل می‌کند و سپس با ترکیب اطلاعات و دانش موجود، دانش تازه و قابل به‌کارگیری م",
+      "usedCount": 4
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Net_present_value",
-      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
-      "usedCount": 7
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "در هرم مازلو نیازهای پایین‌تر جسمانی و ایمنی و اجتماعی‌اند و نیاز احترام بالاتر از آن‌ها احساس کامیابی و منزلت",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_effectiveness",
+      "sampleTopic": "مدل سبک تصمیم‌گیری راو بر دو محور شیوهٔ تفکر و تحمل ابهام می‌چرخد؛ سبک تحلیلی اطلاعات بیشتری می‌شود و سبک ادرا",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/National_innovation_system",
+      "sampleTopic": "سیاست سیستمی بر پیوند میان بازیگران نظام نوآوری و تقویت تعامل دانشگاه و صنعت و دولت تکیه می‌کند.",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation_ecosystem",
+      "sampleTopic": "بوم مرز نوآوری ناحیهٔ هم‌پوشانی اکوسیستم کسب‌وکار و اکوسیستم دانش است که در آن دانش به ارزش اقتصادی بدل می‌شود",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_government",
+      "sampleTopic": "حکم حکومتی حکمی است که ولی فقیه بر پایهٔ مصلحت و شرایط زمان و آمادگی مردم صادر می‌کند و دامنهٔ آن تابع این زمی",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.elsevier.es/en-revista-tekhne-review-applied-management-350-articulo-an-assessment-diversificationperformance-linkage-an-S1645991113000406",
+      "sampleTopic": "هزینه‌های بوروکراتیک (bureaucratic costs) در تنوع‌سازی از دو راه بالا می‌روند: با زیاد شدن تعداد واحدهای کسب‌و",
+      "usedCount": 1
+    },
+    {
+      "url": "https://www.mdpi.com/2071-1050/16/15/6607",
+      "sampleTopic": "ماتریس داخلی و خارجی (Internal-External Matrix) موقعیت سازمان را در نه خانه می‌چیند و خانه‌ها را در سه ناحیه م",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Average_speed",
+      "sampleTopic": "سرعت متوسط کل، مسافت کل تقسیم بر زمان کل است؛ برای بخش‌های هم‌مسافت باید زمان هر بخش را با سرعت آن بخش حساب کر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+      "sampleTopic": "در آزمون نیکویی برازش کای‌دو با احتمال موفقیت نیم، فراوانی مورد انتظار هر دو پیامد در ۱۰۰ پرتاب برابر ۵۰ است و",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Structuration_theory",
+      "sampleTopic": "نظریهٔ ساختاردهی گیدنز می‌گوید ساختارهای اجتماعی هم بر کنش افراد اثر می‌گذارند و هم با استمرار کنش‌های معمول آ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Environmental_scanning",
+      "sampleTopic": "پویش محیطی یعنی رصد و غربال‌کردن نظام‌مند محیط برای یافتن نشانه‌های تغییر و روندهای نوظهور، پیش از آن‌که اثر ک",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Motivation",
+      "sampleTopic": "نظریه‌های فرایندی چگونگی انگیزش را توضیح می‌دهند، مثل این‌که فرد چگونه علت رفتار را اسناد می‌دهد یا عدالت را د",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sociotechnical_system",
+      "sampleTopic": "گروه‌های کاری مستقل با این ایده پدید آمدند که طراحی کار باید هم‌زمان بُعد اجتماعی و بُعد فنی را بهبود دهد تا ه",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DIKW_pyramid",
+      "sampleTopic": "در هرم داده، اطلاعات، دانش و خرد، اطلاعات داده‌ای سازمان‌یافته و معنادار است که به پرسش‌های چه‌کس، چه‌چیز، کجا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Decision_support_system",
+      "sampleTopic": "سامانهٔ پشتیبان تصمیم با مدل‌ها، داده‌ها و امکان سناریوسازی، اطلاعات را به دانش کاربردی برای تصمیم‌گیری تبدیل ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/90-90_rule",
+      "sampleTopic": "قاعدهٔ ۹۰/۹۰ در مدیریت داده می‌گوید بیشتر داده‌ها مدت کوتاهی پس از تولید، ارزش کاربردی خود را از دست می‌دهند و",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/ACID",
+      "sampleTopic": "در ویژگی‌های <bdi>ACID</bdi>، اتمی‌بودن یعنی همهٔ مراحل یک تراکنش یک واحد تغییرناپذیرند؛ اگر بخشی ناتمام بماند",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Amazon_Web_Services",
+      "sampleTopic": "خدمات وب آمازون مجموعه‌ای از خدمات ابری است که محاسبه، شبکه، پایگاه داده، مدیریت حساب، تحلیل و ذخیره‌سازی داده",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Collaborative_software",
+      "sampleTopic": "ماتریس فضا و مکان همکاری را بر پایهٔ هم‌مکانی یا دوربودن اعضا و هم‌زمانی یا ناهم‌زمانی فعالیت‌ها دسته‌بندی می‌",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/User-centered_design",
+      "sampleTopic": "در رویکرد مردم‌محور کاربران در همهٔ مراحل تحلیل و طراحی و اجرا مشارکت می‌کنند و فناوری بر نیاز واقعی آنان سوار",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Qubit",
+      "sampleTopic": "واحد معمولی بیت است که در هر لحظه صفر یا یک است، اما واحد کوانتومی کیوبیت است که برهم‌نهی حالت‌ها را دارد و می",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Master_data",
+      "sampleTopic": "داده‌های مرجع واقعیت‌های پایدار و مشترک سازمان مانند مشتری و محصول و فروشنده و مکان را نگهداری می‌کنند و همهٔ ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tacit_knowledge",
+      "sampleTopic": "دانش ضمنی در ذهن و تجربهٔ فرد نهفته است و به‌صورت شهود و بینش و پیش‌بینی عمل می‌کند و به‌سادگی به متن و قاعده ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SECI_model_of_knowledge_dimensions",
+      "sampleTopic": "درونی‌سازی یعنی تبدیل دانش صریح به دانش ضمنی فرد و این کار بیشتر وقتی رخ می‌دهد که فرد کار را در عمل مشاهده و ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Procedural_knowledge",
+      "sampleTopic": "دانش رویه‌ای دانستنِ چگونگی انجام کار است و بسته به موقعیت هم در ذهن فرد ضمنی می‌ماند و هم در دستورالعمل صریح ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Contingency_plan",
+      "sampleTopic": "برنامه‌ریزی اقتضایی رویدادهای ممکن آینده را پیش‌بینی می‌کند و برای هر وضعیتی نقشهٔ پاسخ مشخص دارد، برخلاف برنا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Web3",
+      "sampleTopic": "وب ۳ نسل هوشمند و معنایی اینترنت است که داده را می‌فهمد، تجربه را برای هر فرد شخصی‌سازی می‌کند و تبلیغات را بر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "در مکتب نئوکلاسیک قیمت در نقطهٔ تقاطع منحنی عرضه و تقاضا تعیین می‌شود و رفتار مصرف‌کننده و بنگاه هر دو در تحلی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sustainable_development",
+      "sampleTopic": "کارآفرینی پایدار می‌کوشد سود اقتصادی را با ارزش اجتماعی و سلامت محیط‌زیست هم‌زمان بسازد، نه اینکه یکی را فدای ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Isoquant",
+      "sampleTopic": "نوآوری فناوری بهره‌وری هر واحد نهاده را بالا می‌برد؛ با همان ترکیب نهاده‌ها ستانده بیشتری به دست می‌آید و بنگا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "sampleTopic": "میانگین و واریانس هر دو برابر چهار است و این برابری نشانهٔ توزیع پواسون است؛ در پواسون امید ریاضی و واریانس هر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Continuous_uniform_distribution",
+      "sampleTopic": "تابع توزیع در کمترین نقطهٔ دامنه از صفر آغاز می‌شود؛ پس مقدار کمینه جایی است که عبارت توزیع صفر شود و پیش از آ",
+      "usedCount": 1
     }
   ]
 }
