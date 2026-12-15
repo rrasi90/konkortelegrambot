@@ -1,0 +1,480 @@
+{
+  "batchId": "exp-2026-12-16-production-02a",
+  "subject": "production",
+  "queueBatch": "production-02",
+  "phase": 3,
+  "remainingFresh": 12,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.k1392.228",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 228,
+      "questionText": "در تعیین تجهیزات لازم برای ساخت قطعات کدام مورد ضروری نیست؟",
+      "passage": null,
+      "options": [
+        "محل ساخت",
+        "روش ساخت",
+        "توالی گام‌های تولید و مونتاژ",
+        "مشخصات دقیق اجزای محصول"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.229",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 229,
+      "questionText": "یک جواهرفروش سه تیپ سنگ قیمتی خود را در سه کلاس A، B و C به شرح زیر طبقه‌بندی کرده است (کلاس A: سنگ قیمتی مانند الماس | کلاس B: سنگ‌های نیمه‌قیمتی مانند فیروزه | کلاس C: سنگ‌های کم‌قیمت مانند یشم). در صورتی که وی بخواهد بهترین روش سفارش‌دهی سنگ‌های قیمتی کلاس A را انجام دهد کدام روش سفارش‌دهی باید انتخاب شود؟",
+      "passage": null,
+      "options": [
+        "سفارش‌دهی بر اساس نقطه سفارش مجدد",
+        "سفارش‌دهی بازتکمیلی",
+        "سفارش‌دهی ثابت",
+        "سفارش‌دهی متغیر"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.230",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 230,
+      "questionText": "از کدام تکنیک می‌توان برای طراحی فرآیند تولید استفاده کرد؟",
+      "passage": null,
+      "options": [
+        "نمودار گانت",
+        "نمودارهای هندسی چندگانه",
+        "نمودار علت و معلول",
+        "نمودار جریان کار و آنالیز ماتریس بارکاری ماشین‌آلات"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.231",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 231,
+      "questionText": "چه نوع رابطه‌ای با بازار در یک سیستم تولید به هنگام وجود دارد؟",
+      "passage": null,
+      "options": [
+        "تولید بر اساس نیاز بازار و سفارش",
+        "طراحی و مهندسی بر اساس سفارش",
+        "مونتاژ بر اساس نیاز بازار",
+        "فروش از انبار"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.233",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 233,
+      "questionText": "در یک داروخانه ۵۰۰۰ قلم دارو به صورت زیر در سه کلاس A، B و C طبقه‌بندی شده‌اند (کلاس A = ۵۰۰ قلم دارو، کلاس B = ۱۵۰۰ قلم دارو، کلاس C = ۳۰۰۰ قلم دارو). در صورتی که صاحب داروخانه بخواهد اقلام کلاس A را به صورت منظم و ماهانه (۲۰ روز کاری) شمارش نماید، اقلام کلاس B را به صورت سه‌ماهه (۶۰ روز کاری) شمارش کند و اقلام کلاس C را به صورت شش‌ماهه (۱۵۰ روز کاری) شمارش کند کلاً در هر روز چند قلم دارو باید شمارش شود؟",
+      "passage": null,
+      "options": [
+        "۷۰",
+        "۶۰",
+        "۶۵",
+        "۷۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.234",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 234,
+      "questionText": "با افزایش تعداد مراکز توزیع در سطح خدمات چه تغییری اتفاق می‌افتد؟",
+      "passage": null,
+      "options": [
+        "همچنان روند افزایش خود را حفظ می‌کند ولی نرخ افزایش کمتر می‌شود.",
+        "ابتدا افزایش سپس کاهش می‌یابد.",
+        "ابتدا کاهش سپس افزایش می‌یابد.",
+        "تغییری در نرخ افزایش روی نمی‌دهد."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.235",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 235,
+      "questionText": "برای تعیین اینکه کدام فعالیت در پروژه نیاز به فشرده‌سازی ندارد کدام مورد ضروری نیست؟",
+      "passage": null,
+      "options": [
+        "زمان‌های مسیر بحرانی",
+        "کوتاه‌ترین زمان ممکن فعالیت",
+        "هزینه‌های فعالیت عادی یا مورد انتظار",
+        "زمان فعالیت عادی یا مورد انتظار"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.237",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 237,
+      "questionText": "جدول زیر نشان‌دهنده زمان‌های پردازش و توالی انجام وظایفی است که بر روی یک خط مونتاژ انجام می‌شوند (A: 1 دقیقه، بدون پیش‌نیاز | B: 1 دقیقه، پس از A | C: 2 دقیقه، پس از B | D: 1 دقیقه، پس از B | E: 3 دقیقه، پس از C/D | F: 1 دقیقه، پس از A | G: 1 دقیقه، پس از F | H: 2 دقیقه، پس از G | I: 2 دقیقه، پس از E/H). در صورتی که سیکل تولید را کمترین زمان ممکنه در نظر بگیریم حداقل ایستگاه‌های کاری مورد نیاز چه تعداد خواهد بود؟",
+      "passage": null,
+      "options": [
+        "۳",
+        "۴",
+        "۵",
+        "۶"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1392.240",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 240,
+      "questionText": "در سیستم تولید به هنگام کدام زمان در محاسبه زمان انتظار (LT) برای ساخت یک محصول به سمت صفر گرایش پیدا می‌کند؟",
+      "passage": null,
+      "options": [
+        "تعویض قالب‌ها و قطعات و ابزارآلات ماشین",
+        "پردازش محصول",
+        "حمل محصول",
+        "انبارسازی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.172",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 172,
+      "questionText": "پیش‌بینی فروش چهار ماه آینده یک محصول به شرح جدول زیر است (ماه ۱: ۸۰۰، ماه ۲: ۹۰۰، ماه ۳: ۱۰۰۰، ماه ۴: ۷۰۰ واحد). در صورتی که بخواهیم از برنامه‌ریزی تولید ثابت ماهانه استفاده کنیم روزانه حداقل چه تعداد از این محصول باید تولید شود (MCP) تا در هیچ دوره با کمبود مواجه نشویم؟ (هر ماه را ۲۵ روز کاری در نظر بگیرید)",
+      "passage": null,
+      "options": [
+        "۳۲",
+        "۳۴",
+        "۳۶",
+        "۳۸"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.173",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 173,
+      "questionText": "اگر P نرخ خروجی یک فرایند تولیدی، Q نرخ ضایعات و P_g قطعات سالم باشد کدام رابطه صحیح است؟",
+      "passage": null,
+      "options": [
+        "P = P_g / (1 - Q)",
+        "P_g = P / (1 - Q)",
+        "P_g = P - Q(1 - P)",
+        "P = P_g + Q(P)"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.174",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 174,
+      "questionText": "در کدام مرحله از فرایند طراحی محصول مهندسین طراح مشخصات عملکردی محصول را به مشخصات فنی تبدیل می‌کنند؟",
+      "passage": null,
+      "options": [
+        "طراحی نهایی",
+        "طراحی مقدماتی",
+        "مطالعات امکان‌سنجی",
+        "غربالگری ایده و ساخت نمونه اولیه"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "در سطح تولید ثابت، شرط نبود کمبود بر تقاضای تجمعی هر دوره استوار است؛ تولید هر ماه باید دست‌کم متوسط تجمعی تقا",
+      "usedCount": 10
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "sampleTopic": "منحنی یادگیری می‌گوید با دو برابر شدن شمار تولید، زمان هر واحد به نسبتی ثابت می‌رسد. آن نسبت، ضریب یادگیری است",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Control_chart",
+      "sampleTopic": "نمودارهای کنترلی دو خانواده‌اند. نمودارهای متغیر مثل X̄ و R به عدد اندازه‌گیری‌شده نیاز دارند. نمودارهای مشخصه",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
+      "sampleTopic": "با تخفیف حجمی، مقدار اقتصادی سفارش به‌تنهایی کافی نیست. هزینهٔ کل سالانه یعنی خرید به‌علاوهٔ سفارش به‌علاوهٔ ن",
+      "usedCount": 3
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "در نمودار هزینهٔ کل نسبت به مقدار بهینه، نقطهٔ حداقل جایی است که هزینهٔ کل کمترین مقدار خود را دارد و نسبت‌ها ",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assembly_line",
+      "sampleTopic": "در بالانس خط مونتاژ زمان چرخه دست‌کم برابر طولانی‌ترین زمان فعالیت است و کارایی از تقسیم مجموع زمان‌های فعالیت",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "در مدل مقدار سفارش اقتصادی، تقاضای سالانه و هزینهٔ سفارش و نگهداری اندازهٔ بهینهٔ سفارش را می‌سازند و در صورت ",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "کارسنجی با مطالعهٔ زمان و حرکت از نخستین ابزارهای مدیریت علمی بود و پیش از کنترل کیفیت آماری و کنترل موجودی نو",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_shop_scheduling",
+      "sampleTopic": "در روش CBP ترتیب سفارش‌ها با مجموع هزینهٔ رفتن از یک سفارش به سفارش بعد سنجیده می‌شود. هزینهٔ هر جفت از ماتریس",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cellular_manufacturing",
+      "sampleTopic": "در تولید سلولی ماشین‌ها در یک سلول گرد هم می‌آیند تا خانواده‌ای از قطعات با مسیر پردازش مشابه ساخته شود. این ر",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_of_materials",
+      "sampleTopic": "درخت محصول شکل گردش مواد را نشان می‌دهد. درخت همگرا از قطعات زیاد به محصول نهایی کم می‌رسد. درخت واگرا از ماده",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_and_motion_study",
+      "sampleTopic": "در نمونه‌گیری کار، زمان عادی از تقسیم زمان کار مؤثر ضرب در ضریب عملکرد بر شمار تولید به دست می‌آید. زمان استان",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supply_chain_management",
+      "sampleTopic": "یکپارچه‌سازی یعنی هماهنگی و یکپارچگی فرایندها میان شرکت و شرکای زنجیره، افقی میان تأمین‌کنندگان ماژول‌ها یا عم",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_study",
+      "sampleTopic": "زمان نرمال از ضرب زمان مشاهده‌شده در ضریب عملکرد کارگر به دست می‌آید و زمان استاندارد با افزودن تأخیرات مجاز ب",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Triple_bottom_line",
+      "sampleTopic": "زنجیرهٔ تأمین پایدار هر سه بعد زیست‌محیطی و اقتصادی و اجتماعی را هم‌زمان در نظر می‌گیرد و شمار لایه‌ها معیار پ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Johnson%27s_rule",
+      "sampleTopic": "در روش جانسون، فعالیت‌هایی که زمان ماشین اولشان از ماشین دوم کمتر است در گروه جلویی با ترتیب صعودی ماشین اول ق",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Work_sampling",
+      "sampleTopic": "شمار سیکل زمان‌گیری از رابطهٔ ضریب اطمینان ضربدر انحراف معیار بر دقت مجاز ضربدر میانگین به توان دو به دست می‌آ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass_production",
+      "sampleTopic": "مفهوم سؤال تفاوت تولید انبوه استاندارد با تولید سفارشی است و محصول استاندارد زمان تحویل معلوم و تکرارشونده دار",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cycle_time",
+      "sampleTopic": "مفهوم سؤال ظرفیت مورد نیاز ایستگاه است که از نرخ تولید ضربدر زمان هر واحد تقسیم بر کارایی و مقایسه با زمان آما",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Concurrent_engineering",
+      "sampleTopic": "مهندسی هم‌زمان طراحی محصول و طراحی فرآیند را هم‌زمان و با همکاری دوایر مهندسی، ساخت و تأمین پیش می‌برد. هدف آن",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Group_technology",
+      "sampleTopic": "فناوری گروهی قطعات مشابه را در یک سلول کنار هم می‌آورد و سلول U با بازگشت جریان، حرکت اپراتور و جابه‌جایی بین ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maintenance",
+      "sampleTopic": "نگهداری پیشگیرانه با بازرسی برنامه‌ریزی‌شده، خرابی ناگهانی را کم می‌کند؛ اما بازرسی بیش از حد، هزینهٔ پیشگیران",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quality_management",
+      "sampleTopic": "مدیریت کیفیت مشتری‌محور است و کیفیت یعنی تناسب محصول با نیاز و انتظار مشتری، نه بیشترین کیفیت فارغ از نیاز.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lean_manufacturing",
+      "sampleTopic": "تولید ناب بر حذف اتلاف استوار است و فعالیت فقط وقتی ارزش دارد که مشتری برای آن حاضر به پرداخت باشد.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bullwhip_effect",
+      "sampleTopic": "اثر شلاقی نوسان تقاضا را در حرکت از مشتری به سمت تأمین‌کننده بزرگ می‌کند و هر حلقه آن را تشدید می‌کند.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SMED",
+      "sampleTopic": "روش <bdi>SMED</bdi> تعویض قالب و راه‌اندازی را با جداکردن فعالیت‌های داخلی و خارجی و تبدیل فعالیت داخلی به خار",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_of_quality",
+      "sampleTopic": "هزینه‌های کیفیت چهار گروه پیشگیری و ارزیابی و شکست داخلی و خارجی دارند و هزینهٔ پیشگیری با طراحی درست از پیدای",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Single-machine_scheduling",
+      "sampleTopic": "در تک‌ماشین با هدف بیشینه‌کردن تعداد کارهای بدون دیرکرد قاعدهٔ مور بر مبنای زودترین موعد تحویل و حذف طولانی‌تر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Facility_location",
+      "sampleTopic": "مکان‌یابی سازمان بر هزینهٔ حمل و نقل و نزدیکی به منابع تأمین و ملاحظات محیطی و اجتماعی و دسترسی به بازارها است",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Acceptance_sampling",
+      "sampleTopic": "در بازرسی پذیرش متوسط کیفیت خروجی برابر احتمال معیوب‌بودن ضرب در احتمال پذیرش منهای تصحیح محدود نمونه است و وق",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique",
+      "sampleTopic": "در پروژهٔ دو مسیر بحرانی انحراف معیار مسیر بحرانی تعیین‌کننده است و بازهٔ اطمینان با میانگین به‌علاوه و منهای ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Service_(economics)",
+      "sampleTopic": "خدمت معمولاً همراه با مصرف‌کننده تولید و مصرف می‌شود و امکان ذخیره‌سازی آن وجود ندارد، در حالی که کالا ملموس و",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supply_chain_resilience",
+      "sampleTopic": "زنجیرهٔ تأمین تاب‌آور با اختلال کنار می‌آید، ساختار و کارکرد خود را حفظ می‌کند و پس از اختلال به وضعیت عادی با",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capacity_planning",
+      "sampleTopic": "در برنامه‌ریزی ظرفیت، ضریب نگهداری ظرفیت اسمی را کاهش می‌دهد و ضریب رشد آن را پس از نگهداری افزایش می‌دهد و خر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reorder_point",
+      "sampleTopic": "نقطهٔ سفارش مجدد برابر تقاضای دورهٔ انجام سفارش به‌علاوهٔ ذخیرهٔ اطمینان است و ذخیرهٔ اطمینان از انحراف معیار ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quality_costs",
+      "sampleTopic": "در دیدگاه کرازبی، حرکت به‌سوی کیفیت برتر نیازمند سرمایه‌گذاری بیشتر در پیشگیری از خطاست و هزینه‌های پیشگیرانه ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Humanitarian_logistics",
+      "sampleTopic": "زنجیرهٔ تأمین بشردوستانه در بحران بر نجات جان و رساندن سریع کمک تمرکز دارد و سرعت پاسخ نخستین معیار آن است.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kano_model",
+      "sampleTopic": "الزامات اساسی ویژگی‌هایی هستند که مشتری آنها را بدیهی می‌داند. وجودشان رضایت ویژه پدید نمی‌آورد و نبودشان نارض",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poka-yoke",
+      "sampleTopic": "خطاناپذیرسازی سازوکاری است که خطای اپراتور را هنگام وقوع پیشگیری یا اصلاح می‌کند تا نقص به دست مشتری نرسد.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Takt_time",
+      "sampleTopic": "زمان سیکل از تقسیم زمان کاری خالص بر شمار واحدهای لازم در همان دوره به دست می‌آید.",
+      "usedCount": 1
+    }
+  ]
+}
