@@ -1,60 +1,84 @@
 {
-  "checkedAt": "2026-12-16T11:36:09.449Z",
+  "checkedAt": "2026-12-16T11:45:02.402Z",
   "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 8,
-  "urlsOk": 0,
-  "urlsFailed": 8,
-  "urlCheckMs": 42782,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 14394,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Human_resource_management",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78389,
+      "title": "Human resource management - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Generation_X",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 141584,
+      "title": "Generation X - Wikipedia"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Job_enrichment",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "url": "https://en.wikipedia.org/wiki/Motivation-hygiene_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32106,
+      "title": "Two-factor theory - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Employee_leasing",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27705,
+      "title": "Professional employer organization - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Operant_conditioning",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 96999,
+      "title": "Operant conditioning - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Job_characteristics_model",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 44129,
+      "title": "Job characteristic theory - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Human_relations_movement",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23142,
+      "title": "Human relations movement - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Robert_Owen",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 109173,
+      "title": "Robert Owen - Wikipedia"
     }
   ]
 }

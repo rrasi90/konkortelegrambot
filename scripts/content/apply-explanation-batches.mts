@@ -11,6 +11,9 @@
  *   - متن باید هفت بخش داشته باشد و برای هر گزینه تحلیل جدا بدهد.
  *   - متن قالبی، جای‌نگهدار `TODO`/`...` و تکرار خالی گزینه رد می‌شود.
  *   - اجرای دوباره بی‌اثر است و `--check` فقط drift را گزارش می‌کند.
+ *   - سؤال‌های داوری‌شده (`disposition: adjudicated`) یادداشت «این پاسخ کلید
+ *     رسمی نیست» را پایانی متن نگه می‌دارند؛ بازنویسی آموزشی provenance
+ *     بازداوری را حذف نمی‌کند (تست `adjudicatedKeys` روی همین جمله قفل است).
  *
  * اجرا:
  *   node --import tsx scripts/content/apply-explanation-batches.mts [batchId]
@@ -37,6 +40,35 @@ const REQUIRED_SECTIONS: { key: keyof DraftRow['parts']; label: string }[] = [
 ];
 const MIN_CHARS = 320;
 const PLACEHOLDER_RE = /TODO|TBD|\.\.\.|…/;
+
+/** جملهٔ provenance بازداوری؛ در پایان متن توضیح سؤال adjudicated می‌نشیند. */
+const ADJUDICATION_NOTE =
+  'یادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.';
+
+/**
+ * شناسه‌های داوری‌شده از هر سه دفتر داوری (دفتر تازه‌تر بر همان شناسه می‌چربد؛
+ * همان ترتیب `apply-adjudicated-keys.mts`). بازنویسی توضیح نباید این provenance
+ * را پاک کند، وگرنه تست `adjudicatedKeys` و drift اسکریپت داوری قرمز می‌شوند.
+ */
+const adjudicatedIds = (() => {
+  const ledgerPaths = [
+    'content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json',
+    'content/exam-key-evidence/adjudicated-keys-2026-12-07.json',
+    'content/exam-key-evidence/adjudication-ledger-20261212.json',
+  ];
+  const byId = new Map<string, string>();
+  for (const rel of ledgerPaths) {
+    try {
+      const ledger = JSON.parse(readFileSync(join(root, rel), 'utf8')) as {
+        items?: { id: string; disposition: string }[];
+      };
+      for (const item of ledger.items ?? []) byId.set(item.id, item.disposition);
+    } catch {
+      // دفتر غایب یعنی همان رفتار پیشین؛ اسکریپت داوری جای دیگر خطا را گزارش می‌کند.
+    }
+  }
+  return new Set([...byId.entries()].filter(([, disposition]) => disposition === 'adjudicated').map(([id]) => id));
+})();
 
 interface DraftRow {
   id: string;
@@ -112,7 +144,7 @@ function composeExplanation(row: DraftRow): string {
   const optionLines = row.parts.optionAnalysis
     .map((line, index) => `گزینهٔ ${index + 1}: ${line.trim()}`)
     .join('\n');
-  return [
+  const text = [
     `پاسخ: ${row.parts.answer.trim()}`,
     `مفهوم: ${row.parts.concept.trim()}`,
     `استدلال: دلیل انتخاب این پاسخ آن است که ${row.parts.reasoning.trim()}`,
@@ -121,10 +153,22 @@ function composeExplanation(row: DraftRow): string {
     `منبع: ${row.parts.source.trim()}`,
     `وضعیت اعتبار: ${row.parts.validity.trim()}`,
   ].join('\n\n');
+  // provenance بازداوری بخشی از متن نهایی است، نه یادداشت جدا؛ اگر draft خودش
+  // جمله را دارد دوباره اضافه نمی‌شود تا اجرای دوباره بی‌اثر بماند.
+  return adjudicatedIds.has(row.id) && !text.includes('کلید رسمی نیست')
+    ? `${text}\n\n${ADJUDICATION_NOTE}`
+    : text;
 }
 
 const errors: string[] = [];
 const pending: { batchId: string; row: DraftRow; text: string }[] = [];
+/**
+ * پوشه‌های batch ناتمام (فقط `bundle.json`/`manifest.json`، بدون draft یا با
+ * draft خالی) از موج AN در ریشه مانده‌اند. در `--check` سراسری خطای fatal
+ * نیستند وگرنه gate همیشه قرمز می‌ماند؛ در حالت اعمال همچنان خطا هستند چون
+ * اعمال batch مشخص با آرگومان انجام می‌شود و پوشهٔ خالی باید دیده شود.
+ */
+const skippedUnfinished: string[] = [];
 
 const batchDirs = existsSync(EXPLANATION_ROOT)
   ? readdirSync(EXPLANATION_ROOT, { withFileTypes: true })
@@ -149,6 +193,10 @@ for (const batchId of batchDirs) {
     : [];
   const sourcePaths = existsSync(draftPath) ? [draftPath] : partPaths;
   if (sourcePaths.length === 0) {
+    if (checkOnly) {
+      skippedUnfinished.push(batchId);
+      continue;
+    }
     errors.push(`${batchId}: draft.jsonl پیدا نشد.`);
     continue;
   }
@@ -156,7 +204,13 @@ for (const batchId of batchDirs) {
     .flatMap((path) => readFileSync(path, 'utf8').split(/\r?\n/))
     .map((line) => line.trim())
     .filter(Boolean);
-  if (lines.length === 0) errors.push(`${batchId}: draft خالی است.`);
+  if (lines.length === 0) {
+    if (checkOnly) {
+      skippedUnfinished.push(batchId);
+      continue;
+    }
+    errors.push(`${batchId}: draft خالی است.`);
+  }
   const seen = new Set<string>();
   for (const [index, line] of lines.entries()) {
     const where = `${batchId}:${index + 1}`;
@@ -236,6 +290,11 @@ if (checkOnly) {
     process.exit(1);
   }
   console.log(`OK: ${pending.length} توضیح در ${batchDirs.length} batch با بانک می‌خواند.`);
+  if (skippedUnfinished.length > 0) {
+    console.log(
+      `SKIP: ${skippedUnfinished.length} پوشهٔ ناتمام بدون draft در --check رد شد: ${skippedUnfinished.join(', ')}`,
+    );
+  }
   process.exit(0);
 }
 

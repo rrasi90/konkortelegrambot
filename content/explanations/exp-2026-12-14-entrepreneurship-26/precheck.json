@@ -1,72 +1,102 @@
 {
-  "checkedAt": "2026-12-16T11:34:45.799Z",
+  "checkedAt": "2026-12-16T11:44:47.937Z",
   "draftRows": 9,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 10,
-  "urlsOk": 0,
-  "urlsFailed": 10,
-  "urlCheckMs": 64135,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 16079,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155565,
+      "title": "Entrepreneurship - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Leadership",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 166583,
+      "title": "Leadership - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Business_model",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74848,
+      "title": "Business model - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Operating_leverage",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18344,
+      "title": "Operating leverage - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66521,
+      "title": "Product lifecycle - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Business_plan",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43439,
+      "title": "Business plan - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Strategic_management",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Mercantilism",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 85616,
+      "title": "Mercantilism - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Kirzner",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 9453,
+      "title": "Kirzner - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Theory_of_planned_behavior",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65176,
+      "title": "Theory of planned behavior - Wikipedia"
     }
   ]
 }

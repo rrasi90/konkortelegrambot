@@ -157,7 +157,8 @@ async function runPool(items, limit, fn) {
 }
 
 const t0 = Date.now();
-const urlResults = await runPool([...allUrls], 4, checkUrl);
+const urlPool = Number(process.env.AEL_URL_POOL ?? 4) || 4;
+const urlResults = await runPool([...allUrls], urlPool, checkUrl);
 const elapsedMs = Date.now() - t0;
 
 const report = {

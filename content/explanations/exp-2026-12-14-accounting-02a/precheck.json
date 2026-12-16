@@ -1,54 +1,75 @@
 {
-  "checkedAt": "2026-12-16T11:33:05.844Z",
+  "checkedAt": "2026-12-16T11:44:31.774Z",
   "draftRows": 8,
   "structuralFailures": 0,
   "rowIssues": [],
   "uniqueUrls": 7,
-  "urlsOk": 0,
-  "urlsFailed": 7,
-  "urlCheckMs": 42795,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 14008,
   "urlResults": [
     {
       "url": "https://en.wikipedia.org/wiki/Separate_legal_entity",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17151,
+      "title": "Separate legal entity - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Inventory",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66459,
+      "title": "Inventory - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Gross_margin",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 28823,
+      "title": "Gross margin - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45004,
+      "title": "Cash flow statement - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Partnership",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57438,
+      "title": "Partnership - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Process_costing",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 23340,
+      "title": "Process costing - Wikipedia"
     },
     {
       "url": "https://en.wikipedia.org/wiki/Job_costing",
-      "ok": false,
-      "status": 0,
-      "error": "TypeError"
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 21217,
+      "title": "Job costing - Wikipedia"
     }
   ]
 }
