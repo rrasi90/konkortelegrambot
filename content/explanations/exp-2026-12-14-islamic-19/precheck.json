@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-16T12:24:17.603Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 3044,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruhollah_Khomeini",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 219206,
+      "title": "Ruhollah Khomeini - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88128,
+      "title": "Islamic ethics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 159643,
+      "title": "Islamic philosophy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joseph_in_Islam",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87693,
+      "title": "Joseph in Islam - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310702,
+      "title": "Quran - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ijtihad",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116984,
+      "title": "Ijtihad - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Guardianship_of_the_Islamic_Jurist",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 188194,
+      "title": "Guardianship of the Islamic Jurist - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ali_Khamenei",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 203950,
+      "title": "Ali Khamenei - Wikipedia"
+    }
+  ]
+}

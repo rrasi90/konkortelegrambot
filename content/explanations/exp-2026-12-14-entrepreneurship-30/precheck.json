@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-16T12:24:22.499Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 4803,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155565,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joseph_Schumpeter",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 107031,
+      "title": "Joseph Schumpeter - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Institutional_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62394,
+      "title": "Institutional economics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dynamic_capabilities",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43290,
+      "title": "Dynamic capabilities - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jean-Baptiste_Say",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54954,
+      "title": "Jean-Baptiste Say - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Alfred_Marshall",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59431,
+      "title": "Alfred Marshall - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Corporate_social_responsibility",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 166708,
+      "title": "Corporate social responsibility - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Carl_Menger",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49351,
+      "title": "Carl Menger - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Austrian_School",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88083,
+      "title": "Austrian school of economics - Wikipedia"
+    }
+  ]
+}
