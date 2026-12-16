@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-human_resources-13",
+  "subject": "human_resources",
+  "queueBatch": "human_resources-13",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1399.131",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 131,
+      "questionText": "کدام نوع جامعه‌پذیری با گام‌های متوالی و مشخص صورت می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "رسمی",
+        "ثابت",
+        "پیوسته",
+        "مستمر"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 131 (official-evidence)."
+    },
+    {
+      "id": "q.k1399.144",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 144,
+      "questionText": "کدام متغیر جزء متغیرهای نتیجه‌ای استاندارد ۳۴۰۰۰ تعالی منابع انسانی است؟",
+      "passage": null,
+      "options": [
+        "رهبری سازمانی",
+        "تعهد سازمانی",
+        "فرهنگ سازمانی",
+        "تحول سازمانی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 144 (official-evidence)."
+    },
+    {
+      "id": "q.k1399.145",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 145,
+      "questionText": "کدام مورد جزء ویژگی‌های کارکنان نسل X است؟",
+      "passage": null,
+      "options": [
+        "ساعت کار ثابت به جای کار شناور",
+        "اعتیاد به کار و انجام بی‌وقفه کار",
+        "مشاغل فردی به جای مشاغل تسهیم شده",
+        "ایجاد فرصت‌های استراحت و مرخصی با حقوق"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 145 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.131",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 131,
+      "questionText": "ریشه مفهوم غنی‌سازی شغلی در کدام نظریه انگیزشی نهفته است؟",
+      "passage": null,
+      "options": [
+        "نظریه علمی",
+        "نظریه فعال‌سازی",
+        "نظریه ویژگی‌های شغل",
+        "نظریه دو عاملی هرزبرگ"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-persian-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 131 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.132",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 132,
+      "questionText": "در کدام روش تأمین منابع انسانی مورد نیاز از شرکت‌های کارفرمای حرفه‌ای انجام می‌شود؟",
+      "passage": null,
+      "options": [
+        "لیزینگ کارکنان",
+        "برون‌سپاری",
+        "انتقال موقت",
+        "شغل‌سپاری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-persian-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 132 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.133",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 133,
+      "questionText": "در یادگیری فردی از طریق کدام فرایند پاسخ‌های مطلوب و موفقیت‌آمیز انتخاب و تکرار می‌گردند و پاسخ‌های نامطلوب کنار گذاشته می‌شوند؟",
+      "passage": null,
+      "options": [
+        "تعمیم",
+        "تمییز واکنشی",
+        "بازشناسی الگو",
+        "تقویت افتراقی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 133 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.134",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 134,
+      "questionText": "کدام روش جهت پاداش در جبران خدمات دارای این مزیت است که منافع سازمانی مدنظر همه بخش‌ها قرار گرفته و از بهینه‌سازی فرعی جلوگیری می‌شود؟",
+      "passage": null,
+      "options": [
+        "سهم بهره‌وری",
+        "تسهیم سهام",
+        "کارانه سازمانی",
+        "کارت امتیازی متوازن"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-persian-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 134 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.135",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 135,
+      "questionText": "در الگوی آنت علائق حرفه‌ای و ارزش‌های کاری جزء کدام بخش الگوی مذکور قرار می‌گیرند؟",
+      "passage": null,
+      "options": [
+        "الزامات شاغل",
+        "الزامات شغل",
+        "ویژگی‌های شاغل",
+        "ویژگی‌های حرفه‌ای شغل"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 135 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.136",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 136,
+      "questionText": "پدیدار شدن جنبش کار سعادتمندانه هم‌زمان با نهضت مدیریت علمی تیلور ماهیت همکاری و روابط بین چه کسانی را دگرگون ساخت؟",
+      "passage": null,
+      "options": [
+        "کارفرما - مدیریت",
+        "اتحادیه - مدیریت",
+        "کارکنان - اتحادیه",
+        "تولیدکننده - مشتری"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 136 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.137",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 137,
+      "questionText": "چه کسی را پدر مدیریت پرسنلی نوین نامیده‌اند؟",
+      "passage": null,
+      "options": [
+        "چستر بارنارد",
+        "رابرت اوون",
+        "التون مایو",
+        "کریس آرجریس"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 137 (official-evidence)."
+    }
+  ],
+  "referencePool": []
+}

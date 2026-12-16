@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-15T23:56:45.937Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 6436,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Delegation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35363,
+      "title": "Delegation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Startup_ecosystem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45272,
+      "title": "Startup ecosystem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public%E2%80%93private_partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 112852,
+      "title": "Public–private partnership - Wikipedia"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/approbation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20791,
+      "title": "APPROBATION | English meaning - Cambridge Dictionary"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/delivery",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30683,
+      "title": "DELIVERY | English meaning - Cambridge Dictionary"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/in-on-and-at-time",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43501,
+      "title": "At, on and in (time) - Grammar - Cambridge Dictionary"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45612,
+      "title": "Relative clauses: defining and non-defining - Cambridge Grammar"
+    }
+  ]
+}

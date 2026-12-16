@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-16T11:34:45.799Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 0,
+  "urlsFailed": 10,
+  "urlCheckMs": 64135,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Leadership",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_model",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operating_leverage",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_plan",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mercantilism",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kirzner",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Theory_of_planned_behavior",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    }
+  ]
+}

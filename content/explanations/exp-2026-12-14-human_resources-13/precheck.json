@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-12-16T11:36:09.449Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 0,
+  "urlsFailed": 8,
+  "urlCheckMs": 42782,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Generation_X",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_enrichment",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Employee_leasing",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operant_conditioning",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_characteristics_model",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_relations_movement",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Robert_Owen",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    }
+  ]
+}

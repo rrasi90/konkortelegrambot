@@ -1,11 +1,78 @@
 {
-  "checkedAt": "2026-12-14T15:59:51.196Z",
-  "draftRows": 0,
+  "checkedAt": "2026-12-16T11:17:06.390Z",
+  "draftRows": 10,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 0,
+  "uniqueUrls": 11,
   "urlsOk": 0,
-  "urlsFailed": 0,
-  "urlCheckMs": 0,
-  "urlResults": []
+  "urlsFailed": 11,
+  "urlCheckMs": 64204,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Airline_hub",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Container_ship",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Liner_trade",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jet_engine",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Problem_solving",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rail_transport",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Communication",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inert_gas",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Synectics",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Matrix_management",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    }
+  ]
 }

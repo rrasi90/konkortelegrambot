@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-16T11:33:05.844Z",
+  "draftRows": 8,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 0,
+  "urlsFailed": 7,
+  "urlCheckMs": 42795,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Separate_legal_entity",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gross_margin",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_costing",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    }
+  ]
+}

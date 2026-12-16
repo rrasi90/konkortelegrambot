@@ -1,0 +1,98 @@
+{
+  "batchId": "exp-2026-12-14-marketing-16",
+  "subject": "marketing",
+  "queueBatch": "marketing-16",
+  "phase": 3,
+  "count": 4,
+  "items": [
+    {
+      "id": "q.k1400.204",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 204,
+      "questionText": "در مباحث بازاریابی و مدیریت بازار پیشرفته در هزاره سوم یکی از مهم‌ترین عوامل شفافیت‌ساز و کاهنده ریسک کدام مقوله است؟",
+      "passage": null,
+      "options": [
+        "کاهش تبعیض و کنترل پولشویی",
+        "تقویت استراتژی‌های رقابتی و افزایش رفاه",
+        "کنترل اطلاعات و توجه به بنگاه‌های کوچک‌تر",
+        "اجرای خوب و نهادینه شده برنامه‌های اخلاق حرفه‌ای"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 204 (docx-key-table)."
+    },
+    {
+      "id": "q.k1400.205",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 205,
+      "questionText": "در شرایطی که برای محصولی تقاضا منفی باشد کدام مورد وظیفه مدیریت بازار است؟",
+      "passage": null,
+      "options": [
+        "معکوس کردن تقاضا",
+        "ایجاد تقاضا",
+        "توسعه تقاضا",
+        "رونق تقاضا"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 205 (docx-key-table)."
+    },
+    {
+      "id": "q.k1401.191",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 191,
+      "questionText": "«نگرش کلی به خریدهای بین‌المللی» و «آداب و رسوم» به ترتیب جزء کدام عامل محیطی در بازاریابی است؟",
+      "passage": null,
+      "options": [
+        "سیاسی - فرهنگی",
+        "اقتصادی - فرهنگی",
+        "سیاسی - اقتصادی",
+        "سیاسی - سیاسی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-persian-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 191 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1405.195",
+      "subject": "marketing",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 195,
+      "questionText": "وقتی یک شرکت خدماتی در زمان اوج تقاضا از قیمت‌های متغیر استفاده می‌کند (مانند شرکت‌های ایرلاین) از کدام استراتژی قیمت‌گذاری بهره می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "روانی",
+        "پویا",
+        "رقابتی",
+        "ارزش‌محور"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 195 (docx-key-table)."
+    }
+  ],
+  "referencePool": []
+}
