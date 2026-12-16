@@ -1,0 +1,76 @@
+{
+  "batchId": "exp-2026-12-14-investment_risk-11",
+  "subject": "investment_risk",
+  "queueBatch": "investment_risk-11",
+  "phase": 3,
+  "count": 3,
+  "items": [
+    {
+      "id": "q.k1404.210",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 210,
+      "questionText": "در طرح A بلافاصله پس از بازنشستگی ۲۰ میلیارد ریال به شما پرداخت می‌شود؛ در طرح B پس از بازنشستگی به طور دائم ماهیانه ۱۰۰ میلیون ریال پرداخت می‌شود. با این فرض که ریسک و مبلغ سرمایه‌گذاری شما در هر دو طرح یکسان و نرخ تورم انتظاری ۸ درصد است کدام را ترجیح می‌دهید؟",
+      "passage": null,
+      "options": [
+        "B",
+        "A",
+        "تفاوتی ندارد.",
+        "اطلاعات برای پاسخگویی کافی نیست."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 210 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1405.196",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 196,
+      "questionText": "بر اساس داده‌های زیر صرف ریسک نقدشوندگی چند درصد است؟ (قرضه A: سررسید ۲ سال، نقدشوندگی زیاد، ریسک نکول کم، نرخ کوپن ۱۰٪ | قرضه B: سررسید ۲ سال، نقدشوندگی کم، ریسک نکول زیاد، نرخ کوپن ۱۲/۵٪ | قرضه C: سررسید ۵ سال، نقدشوندگی کم، ریسک نکول کم، نرخ کوپن ۲۰٪ | قرضه D: سررسید ۵ سال، نقدشوندگی زیاد، ریسک نکول کم، نرخ کوپن ۱۸٪)",
+      "passage": null,
+      "options": [
+        "۲/۵",
+        "۱۰",
+        "۰/۵",
+        "۲"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 196 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.199",
+      "subject": "investment_risk",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 199,
+      "questionText": "کدام مورد از جمله مزیت‌های سرمایه‌گذاری مستقیم در املاک در مقایسه با سرمایه‌گذاری در صندوق سرمایه‌گذاری املاک و مستغلات است؟",
+      "passage": null,
+      "options": [
+        "تنوع‌بخشی درون طبقه‌ای",
+        "نقدشوندگی بالاتر",
+        "ریسک کمتر",
+        "کنترل بیشتر"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-derived-keys.json",
+      "currentExplanation": "کلید استنباطی (بدون پاسخنامهٔ رسمی). مقایسه از خود گزینه‌ها ساخته می‌شود: در سرمایه‌گذاری مستقیم، مالک خودش خرید، فروش، توسعه و اجاره را تصمیم می‌گیرد؛ این همان «کنترل بیشتر» است. سه مزیت دیگر (تنوع‌بخشی درون‌طبقه‌ای، نقدشوندگی بالاتر و ریسک کمتر) همه نتیجهٔ گرد شدن سرمایه در صندوق‌اند و به همان نسبت در سرمایه‌گذاری مستقیم کمتر هست."
+    }
+  ],
+  "referencePool": []
+}

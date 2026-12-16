@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-16T12:35:26.297Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 2000,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Present_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36985,
+      "title": "Present value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Annuity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39772,
+      "title": "Annuity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inflation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 158793,
+      "title": "Inflation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Real_estate_investment_trust",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 72062,
+      "title": "Real estate investment trust - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Real_estate",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50699,
+      "title": "Real estate - Wikipedia"
+    }
+  ]
+}
