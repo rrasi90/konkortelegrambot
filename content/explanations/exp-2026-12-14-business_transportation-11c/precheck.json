@@ -1,11 +1,129 @@
 {
-  "checkedAt": "2026-12-14T15:59:51.340Z",
-  "draftRows": 0,
+  "checkedAt": "2026-12-16T11:58:40.152Z",
+  "draftRows": 12,
   "structuralFailures": 0,
   "rowIssues": [],
-  "uniqueUrls": 0,
-  "urlsOk": 0,
+  "uniqueUrls": 13,
+  "urlsOk": 13,
   "urlsFailed": 0,
-  "urlCheckMs": 0,
-  "urlResults": []
+  "urlCheckMs": 12184,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Steam_locomotive",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 164934,
+      "title": "Steam locomotive - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Standard_operating_procedure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62250,
+      "title": "Standard operating procedure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Decision-making",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 95247,
+      "title": "Decision-making - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intermodal_freight_transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62165,
+      "title": "Intermodal freight transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Motivation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 132524,
+      "title": "Motivation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Expectancy_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34766,
+      "title": "Expectancy theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dangerous_goods",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59986,
+      "title": "Dangerous goods - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Stere",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 24259,
+      "title": "Stere - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Canal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 85074,
+      "title": "Canal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Creativity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 179271,
+      "title": "Creativity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 154076,
+      "title": "Suez Canal - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chemical_tanker",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25945,
+      "title": "Chemical tanker - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Containerization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 101986,
+      "title": "Containerization - Wikipedia"
+    }
+  ]
 }

@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-16T11:58:49.232Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 8997,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113113,
+      "title": "Nahj al-balagha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al-Farabi",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121500,
+      "title": "al-Farabi - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310702,
+      "title": "Quran - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88128,
+      "title": "Islamic ethics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Meritocracy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108490,
+      "title": "Meritocracy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conflict_resolution",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 92864,
+      "title": "Conflict resolution - Wikipedia"
+    }
+  ]
+}

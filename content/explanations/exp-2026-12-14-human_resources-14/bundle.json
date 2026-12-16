@@ -1,0 +1,120 @@
+{
+  "batchId": "exp-2026-12-14-human_resources-14",
+  "subject": "human_resources",
+  "queueBatch": "human_resources-14",
+  "phase": 3,
+  "count": 5,
+  "items": [
+    {
+      "id": "q.k1400.138",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 138,
+      "questionText": "رویکرد سازمان دموکراتیک که بر مفهوم توانمندسازی تمامی اعضای سازمان تأکید دارد در کدام نظریه سازمان مطرح می‌شود؟",
+      "passage": null,
+      "options": [
+        "انعکاسی",
+        "مدرنیست",
+        "نئومدرنیست",
+        "پست مدرنیست"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-persian-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 138 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.139",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 139,
+      "questionText": "به یادسپاری رفتار حتی در شرایطی که الگو حضور ندارد بیانگر کدام مرحله در نظریه یادگیری اجتماعی است؟",
+      "passage": null,
+      "options": [
+        "مدل‌سازی",
+        "تقویت",
+        "بازتولید",
+        "توجه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-persian-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 139 (official-evidence)."
+    },
+    {
+      "id": "q.k1400.140",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 140,
+      "questionText": "آزادی عمل و اندازه تأثیر ابعاد کدام عامل اصلی در مدل ارزشیابی مشاغل مدیریتی هی است؟",
+      "passage": null,
+      "options": [
+        "شرایط کار",
+        "دانش کار",
+        "حل مسئله",
+        "پاسخ‌گویی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json, exam-persian-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 140 (official-evidence)."
+    },
+    {
+      "id": "q.k1402.125",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 125,
+      "questionText": "در کدام سبک مربیگری همه‌چیز به صورت شفاف و صریح به زیردست بازخورد داده می‌شود؟",
+      "passage": null,
+      "options": [
+        "هدایت‌گر",
+        "تحلیلگر",
+        "متقاعدکننده",
+        "ترغیب‌کننده"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 125 (official-evidence)."
+    },
+    {
+      "id": "q.k1403.135",
+      "subject": "human_resources",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 135,
+      "questionText": "در کدام روش سنجش روایی مشخص می‌کنیم که آیا روش ارزیابی مبین شرایط شغلی هست یا نه؟",
+      "passage": null,
+      "options": [
+        "مرحله‌ای",
+        "دسته‌بندی",
+        "حداقل نمره",
+        "وزن‌دهی به پیش‌بینی‌ها"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 135 (official-evidence)."
+    }
+  ],
+  "referencePool": []
+}

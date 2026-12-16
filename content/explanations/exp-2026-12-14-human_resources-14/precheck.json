@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-16T11:58:20.261Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 7197,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organization_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74234,
+      "title": "Organizational theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Postmodernism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 128452,
+      "title": "Postmodernism - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_learning_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57782,
+      "title": "Social learning theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hay_Guide_Chart",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 14838,
+      "title": "Hay Guide Chart - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Coaching",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55923,
+      "title": "Coaching - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assessment_centre",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26980,
+      "title": "Assessment centre - Wikipedia"
+    }
+  ]
+}
