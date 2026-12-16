@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-16T12:07:06.172Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 2034,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155565,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Return_on_investment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32518,
+      "title": "Return on investment - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Effectuation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17635,
+      "title": "Effectuation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Knightian_uncertainty",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34049,
+      "title": "Knightian uncertainty - Wikipedia"
+    }
+  ]
+}

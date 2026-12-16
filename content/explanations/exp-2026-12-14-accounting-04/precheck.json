@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-16T12:07:08.061Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 1832,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57438,
+      "title": "Partnership - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership_accounting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45860,
+      "title": "Partnership accounting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Balance_sheet",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43912,
+      "title": "Balance sheet - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Income_statement",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48472,
+      "title": "Income statement - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Asset",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45488,
+      "title": "Asset - Wikipedia"
+    }
+  ]
+}

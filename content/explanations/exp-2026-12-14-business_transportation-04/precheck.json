@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-16T12:07:00.271Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 3760,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82081,
+      "title": "Marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Retail",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 100304,
+      "title": "Retail - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porter%27s_generic_strategies",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45458,
+      "title": "Porter's generic strategies - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78389,
+      "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Green_marketing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 53607,
+      "title": "Green marketing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Online_shopping",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 98393,
+      "title": "Online shopping - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Incoterms",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 60822,
+      "title": "Incoterms - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bulk_cargo",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26823,
+      "title": "Bulk cargo - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/MARPOL_73/78",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66970,
+      "title": "MARPOL 73/78 - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/General_average",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43292,
+      "title": "General average - Wikipedia"
+    }
+  ]
+}

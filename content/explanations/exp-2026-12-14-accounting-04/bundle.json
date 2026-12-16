@@ -1,0 +1,120 @@
+{
+  "batchId": "exp-2026-12-14-accounting-04",
+  "subject": "accounting",
+  "queueBatch": "accounting-4",
+  "phase": 3,
+  "count": 5,
+  "items": [
+    {
+      "id": "q.k1404.232",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 232,
+      "questionText": "در صورتی که نسبت سودبری در شرکت تضامنی تعیین نشده باشد سود به کدام نسبت تقسیم می‌شود؟",
+      "passage": null,
+      "options": [
+        "دارایی",
+        "سرمایه",
+        "جاری",
+        "دارایی‌هایی که شریک آورده است."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 232 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.233",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 233,
+      "questionText": "در یک شرکت تضامنی «الف» ۱/۴ «ب» سود می‌برد، «ب» برابر با «ج»، «د» و «و» مساوی و «د» سه برابر «الف» سود می‌برد؛ سهم سود «و» نسبت به کل سود کدام است؟",
+      "passage": null,
+      "options": [
+        "۱/۴",
+        "۱/۵",
+        "۳/۱۱",
+        "۵/۱۱"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 233 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.237",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 237,
+      "questionText": "اگر به صورت اشتباه خرید ۸۰۰ میلیون ریال لوازم و اثاثه اداری به حساب کالا ثبت شود اثر آن بر ترازنامه و صورت حساب سود و زیان به ترتیب کدام است؟",
+      "passage": null,
+      "options": [
+        "دارایی کمتر از واقع - سود بیشتر از واقع",
+        "دارایی کمتر از واقع - سود کمتر از واقع",
+        "دارایی بیشتر از واقع - سود کمتر از واقع",
+        "دارایی بیشتر از واقع - سود بیشتر از واقع"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 237 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.239",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 239,
+      "questionText": "ماهیت (جنسیت) سرمایه کدام است؟",
+      "passage": null,
+      "options": [
+        "فقط نقد",
+        "فقط غیرنقد",
+        "نقد و یا غیرنقد",
+        "هیچ‌کدام"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 239 (official-evidence)."
+    },
+    {
+      "id": "q.k1405.229",
+      "subject": "accounting",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 229,
+      "questionText": "نسبت سودبری سه شریک در یک شرکت تضامنی به قرار زیر است: آقای «الف» نصف سود، آقای «ب» 1/3 آقای «ج» سود می‌برد. چنانچه سود ۱۲,۰۰۰ ریال باشد آقای «ج» چه میزان سود می‌برد؟",
+      "passage": null,
+      "options": [
+        "۶,۰۰۰",
+        "۴,۰۰۰",
+        "۳,۰۰۰",
+        "۲,۰۰۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 229 (docx-key-table)."
+    }
+  ],
+  "referencePool": []
+}
