@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-16T12:16:49.473Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 2079,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_ethics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 149509,
+      "title": "Business ethics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Demand",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56650,
+      "title": "Demand - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_business",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51460,
+      "title": "International business - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dynamic_pricing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 52128,
+      "title": "Dynamic pricing - Wikipedia"
+    }
+  ]
+}

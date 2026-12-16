@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-16T12:16:41.967Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 4016,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Ijtihad",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116984,
+      "title": "Ijtihad - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88128,
+      "title": "Islamic ethics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113113,
+      "title": "Nahj al-balagha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310702,
+      "title": "Quran - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moses_in_Islam",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114638,
+      "title": "Moses in Islam - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Morteza_Motahhari",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62863,
+      "title": "Morteza Motahhari - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al-Farabi",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121500,
+      "title": "al-Farabi - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ruhollah_Khomeini",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 219206,
+      "title": "Ruhollah Khomeini - Wikipedia"
+    }
+  ]
+}
