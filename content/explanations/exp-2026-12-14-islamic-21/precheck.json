@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-16T12:45:39.142Z",
+  "draftRows": 11,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 5267,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 159643,
+      "title": "Islamic philosophy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al-Biruni",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 108930,
+      "title": "Al-Biruni - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_governance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38828,
+      "title": "Islamic governance - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shia_Islam",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 185327,
+      "title": "Shia Islam - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Qutb_al-Din_Razi",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27697,
+      "title": "Qutb al-Din Razi - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113113,
+      "title": "Nahj al-balagha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310702,
+      "title": "Quran - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al-Farabi",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121767,
+      "title": "al-Farabi - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Al-Ghazali",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 149258,
+      "title": "Al-Ghazali - Wikipedia"
+    }
+  ]
+}

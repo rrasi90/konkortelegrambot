@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-16T12:45:43.092Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 3865,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Startup_company",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 90538,
+      "title": "Startup company - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 80355,
+      "title": "Social entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/TRIZ",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40476,
+      "title": "TRIZ - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Neoclassical_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87018,
+      "title": "Neoclassical economics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Business_plan",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43439,
+      "title": "Business plan - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pricing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 93533,
+      "title": "Pricing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joseph_Schumpeter",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 107031,
+      "title": "Joseph Schumpeter - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_culture",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89644,
+      "title": "Organizational culture - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155565,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116789,
+      "title": "Innovation - Wikipedia"
+    }
+  ]
+}
