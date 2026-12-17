@@ -1,0 +1,252 @@
+{
+  "batchId": "exp-2026-12-14-production-03",
+  "subject": "production",
+  "queueBatch": "production-3",
+  "phase": 3,
+  "count": 11,
+  "items": [
+    {
+      "id": "q.k1395.183",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 183,
+      "questionText": "با توجه به جدول روبه‌رو کدام محصول در خانه ۲ قرار می‌گیرد؟ (ردیف ۱: تولید واحدی - خانه ۱: تولید، خانه ۲: تولید تکراری | ردیف ۲: تولید سری در حجم کم - خانه ۳، ۴ | ردیف ۳: تولید انبوه - خانه ۵، ۶)",
+      "passage": null,
+      "options": [
+        "خودرو",
+        "رب گوجه",
+        "هواپیما",
+        "پارچه"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 183 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1395.184",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 184,
+      "questionText": "کارخانه‌ای برای تولید محصول سالانه به ۱۰۰۰ واحد از قطعه A نیاز دارد. اگر زمان متوسط دریافت سفارش قطعه هشت روز باشد و بخواهیم ۲۵٪ آن را به عنوان ذخیره احتیاطی در انبار نگهداری کنیم نقطه سفارش مجدد قطعه A کدام است؟ (هر سال ۲۵۰ روز کاری)",
+      "passage": null,
+      "options": [
+        "۴۰",
+        "۳۱",
+        "۳۳",
+        "۲۴"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 184 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1397.176",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 176,
+      "questionText": "بر اساس مشاهدات نمونه‌گیری یک تراش‌کار در مدت ۲۰ ساعت ۶۰۰ واحد تولید می‌کند. در صورتی که تراش‌کار مذکور ۸۰٪ اوقات کاری را با راندمان ۱۲۵٪ مشغول به کار و ۲۰٪ اوقات بیکار باشد با اعمال ۳۰٪ فرجه استراحت زمان استاندارد هر واحد تراشکاری چقدر می‌شود؟",
+      "passage": null,
+      "options": [
+        "۱/۶",
+        "۲/۶",
+        "۳",
+        "۲"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 176 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1397.177",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 177,
+      "questionText": "فهرست مواد تشکیل‌دهنده محصول A به صورت شکل زیر است (A شامل B(2) و C(1)؛ B شامل D(3)). در راستای برنامه‌ریزی مواد، دستور ساخت برای A معادل ۱۰۰ واحد در دوره ۳ و برای B معادل ۲۰۰ واحد در دوره ۳ و ۱۵۰ واحد در دوره ۵ صادر شده است. اگر سیاست اندازه دسته برای D بهر به بهر و زمان انتظار برای دریافت سفارش ۲ دوره و موجودی اولیه آن ۵۰ واحد باشد سفارش خرید D کدام است؟",
+      "passage": null,
+      "options": [
+        "دوره ۱ - ۳۵۰، دوره ۳ - ۱۵۰",
+        "دوره ۱ - ۲۵۰، دوره ۳ - ۱۵۰",
+        "دوره ۳ - ۳۵۰، دوره ۵ - ۱۵۰",
+        "دوره ۳ - ۲۵۰، دوره ۵ - ۱۵۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 177 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1397.178",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 178,
+      "questionText": "فرض کنید سیستم ترمز اتومبیلی از چهار جزء به صورت زیر تشکیل شده است (A با R=0.95 و C با R=0.90 به صورت سری با دو واحد موازی B با R=0.85 و D با R=0.85). اگر بتوان فقط یکی از این اجزاء را توسط یک جزء همسان پشتیبانی کرد کدام یک انتخاب بهتری است؟ (قابلیت اطمینان اجزاء با R مشخص می‌شود)",
+      "passage": null,
+      "options": [
+        "B",
+        "A",
+        "D",
+        "B یا D"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 178 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1397.179",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 179,
+      "questionText": "دو کامپیوتر به صورت موازی در یک سیستم اطلاعاتی به هم متصل می‌باشند. اگر نرخ از کارافتادگی برای هر دو کامپیوتر یکسان و برابر ۰/۰۱۵ باشد در این صورت MTBF سیستم چقدر است؟",
+      "passage": null,
+      "options": [
+        "۱۲۵",
+        "۱۲۰",
+        "۱۵۰",
+        "۱۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 179 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1398.189",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 189,
+      "questionText": "شکل زیر شبکه فعالیت‌های تولید محصول P را نشان می‌دهد که در آن زمان انجام هر فعالیت برحسب دقیقه مشخص شده است. چنانچه این خط با حداکثر ظرفیت تولید کند با در نظر گرفتن روش تخصیص (LOT) برای فعالیت‌ها، فعالیت f در کدام ایستگاه انجام می‌شود؟",
+      "passage": null,
+      "options": [
+        "سوم",
+        "چهارم",
+        "پنجم",
+        "ششم"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 189 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1398.190",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 190,
+      "questionText": "یک سیستم تولیدی از ۵ جزء موازی و یکسان تشکیل شده است. اگر بخواهیم قابلیت اطمینان این سیستم دست‌کم ۰/۹۵ باشد قابلیت اطمینان هر یک از اجزاء باید چقدر باشد؟",
+      "passage": null,
+      "options": [
+        "R_i ≥ (0.95)^5",
+        "R_i ≥ (1 - 0.05)^{1/5}",
+        "R_i ≥ 0.95",
+        "R_i ≥ 1 - (0.05)^{1/5}"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 190 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.k1399.176",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 176,
+      "questionText": "در کارگاهی زمان ساخت قطعه چهارم ۳ ساعت و زمان ساخت قطعه شانزدهم ۱/۹۲ ساعت است. مقدار ضریب یادگیری (R) چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۲",
+        "۰/۶۴",
+        "۰/۸",
+        "۰/۴"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 176 (docx-key-table+official-evidence-agree)."
+    },
+    {
+      "id": "q.phd1401.208",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 208,
+      "questionText": "در بازتعریف «ظرفیت جذب (Absorptive Capacity)» توسط زهرا و جورج (۲۰۰۲)، کدام دو بعد به ترتیب تشکیل‌دهنده «ظرفیت جذب بالقوه (Potential Absorptive Capacity - PACAP)» هستند؟",
+      "passage": null,
+      "options": [
+        "اکتساب (Acquisition) و هضم/درونی‌سازی (Assimilation)",
+        "تبدیل/دگرگونی (Transformation) و بهره‌برداری (Exploitation)",
+        "اکتساب (Acquisition) و بهره‌برداری تجاری (Exploitation)",
+        "خلق دانش درونی و برون‌سپاری فناوری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "adjudication:adjudication-ledger-20261212.json#q.phd1401.208, exam-phd-docx-carried.json",
+      "currentExplanation": "زهرا و جورج (۲۰۰۲) سازه ظرفیت جذب کوهن و لوینتال را به دو بخش و چهار بعد تقسیم کردند:\n۱) ظرفیت جذب بالقوه (PACAP): شامل دو بعد «اکتساب دانش بیرونی (Acquisition)» و «هضم/درک آن (Assimilation)»؛\n۲) ظرفیت جذب محقق‌شده (RACAP): شامل دو بعد «تبدیل/ترکیب دانش جدید با دانش قبلی (Transformation)» و «بهره‌برداری تجاری (Exploitation)». یادداشت بازداوری: این پاسخ کلید رسمی نیست و با رأی بازداوری ثبت شده است."
+    },
+    {
+      "id": "q.k1402.167",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 167,
+      "questionText": "کدام مورد زیر برای مستندسازی و بهبود فرایند انجام کار در یک عملیات یدی با حرکات ریز و جزئیات زیاد کاربرد بیشتری دارد؟",
+      "passage": null,
+      "options": [
+        "دیاگرام جریان",
+        "نمودار سایمو (SIMO)",
+        "نمودار فرایند جریان",
+        "نمودار رابطه بین فعالیت‌ها"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 167 (docx-key-table+official-evidence-agree)."
+    }
+  ],
+  "referencePool": []
+}

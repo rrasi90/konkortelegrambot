@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-17T11:29:51.358Z",
+  "draftRows": 1,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 8678,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45352,
+      "title": "Government budget - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70335,
+      "title": "Public finance - Wikipedia"
+    }
+  ]
+}

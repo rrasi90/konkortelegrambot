@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-17T11:29:22.907Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 14670,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 10011,
+      "title": "Production management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aircraft",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 77869,
+      "title": "Aircraft - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 11261,
+      "title": "Inventory management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_and_motion_study",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37025,
+      "title": "Time and motion study - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Material_requirements_planning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18989,
+      "title": "Material requirements planning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reliability_engineering",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 134610,
+      "title": "Reliability engineering - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Line_balancing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34285,
+      "title": "Production leveling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46180,
+      "title": "Learning curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Absorptive_capacity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31962,
+      "title": "Absorptive capacity - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Methods_engineering",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 32834,
+      "title": "Methods engineering - Wikipedia"
+    }
+  ]
+}

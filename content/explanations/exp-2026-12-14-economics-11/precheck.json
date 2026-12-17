@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-17T11:29:42.608Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 11,
+  "urlsOk": 11,
+  "urlsFailed": 0,
+  "urlCheckMs": 19634,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Classical_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57179,
+      "title": "Classical economics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Neutrality_of_money",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41051,
+      "title": "Neutrality of money - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Budget_constraint",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27188,
+      "title": "Budget constraint - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intertemporal_choice",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26474,
+      "title": "Intertemporal choice - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Aggregate_demand",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56876,
+      "title": "Aggregate demand - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_curve",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38342,
+      "title": "Cost curve - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_function",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49272,
+      "title": "Production function - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Perfect_competition",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74654,
+      "title": "Perfect competition - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marginal_cost",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43500,
+      "title": "Marginal cost - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_good",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78782,
+      "title": "Public good - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Common_pool_resource",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 50066,
+      "title": "Common-pool resource - Wikipedia"
+    }
+  ]
+}

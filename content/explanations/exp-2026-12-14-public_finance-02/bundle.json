@@ -1,0 +1,32 @@
+{
+  "batchId": "exp-2026-12-14-public_finance-02",
+  "subject": "public_finance",
+  "queueBatch": "public_finance-2",
+  "phase": 3,
+  "count": 1,
+  "items": [
+    {
+      "id": "q.k1404.110",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 110,
+      "questionText": "برآورد درآمدهای نفتی و مالیاتی برای سال بودجه به ترتیب در چه مرحله‌ای از تنظیم بودجه دولتی ایران و در کدام نهاد انجام می‌شود؟",
+      "passage": null,
+      "options": [
+        "تعیین سیاست‌های اقتصاد کلان - سازمان برنامه",
+        "تعیین سیاست‌های اقتصاد کلان - وزارت اقتصاد",
+        "تعیین خط‌مشی‌های بودجه - سازمان برنامه",
+        "تعیین خط‌مشی‌های بودجه - وزارت اقتصاد"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 110 (official-evidence)."
+    }
+  ],
+  "referencePool": []
+}
