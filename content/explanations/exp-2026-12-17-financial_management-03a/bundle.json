@@ -1,0 +1,480 @@
+{
+  "batchId": "exp-2026-12-17-financial_management-03a",
+  "subject": "financial_management",
+  "queueBatch": "financial_management-03",
+  "phase": 3,
+  "remainingFresh": 12,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.k1395.163",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 163,
+      "questionText": "ورقه قرضه‌ای با کوپن ۵ درصد ۶ ماهه و قیمت اسمی ۴۰۰۰۰ ریال به قیمت ۳۵۰۰۰ ریال معامله می‌شود. اگر سررسید و زمان پرداخت کوپن آن ۶ ماه بعد باشد نرخ سالانه بازده تا سررسید این ورقه قرضه چند درصد است؟",
+      "passage": null,
+      "options": [
+        "۵",
+        "۱۰",
+        "۲۰",
+        "۴۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.164",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 164,
+      "questionText": "ساختار سرمایه بهینه شرکتی ۴۰ درصد بدهی و ۶۰ درصد حقوق صاحبان سهام است. اگر پیش‌بینی شود سود خالص شرکت ۲۰۰ میلیون ریال و نسبت پرداخت سود ۴۰ درصد باشد نقطه پرش (محل شکستگی) برای حقوق صاحبان سهام در محاسبات هزینه سرمایه چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۱۲۰",
+        "۲۰۰",
+        "۳۰۰",
+        "۳۳۳"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.165",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 165,
+      "questionText": "در ارزیابی پروژه‌های سرمایه‌ای سرمایه در گردش خالص شامل کدام مورد نمی‌باشد؟\nالف) موجودی نقد ب) پیش‌پرداخت سفارشات ج) سود سهام پرداختنی د) تسهیلات مالی بلندمدت هـ) تسهیلات مالی کوتاه‌مدت",
+      "passage": null,
+      "options": [
+        "د و هـ",
+        "الف و ج",
+        "الف",
+        "ج، د، هـ"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.166",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 166,
+      "questionText": "شهرداری آلفا برای خرید تجهیزات جمع‌آوری زباله ۳ گزینه با بازدهی یکسان به شرح زیر دارد (A: عمر مفید ۲ سال، ارزش فعلی مخارج ۳۴ | B: عمر مفید ۴ سال، ارزش فعلی مخارج ۴۸ | C: عمر مفید ۶ سال، ارزش فعلی مخارج ۱۱۰). اگر عامل ارزش فعلی اقساط مساوی (PVIFA) به نرخ ۱۰ درصد برای ۲، ۴ و ۶ سال به ترتیب معادل ۱/۷، ۳/۲ و ۴/۴ باشد اولویت انتخاب کدام است؟",
+      "passage": null,
+      "options": [
+        "B، A و C",
+        "A، B و C",
+        "B، C و A",
+        "C، A و B"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.168",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 168,
+      "questionText": "شرکت بتا ۲۰۰ میلیون ریال مخارج سرمایه‌ای پیش‌بینی نموده است. در ساختار سرمایه مطلوب شرکت نسبت بدهی به حقوق صاحبان سهام ۵۰ درصد است. اگر سود خالص جاری شرکت ۱۰۰ میلیون ریال باشد با فرض تبعیت شرکت از سیاست تقسیم سود باقیمانده چند میلیون ریال از سود خالص تقسیم خواهد شد؟",
+      "passage": null,
+      "options": [
+        "صفر",
+        "۳۳/۳",
+        "۵۰",
+        "۶۶/۷"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.169",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 169,
+      "questionText": "درجه اهرم‌های عملیاتی و مالی شرکت الف به ترتیب ۲ و ۱/۵ می‌باشد. فروش جاری شرکت ۱۲۰ میلیون ریال است. حداکثر مبلغ کاهش در فروش به نحوی که شرکت وارد منطقه زیان نگردد چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۳۴/۳",
+        "۴۰",
+        "۶۰",
+        "۸۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.170",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 170,
+      "questionText": "شرکت آلفا در نظر دارد با حفظ سود خالص و درآمد فروش در سطح فعلی ROE را به ۴۵ درصد افزایش دهد. اگر در شرایط فعلی ROE = 0.3، بدهی به حقوق مالکانه = 0.5، سود خالص به فروش = 0.2 و فروش به دارایی‌ها = 1.5 باشد نسبت ضریب مالکانه هدف چند درصد خواهد بود؟",
+      "passage": null,
+      "options": [
+        "۵۰",
+        "۳۳",
+        "۱۰۰",
+        "۱۵۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.171",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 171,
+      "questionText": "با توجه به اطلاعات زیر جریان نقد عملیاتی شرکت چند میلیون ریال است؟\nسود ناخالص ۲۰ میلیون ریال | کاهش حساب‌های دریافتنی تجاری طی دوره ۳ میلیون ریال | کاهش حساب‌های پرداختنی تجاری طی دوره یک میلیون ریال | فروش کالا ۱۰۰ میلیون ریال | هزینه استهلاک ۵ میلیون ریال | استقراض جدید طی سال ۸ میلیون ریال",
+      "passage": null,
+      "options": [
+        "۲۵",
+        "۳۵",
+        "۲۷",
+        "۱۰۸"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.173",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 173,
+      "questionText": "ارزش فعلی یک جریان نقدی که در پایان سال اول ۱۰۰ ریال است و نرخ رشد یک سال بعد آن ۱۰ درصد و پس از آن صفر است با نرخ تنزیل ۲۵ درصد چند ریال می‌باشد؟",
+      "passage": null,
+      "options": [
+        "۴۳۲",
+        "۱۶۸",
+        "۳۷۸",
+        "۷۳۳"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.175",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 175,
+      "questionText": "سهامداران شرکت آلفا می‌توانند به ازای هر ۴ سهم یک سهم جدید با استفاده از حق تقدم با پرداخت ۱۰۰۰ ریال خریداری نمایند. اگر قیمت جاری هر سهم شرکت آلفا ۲۰۰۰ ریال باشد ارزش هر برگ حق تقدم چند ریال است؟",
+      "passage": null,
+      "options": [
+        "۲۵۰",
+        "۱۰۰۰",
+        "۵۰۰",
+        "۲۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1396.171",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 171,
+      "questionText": "جریان‌های نقدی ورودی یک پروژه سرمایه‌ای طی ۳ سال آینده به ترتیب شامل ۱۰۰، ۲۰۰ و ۳۰۰ میلیون ریال پیش‌بینی می‌شود. با در نظر گرفتن اینکه نرخ‌های تنزیل در ۳ سال آینده یکسان پیش‌بینی نمی‌شود استفاده از نرخ‌های مربوط به کدام وضعیت موجب می‌شود تا در مجموع ارزش فعلی جریان‌های نقدی مزبور بیشترین مقدار شود؟\n(A: سال ۱=0.2، سال ۲=0.18، سال ۳=0.15 | B: سال ۱=0.15، سال ۲=0.18، سال ۳=0.2 | C: سال ۱=0.18، سال ۲=0.15، سال ۳=0.2 | D: سال ۱=0.18، سال ۲=0.2، سال ۳=0.15)",
+      "passage": null,
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۱۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1396.172",
+      "subject": "financial_management",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 172,
+      "questionText": "تسهیلات بانکی ۱۰۰ میلیون ریالی به نرخ ۱۲ درصد و مدت ۳ سال مستلزم پرداخت ۳ قسط سالیانه ۴۲ میلیون ریالی است. سود مربوط به سال دوم چند میلیون ریال است؟",
+      "passage": null,
+      "options": [
+        "۱۲",
+        "۸/۷",
+        "۸/۴",
+        "۷"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Net_present_value",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 7
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Weighted_average_cost_of_capital",
+      "sampleTopic": "نرخ هزینهٔ سرمایهٔ موزون میانگین هزینهٔ منابع مالی بیرونی است و وزن هر منبع را بر پایهٔ ارزش بازار آن می‌سنجد.",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_discount_model",
+      "sampleTopic": "در ابتدای سال ۹۸، سود سال ۹۷ قبلاً پرداخت شده و فقط دو جریان آینده مانده است: سود ثابت ۱۰۰ ریالی سال ۹۸ و پس ا",
+      "usedCount": 5
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در سیاست سود باقیمانده، سود تقسیمی فقط پس از تأمین سهم حقوق صاحبان سهام از مخارج سرمایه‌ای پرداخت می‌شود و نسب",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "جریان نقدی عملیاتی از سود عملیاتی آغاز می‌شود و هزینهٔ استهلاک که هزینهٔ نقدی نیست به آن بازگردانده می‌شود. اف",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Working_capital",
+      "sampleTopic": "استراتژی محافظه‌کارانه در سرمایه در گردش، ریسک کمبود نقدینگی را با نگهداری دارایی جاری فراوان و تکیهٔ کم بر بد",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
+      "sampleTopic": "قیمت تئوریک پس از افزایش سرمایه میانگین موزون قیمت قبل و قیمت پذیره‌نویسی است و سهام جایزه هزینه‌ای برای سهامد",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operating_leverage",
+      "sampleTopic": "درجهٔ اهرم عملیاتی نسبت درصد تغییر سود عملیاتی به درصد تغییر فروش است و از حاشیهٔ مشارکت بر سود عملیاتی به دست",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yield_curve",
+      "sampleTopic": "ساختار زمانی نرخ‌های بهره بر پایهٔ نرخ واقعی، صرف تورم و صرف ریسک نوسان نرخ بهره در سررسیدهای گوناگون شکل می‌گ",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Debt-to-equity_ratio",
+      "sampleTopic": "نسبت بدهی به دارایی پس از انتشار سهام و بازپرداخت بدهی برابر ۲۰ درصد می‌شود و دارایی‌ها با این جابه‌جایی ثابت ",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Share_repurchase",
+      "sampleTopic": "بازخرید سهام برگرداندن وجه نقد به سهامداران و کاهش همزمان دارایی نقدی و حقوق مالکانه است.",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+      "sampleTopic": "در نظریهٔ میلر و مودیلیانی با مالیات، ارزش شرکت اهرمی برابر ارزش شرکت بدون بدهی به‌علاوهٔ ارزش فعلی سپر مالیات",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Internal_rate_of_return",
+      "sampleTopic": "نقطهٔ سربه‌سر مالی یعنی نقطه‌ای که ارزش فعلی خالص پروژه صفر می‌شود؛ در همین نقطه نرخ بازده داخلی با نرخ بازده ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Free_cash_flow",
+      "sampleTopic": "جریان نقد آزاد برابر است با جریان نقد حاصل از فعالیت‌های عملیاتی منهای مخارج سرمایه‌ای؛ مخارج سرمایه‌ای در صور",
+      "usedCount": 2
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/par-and-forward-rates",
+      "sampleTopic": "جریان نقدی با نرخ ثابت در هر سال در عامل رشد همان سال ضرب می‌شود و تعداد دفعات رشد از سال دوم تا دهم شمرده می‌",
+      "usedCount": 2
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "دریافتی نقدی از مشتریان از فروش ساخته می‌شود، اما بخش نسیه و بخش پیش‌فروش با تغییر ماندهٔ حساب‌های دریافتنی و ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_conversion_cycle",
+      "sampleTopic": "دورهٔ عملیاتی از جمع روزهای موجودی کالا و دریافتنی ساخته می‌شود و دورهٔ گردش نقد با کسر روزهای پرداختنی از دور",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_structure",
+      "sampleTopic": "اهرم مالی با بزرگ‌کردن نوسان سود هر سهم و ریسک صاحبان سهام عادی همراه است و کاهش بدهی نسبت سرمایه‌ای، شدت این ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Present_value",
+      "sampleTopic": "ارزش فعلی یک مبلغ یک واحدی در پایان پنج دوره با نرخ تنزیل سالانهٔ ده درصد، از تنزیل مبلغ آینده با عامل تنزیل ب",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Pecking_order_theory",
+      "sampleTopic": "نظریهٔ سلسله مراتب تأمین مالی بر پایهٔ اطلاعات نامتقارن بنا شده است و ترتیب ترجیح منابع مالی را سود انباشته، س",
+      "usedCount": 1
+    },
+    {
+      "url": "https://openstax.org/books/principles-finance/pages/11-2-dividend-discount-models-ddms",
+      "sampleTopic": "ارزش سهم برابر با ارزش فعلی همهٔ سودهای نقدی آینده است؛ شرکت در پایان سال چهارم برای نخستین بار نیمی از سود خا",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Double_taxation",
+      "sampleTopic": "وقتی سود شرکت پس از مالیات شرکتی میان سهامداران تقسیم می‌شود، سود نقدی دوباره مشمول مالیات می‌شود و مالیات مؤث",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_of_capital",
+      "sampleTopic": "هزینهٔ سهام ممتاز چون از سود پس از مالیات پرداخت می‌شود، سپر مالیاتی ندارد و برابر با سی درصد است؛ هزینهٔ بدهی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Geometric_mean",
+      "sampleTopic": "میانگین هندسی بازده همواره کمتر یا مساوی میانگین حسابی است؛ برابری فقط وقتی رخ می‌دهد که همهٔ بازده‌ها برابر ب",
+      "usedCount": 1
+    },
+    {
+      "url": "https://analystprep.com/blog/beta-and-capm",
+      "sampleTopic": "نسبت <bdi>PEG</bdi> از تقسیم نسبت <bdi>P/E</bdi> بر نرخ رشد مورد انتظار سود هر سهم ساخته می‌شود و نرخ رشد آیند",
+      "usedCount": 1
+    },
+    {
+      "url": "https://analystprep.com/cfa-level-1-exam/fixed-income/macaulay-modified-effective-durations",
+      "sampleTopic": "وقتی نرخ کوپن از بازده تا سررسید بازار بزرگ‌تر است، اوراق بالاتر از ارزش اسمی قیمت‌گذاری می‌شود و با نزدیک شدن",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cumulative_voting",
+      "sampleTopic": "در رأی‌گیری تجمعی هر سهم به اندازهٔ شمار کرسی‌ها رأی دارد و سهامدار می‌تواند همهٔ رأی‌هایش را به نامزدهای دلخو",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Break-even_(economics)",
+      "sampleTopic": "در نقطهٔ سربه‌سر حسابداری حاشیهٔ فروش هر واحد همهٔ هزینه‌های ثابت از جمله استهلاک را پوشش می‌دهد. در نقطهٔ سرب",
+      "usedCount": 1
+    },
+    {
+      "url": "https://exinfm.com/board/effective_interest_rates.htm",
+      "sampleTopic": "در ماندهٔ جبرانی، وام‌گیرنده باید درصدی از وام را نزد بانک نگه دارد و نمی‌تواند آن بخش را خرج کند. بهره بر کل ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Leverage_(finance)",
+      "sampleTopic": "شرکت فعلاً بدهی ندارد و سود هر سهم برابر سود پیش از بهره و مالیات تقسیم بر ۴۰۰ هزار سهم است. پس از انتشار ۴ می",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow",
+      "sampleTopic": "فروش نقدی از فروش تعهدی با کسر افزایش حساب‌های دریافتنی به دست می‌آید چون بخشی از فروش هنوز وصول نشده است.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_value_added",
+      "sampleTopic": "ارزش افزودهٔ اقتصادی برابر سود عملیاتی پس از مالیات منهای حاصل‌ضرب هزینهٔ سرمایه در سرمایهٔ به کار رفته است.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Statement_of_cash_flows",
+      "sampleTopic": "در روش غیرمستقیم جریان نقد عملیاتی از سود خالص شروع می‌شود و اقلام غیرنقدی و تغییر اقلام سرمایه در گردش به آن ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend",
+      "sampleTopic": "تقسیم سود نقدی خروج واقعی وجه نقد از شرکت است، اما زیان، کاهش حاشیهٔ سود و کاهش نسبت بدهی به‌خودی‌خود پرداخت ن",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Break-even",
+      "sampleTopic": "نقطهٔ سربه‌سری از تقسیم هزینهٔ ثابت بر حاشیهٔ فروش هر واحد به دست می‌آید و در نقطهٔ نقدی هزینهٔ استهلاک غیرنقد",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Financial_leverage",
+      "sampleTopic": "درجهٔ اهرم مالی از درصد تغییر سود قبل از مالیات نسبت به درصد تغییر سود عملیاتی ساخته می‌شود و هزینهٔ مالی ثابت",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Takeover",
+      "sampleTopic": "تصاحب یک سازوکار انضباطی بازار است و وقتی مدیریت ارزش سهامداران را بالا نبرد، خریدار بیرونی با جایگزینی مدیریت",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "استارتاپ با جریان نقدی منفی و درآمد نامطمئن توان پرداخت تعهد ثابت بهره و اصل بدهی را ندارد و وام‌دهنده نیز چنی",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_yield",
+      "sampleTopic": "نسبت سود نقدی تقسیمی سود نقدی هر سهم را به سود هر سهم مرتبط می‌کند و نسبت قیمت به سود قیمت هر سهم را با سود هر",
+      "usedCount": 1
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "checkedAt": "2026-12-17T16:36:11.405Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 11,
+  "urlsOk": 11,
+  "urlsFailed": 0,
+  "urlCheckMs": 5203,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Bond_(finance)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 71098,
+      "title": "Bond (finance) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_of_capital",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40920,
+      "title": "Cost of capital - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capital_budgeting",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38152,
+      "title": "Capital budgeting - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dividend_policy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35351,
+      "title": "Dividend policy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operating_leverage",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18344,
+      "title": "Operating leverage - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Financial_leverage",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38931,
+      "title": "Leverage (finance) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/DuPont_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30102,
+      "title": "DuPont analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operating_cash_flow",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 16122,
+      "title": "Operating cash flow - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Present_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36991,
+      "title": "Present value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rights_issue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36152,
+      "title": "Rights issue - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Loan",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43627,
+      "title": "Loan - Wikipedia"
+    }
+  ]
+}
