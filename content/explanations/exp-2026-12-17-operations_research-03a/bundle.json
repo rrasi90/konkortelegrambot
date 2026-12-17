@@ -1,0 +1,310 @@
+{
+  "batchId": "exp-2026-12-17-operations_research-03a",
+  "subject": "operations_research",
+  "queueBatch": "operations_research-03",
+  "phase": 3,
+  "remainingFresh": 12,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.k1393.142",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 142,
+      "questionText": "مسأله زیر را در نظر بگیرید: Z^1 = { max ∑ c_j x_j | ∑ a_{ij} x_j ≤ b_i , x_j ≥ 0 } که در آن c_j, b_i, a_{ij} اعداد صحیح هستند و y_i^* جواب بهینه ثانویه این مسأله است. حال فرض کنید که Z^2 = { max ∑ c_j x_j | ∑ a_{ij} x_j ≤ k b_i + λ_i , x_j ≥ 0 }. چنانچه جواب مسأله اخیر موجه باشد در مورد رابطه بین Z^1 و Z^2 کدام گزینه درست است؟",
+      "passage": null,
+      "options": [
+        "Z^2 < Z^1",
+        "Z^2 = k Z^1 + ∑ λ_i y_i^*",
+        "Z^2 ≥ k Z^1 + ∑ λ_i y_i^*",
+        "Z^2 ≤ k Z^1 + ∑ λ_i y_i^*"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.144",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 144,
+      "questionText": "اگر در مسأله برنامه‌ریزی خطی زیر Min Z = c^T x ; s.t: A x ≥ b باشد و A = [A1; A2]^T و b = [b1; b2]^T باشد و y1, y2 به ترتیب به عنوان متغیرهای دوگان متناظر با قیود اول و دوم در نظر گرفته شود و x* نیز جواب بهینه این مسأله باشد به گونه‌ای که A1 x* > b1 و A2 x* = b2 باشد در این صورت کدام گزینه صحیح است؟",
+      "passage": null,
+      "options": [
+        "y1^* ≥ 0, y2^* = 0",
+        "y1^* ≥ 0, y2^* ≥ 0",
+        "y1^* = 0, y2^* ≥ 0",
+        "y1^* = 0, y2^* ≤ 0"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1393.145",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 145,
+      "questionText": "در مسأله برنامه‌ریزی ریاضی زیر با فرض مثبت بودن سه پارامتر α, β, γ:\nMax{ Min(α β x1, β^2 x2) } ; s.t: α x1 + β x2 = γ ; x_j ≥ 0 , j = 1, 2\nمقدار تابع هدف کدام است؟",
+      "passage": null,
+      "options": [
+        "α γ / 2",
+        "β γ / 2",
+        "γ / (2α)",
+        "γ / (2β)"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.131",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 131,
+      "questionText": "دو مسأله P1 و P2 را در نظر بگیرید: (P1) Min Cx ; s.t: b1 ≤ Ax ≤ b2 | (P2) Min Cx ; s.t: Ax + S = b2. متغیر S در P2 باید چه شرایطی داشته باشد تا این دو مسأله معادل باشند؟",
+      "passage": null,
+      "options": [
+        "0 ≤ S ≤ b2 - b1",
+        "0 ≤ S ≤ b1 - b2",
+        "0 ≤ S ≤ -(b1 + b2)",
+        "0 ≤ S ≤ b1 + b2"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.135",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 135,
+      "questionText": "مسأله بیشینه‌سازی Z = CX با محدودیت‌های AX = P_0 را که در آن P_0 > 0 و X ≥ 0 می‌باشد را در نظر بگیرید. فرض کنید بردار وارد شونده P_j به صورتی است که در آن حداقل یک عنصر y_{ij} بزرگ‌تر از صفر است. اگر β P_j که در آن β مقداری مثبت است به جای P_j قرار گیرد با این فرض که x_j متغیر وارد شونده باقی بماند رابطه بین x_j جدید و x_j قدیم کدام است؟",
+      "passage": null,
+      "options": [
+        "x_j جدید = x_j قدیم / β",
+        "x_j جدید = x_j قدیم",
+        "x_j قدیم = β × x_j جدید",
+        "x_j جدید = β × x_j قدیم"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.136",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 136,
+      "questionText": "کشاوری در مزرعه خود سه محصول پنبه (۱)، جو (۲) و ذرت (۳) را کشت می‌کند. کشاورز تمایل دارد درصد زمین تخصیص یافته به کشت پنبه در مزرعه اول حداقل ۶۰ درصد باشد. اگر x_{ij} را میزان محصول کشت شده از نوع i ام در مزرعه j ام بدانیم کدام مورد خواسته کشاورز را به صورت ریاضی مدل کرده است؟",
+      "passage": null,
+      "options": [
+        "0.4 x_{11} - 0.6 x_{21} - 0.6 x_{31} ≥ 0",
+        "0.4 x_{11} - 0.6 x_{21} - 0.6 x_{31} ≤ 0",
+        "0.6 x_{11} - 0.4 x_{21} - 0.4 x_{31} ≤ 0",
+        "0.6 x_{11} - 0.4 x_{21} - 0.4 x_{31} ≥ 0"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.139",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 139,
+      "questionText": "در روش صفحات برش هدف از اضافه کردن محدودیت صفحه برش کدام مورد است؟",
+      "passage": null,
+      "options": [
+        "تعدادی از جواب‌های صحیح غیربهینه حذف شوند.",
+        "قسمتی از ناحیه امکان‌پذیر غیرصحیح حذف شود.",
+        "یک کرانه برای تابع هدف به دست آید.",
+        "جواب فعلی بنابر تابع هدف بهبود یابد."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.147",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 147,
+      "questionText": "محدودیت برش مسئله برنامه‌ریزی عدد صحیح زیر به صورت (2/23)s1 + s2/23 ≥ 1/2 است. این محدودیت به صورت کدام محدودیت در صورت مسئله اصلی ظاهر می‌شود؟\nMax Z = 7x1 + 9x2 ; s.t: -x1 + 3x2 ≤ 5 ; 7x1 + x2 ≤ 35 ; x1, x2 ≥ 0",
+      "passage": null,
+      "options": [
+        "x2 ≤ 4",
+        "x1 + x2 ≤ 7",
+        "x2 ≥ 4",
+        "x1 + x2 ≥ 7"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.148",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 148,
+      "questionText": "اگر x1, x2 و x3 معرف سه پروژه باشد و انجام x3 مشروط به انجام حداقل یکی از پروژه‌های ۱ و ۲ باشد کدام محدودیت بیانگر این شرط است؟",
+      "passage": null,
+      "options": [
+        "x1 + x2 - 2x3 ≥ 0 ; x1, x2, x3 = 0, 1",
+        "x1 + x2 - x3 ≥ 0 ; x1, x2, x3 = 0, 1",
+        "x1 + x2 - x3 ≤ 0 ; x1, x2, x3 = 0, 1",
+        "x1 + x2 - 2x3 ≤ 0 ; x1, x2, x3 = 0, 1"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.149",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 149,
+      "questionText": "ماتریس سود مربوط به تخصیص ۳ فرد به ۳ شغل به صورت زیر است؛ جواب بهینه مسئله کدام است؟\nفرد \\ شغل | A | B | C\n۱ | ۱۰ | ۹ | ۳\n۲ | ۱۰ | ۱۰ | ۲\n۳ | ۱۰ | ۱۰ | ۴",
+      "passage": null,
+      "options": [
+        "۱ به B، ۲ به A و ۳ به C",
+        "۱ به B، ۲ به C و ۳ به A",
+        "۱ به A، ۲ به B و ۳ به C",
+        "۱ به C، ۲ به B و ۳ به A"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.150",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 150,
+      "questionText": "جواب بهینه مسئله حمل و نقل به صورت زیر است (مبدأ ۱ به مقصد ۲: هزینه ۱۰ جریان ۱۱۰، u1=0 | مبدأ ۲ به مقصد ۲: هزینه C_22 جریان ۸۰، به مقصد ۳: هزینه ۲۰ جریان ۸۰، u2=20 | مبدأ ۳ به مقصد ۱: هزینه ۱۰ جریان ۱۴۰، به مقصد ۲: هزینه C_32 جریان ۱۰، v1=0, v3=0). مقادیر C_22 و C_32 به ترتیب کدام است؟",
+      "passage": null,
+      "options": [
+        "۳۰ و ۲۰",
+        "۲۰ و ۳۰",
+        "۳۰ و ۱۰",
+        "۱۰ و ۳۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.151",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 151,
+      "questionText": "برنامه‌ریزی خطی زیر را در نظر بگیرید:\nMax Z = 30x1 + 50x2 + 20x3\ns.t: 5x1 + 9x2 + 4x3 ≤ 25 ; 5x1 + 12x2 + 5x3 ≤ 40 ; x1, x2, x3 ≥ 0\nمی‌دانیم که معکوس پایه بهینه به صورت B^{-1} = [[3/5, -1/5], [-1/5, 1/5]] است. متغیر جدید x4 با ضرایب فنی [3, 5]^T به مسئله اضافه می‌شود؛ به ازای چه مقدار C_4 ضریب x4 در تابع هدف مسئله دارای جواب بهینه چندگانه است؟",
+      "passage": null,
+      "options": [
+        "۱۸",
+        "۱۹",
+        "۲۰",
+        "۲۲"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 37
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sensitivity_analysis",
+      "sampleTopic": "در جدول نهایی، ستون هر متغیر کمبود نشان می‌دهد تغییر یک واحد در سمت راست محدودیت مربوط با چه ضریبی به متغیرهای",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نیاز هر واحد محصول به قطعه، قید مصرف را به‌صورت مقدار تولید ضرب در نیاز واحدی می‌سازد و خرید هر قطعه دست‌کم به",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Kruskal%27s_algorithm",
+      "sampleTopic": "کم‌ترین شبکهٔ پیونددهندهٔ همهٔ گره‌ها همان درخت فراگیر کمینه است. الگوریتم کروسکال یال‌ها را از ارزان به گران ",
+      "usedCount": 1
+    }
+  ]
+}

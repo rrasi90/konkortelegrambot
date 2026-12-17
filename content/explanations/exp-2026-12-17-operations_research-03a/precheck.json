@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-17T16:49:25.725Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 3063,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 93950,
+      "title": "Linear programming - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45452,
+      "title": "Integer programming - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assignment_problem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35955,
+      "title": "Assignment problem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transportation_problem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49722,
+      "title": "Transportation theory (mathematics) - Wikipedia"
+    }
+  ]
+}
