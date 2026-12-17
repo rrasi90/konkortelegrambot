@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-17T11:50:37.071Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 15786,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Marshall_McLuhan",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 150699,
+      "title": "Marshall McLuhan - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 65625,
+      "title": "Publishing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lithography",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49278,
+      "title": "Lithography - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Tabriz",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 135055,
+      "title": "Tabriz - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Copyright",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113986,
+      "title": "Copyright - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Copyright_law_of_the_European_Union",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47812,
+      "title": "Copyright law of the European Union - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Persian_calligraphy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33547,
+      "title": "Persian calligraphy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Taliq_script",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29653,
+      "title": "Taliq script - Wikipedia"
+    }
+  ]
+}
