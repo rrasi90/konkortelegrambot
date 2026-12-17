@@ -71,7 +71,7 @@ import { learningCourses } from './learning-catalog';
 import { initializeFSRSState, Rating, scheduleNextFSRS } from '@ael/engine';
 import type { LearningCourse } from '@ael/engine';
 import { FormativeQuizError } from '@ael/engine';
-import { issueSessionToken, verifySessionToken, verifyTelegramInitData } from './auth';
+import { constantTimeEqual, issueSessionToken, verifySessionToken, verifyTelegramInitData } from './auth';
 import { InMemoryRateLimiter, RATE_LIMITS, clientIp, hashKey } from './rate-limit';
 import type { CloudflareRateLimit, RouteClass } from './rate-limit';
 import type { AppUser, DataStore, ReminderPreference, UserStats } from './store';
@@ -183,15 +183,16 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (env.ALLOW_DEMO_AUTH === 'true') {
       throw new Error('SECURITY VIOLATION: ALLOW_DEMO_AUTH must not be enabled in production.');
     }
-    const hasRateLimitBinding = Boolean(
-      env.AUTH_RATE_LIMITER ||
-      env.WRITE_RATE_LIMITER ||
-      env.WEBHOOK_RATE_LIMITER ||
+    // هر سه کلاس مسیر (auth/write/webhook) binding جدا دارند؛ پذیرش «هر یک
+    // کافی است» یعنی کلاسی که binding ندارد بی‌صدا روی fallback حافظه‌ای
+    // per-isolate می‌افتد و عملاً بدون محدودیت می‌شود. limiter تزریق‌شده
+    // در تست هر سه کلاس را پوشش می‌دهد و جای هر سه را می‌گیرد.
+    const hasAllRateLimitBindings = Boolean(
       options.rateLimiter ||
-      options.rateLimits,
+      (env.AUTH_RATE_LIMITER && env.WRITE_RATE_LIMITER && env.WEBHOOK_RATE_LIMITER),
     );
-    if (!hasRateLimitBinding) {
-      throw new Error('CONFIG ERROR: Rate limiting binding is required in production.');
+    if (!hasAllRateLimitBindings) {
+      throw new Error('CONFIG ERROR: AUTH_RATE_LIMITER, WRITE_RATE_LIMITER and WEBHOOK_RATE_LIMITER bindings are all required in production.');
     }
   }
   const secret = env.SESSION_SECRET || 'dev-secret';
@@ -268,15 +269,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     };
   }
 
-  /** Token comparison without leaking the matching prefix through timing. */
-  function constantTimeTokenEqual(expected: string, provided: string): boolean {
-    if (expected.length !== provided.length) return false;
-    let difference = 0;
-    for (let i = 0; i < expected.length; i++) {
-      difference |= expected.charCodeAt(i) ^ provided.charCodeAt(i);
-    }
-    return difference === 0;
-  }
+  /** Token comparison without leaking the matching prefix through timing (shared with auth.ts). */
+  const constantTimeTokenEqual = (expected: string, provided: string): boolean =>
+    constantTimeEqual(expected, provided);
 
   const depsBotToken = env.TELEGRAM_BOT_TOKEN;
 
@@ -561,7 +556,20 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const binding = bindingFor(routeClass);
     let success: boolean;
     if (binding) {
-      ({ success } = await binding.limit({ key }).catch(() => ({ success: true })));
+      try {
+        ({ success } = await binding.limit({ key }));
+      } catch (err) {
+        // خطای binding در پروداکشن نباید fail-open شود (قطعی موقت ⇒ حذف کامل
+        // محدودیت). در dev فقط لاگ و عبور تا کار محلی قفل نشود.
+        console.error('[rate-limit] binding.limit failed:', err);
+        if (isProduction) {
+          return c.json(
+            { error: 'سرویس فعلاً در دسترس نیست. چند لحظه بعد دوباره تلاش کنید.' },
+            { status: 503, headers: { 'Cache-Control': 'no-store' } },
+          );
+        }
+        success = true;
+      }
     } else {
       const mem = new InMemoryRateLimiter(rateLimits, limit, RATE_WINDOW_MS);
       ({ success } = await mem.limit({ key }));
@@ -587,6 +595,18 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   app.use('/api/exam-simulation*', (c, next) => rateLimit(c, next, 'write'));
   app.use('/api/reminders*', (c, next) => rateLimit(c, next, 'write'));
   app.use('/api/feedback', (c, next) => rateLimit(c, next, 'write'));
+  // پوشش F-2: مسیرهای mutate جاافتاده از قلم محدودکننده (PUTهای تنظیمات/انتخاب‌ها،
+  // فریز استریک، پاسخ پنل، صدور بلیت ادمین و کل روتر ادمین). فقط mutationها
+  // محدود می‌شوند؛ GETها (پولینگ داشبورد) از سقف ۶۰/min کاربر نمی‌خورند.
+  const writeOnly = (c: AppContext, next: () => Promise<void>): Promise<Response | void> =>
+    c.req.method === 'GET' || c.req.method === 'HEAD' ? next() : rateLimit(c, next, 'write');
+  app.use('/api/exam-selection', writeOnly);
+  app.use('/api/course-selections', writeOnly);
+  app.use('/api/tracks', writeOnly);
+  app.use('/api/settings', writeOnly);
+  app.use('/api/streak/freeze', writeOnly);
+  app.use('/api/panel/feedback/*', writeOnly);
+  app.use('/api/admin/*', writeOnly);
 
   // AEL-509 (AT-AEL-18): منبع حقیقت Runtime کاتالوگ = Release فعال DB.
   // Legacy static فقط تا پیش از انتشار اولین Release باقی است (ADR-003) و برچسب legacy دارد.
@@ -967,18 +987,28 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     if (typeof feedback.listFeedbackThreads !== 'function') {
       return c.json({ error: 'لایهٔ فیدبک در دسترس نیست.' }, 503);
     }
-    const threads = await feedback.listFeedbackThreads({ status: null, limit: 200 });
-    const reports = threads
-      .filter((thread) => thread.category === 'content_issue' || thread.category === 'question_report')
-      .map((thread) => ({
-        id: String(thread.id ?? ''),
-        category: String(thread.category ?? ''),
-        body: String(thread.body ?? ''),
-        status: String(thread.status ?? 'open'),
-        createdAt: String(thread.created_at ?? thread.createdAt ?? ''),
-        contentType: thread.related_entity_type ? String(thread.related_entity_type) : null,
-        contentId: thread.related_entity_id ? String(thread.related_entity_id) : null,
-      }));
+    // ادمین همهٔ اعلام‌های کاربر را می‌خواند: مشکل سؤال/محتوا (question_report،
+    // content_issue) و مشکل فنی/صفحه (technical) و پیام عمومی (general،
+    // suggestion). فیلتر قبلی فقط دو دستهٔ محتوایی بود و گزارش صفحه‌ها را پنهان می‌کرد.
+    const requestedLimit = Number(c.req.query('limit') ?? 200);
+    const threads = await feedback.listFeedbackThreads({
+      status: null,
+      limit: Number.isFinite(requestedLimit) ? Math.min(500, Math.max(1, requestedLimit)) : 200,
+    });
+    const reports = threads.map((thread) => ({
+      id: String(thread.id ?? ''),
+      category: String(thread.category ?? ''),
+      body: String(thread.body ?? ''),
+      status: String(thread.status ?? 'open'),
+      createdAt: String(thread.created_at ?? thread.createdAt ?? ''),
+      contentType: thread.related_entity_type ? String(thread.related_entity_type) : null,
+      contentId: thread.related_entity_id ? String(thread.related_entity_id) : null,
+      userId: thread.user_id ? String(thread.user_id) : null,
+      telegramUserId:
+        thread.telegram_user_id !== null && thread.telegram_user_id !== undefined
+          ? Number(thread.telegram_user_id)
+          : null,
+    }));
     return c.json({ reports });
   });
 
@@ -3853,25 +3883,39 @@ async function runReminderSweep(env: Env): Promise<void> {
     markReminderSent?: (userId: string, localDate: string) => Promise<void>;
   };
   if (typeof reminderStore.listReminderPreferences !== 'function' || typeof reminderStore.markReminderSent !== 'function') return;
-  const reminders = await reminderStore.listReminderPreferences();
+  let reminders: ReminderPreference[];
+  try {
+    reminders = await reminderStore.listReminderPreferences();
+  } catch (err) {
+    console.error('[reminder-sweep] listReminderPreferences failed:', err);
+    return;
+  }
   const now = new Date();
   const appUrl = env.APP_URL || 'https://t.me';
   for (const reminder of reminders) {
-    if (!reminder.enabled) continue;
-    const local = zonedParts(now, reminder.timezone);
-    if (!local) continue;
-    if (reminder.lastSentOn === local.date) continue;
-    if (!reminder.weekdays.includes(local.weekday)) continue;
-    if (insideQuietHours(local.time, reminder.quietStart, reminder.quietEnd)) continue;
-    const target = minutesOfDay(reminder.timeLocal);
-    const current = minutesOfDay(local.time);
-    if (current < target || current >= target + 15) continue;
-    // chatId در پیام خصوصی تلگرام همان telegramUserId است.
-    const user = await store.getUser(reminder.userId).catch(() => null);
-    const chatId = user?.telegramUserId;
-    if (!chatId) continue;
-    const result = await sendTelegramReminder(env.TELEGRAM_BOT_TOKEN, chatId, appUrl);
-    if (result.ok) await reminderStore.markReminderSent(reminder.userId, local.date);
+    // خطای یک کاربر (ردیف خراب، timezone نامعتبر، خطای DB روی markReminderSent)
+    // نباید بقیهٔ صف این tick را گرسنه بگذارد؛ وگرنه همان ردیف هر ۱۵ دقیقه
+    // اول صف می‌میرد و یادآور بقیه هیچ‌وقت ارسال نمی‌شود.
+    try {
+      if (!reminder.enabled) continue;
+      const local = zonedParts(now, reminder.timezone);
+      if (!local) continue;
+      if (reminder.lastSentOn === local.date) continue;
+      if (!reminder.weekdays.includes(local.weekday)) continue;
+      if (insideQuietHours(local.time, reminder.quietStart, reminder.quietEnd)) continue;
+      const target = minutesOfDay(reminder.timeLocal);
+      const current = minutesOfDay(local.time);
+      if (current < target || current >= target + 15) continue;
+      // chatId در پیام خصوصی تلگرام همان telegramUserId است.
+      const user = await store.getUser(reminder.userId).catch(() => null);
+      const chatId = user?.telegramUserId;
+      if (!chatId) continue;
+      const result = await sendTelegramReminder(env.TELEGRAM_BOT_TOKEN, chatId, appUrl);
+      if (result.ok) await reminderStore.markReminderSent(reminder.userId, local.date);
+    } catch (err) {
+      console.error(`[reminder-sweep] reminder for user ${reminder.userId} failed:`, err);
+      continue;
+    }
   }
 }
 
@@ -3880,6 +3924,10 @@ export default {
     return createApp(env).fetch(request);
   },
   async scheduled(_event: unknown, env: Env, _ctx: unknown): Promise<void> {
-    await runReminderSweep(env);
+    try {
+      await runReminderSweep(env);
+    } catch (err) {
+      console.error('[reminder-sweep] sweep failed:', err);
+    }
   },
 };

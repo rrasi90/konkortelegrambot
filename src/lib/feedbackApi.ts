@@ -13,6 +13,9 @@ export type ReportReason =
   | 'unclear'
   | 'duplicate'
   | 'bad_source'
+  | 'ui_bug'
+  | 'slow'
+  | 'missing'
   | 'other';
 
 export const REPORT_REASON_LABELS: Record<ReportReason, string> = {
@@ -21,14 +24,66 @@ export const REPORT_REASON_LABELS: Record<ReportReason, string> = {
   unclear: 'مبهم',
   duplicate: 'تکراری',
   bad_source: 'منبع نامعتبر',
+  ui_bug: 'نمایش یا کارکرد',
+  slow: 'کندی یا هنگ',
+  missing: 'چیزی نیست یا ناقص است',
   other: 'سایر',
 };
 
+/**
+ * نوع بخشِ گزارش. مقدار خام روی سرور در `related_entity_type` ذخیره می‌شود
+ * (سقف ۳۲ نویسه) و دستهٔ بک‌اند از همین نوع نگاشته می‌شود، چون constraint
+ * جدول `feedback_threads` فقط پنج دستهٔ قدیمی را می‌پذیرد.
+ */
+export type ReportTargetType =
+  | 'question'
+  | 'card'
+  | 'flashcard'
+  | 'lesson'
+  | 'book'
+  | 'exam'
+  | 'section'
+  | 'screen'
+  | 'app';
+
+export const REPORT_TARGET_LABELS: Record<ReportTargetType, string> = {
+  question: 'سؤال',
+  card: 'کارت درس',
+  flashcard: 'فلش‌کارت',
+  lesson: 'درس',
+  book: 'کتاب',
+  exam: 'آزمون',
+  section: 'بخش',
+  screen: 'صفحه',
+  app: 'کل برنامه',
+};
+
 export interface ContentReportInput {
-  contentType: 'card' | 'lesson' | 'question';
+  contentType: ReportTargetType;
   contentId: string;
   reason: ReportReason;
+  /** متن آزاد مشکل که کاربر نوشته است؛ در UI الزامی و حداقل ۱۰ نویسه است. */
   details?: string;
+  /** نام صفحه یا بخشی که گزارش از آن ارسال شده؛ برای جست‌وجوی ادمین مفید است. */
+  screen?: string;
+}
+
+/** نگاشت نوع بخش به دستهٔ مجاز بک‌اند؛ سؤال مشخص کلید سؤال دارد، بقیه «محتوایی» یا «فنی». */
+function categoryForTarget(input: ContentReportInput): string {
+  switch (input.contentType) {
+    case 'question':
+      return 'question_report';
+    case 'exam':
+      return input.contentId.startsWith('q.') ? 'question_report' : 'technical';
+    case 'card':
+    case 'flashcard':
+    case 'lesson':
+    case 'book':
+    case 'section':
+      return 'content_issue';
+    default:
+      return 'technical';
+  }
 }
 
 async function readError(response: Response): Promise<string> {
@@ -48,21 +103,24 @@ async function postJson<T>(path: string, body: unknown): Promise<T> {
 
 export async function sendContentReport(input: ContentReportInput): Promise<{ threadId: string }> {
   const detail = [
-    'گزارش محتوا',
-    `نوع: ${input.contentType}`,
+    `اعلام مشکل — ${REPORT_TARGET_LABELS[input.contentType]}`,
     `شناسه: ${input.contentId}`,
-    `دلیل: ${REPORT_REASON_LABELS[input.reason]}`,
-    input.details?.trim() ? `توضیح: ${input.details.trim().slice(0, 500)}` : '',
+    input.screen?.trim() ? `صفحه: ${input.screen.trim().slice(0, 60)}` : '',
+    `دسته: ${REPORT_REASON_LABELS[input.reason]}`,
+    `متن مشکل: ${input.details?.trim().slice(0, 2000) ?? ''}`,
   ]
     .filter(Boolean)
     .join('\n');
   return postJson<{ threadId: string }>('/api/feedback', {
-    category: 'content_issue',
+    category: categoryForTarget(input),
     body: detail,
     relatedEntityType: input.contentType,
-    relatedEntityId: input.contentId,
+    relatedEntityId: input.contentId.slice(0, 160),
   });
 }
+
+/** نام خواناتر برای کاربرد عمومی؛ همان قرارداد `sendContentReport` را دارد. */
+export const sendProblemReport = sendContentReport;
 
 export async function sendAdminMessage(body: string, category: 'general' | 'suggestion' | 'technical' = 'general'): Promise<{ threadId: string }> {
   return postJson<{ threadId: string }>('/api/feedback', {

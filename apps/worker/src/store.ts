@@ -1534,8 +1534,8 @@ export class SupabaseStore implements DataStore {
 
   async listFeedbackThreads(input: { status: string | null; limit: number }): Promise<unknown[]> {
     const query = input.status
-      ? `?status=eq.${input.status}&order=updated_at.desc&limit=${Math.min(200, Math.max(1, input.limit))}`
-      : `?order=updated_at.desc&limit=${Math.min(200, Math.max(1, input.limit))}`;
+      ? `?status=eq.${input.status}&order=updated_at.desc&limit=${Math.min(500, Math.max(1, input.limit))}`
+      : `?order=updated_at.desc&limit=${Math.min(500, Math.max(1, input.limit))}`;
     const rows = await this.request('GET', 'feedback_threads', undefined, query) as unknown[] | null;
     return rows ?? [];
   }

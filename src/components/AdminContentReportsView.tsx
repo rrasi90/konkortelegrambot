@@ -4,19 +4,47 @@ import { authedFetch } from '../lib/serverGrading';
 
 interface AdminReport {
   id: string;
+  category: string;
   body: string;
   status: string;
   createdAt: string;
   contentType: string | null;
   contentId: string | null;
+  telegramUserId: number | null;
 }
 
+// وضعیت‌های واقعی ستون status در جدول feedback_threads (مایگریشن ۰۰۲۴)
 const STATUS_LABEL: Record<string, string> = {
+  new: 'خوانده نشده',
+  triaged: 'دسته‌بندی شده',
   open: 'باز',
   pending: 'در انتظار',
   in_progress: 'در حال بررسی',
+  waiting_for_user: 'منتظر پاسخ کاربر',
+  answered: 'پاسخ داده شده',
   resolved: 'حل‌شده',
   closed: 'بسته',
+  rejected: 'رد شده',
+};
+
+const CATEGORY_LABEL: Record<string, string> = {
+  question_report: 'گزارش سؤال',
+  content_issue: 'مشکل محتوا',
+  technical: 'مشکل فنی یا صفحه',
+  general: 'پیام عمومی',
+  suggestion: 'پیشنهاد',
+};
+
+const TARGET_LABEL: Record<string, string> = {
+  question: 'سؤال',
+  card: 'کارت درس',
+  flashcard: 'فلش‌کارت',
+  lesson: 'درس',
+  book: 'کتاب',
+  exam: 'آزمون',
+  section: 'بخش',
+  screen: 'صفحه',
+  app: 'کل برنامه',
 };
 
 const formatDate = (value: string): string => {

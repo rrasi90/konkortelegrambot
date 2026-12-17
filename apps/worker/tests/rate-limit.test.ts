@@ -19,7 +19,61 @@ function recordingLimiter(): CloudflareRateLimit & { keys: string[] } {
 
 describe('rate limiting', () => {
   it('production without any rate-limit binding throws (fail-closed)', () => {
-    expect(() => createApp(prodEnv(), { store: new MemoryStore() })).toThrow(/Rate limiting binding is required/);
+    expect(() => createApp(prodEnv(), { store: new MemoryStore() })).toThrow(/are all required/);
+  });
+
+  it('production with only one of the three bindings still throws (F-1)', () => {
+    const lim = recordingLimiter();
+    expect(() =>
+      createApp({ ...prodEnv(), AUTH_RATE_LIMITER: lim }, { store: new MemoryStore() }),
+    ).toThrow(/are all required/);
+    expect(() =>
+      createApp({ ...prodEnv(), AUTH_RATE_LIMITER: lim, WRITE_RATE_LIMITER: lim }, { store: new MemoryStore() }),
+    ).toThrow(/are all required/);
+  });
+
+  it('production with all three bindings does not throw', () => {
+    const lim = recordingLimiter();
+    expect(() =>
+      createApp(
+        { ...prodEnv(), AUTH_RATE_LIMITER: lim, WRITE_RATE_LIMITER: lim, WEBHOOK_RATE_LIMITER: lim },
+        { store: new MemoryStore() },
+      ),
+    ).not.toThrow();
+  });
+
+  it('throwing binding fails closed (503) in production, not open (F-1)', async () => {
+    const throwing: CloudflareRateLimit = {
+      async limit() {
+        throw new Error('binding down');
+      },
+    };
+    const app = createApp(prodEnv(), { store: new MemoryStore(), rateLimiter: throwing });
+    const res = await app.request('/api/auth/telegram', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ telegramUserId: 1 }),
+    });
+    expect(res.status).toBe(503);
+  });
+
+  it('throwing binding does not block development requests (F-1)', async () => {
+    const throwing: CloudflareRateLimit = {
+      async limit() {
+        throw new Error('binding down');
+      },
+    };
+    const app = createApp(
+      { ...prodEnv(), ENVIRONMENT: 'development' },
+      { store: new MemoryStore(), rateLimiter: throwing },
+    );
+    const res = await app.request('/api/auth/telegram', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ telegramUserId: 1 }),
+    });
+    expect(res.status).not.toBe(503);
+    expect(res.status).not.toBe(429);
   });
 
   it('uses Cloudflare IP (CF-Connecting-IP), ignores forged X-Forwarded-For in production', async () => {

@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { createApp, resetRateLimitsForTesting } from '../src/index.ts';
 import { MemoryStore } from '../src/memory-store.ts';
+import { InMemoryRateLimiter } from '../src/rate-limit.ts';
 import pack from '../../../content/examples/demo-pack.json';
 import type { ReviewCard } from '@ael/contracts';
 
@@ -340,14 +341,19 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
   it('A-04: در پروداکشن شمارندهٔ نرخ از یک createApp به createApp بعدی زنده می‌ماند', async () => {
     // Workers به‌ازای هر درخواست createApp(env) را صدا می‌زند؛ اگر شمارنده داخل
     // createApp ساخته شود هر درخواست Map تازه می‌گیرد و ۴۲۹ هرگز صادر نمی‌شود.
+    // گارد پروداکشن هر سه binding را می‌خواهد؛ یک limiter مشترک به‌عنوان هر سه
+    // binding همان معنای «شمارندهٔ زنده بین createAppها» را می‌دهد.
+    const sharedLimiter = new InMemoryRateLimiter(new Map(), 60, 60_000);
     const prodEnv = {
       ...ENV,
       ENVIRONMENT: 'production',
       ALLOW_DEMO_AUTH: 'false',
       SESSION_SECRET: 'production-test-secret-with-enough-length',
+      AUTH_RATE_LIMITER: sharedLimiter,
+      WRITE_RATE_LIMITER: sharedLimiter,
+      WEBHOOK_RATE_LIMITER: sharedLimiter,
     };
-    const sharedLimits = new Map();
-    const first = createApp(prodEnv, { store: new MemoryStore(), rateLimits: sharedLimits });
+    const first = createApp(prodEnv, { store: new MemoryStore() });
     let sawThreshold = false;
     for (let i = 0; i < 61; i++) {
       const res = await first.request('/api/auth/telegram', {
@@ -360,7 +366,7 @@ describe('worker API — حلقهٔ کامل یادگیری', () => {
     expect(sawThreshold).toBe(true);
 
     // اپ «جدید» با همان isolate باید هنوز محدود شده باشد
-    const second = createApp(prodEnv, { store: new MemoryStore(), rateLimits: sharedLimits });
+    const second = createApp(prodEnv, { store: new MemoryStore() });
     const res = await second.request('/api/auth/telegram', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

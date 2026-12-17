@@ -1,0 +1,480 @@
+{
+  "batchId": "exp-2026-12-17-production-03a",
+  "subject": "production",
+  "queueBatch": "production-03",
+  "phase": 3,
+  "remainingFresh": 12,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.k1393.175",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 175,
+      "questionText": "در روش‌های کارسنجی از کدام نمودار برای مستندسازی فعالیت‌هایی که اپراتور مونتاژکار انجام می‌دهد استفاده می‌شود؟",
+      "passage": null,
+      "options": [
+        "سیمو",
+        "فراگرد عملیات",
+        "ایشیکاوا",
+        "فراوانی رفت و آمد"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.161",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 161,
+      "questionText": "کدام یک از سیستم‌های تولیدی زیر به منظور تولید محصولی به صورت انبوه سازی سفارشی مناسب‌تر است؟",
+      "passage": null,
+      "options": [
+        "پیوسته",
+        "پروژه‌ای",
+        "گسسته و کارگاهی",
+        "سلولی و تکنولوژی گروهی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.162",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 162,
+      "questionText": "از میان فنون کنترل پروژه زیر به ترتیب اولین و آخرین تکنیک ابداع شده در جهان کدام‌اند؟",
+      "passage": null,
+      "options": [
+        "گانت و PERT",
+        "PMBOK و CPM",
+        "گانت و PMBOK",
+        "CPM و PERT"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.165",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 165,
+      "questionText": "شرکتی ماشین‌آلات تخصصی که چرخ‌ها را به تخته اسکیت غلطک پیچ و مهره می‌کند را خریداری کرده است. این ماشین می‌تواند در هر دقیقه چهار عدد چرخ را با کارآیی ۸۵٪ مونتاژ کند. کار در این کارخانه در یک نوبت هشت ساعته انجام می‌گیرد و تولید مورد نیاز هزار چرخ در روز است. این شرکت چند ماشین را باید خریداری کند؟",
+      "passage": null,
+      "options": [
+        "۱",
+        "۲",
+        "۳",
+        "۴"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.166",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 166,
+      "questionText": "یک کلینیک سالانه به ۲۰,۰۰۰ کارتن از یک نوع سرنگ نیاز دارد. در صورتی که هزینه هر بار سفارش را ۵۰ دلار و هزینه نگهداری هر کارتن در سال را ۲ دلار در نظر بگیریم محاسبه بهترین و اقتصادی‌ترین فاصله زمانی بین هر دو سفارش (دوره سفارش) چند روز است؟ (هر سال را ۳۰۰ روز کاری در نظر بگیرید)",
+      "passage": null,
+      "options": [
+        "۱۰",
+        "۱۵",
+        "۲۰",
+        "۲۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.167",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 167,
+      "questionText": "تقاضای فصلی برای یک محصول به صورت جدول زیر است (فصل ۱: ۸۰۰ کارتن، ۸۰ روز | فصل ۲: ۲۴۰۰ کارتن، ۸۰ روز | فصل ۳: ۱۰۰۰ کارتن، ۸۰ روز | فصل ۴: ۶۰۰ کارتن، ۸۰ روز). حداقل میزان تولید ثابت روزانه که بتواند در همه فصل‌ها جوابگوی تقاضا باشد و هرگز با کمبود مواجه نشویم چند کارتن است؟",
+      "passage": null,
+      "options": [
+        "۱۰",
+        "۱۵",
+        "۲۰",
+        "۲۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.168",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 168,
+      "questionText": "یک کارگر برش‌کار در مدت ۲۰۰ دقیقه کار، ۸۰ درصد اوقات را مشغول برش بوده و مابقی اوقات را صرف سرویس و آماده‌سازی ماشین برش کرده است. در صورتی که وی در همان مدت ۱۰۰۰ قطعه را با راندمان ۹۰ درصد پردازش کرده باشد زمان استاندارد برش هر قطعه با در نظر گرفتن ۳۰ درصد اضافات مجاز حدوداً چند ثانیه است؟",
+      "passage": null,
+      "options": [
+        "۸/۶",
+        "۱۰",
+        "۱۱/۲",
+        "۱۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.169",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 169,
+      "questionText": "جدول زیر فعالیت‌های انجام شده بر روی یک خط مونتاژ را همراه با زمان‌های پردازش این فعالیت‌ها و توالی انجام آن‌ها نشان می‌دهد (A: ۱۰ دقیقه، بدون پیش‌نیاز | B: ۱۲ دقیقه، پس از A | C: ۱۱ دقیقه، پس از A | D: ۷ دقیقه، پس از B | E: ۲ دقیقه، پس از B | F: ۳ دقیقه، پس از D, E | G: ۸ دقیقه، پس از C | H: ۲ دقیقه، پس از F, G). در صورتی که سیکل زمانی مونتاژ را کمترین زمان ممکنه در نظر بگیریم تعیین کنید تعداد حداقل ایستگاه‌های کاری مورد نیاز برای مونتاژ با کارایی بالای ۹۰ درصد چند ایستگاه کاری خواهد بود؟",
+      "passage": null,
+      "options": [
+        "۴",
+        "۵",
+        "۶",
+        "۷"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.171",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 171,
+      "questionText": "جریان‌های زیر در طول یک زنجیره تأمین به صورت پسرو و پیشرو جریان دارند؛ چه جریان‌هایی صرفاً پسرو هستند؟",
+      "passage": null,
+      "options": [
+        "تولیدی و خدماتی",
+        "اطلاعاتی",
+        "مالی",
+        "تقاضا"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1394.172",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 172,
+      "questionText": "چنانچه راهبرد اصلی یک زنجیره تأمین چابک‌سازی باشد (Agility) کدام مورد از اهمیت کمتری نسبت به سایرین برخوردار است؟",
+      "passage": null,
+      "options": [
+        "افزایش پاسخ‌گویی",
+        "افزایش انعطاف‌پذیری",
+        "کاهش زمان تحویل به مشتری",
+        "کاهش قیمت تمام شده محصول"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.183",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 183,
+      "questionText": "با توجه به جدول روبه‌رو کدام محصول در خانه ۲ قرار می‌گیرد؟ (ردیف ۱: تولید واحدی - خانه ۱: تولید، خانه ۲: تولید تکراری | ردیف ۲: تولید سری در حجم کم - خانه ۳، ۴ | ردیف ۳: تولید انبوه - خانه ۵، ۶)",
+      "passage": null,
+      "options": [
+        "خودرو",
+        "رب گوجه",
+        "هواپیما",
+        "پارچه"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    },
+    {
+      "id": "q.k1395.184",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 184,
+      "questionText": "کارخانه‌ای برای تولید محصول سالانه به ۱۰۰۰ واحد از قطعه A نیاز دارد. اگر زمان متوسط دریافت سفارش قطعه هشت روز باشد و بخواهیم ۲۵٪ آن را به عنوان ذخیره احتیاطی در انبار نگهداری کنیم نقطه سفارش مجدد قطعه A کدام است؟ (هر سال ۲۵۰ روز کاری)",
+      "passage": null,
+      "options": [
+        "۴۰",
+        "۳۱",
+        "۳۳",
+        "۲۴"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": ""
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "در سطح تولید ثابت، شرط نبود کمبود بر تقاضای تجمعی هر دوره استوار است؛ تولید هر ماه باید دست‌کم متوسط تجمعی تقا",
+      "usedCount": 11
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Learning_curve",
+      "sampleTopic": "منحنی یادگیری می‌گوید با دو برابر شدن شمار تولید، زمان هر واحد به نسبتی ثابت می‌رسد. آن نسبت، ضریب یادگیری است",
+      "usedCount": 5
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Control_chart",
+      "sampleTopic": "نمودارهای کنترلی دو خانواده‌اند. نمودارهای متغیر مثل X̄ و R به عدد اندازه‌گیری‌شده نیاز دارند. نمودارهای مشخصه",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assembly_line",
+      "sampleTopic": "در بالانس خط مونتاژ زمان چرخه دست‌کم برابر طولانی‌ترین زمان فعالیت است و کارایی از تقسیم مجموع زمان‌های فعالیت",
+      "usedCount": 4
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Economic_order_quantity",
+      "sampleTopic": "با تخفیف حجمی، مقدار اقتصادی سفارش به‌تنهایی کافی نیست. هزینهٔ کل سالانه یعنی خرید به‌علاوهٔ سفارش به‌علاوهٔ ن",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lean_manufacturing",
+      "sampleTopic": "تولید ناب بر حذف اتلاف استوار است و فعالیت فقط وقتی ارزش دارد که مشتری برای آن حاضر به پرداخت باشد.",
+      "usedCount": 3
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "در نمودار هزینهٔ کل نسبت به مقدار بهینه، نقطهٔ حداقل جایی است که هزینهٔ کل کمترین مقدار خود را دارد و نسبت‌ها ",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "در مدل مقدار سفارش اقتصادی، تقاضای سالانه و هزینهٔ سفارش و نگهداری اندازهٔ بهینهٔ سفارش را می‌سازند و در صورت ",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "کارسنجی با مطالعهٔ زمان و حرکت از نخستین ابزارهای مدیریت علمی بود و پیش از کنترل کیفیت آماری و کنترل موجودی نو",
+      "usedCount": 3
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Job_shop_scheduling",
+      "sampleTopic": "در روش CBP ترتیب سفارش‌ها با مجموع هزینهٔ رفتن از یک سفارش به سفارش بعد سنجیده می‌شود. هزینهٔ هر جفت از ماتریس",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cellular_manufacturing",
+      "sampleTopic": "در تولید سلولی ماشین‌ها در یک سلول گرد هم می‌آیند تا خانواده‌ای از قطعات با مسیر پردازش مشابه ساخته شود. این ر",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bill_of_materials",
+      "sampleTopic": "درخت محصول شکل گردش مواد را نشان می‌دهد. درخت همگرا از قطعات زیاد به محصول نهایی کم می‌رسد. درخت واگرا از ماده",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_and_motion_study",
+      "sampleTopic": "در نمونه‌گیری کار، زمان عادی از تقسیم زمان کار مؤثر ضرب در ضریب عملکرد بر شمار تولید به دست می‌آید. زمان استان",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supply_chain_management",
+      "sampleTopic": "یکپارچه‌سازی یعنی هماهنگی و یکپارچگی فرایندها میان شرکت و شرکای زنجیره، افقی میان تأمین‌کنندگان ماژول‌ها یا عم",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_study",
+      "sampleTopic": "زمان نرمال از ضرب زمان مشاهده‌شده در ضریب عملکرد کارگر به دست می‌آید و زمان استاندارد با افزودن تأخیرات مجاز ب",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Triple_bottom_line",
+      "sampleTopic": "زنجیرهٔ تأمین پایدار هر سه بعد زیست‌محیطی و اقتصادی و اجتماعی را هم‌زمان در نظر می‌گیرد و شمار لایه‌ها معیار پ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Johnson%27s_rule",
+      "sampleTopic": "در روش جانسون، فعالیت‌هایی که زمان ماشین اولشان از ماشین دوم کمتر است در گروه جلویی با ترتیب صعودی ماشین اول ق",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Work_sampling",
+      "sampleTopic": "شمار سیکل زمان‌گیری از رابطهٔ ضریب اطمینان ضربدر انحراف معیار بر دقت مجاز ضربدر میانگین به توان دو به دست می‌آ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_flow_diagram",
+      "sampleTopic": "دیاگرام جریان مسیر حرکت مواد و افراد را روی نقشهٔ چیدمان محل کار نشان می‌دهد و جابه‌جایی‌ها و مسیر رفت‌وآمد را",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mass_production",
+      "sampleTopic": "مفهوم سؤال تفاوت تولید انبوه استاندارد با تولید سفارشی است و محصول استاندارد زمان تحویل معلوم و تکرارشونده دار",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cycle_time",
+      "sampleTopic": "مفهوم سؤال ظرفیت مورد نیاز ایستگاه است که از نرخ تولید ضربدر زمان هر واحد تقسیم بر کارایی و مقایسه با زمان آما",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Computer-aided_process_planning",
+      "sampleTopic": "تعیین تجهیزات بخشی از برنامه‌ریزی فرایند و طراحی روش ساخت است. ورودی‌های اصلی این مرحله روش ساخت، توالی عملیات",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Engineering_design_process",
+      "sampleTopic": "تعیین تجهیزات بخشی از برنامه‌ریزی فرایند و طراحی روش ساخت است. ورودی‌های اصلی این مرحله روش ساخت، توالی عملیات",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/",
+      "sampleTopic": "طبقه‌بندی <bdi>ABC</bdi> اقلام را بر پایهٔ ارزش مصرف یا ارزش موجودی به سه کلاس تقسیم می‌کند. اقلام کلاس A سهم ",
+      "usedCount": 2
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Concurrent_engineering",
+      "sampleTopic": "مهندسی هم‌زمان طراحی محصول و طراحی فرآیند را هم‌زمان و با همکاری دوایر مهندسی، ساخت و تأمین پیش می‌برد. هدف آن",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Group_technology",
+      "sampleTopic": "فناوری گروهی قطعات مشابه را در یک سلول کنار هم می‌آورد و سلول U با بازگشت جریان، حرکت اپراتور و جابه‌جایی بین ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Maintenance",
+      "sampleTopic": "نگهداری پیشگیرانه با بازرسی برنامه‌ریزی‌شده، خرابی ناگهانی را کم می‌کند؛ اما بازرسی بیش از حد، هزینهٔ پیشگیران",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quality_management",
+      "sampleTopic": "مدیریت کیفیت مشتری‌محور است و کیفیت یعنی تناسب محصول با نیاز و انتظار مشتری، نه بیشترین کیفیت فارغ از نیاز.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bullwhip_effect",
+      "sampleTopic": "اثر شلاقی نوسان تقاضا را در حرکت از مشتری به سمت تأمین‌کننده بزرگ می‌کند و هر حلقه آن را تشدید می‌کند.",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/SMED",
+      "sampleTopic": "روش <bdi>SMED</bdi> تعویض قالب و راه‌اندازی را با جداکردن فعالیت‌های داخلی و خارجی و تبدیل فعالیت داخلی به خار",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cost_of_quality",
+      "sampleTopic": "هزینه‌های کیفیت چهار گروه پیشگیری و ارزیابی و شکست داخلی و خارجی دارند و هزینهٔ پیشگیری با طراحی درست از پیدای",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Single-machine_scheduling",
+      "sampleTopic": "در تک‌ماشین با هدف بیشینه‌کردن تعداد کارهای بدون دیرکرد قاعدهٔ مور بر مبنای زودترین موعد تحویل و حذف طولانی‌تر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Facility_location",
+      "sampleTopic": "مکان‌یابی سازمان بر هزینهٔ حمل و نقل و نزدیکی به منابع تأمین و ملاحظات محیطی و اجتماعی و دسترسی به بازارها است",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Acceptance_sampling",
+      "sampleTopic": "در بازرسی پذیرش متوسط کیفیت خروجی برابر احتمال معیوب‌بودن ضرب در احتمال پذیرش منهای تصحیح محدود نمونه است و وق",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique",
+      "sampleTopic": "در پروژهٔ دو مسیر بحرانی انحراف معیار مسیر بحرانی تعیین‌کننده است و بازهٔ اطمینان با میانگین به‌علاوه و منهای ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Service_(economics)",
+      "sampleTopic": "خدمت معمولاً همراه با مصرف‌کننده تولید و مصرف می‌شود و امکان ذخیره‌سازی آن وجود ندارد، در حالی که کالا ملموس و",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Supply_chain_resilience",
+      "sampleTopic": "زنجیرهٔ تأمین تاب‌آور با اختلال کنار می‌آید، ساختار و کارکرد خود را حفظ می‌کند و پس از اختلال به وضعیت عادی با",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Capacity_planning",
+      "sampleTopic": "در برنامه‌ریزی ظرفیت، ضریب نگهداری ظرفیت اسمی را کاهش می‌دهد و ضریب رشد آن را پس از نگهداری افزایش می‌دهد و خر",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reorder_point",
+      "sampleTopic": "نقطهٔ سفارش مجدد برابر تقاضای دورهٔ انجام سفارش به‌علاوهٔ ذخیرهٔ اطمینان است و ذخیرهٔ اطمینان از انحراف معیار ",
+      "usedCount": 1
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quality_costs",
+      "sampleTopic": "در دیدگاه کرازبی، حرکت به‌سوی کیفیت برتر نیازمند سرمایه‌گذاری بیشتر در پیشگیری از خطاست و هزینه‌های پیشگیرانه ",
+      "usedCount": 1
+    }
+  ]
+}

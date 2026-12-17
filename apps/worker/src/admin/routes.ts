@@ -3,7 +3,7 @@
  * همهٔ نقاط Default Deny هستند؛ `ADMIN_API_TOKEN` فقط دروازهٔ Bootstrap اولین OWNER است.
  */
 import { Hono } from 'hono';
-import { verifyTelegramInitData } from '../auth';
+import { constantTimeEqual, verifyTelegramInitData } from '../auth';
 import { ROLE_PERMISSIONS, hasPermission, type AdminRoleAssignment } from './rbac';
 import type { AdminStore } from './store';
 import { sha256Hex } from './store';
@@ -72,7 +72,7 @@ export function createAdminRouter(deps: AdminDeps) {
     if (!deps.adminStore) return Response.json({ error: 'لایهٔ دادهٔ مدیریتی در دسترس نیست.' }, { status: 503 });
     const expected = deps.bootstrapToken;
     const authorization = c.req.header('Authorization') ?? '';
-    if (!expected || expected.length < 32 || !authorization.startsWith('Bearer ') || authorization.slice(7) !== expected) {
+    if (!expected || expected.length < 32 || !authorization.startsWith('Bearer ') || !constantTimeEqual(authorization.slice(7), expected)) {
       return unauthorized('توکن Bootstrap معتبر نیست.');
     }
     if (!deps.botToken) return badRequest('TELEGRAM_BOT_TOKEN برای اعتبارسنجی هویت لازم است.');
