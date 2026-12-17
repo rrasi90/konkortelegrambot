@@ -1,0 +1,102 @@
+{
+  "checkedAt": "2026-12-17T11:12:08.749Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 10,
+  "urlsOk": 10,
+  "urlsFailed": 0,
+  "urlCheckMs": 15875,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Sharia",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310691,
+      "title": "Sharia - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Muhammad_Husayn_Tabatabai",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64566,
+      "title": "Muhammad Husayn Tabataba'i - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Secularism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 73334,
+      "title": "Secularism - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113113,
+      "title": "Nahj al-balagha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mulla_Sadra",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 59556,
+      "title": "Mulla Sadra - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transcendent_theosophy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 34113,
+      "title": "Transcendent theosophy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiqh",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 76403,
+      "title": "Fiqh - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88134,
+      "title": "Islamic ethics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 159644,
+      "title": "Islamic philosophy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ali",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 182393,
+      "title": "Ali - Wikipedia"
+    }
+  ]
+}
