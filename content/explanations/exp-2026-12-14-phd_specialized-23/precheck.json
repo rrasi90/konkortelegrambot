@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-17T12:43:31.561Z",
+  "draftRows": 6,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 18154,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Competitive_advantage",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 48303,
+      "title": "Competitive advantage - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 116790,
+      "title": "Innovation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vertical_integration",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 72920,
+      "title": "Vertical integration - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142747,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Market_penetration",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38011,
+      "title": "Market penetration - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Joint_venture",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 56392,
+      "title": "Joint venture - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bureaucracy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 105660,
+      "title": "Bureaucracy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Franchising",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 95742,
+      "title": "Franchising - Wikipedia"
+    }
+  ]
+}
