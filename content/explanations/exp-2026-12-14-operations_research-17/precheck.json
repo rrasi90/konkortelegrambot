@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-17T11:54:55.164Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 4248,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 61752,
+      "title": "Simplex algorithm - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transportation_problem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 49724,
+      "title": "Transportation theory (mathematics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quality_control",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36675,
+      "title": "Quality control - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mathematical_optimization",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 76518,
+      "title": "Mathematical optimization - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Assignment_problem",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35961,
+      "title": "Assignment problem - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cutting-plane_method",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 29587,
+      "title": "Cutting-plane method - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 93952,
+      "title": "Linear programming - Wikipedia"
+    }
+  ]
+}
