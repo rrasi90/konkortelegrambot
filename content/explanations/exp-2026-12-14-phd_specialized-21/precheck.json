@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-17T12:27:56.028Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 9535,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Blockchain",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 137581,
+      "title": "Blockchain - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Near-field_communication",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 86629,
+      "title": "Near-field communication - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sales_force_automation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 18193,
+      "title": "Sales force management system - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cloud_computing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 85266,
+      "title": "Cloud computing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Green_computing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 84512,
+      "title": "Green computing - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Knowledge_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 82789,
+      "title": "Knowledge management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cognitive_map",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51512,
+      "title": "Cognitive map - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155566,
+      "title": "Entrepreneurship - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Corporate_social_responsibility",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 166963,
+      "title": "Corporate social responsibility - Wikipedia"
+    }
+  ]
+}
