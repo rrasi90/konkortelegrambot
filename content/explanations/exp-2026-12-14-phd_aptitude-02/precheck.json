@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-17T12:47:51.912Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 14388,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Critical_thinking",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 81020,
+      "title": "Critical thinking - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sustainable_development",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89182,
+      "title": "Sustainable development - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Active_learning",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 81256,
+      "title": "Active learning - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Social_loafing",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 66207,
+      "title": "Social loafing - Wikipedia"
+    }
+  ]
+}
