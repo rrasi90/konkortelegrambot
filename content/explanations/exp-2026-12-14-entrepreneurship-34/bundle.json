@@ -1,0 +1,54 @@
+{
+  "batchId": "exp-2026-12-14-entrepreneurship-34",
+  "subject": "entrepreneurship",
+  "queueBatch": "entrepreneurship-34",
+  "phase": 3,
+  "count": 2,
+  "items": [
+    {
+      "id": "q.k1405.216",
+      "subject": "entrepreneurship",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 216,
+      "questionText": "در کدام روش تأمین مالی کارآفرینان منابع مالی را از افراد عادی که می‌توانند سرمایه‌گذاری اندکی در برابر منافع ملموس یا ناملموس انجام دهند دریافت می‌کنند و ایده‌ها را مستقیم و از طریق اینترنت با افراد به اشتراک می‌گذارند؟",
+      "passage": null,
+      "options": [
+        "جمع‌سپاری",
+        "دوستان و خانواده",
+        "فرشتگان کسب و کار",
+        "تأمین مالی خودراه‌انداز"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 216 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.217",
+      "subject": "entrepreneurship",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 217,
+      "questionText": "اگر یک کارآفرین با استفاده از داده‌های بزرگ (Big Data) و هوش مصنوعی الگوریتمی طراحی کند که بتواند بیماری‌های نادر را زودتر و دقیق‌تر از روش‌های فعلی تشخیص دهد چه نوع فرصتی را محقق کرده است؟",
+      "passage": null,
+      "options": [
+        "خلق",
+        "تخصیصی",
+        "کشف",
+        "تقلیدی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 217 (docx-key-table)."
+    }
+  ],
+  "referencePool": []
+}

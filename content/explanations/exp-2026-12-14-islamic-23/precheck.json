@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-17T11:17:58.617Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 16030,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 113113,
+      "title": "Nahj al-balagha - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 159644,
+      "title": "Islamic philosophy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fiqh",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 76403,
+      "title": "Fiqh - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sharia",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310691,
+      "title": "Sharia - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Abraham",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 127353,
+      "title": "Abraham - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88134,
+      "title": "Islamic ethics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Iman",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 12863,
+      "title": "Iman - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sunnah",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87468,
+      "title": "Sunnah - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moses",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 153944,
+      "title": "Moses - Wikipedia"
+    }
+  ]
+}
