@@ -1,0 +1,93 @@
+{
+  "checkedAt": "2026-12-17T11:24:16.982Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 9,
+  "urlsOk": 9,
+  "urlsFailed": 0,
+  "urlCheckMs": 15411,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Avicenna",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 168031,
+      "title": "Avicenna - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Shihab_al-Din_Suhrawardi",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78462,
+      "title": "Shihab al-Din Yahya ibn Habash Suhrawardi - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Justice",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 112924,
+      "title": "Justice - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/David",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142934,
+      "title": "David - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sharia",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310691,
+      "title": "Sharia - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 88134,
+      "title": "Islamic ethics - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Akhbari",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62912,
+      "title": "Akhbari - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 159644,
+      "title": "Islamic philosophy - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 310702,
+      "title": "Quran - Wikipedia"
+    }
+  ]
+}
