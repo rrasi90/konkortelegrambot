@@ -1,0 +1,230 @@
+{
+  "batchId": "exp-2026-12-14-operations_research-18",
+  "subject": "operations_research",
+  "queueBatch": "operations_research-18",
+  "phase": 3,
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1404.138",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 138,
+      "questionText": "مسئله برنامه‌ریزی خطی زیر به ازای چه مقادیری از a دارای جواب بهینه چندگانه است؟\nMax Z = x1 + x2\ns.t.\nx1 + 2x2 ≤ 6\nx1 - a x2 ≤ 2\nx1, x2 ≥ 0",
+      "passage": null,
+      "options": [
+        "a = -2",
+        "a ≤ -2",
+        "a > 4",
+        "a < 4"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 138 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.140",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 140,
+      "questionText": "در صورتی که در تکرار اول یک مسئله برنامه‌ریزی خطی دومین متغیر اساسی خروجی باشد، ستون لولا [1/2, 2, -1/2]^T و اعداد سمت راست محدودیت‌ها نیز به ترتیب ۱۰، ۲۰ و ۱۵ باشد، میزان تغییر در اعداد سمت راست در تکرار بعدی به ترتیب کدام است؟",
+      "passage": null,
+      "options": [
+        "۵، ۱۰ و ۵",
+        "۱۰، ۵ و ۲۰",
+        "۵، ۱۰ و ۲۰",
+        "۵، ۱۰ و -۲۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 140 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.141",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 141,
+      "questionText": "مسئله برنامه‌ریزی خطی و جدول نهایی حل سیمپلکس آن به صورت زیر است. جواب بهینه مسئله کدام است؟\nMax Z = 3x1 + x2 - 2x3\ns.t.\n-x1 - 2x2 + x3 ≤ 30\n2x1 + 4x2 + 2x3 ≤ 120\nx1, x2 ≥ 0 و x3 آزاد در علامت\n(جدول نهایی سیمپلکس دارای سطرهای Z, x3'', x1' و ستون‌های x2, s1, s2, RHS با مقادیر RHS: 420, 120, 120)",
+      "passage": null,
+      "options": [
+        "(420, -120, -120)",
+        "(420, 120, 120)",
+        "(300, -120, 0)",
+        "(-300, 120, 0)"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 141 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.145",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 145,
+      "questionText": "متغیرهای اساسی تکرار نهایی حل مسئله برنامه‌ریزی خطی زیر (x2, x3)^T با B^{-1} = [[2/7, -1/7], [-1/7, 3/7]] است. اگر بردار سمت راست محدودیت‌ها در مسئله زیر به (80, 90)^T تغییر یابد، مقادیر x2, x3 و Z به ترتیب کدام است؟\nMax Z = 3x1 + 10x2 + 6x3\ns.t.\n3x1 + 4x2 + x3 ≤ 35\n2x1 + x2 + 2x3 ≤ 48\nx1, x2, x3 ≥ 0",
+      "passage": null,
+      "options": [
+        "25 = 170/7, 100/7, 2300/7",
+        "260, 100, 3200",
+        "28 = 180/7, 100/7, 2400/7",
+        "240, 130, 3180"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 145 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.146",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 146,
+      "questionText": "در تکرار نهایی حل مسئله برنامه‌ریزی خطی پارامتریک زیر متغیرهای اساسی (s1, x2)^T با B^{-1} = [[1, -1], [0, 1]] است. به ازای چه مقادیری از θ جواب بهینه تغییر نمی‌کند؟\nMax Z = (4 + 10θ)x1 + (8 + 4θ)x2\ns.t.\nx1 + x2 ≤ 4\n2x1 + x2 ≤ 3 - θ\nx1, x2 ≥ 0",
+      "passage": null,
+      "options": [
+        "-2 ≤ θ ≤ 2",
+        "-1 ≤ θ ≤ 2",
+        "-2 ≤ θ ≤ 5",
+        "-1 ≤ θ ≤ 5"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 146 (official-evidence)."
+    },
+    {
+      "id": "q.k1404.149",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 149,
+      "questionText": "مسئله برنامه‌ریزی با اعداد صحیح و تابلوی نهایی حل آن بدون قید عدد صحیح بودن را در نظر بگیرید (x4 و x5 به ترتیب متغیرهای کمکی دو محدودیت هستند). در صورتی که متغیر x2 برای صحیح شدن انتخاب شود کدام مورد روابط خط برش را به همراه مقدار جواب صحیح نشان می‌دهد (s1 متغیر کمکی محدودیت خط برش است)؟\nMax Z = 4x1 + 5x2 + 6x3\ns.t.\n3x1 + 3x2 + 2x3 ≤ 45\n2x1 + x2 + 4x3 ≤ 50\nx1, x2, x3 ≥ 0 و هر سه عدد صحیح",
+      "passage": null,
+      "options": [
+        "2/9 x1 + 8/9 x4 + 1/3 x5 + s1 = -2/3 با مقدار صحیح x2 = 10",
+        "-2/9 x1 + 8/9 x4 - 1/3 x5 + s1 = -2/3 با مقدار صحیح x2 = 20",
+        "-2/9 x1 - 8/9 x4 - 1/3 x5 + s1 = -2/3 با مقدار صحیح x2 = 11",
+        "-7/9 x1 + 8/9 x4 + 1/3 x5 + s1 = -2/3 با مقدار صحیح x2 = 11"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 149 (official-evidence)."
+    },
+    {
+      "id": "q.k1405.140",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 140,
+      "questionText": "جدول یکی از تکرارهای سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: x1=-4, x2=0, s1=2, s2=0, RHS=-6؛ سطر x2: x1=1, x2=1, s1=1, s2=0, RHS=3؛ سطر s2: x1=2, x2=0, s1=1, s2=1, RHS=4). تابع هدف مسئله کدام است؟",
+      "passage": null,
+      "options": [
+        "Max Z = x1 - 2x2",
+        "Min Z = x1 - 2x2",
+        "Max Z = 5x1 + 2x2",
+        "Min Z = 5x1 + 2x2"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 140 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.141",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 141,
+      "questionText": "مدل برنامه‌ریزی خطی زیر و بخشی از جدول نهایی سیمپلکس آن را در نظر بگیرید:\nMax Z = 4x1 + 3x2 + 2x3 ; s.t: x1 + x2 + x3 ≤ 3 ; x1 + 4x2 + 7x3 ≤ 9 ; x1, x2, x3 ≥ 0\n(جدول نهایی: سطر Z: x3=6؛ سطر x1: x1=1, x3=-1, s1=4/3, s2=-1/3, RHS=1؛ سطر x2: x2=1, x3=2, s1=-1/3, s2=1/3, RHS=2)\nقیمت سایه منابع اول و دوم (y1, y2) و مقدار تابع هدف چقدر است؟",
+      "passage": null,
+      "options": [
+        "Z = 14 , y1 = 10/3 , y2 = 2/3",
+        "Z = 10 , y1 = 10/3 , y2 = 2/3",
+        "Z = 16 , y1 = 2/3 , y2 = 10/3",
+        "Z = 14 , y1 = 8/3 , y2 = 2/3"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 141 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.142",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 142,
+      "questionText": "جدول نهایی سیمپلکس زیر را در نظر بگیرید (سطر Z: x1=a, x2=0, s1=b, s2=c, RHS=15؛ سطر x2: x1=1/2, x2=1, s1=1/4, s2=0, RHS=5؛ سطر s2: x1=3/2, x2=0, s1=-1/4, s2=1, RHS=5). در صورتی که محدودیت اول مسئله ثانویه به صورت 2y1 + 3y2 ≥ 3 باشد مقدار a کدام است؟",
+      "passage": null,
+      "options": [
+        "۰/۵",
+        "۱",
+        "۱/۵",
+        "۲"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 142 (docx-key-table)."
+    },
+    {
+      "id": "q.k1405.145",
+      "subject": "operations_research",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 145,
+      "questionText": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: s1=3, s2=5, RHS=20؛ سطر x2: x2=1, s1=1, s2=0, RHS=4؛ سطر s2: x1=?, s1=-1, s2=1, RHS=10). اگر تابع هدف به صورت Max Z = 2x1 + 5x2 باشد به ازای چه مقادیری برای ضریب x1 در محدودیت دوم (a_{21})، x1 به عنوان متغیر ورودی انتخاب می‌شود؟",
+      "passage": null,
+      "options": [
+        "a_{21} ≥ 2/5",
+        "a_{21} ≤ 2/5",
+        "a_{21} ≥ 12/20",
+        "a_{21} ≤ 12/20"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "exam-docx-keys.json",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 145 (docx-key-table)."
+    }
+  ],
+  "referencePool": []
+}

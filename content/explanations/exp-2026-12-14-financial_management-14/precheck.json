@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-17T12:02:13.905Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 79050,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Leverage_(finance)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38762,
+      "title": "Leverage (finance) - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Sukuk",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 86330,
+      "title": "Sukuk - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Future_value",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 22674,
+      "title": "Future value - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Time_value_of_money",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 63262,
+      "title": "Time value of money - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Primary_market",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 24591,
+      "title": "Primary market - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Secondary_market",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33466,
+      "title": "Secondary market - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cash_flow_statement",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45005,
+      "title": "Cash flow statement - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Operating_cash_flow",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 16127,
+      "title": "Operating cash flow - Wikipedia"
+    }
+  ]
+}
