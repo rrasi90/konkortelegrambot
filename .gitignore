@@ -71,3 +71,6 @@ konkor/master/**/pdf/
 
 # Local MCP/tool config with machine-absolute paths
 .perch/
+
+# Local lint scratch output
+.tmp-lint/
