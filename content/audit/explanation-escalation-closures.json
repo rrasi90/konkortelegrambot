@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:20:34.493Z",
+  "generatedAt": "2026-12-18T23:34:03.718Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 542,
-    "closedByApplied": 477,
+    "uniqueClosed": 546,
+    "closedByApplied": 481,
     "closedByAuditComplete": 65,
-    "escalationBatches": 471
+    "escalationBatches": 473
   },
   "entries": [
     {
@@ -1343,6 +1343,18 @@
       "reason": "کلید بانک کمیسیون تلفیق است، اما برای کلیات لایحهٔ بودجه در رویهٔ مجلس کمیسیون برنامه و بودجه گزارش‌دهنده است و کمیسیون تلفیق برای جزئیات تشکیل می‌شود. شاهد بازشدهٔ قطعی آیین‌نامه داخلی مجلس در این نشست پیدا نشد؛ ردیف ساخته نشد."
     },
     {
+      "id": "q.k1394.114",
+      "subject": "public_finance",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a",
+      "escalationBatches": [
+        "exp-2026-12-13-public-finance-03",
+        "exp-2026-12-14-public_finance-03a"
+      ],
+      "reason": "در مخزن استخر هیچ نشانی موضوعاً مرتبط با فرایند تعیین سیاست بودجه‌ای شورای اقتصاد و منابع تعیین آن وجود ندارد و نشانی تازه‌ای نیز بدون حدس برگزیده نمی‌شود."
+    },
+    {
       "id": "q.k1394.118",
       "subject": "islamic",
       "auditStatus": "explanation_insufficient",
@@ -2371,6 +2383,39 @@
         "exp-2026-12-12-mgmt-theory-04"
       ],
       "reason": "کلید بانک کارکنان تنبل و غیرقابل اعتماد است اما شاهد S1/S2 بازشده دقیق برای گزاره ساختار بلند در این شرط یافت نشد."
+    },
+    {
+      "id": "q.k1397.121",
+      "subject": "public_finance",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a",
+      "escalationBatches": [
+        "exp-2026-12-12-public-finance-04"
+      ],
+      "reason": "حل با کلید می‌خواند (کاهش کنترل پارلمانی)، اما شاهد بازشدهٔ تخصصی معایب بودجه‌ریزی تعهدی دولتی در این نشست پیدا نشد؛ ردیف ساخته نشد."
+    },
+    {
+      "id": "q.k1397.123",
+      "subject": "public_finance",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a",
+      "escalationBatches": [
+        "exp-2026-12-12-public-finance-04"
+      ],
+      "reason": "حل با کلید می‌خواند (روش‌های کمی برای مالیات بر درآمد)، اما شاهد بازشدهٔ تخصصی روش‌های پیش‌بینی درآمد در این نشست پیدا نشد؛ ردیف ساخته نشد."
+    },
+    {
+      "id": "q.k1397.125",
+      "subject": "public_finance",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-public_finance-01"
+      ],
+      "reason": "کلید رسمی گزینهٔ سه یعنی حکمرانی بودجه‌ای است و تعریف صورت سؤال با تعریف حکمرانی بودجه در منابع بین‌المللی می‌خواند، ولی صفحهٔ مرجع سازمان همکاری اقتصادی و توسعه با خطای دسترسی ۴۰۳ باز نشد و صفحهٔ جایگزین بازشده‌ای برای همین تعریف پیدا نشد. بدون شاهد بازشده، ردیف نوشته نمی‌شود."
     },
     {
       "id": "q.k1397.146",

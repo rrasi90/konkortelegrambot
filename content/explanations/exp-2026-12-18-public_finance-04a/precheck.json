@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-18T23:33:33.965Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 10079,
+  "urlResults": [
+    {
+      "url": "https://rc.majlis.ir/fa/law/show/96903",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40537,
+      "title": "مرکز پژوهشها - قانون برنامه و بودجه کشور"
+    },
+    {
+      "url": "http://www.scielo.br/j/rcf/a/w8hJsCpc5fqM8YYsnbG8Qyn/?lang=en",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74911,
+      "title": "Brazil - Experiências internacionais com o orçamento público por regime de competência Experiências internacionais com o"
+    },
+    {
+      "url": "https://www.mdpi.com/2227-9091/9/12/210",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 190936,
+      "title": "Regional Government Revenue Forecasting: Risk Factors of Investment Financing"
+    },
+    {
+      "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0410",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 3321,
+      "title": "OECD Legal Instruments"
+    }
+  ]
+}
