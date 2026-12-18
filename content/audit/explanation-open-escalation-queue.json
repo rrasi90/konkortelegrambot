@@ -1,12 +1,12 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T17:43:11.195Z",
+  "generatedAt": "2026-12-18T17:43:13.849Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 765,
+    "openUnique": 763,
     "escalationBatches": 466,
     "byCategory": {
-      "نبود شاهد منبع": 225,
+      "نبود شاهد منبع": 223,
       "ناسازگاری عددی": 191,
       "ناسازگاری کلید": 126,
       "ابهام صورت سؤال": 106,
@@ -29,14 +29,14 @@
       "publishing": 24,
       "management_theories": 21,
       "economics": 20,
-      "accounting": 16,
+      "accounting": 14,
       "phd_aptitude": 14,
       "governmental_accounting": 13,
       "english": 9,
       "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 722,
+      "explanation_insufficient": 720,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -259,28 +259,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1401.238",
-      "subject": "accounting",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "هزینهٔ سرپرستی در طبقه‌بندی پله‌ای قرار می‌گیرد و کلید رسمی گزینهٔ دوم یعنی مختلط پله‌ای است؛ حل کور با کلید می‌خواند. در استخر مرجع دسته صفحهٔ موضوعی کافی برای رفتار پله‌ای دستمزد سرپرستی یافت نشد و صفحهٔ مستقیم هزینهٔ پله‌ای نیز باز نشد، پس ردیف بدون منبع مرتبط ارجاع می‌شود.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-accounting-07a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-accounting-07a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-accounting-07a",
-          "reason": "هزینهٔ سرپرستی در طبقه‌بندی پله‌ای قرار می‌گیرد و کلید رسمی گزینهٔ دوم یعنی مختلط پله‌ای است؛ حل کور با کلید می‌خواند. در استخر مرجع دسته صفحهٔ موضوعی کافی برای رفتار پله‌ای دستمزد سرپرستی یافت نشد و صفحهٔ مستقیم هزینهٔ پله‌ای نیز باز نشد، پس ردیف بدون منبع مرتبط ارجاع می‌شود."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1401.242",
       "subject": "accounting",
       "auditStatus": "explanation_insufficient",
@@ -428,28 +406,6 @@
         {
           "batch": "exp-2026-12-14-accounting-04",
           "reason": "با حل مستقل، سهم «الف» نصف سود یعنی ۶٬۰۰۰ ریال و سهم «ب» یک‌سوم سود یعنی ۴٬۰۰۰ ریال است؛ پس سهم «ج» از باقیمانده یک‌ششم و معادل ۲٬۰۰۰ ریال می‌شود که گزینه ۴ است. کلید بانک گزینه ۲ (۴٬۰۰۰) را درست گرفته که در واقع سهم «ب» است، بنابراین کلید اشتباه است."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1405.234",
-      "subject": "accounting",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "قبض انبار هنگام تحویل گرفتن مواد وارده تهیه می‌شود و حل کور با کلید رسمی گزینهٔ دوم می‌خواند. در استخر مرجع دسته صفحهٔ موضوعی کافی برای قبض انبار یافت نشد و صفحهٔ مستقیم تحویل در انبار نیز باز نشد، پس ردیف بدون منبع مرتبط ارجاع می‌شود.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-accounting-09a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-accounting-09a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-accounting-09a",
-          "reason": "قبض انبار هنگام تحویل گرفتن مواد وارده تهیه می‌شود و حل کور با کلید رسمی گزینهٔ دوم می‌خواند. در استخر مرجع دسته صفحهٔ موضوعی کافی برای قبض انبار یافت نشد و صفحهٔ مستقیم تحویل در انبار نیز باز نشد، پس ردیف بدون منبع مرتبط ارجاع می‌شود."
         }
       ],
       "bankCorrectOption": 2,

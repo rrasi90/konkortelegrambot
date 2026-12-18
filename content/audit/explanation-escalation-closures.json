@@ -1,10 +1,10 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T17:43:11.195Z",
+  "generatedAt": "2026-12-18T17:43:13.849Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 523,
-    "closedByApplied": 458,
+    "uniqueClosed": 525,
+    "closedByApplied": 460,
     "closedByAuditComplete": 65,
     "escalationBatches": 466
   },
@@ -3300,6 +3300,17 @@
       "reason": "بازده فصلی ۱۰ درصد سالانه ۴۰ درصد می‌شود و انحراف معیار فصلی ۲۰ درصد با جذر ۴ ضرب می‌شود و ۴۰ درصد می‌آید، پس پاسخ «۴۰ و ۴۰» است که گزینهٔ ۴ را می‌سازد. کلید گزینهٔ ۲ با عدد ۴۶٫۴ را می‌خواهد و ۴۶٫۴ با هیچ تبدیل استانداردی از ۲۰ درصد به دست نمی‌آید."
     },
     {
+      "id": "q.k1401.238",
+      "subject": "accounting",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-accounting-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-accounting-07a"
+      ],
+      "reason": "هزینهٔ سرپرستی در طبقه‌بندی پله‌ای قرار می‌گیرد و کلید رسمی گزینهٔ دوم یعنی مختلط پله‌ای است؛ حل کور با کلید می‌خواند. در استخر مرجع دسته صفحهٔ موضوعی کافی برای رفتار پله‌ای دستمزد سرپرستی یافت نشد و صفحهٔ مستقیم هزینهٔ پله‌ای نیز باز نشد، پس ردیف بدون منبع مرتبط ارجاع می‌شود."
+    },
+    {
       "id": "q.k1401.267",
       "subject": "business_transportation",
       "auditStatus": "complete",
@@ -4637,6 +4648,17 @@
         "exp-2026-12-13-entrepreneurship-15"
       ],
       "reason": "صورت سؤال با عبارت بزرگترین نقش به شکل گزارهٔ قطعی و برترساز آمده است؛ متن بازشدهٔ دقیقی که همین برتری را تأیید کند یافت نشد."
+    },
+    {
+      "id": "q.k1405.234",
+      "subject": "accounting",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-accounting-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-accounting-09a"
+      ],
+      "reason": "قبض انبار هنگام تحویل گرفتن مواد وارده تهیه می‌شود و حل کور با کلید رسمی گزینهٔ دوم می‌خواند. در استخر مرجع دسته صفحهٔ موضوعی کافی برای قبض انبار یافت نشد و صفحهٔ مستقیم تحویل در انبار نیز باز نشد، پس ردیف بدون منبع مرتبط ارجاع می‌شود."
     },
     {
       "id": "q.k1405.241",
