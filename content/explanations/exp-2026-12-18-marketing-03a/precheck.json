@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-18T23:03:40.047Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 3812,
+  "urlResults": [
+    {
+      "url": "https://openstax.org/books/principles-marketing/pages/12-5-pricing-strategies-and-tactics-for-existing-products",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 196522,
+      "title": "12.5 Pricing Strategies and Tactics for Existing Products - Principles of Marketing | OpenStax"
+    },
+    {
+      "url": "https://www.allbusiness.com/dictionary-analytical-marketing-system-4962271-1.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 96848,
+      "title": "analytical marketing system - AllBusiness.com"
+    },
+    {
+      "url": "https://www.bizmove.com/marketing/m2j1.htm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20820,
+      "title": "Advertising Budgeting | Media Budget Allocation | Marketing Budget Allocation"
+    }
+  ]
+}

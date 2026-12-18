@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T17:43:13.849Z",
+  "generatedAt": "2026-12-18T23:04:02.013Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 525,
-    "closedByApplied": 460,
+    "uniqueClosed": 528,
+    "closedByApplied": 463,
     "closedByAuditComplete": 65,
-    "escalationBatches": 466
+    "escalationBatches": 469
   },
   "entries": [
     {
@@ -831,6 +831,17 @@
         "exp-2026-12-12-marketing-01"
       ],
       "reason": "مرحلهٔ نیاز به اطلاعات اضافی میان علاقه و ارزیابی مرز روشنی ندارد و شاهد بازشدهٔ دقیق برای تمایز دو مرحله کافی نیست."
+    },
+    {
+      "id": "q.k1392.311",
+      "subject": "marketing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-marketing-03a",
+      "escalationBatches": [
+        "exp-2026-12-12-marketing-01"
+      ],
+      "reason": "برابرنهادن «اجباری» با قیمت‌گذاری اسیر و رد گزینهٔ محصولات فرعی در منبع بازشدهٔ دقیق اثبات نشد."
     },
     {
       "id": "q.k1392.314",
@@ -1665,6 +1676,18 @@
       "reason": "بازار مشترک تعریف دقیق‌تری از اتحادیهٔ گمرکی می‌خواهد (گردش آزاد عوامل تولید میان اعضا). شاهد بازشدهٔ مستقیم برای این تمایز در این دسته گرفته نشد."
     },
     {
+      "id": "q.k1395.201",
+      "subject": "marketing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-marketing-03a",
+      "escalationBatches": [
+        "exp-2026-12-12-marketing-03",
+        "exp-2026-12-13-marketing-03"
+      ],
+      "reason": "حل کور بازاریابی تحلیلی است و کلید بانک هم همین را می‌گوید، ولی منابع بازیابی‌شده مفهوم کلی تحلیل بازاریابی و سیستم پشتیبان تصمیم را پشتیبانی می‌کنند و نگاشت دقیق عبارت آزمون به «بازاریابی تحلیلی» در برابر «پشتیبان تصمیم‌گیری» را روشن نمی‌کنند. ارجاع برای داوری پیش از نوشتن توضیح."
+    },
+    {
       "id": "q.k1395.223",
       "subject": "entrepreneurship",
       "auditStatus": "complete",
@@ -2086,6 +2109,17 @@
         "exp-2026-12-14-operations_research-04b"
       ],
       "reason": "بدون متن دلیل؛ این شناسه در فهرست escalatedIds بود و توضیح آن اعمال شده است."
+    },
+    {
+      "id": "q.k1396.200",
+      "subject": "marketing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-marketing-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-marketing-05"
+      ],
+      "reason": "کلید رسمی گزینهٔ چهار یعنی روش هدف و وظیفه است و این روش در ادبیات بازاریابی دقیق‌ترین و دشوارترین روش تعیین بودجهٔ تبلیغات شمرده می‌شود. صفحه‌های بازشدهٔ تبلیغات و ارتباطات بازاریابی همین تعریف را با همین واژه نیاوردند و متن کتاب درسی در دست نیست. بدون شاهد بازشده، ردیف نوشته نمی‌شود."
     },
     {
       "id": "q.k1396.212",
