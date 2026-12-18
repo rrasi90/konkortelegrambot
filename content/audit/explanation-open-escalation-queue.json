@@ -1,13 +1,13 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T17:27:46.464Z",
+  "generatedAt": "2026-12-18T17:43:08.271Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 770,
-    "escalationBatches": 463,
+    "openUnique": 768,
+    "escalationBatches": 466,
     "byCategory": {
-      "نبود شاهد منبع": 232,
-      "ناسازگاری عددی": 189,
+      "نبود شاهد منبع": 228,
+      "ناسازگاری عددی": 191,
       "ناسازگاری کلید": 126,
       "ابهام صورت سؤال": 106,
       "شکل یا جدول": 100,
@@ -33,10 +33,10 @@
       "phd_aptitude": 14,
       "governmental_accounting": 13,
       "english": 9,
-      "human_resources": 9
+      "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 727,
+      "explanation_insufficient": 725,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -1704,18 +1704,23 @@
       "id": "q.k1395.101",
       "subject": "economics",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "تابع عرضه به‌صورت نشانی قیمت بر حسب مقدار آمده است؛ درآمد کل برابر <bdi>Q³ + 2Q² + 4Q</bdi> و درآمد نهایی در <bdi>Q = ۵</bdi> برابر <bdi>۳Q² + 4Q + 4 = ۹۹</bdi> می‌شود. عدد ۹۹ در هیچ‌یک از گزینه‌های ۱۲، ۲۵، ۷۰ و ۱۰۹ نیست و با کلید رسمی گزینهٔ چهارم یعنی ۱۰۹ نمی‌خواند؛ بازمحاسبه در <bdi>node</bdi> همین ۹۹ را داد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-economics-04a",
-      "escalationCount": 1,
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: با تابع تقاضای معکوس، درآمد نهایی در تولید ۵ واحد برابر ۹۹ است و این عدد در گزینه‌ها نیست؛ کلید گزینهٔ ۱۰۹ از خطای مشتق‌گیری می‌آید.",
+      "note": "کلید رسمی گزینهٔ چهارم است، اما حل مستقل عدد ۹۹ را می‌دهد و صورت سؤال هم تابع را عرضه نامیده است.",
+      "latestBatch": "exp-2026-12-18-economics-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-economics-04a"
+        "exp-2026-12-14-economics-04a",
+        "exp-2026-12-18-economics-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-economics-04a",
           "reason": "تابع عرضه به‌صورت نشانی قیمت بر حسب مقدار آمده است؛ درآمد کل برابر <bdi>Q³ + 2Q² + 4Q</bdi> و درآمد نهایی در <bdi>Q = ۵</bdi> برابر <bdi>۳Q² + 4Q + 4 = ۹۹</bdi> می‌شود. عدد ۹۹ در هیچ‌یک از گزینه‌های ۱۲، ۲۵، ۷۰ و ۱۰۹ نیست و با کلید رسمی گزینهٔ چهارم یعنی ۱۰۹ نمی‌خواند؛ بازمحاسبه در <bdi>node</bdi> همین ۹۹ را داد."
+        },
+        {
+          "batch": "exp-2026-12-18-economics-03a",
+          "reason": "ناسازگاری عددی: با تابع تقاضای معکوس، درآمد نهایی در تولید ۵ واحد برابر ۹۹ است و این عدد در گزینه‌ها نیست؛ کلید گزینهٔ ۱۰۹ از خطای مشتق‌گیری می‌آید."
         }
       ],
       "bankCorrectOption": 4,
@@ -2010,18 +2015,23 @@
       "id": "q.k1403.99",
       "subject": "economics",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "با G=T=32 و توابع داده‌شده درآمد ملی تعادلی برابر ۸۴/۵ می‌شود که در هیچ گزینه‌ای نیست، درحالی‌که گزینه‌های ۱۲۷ تا ۱۳۱ پیرامون ۱۲۹ می‌چرخند. پس صورت استخراج‌شده با کلید رسمی ناسازگار است و حدس زده نمی‌شود.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-economics-06a",
-      "escalationCount": 1,
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: با مقادیر داده‌شده، درآمد ملی تعادلی برابر ۸۴٫۵ است و گزینه‌های ۱۲۷ تا ۱۳۱ با آن هم‌خوان نیستند.",
+      "note": "کلید رسمی گزینهٔ سوم است، اما حل مستقل ۸۴٫۵ را می‌دهد؛ احتمال افتادن پارامتر در صورت سؤال وجود دارد.",
+      "latestBatch": "exp-2026-12-18-economics-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-economics-06a"
+        "exp-2026-12-14-economics-06a",
+        "exp-2026-12-18-economics-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-economics-06a",
           "reason": "با G=T=32 و توابع داده‌شده درآمد ملی تعادلی برابر ۸۴/۵ می‌شود که در هیچ گزینه‌ای نیست، درحالی‌که گزینه‌های ۱۲۷ تا ۱۳۱ پیرامون ۱۲۹ می‌چرخند. پس صورت استخراج‌شده با کلید رسمی ناسازگار است و حدس زده نمی‌شود."
+        },
+        {
+          "batch": "exp-2026-12-18-economics-03a",
+          "reason": "ناسازگاری عددی: با مقادیر داده‌شده، درآمد ملی تعادلی برابر ۸۴٫۵ است و گزینه‌های ۱۲۷ تا ۱۳۱ با آن هم‌خوان نیستند."
         }
       ],
       "bankCorrectOption": 3,
@@ -4032,28 +4042,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1400.144",
-      "subject": "human_resources",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "مرحلهٔ متعالی در استاندارد ۳۴۰۰۰ و فهرست فرایندهای بلوغ آن در مخزن مرجع و رویهٔ مجاز منبع موضوعی مستقیم ندارد؛ گزینهٔ رهبری و استراتژی منابع انسانی با کلید سازگار است اما انتساب منبع ممکن نیست و حدس زده نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-human_resources-05a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-human_resources-05a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-human_resources-05a",
-          "reason": "مرحلهٔ متعالی در استاندارد ۳۴۰۰۰ و فهرست فرایندهای بلوغ آن در مخزن مرجع و رویهٔ مجاز منبع موضوعی مستقیم ندارد؛ گزینهٔ رهبری و استراتژی منابع انسانی با کلید سازگار است اما انتساب منبع ممکن نیست و حدس زده نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1401.137",
       "subject": "human_resources",
       "auditStatus": "explanation_insufficient",
@@ -4080,17 +4068,22 @@
       "subject": "human_resources",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "صورت سؤال چارچوبی برای «اساسی‌ترین» مشخص نمی‌کند و چند نقش منابع انسانی در ادبیات رقیب‌اند؛ پاسخ قطعی بدون حدس ممکن نیست و منبع موضوعیِ مخزن نیز این برتری را تأیید نمی‌کند.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-human_resources-06a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: در مدل عمومی اولریش هر چهار نقش ضروری دانسته می‌شود و منبع مستقلی نقش کارشناس عملیاتی را اساسی‌ترین نقش معرفی نمی‌کند.",
+      "note": "کلید رسمی گزینهٔ سوم است، اما شاهد عمومی این برتری را تأیید نمی‌کند و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-human_resources-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-human_resources-06a"
+        "exp-2026-12-14-human_resources-06a",
+        "exp-2026-12-18-human_resources-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-human_resources-06a",
           "reason": "صورت سؤال چارچوبی برای «اساسی‌ترین» مشخص نمی‌کند و چند نقش منابع انسانی در ادبیات رقیب‌اند؛ پاسخ قطعی بدون حدس ممکن نیست و منبع موضوعیِ مخزن نیز این برتری را تأیید نمی‌کند."
+        },
+        {
+          "batch": "exp-2026-12-18-human_resources-03a",
+          "reason": "نبود شاهد منبع: در مدل عمومی اولریش هر چهار نقش ضروری دانسته می‌شود و منبع مستقلی نقش کارشناس عملیاتی را اساسی‌ترین نقش معرفی نمی‌کند."
         }
       ],
       "bankCorrectOption": 3,
@@ -4186,43 +4179,26 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1404.134",
-      "subject": "human_resources",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "منبع موضوعی حاضر نگاشت روابط مراد مریدی و مربیگری به رویکردهای توسعهٔ منابع انسانی را تأیید نمی‌کند و حدس‌زدن مجاز نیست.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-human_resources-07a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-human_resources-07a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-human_resources-07a",
-          "reason": "منبع موضوعی حاضر نگاشت روابط مراد مریدی و مربیگری به رویکردهای توسعهٔ منابع انسانی را تأیید نمی‌کند و حدس‌زدن مجاز نیست."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1405.124",
       "subject": "human_resources",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "صفحهٔ موضوعی حاضر ساختار پرداخت را به‌عنوان دربرگیرندهٔ مقایسات بیرونی و درونی تأیید نمی‌کند و این نگاشت نیازمند منبع جبران خدمات تخصصی است.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-human_resources-07a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: مفهوم ترکیب مقایسه‌های درونی و بیرونی در کتاب‌های مرجع با عنوان ساختار پرداخت آمده و منبع بازشده واژهٔ سیاست پرداخت را برای این پرسش تأیید یکتا نکرد.",
+      "note": "کلید رسمی گزینهٔ سوم است، اما تفاوت اصطلاح کتاب مرجع و صورت سؤال نیاز به داوری دارد و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-human_resources-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-human_resources-07a"
+        "exp-2026-12-14-human_resources-07a",
+        "exp-2026-12-18-human_resources-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-human_resources-07a",
           "reason": "صفحهٔ موضوعی حاضر ساختار پرداخت را به‌عنوان دربرگیرندهٔ مقایسات بیرونی و درونی تأیید نمی‌کند و این نگاشت نیازمند منبع جبران خدمات تخصصی است."
+        },
+        {
+          "batch": "exp-2026-12-18-human_resources-03a",
+          "reason": "نبود شاهد منبع: مفهوم ترکیب مقایسه‌های درونی و بیرونی در کتاب‌های مرجع با عنوان ساختار پرداخت آمده و منبع بازشده واژهٔ سیاست پرداخت را برای این پرسش تأیید یکتا نکرد."
         }
       ],
       "bankCorrectOption": 3,

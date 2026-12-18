@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T17:27:46.464Z",
+  "generatedAt": "2026-12-18T17:43:08.271Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 518,
-    "closedByApplied": 453,
+    "uniqueClosed": 520,
+    "closedByApplied": 455,
     "closedByAuditComplete": 65,
-    "escalationBatches": 463
+    "escalationBatches": 466
   },
   "entries": [
     {
@@ -2910,6 +2910,17 @@
       "reason": "ترکیب «بودجه‌ریزی برنامه‌ای ـ بودجه‌ریزی عملکرد» برای دو هدف بهبود اولویت‌بندی و پیوند عملکرد با تخصیص نیازمند شاهد بازشدهٔ هم‌زمان برای هر دو انتساب است؛ جست‌وجوی انگلیسی پیوند عملکرد با تخصیص را تأیید کرد اما انتساب اولویت‌بندی به بودجه‌ریزی برنامه‌ای شاهد دقیق نداشت، پس برای احتیاط ردیف نساخته شد."
     },
     {
+      "id": "q.k1400.144",
+      "subject": "human_resources",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-human_resources-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-human_resources-05a"
+      ],
+      "reason": "مرحلهٔ متعالی در استاندارد ۳۴۰۰۰ و فهرست فرایندهای بلوغ آن در مخزن مرجع و رویهٔ مجاز منبع موضوعی مستقیم ندارد؛ گزینهٔ رهبری و استراتژی منابع انسانی با کلید سازگار است اما انتساب منبع ممکن نیست و حدس زده نشد."
+    },
+    {
       "id": "q.k1400.149",
       "subject": "operations_research",
       "auditStatus": "complete",
@@ -4030,6 +4041,17 @@
         "exp-2026-12-14-public_finance-08a"
       ],
       "reason": "مرحله و نهاد برآورد درآمدهای نفتی و مالیاتی در ایران حکم نهادی خاص داخلی است و در منابع موضوعی این دسته URL پشتیبان آن وجود ندارد؛ بدون منبع متناسب ردیفی نوشته نشد."
+    },
+    {
+      "id": "q.k1404.134",
+      "subject": "human_resources",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-human_resources-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-human_resources-07a"
+      ],
+      "reason": "منبع موضوعی حاضر نگاشت روابط مراد مریدی و مربیگری به رویکردهای توسعهٔ منابع انسانی را تأیید نمی‌کند و حدس‌زدن مجاز نیست."
     },
     {
       "id": "q.k1404.149",
