@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-18T16:04:53.819Z",
+  "draftRows": 10,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 39140,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 141256,
+      "title": "Transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/TGV",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 80411,
+      "title": "TGV - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Freedoms_of_the_air",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58926,
+      "title": "Freedoms of the air - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Intermodal_freight_transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 62165,
+      "title": "Intermodal freight transport - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Ocean_liner",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 95502,
+      "title": "Ocean liner - Wikipedia"
+    },
+    {
+      "url": "https://transportgeography.org/contents/chapter1/emergence-of-mechanized-transportation-systems/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 161867,
+      "title": "1.3 – The Emergence of Mechanized Transportation Systems | The Geography of Transport Systems"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fordism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41099,
+      "title": "Fordism - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 246033,
+      "title": "Age of Discovery - Wikipedia"
+    }
+  ]
+}
