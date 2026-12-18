@@ -1,14 +1,14 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T17:22:59.215Z",
+  "generatedAt": "2026-12-18T17:27:46.464Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 773,
-    "escalationBatches": 462,
+    "openUnique": 770,
+    "escalationBatches": 463,
     "byCategory": {
-      "نبود شاهد منبع": 237,
-      "ناسازگاری عددی": 188,
-      "ناسازگاری کلید": 125,
+      "نبود شاهد منبع": 232,
+      "ناسازگاری عددی": 189,
+      "ناسازگاری کلید": 126,
       "ابهام صورت سؤال": 106,
       "شکل یا جدول": 100,
       "متن یا گزینهٔ بریده": 17
@@ -19,7 +19,7 @@
       "operations_research": 73,
       "production": 53,
       "phd_specialized": 45,
-      "transportation": 40,
+      "transportation": 37,
       "business_transportation": 36,
       "entrepreneurship": 26,
       "financial_management": 26,
@@ -36,7 +36,7 @@
       "human_resources": 9
     },
     "byAuditStatus": {
-      "explanation_insufficient": 730,
+      "explanation_insufficient": 727,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -18990,13 +18990,14 @@
       "id": "q.k1393.256",
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "تعارض زمانی: اختراع موتور جت به دههٔ ۱۹۳۰ و ۱۹۴۰ مربوط است نه دههٔ ۱۹۷۰؛ کلید رسمی گزینهٔ موتور جت را مشخص کرده است و بدون منبع تاریخی دانشگاهی نمی‌توان تعارض را حل کرد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-01a",
-      "escalationCount": 2,
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: اختراع موتور جت به دههٔ ۱۹۳۰ و ۱۹۴۰ برمی‌گردد، نه دههٔ ۱۹۷۰؛ کلید رسمی گزینهٔ اختراع موتور جت را برای دههٔ ۱۹۷۰ برگزیده است.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 3,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-01a"
+        "exp-2026-12-14-transportation-01a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
@@ -19006,6 +19007,10 @@
         {
           "batch": "exp-2026-12-14-transportation-01a",
           "reason": "unspecified"
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "ناسازگاری کلید رسمی: اختراع موتور جت به دههٔ ۱۹۳۰ و ۱۹۴۰ برمی‌گردد، نه دههٔ ۱۹۷۰؛ کلید رسمی گزینهٔ اختراع موتور جت را برای دههٔ ۱۹۷۰ برگزیده است."
         }
       ],
       "bankCorrectOption": 1,
@@ -19121,17 +19126,22 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "عوامل توسعه حمل‌ونقل ترکیبی textbook-specific است و صفحه هم‌موضوعی در استخر که همین عوامل را صریح پشتیبانی کند نیامد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-02a",
           "reason": "عوامل توسعه حمل‌ونقل ترکیبی textbook-specific است و صفحه هم‌موضوعی در استخر که همین عوامل را صریح پشتیبانی کند نیامد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد."
         }
       ],
       "bankCorrectOption": 3,
@@ -19143,42 +19153,25 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "دههٔ Hubbing Effect textbook-specific است و صفحهٔ هم‌موضوعی که بازهٔ ۱۹۸۰ تا ۱۹۹۰ را صریح تأیید کند یافت نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-02a",
           "reason": "دههٔ Hubbing Effect textbook-specific است و صفحهٔ هم‌موضوعی که بازهٔ ۱۹۸۰ تا ۱۹۹۰ را صریح تأیید کند یافت نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد."
         }
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1394.265",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نگاشت Open Skies به آزادی نهم textbook-specific است؛ صفحهٔ آزادی‌ها Open Skies را آزادی نهم معرفی نمی‌کند و کلید با آن صفحه تأیید صریح نمی‌شود.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-02a",
-          "reason": "نگاشت Open Skies به آزادی نهم textbook-specific است؛ صفحهٔ آزادی‌ها Open Skies را آزادی نهم معرفی نمی‌کند و کلید با آن صفحه تأیید صریح نمی‌شود."
-        }
-      ],
-      "bankCorrectOption": 4,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -19209,17 +19202,22 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "آغاز حمل رودخانه‌ای در اواخر قرن هجدهم در هلند و انگلستان ادعای تاریخی textbook-specific است و منبع هم‌موضوع صریح یافت نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: شواهد تاریخی توسعهٔ کانال‌های هلند را به پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-02a",
           "reason": "آغاز حمل رودخانه‌ای در اواخر قرن هجدهم در هلند و انگلستان ادعای تاریخی textbook-specific است و منبع هم‌موضوع صریح یافت نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "نبود شاهد منبع: شواهد تاریخی توسعهٔ کانال‌های هلند را به پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد."
         }
       ],
       "bankCorrectOption": 3,
@@ -19231,64 +19229,25 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "دههٔ Bypassing Effect textbook-specific است و صفحهٔ هم‌موضوعی که بازهٔ ۱۹۴۰ تا ۱۹۵۰ را صریح تأیید کند یافت نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-02a",
           "reason": "دههٔ Bypassing Effect textbook-specific است و صفحهٔ هم‌موضوعی که بازهٔ ۱۹۴۰ تا ۱۹۵۰ را صریح تأیید کند یافت نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد."
         }
       ],
       "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.272",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "تعریف Logistical Distance textbook-specific است و صفحهٔ هم‌موضوعی در دسترس این اصطلاح را تعریف نکرد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-02a",
-          "reason": "تعریف Logistical Distance textbook-specific است و صفحهٔ هم‌موضوعی در دسترس این اصطلاح را تعریف نکرد."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.274",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "طبقه‌بندی عصر توسعه حمل‌ونقل شهری textbook-specific است و منبع هم‌موضوع صریح یافت نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-02a",
-          "reason": "طبقه‌بندی عصر توسعه حمل‌ونقل شهری textbook-specific است و منبع هم‌موضوع صریح یافت نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -19297,17 +19256,22 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "سال و رودخانهٔ نخستین کشتی مکانیکی ادعای تاریخی مشخص می‌خواهد و منبع هم‌موضوع صریح در این مرحله باز نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
+      "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-02a",
           "reason": "سال و رودخانهٔ نخستین کشتی مکانیکی ادعای تاریخی مشخص می‌خواهد و منبع هم‌موضوع صریح در این مرحله باز نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست."
         }
       ],
       "bankCorrectOption": 1,
@@ -19318,18 +19282,23 @@
       "id": "q.k1395.279",
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "سال و مسیر و طول نخستین خط راه‌آهن ادعای تاریخی مشخص می‌خواهد و منبع هم‌موضوع صریح در این مرحله باز نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-02a",
-      "escalationCount": 1,
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: سال ۱۸۳۰ و مسیر منچستر به لیورپول درست است، اما طول خط در منابع ۳۵ مایل (حدود ۵۶ کیلومتر) است نه ۴۰ کیلومتر.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-02a"
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-02a",
           "reason": "سال و مسیر و طول نخستین خط راه‌آهن ادعای تاریخی مشخص می‌خواهد و منبع هم‌موضوع صریح در این مرحله باز نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "ناسازگاری عددی: سال ۱۸۳۰ و مسیر منچستر به لیورپول درست است، اما طول خط در منابع ۳۵ مایل (حدود ۵۶ کیلومتر) است نه ۴۰ کیلومتر."
         }
       ],
       "bankCorrectOption": 1,
@@ -19393,12 +19362,13 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "کلید رسمی گزینهٔ چهارم یعنی کالای بسیار سنگین با گرمایش ثابت را می‌دهد اما هیچ صفحهٔ هم‌موضوعی در پول مرجع و هیچ صفحهٔ واقعیِ بازیابی‌شده‌ای شرط گرمایش ثابت کرئوزوت در حمل را پشتیبانی نمی‌کند؛ صفحهٔ کرئوزوت آن را مایع روغنی معرفی می‌کند و شرط حمل را بیان نمی‌کند، پس بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "escalationCount": 2,
+      "reason": "نبود شاهد منبع: تعریف «کالای بسیار سنگین با گرمایش ثابت» برای کرئوزوت فقط در فایل بسته در دسترس بود و صفحهٔ HTML قابل‌بازکردنی نداشت.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 3,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
+        "exp-2026-12-14-transportation-04a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
@@ -19408,6 +19378,10 @@
         {
           "batch": "exp-2026-12-14-transportation-04a",
           "reason": "unspecified"
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "نبود شاهد منبع: تعریف «کالای بسیار سنگین با گرمایش ثابت» برای کرئوزوت فقط در فایل بسته در دسترس بود و صفحهٔ HTML قابل‌بازکردنی نداشت."
         }
       ],
       "bankCorrectOption": 4,
@@ -19419,12 +19393,13 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "کلید رسمی گزینهٔ سوم یعنی کامپیوتر بارگیری کالا را می‌دهد اما صفحهٔ واقعی لودیکاتور یافت نشد و هیچ URL هم‌موضوعی در پول مرجع برای ابزار بارگیری کشتی وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "escalationCount": 2,
+      "reason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "escalationCount": 3,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
+        "exp-2026-12-14-transportation-04a",
+        "exp-2026-12-18-transportation-03a"
       ],
       "history": [
         {
@@ -19434,6 +19409,10 @@
         {
           "batch": "exp-2026-12-14-transportation-04a",
           "reason": "unspecified"
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-03a",
+          "reason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد."
         }
       ],
       "bankCorrectOption": 3,

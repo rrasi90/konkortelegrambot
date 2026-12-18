@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T17:22:59.215Z",
+  "generatedAt": "2026-12-18T17:27:46.464Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 515,
-    "closedByApplied": 450,
+    "uniqueClosed": 518,
+    "closedByApplied": 453,
     "closedByAuditComplete": 65,
-    "escalationBatches": 462
+    "escalationBatches": 463
   },
   "entries": [
     {
@@ -1488,6 +1488,17 @@
       "reason": "حل کور اثر خالص بر حقوق صاحبان سهام را ۱۰۳ میلیون ریال بیشتر نشان می‌دهد (فروش کمتر ثبت‌شده ۹ کمتر، حقوق ثبت‌نشده ۱۲ بیشتر، سهام در درآمد ۱۰۰ بیشتر)، در حالی که کلید گزینهٔ یکم با ۳ بیشتر را برگزیده است."
     },
     {
+      "id": "q.k1394.265",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-02a"
+      ],
+      "reason": "نگاشت Open Skies به آزادی نهم textbook-specific است؛ صفحهٔ آزادی‌ها Open Skies را آزادی نهم معرفی نمی‌کند و کلید با آن صفحه تأیید صریح نمی‌شود."
+    },
+    {
       "id": "q.k1394.49",
       "subject": "math_stats",
       "auditStatus": "complete",
@@ -1674,6 +1685,28 @@
         "exp-2026-12-17-transportation-02a"
       ],
       "reason": "ناسازگاری کلید رسمی: ائتلاف و اتحاد استراتژیک در حمل‌ونقل هوایی به افزایش حاکمیت بر بازار و کاهش رقابت میان اعضا در مسیرهای مشترک می‌انجامد (گزینهٔ چهارم)، اما کلید رسمی گزینهٔ یکم را برگزیده که افزایش رقابت را هم از نتایج آن می‌شمارد."
+    },
+    {
+      "id": "q.k1395.272",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-02a"
+      ],
+      "reason": "تعریف Logistical Distance textbook-specific است و صفحهٔ هم‌موضوعی در دسترس این اصطلاح را تعریف نکرد."
+    },
+    {
+      "id": "q.k1395.274",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-02a"
+      ],
+      "reason": "طبقه‌بندی عصر توسعه حمل‌ونقل شهری textbook-specific است و منبع هم‌موضوع صریح یافت نشد."
     },
     {
       "id": "q.k1395.276",

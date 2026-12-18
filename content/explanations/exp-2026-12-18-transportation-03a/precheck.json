@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-18T17:27:36.877Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 4462,
+  "urlResults": [
+    {
+      "url": "https://transportgeography.org/contents/chapter5/air-transport/air-freedom-rights/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 129109,
+      "title": "Air Freedom Rights | The Geography of Transport Systems"
+    },
+    {
+      "url": "https://transportgeography.org/contents/chapter1/what-is-transport-geography/distance-representations/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 127092,
+      "title": "Representations of Distance | The Geography of Transport Systems"
+    },
+    {
+      "url": "https://transportgeography.org/contents/chapter1/emergence-of-mechanized-transportation-systems/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 161867,
+      "title": "1.3 – The Emergence of Mechanized Transportation Systems | The Geography of Transport Systems"
+    }
+  ]
+}
