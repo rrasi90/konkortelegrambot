@@ -1,13 +1,13 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T23:55:44.286Z",
+  "generatedAt": "2026-12-18T23:55:46.963Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 731,
+    "openUnique": 726,
     "escalationBatches": 475,
     "byCategory": {
       "ناسازگاری عددی": 196,
-      "نبود شاهد منبع": 166,
+      "نبود شاهد منبع": 161,
       "ناسازگاری کلید": 139,
       "ابهام صورت سؤال": 112,
       "شکل یا جدول": 101,
@@ -27,8 +27,8 @@
       "public_finance": 22,
       "management_theories": 21,
       "marketing": 21,
-      "publishing": 21,
       "economics": 20,
+      "publishing": 16,
       "accounting": 14,
       "phd_aptitude": 14,
       "governmental_accounting": 13,
@@ -36,7 +36,7 @@
       "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 689,
+      "explanation_insufficient": 684,
       "answer_incorrect_or_invalid": 34,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -18345,77 +18345,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1395.251",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: متن معاهدهٔ جهانی حق مؤلف مدت حمایت را زمان حیات خالق و ۲۵ سال پس از مرگ او می‌داند، اما فقط در فایل PDF در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
-      "note": "کلید رسمی گزینهٔ چهارم است، اما بدون شاهد بازشدنی ردیف نوشته نشد.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a",
-        "exp-2026-12-18-publishing-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-03a",
-          "reason": "مدت حمایت عادی در قرارداد جهانی حق مؤلف در صفحهٔ مرجع بازیابی‌شده مستقیم نیامده بود، پس بدون منبع مستقیم ردیف ساخته نشد."
-        },
-        {
-          "batch": "exp-2026-12-18-publishing-03a",
-          "reason": "نبود شاهد منبع: متن معاهدهٔ جهانی حق مؤلف مدت حمایت را زمان حیات خالق و ۲۵ سال پس از مرگ او می‌داند، اما فقط در فایل PDF در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.252",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "مقایسهٔ دوام انواع صحافی، از جمله برتری صحافی مرحله‌ای، در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-03a",
-          "reason": "مقایسهٔ دوام انواع صحافی، از جمله برتری صحافی مرحله‌ای، در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.253",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نام مخترع ماشین چاپ تمام فلزی در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-03a",
-          "reason": "نام مخترع ماشین چاپ تمام فلزی در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1395.254",
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
@@ -18458,28 +18387,6 @@
         {
           "batch": "exp-2026-12-14-publishing-03a",
           "reason": "ادعای کاهش قیمت پشت جلد بر اثر خودناشری و حل مشکل حق‌التألیف در منابع هم‌موضوع بازیابی‌شده مستقیم پشتیبانی نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.257",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "تفکیک دقیق نشر رومیزی از نشر الکترونیکی و حکم برونداد چاپی هر یک در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-03a",
-          "reason": "تفکیک دقیق نشر رومیزی از نشر الکترونیکی و حکم برونداد چاپی هر یک در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
         }
       ],
       "bankCorrectOption": 3,
@@ -18559,28 +18466,6 @@
         }
       ],
       "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.262",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "درصد حق پدیدآور از قیمت پشت جلد در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-03a",
-          "reason": "درصد حق پدیدآور از قیمت پشت جلد در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },

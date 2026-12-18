@@ -1,10 +1,10 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:55:44.286Z",
+  "generatedAt": "2026-12-18T23:55:46.963Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 557,
-    "closedByApplied": 492,
+    "uniqueClosed": 562,
+    "closedByApplied": 497,
     "closedByAuditComplete": 65,
     "escalationBatches": 475
   },
@@ -1801,6 +1801,62 @@
         "exp-2026-12-14-accounting-04a"
       ],
       "reason": "حل کور با شرط فوب مبدأ در تاریخ ۲۸ اسفند نتیجه می‌گیرد مالکیت کالا هنگام حمل با خریدار است، پس موجودی پایان دوره یک میلیون ریال کالای در راه را هم شامل می‌شود و بهای تمام‌شده برابر ۱۵ میلیون ریال یعنی گزینهٔ سوم است. کلید مرجع گزینهٔ چهارم و مبلغ ۱۶ میلیون ریال را درست می‌داند و حل کور با کلید سازگار نیست؛ محاسبهٔ حل کور: موجودی آغاز ۸ به‌علاوهٔ خرید ۲۰ منهای موجودی پایان دورهٔ تعدیل‌شده ۱۳ (۱۲+۱ کالای در راه) برابر ۱۵ میلیون ریال."
+    },
+    {
+      "id": "q.k1395.251",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-03a",
+        "exp-2026-12-18-publishing-03a"
+      ],
+      "reason": "نبود شاهد منبع: متن معاهدهٔ جهانی حق مؤلف مدت حمایت را زمان حیات خالق و ۲۵ سال پس از مرگ او می‌داند، اما فقط در فایل PDF در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد."
+    },
+    {
+      "id": "q.k1395.252",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-03a"
+      ],
+      "reason": "مقایسهٔ دوام انواع صحافی، از جمله برتری صحافی مرحله‌ای، در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
+    },
+    {
+      "id": "q.k1395.253",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-03a"
+      ],
+      "reason": "نام مخترع ماشین چاپ تمام فلزی در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
+    },
+    {
+      "id": "q.k1395.257",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-03a"
+      ],
+      "reason": "تفکیک دقیق نشر رومیزی از نشر الکترونیکی و حکم برونداد چاپی هر یک در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
+    },
+    {
+      "id": "q.k1395.262",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-03a"
+      ],
+      "reason": "درصد حق پدیدآور از قیمت پشت جلد در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
     },
     {
       "id": "q.k1395.267",
