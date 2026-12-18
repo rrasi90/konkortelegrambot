@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-18T23:19:38.950Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 8612,
+  "urlResults": [
+    {
+      "url": "https://transportgeography.org/contents/chapter3/transportation-and-economic-development/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 160382,
+      "title": "3.4 – Transportation and Economic Development | The Geography of Transport Systems"
+    },
+    {
+      "url": "https://pressbooks.library.vcu.edu/businessfoundations201/chapter/8-1/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38586,
+      "title": "8.1 Levels of Management: How Managers are Organized &#8211; Foundations of Business, 2nd Edition [2025]"
+    },
+    {
+      "url": "https://dora.dev/capabilities/generative-organizational-culture/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 10943,
+      "title": "DORA | Capabilities: Generative organizational culture"
+    },
+    {
+      "url": "https://www.ebsco.com/research-starters/social-sciences-and-humanities/organizational-environment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 248258,
+      "title": "Organizational Environment | Social Sciences and Humanities | Research Starters | EBSCOhost"
+    }
+  ]
+}

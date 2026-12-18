@@ -1,0 +1,832 @@
+{
+  "batchId": "exp-2026-12-18-business_transportation-04a",
+  "subject": "business_transportation",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 20,
+  "slice": [
+    0,
+    25
+  ],
+  "count": 20,
+  "items": [
+    {
+      "id": "q.k1394.269",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 269,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد از ویژگی‌های مهم پارادایم تحول در کسب و کار قرن بیستم است؟",
+      "passage": null,
+      "options": [
+        "سازگاری کار با فرد و حفظ محیط زیست",
+        "ممانعت از سرمایه‌گذاری",
+        "سازگاری فرد با کار",
+        "ترویج مصرف‌گرایی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 269 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود منبع متناسب مستقیم: کلید رسمی سازگاری کار با فرد و حفظ محیط‌زیست را ویژگی پارادایم تحول قرن بیستم می‌داند، اما این دسته‌بندی پارادایمی خاص متون آموزشی داخلی است و هیچ صفحهٔ متناسبی در مخزن مرجع برای اثبات این ویژگی یافت نشد؛ حدس زده نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1394.271",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 271,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد یا موارد از ویژگی‌های کارکنان قرن بیستم است؟",
+      "passage": null,
+      "options": [
+        "مهارت‌های تخصصی",
+        "شهروندی و دارا بودن مهارت‌های چندگانه",
+        "کارمندی",
+        "فقدان تخصص"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 271 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود منبع متناسب مستقیم: کلید رسمی شهروندان با مهارت‌های چندگانه را ویژگی کارکنان قرن بیستم می‌داند، اما این طبقه‌بندی خاص قرن به قرن متون آموزشی داخلی است و هیچ صفحهٔ متناسبی در مخزن مرجع برای اثبات آن یافت نشد؛ حدس زده نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1394.272",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 272,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام ویژگی از ویژگی‌های موج چهارم در حوزه کسب و کار می‌باشد؟",
+      "passage": null,
+      "options": [
+        "تغییر مالکیت به مباشرت و نظارت",
+        "محلی اندیشیدن و جهانی عمل کردن",
+        "تقویت رقابت به منظور نجات جهان",
+        "عدم توجه به کسب و کار به عنوان عامل ترویج رفاه جمعی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 272 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود منبع متناسب مستقیم: کلید رسمی تغییر مالکیت به مباشرت و نظارت را ویژگی موج چهارم کسب‌وکار می‌داند، اما تقسیم‌بندی موج‌ها خاص متون آموزشی داخلی است و هیچ صفحهٔ متناسبی در مخزن مرجع برای اثبات ویژگی موج چهارم یافت نشد؛ حدس زده نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.286",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 286,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام نوع حمل و نقل می‌تواند به تنهایی باعث رشد اقتصادی یک کشور شود؟",
+      "passage": null,
+      "options": [
+        "حمل و نقل ریلی",
+        "حمل و نقل هوایی",
+        "حمل و نقل دریایی",
+        "هیچ حمل و نقلی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۲۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 286 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "گزارهٔ اینکه یک شیوهٔ حمل‌ونقل به تنهایی باعث رشد اقتصادی کشور شود در استخر مرجع با صفحهٔ مستقیمی پشتیبانی نمی‌شود؛ صفحهٔ حمل‌ونقل فقط نقش مهم حمل‌ونقل در رشد را می‌گوید و انحصار یک شیوه را ثابت نمی‌کند.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.295",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 295,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "دلیل اصلی انتقال صنعت اوراق کشتی از کشورهای توسعه‌یافته به کشورهای کمتر توسعه‌یافته چیست؟",
+      "passage": null,
+      "options": [
+        "ملاحظات زیست‌محیطی",
+        "ملاحظات هزینه‌ای",
+        "موانع قانونی",
+        "موانع تجاری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۲۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 295 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: منابع معتبر انتقال صنعت اوراق کشتی را بیشتر به هزینه‌های کار و استانداردهای ضعیف‌تر زیست‌محیطی نسبت می‌دهند و شاهد قطعی برای «ملاحظات زیست‌محیطی» به‌عنوان دلیل اصلی پیدا نشد.",
+        "note": "کلید رسمی گزینهٔ یکم است، اما منبع مستقل این ادعا را به‌طور یکتا تأیید نمی‌کند و ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-business_transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.282",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 282,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد از عمده صفات ویژه رهبری (leadership) محسوب می‌گردد؟",
+      "passage": null,
+      "options": [
+        "نفوذ ذاتی",
+        "توانایی ترغیب",
+        "انگیزش درونی",
+        "داشتن قدرت منتسب"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 282 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور انگیزش درونی را تأیید می‌کند، اما منبع دسته صفات ویژهٔ رهبری و تمایز آن از قدرت منتسب را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-08a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1400.271",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 271,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در حمل و نقل دریایی روغن پالم در چه درجه حرارتی بر حسب سانتی‌گراد باید حمل شود؟",
+      "passage": null,
+      "options": [
+        "بین ۵ تا ۱۰",
+        "بین صفر تا ۵",
+        "بین ۱۰ تا ۱۳",
+        "بین ۳۲ تا ۳۹"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۲۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 271 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: بازهٔ دمای حمل روغن پالم در منابع معتبر ۳۲ تا ۴۰ درجه سانتی‌گراد است و گزینهٔ ۳۲ تا ۳۹ فقط تقریبی است؛ نشانی HTML قابل‌بازکردن برای همین بازه یافت نشد.",
+        "note": "کلید رسمی گزینهٔ چهارم است، اما سند قابل‌بازکردنی برای این رقم در دسترس نبود و ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-business_transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1400.288",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 288,
+      "primaryStatus": "explanation_missing",
+      "questionText": "به دلیل پرهزینه بودن تهیه راهنمای سازمان مدیران کدام ارتباط را ترجیح می‌دهند؟",
+      "passage": null,
+      "options": [
+        "کتبی",
+        "شفاهی",
+        "مورب",
+        "الکترونیکی"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۲۸۸ دفترچه — متن از فایل Word رسمی مالک — کلید رسمی در دو منبع در دسترس نیست",
+      "currentExplanation": "",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: ترجیح ارتباط شفاهی به‌دلیل پرهزینه بودن تهیهٔ راهنمای سازمان در منابع مستقل تأیید نشد و فقط بخش کلی ترجیح مدیران به ارتباط شفاهی پشتوانه دارد.",
+        "note": "کلید رسمی گزینهٔ دوم است، اما دلیل کتابی پرسش بدون منبع مستقیم تأیید نمی‌شود و ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-business_transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1401.266",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 266,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد از روش‌ها و فنون معین تصمیم‌گیری می‌باشد؟",
+      "passage": null,
+      "options": [
+        "بودجه‌بندی",
+        "عدم اطمینان",
+        "معقولیت نسبی",
+        "مفاهیم زیربنایی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۲۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 266 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور گزینهٔ چهارم یعنی مفاهیم زیربنایی را تأیید می‌کند، زیرا بودجه‌بندی ابزار و معقولیت نسبی فرض و عدم اطمینان وضعیت تصمیم‌اند، اما منبع دسته فنون معین تصمیم‌گیری را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-09e"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1403.271",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 271,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کدام روش برای ایجاد فکری میان دو شیء یا فکری که قبلاً هرگز اتحاد و قرابتی نداشته روابط اجباری برقرار می‌شود؟",
+      "passage": null,
+      "options": [
+        "تحلیل شبکه",
+        "راه‌حل‌جویی قیاسی مستقیم",
+        "راه‌حل‌جویی قیاسی غیرمستقیم",
+        "راه‌حل‌جویی قیاسی رقابتی مستقیم"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 271 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور میان تحلیل شبکه و راه‌حل‌جویی قیاسی مردد می‌ماند و کلید تحلیل شبکه را می‌خواهد؛ با نبود منبع مستقیم در <bdi>referencePool</bdi> حدس زده نشد و ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-12d"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1403.274",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 274,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "بر اساس کدام اصل مدیران نباید با افراد به طور سلیقه‌ای برخورد چندگانه داشته باشند؟",
+      "passage": null,
+      "options": [
+        "انصاف",
+        "وظیفه طبیعی",
+        "عدالت توزیعی",
+        "اخلاقی حقوق بشر"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 274 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور عدالت توزیعی را قطعی نمی‌داند و با انصاف هم می‌تواند خوانده شود؛ منبع مستقیم اصل مربوط در referencePool نیست؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-12a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.262",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 262,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام یک از ویژگی‌های فرهنگ نهادی موجب انتقال اطلاعات مناسب و به‌هنگام می‌شود و طرفینی بودن نفوذ را که خود لازمه رشد و تعالی است ممکن می‌سازد؟",
+      "passage": null,
+      "options": [
+        "مردمی بودن",
+        "تعهد",
+        "اعتماد",
+        "ثبات"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 262 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور گزینهٔ سوم یعنی اعتماد را تأیید می‌کند اما منبع دسته ویژگی فرهنگ نهادی و انتقال اطلاعات طرفینی را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-13e"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.263",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 263,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "رسیدگی به نحوه برنامه‌ریزی، سازماندهی، هدایت، بسیج امکانات و کنترل در اجرای عملیات یک سازمان یا یک واحد چه نامیده می‌شود؟",
+      "passage": null,
+      "options": [
+        "ارزشیابی داخلی",
+        "کنترل عملیاتی",
+        "کنترل‌های همزمان",
+        "کنترل‌های مدیریتی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 263 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور گزینهٔ یکم یعنی ارزشیابی داخلی را از نظر دامنهٔ برنامه‌ریزی تا کنترل از نظر مفهومی محتمل می‌داند اما منبع دسته این تعریف را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-13e"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.268",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 268,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "دادن اطلاعات مربوط معتبر درباره فرستنده پیام به گیرندگان به کدام یک از روش‌های غلبه بر موانع ارتباطی اشاره دارد؟",
+      "passage": null,
+      "options": [
+        "تشریح",
+        "افشا",
+        "بازخورد",
+        "ارزیابی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 268 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور گزینهٔ دوم یعنی افشا را تأیید می‌کند اما منبع دسته روش افشای اطلاعات فرستنده برای غلبه بر موانع ارتباطی را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-13e"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.282",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 282,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "چه درصدی از هزینه زیرساخت حمل و نقل جاده‌ای معمولاً توسط بخش دولتی پرداخت می‌شود؟",
+      "passage": null,
+      "options": [
+        "۶۵",
+        "۷۵",
+        "۸۵",
+        "۹۵"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۸۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 282 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: منبع مستقیم و قابل‌بازکردنی که سهم ۹۵ درصدی بخش دولتی در هزینهٔ زیرساخت حمل‌ونقل جاده‌ای را بیان کند یافت نشد. نشانی <bdi>Wikipedia-Infrastructure</bdi> پیشنهادی دوقلو فقط مالکیت عمومی راه‌ها و تأمین مالی عمومی را به‌طور کلی توضیح می‌دهد و عدد ۹۵ درصد را ذکر نمی‌کند؛ جست‌وجوهای موضوعی هم سند دقیق این عدد را نشان نداد. بنابراین ردیف نوشته نشد تا ادعای عددی بدون شاهد مستقیم وارد بانک نشود.",
+        "note": "منبع مستقیم و قابل‌بازکردنی که سهم ۹۵ درصدی بخش دولتی در هزینهٔ زیرساخت حمل‌ونقل جاده‌ای را بیان کند یافت نشد. نشانی <bdi>Wikipedia-Infrastructure</bdi> پیشنهادی دوقلو فقط مالکیت عمومی راه‌ها و تأمین مالی عمومی را به‌طور کلی توضیح می‌دهد و عدد ۹۵ درصد را ذکر نمی‌کند؛ جست‌وجوهای موضوعی هم سند دقیق این عدد را نشان نداد. بنابراین ردیف نوشته نشد تا ادعای عددی بدون شاهد مستقیم وارد بانک نشود.",
+        "batch": "exp-2026-12-18-reuse-01b"
+      },
+      "duplicateTwin": {
+        "id": "q.k1398.259",
+        "orderIdentical": false,
+        "authoritativeOption1Based": 2,
+        "explanation": "پاسخ: گزینه دو درست است؛ معمولاً حدود ۹۵ درصد هزینه زیرساخت حمل و نقل جاده‌ای را بخش دولتی می‌پردازد.\n\nمفهوم: سهم بخش دولتی در تأمین هزینه زیرساخت حمل و نقل جاده‌ای.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که راه و بزرگراه کالای عمومی محسوب می‌شود و سرمایه‌گذاری بزرگ آن از توان بخش خصوصی بیرون است. به همین دلیل بخش دولتی بخش عمده هزینه زیرساخت جاده‌ای را می‌پردازد.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: عدد ۶۵ درصد سهم دولتی را دست‌کم می‌گیرد.\nگزینهٔ 2: سهم حدود ۹۵ درصدی بخش دولتی با نقش عمومی راه‌ها هم‌خوان است.\nگزینهٔ 3: عدد ۷۵ درصد کمتر از سهم متعارف بخش دولتی است.\nگزینهٔ 4: عدد ۸۵ درصد نیز از سهم متعارف بخش دولتی کمتر است.\n\nنکتهٔ دام: گزینه چهار فریب‌دهنده است؛ چون سهم بالایی است، اما بخش دولتی تقریباً تمام هزینه زیرساخت جاده‌ای را می‌پردازد.\n\nمنبع: متن حمل و نقل، اقتصاد حمل و نقل جاده‌ای؛ با تکیه بر مدخل زیرساخت در ویکی‌پدیا.\n\nوضعیت اعتبار: با کلید بانک سؤال هم‌خوان و از نظر محتوایی قابل دفاع است.",
+        "sourceBatch": null,
+        "sourceRefs": []
+      }
+    },
+    {
+      "id": "q.k1405.256",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 256,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کدام محیط موانع فناوری جدیدی توسط رقبا ایجاد نمی‌شود و فعالیت‌های محدودی توسط گروه‌های عمومی فشار به منظور نفوذ بر سازمان صورت می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "ایستا",
+        "پویا",
+        "ساده",
+        "پیچیده"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 256 (docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور محیط ایستا را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم ویژگی‌های محیط ایستا و پویا در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-14a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1405.264",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 264,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کرئوزوت (Creosote) چه نوع باری است و تحت چه شرایطی باید حمل شود؟",
+      "passage": null,
+      "options": [
+        "کالایی بسیار سنگین است و نیاز به گرمایش ثابت در طول سفر دارد.",
+        "کالایی بسیار سنگین است و نیاز به سرمایش ثابت در طول سفر دارد.",
+        "کالای جامد است و نیاز به چرخش هوای تازه در طول سفر دارد.",
+        "کالای جامد است و نیاز به سرمایش ثابت در طول سفر دارد."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 264 (docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: منبع معتبر برای تعریف «کالای بسیار سنگین با گرمایش ثابت» کرئوزوت فقط در فایل بسته یافت شد و صفحهٔ HTML قابل‌بازکردنی برای این ویژگی در دسترس نبود.",
+        "note": "کلید رسمی گزینهٔ یکم است، اما منبع بازشدهٔ مستقیم برای ردیف در دسترس نبود و ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-business_transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1405.266",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 266,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "مهم‌ترین وظیفه مدیر در سطح عالی چیست؟",
+      "passage": null,
+      "options": [
+        "کنترل",
+        "رهبری",
+        "بسیج منافع",
+        "تصمیم‌گیری"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 266 (docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور میان تصمیم‌گیری و بسیج منافع برای مهم‌ترین وظیفهٔ مدیر عالی مردد می‌ماند و کلید تصمیم‌گیری را می‌خواهد؛ با نبود منبع مستقیم وظایف مدیر عالی در <bdi>referencePool</bdi> حدس زده نشد و ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-14a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1405.276",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 276,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "نقطه اشتعال کالاهای خطرناک در زیرکلاس 3.2 چند درجه سانتی‌گراد است؟",
+      "passage": null,
+      "options": [
+        "کمتر از ۱۸",
+        "از ۱۸ تا ۲۳",
+        "از ۱۸ تا زیر ۲۳",
+        "از ۲۳ تا ۶۱"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۷۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 276 (docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "محاسبه با node: بازهٔ ۱۸ تا زیر ۲۳ پهنای ۵ درجه دارد و حل کور گزینهٔ سوم را برای نقطهٔ اشتعال زیرکلاس ۳/۲ تأیید می‌کند اما منبع دسته طبقه‌بندی نقطهٔ اشتعال کالاهای خطرناک را بیان نمی‌کند؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-business_transportation-15d"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1405.285",
+      "subject": "business_transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 285,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "به طور معمول چه درصدی از قیمت تمام شده کالاها مربوط به حمل و نقل است؟",
+      "passage": null,
+      "options": [
+        "۲۰",
+        "۱۵",
+        "۱۰",
+        "۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۲۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1405، سؤال 285 (docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: منابع معتبر سهم حمل‌ونقل را معمولاً ۱۰ تا ۱۵ درصد ارزش نهایی کالا می‌دانند و شاهد قابل‌بازکردنی برای رقم ۲۰ درصد به‌عنوان سهم معمول یافت نشد.",
+        "note": "کلید رسمی با رقم ۲۰ درصد هم‌خوان است، اما بدون منبع معتبر موضوعی ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-business_transportation-02a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

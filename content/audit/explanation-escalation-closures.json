@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:09:31.597Z",
+  "generatedAt": "2026-12-18T23:20:30.451Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 533,
-    "closedByApplied": 468,
+    "uniqueClosed": 537,
+    "closedByApplied": 472,
     "closedByAuditComplete": 65,
-    "escalationBatches": 469
+    "escalationBatches": 471
   },
   "entries": [
     {
@@ -2507,6 +2507,17 @@
       "reason": "گزینه‌های حمل‌ونقل یک‌وجهی و چندوجهی و بین‌وجهی و میان‌وجهی در استخر مرجع با صفحهٔ موضوعی مستقیم پوشش داده نشده‌اند و صفحهٔ بین‌وجهی در استخر نیست؛ گزارهٔ نیاز به یکپارچگی و ائتلاف میان حمل‌کننده‌ها بدون منبع موضوعی مستقیم پشتیبانی نمی‌شود."
     },
     {
+      "id": "q.k1398.286",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-07a"
+      ],
+      "reason": "گزارهٔ اینکه یک شیوهٔ حمل‌ونقل به تنهایی باعث رشد اقتصادی کشور شود در استخر مرجع با صفحهٔ مستقیمی پشتیبانی نمی‌شود؛ صفحهٔ حمل‌ونقل فقط نقش مهم حمل‌ونقل در رشد را می‌گوید و انحصار یک شیوه را ثابت نمی‌کند."
+    },
+    {
       "id": "q.k1398.292",
       "subject": "business_transportation",
       "auditStatus": "complete",
@@ -4269,6 +4280,21 @@
       "reason": "منبع موضوعی هم‌ارز برای تشخیص مقام‌خواهی یا جاه‌طلبی به‌عنوان نگرشِ خودبزرگ‌بینیِ فاسدکنندهٔ دل در فرمایش امام علی (ع) در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد."
     },
     {
+      "id": "q.k1404.262",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-13a",
+        "exp-2026-12-14-business_transportation-13b",
+        "exp-2026-12-14-business_transportation-13c",
+        "exp-2026-12-14-business_transportation-13d",
+        "exp-2026-12-14-business_transportation-13e"
+      ],
+      "reason": "حل کور گزینهٔ سوم یعنی اعتماد را تأیید می‌کند اما منبع دسته ویژگی فرهنگ نهادی و انتقال اطلاعات طرفینی را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1404.267",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -4797,6 +4823,19 @@
       "reason": "کاربرد پوشش داخلی انبار کشتی برای جلوگیری از تماس کالا با دیواره، یافته‌ای تخصصی انبارداری کشتی است و URL موضوعی پشتیبان آن در مخزن این دسته وجود ندارد؛ ردیفی نوشته نشد."
     },
     {
+      "id": "q.k1405.256",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-14a",
+        "exp-2026-12-14-business_transportation-14c",
+        "exp-2026-12-14-business_transportation-14d"
+      ],
+      "reason": "حل کور گزینهٔ یکم یعنی ایستا را تأیید می‌کند زیرا نبود فناوری جدید رقبا و فشار محدود گروه‌های عمومی نشانهٔ سکون محیط است اما منبع دسته محیط ایستا را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1405.257",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -4869,6 +4908,17 @@
         "exp-2026-12-14-business_transportation-14a"
       ],
       "reason": "حل کور برنامه‌ریزی بر مبنای هدف را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم مدیریت بر مبنای هدف در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.266",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-14a"
+      ],
+      "reason": "حل کور میان تصمیم‌گیری و بسیج منافع برای مهم‌ترین وظیفهٔ مدیر عالی مردد می‌ماند و کلید تصمیم‌گیری را می‌خواهد؛ با نبود منبع مستقیم وظایف مدیر عالی در <bdi>referencePool</bdi> حدس زده نشد و ردیف نوشته نشد."
     },
     {
       "id": "q.k1405.27",
