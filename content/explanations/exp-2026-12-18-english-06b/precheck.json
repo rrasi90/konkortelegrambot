@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-18T01:54:16.031Z",
+  "draftRows": 7,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 6826,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Greenbury_Report",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 15917,
+      "title": "Greenbury Report - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Executive_compensation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 61458,
+      "title": "Executive compensation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Incentive",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54047,
+      "title": "Incentive - Wikipedia"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/compensate",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25024,
+      "title": "COMPENSATE | English meaning - Cambridge Dictionary"
+    },
+    {
+      "url": "https://www.vocabulary.com/dictionary/alleviate",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 46048,
+      "title": "Alleviate - Definition, Meaning & Synonyms | Vocabulary.com"
+    }
+  ]
+}

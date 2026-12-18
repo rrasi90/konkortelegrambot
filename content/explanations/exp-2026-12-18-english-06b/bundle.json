@@ -1,0 +1,522 @@
+{
+  "batchId": "exp-2026-12-18-english-06b",
+  "subject": "english",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing",
+    "explanation_incorrect_or_conflicting"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 40,
+  "slice": [
+    0,
+    11
+  ],
+  "count": 11,
+  "items": [
+    {
+      "id": "q.k1391.28",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 28,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "Attention to detail is something everyone can and should do especially in a tight job market. Bob Crossley, a human-resources expert notices this in the job applications that come across his desk every day. \"It's amazing how many candidates eliminate themselves,\" he says. Resumes arrive with stains. Some candidates don't bother to spell the company's name correctly. Once I see a mistake, I eliminate the candidate, Crossley concludes. \"If they cannot take care of these details, why should we trust them with a job?\"\nCan we pay too much attention to detail? Absolutely. Perfectionists struggle over little things at the cost of something larger they work toward. \"To keep from losing the forest for the trees\", says Charles Garfield, associate professor at the University of California, San Francisco, \"We must constantly ask ourselves how the details we're working on fit into the larger picture. If they don't, we should drop them and move to something else\".\nGarfield compares this process to his work as a computer scientist at NASA. \"The Apollo 11 moon launch was slightly off-course 90 percent of the time,\" says Garfield, \"But a successful landing was still likely because we knew the exact coordinates of our goal. This allowed us to make adjustments as necessary.\" Knowing where we want to go helps us judge the importance of every task we undertake.\nToo often we believe what accounts for others' success is some special secret or a lucky break. But rarely is success so mysterious. Again and again, we see that by doing little things within our grasp well, large rewards follow.\n\nWhich of the following is the author's advice to the reader?",
+      "passage": null,
+      "options": [
+        "Be aware of the importance of a task before undertaking it.",
+        "Don't forget details when drawing pictures.",
+        "Careless applicants are not to be trusted.",
+        "Although too much attention to details may be costly, they should not be overlooked."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+      "currentExplanation": "کلید بازداوری ۲۰۲۶-۱۲-۰۱ (docx-key-table-vs-evidence-registered): متن بر سنجش اهمیت جزئیات در نسبت با هدف نهایی تأکید می‌کند؛ گزینه ۱.؛ کلید جدول Word: گزینهٔ 1؛ کلید پیشین بانک: گزینهٔ 4؛ این پاسخ کلید رسمی نیست و از بازداوری مستقل با استدلال آمده است..",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "در حافظهٔ بسته تعارض کلید ثبت شده است: جدول Word گزینهٔ ۱ و کلید قدیمی بانک گزینهٔ ۴ را می‌دهند. حل کور میان گزینهٔ ۱ و گزینهٔ ۴ مردد است و هر دو از متن خواندنی پشتیبانی می‌گیرند؛ بنابراین به‌سبب تعارض کلید و ابهام ارجاع شد.",
+        "note": null,
+        "batch": "exp-2026-12-13-english-01"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1392.26",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 26,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "Following the behavioral science theory of management, mainly developed at Carnegie Mellon University and prominently represented by Barnard, Richard M. Cyert, March and Simon, most of what goes on in service organizations is actually decision making and information processes. The crucial factor in the information and decision process analysis is thus individuals' limited ability to process information and to make decisions under these limitations.\nAccording to March and Simon, organizations have to be considered as cooperative systems with a high level of information processing and a vast need for decision making at various levels. They also claimed that there are factors that would prevent individuals from acting strictly rationally, in opposite to what has been proposed and advocated by classic theorists. Instead of using the model of the economic man, as advocated in classic theory, they proposed the administrative man as an alternative based on their argumentation about the cognitive restrictions of rationality.\n\nWhat does the passage mainly discuss?",
+      "passage": null,
+      "options": [
+        "Cooperative Systems",
+        "Behavioral Science",
+        "Service Organizations",
+        "Information Management"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 26 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "ناسازگاری کلید",
+        "reason": "حل کور مستقل عنوان «رفتارگرایی/علوم رفتاری» را می‌دهد، چون جملهٔ آغازین با عبارت «Following the behavioral science theory of management» شروع می‌شود و متن در تمام بدنه چارچوب علوم رفتاری، انسان اداری و محدودیت شناختی را توضیح می‌دهد، اما کلید رسمی گزینهٔ چهارم، مدیریت اطلاعات، را ثبت کرده است. تمرکز کلیدی متن بر فرایند اطلاعات و تصمیم‌گیری نیز «مدیریت اطلاعات» را رقیب جدی می‌کند و صورت سؤال تک‌جوابی شفاف نیست. چون حل کور با کلید سازگار نیست، ردیف توضیح نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-13-english-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1393.21",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 21,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "Concerning the behavioral science theory of management, mainly developed at Carnegie Mellon University and prominently represented by Barnard, Richard M. Cyert, March and Simon, most of what goes on in service organizations is actually decision making and information processes. The crucial factor in the information and decision process analysis is thus individuals' limited ability to process information and to make decisions under these limitations.\nAccording to March and Simon, organizations have to be considered as cooperative systems with a high level of information processing and a vast need for decision making at various levels. They also claimed that there are factors that would prevent individuals from acting strictly rationally, in opposite to what has been proposed and advocated by classic theorists. Instead of using the model of the economic man, as advocated in classic theory, they proposed the administrative man as an alternative based on their argumentation about the cognitive restrictions of rationality.\n\nWhat does the passage mainly discuss?",
+      "passage": null,
+      "options": [
+        "Service Organizations",
+        "Cooperative Systems",
+        "Behavioral Science",
+        "Information Management"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 21 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "ناسازگاری کلید",
+        "reason": "حل کور مستقل عنوان «علوم رفتاری» را می‌دهد، چون جملهٔ آغازین با عبارت «Concerning the behavioral science theory of management» شروع می‌شود و متن در تمام بدنه چارچوب علوم رفتاری، انسان اداری و محدودیت شناختی را توضیح می‌دهد، اما کلید رسمی گزینهٔ چهارم، مدیریت اطلاعات، را ثبت کرده است. تمرکز کلیدی متن بر فرایند اطلاعات و تصمیم‌گیری نیز «مدیریت اطلاعات» را رقیب جدی می‌کند و صورت سؤال تک‌جوابی شفاف نیست. چون حل کور با کلید سازگار نیست، ردیف توضیح نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-13-english-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1396.30",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 30,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "Support for new enterprises should be provided in a business-like and customer-focused manner. It is important that service providers understand the problems of starting a business and that their responses are quick. This has implications for the way such agencies are organized, the personnel they recruit and their internal incentive systems.\nEntrepreneurship development depends on many interdependent factors that cannot be influenced by one single institution. Therefore, it is important to design joint working arrangements across institutional boundaries. This means that mandates, competences and responsibilities are clearly defined and agreed among all institutional partners. The mechanism can be initiated by establishing a public-private working group or advisory council and can later take the form of a fully institutionalized agency. In most cases it is sensible to build on existing institutions that have proven to be successful in fostering and implementing entrepreneurship initiatives. While the government needs to be part of such a mechanism, it is preferable that the institution, council or working group is not dependent on the political leadership of the moment, so as to ensure sustainability. The formation of public private support networks should also be supported at the sub-national level, as local networks may provide solutions for start-up companies that are tailored to local demand conditions and delivered through more personalized trust-based relationships.\nThe private sector should have voice in, and ownership of, the entrepreneurship development strategy and actively participate at all levels from policy design to implementation. Business people provide the role models for future entrepreneurs, they have practical experience in developing and implementing business plans, and they know how to overcome practical difficulties. Also, established companies may in future become business partners of start-ups. In practical terms, representatives of private enterprises, business associations, business media, financial institutions, networks of business mentors and the like should contribute to formulating a national strategy. Engaging other stakeholders from academia, NGOs and civil society is also critical.\n\nWhere in the passage does the author focus on the requirements of a coordinated approach to entrepreneurship?",
+      "passage": null,
+      "options": [
+        "Lines 8-10",
+        "Lines 6-7",
+        "Lines 24-25",
+        "Lines 28-29"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 30 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "سایر",
+        "reason": "گزینه‌ها به شمارهٔ خطوط متن مانند <bdi>Lines 8-10</bdi> و <bdi>Lines 6-7</bdi> ارجاع می‌دهند، اما متن در بسته بدون شمارهٔ خط آمده است. از محتوا می‌توان حدس زد که جملهٔ <bdi>joint working arrangements across institutional boundaries</bdi> و تعریف <bdi>mandates, competences and responsibilities</bdi> در پاراگراف دوم مقصود است، ولی بدون شمارش خطوط دفترچه نمی‌توان تعیین کرد که این جمله در خطوط ۸ تا ۱۰ قرار دارد یا در خطوط ۶ تا ۷. پس گزینهٔ درست به‌طور مستقل قابل تأیید نیست و ردیفی ساخته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-16-english-05a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.26",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 26,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "During the 1980s UK privatization boom, there was a feeling that directors of newly privatized utilities companies were being paid much more than they had been as managers of the old state-run companies for doing exactly the same job. As a result, the Greenbury Report introduced detailed reporting on directors' pay. Today, however, experts agree that it is still extremely difficult to work out exactly how much any individual director is really paid.\nA big issue in executive pay is the variable element. For every pound of base salary, a director may get £10-£20 of variable remuneration. This could be in the form of annual cash bonuses, share options or long-term incentive plans, for example. Traditionally directors' bonuses are based on two main factors: earnings per share and/or the company's dividend payout compared to that of similar companies. The problem is that the first factor can be manipulated by financing strategies, and the second factor can be positively influenced simply by similar companies doing poorly. In other words, what looks like good performance may not necessarily reflect particularly good management behavior in that company.\nThe question is, what are the directors' targets? How have they been set? Do they stretch the executives enough? And exactly how are target performance and above target performance rewarded?\nThis desire for information has increasingly pushed remuneration committees to use valuable annual report space to explain complex executive remuneration details, with the result that remuneration reports are actually more difficult for the non-specialist reader to understand.\n\nWhy did the Greenbury Report introduce in-depth reporting on executive pay?",
+      "passage": null,
+      "options": [
+        "The public wanted to know about salary distribution at all levels of new and old organizations.",
+        "It was assumed that directors in recently-privatized companies were paid considerably larger salaries than when their companies were run by the state.",
+        "It was not fair that directors in private-sector companies received much more money than directors in state-owned companies.",
+        "Directors in state-owned companies were underpaid in the 1980s."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 26 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.27",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 27,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "During the 1980s UK privatization boom, there was a feeling that directors of newly privatized utilities companies were being paid much more than they had been as managers of the old state-run companies for doing exactly the same job. As a result, the Greenbury Report introduced detailed reporting on directors' pay. Today, however, experts agree that it is still extremely difficult to work out exactly how much any individual director is really paid.\nA big issue in executive pay is the variable element. For every pound of base salary, a director may get £10-£20 of variable remuneration. This could be in the form of annual cash bonuses, share options or long-term incentive plans, for example. Traditionally directors' bonuses are based on two main factors: earnings per share and/or the company's dividend payout compared to that of similar companies. The problem is that the first factor can be manipulated by financing strategies, and the second factor can be positively influenced simply by similar companies doing poorly. In other words, what looks like good performance may not necessarily reflect particularly good management behavior in that company.\nThe question is, what are the directors' targets? How have they been set? Do they stretch the executives enough? And exactly how are target performance and above target performance rewarded?\nThis desire for information has increasingly pushed remuneration committees to use valuable annual report space to explain complex executive remuneration details, with the result that remuneration reports are actually more difficult for the non-specialist reader to understand.\n\nThe word \"incentive\" in paragraph 2 could best be replaced by ............... .",
+      "passage": null,
+      "options": [
+        "career",
+        "business",
+        "motivation",
+        "exploitation"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 27 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.28",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 28,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "During the 1980s UK privatization boom, there was a feeling that directors of newly privatized utilities companies were being paid much more than they had been as managers of the old state-run companies for doing exactly the same job. As a result, the Greenbury Report introduced detailed reporting on directors' pay. Today, however, experts agree that it is still extremely difficult to work out exactly how much any individual director is really paid.\nA big issue in executive pay is the variable element. For every pound of base salary, a director may get £10-£20 of variable remuneration. This could be in the form of annual cash bonuses, share options or long-term incentive plans, for example. Traditionally directors' bonuses are based on two main factors: earnings per share and/or the company's dividend payout compared to that of similar companies. The problem is that the first factor can be manipulated by financing strategies, and the second factor can be positively influenced simply by similar companies doing poorly. In other words, what looks like good performance may not necessarily reflect particularly good management behavior in that company.\nThe question is, what are the directors' targets? How have they been set? Do they stretch the executives enough? And exactly how are target performance and above target performance rewarded?\nThis desire for information has increasingly pushed remuneration committees to use valuable annual report space to explain complex executive remuneration details, with the result that remuneration reports are actually more difficult for the non-specialist reader to understand.\n\nAccording to the passage, all of the following are true about a director's pay EXCEPT ............... .",
+      "passage": null,
+      "options": [
+        "it can be up to twenty times bigger than their starting salary",
+        "the performance of competitor companies changes it",
+        "understanding the exact amount executives earn is now still very hard",
+        "the variable part of it is given in different ways"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 28 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.29",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 29,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "During the 1980s UK privatization boom, there was a feeling that directors of newly privatized utilities companies were being paid much more than they had been as managers of the old state-run companies for doing exactly the same job. As a result, the Greenbury Report introduced detailed reporting on directors' pay. Today, however, experts agree that it is still extremely difficult to work out exactly how much any individual director is really paid.\nA big issue in executive pay is the variable element. For every pound of base salary, a director may get £10-£20 of variable remuneration. This could be in the form of annual cash bonuses, share options or long-term incentive plans, for example. Traditionally directors' bonuses are based on two main factors: earnings per share and/or the company's dividend payout compared to that of similar companies. The problem is that the first factor can be manipulated by financing strategies, and the second factor can be positively influenced simply by similar companies doing poorly. In other words, what looks like good performance may not necessarily reflect particularly good management behavior in that company.\nThe question is, what are the directors' targets? How have they been set? Do they stretch the executives enough? And exactly how are target performance and above target performance rewarded?\nThis desire for information has increasingly pushed remuneration committees to use valuable annual report space to explain complex executive remuneration details, with the result that remuneration reports are actually more difficult for the non-specialist reader to understand.\n\nWhat can be inferred from the passage about factors contributing to directors' bonuses?",
+      "passage": null,
+      "options": [
+        "The first factor can have a greater influence on executive pay.",
+        "There are several questions as to why managers' good performance is linked to their financial strategies.",
+        "The second factor can have a positive impact on the performance of similar companies.",
+        "They may not serve as reliable indicators of managers' good performance."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 29 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.30",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 30,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "During the 1980s UK privatization boom, there was a feeling that directors of newly privatized utilities companies were being paid much more than they had been as managers of the old state-run companies for doing exactly the same job. As a result, the Greenbury Report introduced detailed reporting on directors' pay. Today, however, experts agree that it is still extremely difficult to work out exactly how much any individual director is really paid.\nA big issue in executive pay is the variable element. For every pound of base salary, a director may get £10-£20 of variable remuneration. This could be in the form of annual cash bonuses, share options or long-term incentive plans, for example. Traditionally directors' bonuses are based on two main factors: earnings per share and/or the company's dividend payout compared to that of similar companies. The problem is that the first factor can be manipulated by financing strategies, and the second factor can be positively influenced simply by similar companies doing poorly. In other words, what looks like good performance may not necessarily reflect particularly good management behavior in that company.\nThe question is, what are the directors' targets? How have they been set? Do they stretch the executives enough? And exactly how are target performance and above target performance rewarded?\nThis desire for information has increasingly pushed remuneration committees to use valuable annual report space to explain complex executive remuneration details, with the result that remuneration reports are actually more difficult for the non-specialist reader to understand.\n\nThe passage states that remuneration committees ............... .",
+      "passage": null,
+      "options": [
+        "produce annual reports comparing and contrasting the pay of senior managers",
+        "provide information on the pay of senior managers on a yearly basis",
+        "publish information which is too complex even for experts",
+        "tend to hide the truth about executive pay from non-specialist readers"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 30 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.7",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 7,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "Certain mental functions slow down with age, but the brain ............... in ways that can keep seniors just as sharp as youngsters.",
+      "passage": null,
+      "options": [
+        "composes",
+        "conveys",
+        "compensates",
+        "corrodes"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 7 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.8",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 8,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "It is argued by some that hypnosis is an effective intervention for ............... pain from cancer and other chronic conditions.",
+      "passage": null,
+      "options": [
+        "displacing",
+        "alleviating",
+        "exploring",
+        "hiding"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 8 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 171
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 152
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 109
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 75
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 72
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 50
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 44
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 42
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 22
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 17
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transportation_problem",
+      "sampleTopic": "تحلیل حساسیت در مسئله حمل و نقل و بازه تغییر هزینه یکخانه.",
+      "usedCount": 12
+    }
+  ]
+}
