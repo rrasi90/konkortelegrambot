@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-18T16:11:51.049Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 13510,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74061,
+      "title": "Organizational theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74279,
+      "title": "Organizational structure - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_culture",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89622,
+      "title": "Organizational culture - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chaos_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 141437,
+      "title": "Chaos theory - Wikipedia"
+    }
+  ]
+}
