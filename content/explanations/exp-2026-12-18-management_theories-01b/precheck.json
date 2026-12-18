@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-18T16:20:11.016Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 14679,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74061,
+      "title": "Organizational theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 83230,
+      "title": "Systems theory - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Negotiation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 121490,
+      "title": "Negotiation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Postmodernism",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 128447,
+      "title": "Postmodernism - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_culture",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 89622,
+      "title": "Organizational culture - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Institutional_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31410,
+      "title": "Institutional theory - Wikipedia"
+    }
+  ]
+}
