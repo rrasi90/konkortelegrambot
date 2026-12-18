@@ -1,7 +1,6 @@
 {
   "batchId": "exp-2026-12-17-production-03a",
   "subject": "production",
-  "queueBatch": "production-03",
   "ids": [
     "q.k1393.175",
     "q.k1394.161",
@@ -16,10 +15,6 @@
     "q.k1395.183",
     "q.k1395.184"
   ],
-  "escalatedIds": [
-    "q.k1394.163",
-    "q.k1394.164",
-    "q.k1394.170",
-    "q.k1395.178"
-  ]
+  "escalatedIds": [],
+  "note": "12 سؤال نوشته و با کلید رسمی خواند. ارجاعی ثبت نشد."
 }
