@@ -1,0 +1,204 @@
+{
+  "batchId": "exp-2026-12-18-management-repeated-01",
+  "subject": "management_theories",
+  "phase": 3,
+  "count": 8,
+  "writtenCount": 5,
+  "escalatedCount": 3,
+  "researchReuse": [
+    {
+      "groupId": "negotiation-styles",
+      "ids": [
+        "q.k1404.70",
+        "q.k1405.74"
+      ],
+      "reuse": "چارچوب و منبع پژوهشی مشترک؛ تحلیل گزینه‌ها متناسب با هر صورت سؤال."
+    },
+    {
+      "groupId": "duplicate-fiedler-1402-q14",
+      "ids": [
+        "q.phd2162.1402.325A.14",
+        "q.phd2169.1402.332F.14"
+      ],
+      "reuse": "متن و گزینه‌ها دقیقاً تکراری‌اند؛ یک داوری علمی مشترک با حفظ هر دو شناسه."
+    }
+  ],
+  "items": [
+    {
+      "id": "q.k1394.80",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 80,
+      "questionText": "در محیط‌هایی که پویا و ساده هستند پیچیدگی و رسمیت به ترتیب چگونه است؟",
+      "passage": null,
+      "options": [
+        "کم - کم",
+        "کم - زیاد",
+        "زیاد - کم",
+        "زیاد - زیاد"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۸۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شده؛ توضیح پیشین فقط منشأ کلید را ثبت می‌کرد."
+    },
+    {
+      "id": "q.k1404.70",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 70,
+      "questionText": "در کدام سبک مذاکره فشار آوردن در یک زمان و عقب‌نشینی در زمانی دیگر، طرح سریع موضوعات به صورت دو به دو با یکدیگر و ایجاد ایده‌های ساختگی مطرح می‌شود؟",
+      "passage": null,
+      "options": [
+        "واقع‌گرایی",
+        "تکلیفی",
+        "تحلیلی",
+        "شهودی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شده؛ توضیح پیشین فقط منشأ کلید را ثبت می‌کرد."
+    },
+    {
+      "id": "q.k1405.74",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 74,
+      "questionText": "قضاوتی برخورد کردن، تشخیص و ارزیابی واقعیات مطابق مجموعه ارزش‌های فردی ویژگی‌های کدام سبک مذاکره است؟",
+      "passage": null,
+      "options": [
+        "تحلیلی",
+        "واقع‌گرایی",
+        "شهودی",
+        "هنجاری"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شده؛ توضیح پیشین فقط منشأ کلید را ثبت می‌کرد."
+    },
+    {
+      "id": "q.k1404.81",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 81,
+      "questionText": "این ادعا که چون زبان نمی‌تواند ثابت باشد و همیشه و همه‌جا سرگردان است باید از جستجوی حقیقت دست برداریم و نسبت به هر نوع ادعاهای دانشی مردد باشیم باور کدام پارادایم است؟",
+      "passage": null,
+      "options": [
+        "تفسیری",
+        "پرگماتیسم",
+        "پست مدرن",
+        "ساخت اجتماعی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شده؛ توضیح پیشین فقط منشأ کلید را ثبت می‌کرد."
+    },
+    {
+      "id": "q.k1405.76",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 76,
+      "questionText": "کدام مورد از مهم‌ترین پیامدهای نظریه نهادی برای سازمان‌ها است؟",
+      "passage": null,
+      "options": [
+        "تقویت توان مقابله‌ای با فشارهای نهادی",
+        "حمایت اجتماعی و نهادینه شدن محصولات",
+        "مشروعیت اجتماعی و کاهش وابستگی به محیط",
+        "حمایت اجتماعی و مشروعیت اجتماعی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۷۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شده؛ توضیح پیشین فقط منشأ کلید را ثبت می‌کرد."
+    },
+    {
+      "id": "q.k1398.86",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 86,
+      "questionText": "استفاده از تیم‌های کاری، قواعد و رویه‌های جاری و شیوه‌های ایجاد هماهنگی در سازمان‌های ارگانیک چگونه است؟",
+      "passage": null,
+      "options": [
+        "زیاد - زیاد - رسمی",
+        "زیاد - کم - رسمی",
+        "کم - کم - غیررسمی",
+        "کم - زیاد - غیررسمی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official-evidence",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شده؛ توضیح پیشین فقط منشأ کلید را ثبت می‌کرد."
+    },
+    {
+      "id": "q.phd2162.1402.325A.14",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 14,
+      "questionText": "در وضعیت‌های ۷ و ۴ طبق نظریه اقتضایی فیدلر به ترتیب کدام سبک رهبری مناسب‌تر است؟",
+      "passage": null,
+      "options": [
+        "کارگرا - رابطه‌گرا",
+        "کارگرا - کارگرا",
+        "رابطه‌گرا - رابطه‌گرا",
+        "رابطه‌گرا - کارگرا"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۱۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون دکتری ۱۴۰۲ (نیازمند بازبینی تطبیقی کلید)."
+    },
+    {
+      "id": "q.phd2169.1402.332F.14",
+      "subject": "management_theories",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 14,
+      "questionText": "در وضعیت‌های ۷ و ۴ طبق نظریه اقتضایی فیدلر به ترتیب کدام سبک رهبری مناسب‌تر است؟",
+      "passage": null,
+      "options": [
+        "کارگرا - رابطه‌گرا",
+        "کارگرا - کارگرا",
+        "رابطه‌گرا - رابطه‌گرا",
+        "رابطه‌گرا - کارگرا"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1402 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332F) — سؤال ۱۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون دکتری ۱۴۰۲ (نیازمند بازبینی تطبیقی کلید)."
+    }
+  ]
+}
