@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-18T16:24:59.973Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 12919,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Technostress",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 40372,
+      "title": "Technostress - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Broken_windows_theory",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87328,
+      "title": "Broken windows theory - Wikipedia"
+    }
+  ]
+}
