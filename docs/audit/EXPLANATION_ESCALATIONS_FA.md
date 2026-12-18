@@ -1,18 +1,18 @@
 # گزارش تجمیعی ردیف‌های ارجاع‌شده
 
-تاریخ ساخت: 2026-12-18T17:05:48.307Z
+تاریخ ساخت: 2026-12-18T17:13:26.597Z
 
-- باندل‌های اسکن‌شده: 459
-- ردیف‌های ارجاع‌شدهٔ باز: 1251
-- شناسه‌های یکتای باز: 795
-- شناسه‌های بسته‌شده: 493
-- ردیف‌های بسته‌شدهٔ حذف‌شده از گزارش: 714
+- باندل‌های اسکن‌شده: 460
+- ردیف‌های ارجاع‌شدهٔ باز: 1245
+- شناسه‌های یکتای باز: 786
+- شناسه‌های بسته‌شده: 502
+- ردیف‌های بسته‌شدهٔ حذف‌شده از گزارش: 723
 
 ## دسته‌بندی کلی
 
 | دسته | تعداد |
 | --- | --- |
-| نبود شاهد منبع | 432 |
+| نبود شاهد منبع | 426 |
 | ناسازگاری عددی | 293 |
 | ناسازگاری کلید | 192 |
 | شکل یا جدول | 141 |
@@ -212,19 +212,10 @@
 | q.k1392.163 | exp-2026-12-12-math-stats-01 | ناسازگاری کلید | lim(1+x ln2)^(1/x)=e^{ln2}=2 که گزینهٔ ۱ است. کلید گزینهٔ ۲ یعنی 4 را ثبت کرده. | - |
 | q.k1402.146 | exp-2026-12-14-operations_research-08a | ابهام صورت سؤال | LP optimum (1.5,1): branching variable/order not specified; both x2<=1 and x1>=1 hold at integer optimum (2,0). Which co | - |
 | q.k1391.190 | exp-2026-12-12-math-stats-01 | ناسازگاری کلید | m2=96/24=4 و m4=1344/24=56، پس m4/m2²=3.5 و کشیدگی مازاد 0.5. کلید 0.25 را ثبت کرده. کلید تغییر نکرد. | - |
-| q.phd2162.1404.820A.183 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for administrative metadata across information lifecycle; pool has no metad | - |
-| q.phd2162.1404.820A.180 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for augmented analytics (تحلیل افزوده) with AI; pool has no augmented-analy | - |
-| q.phd2162.1404.820A.178 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for behavioral approaches in information systems components; pool has no MI | - |
-| q.phd2162.1404.820A.195 | exp-2026-12-14-phd_specialized-09a | نبود شاهد منبع | No topically fitting source in referencePool for diagrammatic reasoning in geometric knowledge systems; pool has no diag | - |
 | q.phd2162.1404.820A.197 | exp-2026-12-14-phd_specialized-09a | نبود شاهد منبع | No topically fitting source in referencePool for direction-facilitating mechanisms in applied knowledge systems (traditi | - |
 | q.phd2162.1404.820A.177 | exp-2026-12-14-phd_specialized-08a | ابهام صورت سؤال | No topically fitting source in referencePool for information-age ethics dimensions (accountability/control vs informatio | - |
-| q.phd2162.1404.820A.182 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for ISO 30401 knowledge-management framework; Innovation page does not cove | - |
-| q.phd2162.1404.820A.175 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for IT virtualization definition; pool has no virtualization/cloud page. | - |
-| q.phd2162.1404.820A.172 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for Opt-Out privacy model; pool has no internet-ethics/privacy page. | - |
-| q.phd2162.1404.820A.1 | exp-2026-12-14-phd_specialized-07a | نبود شاهد منبع | No topically fitting source in referencePool for ordinal-scale charts (pie/bar vs histogram/box plot); pool contains no  | - |
 | q.phd2162.1404.820A.173 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for reasons of teamwork/collaboration importance in IT context; Organizatio | - |
 | q.phd2162.1403.620C.77 | exp-2026-12-14-phd_specialized-07a | نبود شاهد منبع | No topically fitting source in referencePool for scenario planning driver prioritization by direct/indirect impact; Stra | - |
-| q.phd2162.1404.820A.174 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for Spam definition; pool has no spam/email page. | - |
 | q.phd2162.1404.820A.179 | exp-2026-12-14-phd_specialized-08a | نبود شاهد منبع | No topically fitting source in referencePool for technology-change dependency factors; pool has no IS technology-change  | - |
 | q.phd2162.1403.620C.80 | exp-2026-12-14-phd_specialized-07a | نبود شاهد منبع | No topically fitting source in referencePool for پنج‌ضلعی مکنزی (McKinsey pentagon / corporate pentagon) application to  | - |
 | q.k1397.277 | exp-2026-12-14-business_transportation-06a | نبود شاهد منبع | no topically fitting verified source opened that defines lump-sum freight as payable in full even if part of cargo is de | - |
@@ -1223,6 +1214,9 @@
 | q.k1395.253 | exp-2026-12-14-publishing-03a | نبود شاهد منبع | نام مخترع ماشین چاپ تمام فلزی در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد. | - |
 | q.k1393.246 | exp-2026-12-14-publishing-02a | نبود شاهد منبع | نام و ماهیت جایزهٔ جهانی کتاب سال جمهوری اسلامی ایران نیازمند منبع ایرانی رسمی است و منبع موضوعی کافی در استخر نیست؛ ردی | - |
 | q.k1397.35 | exp-2026-12-12-islamic-02 | نبود شاهد منبع | نامهٔ ۳۸ علّت جابه‌جایی محمد بن ابی‌بکر را تصریح نمی‌کند؛ نسبت آن با «انطباق با مقتضیات زمانی و مکانی و شرایط حادث» در م | - |
+| q.phd2162.1404.820A.179 | exp-2026-12-18-phd_specialized-02a | نبود شاهد منبع | نبود شاهد منبع: برای وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت هیچ منبع مستقلی پیدا نشد که همین فهرست را تأیید  | بدون شاهد مستقیم موضوعی، نسبت دادن پاسخ به کلید حدس‌آمیز است و ردیف نوشته نشد. |
+| q.phd2162.1404.820A.173 | exp-2026-12-18-phd_specialized-02a | نبود شاهد منبع | نبود شاهد منبع: فهرست کتابی دلایل اهمیت کار تیمی در منبع درسی لادون آمده است، اما نشانی قابل‌بازکردن و مستقلی از متن صفح | کلید معتبر با گزینهٔ یکم هم‌خوان است، اما بدون منبع بازشدهٔ مستقیم ردیف نوشته نشد. |
+| q.phd2162.1404.820A.197 | exp-2026-12-18-phd_specialized-02a | نبود شاهد منبع | نبود شاهد منبع: متن دقیق مکانیسم‌های تسهیل‌کنندهٔ جهت‌دهی در منبع درسی در فایل بسته یا صفحهٔ قابل‌بازکردنی در دسترس نبود | کلید معتبر با گزینهٔ دوم هم‌خوان است، اما بدون منبع بازشدهٔ مستقیم ردیف نوشته نشد. |
 | q.phd2162.1399.125D.33 | exp-2026-12-18-reuse-01a | نبود شاهد منبع | نبود شاهد منبع: متن دوقلوی این سؤال قالب قدیمی و کلی دارد و استدلال کافی برای تمایز سه ویژگی مهربانی، بخشندگی و دادگری ا | متن دوقلوی این سؤال قالب قدیمی و کلی دارد و استدلال کافی برای تمایز سه ویژگی مهربانی، بخشندگی و دادگری از گزینه‌های مشابه ارائه نمی‌کند؛ همچنین برای روایت امام صادق (ع) دربارهٔ سه ویژگی زمامدار منبع مستقیم و بازشده‌ای یافت نشد. بنابراین ردیف نوشته نشد. |
 | q.k1405.285 | exp-2026-12-18-business_transportation-02a | نبود شاهد منبع | نبود شاهد منبع: منابع معتبر سهم حمل‌ونقل را معمولاً ۱۰ تا ۱۵ درصد ارزش نهایی کالا می‌دانند و شاهد قابل‌بازکردنی برای رقم | کلید رسمی با رقم ۲۰ درصد هم‌خوان است، اما بدون منبع معتبر موضوعی ردیف نوشته نشد. |
 | q.k1404.282 | exp-2026-12-18-reuse-01b | نبود شاهد منبع | نبود شاهد منبع: منبع مستقیم و قابل‌بازکردنی که سهم ۹۵ درصدی بخش دولتی در هزینهٔ زیرساخت حمل‌ونقل جاده‌ای را بیان کند یاف | منبع مستقیم و قابل‌بازکردنی که سهم ۹۵ درصدی بخش دولتی در هزینهٔ زیرساخت حمل‌ونقل جاده‌ای را بیان کند یافت نشد. نشانی <bdi>Wikipedia-Infrastructure</bdi> پیشنهادی دوقلو فقط مالکیت عمومی راه‌ها و تأمین مالی عمومی را به‌طور کلی توضیح می‌دهد و عدد ۹۵ درصد را ذکر نمی‌کند؛ جست‌وجوهای موضوعی هم سند دقیق این عدد را نشان نداد. بنابراین ردیف نوشته نشد تا ادعای عددی بدون شاهد مستقیم وارد بانک نشود. |
