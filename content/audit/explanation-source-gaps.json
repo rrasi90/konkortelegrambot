@@ -1,22 +1,22 @@
 {
   "schema": "explanation-source-gaps-v1",
-  "generatedAt": "2026-12-18T23:34:07.696Z",
+  "generatedAt": "2026-12-18T23:55:48.951Z",
   "criteria": "موارد کمبود شاهد منبع از داوری کلید جدا نگه داشته می‌شوند: هر شناسهٔ پیگیری‌شده یک وضعیت نهایی دارد: توضیح اعمال‌شده، بسته‌شده در ممیزی، یا ارجاع مستند با مسیر روشن. هیچ کلید رسمی با حدس تغییر نمی‌کند.",
   "totals": {
-    "unique": 177,
+    "unique": 161,
     "byCategory": {
-      "نبود شاهد منبع": 177
+      "نبود شاهد منبع": 161
     },
     "bySubject": {
       "islamic": 75,
-      "transportation": 19,
-      "publishing": 12,
       "business_transportation": 11,
       "marketing": 11,
       "public_finance": 10,
       "production": 9,
       "entrepreneurship": 8,
+      "transportation": 8,
       "management_theories": 7,
+      "publishing": 7,
       "phd_specialized": 6,
       "math_stats": 3,
       "human_resources": 2,
@@ -3246,14 +3246,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها به منبع درسی مشخص وابسته است و منبع بازشدنی آن را تأیید نکرد.",
-      "originalReason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها به منبع درسی مشخص وابسته است و منبع بازشدنی آن را تأیید نکرد.",
+      "reason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها در منبع فارسی بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها در منبع فارسی بازشدنی تأیید نشد.",
       "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "bankCorrectOption": 2,
       "answerIssues": [],
@@ -3268,14 +3269,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن مقررات بازشدنی تأیید نشد.",
-      "originalReason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن مقررات بازشدنی تأیید نشد.",
+      "reason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن آیین‌نامهٔ بازشدنی نیامده است.",
+      "originalReason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن آیین‌نامهٔ بازشدنی نیامده است.",
       "note": "کلید رسمی گزینهٔ سوم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "bankCorrectOption": 3,
       "answerIssues": [],
@@ -3290,14 +3292,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر «فقدان نظام ملی اطلاع‌رسانی» در منبع مستقیم بازشدنی تأیید نشد.",
-      "originalReason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر «فقدان نظام ملی اطلاع‌رسانی» در منبع مستقیم بازشدنی تأیید نشد.",
+      "reason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر فقدان نظام ملی اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر فقدان نظام ملی اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
       "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3312,78 +3315,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر سایر پیامدهای نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
-      "originalReason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر سایر پیامدهای نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
+      "reason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر پیامدهای دیگر نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر پیامدهای دیگر نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
       "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.251",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: متن معاهدهٔ جهانی حق مؤلف مدت حمایت را زمان حیات خالق و ۲۵ سال پس از مرگ او می‌داند، اما فقط در فایل PDF در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
-      "originalReason": "نبود شاهد منبع: متن معاهدهٔ جهانی حق مؤلف مدت حمایت را زمان حیات خالق و ۲۵ سال پس از مرگ او می‌داند، اما فقط در فایل PDF در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
-      "note": "کلید رسمی گزینهٔ چهارم است، اما بدون شاهد بازشدنی ردیف نوشته نشد.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a",
-        "exp-2026-12-18-publishing-03a"
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.252",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: مقایسهٔ دوام انواع صحافی، از جمله برتری صحافی مرحله‌ای، در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "originalReason": "مقایسهٔ دوام انواع صحافی، از جمله برتری صحافی مرحله‌ای، در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.253",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: نام مخترع ماشین چاپ تمام فلزی در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "originalReason": "نام مخترع ماشین چاپ تمام فلزی در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3398,36 +3338,16 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: طبقه‌بندی ویراستار زبانی و دستوری در برابر ویراستار ساختار و محتوا در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "originalReason": "طبقه‌بندی ویراستار زبانی و دستوری در برابر ویراستار ساختار و محتوا در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: تعریف ویراستار ادبی با این دامنه در منبع بازشدنی در دسترس نبود و صفحهٔ ویکی‌پدیای فارسی نیز باز نشد.",
+      "originalReason": "نبود شاهد منبع: تعریف ویراستار ادبی با این دامنه در منبع بازشدنی در دسترس نبود و صفحهٔ ویکی‌پدیای فارسی نیز باز نشد.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-publishing-03a",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
       "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
+        "exp-2026-12-14-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.257",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: تفکیک دقیق نشر رومیزی از نشر الکترونیکی و حکم برونداد چاپی هر یک در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "originalReason": "تفکیک دقیق نشر رومیزی از نشر الکترونیکی و حکم برونداد چاپی هر یک در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3440,13 +3360,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: نخستین گام جدی در ایجاد کتابخانه‌های مدارس و نسبت آن با تأسیس دارالکتاب در منابع هم‌موضوع بازیابی‌شده تأیید نشد.",
-      "originalReason": "نخستین گام جدی در ایجاد کتابخانه‌های مدارس و نسبت آن با تأسیس دارالکتاب در منابع هم‌موضوع بازیابی‌شده تأیید نشد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: شواهد موجود بیت‌الحکمه را نخستین مرکز مهم علمی جهان اسلام معرفی می‌کند و تأسیس دارالکتاب به‌عنوان نخستین گام کتابخانه‌های مدارس تأیید نشد.",
+      "originalReason": "ناسازگاری کلید رسمی: شواهد موجود بیت‌الحکمه را نخستین مرکز مهم علمی جهان اسلام معرفی می‌کند و تأسیس دارالکتاب به‌عنوان نخستین گام کتابخانه‌های مدارس تأیید نشد.",
+      "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-publishing-03a",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
       "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
+        "exp-2026-12-14-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "bankCorrectOption": 2,
       "answerIssues": [],
@@ -3461,34 +3382,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: شناسایی ناشران آگاه به مخاطب و نیازهای جامعه در منابع هم‌موضوع بازیابی‌شده با این صورت‌بندی مستقیم تأیید نشد.",
-      "originalReason": "شناسایی ناشران آگاه به مخاطب و نیازهای جامعه در منابع هم‌موضوع بازیابی‌شده با این صورت‌بندی مستقیم تأیید نشد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: دسته‌بندی چهارگانهٔ ناشران با گزینهٔ «با ارزش» در منابع بازشدنی تأیید نشد و دسته‌بندی رایج متفاوت است.",
+      "originalReason": "نبود شاهد منبع: دسته‌بندی چهارگانهٔ ناشران با گزینهٔ «با ارزش» در منابع بازشدنی تأیید نشد و دسته‌بندی رایج متفاوت است.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-publishing-03a",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
       "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.262",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: درصد حق پدیدآور از قیمت پشت جلد در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "originalReason": "درصد حق پدیدآور از قیمت پشت جلد در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
+        "exp-2026-12-14-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3503,82 +3404,17 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد.",
-      "originalReason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد.",
+      "reason": "نبود شاهد منبع: فناوری تخلیه و بارگیری و مقررات‌زدایی هر دو در منبع آمده، اما منابع دیگر توسعهٔ حمل بین‌وجهی را بیشتر به کانتینری‌سازی و هزینه نسبت می‌دهند و برتری یکتا برای گزینهٔ سوم تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: فناوری تخلیه و بارگیری و مقررات‌زدایی هر دو در منبع آمده، اما منابع دیگر توسعهٔ حمل بین‌وجهی را بیشتر به کانتینری‌سازی و هزینه نسبت می‌دهند و برتری یکتا برای گزینهٔ سوم تأیید نشد.",
       "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
         "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1394.264",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
-      "originalReason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
-      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.270",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: شواهد تاریخی توسعهٔ کانال‌های هلند را به پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
-      "originalReason": "نبود شاهد منبع: شواهد تاریخی توسعهٔ کانال‌های هلند را به پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
-      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.271",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
-      "originalReason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
-      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3591,37 +3427,17 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست.",
-      "originalReason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست.",
+      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: آزمون نخستین کشتی با نیروی محرکهٔ مکانیکی جان فیچ روی دلاویر در سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ با شاهد تاریخی هم‌خوان نیست.",
+      "originalReason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی با نیروی محرکهٔ مکانیکی جان فیچ روی دلاویر در سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ با شاهد تاریخی هم‌خوان نیست.",
       "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
         "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1397.257",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: عدد آموزشی افزوده‌شده به آبراه‌های قابل دریانوردی انگلستان در بازهٔ سال‌های هزار و هشتصد و سی تا هزار و هشتصد و پنجاه از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ دوم یعنی دو هزار و دویست و پنجاه مایل را می‌دهد درحالی‌که بدون متن مرجع دوره در بسته نمی‌توان این عدد تاریخی مشخص را از گزینه‌های نزدیک متمایز کرد.",
-      "originalReason": "عدد آموزشی افزوده‌شده به آبراه‌های قابل دریانوردی انگلستان در بازهٔ سال‌های هزار و هشتصد و سی تا هزار و هشتصد و پنجاه از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ دوم یعنی دو هزار و دویست و پنجاه مایل را می‌دهد درحالی‌که بدون متن مرجع دوره در بسته نمی‌توان این عدد تاریخی مشخص را از گزینه‌های نزدیک متمایز کرد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-03a"
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3634,13 +3450,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: عدد آموزشی طول بلندترین خط لولهٔ انتقال مواد نفتی و مبدأ و مقصد آن از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ اول یعنی مسیر روسیه به اروپای غربی را می‌دهد درحالی‌که طول‌های ثبت‌شدهٔ خطوط اصلی نفت با این عدد و مسیر یکسان نیستند و بدون متن مرجع دوره در بسته نمی‌توان پاسخ را قطعی کرد.",
-      "originalReason": "عدد آموزشی طول بلندترین خط لولهٔ انتقال مواد نفتی و مبدأ و مقصد آن از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ اول یعنی مسیر روسیه به اروپای غربی را می‌دهد درحالی‌که طول‌های ثبت‌شدهٔ خطوط اصلی نفت با این عدد و مسیر یکسان نیستند و بدون متن مرجع دوره در بسته نمی‌توان پاسخ را قطعی کرد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: ناسازگاری عددی: طول خط لولهٔ دروژبا در منبع بهره‌بردار ۵۱۰۰ کیلومتر است و رقم ۹۳۴۴ کیلومتر تأیید نشد.",
+      "originalReason": "ناسازگاری عددی: طول خط لولهٔ دروژبا در منبع بهره‌بردار ۵۱۰۰ کیلومتر است و رقم ۹۳۴۴ کیلومتر تأیید نشد.",
+      "note": "کلید رسمی گزینهٔ یکم است و ردیف نوشته نشد.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-03a",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
-        "exp-2026-12-14-transportation-03a"
+        "exp-2026-12-14-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3655,38 +3472,17 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: تعریف «کالای بسیار سنگین با گرمایش ثابت» برای کرئوزوت فقط در فایل بسته در دسترس بود و صفحهٔ HTML قابل‌بازکردنی نداشت.",
-      "originalReason": "نبود شاهد منبع: تعریف «کالای بسیار سنگین با گرمایش ثابت» برای کرئوزوت فقط در فایل بسته در دسترس بود و صفحهٔ HTML قابل‌بازکردنی نداشت.",
+      "reason": "نبود شاهد منبع: گرمایش ثابت کرئوزوت در شاهد حقوقی آمده اما صفحهٔ HTML قابل‌بازکردنی نبود و ویژگی «بسیار سنگین» نیز با تعبیر منبع هم‌خوان نبود.",
+      "originalReason": "نبود شاهد منبع: گرمایش ثابت کرئوزوت در شاهد حقوقی آمده اما صفحهٔ HTML قابل‌بازکردنی نبود و ویژگی «بسیار سنگین» نیز با تعبیر منبع هم‌خوان نبود.",
       "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
         "exp-2026-12-14-transportation-04a",
-        "exp-2026-12-18-transportation-03a"
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.253",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
-      "originalReason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
-      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a",
-        "exp-2026-12-18-transportation-03a"
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3699,99 +3495,16 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ چهارم یعنی بلندکردن کالای سنگین با جرثقیل کشتی را می‌دهد اما هیچ صفحهٔ هم‌موضوعی برای کشش جانبی در پول مرجع و صفحهٔ واقعی بازیابی‌شده‌ای یافت نشد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "originalReason": "کلید رسمی گزینهٔ چهارم یعنی بلندکردن کالای سنگین با جرثقیل کشتی را می‌دهد اما هیچ صفحهٔ هم‌موضوعی برای کشش جانبی در پول مرجع و صفحهٔ واقعی بازیابی‌شده‌ای یافت نشد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: تعریف اصطلاح کشش جانبی فقط در بازنشر HTML کتاب درسی در دسترس بود که برای ابزار بررسی با خطای ۴۰۳ باز نشد.",
+      "originalReason": "نبود شاهد منبع: تعریف اصطلاح کشش جانبی فقط در بازنشر HTML کتاب درسی در دسترس بود که برای ابزار بررسی با خطای ۴۰۳ باز نشد.",
+      "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-04a",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
+        "exp-2026-12-14-transportation-04a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.257",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ چهارم یعنی ۱۲۵ درصد را می‌دهد اما صفحهٔ واقعی مولد گاز خنثی ظرفیت تزریق را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع این عدد مقرراتی را پشتیبانی نمی‌کند؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "originalReason": "کلید رسمی گزینهٔ چهارم یعنی ۱۲۵ درصد را می‌دهد اما صفحهٔ واقعی مولد گاز خنثی ظرفیت تزریق را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع این عدد مقرراتی را پشتیبانی نمی‌کند؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.258",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ سوم یعنی ۲۰ درصد را می‌دهد اما صفحهٔ واقعی نفتکش طول هر مخزن به‌صورت درصدی از طول کشتی را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "originalReason": "کلید رسمی گزینهٔ سوم یعنی ۲۰ درصد را می‌دهد اما صفحهٔ واقعی نفتکش طول هر مخزن به‌صورت درصدی از طول کشتی را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.259",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ یکم یعنی دو جرثقیل هم‌زمان را می‌دهد اما صفحهٔ واقعی بلندکردن tandem یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "originalReason": "کلید رسمی گزینهٔ یکم یعنی دو جرثقیل هم‌زمان را می‌دهد اما صفحهٔ واقعی بلندکردن tandem یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.260",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ سوم یعنی آب توازن و کالاهای دیگر را می‌دهد اما صفحهٔ واقعی مخزن عمیق یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "originalReason": "کلید رسمی گزینهٔ سوم یعنی آب توازن و کالاهای دیگر را می‌دهد اما صفحهٔ واقعی مخزن عمیق یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3804,37 +3517,17 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: فرمول LBD/10 در متن سؤال بدون تعریف روشن متغیرها آمده و منبع بازشدهٔ مستقیم برای همین رابطه پیدا نشد. منابع یافت‌شده رابطهٔ 0.9 LBD برای بیشینهٔ وزن انبار پایینی را نشان می‌دهند، اما آن را نمی‌توان بدون حدس به LBD/10 و گزینهٔ ۲ پیوند داد. برای نوشتن توضیح قطعی به متن کتاب حمل‌ونقل یا منبع فارسی همین فرمول نیاز است.",
-      "originalReason": "فرمول LBD/10 در متن سؤال بدون تعریف روشن متغیرها آمده و منبع بازشدهٔ مستقیم برای همین رابطه پیدا نشد. منابع یافت‌شده رابطهٔ 0.9 LBD برای بیشینهٔ وزن انبار پایینی را نشان می‌دهند، اما آن را نمی‌توان بدون حدس به LBD/10 و گزینهٔ ۲ پیوند داد. برای نوشتن توضیح قطعی به متن کتاب حمل‌ونقل یا منبع فارسی همین فرمول نیاز است.",
-      "note": null,
+      "reason": "نبود شاهد منبع: فرمول LBD/10 در منابع بازشدنی دریایی یافت نشد و فرمول‌های محدودیت بار انبار پایین متفاوت‌اند.",
+      "originalReason": "نبود شاهد منبع: فرمول LBD/10 در منابع بازشدنی دریایی یافت نشد و فرمول‌های محدودیت بار انبار پایین متفاوت‌اند.",
+      "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-13-phase2-mix-01",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
         "exp-2026-12-12-laneB-missing-01",
-        "exp-2026-12-13-phase2-mix-01"
+        "exp-2026-12-13-phase2-mix-01",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1401.260",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: عدد آستانهٔ مناسب بودن حمل دریایی عدد کتاب درسی است؛ هیچ منبع موضوعی مخزن آن را تأیید نمی‌کند و حل کور آن را ثابت نکرد.",
-      "originalReason": "عدد آستانهٔ مناسب بودن حمل دریایی عدد کتاب درسی است؛ هیچ منبع موضوعی مخزن آن را تأیید نمی‌کند و حل کور آن را ثابت نکرد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-05a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-05a"
-      ],
-      "bankCorrectOption": 1,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3847,34 +3540,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: عبارت لاتین طناب در منابع عمومی دریایی تعریف استاندارد و قابل جست‌وجوی روشنی ندارد؛ هیچ منبع موضوعی مخزن آن را تعریف نکرد.",
-      "originalReason": "عبارت لاتین طناب در منابع عمومی دریایی تعریف استاندارد و قابل جست‌وجوی روشنی ندارد؛ هیچ منبع موضوعی مخزن آن را تعریف نکرد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: تعریف طناب کیلندو فقط در کتاب درسی و بازنشر HTML با خطای ۴۰۳ در دسترس بود و ویژگی «ضد گره خوردن» نیز در منبع نیامده است.",
+      "originalReason": "نبود شاهد منبع: تعریف طناب کیلندو فقط در کتاب درسی و بازنشر HTML با خطای ۴۰۳ در دسترس بود و ویژگی «ضد گره خوردن» نیز در منبع نیامده است.",
+      "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-06a",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
-        "exp-2026-12-14-transportation-06a"
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1402.249",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: تعریف دقیق مرجع، هر عرشهٔ در معرض هوا را شامل می‌شود و الزاماً بالاترین عرشه نیست؛ کلید با تعریف دقیق قابل اثبات قطعی نیست.",
-      "originalReason": "تعریف دقیق مرجع، هر عرشهٔ در معرض هوا را شامل می‌شود و الزاماً بالاترین عرشه نیست؛ کلید با تعریف دقیق قابل اثبات قطعی نیست.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-06a",
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-06a"
+        "exp-2026-12-14-transportation-06a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 4,
       "answerIssues": [],
@@ -3889,13 +3562,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: معنای گواهی فضاها در بارگیری کالاهای یخچالی اصطلاح عملیاتی کتاب درسی است و منبع موضوعی مخزن آن را تعریف نمی‌کند؛ حل کور آن را ثابت نکرد.",
-      "originalReason": "معنای گواهی فضاها در بارگیری کالاهای یخچالی اصطلاح عملیاتی کتاب درسی است و منبع موضوعی مخزن آن را تعریف نمی‌کند؛ حل کور آن را ثابت نکرد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: اصطلاح «گواهی فضاها» در منابع بازشدنی تعریف نشد و شاهد موجود فقط بازرسی مستقل انبارهای تمیز پیش از بارگیری را توصیف می‌کند.",
+      "originalReason": "نبود شاهد منبع: اصطلاح «گواهی فضاها» در منابع بازشدنی تعریف نشد و شاهد موجود فقط بازرسی مستقل انبارهای تمیز پیش از بارگیری را توصیف می‌کند.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-transportation-06a",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
       "sourceBatches": [
-        "exp-2026-12-14-transportation-06a"
+        "exp-2026-12-14-transportation-06a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],

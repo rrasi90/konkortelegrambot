@@ -1,12 +1,12 @@
 {
   "schema": "explanation-adjudication-queue-v1",
-  "generatedAt": "2026-12-18T23:34:07.696Z",
+  "generatedAt": "2026-12-18T23:55:48.951Z",
   "criteria": "موارد داوری جدا از کمبود منبع نگه داشته می‌شوند: هر شناسهٔ پیگیری‌شده یک وضعیت نهایی دارد: توضیح اعمال‌شده، بسته‌شده در ممیزی، یا ارجاع مستند با مسیر روشن. هیچ کلید رسمی با حدس تغییر نمی‌کند.",
   "totals": {
-    "unique": 563,
+    "unique": 565,
     "byCategory": {
-      "ناسازگاری عددی": 195,
-      "ناسازگاری کلید": 138,
+      "ناسازگاری عددی": 196,
+      "ناسازگاری کلید": 139,
       "ابهام صورت سؤال": 112,
       "شکل یا جدول": 101,
       "متن یا گزینهٔ بریده": 17
@@ -20,7 +20,7 @@
       "investment_risk": 23,
       "business_transportation": 21,
       "economics": 20,
-      "transportation": 18,
+      "transportation": 20,
       "entrepreneurship": 16,
       "islamic": 15,
       "accounting": 14,
@@ -33,9 +33,9 @@
       "publishing": 9,
       "human_resources": 5
     },
-    "requiresOwnerDecision": 445,
+    "requiresOwnerDecision": 447,
     "contentRecovery": 118,
-    "quarantineCandidates": 344,
+    "quarantineCandidates": 346,
     "missingReason": 0
   },
   "items": [
@@ -12100,6 +12100,29 @@
       "answerReason": "server_official_key_file"
     },
     {
+      "id": "q.k1395.270",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: شواهد تاریخی توسعهٔ کانال‌های هلند را پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
+      "originalReason": "ناسازگاری کلید رسمی: شواهد تاریخی توسعهٔ کانال‌های هلند را پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
+      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
+      ],
+      "bankCorrectOption": 3,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
       "id": "q.k1395.279",
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
@@ -12118,6 +12141,28 @@
         "exp-2026-12-18-transportation-03a"
       ],
       "bankCorrectOption": 1,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.k1397.257",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری عددی",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری عددی: داده‌های تاریخی رشد آبراه‌های انگلستان در ۱۸۳۰ تا ۱۸۵۰ را حدود ۲۳۸ کیلومتر (حدود ۱۴۸ مایل) نشان می‌دهد نه ۲۲۵۰ مایل.",
+      "originalReason": "ناسازگاری عددی: داده‌های تاریخی رشد آبراه‌های انگلستان در ۱۸۳۰ تا ۱۸۵۰ را حدود ۲۳۸ کیلومتر (حدود ۱۴۸ مایل) نشان می‌دهد نه ۲۲۵۰ مایل.",
+      "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
+      ],
+      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
