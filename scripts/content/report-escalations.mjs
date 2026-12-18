@@ -3,14 +3,27 @@
 // خروجی: content/audit/explanation-escalations-aggregate.json و docs/audit/EXPLANATION_ESCALATIONS_FA.md
 import fs from "node:fs";
 import path from "node:path";
+import { categorizeEscalation } from "./escalation-category.mjs";
 
 const root = "content/explanations";
 const outJson = "content/audit/explanation-escalations-aggregate.json";
 const outMd = "docs/audit/EXPLANATION_ESCALATIONS_FA.md";
 
+const closedIds = new Set();
+const closuresFile = "content/audit/explanation-escalation-closures.json";
+if (fs.existsSync(closuresFile)) {
+  try {
+    const closures = JSON.parse(fs.readFileSync(closuresFile, "utf8"));
+    for (const row of closures.entries ?? []) if (row?.id) closedIds.add(row.id);
+  } catch {
+    // دفتر بستن شکسته نادیده گرفته می‌شود.
+  }
+}
+
 const buckets = new Map();
 let batchCount = 0;
 let total = 0;
+let closedRowsSkipped = 0;
 
 for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
   if (!entry.isDirectory()) continue;
@@ -23,13 +36,24 @@ for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
   } catch {
     continue;
   }
-  const rows = Array.isArray(doc) ? doc : Array.isArray(doc.escalations) ? doc.escalations : [];
+  const rows = Array.isArray(doc)
+    ? doc
+    : Array.isArray(doc.escalations)
+      ? doc.escalations
+      : Array.isArray(doc.items)
+        ? doc.items
+        : [];
   for (const row of rows) {
-    const reason = String(row.reason ?? row.code ?? "unspecified").trim() || "unspecified";
+    const id = row.id ?? row.questionId ?? null;
+    if (id && closedIds.has(id)) {
+      closedRowsSkipped += 1;
+      continue;
+    }
+    const reason = String(row.reason ?? row.reasonFa ?? row.code ?? "unspecified").trim() || "unspecified";
     const item = buckets.get(reason) ?? { reason, count: 0, questions: [] };
     item.count += 1;
     item.questions.push({
-      id: row.id ?? row.questionId ?? null,
+      id,
       batch: entry.name,
       note: row.note ?? row.detail ?? null,
     });
@@ -38,19 +62,7 @@ for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
   }
 }
 
-const CATEGORIES = [
-  ["شکل یا جدول", /شکل|نمودار|جدول|تصویر|figure|table/i],
-  ["متن یا گزینهٔ بریده", /بریده|شکسته|ناقص|افتاد|کوتاه|truncat|missing_option/i],
-  ["ناسازگاری کلید", /key_disagg?reement|کلید رسمی|با کلید|ناسازگار|key_mismatch|key_?conflict/i],
-  ["نبود شاهد منبع", /منبع|شاهد|source|تصریح نشد|پشتیبانی نشد|نیافتیم|بازشده|no_exact_source|doi/i],
-  ["ابهام صورت سؤال", /ابهام|ambiguous|یکتا ندارد|مبهم|دو پهلو/i],
-  ["ناسازگاری عددی", /محاسب|فراوانی|عدد|ریال|درصد|به دست|نمی‌رسد|calc/i],
-];
-
-function categorize(reason) {
-  for (const [name, pattern] of CATEGORIES) if (pattern.test(reason)) return name;
-  return "سایر";
-}
+const categorize = categorizeEscalation;
 
 const categoryCounts = new Map();
 for (const bucket of buckets.values()) {
@@ -62,10 +74,16 @@ const byCategory = [...categoryCounts.entries()]
   .sort((a, b) => b.count - a.count);
 
 const reasons = [...buckets.values()].sort((a, b) => b.count - a.count || a.reason.localeCompare(b.reason));
+function payloadIds() {
+  return [...buckets.values()].flatMap((bucket) => bucket.questions.map((question) => question.id)).filter(Boolean);
+}
 const payload = {
   generatedAt: new Date().toISOString(),
   batchesScanned: batchCount,
   totalEscalated: total,
+  uniqueEscalated: new Set(payloadIds()).size,
+  totalClosed: closedIds.size,
+  closedRowsSkipped,
   byCategory,
   byReason: reasons.map((r) => ({ reason: r.reason, count: r.count, category: categorize(r.reason) })),
   rows: reasons.flatMap((r) =>
@@ -82,7 +100,10 @@ const lines = [
   `تاریخ ساخت: ${payload.generatedAt}`,
   "",
   `- باندل‌های اسکن‌شده: ${batchCount}`,
-  `- ردیف‌های ارجاع‌شده: ${total}`,
+  `- ردیف‌های ارجاع‌شدهٔ باز: ${total}`,
+  `- شناسه‌های یکتای باز: ${payload.uniqueEscalated}`,
+  `- شناسه‌های بسته‌شده: ${payload.totalClosed}`,
+  `- ردیف‌های بسته‌شدهٔ حذف‌شده از گزارش: ${closedRowsSkipped}`,
   "",
   "## دسته‌بندی کلی",
   "",
@@ -112,5 +133,5 @@ const lines = [
 fs.mkdirSync(path.dirname(outMd), { recursive: true });
 fs.writeFileSync(outMd, `${lines.join("\n")}\n`);
 
-console.log(`باندل: ${batchCount} | ارجاع: ${total} | دسته: ${reasons.length}`);
+console.log(`باندل: ${batchCount} | ارجاع باز: ${total} | یکتا: ${payload.uniqueEscalated} | بسته: ${payload.totalClosed} | دسته: ${reasons.length}`);
 console.log(`نوشته شد: ${outJson} و ${outMd}`);

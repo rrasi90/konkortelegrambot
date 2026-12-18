@@ -45,6 +45,16 @@ for (const entry of readdirSync(expRoot, { withFileTypes: true })) {
   }
 }
 
+const closuresFile = join(root, 'content/audit/explanation-escalation-closures.json');
+if (existsSync(closuresFile)) {
+  try {
+    const closures = JSON.parse(readFileSync(closuresFile, 'utf8'));
+    for (const row of closures.entries ?? []) if (row?.id) escalationSet.delete(row.id);
+  } catch {
+    // دفتر بستن شکسته نادیده گرفته می‌شود.
+  }
+}
+
 const subjects = [];
 let totalRemaining = 0;
 for (const [subject, batches] of Object.entries(queue.phase3_batches_by_subject ?? {})) {
