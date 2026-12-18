@@ -1,10 +1,10 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:20:30.451Z",
+  "generatedAt": "2026-12-18T23:20:32.861Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 537,
-    "closedByApplied": 472,
+    "uniqueClosed": 542,
+    "closedByApplied": 477,
     "closedByAuditComplete": 65,
     "escalationBatches": 471
   },
@@ -4179,6 +4179,19 @@
       "reason": "حل کور گزینهٔ چهارم یعنی نفت خام را تأیید می‌کند زیرا سیستم شستشو با نفت خام تانک‌ها را می‌شوید اما منبع دسته مادهٔ شستشوی تانکر نفت خام را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
     },
     {
+      "id": "q.k1403.41",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-math_stats-17a",
+        "exp-2026-12-14-math_stats-17b",
+        "exp-2026-12-14-math_stats-17c"
+      ],
+      "reason": "حل کور گزینهٔ یکم یعنی معکوس مجموع دو ماتریس را تأیید می‌کند، زیرا عبارت داده‌شده با قانون معکوس حاصل‌ضرب به همان معکوس مجموع فرو می‌کاهد، اما منبع دسته اتحاد ماتریسی معکوس مجموع را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1404.110",
       "subject": "public_finance",
       "auditStatus": "complete",
@@ -4462,6 +4475,19 @@
       "reason": "محاسبهٔ کور شمارش هر ۲۱۶ حالت سه تاس برابر ۱۹ حالت را با کلید گزینهٔ یکم می‌خواند، اما در referencePool همین بسته منبع موضوعی مستقیم برای شمارش و ترکیب‌شناسی وجود ندارد؛ منبع نامرتبط گذاشته نشد."
     },
     {
+      "id": "q.k1404.43",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-math_stats-18a",
+        "exp-2026-12-14-math_stats-18b",
+        "exp-2026-12-14-math_stats-18c"
+      ],
+      "reason": "حل کور گزینهٔ سوم یعنی [۰/۵, +∞) را تأیید می‌کند، زیرا min باید نامنفی باشد و هر دو شرط x نامنفی و 2x−1 نامنفی باید برقرار باشد تا مینیمم نامنفی شود؛ اما منبع مستقیم دسته دامنهٔ توابع ریشه‌دار را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1404.44",
       "subject": "math_stats",
       "auditStatus": "complete",
@@ -4504,6 +4530,19 @@
         "exp-2026-12-14-math_stats-18a"
       ],
       "reason": "محاسبهٔ کور شیب مماس برابر منهای یک‌دوم و شیب خط عمود برابر دو را می‌دهد و با کلید گزینهٔ دوم می‌خواند، اما در referencePool همین بسته منبع موضوعی مستقیم برای مشتق و عمود بودن خط‌ها وجود ندارد؛ منبع نامرتبط گذاشته نشد."
+    },
+    {
+      "id": "q.k1404.49",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-math_stats-18a",
+        "exp-2026-12-14-math_stats-18b",
+        "exp-2026-12-14-math_stats-18c"
+      ],
+      "reason": "حل کور گزینهٔ دوم یعنی ۲ را تأیید می‌کند، زیرا مشتق نسبت به x در نقطه برابر ۲ و مشتق نسبت به y برابر صفر محاسبه می‌شود؛ اما منبع مستقیم دسته قاعدهٔ مشتق جزئی تابع نمایی را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1404.50",
@@ -4992,6 +5031,30 @@
         "exp-2026-12-14-business_transportation-15e"
       ],
       "reason": "حل کور گزینهٔ 3 را برای «کدام سبک رهبری توجهی به کارمند و کار ندارد؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.50",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-math_stats-19a",
+        "exp-2026-12-14-math_stats-19b"
+      ],
+      "reason": "حل کور حاصل را ۲ می‌دهد و با کلید می‌خواند، اما منبع مستقیم مشتق جزئی و همگنی در referencePool این دسته نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.51",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-math_stats-19a",
+        "exp-2026-12-14-math_stats-19b"
+      ],
+      "reason": "حل کور ضریب چولگی ۱/۵ می‌دهد و با کلید می‌خواند، اما منبع مستقیم ضریب چولگی پیرسن در referencePool نیست؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1405.61",

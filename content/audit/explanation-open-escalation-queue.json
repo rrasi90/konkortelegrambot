@@ -1,20 +1,20 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T23:20:30.451Z",
+  "generatedAt": "2026-12-18T23:20:32.861Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 751,
+    "openUnique": 746,
     "escalationBatches": 471,
     "byCategory": {
       "ناسازگاری عددی": 195,
-      "نبود شاهد منبع": 193,
+      "نبود شاهد منبع": 188,
       "ناسازگاری کلید": 135,
       "ابهام صورت سؤال": 110,
       "شکل یا جدول": 101,
       "متن یا گزینهٔ بریده": 17
     },
     "bySubject": {
-      "math_stats": 180,
+      "math_stats": 175,
       "islamic": 90,
       "operations_research": 73,
       "production": 53,
@@ -36,7 +36,7 @@
       "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 708,
+      "explanation_insufficient": 703,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -11398,38 +11398,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1403.41",
-      "subject": "math_stats",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ یکم یعنی معکوس مجموع دو ماتریس را تأیید می‌کند، زیرا عبارت داده‌شده با قانون معکوس حاصل‌ضرب به همان معکوس مجموع فرو می‌کاهد، اما منبع دسته اتحاد ماتریسی معکوس مجموع را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-math_stats-17c",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-math_stats-17a",
-        "exp-2026-12-14-math_stats-17b",
-        "exp-2026-12-14-math_stats-17c"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-math_stats-17a",
-          "reason": "منبع مستقیم در استخر نیست: حاصل ماتریسی (A+B) معکوس با کلید گزینهٔ یکم می‌خواند، اما در referencePool همین بسته منبع موضوعی مستقیم برای جبر ماتریس و معکوس وجود ندارد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-17b",
-          "reason": "منبع مستقیم در استخر نیست: بررسی عددی با ماتریس‌های نمونه حاصل عبارت را برابر (A+B) معکوس نشان می‌دهد و با کلید گزینهٔ یکم می‌خواند، اما در referencePool همین بسته منبع موضوعی مستقیم برای جبر ماتریس و معکوس وجود ندارد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-17c",
-          "reason": "حل کور گزینهٔ یکم یعنی معکوس مجموع دو ماتریس را تأیید می‌کند، زیرا عبارت داده‌شده با قانون معکوس حاصل‌ضرب به همان معکوس مجموع فرو می‌کاهد، اما منبع دسته اتحاد ماتریسی معکوس مجموع را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1403.42",
       "subject": "math_stats",
       "auditStatus": "explanation_insufficient",
@@ -11637,38 +11605,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1404.43",
-      "subject": "math_stats",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ سوم یعنی [۰/۵, +∞) را تأیید می‌کند، زیرا min باید نامنفی باشد و هر دو شرط x نامنفی و 2x−1 نامنفی باید برقرار باشد تا مینیمم نامنفی شود؛ اما منبع مستقیم دسته دامنهٔ توابع ریشه‌دار را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-math_stats-18c",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-math_stats-18a",
-        "exp-2026-12-14-math_stats-18b",
-        "exp-2026-12-14-math_stats-18c"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-math_stats-18a",
-          "reason": "محاسبهٔ کور نامنفی بودن کمینهٔ دو عبارت را از x بزرگ‌تر یا مساوی یک به دست می‌دهد و با کلید گزینهٔ سوم می‌خواند، اما در referencePool همین بسته منبع موضوعی مستقیم برای توابع و دامنه وجود ندارد؛ منبع نامرتبط گذاشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-18b",
-          "reason": "حل کور دامنه را از یک تا بی‌نهایت می‌دهد، زیرا کمینهٔ x و ۲x−۱ نامنفی است وقتی هر دو نامنفی‌اند و این یعنی x دست‌کم یک است، اما کلید گزینهٔ سوم از نیم تا بی‌نهایت است و با حل کور اختلاف دارد؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-18c",
-          "reason": "حل کور گزینهٔ سوم یعنی [۰/۵, +∞) را تأیید می‌کند، زیرا min باید نامنفی باشد و هر دو شرط x نامنفی و 2x−1 نامنفی باید برقرار باشد تا مینیمم نامنفی شود؛ اما منبع مستقیم دسته دامنهٔ توابع ریشه‌دار را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1404.48",
       "subject": "math_stats",
       "auditStatus": "explanation_insufficient",
@@ -11697,38 +11633,6 @@
         }
       ],
       "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1404.49",
-      "subject": "math_stats",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ دوم یعنی ۲ را تأیید می‌کند، زیرا مشتق نسبت به x در نقطه برابر ۲ و مشتق نسبت به y برابر صفر محاسبه می‌شود؛ اما منبع مستقیم دسته قاعدهٔ مشتق جزئی تابع نمایی را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-math_stats-18c",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-math_stats-18a",
-        "exp-2026-12-14-math_stats-18b",
-        "exp-2026-12-14-math_stats-18c"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-math_stats-18a",
-          "reason": "محاسبهٔ کور مشتق‌های جزئی در (۰,۲) مقدار دو را می‌دهد و با کلید گزینهٔ دوم می‌خواند، اما در referencePool همین بسته منبع موضوعی مستقیم برای مشتق جزئی وجود ندارد؛ منبع نامرتبط گذاشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-18b",
-          "reason": "حل کور در x برابر صفر و y برابر دو مقدار را دو می‌دهد و با کلید گزینهٔ دوم منطبق است، اما منبع دسته مشتق‌های جزئی تابع چندمتغیرهٔ نمایی ضرب‌در کسینوسی را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-18c",
-          "reason": "حل کور گزینهٔ دوم یعنی ۲ را تأیید می‌کند، زیرا مشتق نسبت به x در نقطه برابر ۲ و مشتق نسبت به y برابر صفر محاسبه می‌شود؛ اما منبع مستقیم دسته قاعدهٔ مشتق جزئی تابع نمایی را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -11911,60 +11815,6 @@
         }
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1405.50",
-      "subject": "math_stats",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور حاصل را ۲ می‌دهد و با کلید می‌خواند، اما منبع مستقیم مشتق جزئی و همگنی در referencePool این دسته نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-math_stats-19b",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-math_stats-19a",
-        "exp-2026-12-14-math_stats-19b"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-math_stats-19a",
-          "reason": "حل کور حاصل را ۲ می‌دهد و با کلید می‌خواند، اما منبع مستقیم مشتق جزئی و همگنی در referencePool نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-19b",
-          "reason": "حل کور حاصل را ۲ می‌دهد و با کلید می‌خواند، اما منبع مستقیم مشتق جزئی و همگنی در referencePool این دسته نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1405.51",
-      "subject": "math_stats",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور ضریب چولگی ۱/۵ می‌دهد و با کلید می‌خواند، اما منبع مستقیم ضریب چولگی پیرسن در referencePool نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-math_stats-19b",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-math_stats-19a",
-        "exp-2026-12-14-math_stats-19b"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-math_stats-19a",
-          "reason": "حل کور ضریب چولگی ۱/۵ می‌دهد و با کلید می‌خواند، اما منبع مستقیم ضریب چولگی پیرسن در referencePool نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-math_stats-19b",
-          "reason": "حل کور ضریب چولگی ۱/۵ می‌دهد و با کلید می‌خواند، اما منبع مستقیم ضریب چولگی پیرسن در referencePool نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 4,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },

@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-18T23:20:09.415Z",
+  "draftRows": 5,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 9708,
+  "urlResults": [
+    {
+      "url": "https://openstax.org/books/intermediate-algebra-2e/pages/8-7-use-radicals-in-functions",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 163612,
+      "title": "8.7 Use Radicals in Functions - Intermediate Algebra 2e | OpenStax"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/MatrixInverse.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 5336,
+      "title": "Matrix Inverse -- from Wolfram MathWorld"
+    },
+    {
+      "url": "https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 183511,
+      "title": "4.3 Partial Derivatives - Calculus Volume 3 | OpenStax"
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35b.htm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 8696,
+      "title": "1.3.5.11. Measures of Skewness and Kurtosis"
+    }
+  ]
+}
