@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-18T16:11:22.392Z",
+  "draftRows": 12,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 7,
+  "urlsOk": 7,
+  "urlsFailed": 0,
+  "urlCheckMs": 14778,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 142746,
+      "title": "Strategic management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 78370,
+      "title": "Human resource management - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_business",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51431,
+      "title": "International business - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/International_trade",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 64761,
+      "title": "International trade - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Franchising",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 95737,
+      "title": "Franchising - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Port",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 58666,
+      "title": "Port - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Market_segmentation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 105160,
+      "title": "Market segmentation - Wikipedia"
+    }
+  ]
+}
