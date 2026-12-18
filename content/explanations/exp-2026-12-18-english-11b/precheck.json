@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-18T16:31:06.608Z",
+  "draftRows": 20,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 12728,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 114699,
+      "title": "English grammar - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 80495,
+      "title": "Reading comprehension - Wikipedia"
+    }
+  ]
+}
