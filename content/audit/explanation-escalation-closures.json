@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T16:56:28.602Z",
+  "generatedAt": "2026-12-18T17:05:48.057Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 479,
-    "closedByApplied": 414,
+    "uniqueClosed": 493,
+    "closedByApplied": 428,
     "closedByAuditComplete": 65,
-    "escalationBatches": 458
+    "escalationBatches": 459
   },
   "entries": [
     {
@@ -3676,6 +3676,46 @@
       "reason": "حل کور افزایش حاکمیت و کاهش رقابت را نتیجهٔ ائتلاف درست می‌داند، ولی کلید افزایش رقابت را می‌خواهد؛ اختلاف با کلید و نبود منبع مستقیم؛ ردیف نوشته نشد."
     },
     {
+      "id": "q.k1403.265",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-12a",
+        "exp-2026-12-14-business_transportation-12b",
+        "exp-2026-12-14-business_transportation-12c",
+        "exp-2026-12-14-business_transportation-12d"
+      ],
+      "reason": "حل کور نقش تصمیم‌گیری را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم نقش‌های مینتزبرگ در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1403.266",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-12a",
+        "exp-2026-12-14-business_transportation-12c",
+        "exp-2026-12-14-business_transportation-12d"
+      ],
+      "reason": "حل کور هویت سازمانی را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم کارکردهای فرهنگ سازمانی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1403.267",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-12a",
+        "exp-2026-12-14-business_transportation-12c",
+        "exp-2026-12-14-business_transportation-12d"
+      ],
+      "reason": "حل کور حرکت و جابه‌جایی بار در انبار را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم خطر حمل مواد معدنی در کشتی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1403.270",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -3687,6 +3727,28 @@
         "exp-2026-12-14-business_transportation-12d"
       ],
       "reason": "حل کور نشت آب به داخل انبارها را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم خسارت بار کشتی‌های فله‌بر در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1403.273",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-12a"
+      ],
+      "reason": "حل کور بادبانی و پارویی را برای Galley محتمل می‌داند، اما منبع مستقیم این اصطلاح دریایی در referencePool نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1403.276",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-12a"
+      ],
+      "reason": "حل کور کشورهای بدون دسترسی به دریا را محتمل می‌داند، اما منبع مستقیم انکلیوهای دریایی در referencePool نیست؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1403.278",
@@ -3891,6 +3953,20 @@
       "reason": "محاسبه با node: سال ۱۹۵۶ منهای ۱۹۳۲ برابر ۲۴ سال است و حل کور گزینهٔ یکم یعنی ۱۹۳۲ - آلمان را تأیید می‌کند اما منبع دسته سال و کشور نخستین بزرگراه مدرن شهری را بیان نمی‌کند؛ ردیف نوشته نشد."
     },
     {
+      "id": "q.k1404.269",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-13a",
+        "exp-2026-12-14-business_transportation-13c",
+        "exp-2026-12-14-business_transportation-13d",
+        "exp-2026-12-14-business_transportation-13e"
+      ],
+      "reason": "حل کور گزینهٔ سوم یعنی تعیین معیار را تأیید می‌کند اما منبع دسته نخستین مرحلهٔ فرایند کنترل را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1404.27",
       "subject": "islamic",
       "auditStatus": "complete",
@@ -3902,6 +3978,17 @@
         "exp-2026-12-14-islamic-12c"
       ],
       "reason": "منبع موضوعی هم‌ارز برای گزارهٔ درست دربارهٔ اصل سهولت یا سماحت و قاعدهٔ لا حرج در برنامه‌ریزی مبتنی بر قرآن کریم در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد."
+    },
+    {
+      "id": "q.k1404.271",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-13a"
+      ],
+      "reason": "حل کور نظریهٔ انتظار را نظریهٔ فرایندی ترجیح رفتار می‌داند و با کلید می‌خواند، اما منبع مستقیم نظریه‌های فرایندی انگیزش در referencePool نیست؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1404.273",
@@ -4369,6 +4456,19 @@
       "reason": "کاربرد پوشش داخلی انبار کشتی برای جلوگیری از تماس کالا با دیواره، یافته‌ای تخصصی انبارداری کشتی است و URL موضوعی پشتیبان آن در مخزن این دسته وجود ندارد؛ ردیفی نوشته نشد."
     },
     {
+      "id": "q.k1405.258",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-14a",
+        "exp-2026-12-14-business_transportation-14c",
+        "exp-2026-12-14-business_transportation-14d"
+      ],
+      "reason": "محاسبه با node: سال ۱۹۱۴ منهای ۱۸۶۹ برابر ۴۵ سال است و حل کور گزینهٔ سوم یعنی ۱۸۶۹ و ۱۹۱۴ را برای سوئز و پاناما تأیید می‌کند اما منبع دسته سال تأسیس دو کانال را بیان نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1405.26",
       "subject": "islamic",
       "auditStatus": "complete",
@@ -4380,6 +4480,41 @@
         "exp-2026-12-14-islamic-12c"
       ],
       "reason": "منبع موضوعی هم‌ارز برای تبیین رابطهٔ فضل و عدل در نظام کنترل الهی بر اساس آیات ۲۶ و ۲۷ سورهٔ یونس در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد."
+    },
+    {
+      "id": "q.k1405.261",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-14a",
+        "exp-2026-12-14-business_transportation-14c",
+        "exp-2026-12-14-business_transportation-14d"
+      ],
+      "reason": "محاسبه با node: طول تونل سیکان ۵۳/۸۵ با اختلاف ۳/۴ کیلومتر بیشتر از مانش ۵۰/۴۵ است و حل کور گزینهٔ سوم را از میان تونل‌های زیر دریا تأیید می‌کند در حالی که گوتهارد ۵۷/۰۹ کیلومتر زیر زمین است اما منبع دسته طول تونل‌های زیر دریا را بیان نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.262",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-14a"
+      ],
+      "reason": "حل کور <bdi>B2C</bdi> را تجارت میان فروشنده و مصرف‌کننده میداند و با کلید می‌خواند، اما منبع مستقیم مدل‌های تجارت الکترونیک در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.265",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-14a"
+      ],
+      "reason": "حل کور برنامه‌ریزی بر مبنای هدف را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم مدیریت بر مبنای هدف در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1405.27",
@@ -4408,6 +4543,51 @@
         "exp-2026-12-14-business_transportation-15e"
       ],
       "reason": "حل کور گزینهٔ 4 را برای «در تقسیم‌بندی IMO ذغال‌سنگ نوع D چه خصوصیتی دارد؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.281",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-15a",
+        "exp-2026-12-14-business_transportation-15b",
+        "exp-2026-12-14-business_transportation-15c",
+        "exp-2026-12-14-business_transportation-15d",
+        "exp-2026-12-14-business_transportation-15e"
+      ],
+      "reason": "حل کور گزینهٔ 1 را برای «کهن‌ترین شیوه تفکر در مورد میزان اثربخشی رهبری کدام رویکرد یا نظریه است؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.283",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-15a",
+        "exp-2026-12-14-business_transportation-15b",
+        "exp-2026-12-14-business_transportation-15c",
+        "exp-2026-12-14-business_transportation-15d",
+        "exp-2026-12-14-business_transportation-15e"
+      ],
+      "reason": "حل کور گزینهٔ 2 را برای «مجموعه ارزش‌ها، باورها و شیوه‌های تفکر که اعضای سازمان در آن‌ها وجوه مشترک دارند» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1405.284",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-15a",
+        "exp-2026-12-14-business_transportation-15b",
+        "exp-2026-12-14-business_transportation-15c",
+        "exp-2026-12-14-business_transportation-15d",
+        "exp-2026-12-14-business_transportation-15e"
+      ],
+      "reason": "حل کور گزینهٔ 3 را برای «کدام سبک رهبری توجهی به کارمند و کار ندارد؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1405.61",

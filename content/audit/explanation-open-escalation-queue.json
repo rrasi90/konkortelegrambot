@@ -1,12 +1,12 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T16:56:28.602Z",
+  "generatedAt": "2026-12-18T17:05:48.057Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 809,
-    "escalationBatches": 458,
+    "openUnique": 795,
+    "escalationBatches": 459,
     "byCategory": {
-      "نبود شاهد منبع": 275,
+      "نبود شاهد منبع": 261,
       "ناسازگاری عددی": 188,
       "ناسازگاری کلید": 124,
       "ابهام صورت سؤال": 106,
@@ -17,9 +17,9 @@
       "math_stats": 180,
       "islamic": 90,
       "operations_research": 73,
-      "business_transportation": 57,
       "phd_specialized": 54,
       "production": 53,
+      "business_transportation": 43,
       "transportation": 40,
       "entrepreneurship": 26,
       "financial_management": 26,
@@ -36,7 +36,7 @@
       "human_resources": 9
     },
     "byAuditStatus": {
-      "explanation_insufficient": 766,
+      "explanation_insufficient": 752,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -1148,107 +1148,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1403.265",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور نقش تصمیم‌گیری را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم نقش‌های مینتزبرگ در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-12d",
-      "escalationCount": 4,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-12a",
-        "exp-2026-12-14-business_transportation-12b",
-        "exp-2026-12-14-business_transportation-12c",
-        "exp-2026-12-14-business_transportation-12d"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-12a",
-          "reason": "حل کور نقش تصمیم‌گیری را محتمل می‌داند، اما منبع مستقیم نقش‌های مدیران مینتزبرگ و آشوب‌زدایی در referencePool نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-12b",
-          "reason": "حل کور آشوب‌زدایی را نقش تصمیم‌گیری مینتزبرگ میداند و با کلید می‌خواند، اما منبع مستقیم نقش‌های مدیران مینتزبرگ در referencePool نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-12c",
-          "reason": "حل کور آشوب‌زدایی را نقش تصمیم‌گیری مینتزبرگ میداند و با کلید می‌خواند، اما منبع مستقیم نقش‌های مدیران مینتزبرگ در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-12d",
-          "reason": "حل کور نقش تصمیم‌گیری را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم نقش‌های مینتزبرگ در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1403.266",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور هویت سازمانی را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم کارکردهای فرهنگ سازمانی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-12d",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-12a",
-        "exp-2026-12-14-business_transportation-12c",
-        "exp-2026-12-14-business_transportation-12d"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-12a",
-          "reason": "حل کور هویت سازمانی را درست می‌داند، اما منبع مستقیم کارکردهای فرهنگ سازمانی در referencePool نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-12c",
-          "reason": "حل کور افتخار به سازمان را هویت سازمانی میداند و با کلید می‌خواند، اما منبع مستقیم کارکردهای فرهنگ سازمانی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-12d",
-          "reason": "حل کور هویت سازمانی را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم کارکردهای فرهنگ سازمانی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1403.267",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور حرکت و جابه‌جایی بار در انبار را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم خطر حمل مواد معدنی در کشتی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-12d",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-12a",
-        "exp-2026-12-14-business_transportation-12c",
-        "exp-2026-12-14-business_transportation-12d"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-12a",
-          "reason": "حل کور حرکت بار در انبار را محتمل می‌داند، اما منبع مستقیم خطر حمل مواد معدنی کشتی در referencePool نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-12c",
-          "reason": "حل کور جابه‌جایی بار معدنی در انبار کشتی را خطر اصلی میداند و با کلید می‌خواند، اما منبع مستقیم خطرهای حمل مواد معدنی دریایی در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-12d",
-          "reason": "حل کور حرکت و جابه‌جایی بار در انبار را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم خطر حمل مواد معدنی در کشتی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1403.271",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -1303,28 +1202,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1403.273",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور بادبانی و پارویی را برای Galley محتمل می‌داند، اما منبع مستقیم این اصطلاح دریایی در referencePool نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-12a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-12a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-12a",
-          "reason": "حل کور بادبانی و پارویی را برای Galley محتمل می‌داند، اما منبع مستقیم این اصطلاح دریایی در referencePool نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1403.274",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -1343,28 +1220,6 @@
         }
       ],
       "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1403.276",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور کشورهای بدون دسترسی به دریا را محتمل می‌داند، اما منبع مستقیم انکلیوهای دریایی در referencePool نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-12a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-12a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-12a",
-          "reason": "حل کور کشورهای بدون دسترسی به دریا را محتمل می‌داند، اما منبع مستقیم انکلیوهای دریایی در referencePool نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -1527,65 +1382,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1404.269",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ سوم یعنی تعیین معیار را تأیید می‌کند اما منبع دسته نخستین مرحلهٔ فرایند کنترل را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-13e",
-      "escalationCount": 4,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-13a",
-        "exp-2026-12-14-business_transportation-13c",
-        "exp-2026-12-14-business_transportation-13d",
-        "exp-2026-12-14-business_transportation-13e"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-13a",
-          "reason": "حل کور تعیین معیار را نخستین مرحلهٔ کنترل می‌داند و با کلید می‌خواند، اما منبع مستقیم فرایند کنترل در referencePool این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-13c",
-          "reason": "حل کور تعیین معیار را نخستین مرحلهٔ فرایند کنترل می‌داند و با کلید می‌خواند، اما منبع مستقیم مراحل فرایند کنترل در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-13d",
-          "reason": "حل کور تعیین معیار را نخستین مرحلهٔ فرایند کنترل می‌داند و با کلید می‌خواند، اما منبع مستقیم مراحل فرایند کنترل در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-13e",
-          "reason": "حل کور گزینهٔ سوم یعنی تعیین معیار را تأیید می‌کند اما منبع دسته نخستین مرحلهٔ فرایند کنترل را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1404.271",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور نظریهٔ انتظار را نظریهٔ فرایندی ترجیح رفتار می‌داند و با کلید می‌خواند، اما منبع مستقیم نظریه‌های فرایندی انگیزش در referencePool نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-13a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-13a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-13a",
-          "reason": "حل کور نظریهٔ انتظار را نظریهٔ فرایندی ترجیح رفتار می‌داند و با کلید می‌خواند، اما منبع مستقیم نظریه‌های فرایندی انگیزش در referencePool نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1404.282",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -1692,92 +1488,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1405.258",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "محاسبه با node: سال ۱۹۱۴ منهای ۱۸۶۹ برابر ۴۵ سال است و حل کور گزینهٔ سوم یعنی ۱۸۶۹ و ۱۹۱۴ را برای سوئز و پاناما تأیید می‌کند اما منبع دسته سال تأسیس دو کانال را بیان نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-14d",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-14a",
-        "exp-2026-12-14-business_transportation-14c",
-        "exp-2026-12-14-business_transportation-14d"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-14a",
-          "reason": "حل کور با محاسبهٔ <bdi>node</bdi> سال‌های هزار و هشتصد و شصت و نه و هزار و نهصد و چهارده را برای سوئز و پاناما به دست می‌دهد و با کلید می‌خواند، اما منبع مستقیم تاریخ کانال‌ها در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-14c",
-          "reason": "حل کور با محاسبهٔ <bdi>node</bdi> سال‌های <bdi>۱۸۶۹</bdi> و <bdi>۱۹۱۴</bdi> را برای سوئز و پاناما به دست می‌دهد (فاصلهٔ <bdi>۱۹۱۴ − ۱۸۶۹ = ۴۵</bdi> سال) و با کلید می‌خواند، اما منبع مستقیم تاریخ کانال‌ها در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-14d",
-          "reason": "محاسبه با node: سال ۱۹۱۴ منهای ۱۸۶۹ برابر ۴۵ سال است و حل کور گزینهٔ سوم یعنی ۱۸۶۹ و ۱۹۱۴ را برای سوئز و پاناما تأیید می‌کند اما منبع دسته سال تأسیس دو کانال را بیان نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1405.261",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "محاسبه با node: طول تونل سیکان ۵۳/۸۵ با اختلاف ۳/۴ کیلومتر بیشتر از مانش ۵۰/۴۵ است و حل کور گزینهٔ سوم را از میان تونل‌های زیر دریا تأیید می‌کند در حالی که گوتهارد ۵۷/۰۹ کیلومتر زیر زمین است اما منبع دسته طول تونل‌های زیر دریا را بیان نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-14d",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-14a",
-        "exp-2026-12-14-business_transportation-14c",
-        "exp-2026-12-14-business_transportation-14d"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-14a",
-          "reason": "حل کور تونل سیکان با طول پنجاه و سه ممیز هشتاد و پنج کیلومتر را طولانی‌ترین تونل زیر دریا میداند و با کلید می‌خواند، اما منبع مستقیم تونل‌های زیر دریا در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-14c",
-          "reason": "حل کور تونل سیکان با طول <bdi>۵۳/۸۵</bdi> کیلومتر را طولانی‌ترین تونل ریلی زیر دریا می‌داند و بیشینهٔ طول‌های زیر دریا از محاسبهٔ <bdi>node</bdi> برابر همین مقدار است و با کلید می‌خواند، اما منبع مستقیم تونل‌های زیر دریا در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-14d",
-          "reason": "محاسبه با node: طول تونل سیکان ۵۳/۸۵ با اختلاف ۳/۴ کیلومتر بیشتر از مانش ۵۰/۴۵ است و حل کور گزینهٔ سوم را از میان تونل‌های زیر دریا تأیید می‌کند در حالی که گوتهارد ۵۷/۰۹ کیلومتر زیر زمین است اما منبع دسته طول تونل‌های زیر دریا را بیان نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1405.262",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور <bdi>B2C</bdi> را تجارت میان فروشنده و مصرف‌کننده میداند و با کلید می‌خواند، اما منبع مستقیم مدل‌های تجارت الکترونیک در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-14a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-14a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-14a",
-          "reason": "حل کور <bdi>B2C</bdi> را تجارت میان فروشنده و مصرف‌کننده میداند و با کلید می‌خواند، اما منبع مستقیم مدل‌های تجارت الکترونیک در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1405.264",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -1796,28 +1506,6 @@
         }
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1405.265",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور برنامه‌ریزی بر مبنای هدف را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم مدیریت بر مبنای هدف در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-14a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-14a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-14a",
-          "reason": "حل کور برنامه‌ریزی بر مبنای هدف را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم مدیریت بر مبنای هدف در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -1886,48 +1574,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1405.281",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ 1 را برای «کهن‌ترین شیوه تفکر در مورد میزان اثربخشی رهبری کدام رویکرد یا نظریه است؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-15e",
-      "escalationCount": 5,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-15a",
-        "exp-2026-12-14-business_transportation-15b",
-        "exp-2026-12-14-business_transportation-15c",
-        "exp-2026-12-14-business_transportation-15d",
-        "exp-2026-12-14-business_transportation-15e"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-15a",
-          "reason": "حل کور رویکرد صفات شخصی را کهن‌ترین شیوهٔ تفکر دربارهٔ اثربخشی رهبری میداند و با کلید می‌خواند، اما منبع مستقیم نظریه‌های رهبری در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15b",
-          "reason": "حل کور رویکرد صفات شخصی را کهن‌ترین رویکرد اثربخشی رهبری می‌داند و با کلید می‌خواند، اما منبع مستقیم نظریه‌های رهبری در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15c",
-          "reason": "حل کور رویکرد صفات شخصی را کهن‌ترین شیوهٔ تفکر دربارهٔ اثربخشی رهبری می‌داند و با کلید می‌خواند، اما منبع مستقیم نظریه‌های رهبری در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15d",
-          "reason": "حل کور گزینهٔ یکم یعنی رویکرد صفات شخصی را تأیید می‌کند اما منبع دسته کهن‌ترین رویکرد اثربخشی رهبری را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15e",
-          "reason": "حل کور گزینهٔ 1 را برای «کهن‌ترین شیوه تفکر در مورد میزان اثربخشی رهبری کدام رویکرد یا نظریه است؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1405.282",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -1970,104 +1616,21 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1405.283",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ 2 را برای «مجموعه ارزش‌ها، باورها و شیوه‌های تفکر که اعضای سازمان در آن‌ها وجوه مشترک دارند» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-15e",
-      "escalationCount": 5,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-15a",
-        "exp-2026-12-14-business_transportation-15b",
-        "exp-2026-12-14-business_transportation-15c",
-        "exp-2026-12-14-business_transportation-15d",
-        "exp-2026-12-14-business_transportation-15e"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-15a",
-          "reason": "حل کور تعریف ارزش‌ها و باورهای مشترک را فرهنگ میداند و با کلید می‌خواند، اما منبع مستقیم فرهنگ سازمانی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15b",
-          "reason": "حل کور فرهنگ را درست می‌دهد و با کلید می‌خواند، اما منبع مستقیم تعریف فرهنگ سازمانی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15c",
-          "reason": "حل کور تعریف ارزش‌ها و باورهای مشترک اعضای سازمان را فرهنگ می‌داند و با کلید می‌خواند، اما منبع مستقیم فرهنگ سازمانی در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15d",
-          "reason": "حل کور گزینهٔ دوم یعنی فرهنگ را تأیید می‌کند اما منبع دسته تعریف فرهنگ سازمانی به‌صورت ارزش‌ها و باورهای مشترک را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15e",
-          "reason": "حل کور گزینهٔ 2 را برای «مجموعه ارزش‌ها، باورها و شیوه‌های تفکر که اعضای سازمان در آن‌ها وجوه مشترک دارند» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1405.284",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ 3 را برای «کدام سبک رهبری توجهی به کارمند و کار ندارد؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-15e",
-      "escalationCount": 5,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-15a",
-        "exp-2026-12-14-business_transportation-15b",
-        "exp-2026-12-14-business_transportation-15c",
-        "exp-2026-12-14-business_transportation-15d",
-        "exp-2026-12-14-business_transportation-15e"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-15a",
-          "reason": "حل کور سبک تفویضی را بی‌توجه به کارمند و کار میداند و با کلید می‌خواند، اما منبع مستقیم سبک‌های رهبری در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15b",
-          "reason": "حل کور سبک تفویضی را بی‌توجه به کارمند و کار می‌داند و با کلید می‌خواند، اما منبع مستقیم سبک‌های رهبری در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15c",
-          "reason": "حل کور سبک تفویضی را بی‌توجه به کارمند و کار می‌داند و با کلید می‌خواند، اما منبع مستقیم سبک‌های رهبری در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15d",
-          "reason": "حل کور گزینهٔ سوم یعنی تفویضی را تأیید می‌کند زیرا رهبر تفویضی هم به کارمند و هم به کار توجه مستقیم ندارد اما منبع دسته سبک‌های رهبری و توجه آن‌ها را بیان نمی‌کند؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-15e",
-          "reason": "حل کور گزینهٔ 3 را برای «کدام سبک رهبری توجهی به کارمند و کار ندارد؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1405.285",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ 1 را برای «به طور معمول چه درصدی از قیمت تمام شده کالاها مربوط به حمل و نقل است؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-15e",
-      "escalationCount": 5,
+      "reason": "نبود شاهد منبع: منابع معتبر سهم حمل‌ونقل را معمولاً ۱۰ تا ۱۵ درصد ارزش نهایی کالا می‌دانند و شاهد قابل‌بازکردنی برای رقم ۲۰ درصد به‌عنوان سهم معمول یافت نشد.",
+      "note": "کلید رسمی با رقم ۲۰ درصد هم‌خوان است، اما بدون منبع معتبر موضوعی ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-business_transportation-02a",
+      "escalationCount": 6,
       "sourceBatches": [
         "exp-2026-12-14-business_transportation-15a",
         "exp-2026-12-14-business_transportation-15b",
         "exp-2026-12-14-business_transportation-15c",
         "exp-2026-12-14-business_transportation-15d",
-        "exp-2026-12-14-business_transportation-15e"
+        "exp-2026-12-14-business_transportation-15e",
+        "exp-2026-12-18-business_transportation-02a"
       ],
       "history": [
         {
@@ -2089,6 +1652,10 @@
         {
           "batch": "exp-2026-12-14-business_transportation-15e",
           "reason": "حل کور گزینهٔ 1 را برای «به طور معمول چه درصدی از قیمت تمام شده کالاها مربوط به حمل و نقل است؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-business_transportation-02a",
+          "reason": "نبود شاهد منبع: منابع معتبر سهم حمل‌ونقل را معمولاً ۱۰ تا ۱۵ درصد ارزش نهایی کالا می‌دانند و شاهد قابل‌بازکردنی برای رقم ۲۰ درصد به‌عنوان سهم معمول یافت نشد."
         }
       ],
       "bankCorrectOption": 1,
