@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T17:14:58.454Z",
+  "generatedAt": "2026-12-18T17:22:59.215Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 508,
-    "closedByApplied": 443,
+    "uniqueClosed": 515,
+    "closedByApplied": 450,
     "closedByAuditComplete": 65,
-    "escalationBatches": 461
+    "escalationBatches": 462
   },
   "entries": [
     {
@@ -2260,6 +2260,17 @@
       "reason": "ambiguous classification and no topically fitting verified source for the specific segmentation-by-activity taxonomy in options"
     },
     {
+      "id": "q.k1397.277",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-06a"
+      ],
+      "reason": "no topically fitting verified source opened that defines lump-sum freight as payable in full even if part of cargo is delivered"
+    },
+    {
       "id": "q.k1397.40",
       "subject": "islamic",
       "auditStatus": "complete",
@@ -2336,6 +2347,17 @@
         "exp-2026-12-14-entrepreneurship-24"
       ],
       "reason": "کلید ترتیب «فرصت‌شناسی، ایده‌پردازی، خلاقیت، نوآوری، کارآفرینی» را درست می‌داند، اما زنجیرهٔ استاندارد از خلاقیت به ایده‌پردازی و فرصت‌شناسی می‌رسد و خلاقیت را پس از ایده‌پردازی نمی‌گذارد. حل مستقل با ترتیب کلید نمی‌خواند، پس ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1398.284",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-07a"
+      ],
+      "reason": "گزینه‌های حمل‌ونقل یک‌وجهی و چندوجهی و بین‌وجهی و میان‌وجهی در استخر مرجع با صفحهٔ موضوعی مستقیم پوشش داده نشده‌اند و صفحهٔ بین‌وجهی در استخر نیست؛ گزارهٔ نیاز به یکپارچگی و ائتلاف میان حمل‌کننده‌ها بدون منبع موضوعی مستقیم پشتیبانی نمی‌شود."
     },
     {
       "id": "q.k1398.292",
@@ -2604,6 +2626,18 @@
         "exp-2026-12-14-business_transportation-08b"
       ],
       "reason": "حل کور با کلید هم‌خوان است ولی منبع مستقیم برای بازهٔ درصدی سهم حمل‌ونقل از تولید ناخالص داخلی در referencePool این دسته وجود ندارد."
+    },
+    {
+      "id": "q.k1399.283",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-08a",
+        "exp-2026-12-14-business_transportation-08c"
+      ],
+      "reason": "حل کور هر سه پیامد احتراق خودبه‌خودی، افزایش حرارت و کاهش اکسیژن را تأیید می‌کند، اما منبع دسته خطرهای خاص حمل کپرا را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1399.287",
@@ -3044,6 +3078,18 @@
       "reason": "حل کور هر سه مورد است، اما منبع دسته تجارت قاچاق و کانتینر خالی و هزینهٔ زیرساخت حمل کانتینری را یکجا پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
     },
     {
+      "id": "q.k1400.278",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-09d",
+        "exp-2026-12-14-business_transportation-09e"
+      ],
+      "reason": "حل کور گزینهٔ یکم یعنی اقتضایی فیدلر را تأیید می‌کند، زیرا رابطهٔ رهبر و پیرو و تناسب سبک با شرایط در نظریهٔ اقتضایی فیدلر محور است، اما منبع دسته نظریهٔ فیدلر را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1400.28",
       "subject": "english",
       "auditStatus": "explanation_insufficient",
@@ -3053,6 +3099,18 @@
         "exp-2026-12-14-english-09a"
       ],
       "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
+    },
+    {
+      "id": "q.k1400.280",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-09d",
+        "exp-2026-12-14-business_transportation-09e"
+      ],
+      "reason": "حل کور گزینهٔ دوم یعنی بر مبنای وظیفه را تأیید می‌کند، زیرا چند ریاست در طرح وظیفه‌ای مسئولیت را لوث می‌کند، اما منبع دسته عیب طرح وظیفه‌ای و لوث شدن مسئولیت را بیان نمی‌کند؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1400.283",
@@ -3873,6 +3931,21 @@
       "reason": "حل کور گزینهٔ چهارم یعنی آگاهی از فرصت‌ها، مسائل یا نیازها را تأیید می‌کند اما منبع دسته گام نخست برنامه‌ریزی را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
     },
     {
+      "id": "q.k1403.282",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-13a",
+        "exp-2026-12-14-business_transportation-13b",
+        "exp-2026-12-14-business_transportation-13c",
+        "exp-2026-12-14-business_transportation-13d",
+        "exp-2026-12-14-business_transportation-13e"
+      ],
+      "reason": "حل کور گزینهٔ سوم یعنی مصرف انرژی را تأیید می‌کند زیرا تقاضای مشتق غیرمستقیم از مصرف انرژی ناشی می‌شود اما منبع دسته این مصداق حمل و نقل را بیان نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1403.283",
       "subject": "business_transportation",
       "auditStatus": "complete",
@@ -4520,6 +4593,19 @@
         "exp-2026-12-14-transportation-07a"
       ],
       "reason": "کاربرد پوشش داخلی انبار کشتی برای جلوگیری از تماس کالا با دیواره، یافته‌ای تخصصی انبارداری کشتی است و URL موضوعی پشتیبان آن در مخزن این دسته وجود ندارد؛ ردیفی نوشته نشد."
+    },
+    {
+      "id": "q.k1405.257",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-business_transportation-14a",
+        "exp-2026-12-14-business_transportation-14c",
+        "exp-2026-12-14-business_transportation-14d"
+      ],
+      "reason": "حل کور گزینهٔ چهارم یعنی شناسایی و تعریف مسئله را تأیید می‌کند اما منبع دسته نخستین مرحلهٔ تصمیم‌گیری را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
     },
     {
       "id": "q.k1405.258",

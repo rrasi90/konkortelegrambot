@@ -1,16 +1,16 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T17:14:58.454Z",
+  "generatedAt": "2026-12-18T17:22:59.215Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 780,
-    "escalationBatches": 461,
+    "openUnique": 773,
+    "escalationBatches": 462,
     "byCategory": {
-      "نبود شاهد منبع": 245,
+      "نبود شاهد منبع": 237,
       "ناسازگاری عددی": 188,
       "ناسازگاری کلید": 125,
       "ابهام صورت سؤال": 106,
-      "شکل یا جدول": 99,
+      "شکل یا جدول": 100,
       "متن یا گزینهٔ بریده": 17
     },
     "bySubject": {
@@ -19,8 +19,8 @@
       "operations_research": 73,
       "production": 53,
       "phd_specialized": 45,
-      "business_transportation": 43,
       "transportation": 40,
+      "business_transportation": 36,
       "entrepreneurship": 26,
       "financial_management": 26,
       "public_finance": 26,
@@ -36,7 +36,7 @@
       "human_resources": 9
     },
     "byAuditStatus": {
-      "explanation_insufficient": 737,
+      "explanation_insufficient": 730,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -741,28 +741,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1397.277",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "no topically fitting verified source opened that defines lump-sum freight as payable in full even if part of cargo is delivered",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-06a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-06a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-06a",
-          "reason": "no topically fitting verified source opened that defines lump-sum freight as payable in full even if part of cargo is delivered"
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1397.281",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -851,28 +829,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1398.284",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "گزینه‌های حمل‌ونقل یک‌وجهی و چندوجهی و بین‌وجهی و میان‌وجهی در استخر مرجع با صفحهٔ موضوعی مستقیم پوشش داده نشده‌اند و صفحهٔ بین‌وجهی در استخر نیست؛ گزارهٔ نیاز به یکپارچگی و ائتلاف میان حمل‌کننده‌ها بدون منبع موضوعی مستقیم پشتیبانی نمی‌شود.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-07a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-07a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-07a",
-          "reason": "گزینه‌های حمل‌ونقل یک‌وجهی و چندوجهی و بین‌وجهی و میان‌وجهی در استخر مرجع با صفحهٔ موضوعی مستقیم پوشش داده نشده‌اند و صفحهٔ بین‌وجهی در استخر نیست؛ گزارهٔ نیاز به یکپارچگی و ائتلاف میان حمل‌کننده‌ها بدون منبع موضوعی مستقیم پشتیبانی نمی‌شود."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1398.286",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -899,13 +855,14 @@
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "حل کور با کلید هم‌خوان است ولی منبع مستقیم دربارهٔ علت انتقال صنعت اوراق کشتی در referencePool این دسته وجود ندارد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-08b",
-      "escalationCount": 2,
+      "reason": "نبود شاهد منبع: منابع معتبر انتقال صنعت اوراق کشتی را بیشتر به هزینه‌های کار و استانداردهای ضعیف‌تر زیست‌محیطی نسبت می‌دهند و شاهد قطعی برای «ملاحظات زیست‌محیطی» به‌عنوان دلیل اصلی پیدا نشد.",
+      "note": "کلید رسمی گزینهٔ یکم است، اما منبع مستقل این ادعا را به‌طور یکتا تأیید نمی‌کند و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-business_transportation-08b",
-        "exp-2026-12-14-business_transportation-08c"
+        "exp-2026-12-14-business_transportation-08c",
+        "exp-2026-12-18-business_transportation-03a"
       ],
       "history": [
         {
@@ -915,6 +872,10 @@
         {
           "batch": "exp-2026-12-14-business_transportation-08c",
           "reason": "?? ??? ??????? ?????????? ?? ???????? ??????? ? ?? ???? ???? ?????? ????? ?? ??? ??? ??? ? ???? ????? ???."
+        },
+        {
+          "batch": "exp-2026-12-18-business_transportation-03a",
+          "reason": "نبود شاهد منبع: منابع معتبر انتقال صنعت اوراق کشتی را بیشتر به هزینه‌های کار و استانداردهای ضعیف‌تر زیست‌محیطی نسبت می‌دهند و شاهد قطعی برای «ملاحظات زیست‌محیطی» به‌عنوان دلیل اصلی پیدا نشد."
         }
       ],
       "bankCorrectOption": 1,
@@ -949,47 +910,21 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1399.283",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور هر سه پیامد احتراق خودبه‌خودی، افزایش حرارت و کاهش اکسیژن را تأیید می‌کند، اما منبع دسته خطرهای خاص حمل کپرا را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-08a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-08a",
-        "exp-2026-12-14-business_transportation-08c"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-08a",
-          "reason": "حل کور هر سه پیامد احتراق خودبه‌خودی، افزایش حرارت و کاهش اکسیژن را تأیید می‌کند، اما منبع دسته خطرهای خاص حمل کپرا را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-08c",
-          "reason": "?? ??? ?? ?? ????? ?? ????? ??????? ??? ????? ??? ???? ?? ???? ?????? referencePool ???????? ???????? ???? ????? ???."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1400.271",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ چهارم با دمای ۳۲ تا ۳۹ درجه را تأیید می‌کند، زیرا روغن پالم برای روان ماندن باید بالاتر از نقطهٔ ذوب نگه داشته شود، اما منبع دسته دمای حمل روغن پالم را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-09e",
-      "escalationCount": 5,
+      "reason": "نبود شاهد منبع: بازهٔ دمای حمل روغن پالم در منابع معتبر ۳۲ تا ۴۰ درجه سانتی‌گراد است و گزینهٔ ۳۲ تا ۳۹ فقط تقریبی است؛ نشانی HTML قابل‌بازکردن برای همین بازه یافت نشد.",
+      "note": "کلید رسمی گزینهٔ چهارم است، اما سند قابل‌بازکردنی برای این رقم در دسترس نبود و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationCount": 6,
       "sourceBatches": [
         "exp-2026-12-14-business_transportation-09a",
         "exp-2026-12-14-business_transportation-09b",
         "exp-2026-12-14-business_transportation-09c",
         "exp-2026-12-14-business_transportation-09d",
-        "exp-2026-12-14-business_transportation-09e"
+        "exp-2026-12-14-business_transportation-09e",
+        "exp-2026-12-18-business_transportation-03a"
       ],
       "history": [
         {
@@ -1011,63 +946,13 @@
         {
           "batch": "exp-2026-12-14-business_transportation-09e",
           "reason": "حل کور گزینهٔ چهارم با دمای ۳۲ تا ۳۹ درجه را تأیید می‌کند، زیرا روغن پالم برای روان ماندن باید بالاتر از نقطهٔ ذوب نگه داشته شود، اما منبع دسته دمای حمل روغن پالم را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-business_transportation-03a",
+          "reason": "نبود شاهد منبع: بازهٔ دمای حمل روغن پالم در منابع معتبر ۳۲ تا ۴۰ درجه سانتی‌گراد است و گزینهٔ ۳۲ تا ۳۹ فقط تقریبی است؛ نشانی HTML قابل‌بازکردن برای همین بازه یافت نشد."
         }
       ],
       "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1400.278",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ یکم یعنی اقتضایی فیدلر را تأیید می‌کند، زیرا رابطهٔ رهبر و پیرو و تناسب سبک با شرایط در نظریهٔ اقتضایی فیدلر محور است، اما منبع دسته نظریهٔ فیدلر را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-09e",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-09d",
-        "exp-2026-12-14-business_transportation-09e"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-09d",
-          "reason": "حل کور گزینهٔ یکم یعنی اقتضایی فیدلر را تأیید می‌کند، زیرا رابطهٔ رهبر و پیرو در نظریهٔ اقتضایی کانون توجه است، اما منبع دسته سبک رهبری فیدلر و رابطهٔ رهبر و پیرو را بیان نمی‌کند؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-09e",
-          "reason": "حل کور گزینهٔ یکم یعنی اقتضایی فیدلر را تأیید می‌کند، زیرا رابطهٔ رهبر و پیرو و تناسب سبک با شرایط در نظریهٔ اقتضایی فیدلر محور است، اما منبع دسته نظریهٔ فیدلر را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1400.280",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ دوم یعنی بر مبنای وظیفه را تأیید می‌کند، زیرا چند ریاست در طرح وظیفه‌ای مسئولیت را لوث می‌کند، اما منبع دسته عیب طرح وظیفه‌ای و لوث شدن مسئولیت را بیان نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-09e",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-09d",
-        "exp-2026-12-14-business_transportation-09e"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-09d",
-          "reason": "حل کور گزینهٔ دوم طرح وظیفه‌ای را تأیید می‌کند، زیرا لوث شدن مسئولیت از معایب ساختار وظیفه‌ای است، اما منبع دسته این عیب مشخص را پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-09e",
-          "reason": "حل کور گزینهٔ دوم یعنی بر مبنای وظیفه را تأیید می‌کند، زیرا چند ریاست در طرح وظیفه‌ای مسئولیت را لوث می‌کند، اما منبع دسته عیب طرح وظیفه‌ای و لوث شدن مسئولیت را بیان نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -1103,13 +988,14 @@
       "subject": "business_transportation",
       "auditStatus": "explanation_missing",
       "category": "نبود شاهد منبع",
-      "reason": "حل کور و کلید هر دو گزینهٔ ۲ یعنی ارتباط شفاهی را می‌دهند، اما منبع بازشدهٔ مستقیم که گزارهٔ «پرهزینه بودن تهیهٔ راهنمای سازمان سبب ترجیح ارتباط شفاهی می‌شود» را پشتیبانی کند پیدا نشد. منابع عمومی ارتباطات سازمانی دربارهٔ شفاهی و کتبی توضیح می‌دهند، اما رابطهٔ هزینهٔ راهنمای سازمان با این ترجیح را بیان نمی‌کنند و نباید جای شاهد مستقیم گذاشته شوند.",
-      "note": null,
-      "latestBatch": "exp-2026-12-13-phase2-mix-01",
-      "escalationCount": 2,
+      "reason": "نبود شاهد منبع: ترجیح ارتباط شفاهی به‌دلیل پرهزینه بودن تهیهٔ راهنمای سازمان در منابع مستقل تأیید نشد و فقط بخش کلی ترجیح مدیران به ارتباط شفاهی پشتوانه دارد.",
+      "note": "کلید رسمی گزینهٔ دوم است، اما دلیل کتابی پرسش بدون منبع مستقیم تأیید نمی‌شود و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-12-laneB-missing-01",
-        "exp-2026-12-13-phase2-mix-01"
+        "exp-2026-12-13-phase2-mix-01",
+        "exp-2026-12-18-business_transportation-03a"
       ],
       "history": [
         {
@@ -1119,6 +1005,10 @@
         {
           "batch": "exp-2026-12-13-phase2-mix-01",
           "reason": "حل کور و کلید هر دو گزینهٔ ۲ یعنی ارتباط شفاهی را می‌دهند، اما منبع بازشدهٔ مستقیم که گزارهٔ «پرهزینه بودن تهیهٔ راهنمای سازمان سبب ترجیح ارتباط شفاهی می‌شود» را پشتیبانی کند پیدا نشد. منابع عمومی ارتباطات سازمانی دربارهٔ شفاهی و کتبی توضیح می‌دهند، اما رابطهٔ هزینهٔ راهنمای سازمان با این ترجیح را بیان نمی‌کنند و نباید جای شاهد مستقیم گذاشته شوند."
+        },
+        {
+          "batch": "exp-2026-12-18-business_transportation-03a",
+          "reason": "نبود شاهد منبع: ترجیح ارتباط شفاهی به‌دلیل پرهزینه بودن تهیهٔ راهنمای سازمان در منابع مستقل تأیید نشد و فقط بخش کلی ترجیح مدیران به ارتباط شفاهی پشتوانه دارد."
         }
       ],
       "bankCorrectOption": 2,
@@ -1217,48 +1107,6 @@
         {
           "batch": "exp-2026-12-14-business_transportation-12a",
           "reason": "حل کور عدالت توزیعی را قطعی نمی‌داند و با انصاف هم می‌تواند خوانده شود؛ منبع مستقیم اصل مربوط در referencePool نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1403.282",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ سوم یعنی مصرف انرژی را تأیید می‌کند زیرا تقاضای مشتق غیرمستقیم از مصرف انرژی ناشی می‌شود اما منبع دسته این مصداق حمل و نقل را بیان نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-13e",
-      "escalationCount": 5,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-13a",
-        "exp-2026-12-14-business_transportation-13b",
-        "exp-2026-12-14-business_transportation-13c",
-        "exp-2026-12-14-business_transportation-13d",
-        "exp-2026-12-14-business_transportation-13e"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-13a",
-          "reason": "حل کور اشتغال‌زایی را مصداق روشن تقاضای مشتق‌شدهٔ غیرمستقیم می‌داند ولی کلید مصرف انرژی را درست می‌داند؛ تعارض حل کور و کلید و نبود تعریف صریح در استخر ارجاع، بدون حدس ارجاع شد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-13b",
-          "reason": "حل کور اشتغال‌زایی را مصداق روشن تقاضای مشتق‌شدهٔ غیرمستقیم می‌داند ولی کلید مصرف انرژی را درست می‌داند؛ تعارض حل کور و کلید و نبود تعریف صریح در <bdi>referencePool</bdi>، بدون حدس ارجاع شد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-13c",
-          "reason": "حل کور اشتغال‌زایی را مصداق روشن تقاضای مشتق‌شدهٔ غیرمستقیم می‌داند ولی کلید مصرف انرژی را درست می‌داند؛ تعارض حل کور و کلید و نبود تعریف صریح در <bdi>referencePool</bdi>، بدون حدس ارجاع شد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-13d",
-          "reason": "حل کور اشتغال‌زایی را مصداق روشن تقاضای مشتق‌شدهٔ غیرمستقیم می‌داند ولی کلید مصرف انرژی را درست می‌داند؛ تعارض حل کور و کلید و نبود تعریف صریح در <bdi>referencePool</bdi>، بدون حدس ارجاع شد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-13e",
-          "reason": "حل کور گزینهٔ سوم یعنی مصرف انرژی را تأیید می‌کند زیرا تقاضای مشتق غیرمستقیم از مصرف انرژی ناشی می‌شود اما منبع دسته این مصداق حمل و نقل را بیان نمی‌کند؛ ردیف نوشته نشد."
         }
       ],
       "bankCorrectOption": 3,
@@ -1456,53 +1304,26 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1405.257",
-      "subject": "business_transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ چهارم یعنی شناسایی و تعریف مسئله را تأیید می‌کند اما منبع دسته نخستین مرحلهٔ تصمیم‌گیری را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-14d",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-business_transportation-14a",
-        "exp-2026-12-14-business_transportation-14c",
-        "exp-2026-12-14-business_transportation-14d"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-business_transportation-14a",
-          "reason": "حل کور شناسایی و تعریف مسئله را نخستین مرحلهٔ تصمیم‌گیری میداند و با کلید می‌خواند، اما منبع مستقیم مراحل تصمیم‌گیری در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-14c",
-          "reason": "حل کور شناسایی و تعریف مسئله را نخستین مرحلهٔ تصمیم‌گیری می‌داند و با کلید می‌خواند، اما منبع مستقیم مراحل تصمیم‌گیری در <bdi>referencePool</bdi> این دسته نیست؛ ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-business_transportation-14d",
-          "reason": "حل کور گزینهٔ چهارم یعنی شناسایی و تعریف مسئله را تأیید می‌کند اما منبع دسته نخستین مرحلهٔ تصمیم‌گیری را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1405.264",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "حل کور کرئوزوت را کالای سنگین نیازمند گرمایش ثابت میداند و با کلید می‌خواند، اما منبع مستقیم شرایط حمل کرئوزوت در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-14a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: منبع معتبر برای تعریف «کالای بسیار سنگین با گرمایش ثابت» کرئوزوت فقط در فایل بسته یافت شد و صفحهٔ HTML قابل‌بازکردنی برای این ویژگی در دسترس نبود.",
+      "note": "کلید رسمی گزینهٔ یکم است، اما منبع بازشدهٔ مستقیم برای ردیف در دسترس نبود و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-business_transportation-14a"
+        "exp-2026-12-14-business_transportation-14a",
+        "exp-2026-12-18-business_transportation-03a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-business_transportation-14a",
           "reason": "حل کور کرئوزوت را کالای سنگین نیازمند گرمایش ثابت میداند و با کلید می‌خواند، اما منبع مستقیم شرایط حمل کرئوزوت در <bdi>referencePool</bdi> نیست؛ ردیف نوشته نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-business_transportation-03a",
+          "reason": "نبود شاهد منبع: منبع معتبر برای تعریف «کالای بسیار سنگین با گرمایش ثابت» کرئوزوت فقط در فایل بسته یافت شد و صفحهٔ HTML قابل‌بازکردنی برای این ویژگی در دسترس نبود."
         }
       ],
       "bankCorrectOption": 1,
@@ -1577,17 +1398,18 @@
       "id": "q.k1405.282",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ 4 را برای «ضریب ذخیره‌سازی (Stowage Factor) برنج در حمل و نقل دریایی به صورت فله و کیسه به » تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-business_transportation-15e",
-      "escalationCount": 5,
+      "category": "شکل یا جدول",
+      "reason": "نبود شاهد منبع: ارقام ضریب ذخیره‌سازی برنج در جدول‌های گوناگون متفاوت است و صفحهٔ HTML قابل‌بازکردنی برای جفت ۱/۲۰ و ۱/۳۹ متر مکعب بر تن یافت نشد.",
+      "note": "کلید رسمی گزینهٔ چهارم است، اما بدون منبع بازشدهٔ هم‌موضوع ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-business_transportation-03a",
+      "escalationCount": 6,
       "sourceBatches": [
         "exp-2026-12-14-business_transportation-15a",
         "exp-2026-12-14-business_transportation-15b",
         "exp-2026-12-14-business_transportation-15c",
         "exp-2026-12-14-business_transportation-15d",
-        "exp-2026-12-14-business_transportation-15e"
+        "exp-2026-12-14-business_transportation-15e",
+        "exp-2026-12-18-business_transportation-03a"
       ],
       "history": [
         {
@@ -1609,6 +1431,10 @@
         {
           "batch": "exp-2026-12-14-business_transportation-15e",
           "reason": "حل کور گزینهٔ 4 را برای «ضریب ذخیره‌سازی (Stowage Factor) برنج در حمل و نقل دریایی به صورت فله و کیسه به » تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-business_transportation-03a",
+          "reason": "نبود شاهد منبع: ارقام ضریب ذخیره‌سازی برنج در جدول‌های گوناگون متفاوت است و صفحهٔ HTML قابل‌بازکردنی برای جفت ۱/۲۰ و ۱/۳۹ متر مکعب بر تن یافت نشد."
         }
       ],
       "bankCorrectOption": 4,
