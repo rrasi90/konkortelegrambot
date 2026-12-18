@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:34:07.328Z",
+  "generatedAt": "2026-12-18T23:55:44.286Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 548,
-    "closedByApplied": 483,
+    "uniqueClosed": 557,
+    "closedByApplied": 492,
     "closedByAuditComplete": 65,
-    "escalationBatches": 473
+    "escalationBatches": 475
   },
   "entries": [
     {
@@ -1591,6 +1591,18 @@
       "reason": "برتری سرعت خشک شدن مرکب بر خوش‌رنگی و براق بودن و شفافیت در پرسش، از منبع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
     },
     {
+      "id": "q.k1394.264",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
+      ],
+      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد."
+    },
+    {
       "id": "q.k1394.265",
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
@@ -1800,6 +1812,18 @@
         "exp-2026-12-17-transportation-02a"
       ],
       "reason": "ناسازگاری کلید رسمی: ائتلاف و اتحاد استراتژیک در حمل‌ونقل هوایی به افزایش حاکمیت بر بازار و کاهش رقابت میان اعضا در مسیرهای مشترک می‌انجامد (گزینهٔ چهارم)، اما کلید رسمی گزینهٔ یکم را برگزیده که افزایش رقابت را هم از نتایج آن می‌شمارد."
+    },
+    {
+      "id": "q.k1395.271",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-02a",
+        "exp-2026-12-18-transportation-03a"
+      ],
+      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد."
     },
     {
       "id": "q.k1395.272",
@@ -2784,6 +2808,62 @@
       "reason": "با تابع مطلوبیت میانگین منهای نیم ضربدر درجهٔ ریسک‌گریزی ضربدر واریانس، مطلوبیت A برابر ۲۰ (ریسک صفر)، B حدود منهای ۳۸ و C حدود منهای ۲۰۰ می‌شود، پس A بهترین است. کلید گزینهٔ ۲ (C) را می‌خواهد و با محاسبه نمی‌خواند."
     },
     {
+      "id": "q.k1399.253",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-04a",
+        "exp-2026-12-18-transportation-03a"
+      ],
+      "reason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد."
+    },
+    {
+      "id": "q.k1399.257",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-04a"
+      ],
+      "reason": "کلید رسمی گزینهٔ چهارم یعنی ۱۲۵ درصد را می‌دهد اما صفحهٔ واقعی مولد گاز خنثی ظرفیت تزریق را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع این عدد مقرراتی را پشتیبانی نمی‌کند؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1399.258",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-04a"
+      ],
+      "reason": "کلید رسمی گزینهٔ سوم یعنی ۲۰ درصد را می‌دهد اما صفحهٔ واقعی نفتکش طول هر مخزن به‌صورت درصدی از طول کشتی را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1399.259",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-04a"
+      ],
+      "reason": "کلید رسمی گزینهٔ یکم یعنی دو جرثقیل هم‌زمان را می‌دهد اما صفحهٔ واقعی بلندکردن tandem یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1399.260",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-04a"
+      ],
+      "reason": "کلید رسمی گزینهٔ سوم یعنی آب توازن و کالاهای دیگر را می‌دهد اما صفحهٔ واقعی مخزن عمیق یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1399.267",
       "subject": "business_transportation",
       "auditStatus": "complete",
@@ -3459,6 +3539,17 @@
       "reason": "هزینهٔ سرپرستی در طبقه‌بندی پله‌ای قرار می‌گیرد و کلید رسمی گزینهٔ دوم یعنی مختلط پله‌ای است؛ حل کور با کلید می‌خواند. در استخر مرجع دسته صفحهٔ موضوعی کافی برای رفتار پله‌ای دستمزد سرپرستی یافت نشد و صفحهٔ مستقیم هزینهٔ پله‌ای نیز باز نشد، پس ردیف بدون منبع مرتبط ارجاع می‌شود."
     },
     {
+      "id": "q.k1401.260",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-05a"
+      ],
+      "reason": "عدد آستانهٔ مناسب بودن حمل دریایی عدد کتاب درسی است؛ هیچ منبع موضوعی مخزن آن را تأیید نمی‌کند و حل کور آن را ثابت نکرد."
+    },
+    {
       "id": "q.k1401.267",
       "subject": "business_transportation",
       "auditStatus": "complete",
@@ -3742,6 +3833,17 @@
         "exp-2026-12-14-transportation-06a"
       ],
       "reason": "عصر توسعهٔ حمل‌ونقل شهری در دوره‌بندی کتاب درسی محل اختلاف دوره‌هاست و منبع موضوعی مخزن آن را تعیین نمی‌کند؛ جدول دوره‌ها در دسترس نبود."
+    },
+    {
+      "id": "q.k1402.249",
+      "subject": "transportation",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-transportation-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-transportation-06a"
+      ],
+      "reason": "تعریف دقیق مرجع، هر عرشهٔ در معرض هوا را شامل می‌شود و الزاماً بالاترین عرشه نیست؛ کلید با تعریف دقیق قابل اثبات قطعی نیست."
     },
     {
       "id": "q.k1402.261",

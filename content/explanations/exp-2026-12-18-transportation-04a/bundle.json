@@ -1,0 +1,795 @@
+{
+  "batchId": "exp-2026-12-18-transportation-04a",
+  "subject": "transportation",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 19,
+  "slice": [
+    0,
+    25
+  ],
+  "count": 19,
+  "items": [
+    {
+      "id": "q.k1394.262",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 262,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "عوامل مؤثر در توسعه حمل و نقل ترکیبی کدام است؟",
+      "passage": null,
+      "options": [
+        "فناوری در صنعت حمل و نقل دریایی و توسعه فعالیت‌های لجستیکی در بنادر",
+        "ارتباط بهتر بین بنادر و پسکرانه و ارتباط بهتر بین پسکرانه و حمل و نقل دریایی",
+        "فناوری در تخلیه و بارگیری و مقررات‌زدایی حمل و نقل",
+        "ارزان بودن این نوع حمل و نقل"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 262 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1394.264",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 264,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "مرحله (Hubbing Effect) از توسعه شبکه حمل و نقل هوایی در کدام دهه‌ها محقق گردید؟",
+      "passage": null,
+      "options": [
+        "۱۹۸۰ - ۱۹۹۰",
+        "۱۹۲۰ - ۱۹۳۰",
+        "۱۹۴۰ - ۱۹۵۰",
+        "۱۹۶۰ - ۱۹۷۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 264 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1395.270",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 270,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "حمل و نقل کالا توسط کانال‌های آبی (حمل و نقل رودخانه‌ای) در اروپا از کی و ابتدا در کدام کشورها آغاز شد؟",
+      "passage": null,
+      "options": [
+        "اواخر قرن هجدهم در اسپانیا و پرتغال",
+        "اواخر قرن هفدهم در اسپانیا و هلند",
+        "اواخر قرن هجدهم در هلند و انگلستان",
+        "اواخر قرن هفدهم در پرتغال و انگلستان"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 270 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: شواهد تاریخی توسعهٔ کانال‌های هلند را به پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1395.271",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 271,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "مرحله (Bypassing Effect) از توسعه شبکه حمل و نقل هوایی در کدام دهه‌ها محقق گردید؟",
+      "passage": null,
+      "options": [
+        "دهه‌های ۱۹۳۰ - ۱۹۲۰",
+        "دهه‌های ۱۹۵۰ - ۱۹۴۰",
+        "دهه‌های ۱۹۷۰ - ۱۹۶۰",
+        "دهه‌های ۱۹۹۰ - ۱۹۸۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 271 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1395.275",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 275,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اولین کشتی با نیروی محرکه مکانیکی در چه سالی و در کجا آزمایش گردید؟",
+      "passage": null,
+      "options": [
+        "سال ۱۷۹۰ در رودخانه دلاویر (Delaware River)",
+        "سال ۱۷۹۰ در رودخانه میسیسیپی (Mississippi)",
+        "سال ۱۸۹۰ در رودخانه دلاویر (Delaware River)",
+        "سال ۱۸۹۰ در رودخانه میسیسیپی (Mississippi)"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 275 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.257",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 257,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در فواصل سال‌های ۱۸۳۰ تا ۱۸۵۰ چند مایل به آبراه‌های قابل دریانوردی انگلستان اضافه شد؟",
+      "passage": null,
+      "options": [
+        "۲۰۰۰",
+        "۲۲۵۰",
+        "۲۵۰۰",
+        "۲۷۵۰"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 257 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "عدد آموزشی افزوده‌شده به آبراه‌های قابل دریانوردی انگلستان در بازهٔ سال‌های هزار و هشتصد و سی تا هزار و هشتصد و پنجاه از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ دوم یعنی دو هزار و دویست و پنجاه مایل را می‌دهد درحالی‌که بدون متن مرجع دوره در بسته نمی‌توان این عدد تاریخی مشخص را از گزینه‌های نزدیک متمایز کرد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.259",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 259,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "طول بلندترین خط لوله برای انتقال مواد نفتی چند کیلومتر بوده و کدام مناطق را به هم متصل می‌سازد؟",
+      "passage": null,
+      "options": [
+        "۹۳۴۴ - روسیه به اروپای غربی",
+        "۹۴۳۳ - چین به اروپای غربی",
+        "۱۱۳۰۰ - آفریقای شمالی به اروپا",
+        "۱۳۱۰۰ - خلیج فارس به ژاپن"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 259 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "عدد آموزشی طول بلندترین خط لولهٔ انتقال مواد نفتی و مبدأ و مقصد آن از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ اول یعنی مسیر روسیه به اروپای غربی را می‌دهد درحالی‌که طول‌های ثبت‌شدهٔ خطوط اصلی نفت با این عدد و مسیر یکسان نیستند و بدون متن مرجع دوره در بسته نمی‌توان پاسخ را قطعی کرد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.251",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 251,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کرئوزوت (Creosote) چه نوع باری است و تحت چه شرایطی باید حمل شود؟",
+      "passage": null,
+      "options": [
+        "کالایی جامد و نیاز به سرمایش ثابت در طول سفر دارد.",
+        "کالای جامد و نیاز به چرخش هوای تازه در طول سفر دارد.",
+        "کالایی بسیار سنگین و نیاز به سرمایش ثابت در طول سفر دارد.",
+        "کالایی بسیار سنگین و نیاز به گرمایش ثابت در طول سفر دارد."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 251 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: تعریف «کالای بسیار سنگین با گرمایش ثابت» برای کرئوزوت فقط در فایل بسته در دسترس بود و صفحهٔ HTML قابل‌بازکردنی نداشت.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.253",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 253,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "لودیکاتور (Loadicator) در کشتی چیست؟",
+      "passage": null,
+      "options": [
+        "خط شاهین",
+        "مکان بارگیری",
+        "کامپیوتر بارگیری کالا",
+        "خط نشان بارگیری"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 253 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.254",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 254,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در چه حالتی Lateral Drag در کشتی به وجود می‌آید؟",
+      "passage": null,
+      "options": [
+        "با تخلیه آب توازن کشتی",
+        "با بارگیری کالاهای کانتینری",
+        "با انتقال بار از یک انبار کشتی به انبار دیگر",
+        "با بلند کردن کالاهای بسیار سنگین توسط جرثقیل کشتی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 254 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کلید رسمی گزینهٔ چهارم یعنی بلندکردن کالای سنگین با جرثقیل کشتی را می‌دهد اما هیچ صفحهٔ هم‌موضوعی برای کشش جانبی در پول مرجع و صفحهٔ واقعی بازیابی‌شده‌ای یافت نشد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.257",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 257,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در تانکرها سیستم گاز خنثی (Inert Gas) باید توانایی تزریق چه حجم گاز در تانک را داشته باشد؟",
+      "passage": null,
+      "options": [
+        "۸۰ درصد حداکثر نرخ ظرفیت تخلیه کشتی",
+        "۱۰۰ درصد حداکثر نرخ ظرفیت تخلیه کشتی",
+        "۱۱۰ درصد حداکثر نرخ ظرفیت تخلیه کشتی",
+        "۱۲۵ درصد حداکثر نرخ ظرفیت تخلیه کشتی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 257 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کلید رسمی گزینهٔ چهارم یعنی ۱۲۵ درصد را می‌دهد اما صفحهٔ واقعی مولد گاز خنثی ظرفیت تزریق را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع این عدد مقرراتی را پشتیبانی نمی‌کند؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.258",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 258,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کشتی‌های تانکر طول هر تانک چه درصدی از طول کشتی است؟",
+      "passage": null,
+      "options": [
+        "۱۰",
+        "۱۵",
+        "۲۰",
+        "۲۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 258 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کلید رسمی گزینهٔ سوم یعنی ۲۰ درصد را می‌دهد اما صفحهٔ واقعی نفتکش طول هر مخزن به‌صورت درصدی از طول کشتی را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.259",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 259,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اصطلاح Tandem lifting در تخلیه و بارگیری کشتی به معنی بلند کردن بارهای سنگین توسط کدام مورد است؟",
+      "passage": null,
+      "options": [
+        "دو جرثقیل به صورت هم‌زمان",
+        "جرثقیلی به نام Tandem",
+        "جرثقیل کنار اسکله‌ای",
+        "جرثقیل جامبو"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 259 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کلید رسمی گزینهٔ یکم یعنی دو جرثقیل هم‌زمان را می‌دهد اما صفحهٔ واقعی بلندکردن tandem یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.260",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 260,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "موارد استفاده تانک عمیق (Deep Tank) در کشتی‌ها چیست؟",
+      "passage": null,
+      "options": [
+        "فقط حمل آب توازن",
+        "فقط حمل روغن‌های خوراکی",
+        "حمل آب توازن و انواع مختلف کالاهای دیگر",
+        "بارگیری آب توازن و کالاهای فله مایع دیگر به صورت هم‌زمان"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 260 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کلید رسمی گزینهٔ سوم یعنی آب توازن و کالاهای دیگر را می‌دهد اما صفحهٔ واقعی مخزن عمیق یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1400.255",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 255,
+      "primaryStatus": "explanation_missing",
+      "questionText": "فرمول LBD/10 در تخلیه و بارگیری کالا در کشتی چه کاربردی دارد؟",
+      "passage": null,
+      "options": [
+        "سقف مجاز ارتفاع کالای بالای عرشه",
+        "سقف مجاز مقدار بار در انبار پایین کشتی",
+        "سقف مجاز ارتفاع کالا در انبار پایین کشتی",
+        "سقف مجاز حجم کالای فله در انبار پایین کشتی"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۲۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید رسمی در دو منبع در دسترس نیست",
+      "currentExplanation": "",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کاربرد پاسخ با قاعدهٔ LBD برای حداکثر بار انبار پایین می‌خواند، اما متن سؤال فرمول را LBD/10 می‌نویسد و منبع فنی بازشده ضریب ۰٫۹ را گزارش می‌کند؛ صورت سؤال مخدوش است و ردیف ساخته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-laneB-missing-01"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1401.260",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 260,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "استفاده از حمل و نقل دریایی برای مسافت بیش از چند کیلومتر مناسب است؟",
+      "passage": null,
+      "options": [
+        "۱۵۰۰",
+        "۱۰۰۰",
+        "۷۵۰",
+        "۵۰۰"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۲۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 260 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "عدد آستانهٔ مناسب بودن حمل دریایی عدد کتاب درسی است؛ هیچ منبع موضوعی مخزن آن را تأیید نمی‌کند و حل کور آن را ثابت نکرد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-05a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.244",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 244,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "عبارت Kilindo Rope بیانگر کدام نوع طناب است؟",
+      "passage": null,
+      "options": [
+        "ضد پاره شدن",
+        "مخصوص مهار کانتینر",
+        "دارای حلقه‌های فلزی در دو انتها",
+        "دارای قابلیت ضد پیچش و گره خوردن"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۲۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 244 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "عبارت لاتین طناب در منابع عمومی دریایی تعریف استاندارد و قابل جست‌وجوی روشنی ندارد؛ هیچ منبع موضوعی مخزن آن را تعریف نکرد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-06a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.249",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 249,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد بیانگر «Weather Deck» در کشتی است؟",
+      "passage": null,
+      "options": [
+        "عرشه اصلی",
+        "عرشه میانی",
+        "پایین‌ترین عرشه",
+        "بالاترین عرشه"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۲۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 249 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "تعریف دقیق مرجع، هر عرشهٔ در معرض هوا را شامل می‌شود و الزاماً بالاترین عرشه نیست؛ کلید با تعریف دقیق قابل اثبات قطعی نیست.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-06a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1403.242",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 242,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در مبحث تخلیه و بارگیری کالاهای یخچالی صدور Certificate of Spaces به چه معنی است؟",
+      "passage": null,
+      "options": [
+        "تخلیه کشتی به پایان رسیده است و انبارها تمیز و آماده بارگیری است.",
+        "سفر کشتی به پایان رسیده و آماده تخلیه و بارگیری است.",
+        "بارگیری کشتی به پایان رسیده و آماده سفر است.",
+        "انبارها تمیز ولی هنوز آماده بارگیری نیست."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 242 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "معنای گواهی فضاها در بارگیری کالاهای یخچالی اصطلاح عملیاتی کتاب درسی است و منبع موضوعی مخزن آن را تعریف نمی‌کند؛ حل کور آن را ثابت نکرد.",
+        "note": null,
+        "batch": "exp-2026-12-14-transportation-06a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T23:34:07.328Z",
+  "generatedAt": "2026-12-18T23:55:44.286Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 740,
-    "escalationBatches": 473,
+    "openUnique": 731,
+    "escalationBatches": 475,
     "byCategory": {
-      "ناسازگاری عددی": 195,
-      "نبود شاهد منبع": 177,
-      "ناسازگاری کلید": 138,
+      "ناسازگاری عددی": 196,
+      "نبود شاهد منبع": 166,
+      "ناسازگاری کلید": 139,
       "ابهام صورت سؤال": 112,
       "شکل یا جدول": 101,
       "متن یا گزینهٔ بریده": 17
@@ -19,8 +19,8 @@
       "operations_research": 73,
       "production": 53,
       "phd_specialized": 43,
-      "transportation": 37,
       "business_transportation": 32,
+      "transportation": 28,
       "financial_management": 26,
       "investment_risk": 25,
       "entrepreneurship": 24,
@@ -36,7 +36,7 @@
       "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 698,
+      "explanation_insufficient": 689,
       "answer_incorrect_or_invalid": 34,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -18145,13 +18145,14 @@
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها به منبع درسی مشخص وابسته است و منبع بازشدنی آن را تأیید نکرد.",
+      "reason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها در منبع فارسی بازشدنی تأیید نشد.",
       "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
-      "escalationCount": 2,
+      "latestBatch": "exp-2026-12-18-publishing-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "history": [
         {
@@ -18161,6 +18162,10 @@
         {
           "batch": "exp-2026-12-18-publishing-03a",
           "reason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها به منبع درسی مشخص وابسته است و منبع بازشدنی آن را تأیید نکرد."
+        },
+        {
+          "batch": "exp-2026-12-18-publishing-04a",
+          "reason": "نبود شاهد منبع: روش دقیق اندازه‌گیری خبر با شمارش حروف و فاصلهٔ سطرها در منبع فارسی بازشدنی تأیید نشد."
         }
       ],
       "bankCorrectOption": 2,
@@ -18199,13 +18204,14 @@
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن مقررات بازشدنی تأیید نشد.",
+      "reason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن آیین‌نامهٔ بازشدنی نیامده است.",
       "note": "کلید رسمی گزینهٔ سوم است و مورد در صف می‌ماند.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
-      "escalationCount": 2,
+      "latestBatch": "exp-2026-12-18-publishing-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "history": [
         {
@@ -18215,6 +18221,10 @@
         {
           "batch": "exp-2026-12-18-publishing-03a",
           "reason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن مقررات بازشدنی تأیید نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-publishing-04a",
+          "reason": "نبود شاهد منبع: قاعدهٔ پیشوند نام ناشر برای شخص حقوقی در متن آیین‌نامهٔ بازشدنی نیامده است."
         }
       ],
       "bankCorrectOption": 3,
@@ -18226,13 +18236,14 @@
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر «فقدان نظام ملی اطلاع‌رسانی» در منبع مستقیم بازشدنی تأیید نشد.",
+      "reason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر فقدان نظام ملی اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
       "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
-      "escalationCount": 2,
+      "latestBatch": "exp-2026-12-18-publishing-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "history": [
         {
@@ -18242,6 +18253,10 @@
         {
           "batch": "exp-2026-12-18-publishing-03a",
           "reason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر «فقدان نظام ملی اطلاع‌رسانی» در منبع مستقیم بازشدنی تأیید نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-publishing-04a",
+          "reason": "نبود شاهد منبع: طبقه‌بندی نبود ارتباط نهادهای تولید اطلاعات زیر فقدان نظام ملی اطلاع‌رسانی در منبع بازشدنی تأیید نشد."
         }
       ],
       "bankCorrectOption": 1,
@@ -18275,13 +18290,14 @@
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر سایر پیامدهای نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
+      "reason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر پیامدهای دیگر نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد.",
       "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
-      "latestBatch": "exp-2026-12-18-publishing-03a",
-      "escalationCount": 2,
+      "latestBatch": "exp-2026-12-18-publishing-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-publishing-02a",
-        "exp-2026-12-18-publishing-03a"
+        "exp-2026-12-18-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "history": [
         {
@@ -18291,6 +18307,10 @@
         {
           "batch": "exp-2026-12-18-publishing-03a",
           "reason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر سایر پیامدهای نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-publishing-04a",
+          "reason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر پیامدهای دیگر نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد."
         }
       ],
       "bankCorrectOption": 1,
@@ -18400,17 +18420,22 @@
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "طبقه‌بندی ویراستار زبانی و دستوری در برابر ویراستار ساختار و محتوا در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: تعریف ویراستار ادبی با این دامنه در منبع بازشدنی در دسترس نبود و صفحهٔ ویکی‌پدیای فارسی نیز باز نشد.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
+        "exp-2026-12-14-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-publishing-03a",
           "reason": "طبقه‌بندی ویراستار زبانی و دستوری در برابر ویراستار ساختار و محتوا در منابع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-publishing-04a",
+          "reason": "نبود شاهد منبع: تعریف ویراستار ادبی با این دامنه در منبع بازشدنی در دسترس نبود و صفحهٔ ویکی‌پدیای فارسی نیز باز نشد."
         }
       ],
       "bankCorrectOption": 1,
@@ -18466,17 +18491,22 @@
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "نخستین گام جدی در ایجاد کتابخانه‌های مدارس و نسبت آن با تأسیس دارالکتاب در منابع هم‌موضوع بازیابی‌شده تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
+      "reason": "ناسازگاری کلید رسمی: شواهد موجود بیت‌الحکمه را نخستین مرکز مهم علمی جهان اسلام معرفی می‌کند و تأسیس دارالکتاب به‌عنوان نخستین گام کتابخانه‌های مدارس تأیید نشد.",
+      "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
+        "exp-2026-12-14-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-publishing-03a",
           "reason": "نخستین گام جدی در ایجاد کتابخانه‌های مدارس و نسبت آن با تأسیس دارالکتاب در منابع هم‌موضوع بازیابی‌شده تأیید نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-publishing-04a",
+          "reason": "ناسازگاری کلید رسمی: شواهد موجود بیت‌الحکمه را نخستین مرکز مهم علمی جهان اسلام معرفی می‌کند و تأسیس دارالکتاب به‌عنوان نخستین گام کتابخانه‌های مدارس تأیید نشد."
         }
       ],
       "bankCorrectOption": 2,
@@ -18488,17 +18518,22 @@
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "شناسایی ناشران آگاه به مخاطب و نیازهای جامعه در منابع هم‌موضوع بازیابی‌شده با این صورت‌بندی مستقیم تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: دسته‌بندی چهارگانهٔ ناشران با گزینهٔ «با ارزش» در منابع بازشدنی تأیید نشد و دسته‌بندی رایج متفاوت است.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
+      "latestBatch": "exp-2026-12-18-publishing-04a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
+        "exp-2026-12-14-publishing-03a",
+        "exp-2026-12-18-publishing-04a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-publishing-03a",
           "reason": "شناسایی ناشران آگاه به مخاطب و نیازهای جامعه در منابع هم‌موضوع بازیابی‌شده با این صورت‌بندی مستقیم تأیید نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-publishing-04a",
+          "reason": "نبود شاهد منبع: دسته‌بندی چهارگانهٔ ناشران با گزینهٔ «با ارزش» در منابع بازشدنی تأیید نشد و دسته‌بندی رایج متفاوت است."
         }
       ],
       "bankCorrectOption": 1,
@@ -18720,13 +18755,14 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد.",
+      "reason": "نبود شاهد منبع: فناوری تخلیه و بارگیری و مقررات‌زدایی هر دو در منبع آمده، اما منابع دیگر توسعهٔ حمل بین‌وجهی را بیشتر به کانتینری‌سازی و هزینه نسبت می‌دهند و برتری یکتا برای گزینهٔ سوم تأیید نشد.",
       "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "escalationCount": 2,
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -18736,36 +18772,13 @@
         {
           "batch": "exp-2026-12-18-transportation-03a",
           "reason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "نبود شاهد منبع: فناوری تخلیه و بارگیری و مقررات‌زدایی هر دو در منبع آمده، اما منابع دیگر توسعهٔ حمل بین‌وجهی را بیشتر به کانتینری‌سازی و هزینه نسبت می‌دهند و برتری یکتا برای گزینهٔ سوم تأیید نشد."
         }
       ],
       "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1394.264",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
-      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-02a",
-          "reason": "دههٔ Hubbing Effect textbook-specific است و صفحهٔ هم‌موضوعی که بازهٔ ۱۹۸۰ تا ۱۹۹۰ را صریح تأیید کند یافت نشد."
-        },
-        {
-          "batch": "exp-2026-12-18-transportation-03a",
-          "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Hubbing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -18795,14 +18808,15 @@
       "id": "q.k1395.270",
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: شواهد تاریخی توسعهٔ کانال‌های هلند را به پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: شواهد تاریخی توسعهٔ کانال‌های هلند را پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد.",
       "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "escalationCount": 2,
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -18812,36 +18826,13 @@
         {
           "batch": "exp-2026-12-18-transportation-03a",
           "reason": "نبود شاهد منبع: شواهد تاریخی توسعهٔ کانال‌های هلند را به پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "ناسازگاری کلید رسمی: شواهد تاریخی توسعهٔ کانال‌های هلند را پیش از قرن هجدهم می‌رسانند و آغاز اواخر قرن هجدهم در هلند و انگلستان تأیید یکتا نشد."
         }
       ],
       "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1395.271",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد.",
-      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-02a",
-          "reason": "دههٔ Bypassing Effect textbook-specific است و صفحهٔ هم‌موضوعی که بازهٔ ۱۹۴۰ تا ۱۹۵۰ را صریح تأیید کند یافت نشد."
-        },
-        {
-          "batch": "exp-2026-12-18-transportation-03a",
-          "reason": "نبود شاهد منبع: بازهٔ دهه‌های <bdi>Bypassing Effect</bdi> در منابع قابل‌بازکردنی تأیید نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -18850,13 +18841,14 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست.",
+      "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی با نیروی محرکهٔ مکانیکی جان فیچ روی دلاویر در سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ با شاهد تاریخی هم‌خوان نیست.",
       "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "escalationCount": 2,
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-14-transportation-02a",
-        "exp-2026-12-18-transportation-03a"
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -18866,6 +18858,10 @@
         {
           "batch": "exp-2026-12-18-transportation-03a",
           "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی با نیروی محرکهٔ مکانیکی جان فیچ روی دلاویر در سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ با شاهد تاریخی هم‌خوان نیست."
         }
       ],
       "bankCorrectOption": 1,
@@ -18903,13 +18899,14 @@
       "id": "q.k1397.257",
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "عدد آموزشی افزوده‌شده به آبراه‌های قابل دریانوردی انگلستان در بازهٔ سال‌های هزار و هشتصد و سی تا هزار و هشتصد و پنجاه از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ دوم یعنی دو هزار و دویست و پنجاه مایل را می‌دهد درحالی‌که بدون متن مرجع دوره در بسته نمی‌توان این عدد تاریخی مشخص را از گزینه‌های نزدیک متمایز کرد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-03a",
-      "escalationCount": 2,
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: داده‌های تاریخی رشد آبراه‌های انگلستان در ۱۸۳۰ تا ۱۸۵۰ را حدود ۲۳۸ کیلومتر (حدود ۱۴۸ مایل) نشان می‌دهد نه ۲۲۵۰ مایل.",
+      "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 3,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-03a"
+        "exp-2026-12-14-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -18919,6 +18916,10 @@
         {
           "batch": "exp-2026-12-14-transportation-03a",
           "reason": "unspecified"
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "ناسازگاری عددی: داده‌های تاریخی رشد آبراه‌های انگلستان در ۱۸۳۰ تا ۱۸۵۰ را حدود ۲۳۸ کیلومتر (حدود ۱۴۸ مایل) نشان می‌دهد نه ۲۲۵۰ مایل."
         }
       ],
       "bankCorrectOption": 2,
@@ -18930,12 +18931,13 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "عدد آموزشی طول بلندترین خط لولهٔ انتقال مواد نفتی و مبدأ و مقصد آن از منبع موضوعی بسته به‌طور یکتا اثبات نمی‌شود و کلید رسمی گزینهٔ اول یعنی مسیر روسیه به اروپای غربی را می‌دهد درحالی‌که طول‌های ثبت‌شدهٔ خطوط اصلی نفت با این عدد و مسیر یکسان نیستند و بدون متن مرجع دوره در بسته نمی‌توان پاسخ را قطعی کرد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-03a",
-      "escalationCount": 2,
+      "reason": "ناسازگاری عددی: طول خط لولهٔ دروژبا در منبع بهره‌بردار ۵۱۰۰ کیلومتر است و رقم ۹۳۴۴ کیلومتر تأیید نشد.",
+      "note": "کلید رسمی گزینهٔ یکم است و ردیف نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 3,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-03a"
+        "exp-2026-12-14-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -18945,6 +18947,10 @@
         {
           "batch": "exp-2026-12-14-transportation-03a",
           "reason": "unspecified"
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "ناسازگاری عددی: طول خط لولهٔ دروژبا در منبع بهره‌بردار ۵۱۰۰ کیلومتر است و رقم ۹۳۴۴ کیلومتر تأیید نشد."
         }
       ],
       "bankCorrectOption": 1,
@@ -18956,13 +18962,14 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: تعریف «کالای بسیار سنگین با گرمایش ثابت» برای کرئوزوت فقط در فایل بسته در دسترس بود و صفحهٔ HTML قابل‌بازکردنی نداشت.",
+      "reason": "نبود شاهد منبع: گرمایش ثابت کرئوزوت در شاهد حقوقی آمده اما صفحهٔ HTML قابل‌بازکردنی نبود و ویژگی «بسیار سنگین» نیز با تعبیر منبع هم‌خوان نبود.",
       "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "escalationCount": 3,
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 4,
       "sourceBatches": [
         "exp-2026-12-14-transportation-04a",
-        "exp-2026-12-18-transportation-03a"
+        "exp-2026-12-18-transportation-03a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -18976,40 +18983,13 @@
         {
           "batch": "exp-2026-12-18-transportation-03a",
           "reason": "نبود شاهد منبع: تعریف «کالای بسیار سنگین با گرمایش ثابت» برای کرئوزوت فقط در فایل بسته در دسترس بود و صفحهٔ HTML قابل‌بازکردنی نداشت."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "نبود شاهد منبع: گرمایش ثابت کرئوزوت در شاهد حقوقی آمده اما صفحهٔ HTML قابل‌بازکردنی نبود و ویژگی «بسیار سنگین» نیز با تعبیر منبع هم‌خوان نبود."
         }
       ],
       "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.253",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد.",
-      "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
-      "latestBatch": "exp-2026-12-18-transportation-03a",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a",
-        "exp-2026-12-18-transportation-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "کلید رسمی گزینهٔ سوم یعنی کامپیوتر بارگیری کالا را می‌دهد اما صفحهٔ واقعی لودیکاتور یافت نشد و هیچ URL هم‌موضوعی در پول مرجع برای ابزار بارگیری کشتی وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "unspecified"
-        },
-        {
-          "batch": "exp-2026-12-18-transportation-03a",
-          "reason": "نبود شاهد منبع: تعریف لودیکاتور به‌عنوان کامپیوتر بارگیری کالا فقط در فایل بسته و منبع محدود در دسترس بود و صفحهٔ HTML قابل‌بازکردنی یافت نشد."
-        }
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -19018,12 +18998,13 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "کلید رسمی گزینهٔ چهارم یعنی بلندکردن کالای سنگین با جرثقیل کشتی را می‌دهد اما هیچ صفحهٔ هم‌موضوعی برای کشش جانبی در پول مرجع و صفحهٔ واقعی بازیابی‌شده‌ای یافت نشد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "escalationCount": 2,
+      "reason": "نبود شاهد منبع: تعریف اصطلاح کشش جانبی فقط در بازنشر HTML کتاب درسی در دسترس بود که برای ابزار بررسی با خطای ۴۰۳ باز نشد.",
+      "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 3,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
+        "exp-2026-12-14-transportation-04a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -19033,113 +19014,13 @@
         {
           "batch": "exp-2026-12-14-transportation-04a",
           "reason": "unspecified"
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "نبود شاهد منبع: تعریف اصطلاح کشش جانبی فقط در بازنشر HTML کتاب درسی در دسترس بود که برای ابزار بررسی با خطای ۴۰۳ باز نشد."
         }
       ],
       "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.257",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "کلید رسمی گزینهٔ چهارم یعنی ۱۲۵ درصد را می‌دهد اما صفحهٔ واقعی مولد گاز خنثی ظرفیت تزریق را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع این عدد مقرراتی را پشتیبانی نمی‌کند؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "کلید رسمی گزینهٔ چهارم یعنی ۱۲۵ درصد را می‌دهد اما صفحهٔ واقعی مولد گاز خنثی ظرفیت تزریق را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع این عدد مقرراتی را پشتیبانی نمی‌کند؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "unspecified"
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.258",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "کلید رسمی گزینهٔ سوم یعنی ۲۰ درصد را می‌دهد اما صفحهٔ واقعی نفتکش طول هر مخزن به‌صورت درصدی از طول کشتی را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "کلید رسمی گزینهٔ سوم یعنی ۲۰ درصد را می‌دهد اما صفحهٔ واقعی نفتکش طول هر مخزن به‌صورت درصدی از طول کشتی را بیان نمی‌کند و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "unspecified"
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.259",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "کلید رسمی گزینهٔ یکم یعنی دو جرثقیل هم‌زمان را می‌دهد اما صفحهٔ واقعی بلندکردن tandem یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "کلید رسمی گزینهٔ یکم یعنی دو جرثقیل هم‌زمان را می‌دهد اما صفحهٔ واقعی بلندکردن tandem یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "unspecified"
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1399.260",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "کلید رسمی گزینهٔ سوم یعنی آب توازن و کالاهای دیگر را می‌دهد اما صفحهٔ واقعی مخزن عمیق یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-04a",
-      "escalationCount": 2,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-04a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "کلید رسمی گزینهٔ سوم یعنی آب توازن و کالاهای دیگر را می‌دهد اما صفحهٔ واقعی مخزن عمیق یافت نشد و هیچ URL هم‌موضوعی در پول مرجع وجود ندارد؛ بدون منبع هم‌موضوع ردیف نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-transportation-04a",
-          "reason": "unspecified"
-        }
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -19148,13 +19029,14 @@
       "subject": "transportation",
       "auditStatus": "explanation_missing",
       "category": "نبود شاهد منبع",
-      "reason": "فرمول LBD/10 در متن سؤال بدون تعریف روشن متغیرها آمده و منبع بازشدهٔ مستقیم برای همین رابطه پیدا نشد. منابع یافت‌شده رابطهٔ 0.9 LBD برای بیشینهٔ وزن انبار پایینی را نشان می‌دهند، اما آن را نمی‌توان بدون حدس به LBD/10 و گزینهٔ ۲ پیوند داد. برای نوشتن توضیح قطعی به متن کتاب حمل‌ونقل یا منبع فارسی همین فرمول نیاز است.",
-      "note": null,
-      "latestBatch": "exp-2026-12-13-phase2-mix-01",
-      "escalationCount": 2,
+      "reason": "نبود شاهد منبع: فرمول LBD/10 در منابع بازشدنی دریایی یافت نشد و فرمول‌های محدودیت بار انبار پایین متفاوت‌اند.",
+      "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 3,
       "sourceBatches": [
         "exp-2026-12-12-laneB-missing-01",
-        "exp-2026-12-13-phase2-mix-01"
+        "exp-2026-12-13-phase2-mix-01",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
@@ -19164,6 +19046,10 @@
         {
           "batch": "exp-2026-12-13-phase2-mix-01",
           "reason": "فرمول LBD/10 در متن سؤال بدون تعریف روشن متغیرها آمده و منبع بازشدهٔ مستقیم برای همین رابطه پیدا نشد. منابع یافت‌شده رابطهٔ 0.9 LBD برای بیشینهٔ وزن انبار پایینی را نشان می‌دهند، اما آن را نمی‌توان بدون حدس به LBD/10 و گزینهٔ ۲ پیوند داد. برای نوشتن توضیح قطعی به متن کتاب حمل‌ونقل یا منبع فارسی همین فرمول نیاز است."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "نبود شاهد منبع: فرمول LBD/10 در منابع بازشدنی دریایی یافت نشد و فرمول‌های محدودیت بار انبار پایین متفاوت‌اند."
         }
       ],
       "bankCorrectOption": 2,
@@ -19211,28 +19097,6 @@
         }
       ],
       "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1401.260",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "عدد آستانهٔ مناسب بودن حمل دریایی عدد کتاب درسی است؛ هیچ منبع موضوعی مخزن آن را تأیید نمی‌کند و حل کور آن را ثابت نکرد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-05a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-05a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-05a",
-          "reason": "عدد آستانهٔ مناسب بودن حمل دریایی عدد کتاب درسی است؛ هیچ منبع موضوعی مخزن آن را تأیید نمی‌کند و حل کور آن را ثابت نکرد."
-        }
-      ],
-      "bankCorrectOption": 1,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -19285,17 +19149,22 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "عبارت لاتین طناب در منابع عمومی دریایی تعریف استاندارد و قابل جست‌وجوی روشنی ندارد؛ هیچ منبع موضوعی مخزن آن را تعریف نکرد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-06a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: تعریف طناب کیلندو فقط در کتاب درسی و بازنشر HTML با خطای ۴۰۳ در دسترس بود و ویژگی «ضد گره خوردن» نیز در منبع نیامده است.",
+      "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-06a"
+        "exp-2026-12-14-transportation-06a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-06a",
           "reason": "عبارت لاتین طناب در منابع عمومی دریایی تعریف استاندارد و قابل جست‌وجوی روشنی ندارد؛ هیچ منبع موضوعی مخزن آن را تعریف نکرد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "نبود شاهد منبع: تعریف طناب کیلندو فقط در کتاب درسی و بازنشر HTML با خطای ۴۰۳ در دسترس بود و ویژگی «ضد گره خوردن» نیز در منبع نیامده است."
         }
       ],
       "bankCorrectOption": 4,
@@ -19343,28 +19212,6 @@
         }
       ],
       "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1402.249",
-      "subject": "transportation",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "تعریف دقیق مرجع، هر عرشهٔ در معرض هوا را شامل می‌شود و الزاماً بالاترین عرشه نیست؛ کلید با تعریف دقیق قابل اثبات قطعی نیست.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-06a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-transportation-06a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-transportation-06a",
-          "reason": "تعریف دقیق مرجع، هر عرشهٔ در معرض هوا را شامل می‌شود و الزاماً بالاترین عرشه نیست؛ کلید با تعریف دقیق قابل اثبات قطعی نیست."
-        }
-      ],
-      "bankCorrectOption": 4,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -19461,17 +19308,22 @@
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
       "category": "نبود شاهد منبع",
-      "reason": "معنای گواهی فضاها در بارگیری کالاهای یخچالی اصطلاح عملیاتی کتاب درسی است و منبع موضوعی مخزن آن را تعریف نمی‌کند؛ حل کور آن را ثابت نکرد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-transportation-06a",
-      "escalationCount": 1,
+      "reason": "نبود شاهد منبع: اصطلاح «گواهی فضاها» در منابع بازشدنی تعریف نشد و شاهد موجود فقط بازرسی مستقل انبارهای تمیز پیش از بارگیری را توصیف می‌کند.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
+      "latestBatch": "exp-2026-12-18-transportation-04a",
+      "escalationCount": 2,
       "sourceBatches": [
-        "exp-2026-12-14-transportation-06a"
+        "exp-2026-12-14-transportation-06a",
+        "exp-2026-12-18-transportation-04a"
       ],
       "history": [
         {
           "batch": "exp-2026-12-14-transportation-06a",
           "reason": "معنای گواهی فضاها در بارگیری کالاهای یخچالی اصطلاح عملیاتی کتاب درسی است و منبع موضوعی مخزن آن را تعریف نمی‌کند؛ حل کور آن را ثابت نکرد."
+        },
+        {
+          "batch": "exp-2026-12-18-transportation-04a",
+          "reason": "نبود شاهد منبع: اصطلاح «گواهی فضاها» در منابع بازشدنی تعریف نشد و شاهد موجود فقط بازرسی مستقل انبارهای تمیز پیش از بارگیری را توصیف می‌کند."
         }
       ],
       "bankCorrectOption": 1,
