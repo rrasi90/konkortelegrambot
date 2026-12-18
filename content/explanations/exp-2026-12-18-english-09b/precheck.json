@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-18T01:54:58.908Z",
+  "draftRows": 9,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 6014,
+  "urlResults": [
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/favorable",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20745,
+      "title": "FAVORABLE | English meaning - Cambridge Dictionary"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Agreement_in_the_English_language",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 57464,
+      "title": "Agreement (linguistics) - Wikipedia"
+    },
+    {
+      "url": "https://en.wiktionary.org/wiki/although",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 31185,
+      "title": "although - Wiktionary, the free dictionary"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simple_past",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 20344,
+      "title": "Simple past - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Noun_phrase",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36585,
+      "title": "Noun phrase - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_behavior",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 74476,
+      "title": "Organizational behavior - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Person%E2%80%93environment_fit",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 75737,
+      "title": "Person–environment fit - Wikipedia"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/assessment",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 25341,
+      "title": "ASSESSMENT | English meaning - Cambridge Dictionary"
+    }
+  ]
+}
