@@ -113,7 +113,7 @@ const countBy = (rows, keyFn) => {
   return Object.fromEntries(Object.entries(out).sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0]))));
 };
 
-const adjudicationItems = openEnriched.filter((row) => row.requiresOwnerDecision);
+const adjudicationItems = openEnriched.filter((row) => row.route !== 'source_research');
 const recoveryItems = openEnriched.filter((row) => row.route === 'content_recovery');
 const sourceGapItems = openEnriched.filter((row) => row.route === 'source_research');
 
@@ -129,6 +129,8 @@ const adjudicationDoc = {
     unique: adjudicationItems.length,
     byCategory: countBy(adjudicationItems, 'category'),
     bySubject: countBy(adjudicationItems, 'subject'),
+    requiresOwnerDecision: adjudicationItems.filter((row) => row.requiresOwnerDecision).length,
+    contentRecovery: adjudicationItems.filter((row) => row.route === 'content_recovery').length,
     quarantineCandidates: adjudicationItems.filter((row) => row.quarantineCandidate).length,
     missingReason: adjudicationItems.filter((row) => !row.reason).length,
   },
