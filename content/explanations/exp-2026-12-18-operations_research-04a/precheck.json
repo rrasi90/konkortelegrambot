@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-18T16:35:54.075Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 12533,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Data_envelopment_analysis",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 33316,
+      "title": "Data envelopment analysis - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/M/M/1_queue",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 35156,
+      "title": "M/M/1 queue - Wikipedia"
+    }
+  ]
+}

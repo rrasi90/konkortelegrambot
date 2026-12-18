@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-18T16:35:29.295Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 13162,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_regression",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 87586,
+      "title": "Linear regression - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/External_validity",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39905,
+      "title": "External validity - Wikipedia"
+    }
+  ]
+}
