@@ -1,10 +1,10 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:04:02.013Z",
+  "generatedAt": "2026-12-18T23:04:04.513Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 528,
-    "closedByApplied": 463,
+    "uniqueClosed": 531,
+    "closedByApplied": 466,
     "closedByAuditComplete": 65,
     "escalationBatches": 469
   },
@@ -1142,6 +1142,28 @@
       "reason": "با کاهش ۱۱ میلیون ریالی موجودی، خرید ۷۱۴ و با کاهش ۵ میلیون ریالی پرداختنی، وجه نقد پرداختی ۷۱۹ میلیون ریال می‌شود. کلید گزینهٔ سه یعنی ۷۳۱ میلیون ریال با محاسبه نمی‌خواند."
     },
     {
+      "id": "q.k1393.237",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-02a"
+      ],
+      "reason": "مراد دقیق گزینهٔ مونتاژ در برابر لی‌اوت‌بندی به اصطلاح‌نامهٔ فارسی آماده‌سازی کتاب وابسته است و منبع موضوعی کافی در استخر نیست؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1393.246",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-02a"
+      ],
+      "reason": "نام و ماهیت جایزهٔ جهانی کتاب سال جمهوری اسلامی ایران نیازمند منبع ایرانی رسمی است و منبع موضوعی کافی در استخر نیست؛ ردیف نوشته نشد."
+    },
+    {
       "id": "q.k1393.251",
       "subject": "transportation",
       "auditStatus": "explanation_insufficient",
@@ -1519,6 +1541,17 @@
         "exp-2026-12-14-accounting-03a"
       ],
       "reason": "حل کور اثر خالص بر حقوق صاحبان سهام را ۱۰۳ میلیون ریال بیشتر نشان می‌دهد (فروش کمتر ثبت‌شده ۹ کمتر، حقوق ثبت‌نشده ۱۲ بیشتر، سهام در درآمد ۱۰۰ بیشتر)، در حالی که کلید گزینهٔ یکم با ۳ بیشتر را برگزیده است."
+    },
+    {
+      "id": "q.k1394.248",
+      "subject": "publishing",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-publishing-03a",
+      "escalationBatches": [
+        "exp-2026-12-14-publishing-03a"
+      ],
+      "reason": "برتری سرعت خشک شدن مرکب بر خوش‌رنگی و براق بودن و شفافیت در پرسش، از منبع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
     },
     {
       "id": "q.k1394.265",

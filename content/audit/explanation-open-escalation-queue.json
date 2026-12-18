@@ -1,12 +1,12 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T23:04:02.013Z",
+  "generatedAt": "2026-12-18T23:04:04.513Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 760,
+    "openUnique": 757,
     "escalationBatches": 469,
     "byCategory": {
-      "نبود شاهد منبع": 214,
+      "نبود شاهد منبع": 211,
       "ناسازگاری عددی": 191,
       "ناسازگاری کلید": 130,
       "ابهام صورت سؤال": 107,
@@ -25,9 +25,9 @@
       "financial_management": 26,
       "public_finance": 26,
       "investment_risk": 25,
-      "publishing": 24,
       "management_theories": 21,
       "marketing": 21,
+      "publishing": 21,
       "economics": 20,
       "accounting": 14,
       "phd_aptitude": 14,
@@ -36,7 +36,7 @@
       "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 717,
+      "explanation_insufficient": 714,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -18413,28 +18413,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1393.237",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "مراد دقیق گزینهٔ مونتاژ در برابر لی‌اوت‌بندی به اصطلاح‌نامهٔ فارسی آماده‌سازی کتاب وابسته است و منبع موضوعی کافی در استخر نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-02a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-02a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-02a",
-          "reason": "مراد دقیق گزینهٔ مونتاژ در برابر لی‌اوت‌بندی به اصطلاح‌نامهٔ فارسی آماده‌سازی کتاب وابسته است و منبع موضوعی کافی در استخر نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1393.239",
       "subject": "publishing",
       "auditStatus": "explanation_insufficient",
@@ -18485,28 +18463,6 @@
         }
       ],
       "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1393.246",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نام و ماهیت جایزهٔ جهانی کتاب سال جمهوری اسلامی ایران نیازمند منبع ایرانی رسمی است و منبع موضوعی کافی در استخر نیست؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-02a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-02a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-02a",
-          "reason": "نام و ماهیت جایزهٔ جهانی کتاب سال جمهوری اسلامی ایران نیازمند منبع ایرانی رسمی است و منبع موضوعی کافی در استخر نیست؛ ردیف نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 4,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -18580,28 +18536,6 @@
         {
           "batch": "exp-2026-12-18-publishing-03a",
           "reason": "نبود شاهد منبع: برتری هماهنگی تولیدات علمی بر سایر پیامدهای نظام اطلاع‌رسانی در منبع بازشدنی تأیید نشد."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1394.248",
-      "subject": "publishing",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "برتری سرعت خشک شدن مرکب بر خوش‌رنگی و براق بودن و شفافیت در پرسش، از منبع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-publishing-03a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-publishing-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-publishing-03a",
-          "reason": "برتری سرعت خشک شدن مرکب بر خوش‌رنگی و براق بودن و شفافیت در پرسش، از منبع هم‌موضوع بازیابی‌شده مستقیم تأیید نشد."
         }
       ],
       "bankCorrectOption": 1,
