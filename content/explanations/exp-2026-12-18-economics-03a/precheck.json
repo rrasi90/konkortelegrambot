@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-18T17:42:42.022Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 2165,
+  "urlResults": [
+    {
+      "url": "https://books.core-econ.org/the-economy/macroeconomics/05-macroeconomic-policy-08-government-austerity.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17378,
+      "title": "5.8 Government austerity policy and the paradox of thrift – Macroeconomics"
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/22-4-the-confusion-over-inflation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 240836,
+      "title": "22.4 The Confusion Over Inflation - Principles of Economics 3e | OpenStax"
+    },
+    {
+      "url": "https://books.core-econ.org/the-economy/macroeconomics/03-aggregate-demand-08-government-net-exports.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 17338,
+      "title": "3.8 The multiplier model: Including the government and net exports – Macroeconomics"
+    }
+  ]
+}

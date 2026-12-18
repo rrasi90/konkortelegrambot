@@ -1,12 +1,12 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T17:43:08.271Z",
+  "generatedAt": "2026-12-18T17:43:11.195Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 768,
+    "openUnique": 765,
     "escalationBatches": 466,
     "byCategory": {
-      "نبود شاهد منبع": 228,
+      "نبود شاهد منبع": 225,
       "ناسازگاری عددی": 191,
       "ناسازگاری کلید": 126,
       "ابهام صورت سؤال": 106,
@@ -27,8 +27,8 @@
       "investment_risk": 25,
       "marketing": 24,
       "publishing": 24,
-      "economics": 23,
       "management_theories": 21,
+      "economics": 20,
       "accounting": 16,
       "phd_aptitude": 14,
       "governmental_accounting": 13,
@@ -36,7 +36,7 @@
       "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 725,
+      "explanation_insufficient": 722,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -1569,28 +1569,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1392.216",
-      "subject": "economics",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور با شرط تابعی‌بودن سرمایه‌گذاری از درآمد: در تعادل پس‌انداز برابر سرمایه‌گذاری اقتصاد است و با افزایش میل نهایی به پس‌انداز، درآمد تعادلی و پس‌انداز تعادلی هر دو کاهش می‌یابند. این ترکیب در گزینه‌ها وجود ندارد و گزینهٔ کلیدی (کاهش درآمد و عدم تغییر پس‌انداز) با همین شرط سازگار نیست. سؤال به بازبینی ارجاع شد و ردیفی نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-economics-02a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-economics-02a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-economics-02a",
-          "reason": "حل کور با شرط تابعی‌بودن سرمایه‌گذاری از درآمد: در تعادل پس‌انداز برابر سرمایه‌گذاری اقتصاد است و با افزایش میل نهایی به پس‌انداز، درآمد تعادلی و پس‌انداز تعادلی هر دو کاهش می‌یابند. این ترکیب در گزینه‌ها وجود ندارد و گزینهٔ کلیدی (کاهش درآمد و عدم تغییر پس‌انداز) با همین شرط سازگار نیست. سؤال به بازبینی ارجاع شد و ردیفی نوشته نشد."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1393.86",
       "subject": "economics",
       "auditStatus": "explanation_insufficient",
@@ -1653,28 +1631,6 @@
         }
       ],
       "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1394.100",
-      "subject": "economics",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "دو گزاره می‌توانند مدعی نامربوط بودن با هزینهٔ تورم باشند: اولی سطح بالای قیمت را با تورم بالا خلط می‌کند و دومی همراهی همیشگی تورم بالا با نوسان شدید قیمت اسمی را مطلق بیان می‌کند. بدون متن مرجع مرجع، انتخاب قطعی میان آن‌ها هم‌ارز حدس است.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-economics-03a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-economics-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-economics-03a",
-          "reason": "دو گزاره می‌توانند مدعی نامربوط بودن با هزینهٔ تورم باشند: اولی سطح بالای قیمت را با تورم بالا خلط می‌کند و دومی همراهی همیشگی تورم بالا با نوسان شدید قیمت اسمی را مطلق بیان می‌کند. بدون متن مرجع مرجع، انتخاب قطعی میان آن‌ها هم‌ارز حدس است."
-        }
-      ],
-      "bankCorrectOption": 1,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -1986,28 +1942,6 @@
         }
       ],
       "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1403.100",
-      "subject": "economics",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "با توابع استخراج‌شدهٔ مصرف و مالیات ضریب تکاثری صادرات ساده برابر ۱ تقسیم بر ۱ منهای ۰/۸ ضربدر ۰/۹۵ یعنی ۲۵/۶ به دست می‌آید و با گزینهٔ کلید رسمی ۴/۱۷ نمی‌خواند. صورت استخراج‌شده همچنین اقلام سرمایه‌گذاری و صادرات و واردات را روشن نمی‌کند.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-economics-06a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-economics-06a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-economics-06a",
-          "reason": "با توابع استخراج‌شدهٔ مصرف و مالیات ضریب تکاثری صادرات ساده برابر ۱ تقسیم بر ۱ منهای ۰/۸ ضربدر ۰/۹۵ یعنی ۲۵/۶ به دست می‌آید و با گزینهٔ کلید رسمی ۴/۱۷ نمی‌خواند. صورت استخراج‌شده همچنین اقلام سرمایه‌گذاری و صادرات و واردات را روشن نمی‌کند."
-        }
-      ],
-      "bankCorrectOption": 1,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
