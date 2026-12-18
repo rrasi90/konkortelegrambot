@@ -1,14 +1,14 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T17:13:26.347Z",
+  "generatedAt": "2026-12-18T17:14:58.454Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 786,
-    "escalationBatches": 460,
+    "openUnique": 780,
+    "escalationBatches": 461,
     "byCategory": {
-      "نبود شاهد منبع": 252,
+      "نبود شاهد منبع": 245,
       "ناسازگاری عددی": 188,
-      "ناسازگاری کلید": 124,
+      "ناسازگاری کلید": 125,
       "ابهام صورت سؤال": 106,
       "شکل یا جدول": 99,
       "متن یا گزینهٔ بریده": 17
@@ -30,13 +30,13 @@
       "economics": 23,
       "management_theories": 21,
       "accounting": 16,
-      "english": 15,
       "phd_aptitude": 14,
       "governmental_accounting": 13,
+      "english": 9,
       "human_resources": 9
     },
     "byAuditStatus": {
-      "explanation_insufficient": 743,
+      "explanation_insufficient": 737,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -2353,150 +2353,19 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1400.25",
-      "subject": "english",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-english-09a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-english-09a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-english-09a",
-          "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1400.26",
-      "subject": "english",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-english-09a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-english-09a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-english-09a",
-          "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1400.27",
-      "subject": "english",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-english-09a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-english-09a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-english-09a",
-          "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1400.28",
-      "subject": "english",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-english-09a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-english-09a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-english-09a",
-          "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
-        }
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1400.29",
-      "subject": "english",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-english-09a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-english-09a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-english-09a",
-          "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
-        }
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1400.30",
-      "subject": "english",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-english-09a",
-      "escalationCount": 1,
-      "sourceBatches": [
-        "exp-2026-12-14-english-09a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-14-english-09a",
-          "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
-        }
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.phd2162.1404.920A.10",
       "subject": "english",
       "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "حل کور گزینهٔ سوم یعنی must have را تأیید می‌کند، زیرا must have برای استنتاج گذشته با اطمینان بالا به کار می‌رود و جمله با نتیجه‌گیری قطعی پایان می‌یابد، اما منبع دسته کاربرد must have در استنتاج گذشته را direct پشتیبانی نمی‌کند و کلید با وضعیت transcribed_pending_key_review ثبت شده است؛ ردیف نوشته نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-english-14c",
-      "escalationCount": 3,
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: کلید رسمی گزینهٔ سوم یعنی would be را برگزیده است، اما ساختار جمله با must have compelled کامل می‌شود و would be compelled با مفعول Jack ساختار دستوری درستی نمی‌سازد.",
+      "note": "حل مستقل با کلید رسمی هم‌خوان نیست و ردیف با کلید حدسی نوشته نشد.",
+      "latestBatch": "exp-2026-12-18-english-12a",
+      "escalationCount": 4,
       "sourceBatches": [
         "exp-2026-12-14-english-14a",
         "exp-2026-12-14-english-14b",
-        "exp-2026-12-14-english-14c"
+        "exp-2026-12-14-english-14c",
+        "exp-2026-12-18-english-12a"
       ],
       "history": [
         {
@@ -2510,6 +2379,10 @@
         {
           "batch": "exp-2026-12-14-english-14c",
           "reason": "حل کور گزینهٔ سوم یعنی must have را تأیید می‌کند، زیرا must have برای استنتاج گذشته با اطمینان بالا به کار می‌رود و جمله با نتیجه‌گیری قطعی پایان می‌یابد، اما منبع دسته کاربرد must have در استنتاج گذشته را direct پشتیبانی نمی‌کند و کلید با وضعیت transcribed_pending_key_review ثبت شده است؛ ردیف نوشته نشد."
+        },
+        {
+          "batch": "exp-2026-12-18-english-12a",
+          "reason": "ناسازگاری کلید رسمی: کلید رسمی گزینهٔ سوم یعنی would be را برگزیده است، اما ساختار جمله با must have compelled کامل می‌شود و would be compelled با مفعول Jack ساختار دستوری درستی نمی‌سازد."
         }
       ],
       "bankCorrectOption": 3,

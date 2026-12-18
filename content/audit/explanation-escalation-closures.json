@@ -1,12 +1,12 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T17:13:26.347Z",
+  "generatedAt": "2026-12-18T17:14:58.454Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 502,
-    "closedByApplied": 437,
+    "uniqueClosed": 508,
+    "closedByApplied": 443,
     "closedByAuditComplete": 65,
-    "escalationBatches": 460
+    "escalationBatches": 461
   },
   "entries": [
     {
@@ -2953,6 +2953,17 @@
       "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
     },
     {
+      "id": "q.k1400.25",
+      "subject": "english",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-english-12a",
+      "escalationBatches": [
+        "exp-2026-12-14-english-09a"
+      ],
+      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
+    },
+    {
       "id": "q.k1400.251",
       "subject": "transportation",
       "auditStatus": "complete",
@@ -2986,6 +2997,28 @@
       "reason": "نقطهٔ انجماد روغن هستهٔ پالم و روغن پالم از جدول مشخصات محمولهٔ تانکری می‌آید و در این اجرا سند مرجع باز نشد. ثبت در دفتر داوری."
     },
     {
+      "id": "q.k1400.26",
+      "subject": "english",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-english-12a",
+      "escalationBatches": [
+        "exp-2026-12-14-english-09a"
+      ],
+      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
+    },
+    {
+      "id": "q.k1400.27",
+      "subject": "english",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-english-12a",
+      "escalationBatches": [
+        "exp-2026-12-14-english-09a"
+      ],
+      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
+    },
+    {
       "id": "q.k1400.273",
       "subject": "business_transportation",
       "auditStatus": "complete",
@@ -3009,6 +3042,17 @@
         "exp-2026-12-14-business_transportation-09c"
       ],
       "reason": "حل کور هر سه مورد است، اما منبع دسته تجارت قاچاق و کانتینر خالی و هزینهٔ زیرساخت حمل کانتینری را یکجا پشتیبانی نمی‌کند؛ ردیف نوشته نشد."
+    },
+    {
+      "id": "q.k1400.28",
+      "subject": "english",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-english-12a",
+      "escalationBatches": [
+        "exp-2026-12-14-english-09a"
+      ],
+      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
     },
     {
       "id": "q.k1400.283",
@@ -3042,6 +3086,28 @@
         "exp-2026-12-12-laneB-missing-01"
       ],
       "reason": "گزینهٔ ۴ با مضمون اثر نظام ارزشی بر مدیریت می‌خواند، اما گزارهٔ «سازمان خرده‌سیستم جامعه است، پس اصول مدیریت تابع نظام ارزشی است» با این صورت در منبع درسی بازشده تأیید نشد؛ ردیف ساخته نشد."
+    },
+    {
+      "id": "q.k1400.29",
+      "subject": "english",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-english-12a",
+      "escalationBatches": [
+        "exp-2026-12-14-english-09a"
+      ],
+      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
+    },
+    {
+      "id": "q.k1400.30",
+      "subject": "english",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-english-12a",
+      "escalationBatches": [
+        "exp-2026-12-14-english-09a"
+      ],
+      "reason": "پاسخ از متن خواندن و استدلال پاراگرافی به‌دست می‌آید و استخر مرجع صفحهٔ موضوعی متناسب با این متن خواندن ندارد؛ نشانی نامرتبط به‌کار نبرده‌ام."
     },
     {
       "id": "q.k1401.117",
