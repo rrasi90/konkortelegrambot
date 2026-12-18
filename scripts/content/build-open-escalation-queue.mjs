@@ -38,6 +38,20 @@ function rowReason(row) {
 
 const isBrokenReason = (reason) => !reason || reason === 'unspecified' || /\?\?/.test(reason);
 
+// دلیل‌های کدگذاری‌شدهٔ قدیمی با متن یادداشت به دلیل فارسی روشن تبدیل می‌شوند.
+const GENERIC_REASON_PREFIXES = {
+  no_topically_fitting_source: 'نبود شاهد منبع:',
+  source_not_sufficiently_specific: 'نبود شاهد منبع:',
+  needs_manual_source: 'نبود شاهد منبع:',
+  key_disagreement: 'ناسازگاری کلید رسمی:',
+};
+function resolveGenericReason(reason, note) {
+  const prefix = GENERIC_REASON_PREFIXES[reason];
+  if (!prefix) return reason;
+  const detail = String(note ?? '').trim();
+  return detail && detail !== '-' ? `${prefix} ${detail}` : `${prefix} شرح دقیق در بستهٔ اصلی ثبت نشده است.`;
+}
+
 const appliedBatches = readJson(path.join(root, 'content/explanations/applied.json')).batches ?? {};
 const appliedBy = new Map();
 for (const [batchId, batch] of Object.entries(appliedBatches)) {
@@ -91,6 +105,7 @@ for (const [id, list] of records) {
   const best = withReason ?? [...list].sort((a, b) => b.batch.localeCompare(a.batch))[0];
   let reason = REASON_OVERRIDES[id] ?? best?.reason ?? 'unspecified';
   const note = list.find((item) => item.note)?.note ?? null;
+  reason = resolveGenericReason(reason, note);
 
   if (appliedBatch || auditStatus === 'complete') {
     if (!appliedBatch) resolvedByAuditOnly += 1;
