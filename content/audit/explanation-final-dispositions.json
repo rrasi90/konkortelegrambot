@@ -1,35 +1,35 @@
 {
   "schema": "explanation-final-dispositions-v1",
-  "generatedAt": "2026-12-18T23:10:10.672Z",
+  "generatedAt": "2026-12-18T23:20:34.861Z",
   "criteria": "هر شناسهٔ پیگیری‌شده یک وضعیت نهایی دارد: توضیح اعمال‌شده، بسته‌شده در ممیزی، یا ارجاع مستند با مسیر روشن. هیچ کلید رسمی با حدس تغییر نمی‌کند.",
   "totals": {
     "trackedIds": 1288,
-    "explainedApplied": 468,
+    "explainedApplied": 477,
     "auditComplete": 65,
-    "closed": 533,
-    "openReferral": 755,
+    "closed": 542,
+    "openReferral": 746,
     "byFinalState": {
-      "adjudication_referral": 755,
-      "explained_applied": 468,
+      "adjudication_referral": 746,
+      "explained_applied": 477,
       "audit_complete": 65
     },
     "byRoute": {
-      "closed": 533,
-      "owner_adjudication": 428,
-      "source_research": 209,
+      "closed": 542,
+      "owner_adjudication": 440,
+      "source_research": 188,
       "content_recovery": 118
     },
     "byCategoryOpen": {
-      "نبود شاهد منبع": 209,
-      "ناسازگاری عددی": 191,
-      "ناسازگاری کلید": 130,
-      "ابهام صورت سؤال": 107,
+      "ناسازگاری عددی": 195,
+      "نبود شاهد منبع": 188,
+      "ناسازگاری کلید": 135,
+      "ابهام صورت سؤال": 110,
       "شکل یا جدول": 101,
       "متن یا گزینهٔ بریده": 17
     },
-    "adjudicationAndRecovery": 664,
-    "sourceResearch": 209,
-    "quarantineCandidates": 332,
+    "adjudicationAndRecovery": 676,
+    "sourceResearch": 188,
+    "quarantineCandidates": 341,
     "emptyReason": 0
   },
   "entries": [
@@ -323,7 +323,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور با نود عبارت زیر ریشه را پس از مربع کامل برابر (x-۲)² به‌علاوهٔ (y+۱/۲)² به‌علاوهٔ ۳/۴ می‌دهد که همیشه بزرگ‌تر از صفر است. پس دامنه همهٔ نقاط صفحه یعنی R² است و گزینهٔ چهارم درست است. کلید رسمی گزینهٔ دوم یعنی R² منهای نقطهٔ (۲، منفی ۱/۲) است که با همیشه مثبت بودن زیر ریشه نمی‌خواند. بدون داوری، حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: زیر ریشه برابر مجموع مربع‌ها به‌علاوه ۰٫۷۵ است و همیشه مثبت است؛ پس دامنه همهٔ صفحه است نه صفحه منهای یک نقطه.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -451,11 +451,11 @@
       "id": "q.k1391.200",
       "subject": "math_stats",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: اندازه نمونه ای که مستقل محاسبه شد ۹۶ نفر است و کلید هم گزینه ۳ است؛ این ردیف با کلید می‌خواند اما چون پیش‌نویس آن از خروجی ایجنت کامل دریافت نشد، برای بازنویسی ارجاع شد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: با فرمول حجم نمونه در سطح ۵ درصد مقدار ۹۶٫۰۴ به دست می‌آید و کمترین حجم صحیح ۹۷ است؛ ۹۶ با گرد کردن معمول نمی‌خواند.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1391.202",
@@ -1190,11 +1190,11 @@
       "id": "q.k1392.161",
       "subject": "math_stats",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: برد g∘f از برد f یعنی [۰,√۳] به دست می‌آید و بازه [۱/۲, ۲^{√۳-۱}] می‌شود که با بازه [۱/۲,۲] گزینه ۴ برابر نیست؛ کلید به تقریب تکیه دارد و تعیین پاسخ قطعی نیاز به منبع دارد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: ناسازگاری کلید رسمی: برد تابع میانی از صفر تا رادیکال ۳ است و برد ترکیب از ۰٫۵ تا حدود ۱٫۶۶ می‌شود؛ کران بالای ۲ در گزینهٔ کلید با محاسبه نمی‌خواند.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1392.163",
@@ -3362,7 +3362,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: نبود منبع متناسب مستقیم: کلید رسمی سازگاری کار با فرد و حفظ محیط‌زیست را ویژگی پارادایم تحول قرن بیستم می‌داند، اما این دسته‌بندی پارادایمی خاص متون آموزشی داخلی است و هیچ صفحهٔ متناسبی در مخزن مرجع برای اثبات این ویژگی یافت نشد؛ حدس زده نشد.",
+      "reason": "نبود شاهد منبع: ترکیب «سازگاری کار با فرد و حفظ محیط زیست» به‌عنوان ویژگی پارادایم تحول کسب‌وکار در منابع بازشدنی به‌طور یکتا تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -3372,7 +3372,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: نبود منبع متناسب مستقیم: کلید رسمی شهروندان با مهارت‌های چندگانه را ویژگی کارکنان قرن بیستم می‌داند، اما این طبقه‌بندی خاص قرن به قرن متون آموزشی داخلی است و هیچ صفحهٔ متناسبی در مخزن مرجع برای اثبات آن یافت نشد؛ حدس زده نشد.",
+      "reason": "نبود شاهد منبع: فهرست ویژگی‌های کارکنان قرن بیستم در منابع بازشدنی تأیید نشد و منابع تاریخی کارمند فوردیست را تخصصی و محدود توصیف می‌کنند.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -3382,7 +3382,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: نبود منبع متناسب مستقیم: کلید رسمی تغییر مالکیت به مباشرت و نظارت را ویژگی موج چهارم کسب‌وکار می‌داند، اما تقسیم‌بندی موج‌ها خاص متون آموزشی داخلی است و هیچ صفحهٔ متناسبی در مخزن مرجع برای اثبات ویژگی موج چهارم یافت نشد؛ حدس زده نشد.",
+      "reason": "نبود شاهد منبع: تغییر مالکیت به مباشرت و نظارت در موج چهارم کسب‌وکار در منابع بازشدنی تأیید یکتا نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -5687,12 +5687,11 @@
     {
       "id": "q.k1398.286",
       "subject": "business_transportation",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: گزارهٔ اینکه یک شیوهٔ حمل‌ونقل به تنهایی باعث رشد اقتصادی کشور شود در استخر مرجع با صفحهٔ مستقیمی پشتیبانی نمی‌شود؛ صفحهٔ حمل‌ونقل فقط نقش مهم حمل‌ونقل در رشد را می‌گوید و انحصار یک شیوه را ثابت نمی‌کند.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "گزارهٔ اینکه یک شیوهٔ حمل‌ونقل به تنهایی باعث رشد اقتصادی کشور شود در استخر مرجع با صفحهٔ مستقیمی پشتیبانی نمی‌شود؛ صفحهٔ حمل‌ونقل فقط نقش مهم حمل‌ونقل در رشد را می‌گوید و انحصار یک شیوه را ثابت نمی‌کند.",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a"
     },
     {
       "id": "q.k1398.292",
@@ -5716,11 +5715,11 @@
       "id": "q.k1398.295",
       "subject": "business_transportation",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: منابع معتبر انتقال صنعت اوراق کشتی را بیشتر به هزینه‌های کار و استانداردهای ضعیف‌تر زیست‌محیطی نسبت می‌دهند و شاهد قطعی برای «ملاحظات زیست‌محیطی» به‌عنوان دلیل اصلی پیدا نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: منابع معتبر جابه‌جایی صنعت اوراق کشتی را بیشتر به هزینه‌های کار و استانداردهای زیست‌محیطی پایین‌تر نسبت می‌دهند و ملاحظات زیست‌محیطی را دلیل اصلی یکتا نمی‌دانند.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1398.31",
@@ -6394,11 +6393,11 @@
       "id": "q.k1399.282",
       "subject": "business_transportation",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور انگیزش درونی را تأیید می‌کند، اما منبع دسته صفات ویژهٔ رهبری و تمایز آن از قدرت منتسب را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: منابع رهبری، نفوذ و ترغیب را جوهرهٔ رهبری می‌دانند و انگیزش درونی را ویژگی تعریف‌کننده یا صفت ویژهٔ رهبری نمی‌دانند.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1399.283",
@@ -7018,7 +7017,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: بازهٔ دمای حمل روغن پالم در منابع معتبر ۳۲ تا ۴۰ درجه سانتی‌گراد است و گزینهٔ ۳۲ تا ۳۹ فقط تقریبی است؛ نشانی HTML قابل‌بازکردن برای همین بازه یافت نشد.",
+      "reason": "نبود شاهد منبع: بازهٔ دمای حمل روغن پالم در منابع معتبر ۳۲ تا ۴۰ درجه است و سند HTML قابل‌بازکردن برای همین بازه یافت نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -7110,7 +7109,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: ترجیح ارتباط شفاهی به‌دلیل پرهزینه بودن تهیهٔ راهنمای سازمان در منابع مستقل تأیید نشد و فقط بخش کلی ترجیح مدیران به ارتباط شفاهی پشتوانه دارد.",
+      "reason": "نبود شاهد منبع: ترجیح ارتباط شفاهی در منابع کلی تأیید می‌شود اما دلیل «پرهزینه بودن تهیه راهنمای سازمان» شاهد مستقیم بازشدنی ندارد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -7439,11 +7438,11 @@
       "id": "q.k1401.266",
       "subject": "business_transportation",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ چهارم یعنی مفاهیم زیربنایی را تأیید می‌کند، زیرا بودجه‌بندی ابزار و معقولیت نسبی فرض و عدم اطمینان وضعیت تصمیم‌اند، اما منبع دسته فنون معین تصمیم‌گیری را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: بودجه‌بندی یک روش و فن رسمی تصمیم‌گیری است و «مفاهیم زیربنایی» فن تصمیم‌گیری نیست؛ کلید رسمی با طبقه‌بندی عمومی هم‌خوان نیست.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1401.267",
@@ -8241,20 +8240,20 @@
       "id": "q.k1402.56",
       "subject": "math_stats",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: منبع مستقیم در استخر نیست: پاسخ نمونه‌گیری محدود جامعه با تصحیح جمعیت متناهی ۱۶ به دست می‌آید و با کلید می‌خواند، اما در referencePool همین بسته منبع موضوعی مستقیم برای توزیع نمونه‌گیری واریانس وجود ندارد؛ حدس زده نشد و منبع نامرتبط گذاشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: با تصحیح جامعهٔ محدود، از میانگین توزیع نمونه‌گیری واریانس ۲۰ و انحراف معیار میانگین ۲ اندازهٔ جامعه ۱۶ به دست می‌آید نه ۵.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1402.58",
       "subject": "math_stats",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: نقایص صورت و منبع: صورت سؤال معلوم یا نامعلوم بودن انحراف معیار جامعه را مشخص نمی‌کند، پس انتخاب میان Z و t قطعی نیست، و در referencePool همین بسته منبع مستقیم آزمون میانگین وجود ندارد.",
-      "requiresOwnerDecision": false,
+      "route": "owner_adjudication",
+      "category": "ابهام صورت سؤال",
+      "reason": "ابهام صورت سؤال: توزیع آمارهٔ آزمون میانگین به دانسته بودن واریانس جامعه وابسته است و صورت سؤال آن را مشخص نمی‌کند؛ کلید توزیع نرمال فقط با فرض واریانس معلوم درست است.",
+      "requiresOwnerDecision": true,
       "quarantineCandidate": false
     },
     {
@@ -8575,11 +8574,11 @@
       "id": "q.k1403.271",
       "subject": "business_transportation",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور میان تحلیل شبکه و راه‌حل‌جویی قیاسی مردد می‌ماند و کلید تحلیل شبکه را می‌خواهد؛ با نبود منبع مستقیم در <bdi>referencePool</bdi> حدس زده نشد و ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: رابطهٔ اجباری میان دو مفهوم بی‌ارتباط به تکنیک رابطهٔ اجباری یا قیاس اجباری مربوط است و تحلیل شبکه تکنیک زمان‌بندی است.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1403.272",
@@ -8606,7 +8605,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور عدالت توزیعی را قطعی نمی‌داند و با انصاف هم می‌تواند خوانده شود؛ منبع مستقیم اصل مربوط در referencePool نیست؛ ردیف نوشته نشد.",
+      "reason": "نبود شاهد منبع: تعریف عدالت توزیعی در منبع معتبر فقط در فایل PDF در دسترس بود و صفحهٔ HTML قابل‌بازکردنی برای همین گزاره یافت نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -8694,12 +8693,11 @@
     {
       "id": "q.k1403.41",
       "subject": "math_stats",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ یکم یعنی معکوس مجموع دو ماتریس را تأیید می‌کند، زیرا عبارت داده‌شده با قانون معکوس حاصل‌ضرب به همان معکوس مجموع فرو می‌کاهد، اما منبع دسته اتحاد ماتریسی معکوس مجموع را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور گزینهٔ یکم یعنی معکوس مجموع دو ماتریس را تأیید می‌کند، زیرا عبارت داده‌شده با قانون معکوس حاصل‌ضرب به همان معکوس مجموع فرو می‌کاهد، اما منبع دسته اتحاد ماتریسی معکوس مجموع را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a"
     },
     {
       "id": "q.k1403.42",
@@ -8965,12 +8963,11 @@
     {
       "id": "q.k1404.262",
       "subject": "business_transportation",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ سوم یعنی اعتماد را تأیید می‌کند اما منبع دسته ویژگی فرهنگ نهادی و انتقال اطلاعات طرفینی را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور گزینهٔ سوم یعنی اعتماد را تأیید می‌کند اما منبع دسته ویژگی فرهنگ نهادی و انتقال اطلاعات طرفینی را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a"
     },
     {
       "id": "q.k1404.263",
@@ -8978,7 +8975,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ یکم یعنی ارزشیابی داخلی را از نظر دامنهٔ برنامه‌ریزی تا کنترل از نظر مفهومی محتمل می‌داند اما منبع دسته این تعریف را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+      "reason": "نبود شاهد منبع: تعریف «ارزشیابی داخلی» با این فهرست وظایف در منابع بازشدنی تأیید نشد و با کنترل مدیریتی هم‌پوشانی دارد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -8997,7 +8994,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ دوم یعنی افشا را تأیید می‌کند اما منبع دسته روش افشای اطلاعات فرستنده برای غلبه بر موانع ارتباطی را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+      "reason": "نبود شاهد منبع: «افشا» به‌عنوان روش غلبه بر موانع ارتباطی در منابع بازشدنی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -9212,12 +9209,11 @@
     {
       "id": "q.k1404.43",
       "subject": "math_stats",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ سوم یعنی [۰/۵, +∞) را تأیید می‌کند، زیرا min باید نامنفی باشد و هر دو شرط x نامنفی و 2x−1 نامنفی باید برقرار باشد تا مینیمم نامنفی شود؛ اما منبع مستقیم دسته دامنهٔ توابع ریشه‌دار را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور گزینهٔ سوم یعنی [۰/۵, +∞) را تأیید می‌کند، زیرا min باید نامنفی باشد و هر دو شرط x نامنفی و 2x−1 نامنفی باید برقرار باشد تا مینیمم نامنفی شود؛ اما منبع مستقیم دسته دامنهٔ توابع ریشه‌دار را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a"
     },
     {
       "id": "q.k1404.44",
@@ -9268,12 +9264,11 @@
     {
       "id": "q.k1404.49",
       "subject": "math_stats",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ دوم یعنی ۲ را تأیید می‌کند، زیرا مشتق نسبت به x در نقطه برابر ۲ و مشتق نسبت به y برابر صفر محاسبه می‌شود؛ اما منبع مستقیم دسته قاعدهٔ مشتق جزئی تابع نمایی را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور گزینهٔ دوم یعنی ۲ را تأیید می‌کند، زیرا مشتق نسبت به x در نقطه برابر ۲ و مشتق نسبت به y برابر صفر محاسبه می‌شود؛ اما منبع مستقیم دسته قاعدهٔ مشتق جزئی تابع نمایی را پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a"
     },
     {
       "id": "q.k1404.50",
@@ -9720,12 +9715,11 @@
     {
       "id": "q.k1405.256",
       "subject": "business_transportation",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ یکم یعنی ایستا را تأیید می‌کند زیرا نبود فناوری جدید رقبا و فشار محدود گروه‌های عمومی نشانهٔ سکون محیط است اما منبع دسته محیط ایستا را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور گزینهٔ یکم یعنی ایستا را تأیید می‌کند زیرا نبود فناوری جدید رقبا و فشار محدود گروه‌های عمومی نشانهٔ سکون محیط است اما منبع دسته محیط ایستا را مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a"
     },
     {
       "id": "q.k1405.257",
@@ -9778,7 +9772,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: منبع معتبر برای تعریف «کالای بسیار سنگین با گرمایش ثابت» کرئوزوت فقط در فایل بسته یافت شد و صفحهٔ HTML قابل‌بازکردنی برای این ویژگی در دسترس نبود.",
+      "reason": "نبود شاهد منبع: گرمایش ثابت کرئوزوت در منبع تأیید شد اما ویژگی «بسیار سنگین» تأیید نشد و صفحهٔ HTML قابل‌بازکردن در دسترس نبود.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -9794,12 +9788,11 @@
     {
       "id": "q.k1405.266",
       "subject": "business_transportation",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور میان تصمیم‌گیری و بسیج منافع برای مهم‌ترین وظیفهٔ مدیر عالی مردد می‌ماند و کلید تصمیم‌گیری را می‌خواهد؛ با نبود منبع مستقیم وظایف مدیر عالی در <bdi>referencePool</bdi> حدس زده نشد و ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور میان تصمیم‌گیری و بسیج منافع برای مهم‌ترین وظیفهٔ مدیر عالی مردد می‌ماند و کلید تصمیم‌گیری را می‌خواهد؛ با نبود منبع مستقیم وظایف مدیر عالی در <bdi>referencePool</bdi> حدس زده نشد و ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-business_transportation-04a"
     },
     {
       "id": "q.k1405.27",
@@ -9823,11 +9816,11 @@
       "id": "q.k1405.276",
       "subject": "business_transportation",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ 3 را برای «نقطه اشتعال کالاهای خطرناک در زیرکلاس 3.2 چند درجه سانتی‌گراد است؟» تأیید می‌کند و با کلید می‌خواند، اما منبع مستقیم موضوعی این مفهوم در <bdi>referencePool</bdi> این دسته نیست و استناد به منبع نامرتبط مجاز نیست؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: زیرکلاس ۳٫۲ نقطهٔ اشتعال از منفی ۱۸ تا ۲۳ درجه دارد و گزینهٔ سوم علامت منفی را ندارد؛ کلید رسمی با تعریف هم‌خوان نیست.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1405.28",
@@ -9882,7 +9875,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: منابع معتبر سهم حمل‌ونقل را معمولاً ۱۰ تا ۱۵ درصد ارزش نهایی کالا می‌دانند و شاهد قابل‌بازکردنی برای رقم ۲۰ درصد به‌عنوان سهم معمول یافت نشد.",
+      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: منابع معتبر سهم حمل‌ونقل از بهای تمام‌شدهٔ کالا را حدود ۱۰ درصد می‌دهند و رقم ۲۰ درصد به‌عنوان قاعدهٔ عمومی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -9989,22 +9982,20 @@
     {
       "id": "q.k1405.50",
       "subject": "math_stats",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور حاصل را ۲ می‌دهد و با کلید می‌خواند، اما منبع مستقیم مشتق جزئی و همگنی در referencePool این دسته نیست؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور حاصل را ۲ می‌دهد و با کلید می‌خواند، اما منبع مستقیم مشتق جزئی و همگنی در referencePool این دسته نیست؛ ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a"
     },
     {
       "id": "q.k1405.51",
       "subject": "math_stats",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور ضریب چولگی ۱/۵ می‌دهد و با کلید می‌خواند، اما منبع مستقیم ضریب چولگی پیرسن در referencePool نیست؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل کور ضریب چولگی ۱/۵ می‌دهد و با کلید می‌خواند، اما منبع مستقیم ضریب چولگی پیرسن در referencePool نیست؛ ردیف نوشته نشد.",
+      "appliedBatch": "exp-2026-12-18-math_stats-04a"
     },
     {
       "id": "q.k1405.52",
@@ -10040,10 +10031,10 @@
       "id": "q.k1405.57",
       "subject": "math_stats",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور میانگین توزیع نمونه‌گیری واریانس را ۵ می‌دهد و با کلید می‌خواند، اما منبع مستقیم توزیع نمونه‌گیری واریانس در referencePool نیست؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
+      "route": "owner_adjudication",
+      "category": "ابهام صورت سؤال",
+      "reason": "ابهام صورت سؤال: روش نمونه‌گیری با جایگذاری یا بدون جایگذاری مشخص نیست؛ با نمونه‌گیری بدون جایگذاری امید واریانس ۵ و با جایگذاری ۴ است.",
+      "requiresOwnerDecision": true,
       "quarantineCandidate": false
     },
     {
@@ -10634,11 +10625,11 @@
       "id": "q.phd2162.1401.125D.11",
       "subject": "math_stats",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: محاسبهٔ مستقل واریانس جامعه برابر شش و واریانس توزیع نمونه‌گیری میانگین نمونه‌های چهارتایی با جایگذاری برابر شش تقسیم بر چهار، یعنی یک و نیم است، اما مقدار یک و نیم در گزینه‌ها وجود ندارد و گزینهٔ دوم کلید با محاسبه ناسازگار است.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری عددی",
+      "reason": "ناسازگاری عددی: واریانس جامعه ۶ و واریانس میانگین نمونهٔ ۴تایی با جایگذاری ۱٫۵ است و هیچ گزینه‌ای این عدد را ندارد.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.phd2162.1401.125D.14",
@@ -10646,7 +10637,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: با سه تیمار و دوازده مشاهده، درجهٔ آزادی صورت دو و درجهٔ آزادی مخرج نه است، اما جفت دو و نه در گزینه‌ها وجود ندارد و گزینهٔ یکم کلید با محاسبه ناسازگار است.",
+      "reason": "نبود شاهد منبع: ناسازگاری عددی: در تحلیل واریانس یک‌عامله با ۳ تیمار و ۴ مشاهده، درجه‌های آزادی صورت و مخرج ۲ و ۹ است و هیچ گزینه‌ای ۹-۲ ندارد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -12101,7 +12092,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: نقص گزینه‌ها: برای ۳ تیمار و ۱۲ مشاهده درجهٔ آزادی صورت ۲ و مخرج ۹ است، اما هیچ گزینه‌ای ترکیب ۲ و ۹ را ندارد و کلید گزینهٔ یکم (۱۰-۲) با محاسبه نمی‌خواند.",
+      "reason": "نبود شاهد منبع: ناسازگاری عددی: در تحلیل واریانس یک‌عامله با ۳ تیمار و ۴ مشاهده، درجه‌های آزادی صورت و مخرج ۲ و ۹ است و هیچ گزینه‌ای ۹-۲ ندارد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -12336,10 +12327,10 @@
       "id": "q.phd2169.1402.332F.5",
       "subject": "math_stats",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور گزینهٔ یکم را نادرست می‌داند و کلید گزینهٔ یکم است، اما منبع دسته تعریف توان آزمون و خطای نوع دوم را به‌صورت مستقیم پشتیبانی نمی‌کند؛ ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
+      "route": "owner_adjudication",
+      "category": "ابهام صورت سؤال",
+      "reason": "ابهام صورت سؤال: گزینهٔ چهارم نیز مانند گزینهٔ یکم نادرست است، چون احتمال پذیرش فرض صفر وقتی فرض مقابل نادرست است به سطح اطمینان مربوط است نه فاصلهٔ اطمینان.",
+      "requiresOwnerDecision": true,
       "quarantineCandidate": false
     },
     {

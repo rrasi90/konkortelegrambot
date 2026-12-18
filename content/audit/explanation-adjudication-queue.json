@@ -1,26 +1,26 @@
 {
   "schema": "explanation-adjudication-queue-v1",
-  "generatedAt": "2026-12-18T23:10:10.672Z",
+  "generatedAt": "2026-12-18T23:20:34.861Z",
   "criteria": "موارد داوری جدا از کمبود منبع نگه داشته می‌شوند: هر شناسهٔ پیگیری‌شده یک وضعیت نهایی دارد: توضیح اعمال‌شده، بسته‌شده در ممیزی، یا ارجاع مستند با مسیر روشن. هیچ کلید رسمی با حدس تغییر نمی‌کند.",
   "totals": {
-    "unique": 546,
+    "unique": 558,
     "byCategory": {
-      "ناسازگاری عددی": 191,
-      "ناسازگاری کلید": 130,
-      "ابهام صورت سؤال": 107,
+      "ناسازگاری عددی": 195,
+      "ناسازگاری کلید": 135,
+      "ابهام صورت سؤال": 110,
       "شکل یا جدول": 101,
       "متن یا گزینهٔ بریده": 17
     },
     "bySubject": {
-      "math_stats": 165,
+      "math_stats": 172,
       "operations_research": 73,
       "production": 44,
       "phd_specialized": 33,
       "financial_management": 25,
       "investment_risk": 23,
+      "business_transportation": 21,
       "economics": 20,
       "transportation": 18,
-      "business_transportation": 16,
       "entrepreneurship": 16,
       "islamic": 15,
       "accounting": 14,
@@ -33,9 +33,9 @@
       "publishing": 9,
       "human_resources": 5
     },
-    "requiresOwnerDecision": 428,
+    "requiresOwnerDecision": 440,
     "contentRecovery": 118,
-    "quarantineCandidates": 332,
+    "quarantineCandidates": 341,
     "missingReason": 0
   },
   "items": [
@@ -618,6 +618,53 @@
       "answerReason": "server_official_key_file"
     },
     {
+      "id": "q.k1398.295",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: منابع معتبر جابه‌جایی صنعت اوراق کشتی را بیشتر به هزینه‌های کار و استانداردهای زیست‌محیطی پایین‌تر نسبت می‌دهند و ملاحظات زیست‌محیطی را دلیل اصلی یکتا نمی‌دانند.",
+      "originalReason": "ناسازگاری کلید رسمی: منابع معتبر جابه‌جایی صنعت اوراق کشتی را بیشتر به هزینه‌های کار و استانداردهای زیست‌محیطی پایین‌تر نسبت می‌دهند و ملاحظات زیست‌محیطی را دلیل اصلی یکتا نمی‌دانند.",
+      "note": "کلید رسمی گزینهٔ یکم است، اما منبع مستقل این ادعا را به‌طور یکتا تأیید نمی‌کند و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-business_transportation-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-business_transportation-08b",
+        "exp-2026-12-14-business_transportation-08c",
+        "exp-2026-12-18-business_transportation-03a",
+        "exp-2026-12-18-business_transportation-04a"
+      ],
+      "bankCorrectOption": 1,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.k1399.282",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: منابع رهبری، نفوذ و ترغیب را جوهرهٔ رهبری می‌دانند و انگیزش درونی را ویژگی تعریف‌کننده یا صفت ویژهٔ رهبری نمی‌دانند.",
+      "originalReason": "ناسازگاری کلید رسمی: منابع رهبری، نفوذ و ترغیب را جوهرهٔ رهبری می‌دانند و انگیزش درونی را ویژگی تعریف‌کننده یا صفت ویژهٔ رهبری نمی‌دانند.",
+      "note": "کلید رسمی گزینهٔ سوم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-business_transportation-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-business_transportation-08a",
+        "exp-2026-12-14-business_transportation-08c",
+        "exp-2026-12-18-business_transportation-04a"
+      ],
+      "bankCorrectOption": 3,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
       "id": "q.k1400.282",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -640,6 +687,52 @@
       "answerReason": "server_official_key_file"
     },
     {
+      "id": "q.k1401.266",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: بودجه‌بندی یک روش و فن رسمی تصمیم‌گیری است و «مفاهیم زیربنایی» فن تصمیم‌گیری نیست؛ کلید رسمی با طبقه‌بندی عمومی هم‌خوان نیست.",
+      "originalReason": "ناسازگاری کلید رسمی: بودجه‌بندی یک روش و فن رسمی تصمیم‌گیری است و «مفاهیم زیربنایی» فن تصمیم‌گیری نیست؛ کلید رسمی با طبقه‌بندی عمومی هم‌خوان نیست.",
+      "note": "کلید رسمی گزینهٔ چهارم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-business_transportation-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-business_transportation-09e",
+        "exp-2026-12-18-business_transportation-04a"
+      ],
+      "bankCorrectOption": 4,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.k1403.271",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: رابطهٔ اجباری میان دو مفهوم بی‌ارتباط به تکنیک رابطهٔ اجباری یا قیاس اجباری مربوط است و تحلیل شبکه تکنیک زمان‌بندی است.",
+      "originalReason": "ناسازگاری کلید رسمی: رابطهٔ اجباری میان دو مفهوم بی‌ارتباط به تکنیک رابطهٔ اجباری یا قیاس اجباری مربوط است و تحلیل شبکه تکنیک زمان‌بندی است.",
+      "note": "کلید رسمی گزینهٔ یکم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-business_transportation-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-business_transportation-12a",
+        "exp-2026-12-14-business_transportation-12c",
+        "exp-2026-12-14-business_transportation-12d",
+        "exp-2026-12-18-business_transportation-04a"
+      ],
+      "bankCorrectOption": 1,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
       "id": "q.k1403.272",
       "subject": "business_transportation",
       "auditStatus": "explanation_insufficient",
@@ -657,6 +750,32 @@
         "exp-2026-12-14-business_transportation-12a"
       ],
       "bankCorrectOption": 4,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.k1405.276",
+      "subject": "business_transportation",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: زیرکلاس ۳٫۲ نقطهٔ اشتعال از منفی ۱۸ تا ۲۳ درجه دارد و گزینهٔ سوم علامت منفی را ندارد؛ کلید رسمی با تعریف هم‌خوان نیست.",
+      "originalReason": "ناسازگاری کلید رسمی: زیرکلاس ۳٫۲ نقطهٔ اشتعال از منفی ۱۸ تا ۲۳ درجه دارد و گزینهٔ سوم علامت منفی را ندارد؛ کلید رسمی با تعریف هم‌خوان نیست.",
+      "note": "کلید رسمی گزینهٔ سوم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-business_transportation-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-business_transportation-15a",
+        "exp-2026-12-14-business_transportation-15b",
+        "exp-2026-12-14-business_transportation-15c",
+        "exp-2026-12-14-business_transportation-15d",
+        "exp-2026-12-14-business_transportation-15e",
+        "exp-2026-12-18-business_transportation-04a"
+      ],
+      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -4420,6 +4539,52 @@
       "answerReason": "adjudicated_question_defective"
     },
     {
+      "id": "q.k1391.200",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری عددی",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری عددی: با فرمول حجم نمونه در سطح ۵ درصد مقدار ۹۶٫۰۴ به دست می‌آید و کمترین حجم صحیح ۹۷ است؛ ۹۶ با گرد کردن معمول نمی‌خواند.",
+      "originalReason": "ناسازگاری عددی: با فرمول حجم نمونه در سطح ۵ درصد مقدار ۹۶٫۰۴ به دست می‌آید و کمترین حجم صحیح ۹۷ است؛ ۹۶ با گرد کردن معمول نمی‌خواند.",
+      "note": "کلید رسمی گزینهٔ سوم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-math_stats-04a",
+      "sourceBatches": [
+        "exp-2026-12-12-math-stats-01",
+        "exp-2026-12-14-math_stats-01",
+        "exp-2026-12-18-math_stats-04a"
+      ],
+      "bankCorrectOption": 3,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.k1392.161",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری عددی",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری عددی: ناسازگاری کلید رسمی: برد تابع میانی از صفر تا رادیکال ۳ است و برد ترکیب از ۰٫۵ تا حدود ۱٫۶۶ می‌شود؛ کران بالای ۲ در گزینهٔ کلید با محاسبه نمی‌خواند.",
+      "originalReason": "ناسازگاری کلید رسمی: برد تابع میانی از صفر تا رادیکال ۳ است و برد ترکیب از ۰٫۵ تا حدود ۱٫۶۶ می‌شود؛ کران بالای ۲ در گزینهٔ کلید با محاسبه نمی‌خواند.",
+      "note": "کلید رسمی گزینهٔ چهارم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-math_stats-04a",
+      "sourceBatches": [
+        "exp-2026-12-12-math-stats-01",
+        "exp-2026-12-14-math_stats-01",
+        "exp-2026-12-18-math_stats-04a"
+      ],
+      "bankCorrectOption": 4,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
       "id": "q.k1392.163",
       "subject": "math_stats",
       "auditStatus": "explanation_insufficient",
@@ -6497,6 +6662,52 @@
       "answerReason": "server_official_key_file"
     },
     {
+      "id": "q.k1402.56",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری عددی",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری عددی: با تصحیح جامعهٔ محدود، از میانگین توزیع نمونه‌گیری واریانس ۲۰ و انحراف معیار میانگین ۲ اندازهٔ جامعه ۱۶ به دست می‌آید نه ۵.",
+      "originalReason": "ناسازگاری عددی: با تصحیح جامعهٔ محدود، از میانگین توزیع نمونه‌گیری واریانس ۲۰ و انحراف معیار میانگین ۲ اندازهٔ جامعه ۱۶ به دست می‌آید نه ۵.",
+      "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-math_stats-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-math_stats-16a",
+        "exp-2026-12-14-math_stats-16b",
+        "exp-2026-12-18-math_stats-04a"
+      ],
+      "bankCorrectOption": 2,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.k1402.58",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "category": "ابهام صورت سؤال",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": false,
+      "reason": "ابهام صورت سؤال: توزیع آمارهٔ آزمون میانگین به دانسته بودن واریانس جامعه وابسته است و صورت سؤال آن را مشخص نمی‌کند؛ کلید توزیع نرمال فقط با فرض واریانس معلوم درست است.",
+      "originalReason": "ابهام صورت سؤال: توزیع آمارهٔ آزمون میانگین به دانسته بودن واریانس جامعه وابسته است و صورت سؤال آن را مشخص نمی‌کند؛ کلید توزیع نرمال فقط با فرض واریانس معلوم درست است.",
+      "note": "کلید رسمی گزینهٔ سوم است و مورد در صف داوری می‌ماند.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-math_stats-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-math_stats-16a",
+        "exp-2026-12-14-math_stats-16b",
+        "exp-2026-12-18-math_stats-04a"
+      ],
+      "bankCorrectOption": 3,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
       "id": "q.k1403.42",
       "subject": "math_stats",
       "auditStatus": "explanation_insufficient",
@@ -6863,6 +7074,29 @@
       "answerReason": "server_official_key_file"
     },
     {
+      "id": "q.k1405.57",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "category": "ابهام صورت سؤال",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": false,
+      "reason": "ابهام صورت سؤال: روش نمونه‌گیری با جایگذاری یا بدون جایگذاری مشخص نیست؛ با نمونه‌گیری بدون جایگذاری امید واریانس ۵ و با جایگذاری ۴ است.",
+      "originalReason": "ابهام صورت سؤال: روش نمونه‌گیری با جایگذاری یا بدون جایگذاری مشخص نیست؛ با نمونه‌گیری بدون جایگذاری امید واریانس ۵ و با جایگذاری ۴ است.",
+      "note": "کلید رسمی گزینهٔ دوم است و مورد در صف داوری می‌ماند.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-math_stats-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-math_stats-19a",
+        "exp-2026-12-14-math_stats-19b",
+        "exp-2026-12-18-math_stats-04a"
+      ],
+      "bankCorrectOption": 2,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
       "id": "q.k1405.60",
       "subject": "math_stats",
       "auditStatus": "explanation_insufficient",
@@ -7206,6 +7440,30 @@
         "exp-2026-12-18-math_stats-01b"
       ],
       "bankCorrectOption": 3,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.phd2162.1401.125D.11",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری عددی",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری عددی: واریانس جامعه ۶ و واریانس میانگین نمونهٔ ۴تایی با جایگذاری ۱٫۵ است و هیچ گزینه‌ای این عدد را ندارد.",
+      "originalReason": "ناسازگاری عددی: واریانس جامعه ۶ و واریانس میانگین نمونهٔ ۴تایی با جایگذاری ۱٫۵ است و هیچ گزینه‌ای این عدد را ندارد.",
+      "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-math_stats-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-math-stats-15a",
+        "exp-2026-12-14-math_stats-15a",
+        "exp-2026-12-14-math_stats-15b",
+        "exp-2026-12-18-math_stats-04a"
+      ],
+      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -7611,6 +7869,30 @@
         "exp-2026-12-14-math_stats-17c"
       ],
       "bankCorrectOption": 2,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.phd2169.1402.332F.5",
+      "subject": "math_stats",
+      "auditStatus": "explanation_insufficient",
+      "category": "ابهام صورت سؤال",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": false,
+      "reason": "ابهام صورت سؤال: گزینهٔ چهارم نیز مانند گزینهٔ یکم نادرست است، چون احتمال پذیرش فرض صفر وقتی فرض مقابل نادرست است به سطح اطمینان مربوط است نه فاصلهٔ اطمینان.",
+      "originalReason": "ابهام صورت سؤال: گزینهٔ چهارم نیز مانند گزینهٔ یکم نادرست است، چون احتمال پذیرش فرض صفر وقتی فرض مقابل نادرست است به سطح اطمینان مربوط است نه فاصلهٔ اطمینان.",
+      "note": "کلید رسمی گزینهٔ یکم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-math_stats-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-math_stats-17a",
+        "exp-2026-12-14-math_stats-17b",
+        "exp-2026-12-14-math_stats-17c",
+        "exp-2026-12-18-math_stats-04a"
+      ],
+      "bankCorrectOption": 1,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
