@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-18T01:53:59.490Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 8,
+  "urlsOk": 8,
+  "urlsFailed": 0,
+  "urlCheckMs": 5524,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_aviation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 130007,
+      "title": "Environmental impact of aviation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Air_transport",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 70084,
+      "title": "Aviation - Wikipedia"
+    },
+    {
+      "url": "https://transportgeography.org/contents/chapter5/maritime-transportation/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 168549,
+      "title": "5.4 – Maritime Transportation | The Geography of Transport Systems"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Container_ship",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 94030,
+      "title": "Container ship - Wikipedia"
+    },
+    {
+      "url": "https://transportgeography.org/contents/chapter1/emergence-of-mechanized-transportation-systems/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 161867,
+      "title": "1.3 – The Emergence of Mechanized Transportation Systems | The Geography of Transport Systems"
+    },
+    {
+      "url": "https://transportgeography.org/contents/chapter8/transportation-urban-form/evolution-transport-urban-form/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 129884,
+      "title": "Evolution of Transportation and Urban Form in North America and Europe | The Geography of Transport Systems"
+    },
+    {
+      "url": "https://www.westpandi.com/news-and-resources/loss-prevention-bulletins/cargo-damage-due-to-water-ingress-from-ballast-tan/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 10824,
+      "title": "Cargo Damage due to Water Ingress from Ballast Tanks and Bilge Lines"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bulk_carrier",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 90468,
+      "title": "Bulk carrier - Wikipedia"
+    }
+  ]
+}
