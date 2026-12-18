@@ -1,13 +1,13 @@
 {
   "schema": "explanation-adjudication-queue-v1",
-  "generatedAt": "2026-12-18T23:20:34.861Z",
+  "generatedAt": "2026-12-18T23:34:07.696Z",
   "criteria": "موارد داوری جدا از کمبود منبع نگه داشته می‌شوند: هر شناسهٔ پیگیری‌شده یک وضعیت نهایی دارد: توضیح اعمال‌شده، بسته‌شده در ممیزی، یا ارجاع مستند با مسیر روشن. هیچ کلید رسمی با حدس تغییر نمی‌کند.",
   "totals": {
-    "unique": 558,
+    "unique": 563,
     "byCategory": {
       "ناسازگاری عددی": 195,
-      "ناسازگاری کلید": 135,
-      "ابهام صورت سؤال": 110,
+      "ناسازگاری کلید": 138,
+      "ابهام صورت سؤال": 112,
       "شکل یا جدول": 101,
       "متن یا گزینهٔ بریده": 17
     },
@@ -15,7 +15,7 @@
       "math_stats": 172,
       "operations_research": 73,
       "production": 44,
-      "phd_specialized": 33,
+      "phd_specialized": 37,
       "financial_management": 25,
       "investment_risk": 23,
       "business_transportation": 21,
@@ -27,15 +27,15 @@
       "management_theories": 14,
       "governmental_accounting": 13,
       "phd_aptitude": 13,
-      "public_finance": 11,
+      "public_finance": 12,
       "marketing": 10,
       "english": 9,
       "publishing": 9,
       "human_resources": 5
     },
-    "requiresOwnerDecision": 440,
+    "requiresOwnerDecision": 445,
     "contentRecovery": 118,
-    "quarantineCandidates": 341,
+    "quarantineCandidates": 344,
     "missingReason": 0
   },
   "items": [
@@ -9823,6 +9823,28 @@
       "answerReason": "adjudicated_question_defective"
     },
     {
+      "id": "q.phd2162.1403.620C.13",
+      "subject": "phd_specialized",
+      "auditStatus": "explanation_insufficient",
+      "category": "ابهام صورت سؤال",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": false,
+      "reason": "ابهام صورت سؤال: نبود شاهد منبع: دسته‌بندی «مستقیم یا غیرمستقیم» برای نشانه‌های مسئله‌یابی در منابع بازشدنی تأیید نشد و نسبت دادن «پیشی گرفتن رقبا» به روش مستقیم شاهد یکتا ندارد.",
+      "originalReason": "نبود شاهد منبع: دسته‌بندی «مستقیم یا غیرمستقیم» برای نشانه‌های مسئله‌یابی در منابع بازشدنی تأیید نشد و نسبت دادن «پیشی گرفتن رقبا» به روش مستقیم شاهد یکتا ندارد.",
+      "note": "کلید رسمی گزینهٔ سوم است و مورد در صف می‌ماند.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-phd_specialized-01a",
+        "exp-2026-12-18-phd_specialized-04a"
+      ],
+      "bankCorrectOption": 3,
+      "answerIssues": [],
+      "answerReason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json"
+    },
+    {
       "id": "q.phd2162.1403.620C.131",
       "subject": "phd_specialized",
       "auditStatus": "answer_incorrect_or_invalid",
@@ -9888,6 +9910,28 @@
       "bankCorrectOption": 4,
       "answerIssues": [],
       "answerReason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json"
+    },
+    {
+      "id": "q.phd2162.1403.620C.172",
+      "subject": "phd_specialized",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: تعریف رایج روتین سازمانی الگوی رفتاری تکرارشونده است نه عملکرد بهینه؛ کلید رسمی با تعریف منابع سازمانی هم‌خوان نیست.",
+      "originalReason": "ناسازگاری کلید رسمی: تعریف رایج روتین سازمانی الگوی رفتاری تکرارشونده است نه عملکرد بهینه؛ کلید رسمی با تعریف منابع سازمانی هم‌خوان نیست.",
+      "note": "کلید رسمی گزینهٔ یکم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
+      "sourceBatches": [
+        "exp-2026-12-14-phd_specialized-01a",
+        "exp-2026-12-18-phd_specialized-04a"
+      ],
+      "bankCorrectOption": 1,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
     },
     {
       "id": "q.phd2162.1403.620C.18",
@@ -10223,6 +10267,30 @@
       "answerReason": "adjudicated_question_defective"
     },
     {
+      "id": "q.phd2162.1404.820A.156",
+      "subject": "phd_specialized",
+      "auditStatus": "answer_incorrect_or_invalid",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: این شناسه در بستهٔ سؤال کلید رسمی معتبر ندارد و بدون کلید قابل اتکا ردیف نوشته نشد.",
+      "originalReason": "ناسازگاری کلید رسمی: این شناسه در بستهٔ سؤال کلید رسمی معتبر ندارد و بدون کلید قابل اتکا ردیف نوشته نشد.",
+      "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
+      "sourceBatches": [
+        "exp-2026-12-18-phd_specialized-01a",
+        "exp-2026-12-18-phd_specialized-04a"
+      ],
+      "bankCorrectOption": null,
+      "answerIssues": [
+        "adjudicated_question_defective"
+      ],
+      "answerReason": "adjudicated_question_defective"
+    },
+    {
       "id": "q.phd2162.1404.820A.177",
       "subject": "phd_specialized",
       "auditStatus": "explanation_insufficient",
@@ -10486,6 +10554,28 @@
         "official_answer_non_primary_source"
       ],
       "answerReason": "adjudicated_question_defective"
+    },
+    {
+      "id": "q.phd2162.1404.820A.78",
+      "subject": "phd_specialized",
+      "auditStatus": "explanation_insufficient",
+      "category": "ابهام صورت سؤال",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": false,
+      "reason": "ابهام صورت سؤال: ناسازگاری کلید رسمی: ادبیات استاندارد ریسک فرصت‌طلبی در هم‌رقابتی را بیشتر با نظریهٔ هزینهٔ مبادله پیوند می‌دهد و برتری نظریهٔ وابستگی به منابع شاهد یکتا ندارد.",
+      "originalReason": "ناسازگاری کلید رسمی: ادبیات استاندارد ریسک فرصت‌طلبی در هم‌رقابتی را بیشتر با نظریهٔ هزینهٔ مبادله پیوند می‌دهد و برتری نظریهٔ وابستگی به منابع شاهد یکتا ندارد.",
+      "note": "کلید رسمی گزینهٔ یکم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
+      "sourceBatches": [
+        "exp-2026-12-13-phd_specialized-13",
+        "exp-2026-12-18-phd_specialized-04a"
+      ],
+      "bankCorrectOption": 1,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
     },
     {
       "id": "q.k1391.226",
@@ -11508,6 +11598,30 @@
         "exp-2026-12-14-public_finance-01a"
       ],
       "bankCorrectOption": 1,
+      "answerIssues": [],
+      "answerReason": "server_official_key_file"
+    },
+    {
+      "id": "q.k1393.107",
+      "subject": "public_finance",
+      "auditStatus": "explanation_insufficient",
+      "category": "ناسازگاری کلید",
+      "finalState": "adjudication_referral",
+      "route": "owner_adjudication",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true,
+      "reason": "ناسازگاری کلید رسمی: پژوهش علمی ایران «استفاده نکردن از روش‌های نوین پیش‌بینی منابع» را از چالش‌های واقعی بودجه‌ریزی می‌داند و کلید رسمی آن را عامل نبودن دانسته است.",
+      "originalReason": "ناسازگاری کلید رسمی: پژوهش علمی ایران «استفاده نکردن از روش‌های نوین پیش‌بینی منابع» را از چالش‌های واقعی بودجه‌ریزی می‌داند و کلید رسمی آن را عامل نبودن دانسته است.",
+      "note": "کلید رسمی گزینهٔ سوم است و ردیف نوشته نشد.",
+      "ownerAction": "تصمیم مالک دربارهٔ کلید رسمی، صورت سؤال یا محاسبه؛ بدون تغییر خودکار کلید.",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
+      "sourceBatches": [
+        "exp-2026-12-12-public-finance-02",
+        "exp-2026-12-13-public-finance-02",
+        "exp-2026-12-14-public_finance-02a",
+        "exp-2026-12-18-public_finance-04a"
+      ],
+      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },

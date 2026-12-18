@@ -1,35 +1,35 @@
 {
   "schema": "explanation-final-dispositions-v1",
-  "generatedAt": "2026-12-18T23:20:34.861Z",
+  "generatedAt": "2026-12-18T23:34:07.696Z",
   "criteria": "هر شناسهٔ پیگیری‌شده یک وضعیت نهایی دارد: توضیح اعمال‌شده، بسته‌شده در ممیزی، یا ارجاع مستند با مسیر روشن. هیچ کلید رسمی با حدس تغییر نمی‌کند.",
   "totals": {
     "trackedIds": 1288,
-    "explainedApplied": 477,
+    "explainedApplied": 483,
     "auditComplete": 65,
-    "closed": 542,
-    "openReferral": 746,
+    "closed": 548,
+    "openReferral": 740,
     "byFinalState": {
-      "adjudication_referral": 746,
-      "explained_applied": 477,
+      "adjudication_referral": 740,
+      "explained_applied": 483,
       "audit_complete": 65
     },
     "byRoute": {
-      "closed": 542,
-      "owner_adjudication": 440,
-      "source_research": 188,
+      "closed": 548,
+      "owner_adjudication": 445,
+      "source_research": 177,
       "content_recovery": 118
     },
     "byCategoryOpen": {
       "ناسازگاری عددی": 195,
-      "نبود شاهد منبع": 188,
-      "ناسازگاری کلید": 135,
-      "ابهام صورت سؤال": 110,
+      "نبود شاهد منبع": 177,
+      "ناسازگاری کلید": 138,
+      "ابهام صورت سؤال": 112,
       "شکل یا جدول": 101,
       "متن یا گزینهٔ بریده": 17
     },
-    "adjudicationAndRecovery": 676,
-    "sourceResearch": 188,
-    "quarantineCandidates": 341,
+    "adjudicationAndRecovery": 681,
+    "sourceResearch": 177,
+    "quarantineCandidates": 344,
     "emptyReason": 0
   },
   "entries": [
@@ -39,7 +39,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: نبود منبع بازشدهٔ S1/S2 کافی برای صورت منفی سؤال",
+      "reason": "نبود شاهد منبع: فهرست مسائل ساختار بودجهٔ ایران در منبع بازشدنی تأیید نکرد که «بحران مشروعیت» بیرون از فهرست باشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -1998,11 +1998,11 @@
       "id": "q.k1393.107",
       "subject": "public_finance",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: متن کتابیِ فهرست عوامل ناهماهنگی میان برنامه و بودجه در صورت سؤال نیامده است و از روی گزینه‌ها به‌تنهایی مشخص نیست کدام عامل در فهرست منبع منظور نشده است؛ کلید کارشناسی (گزینهٔ ۳) با استدلال مستقل قابل تأیید نیست.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: پژوهش علمی ایران «استفاده نکردن از روش‌های نوین پیش‌بینی منابع» را از چالش‌های واقعی بودجه‌ریزی می‌داند و کلید رسمی آن را عامل نبودن دانسته است.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.k1393.112",
@@ -2900,12 +2900,11 @@
     {
       "id": "q.k1394.114",
       "subject": "public_finance",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: در مخزن استخر هیچ نشانی موضوعاً مرتبط با فرایند تعیین سیاست بودجه‌ای شورای اقتصاد و منابع تعیین آن وجود ندارد و نشانی تازه‌ای نیز بدون حدس برگزیده نمی‌شود.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "در مخزن استخر هیچ نشانی موضوعاً مرتبط با فرایند تعیین سیاست بودجه‌ای شورای اقتصاد و منابع تعیین آن وجود ندارد و نشانی تازه‌ای نیز بدون حدس برگزیده نمی‌شود.",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a"
     },
     {
       "id": "q.k1394.117",
@@ -5092,7 +5091,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: شماره و عنوان عصرهای بودجه‌ریزی در متن سؤال بدون ارائهٔ چارچوب کتابی مشخص آمده است و منبع عمومی هم‌موضوع، شمارهٔ عصر مربوط به پرسش کلیدی نقل‌شده را تأیید نمی‌کند؛ نسبت دادن قطعی گزینهٔ دوم بدون حدس ممکن نیست.",
+      "reason": "نبود شاهد منبع: تقسیم‌بندی پنج دورهٔ بودجه‌ریزی و پرسش کلیدی دورهٔ چهارم در منابع بازشدنی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -5102,29 +5101,27 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل با کلید می‌خواند (بعد خط‌مشی انضباط بودجه)، اما شاهد بازشدهٔ تخصصی ابعاد انضباط بودجه در این نشست پیدا نشد؛ ردیف ساخته نشد.",
+      "reason": "نبود شاهد منبع: چهار بُعد انضباط بودجه و نسبت «عدم استفاده از تبصره‌های قانونی» با بُعد خط‌مشی در منابع بازشدنی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
     {
       "id": "q.k1397.121",
       "subject": "public_finance",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل با کلید می‌خواند (کاهش کنترل پارلمانی)، اما شاهد بازشدهٔ تخصصی معایب بودجه‌ریزی تعهدی دولتی در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل با کلید می‌خواند (کاهش کنترل پارلمانی)، اما شاهد بازشدهٔ تخصصی معایب بودجه‌ریزی تعهدی دولتی در این نشست پیدا نشد؛ ردیف ساخته نشد.",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a"
     },
     {
       "id": "q.k1397.123",
       "subject": "public_finance",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل با کلید می‌خواند (روش‌های کمی برای مالیات بر درآمد)، اما شاهد بازشدهٔ تخصصی روش‌های پیش‌بینی درآمد در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "حل با کلید می‌خواند (روش‌های کمی برای مالیات بر درآمد)، اما شاهد بازشدهٔ تخصصی روش‌های پیش‌بینی درآمد در این نشست پیدا نشد؛ ردیف ساخته نشد.",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a"
     },
     {
       "id": "q.k1397.124",
@@ -5132,19 +5129,18 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ یک یعنی پیام بودجه است. پیام بودجه در ادبیات بودجه‌ریزی ایران سندی است که تحلیل شرایط اقتصادی و گزارش عملیات و تعادل بودجهٔ سال جاری را همراه لایحه می‌آورد، ولی صفحهٔ بازشده‌ای که همین تعریف را با همین واژه بیاورد پیدا نشد. بدون متن کتاب درسی، نسبت دادن این تعریف به پیام بودجه حدس است.",
+      "reason": "نبود شاهد منبع: تعریف «پیام بودجه» با این سه جزء فقط در منابع کمک‌آموزشی آزمون آمده و منبع رسمی بازشدنی برای آن یافت نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
     {
       "id": "q.k1397.125",
       "subject": "public_finance",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ سه یعنی حکمرانی بودجه‌ای است و تعریف صورت سؤال با تعریف حکمرانی بودجه در منابع بین‌المللی می‌خواند، ولی صفحهٔ مرجع سازمان همکاری اقتصادی و توسعه با خطای دسترسی ۴۰۳ باز نشد و صفحهٔ جایگزین بازشده‌ای برای همین تعریف پیدا نشد. بدون شاهد بازشده، ردیف نوشته نمی‌شود.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "کلید رسمی گزینهٔ سه یعنی حکمرانی بودجه‌ای است و تعریف صورت سؤال با تعریف حکمرانی بودجه در منابع بین‌المللی می‌خواند، ولی صفحهٔ مرجع سازمان همکاری اقتصادی و توسعه با خطای دسترسی ۴۰۳ باز نشد و صفحهٔ جایگزین بازشده‌ای برای همین تعریف پیدا نشد. بدون شاهد بازشده، ردیف نوشته نمی‌شود.",
+      "appliedBatch": "exp-2026-12-18-public_finance-04a"
     },
     {
       "id": "q.k1397.146",
@@ -6078,7 +6074,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: پاسخ به نام اندیشمندِ طرفدار لزوم دخالت دولت در توزیع درآمد به متن مرجع مشخص وابسته است و از متن سؤال به‌تنهایی میان بوکانن، میل و بنتام تمایز قطعی ساخته نمی‌شود؛ در استخر منابع این دسته نیز منبع موضوعی متناسبی برای این نسبت تاریخی وجود ندارد.",
+      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: منابع تاریخ اندیشهٔ اقتصادی دخالت دولت در توزیع درآمد را بیشتر به جان استوارت میل و جرمی بنتام نسبت می‌دهند و انتساب یکتا به جیمز بوکانن تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -7205,7 +7201,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل مستقل با کلید رسمی اختلاف دارد و متن قانون محاسبات عمومی گزینهٔ دو را پشتیبانی می‌کند. مادهٔ ده قانون محاسبات عمومی درآمد عمومی را درآمد وزارتخانه‌ها و مؤسسات دولتی و مالیات و سود سهام شرکت‌های دولتی و درآمد حاصل از انحصارات می‌داند که عیناً با گزینهٔ دو منطبق است. در مقابل، کلید رسمی گزینهٔ یک یعنی درآمد بابت خدمات ارائه‌شده همچون راه‌آهن و پست را درست می‌داند که در تعریف مادهٔ ده نیامده است. بدون داوری دربارهٔ اختلاف کلید و تعریف قانونی، حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: اصطلاح‌شناسی کتابی درآمدهای مستقیم دولت در بودجه در منبع بازشدنی فارسی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -7215,7 +7211,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: صورت سؤال و کلید با نام‌گذاری استاندارد قراردادها تناقض ظاهری دارد و متن دقیق کتاب درسی باز نشده است. عبارت ساخت و تملک و انتقال به صورت لفظی به مدل ساخت، تملک، انتقال نزدیک‌تر است، اما کلید رسمی گزینهٔ دو یعنی قرارداد ساخت، بهره‌برداری، انتقال را درست می‌داند. معلوم نیست در منبع درسی، تملک در صورت سؤال به معنای بهره‌برداری گرفته شده یا گزینه‌ها جابه‌جا شده‌اند. بدون متن بازشدهٔ دقیق دربارهٔ همین اصطلاح در کتاب درسی، حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: صورت سؤال به قواعد خاص کتابی بودجه‌ریزی ایران وابسته است و منبع بازشدنی موضوعی یافت نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -7684,7 +7680,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: پشتوانهٔ بازشده تعریف انواع قدرت تصویبی پارلمان و جایگاه تسهیلات ویژه را اثبات نمی‌کند. صفحهٔ سؤال در کنکوراستادی فقط صورت سؤال و گزینه‌ها را نشان می‌دهد و پاسخ راهنما در متن بازشده نیامده است. اینکه در هنگام تصویب بودجه به یک دستگاه یا برنامه مجوز اختیار در مصرف اعتبارات داده می‌شود، نیازمند تعریف بازشدهٔ تسهیلات ویژه در برابر قانون بودجهٔ تخصیصی و قانون تنفیذی است و بدون آن حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: دسته‌بندی کتابی انواع قدرت تصویبی پارلمان در منبع بازشدنی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -7722,7 +7718,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: پشتوانهٔ بازشده ادعای دقیق سؤال دربارهٔ حفظ کارایی اقتصادی پس از جایگزینی مالیات بر مصرف با مالیات بر درآمد را اثبات نمی‌کند. منابع یافت‌شده دربارهٔ برتری مالیات بر مصرف یا آثار رفاهی آن هستند و جهت جایگزینی آن‌ها برعکس صورت سؤال است و اثر درآمدی و کارایی را با همین ترکیب تأیید نمی‌کنند. بدون متن کتاب درسی با همین گزارهٔ دقیق، حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: نتیجهٔ حفظ کارایی در جایگزینی مالیات بر مصرف با مالیات بر درآمد به فرض ثابت بودن عرضهٔ کار وابسته است و منبع بازشدنی آن یافت نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -7741,7 +7737,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: پشتوانهٔ بازشده اصطلاح ترمیم بودجه پیش از اتمام تصویب پارلمان را اثبات نمی‌کند. منابع یافت‌شده متمم و اصلاح بودجه را پس از تصویب بودجه تعریف می‌کنند و دربارهٔ بازنگری قوهٔ مجریه پیش از پایان اقدامات تصویبی پارلمان، اصطلاح ترمیم بودجه را به همین صورت تصریح نمی‌کنند. تمایز ترمیم از اصلاح و متمم نیازمند متن کتاب درسی بازشده است و بدون آن حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: تمایز اصطلاحی «ترمیم»، «اصلاح» و «متمم بودجه» در منبع فارسی بازشدنی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -10866,10 +10862,10 @@
       "id": "q.phd2162.1403.620C.13",
       "subject": "phd_specialized",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور با کلید هم‌خوان است، اما صفحهٔ بازشدهٔ حل مسئله نگاشت «پیشی گرفتن رقبا» و «انحراف از برنامه» به روش‌های مستقیم و غیرمستقیم مسئله‌یابی را پشتیبانی نمی‌کند؛ بدون شاهد بازشدهٔ کافی، ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
+      "route": "owner_adjudication",
+      "category": "ابهام صورت سؤال",
+      "reason": "ابهام صورت سؤال: نبود شاهد منبع: دسته‌بندی «مستقیم یا غیرمستقیم» برای نشانه‌های مسئله‌یابی در منابع بازشدنی تأیید نشد و نسبت دادن «پیشی گرفتن رقبا» به روش مستقیم شاهد یکتا ندارد.",
+      "requiresOwnerDecision": true,
       "quarantineCandidate": false
     },
     {
@@ -10906,11 +10902,11 @@
       "id": "q.phd2162.1403.620C.172",
       "subject": "phd_specialized",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل مستقل به گزینهٔ روشنی نرسید و متن گزینه‌ها با تعریف استاندارد روتین سازمانی هم‌خوان نیست. کلید رسمی گزینهٔ یکم را درست می‌داند که از «بهینه عمل کردن سازمان‌ها در طول زمان به خاطر توسعه‌های فردی» سخن می‌گوید، اما تعریف رایج روتین سازمانی الگوی تکرارشونده و قابل‌تشخیص از کنش‌های به‌هم‌پیوسته است؛ بنابراین بدون شاهد بازشدهٔ هم‌خوان، ردیف نوشته نشد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: تعریف رایج روتین سازمانی الگوی رفتاری تکرارشونده است نه عملکرد بهینه؛ کلید رسمی با تعریف منابع سازمانی هم‌خوان نیست.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.phd2162.1403.620C.18",
@@ -10928,7 +10924,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: مزیت رقابتی پایدار در چارچوب اثربخشی مدیریت دانش، پیامد عملکرد سازمانی و نتیجهٔ راهبردی آن است و با کلید گزینهٔ چهارم هم‌خوان است، اما هیچ صفحهٔ قابل بازشدن در مخزن مرجع این طبقه‌بندی دقیق را مستقیم پشتیبانی نمی‌کند و اتصال گزینه به منبع موضوعی کافی احراز نشد؛ بدون شاهد بازشدهٔ کافی ردیف نوشته نشد.",
+      "reason": "نبود شاهد منبع: مزیت رقابتی پایدار در مدل اثربخشی مدیریت دانش فقط در PDF در دسترس بود و گزینه‌های صورت سؤال با ساختار منبع هم‌خوانی کامل ندارند.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -10958,7 +10954,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: پرسش نوع سازمانی را می‌پرسد که اثر ساختار بر اشتراک‌گذاری یا مدیریت دانش در آن واضح‌تر دیده می‌شود. گزینه‌های یکم، دوم و چهارم همگی سازمان‌هایی با دپارتمان‌ها یا سطوح متعدد، ساختار سلسله‌مراتبی و ساختار غیرمسطح را توصیف می‌کنند که در منابع مدیریت دانش نیز بر جریان دانش و اشتراک‌گذاری آن اثر می‌گذارند. هیچ منبع بازشدهٔ مرتبطی برتری روشن گزینهٔ سوم یعنی «غیرمتمرکز» را نسبت به این حالت‌ها پشتیبانی نمی‌کند و کلید رسمی گزینهٔ سوم است. حل مستقل به دلیل هم‌پوشانی گزینه‌ها و نبود شاهد روشن قطعی نیست.",
+      "reason": "نبود شاهد منبع: شواهد دربارهٔ وضوح بیشتر اثر ساختار سازمانی در سازمان غیرمتمرکز یکسان نیست و منبع HTML هم‌موضوع قابل اتکا برای همین گزاره یافت نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -11018,7 +11014,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: No topically fitting source in referencePool for scenario planning driver prioritization by direct/indirect impact; Strategic_management page does not cover سناریو رانشگر اولویت‌بندی. Escalated per instruction: never attach topically-irrelevant URL.",
+      "reason": "نبود شاهد منبع: اولویت‌بندی پیشران‌های سناریو بر اساس اثر مستقیم و غیرمستقیم فقط در PDF مرجع یافت شد و صفحهٔ HTML قابل‌بازکردنی وجود نداشت.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -11028,7 +11024,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: No topically fitting source in referencePool for پنج‌ضلعی مکنزی (McKinsey pentagon / corporate pentagon) application to multi-business firm market value via structure change; pool has no McKinsey/corporate strategy page.",
+      "reason": "نبود شاهد منبع: چارچوب پنج‌ضلعی مکنزی برای افزایش ارزش بازار شرکت چندکسب‌وکاره در PDF مرجع تأیید شد اما صفحهٔ HTML قابل‌بازکردن نداشت.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -11241,11 +11237,11 @@
       "id": "q.phd2162.1404.820A.156",
       "subject": "phd_specialized",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: ناسازگاری عددی: هزینهٔ نهایی برابر 3Q²−18Q+48 است و کمینهٔ آن در Q=3 برابر ۲۱ می‌شود؛ قیمت فروش ۱۰ کمتر از حداقل هزینهٔ نهایی و میانگین است و هیچ ناحیهٔ تولید سودآوری وجود ندارد.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "route": "owner_adjudication",
+      "category": "ناسازگاری کلید",
+      "reason": "ناسازگاری کلید رسمی: این شناسه در بستهٔ سؤال کلید رسمی معتبر ندارد و بدون کلید قابل اتکا ردیف نوشته نشد.",
+      "requiresOwnerDecision": true,
+      "quarantineCandidate": true
     },
     {
       "id": "q.phd2162.1404.820A.172",
@@ -11262,7 +11258,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: فهرست کتابی دلایل اهمیت کار تیمی در منبع درسی لادون آمده است، اما نشانی قابل‌بازکردن و مستقلی از متن صفحه یافت نشد و ارجاع به فایل بسته‌شده امکان‌پذیر نیست.",
+      "reason": "نبود شاهد منبع: فهرست دلایل اهمیت کار تیمی در منبع درسی PDF آمده و صفحهٔ HTML قابل‌بازکردنی برای همین فهرست یافت نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -11309,7 +11305,7 @@
       "finalState": "adjudication_referral",
       "route": "source_research",
       "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: برای وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت هیچ منبع مستقلی پیدا نشد که همین فهرست را تأیید کند و گزینه‌های دیگر نیز پشتوانهٔ مستقل دارند.",
+      "reason": "نبود شاهد منبع: وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت کسب‌وکار در منبع بازشدنی تأیید نشد.",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false
     },
@@ -11392,12 +11388,11 @@
     {
       "id": "q.phd2162.1404.820A.197",
       "subject": "phd_specialized",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
       "reason": "نبود شاهد منبع: متن دقیق مکانیسم‌های تسهیل‌کنندهٔ جهت‌دهی در منبع درسی در فایل بسته یا صفحهٔ قابل‌بازکردنی در دسترس نبود و صفحهٔ مستقل دیگری همین دسته را تأیید نمی‌کند.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "appliedBatch": "exp-2026-12-18-phd_specialized-04a"
     },
     {
       "id": "q.phd2162.1404.820A.2",
@@ -11412,12 +11407,11 @@
     {
       "id": "q.phd2162.1404.820A.20",
       "subject": "phd_specialized",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: این سؤال در داوری پیشین به عنوان سؤال معیوب با کلید غیرمبتنی بر منبع اولیه علامت خورده است و نسبت دادن جاه‌طلبی و خویشاوندگرایی و تبعیض به یک اصل مشخص از اصول فایول با گزینه‌های داده‌شده هم‌خوان نیست.",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false
+      "finalState": "explained_applied",
+      "route": "closed",
+      "category": null,
+      "reason": "ناسازگاری کلید رسمی: این سؤال در داوری پیشین به عنوان سؤال معیوب با کلید غیرمبتنی بر منبع اولیه علامت خورده است و نسبت دادن جاه‌طلبی و خویشاوندگرایی و تبعیض به یک اصل مشخص از اصول فایول با گزینه‌های داده‌شده هم‌خوان نیست.",
+      "appliedBatch": "exp-2026-12-18-phd_specialized-04a"
     },
     {
       "id": "q.phd2162.1404.820A.250",
@@ -11483,10 +11477,10 @@
       "id": "q.phd2162.1404.820A.78",
       "subject": "phd_specialized",
       "finalState": "adjudication_referral",
-      "route": "source_research",
-      "category": "نبود شاهد منبع",
-      "reason": "نبود شاهد منبع: حل کور با کلید رسمی هم‌خوان است (گزینهٔ ۱، وابستگی به منابع)، اما صفحهٔ بازشدهٔ نظریهٔ وابستگی به منابع پشتیبانی دقیق و مستقیم برای ادعای «ریسک فرصت‌طلبی در هم‌رقابتی کمتر است» ارائه نمی‌کند؛ بنابراین به‌سبب نبود شاهد بازشدهٔ کافی ارجاع شد.",
-      "requiresOwnerDecision": false,
+      "route": "owner_adjudication",
+      "category": "ابهام صورت سؤال",
+      "reason": "ابهام صورت سؤال: ناسازگاری کلید رسمی: ادبیات استاندارد ریسک فرصت‌طلبی در هم‌رقابتی را بیشتر با نظریهٔ هزینهٔ مبادله پیوند می‌دهد و برتری نظریهٔ وابستگی به منابع شاهد یکتا ندارد.",
+      "requiresOwnerDecision": true,
       "quarantineCandidate": false
     },
     {

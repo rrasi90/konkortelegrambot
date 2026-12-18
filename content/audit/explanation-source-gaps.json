@@ -1,23 +1,23 @@
 {
   "schema": "explanation-source-gaps-v1",
-  "generatedAt": "2026-12-18T23:20:34.861Z",
+  "generatedAt": "2026-12-18T23:34:07.696Z",
   "criteria": "موارد کمبود شاهد منبع از داوری کلید جدا نگه داشته می‌شوند: هر شناسهٔ پیگیری‌شده یک وضعیت نهایی دارد: توضیح اعمال‌شده، بسته‌شده در ممیزی، یا ارجاع مستند با مسیر روشن. هیچ کلید رسمی با حدس تغییر نمی‌کند.",
   "totals": {
-    "unique": 188,
+    "unique": 177,
     "byCategory": {
-      "نبود شاهد منبع": 188
+      "نبود شاهد منبع": 177
     },
     "bySubject": {
       "islamic": 75,
       "transportation": 19,
-      "public_finance": 15,
-      "phd_specialized": 12,
       "publishing": 12,
       "business_transportation": 11,
       "marketing": 11,
+      "public_finance": 10,
       "production": 9,
       "entrepreneurship": 8,
       "management_theories": 7,
+      "phd_specialized": 6,
       "math_stats": 3,
       "human_resources": 2,
       "investment_risk": 2,
@@ -2684,48 +2684,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.phd2162.1403.620C.13",
-      "subject": "phd_specialized",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: حل کور با کلید هم‌خوان است، اما صفحهٔ بازشدهٔ حل مسئله نگاشت «پیشی گرفتن رقبا» و «انحراف از برنامه» به روش‌های مستقیم و غیرمستقیم مسئله‌یابی را پشتیبانی نمی‌کند؛ بدون شاهد بازشدهٔ کافی، ردیف نوشته نشد.",
-      "originalReason": "حل کور با کلید هم‌خوان است، اما صفحهٔ بازشدهٔ حل مسئله نگاشت «پیشی گرفتن رقبا» و «انحراف از برنامه» به روش‌های مستقیم و غیرمستقیم مسئله‌یابی را پشتیبانی نمی‌کند؛ بدون شاهد بازشدهٔ کافی، ردیف نوشته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-phd_specialized-01a",
-      "sourceBatches": [
-        "exp-2026-12-14-phd_specialized-01a"
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json"
-    },
-    {
-      "id": "q.phd2162.1403.620C.172",
-      "subject": "phd_specialized",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: حل مستقل به گزینهٔ روشنی نرسید و متن گزینه‌ها با تعریف استاندارد روتین سازمانی هم‌خوان نیست. کلید رسمی گزینهٔ یکم را درست می‌داند که از «بهینه عمل کردن سازمان‌ها در طول زمان به خاطر توسعه‌های فردی» سخن می‌گوید، اما تعریف رایج روتین سازمانی الگوی تکرارشونده و قابل‌تشخیص از کنش‌های به‌هم‌پیوسته است؛ بنابراین بدون شاهد بازشدهٔ هم‌خوان، ردیف نوشته نشد.",
-      "originalReason": "حل مستقل به گزینهٔ روشنی نرسید و متن گزینه‌ها با تعریف استاندارد روتین سازمانی هم‌خوان نیست. کلید رسمی گزینهٔ یکم را درست می‌داند که از «بهینه عمل کردن سازمان‌ها در طول زمان به خاطر توسعه‌های فردی» سخن می‌گوید، اما تعریف رایج روتین سازمانی الگوی تکرارشونده و قابل‌تشخیص از کنش‌های به‌هم‌پیوسته است؛ بنابراین بدون شاهد بازشدهٔ هم‌خوان، ردیف نوشته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-phd_specialized-01a",
-      "sourceBatches": [
-        "exp-2026-12-14-phd_specialized-01a"
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.phd2162.1403.620C.185",
       "subject": "phd_specialized",
       "auditStatus": "explanation_insufficient",
@@ -2734,13 +2692,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: مزیت رقابتی پایدار در چارچوب اثربخشی مدیریت دانش، پیامد عملکرد سازمانی و نتیجهٔ راهبردی آن است و با کلید گزینهٔ چهارم هم‌خوان است، اما هیچ صفحهٔ قابل بازشدن در مخزن مرجع این طبقه‌بندی دقیق را مستقیم پشتیبانی نمی‌کند و اتصال گزینه به منبع موضوعی کافی احراز نشد؛ بدون شاهد بازشدهٔ کافی ردیف نوشته نشد.",
-      "originalReason": "مزیت رقابتی پایدار در چارچوب اثربخشی مدیریت دانش، پیامد عملکرد سازمانی و نتیجهٔ راهبردی آن است و با کلید گزینهٔ چهارم هم‌خوان است، اما هیچ صفحهٔ قابل بازشدن در مخزن مرجع این طبقه‌بندی دقیق را مستقیم پشتیبانی نمی‌کند و اتصال گزینه به منبع موضوعی کافی احراز نشد؛ بدون شاهد بازشدهٔ کافی ردیف نوشته نشد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: مزیت رقابتی پایدار در مدل اثربخشی مدیریت دانش فقط در PDF در دسترس بود و گزینه‌های صورت سؤال با ساختار منبع هم‌خوانی کامل ندارند.",
+      "originalReason": "نبود شاهد منبع: مزیت رقابتی پایدار در مدل اثربخشی مدیریت دانش فقط در PDF در دسترس بود و گزینه‌های صورت سؤال با ساختار منبع هم‌خوانی کامل ندارند.",
+      "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-phd_specialized-02a",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
       "sourceBatches": [
-        "exp-2026-12-14-phd_specialized-02a"
+        "exp-2026-12-14-phd_specialized-02a",
+        "exp-2026-12-18-phd_specialized-04a"
       ],
       "bankCorrectOption": 4,
       "answerIssues": [],
@@ -2755,13 +2714,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: پرسش نوع سازمانی را می‌پرسد که اثر ساختار بر اشتراک‌گذاری یا مدیریت دانش در آن واضح‌تر دیده می‌شود. گزینه‌های یکم، دوم و چهارم همگی سازمان‌هایی با دپارتمان‌ها یا سطوح متعدد، ساختار سلسله‌مراتبی و ساختار غیرمسطح را توصیف می‌کنند که در منابع مدیریت دانش نیز بر جریان دانش و اشتراک‌گذاری آن اثر می‌گذارند. هیچ منبع بازشدهٔ مرتبطی برتری روشن گزینهٔ سوم یعنی «غیرمتمرکز» را نسبت به این حالت‌ها پشتیبانی نمی‌کند و کلید رسمی گزینهٔ سوم است. حل مستقل به دلیل هم‌پوشانی گزینه‌ها و نبود شاهد روشن قطعی نیست.",
-      "originalReason": "پرسش نوع سازمانی را می‌پرسد که اثر ساختار بر اشتراک‌گذاری یا مدیریت دانش در آن واضح‌تر دیده می‌شود. گزینه‌های یکم، دوم و چهارم همگی سازمان‌هایی با دپارتمان‌ها یا سطوح متعدد، ساختار سلسله‌مراتبی و ساختار غیرمسطح را توصیف می‌کنند که در منابع مدیریت دانش نیز بر جریان دانش و اشتراک‌گذاری آن اثر می‌گذارند. هیچ منبع بازشدهٔ مرتبطی برتری روشن گزینهٔ سوم یعنی «غیرمتمرکز» را نسبت به این حالت‌ها پشتیبانی نمی‌کند و کلید رسمی گزینهٔ سوم است. حل مستقل به دلیل هم‌پوشانی گزینه‌ها و نبود شاهد روشن قطعی نیست.",
-      "note": null,
+      "reason": "نبود شاهد منبع: شواهد دربارهٔ وضوح بیشتر اثر ساختار سازمانی در سازمان غیرمتمرکز یکسان نیست و منبع HTML هم‌موضوع قابل اتکا برای همین گزاره یافت نشد.",
+      "originalReason": "نبود شاهد منبع: شواهد دربارهٔ وضوح بیشتر اثر ساختار سازمانی در سازمان غیرمتمرکز یکسان نیست و منبع HTML هم‌موضوع قابل اتکا برای همین گزاره یافت نشد.",
+      "note": "کلید رسمی گزینهٔ سوم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-16-phd_specialized-02a",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
       "sourceBatches": [
-        "exp-2026-12-16-phd_specialized-02a"
+        "exp-2026-12-16-phd_specialized-02a",
+        "exp-2026-12-18-phd_specialized-04a"
       ],
       "bankCorrectOption": 3,
       "answerIssues": [],
@@ -2776,13 +2736,14 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: No topically fitting source in referencePool for scenario planning driver prioritization by direct/indirect impact; Strategic_management page does not cover سناریو رانشگر اولویت‌بندی. Escalated per instruction: never attach topically-irrelevant URL.",
-      "originalReason": "No topically fitting source in referencePool for scenario planning driver prioritization by direct/indirect impact; Strategic_management page does not cover سناریو رانشگر اولویت‌بندی. Escalated per instruction: never attach topically-irrelevant URL.",
-      "note": null,
+      "reason": "نبود شاهد منبع: اولویت‌بندی پیشران‌های سناریو بر اساس اثر مستقیم و غیرمستقیم فقط در PDF مرجع یافت شد و صفحهٔ HTML قابل‌بازکردنی وجود نداشت.",
+      "originalReason": "نبود شاهد منبع: اولویت‌بندی پیشران‌های سناریو بر اساس اثر مستقیم و غیرمستقیم فقط در PDF مرجع یافت شد و صفحهٔ HTML قابل‌بازکردنی وجود نداشت.",
+      "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-phd_specialized-07a",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
       "sourceBatches": [
-        "exp-2026-12-14-phd_specialized-07a"
+        "exp-2026-12-14-phd_specialized-07a",
+        "exp-2026-12-18-phd_specialized-04a"
       ],
       "bankCorrectOption": 4,
       "answerIssues": [],
@@ -2797,40 +2758,18 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: No topically fitting source in referencePool for پنج‌ضلعی مکنزی (McKinsey pentagon / corporate pentagon) application to multi-business firm market value via structure change; pool has no McKinsey/corporate strategy page.",
-      "originalReason": "No topically fitting source in referencePool for پنج‌ضلعی مکنزی (McKinsey pentagon / corporate pentagon) application to multi-business firm market value via structure change; pool has no McKinsey/corporate strategy page.",
-      "note": null,
+      "reason": "نبود شاهد منبع: چارچوب پنج‌ضلعی مکنزی برای افزایش ارزش بازار شرکت چندکسب‌وکاره در PDF مرجع تأیید شد اما صفحهٔ HTML قابل‌بازکردن نداشت.",
+      "originalReason": "نبود شاهد منبع: چارچوب پنج‌ضلعی مکنزی برای افزایش ارزش بازار شرکت چندکسب‌وکاره در PDF مرجع تأیید شد اما صفحهٔ HTML قابل‌بازکردن نداشت.",
+      "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-phd_specialized-07a",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
       "sourceBatches": [
-        "exp-2026-12-14-phd_specialized-07a"
+        "exp-2026-12-14-phd_specialized-07a",
+        "exp-2026-12-18-phd_specialized-04a"
       ],
       "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.phd2162.1404.820A.156",
-      "subject": "phd_specialized",
-      "auditStatus": "answer_incorrect_or_invalid",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: ناسازگاری عددی: هزینهٔ نهایی برابر 3Q²−18Q+48 است و کمینهٔ آن در Q=3 برابر ۲۱ می‌شود؛ قیمت فروش ۱۰ کمتر از حداقل هزینهٔ نهایی و میانگین است و هیچ ناحیهٔ تولید سودآوری وجود ندارد.",
-      "originalReason": "ناسازگاری عددی: هزینهٔ نهایی برابر 3Q²−18Q+48 است و کمینهٔ آن در Q=3 برابر ۲۱ می‌شود؛ قیمت فروش ۱۰ کمتر از حداقل هزینهٔ نهایی و میانگین است و هیچ ناحیهٔ تولید سودآوری وجود ندارد.",
-      "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-phd_specialized-01a",
-      "sourceBatches": [
-        "exp-2026-12-18-phd_specialized-01a"
-      ],
-      "bankCorrectOption": null,
-      "answerIssues": [
-        "adjudicated_question_defective"
-      ],
-      "answerReason": "adjudicated_question_defective"
     },
     {
       "id": "q.phd2162.1404.820A.173",
@@ -2841,14 +2780,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: فهرست کتابی دلایل اهمیت کار تیمی در منبع درسی لادون آمده است، اما نشانی قابل‌بازکردن و مستقلی از متن صفحه یافت نشد و ارجاع به فایل بسته‌شده امکان‌پذیر نیست.",
-      "originalReason": "نبود شاهد منبع: فهرست کتابی دلایل اهمیت کار تیمی در منبع درسی لادون آمده است، اما نشانی قابل‌بازکردن و مستقلی از متن صفحه یافت نشد و ارجاع به فایل بسته‌شده امکان‌پذیر نیست.",
+      "reason": "نبود شاهد منبع: فهرست دلایل اهمیت کار تیمی در منبع درسی PDF آمده و صفحهٔ HTML قابل‌بازکردنی برای همین فهرست یافت نشد.",
+      "originalReason": "نبود شاهد منبع: فهرست دلایل اهمیت کار تیمی در منبع درسی PDF آمده و صفحهٔ HTML قابل‌بازکردنی برای همین فهرست یافت نشد.",
       "note": "کلید معتبر با گزینهٔ یکم هم‌خوان است، اما بدون منبع بازشدهٔ مستقیم ردیف نوشته نشد.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-phd_specialized-02a",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
       "sourceBatches": [
         "exp-2026-12-14-phd_specialized-08a",
-        "exp-2026-12-18-phd_specialized-02a"
+        "exp-2026-12-18-phd_specialized-02a",
+        "exp-2026-12-18-phd_specialized-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -2863,81 +2803,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: برای وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت هیچ منبع مستقلی پیدا نشد که همین فهرست را تأیید کند و گزینه‌های دیگر نیز پشتوانهٔ مستقل دارند.",
-      "originalReason": "نبود شاهد منبع: برای وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت هیچ منبع مستقلی پیدا نشد که همین فهرست را تأیید کند و گزینه‌های دیگر نیز پشتوانهٔ مستقل دارند.",
+      "reason": "نبود شاهد منبع: وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت کسب‌وکار در منبع بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت کسب‌وکار در منبع بازشدنی تأیید نشد.",
       "note": "بدون شاهد مستقیم موضوعی، نسبت دادن پاسخ به کلید حدس‌آمیز است و ردیف نوشته نشد.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-phd_specialized-02a",
+      "latestBatch": "exp-2026-12-18-phd_specialized-04a",
       "sourceBatches": [
         "exp-2026-12-14-phd_specialized-08a",
-        "exp-2026-12-18-phd_specialized-02a"
-      ],
-      "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.phd2162.1404.820A.197",
-      "subject": "phd_specialized",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: متن دقیق مکانیسم‌های تسهیل‌کنندهٔ جهت‌دهی در منبع درسی در فایل بسته یا صفحهٔ قابل‌بازکردنی در دسترس نبود و صفحهٔ مستقل دیگری همین دسته را تأیید نمی‌کند.",
-      "originalReason": "نبود شاهد منبع: متن دقیق مکانیسم‌های تسهیل‌کنندهٔ جهت‌دهی در منبع درسی در فایل بسته یا صفحهٔ قابل‌بازکردنی در دسترس نبود و صفحهٔ مستقل دیگری همین دسته را تأیید نمی‌کند.",
-      "note": "کلید معتبر با گزینهٔ دوم هم‌خوان است، اما بدون منبع بازشدهٔ مستقیم ردیف نوشته نشد.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-phd_specialized-02a",
-      "sourceBatches": [
-        "exp-2026-12-14-phd_specialized-09a",
-        "exp-2026-12-18-phd_specialized-02a"
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.phd2162.1404.820A.20",
-      "subject": "phd_specialized",
-      "auditStatus": "answer_incorrect_or_invalid",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: این سؤال در داوری پیشین به عنوان سؤال معیوب با کلید غیرمبتنی بر منبع اولیه علامت خورده است و نسبت دادن جاه‌طلبی و خویشاوندگرایی و تبعیض به یک اصل مشخص از اصول فایول با گزینه‌های داده‌شده هم‌خوان نیست.",
-      "originalReason": "ناسازگاری کلید رسمی: این سؤال در داوری پیشین به عنوان سؤال معیوب با کلید غیرمبتنی بر منبع اولیه علامت خورده است و نسبت دادن جاه‌طلبی و خویشاوندگرایی و تبعیض به یک اصل مشخص از اصول فایول با گزینه‌های داده‌شده هم‌خوان نیست.",
-      "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-18-phd_specialized-01a",
-      "sourceBatches": [
-        "exp-2026-12-18-phd_specialized-01a"
-      ],
-      "bankCorrectOption": null,
-      "answerIssues": [
-        "adjudicated_question_defective",
-        "official_answer_non_primary_source"
-      ],
-      "answerReason": "adjudicated_question_defective"
-    },
-    {
-      "id": "q.phd2162.1404.820A.78",
-      "subject": "phd_specialized",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: حل کور با کلید رسمی هم‌خوان است (گزینهٔ ۱، وابستگی به منابع)، اما صفحهٔ بازشدهٔ نظریهٔ وابستگی به منابع پشتیبانی دقیق و مستقیم برای ادعای «ریسک فرصت‌طلبی در هم‌رقابتی کمتر است» ارائه نمی‌کند؛ بنابراین به‌سبب نبود شاهد بازشدهٔ کافی ارجاع شد.",
-      "originalReason": "حل کور با کلید رسمی هم‌خوان است (گزینهٔ ۱، وابستگی به منابع)، اما صفحهٔ بازشدهٔ نظریهٔ وابستگی به منابع پشتیبانی دقیق و مستقیم برای ادعای «ریسک فرصت‌طلبی در هم‌رقابتی کمتر است» ارائه نمی‌کند؛ بنابراین به‌سبب نبود شاهد بازشدهٔ کافی ارجاع شد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-13-phd_specialized-13",
-      "sourceBatches": [
-        "exp-2026-12-13-phd_specialized-13"
+        "exp-2026-12-18-phd_specialized-02a",
+        "exp-2026-12-18-phd_specialized-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3143,61 +3017,17 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: نبود منبع بازشدهٔ S1/S2 کافی برای صورت منفی سؤال",
-      "originalReason": "نبود منبع بازشدهٔ S1/S2 کافی برای صورت منفی سؤال",
+      "reason": "نبود شاهد منبع: فهرست مسائل ساختار بودجهٔ ایران در منبع بازشدنی تأیید نکرد که «بحران مشروعیت» بیرون از فهرست باشد.",
+      "originalReason": "نبود شاهد منبع: فهرست مسائل ساختار بودجهٔ ایران در منبع بازشدنی تأیید نکرد که «بحران مشروعیت» بیرون از فهرست باشد.",
       "note": "مقالهٔ دانشگاه تهران دربارهٔ آسیب‌شناسی ساختار بودجه فهرستی از چالش‌ها می‌دهد، اما اثبات منفیِ سه گزینهٔ دیگر نسبت به «بحران مشروعیت» را کامل نمی‌کند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-12-public-finance-01",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-mixed-priority-01",
-        "exp-2026-12-12-public-finance-01"
+        "exp-2026-12-12-public-finance-01",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1393.107",
-      "subject": "public_finance",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: متن کتابیِ فهرست عوامل ناهماهنگی میان برنامه و بودجه در صورت سؤال نیامده است و از روی گزینه‌ها به‌تنهایی مشخص نیست کدام عامل در فهرست منبع منظور نشده است؛ کلید کارشناسی (گزینهٔ ۳) با استدلال مستقل قابل تأیید نیست.",
-      "originalReason": "متن کتابیِ فهرست عوامل ناهماهنگی میان برنامه و بودجه در صورت سؤال نیامده است و از روی گزینه‌ها به‌تنهایی مشخص نیست کدام عامل در فهرست منبع منظور نشده است؛ کلید کارشناسی (گزینهٔ ۳) با استدلال مستقل قابل تأیید نیست.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-public_finance-02a",
-      "sourceBatches": [
-        "exp-2026-12-12-public-finance-02",
-        "exp-2026-12-13-public-finance-02",
-        "exp-2026-12-14-public_finance-02a"
-      ],
-      "bankCorrectOption": 3,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1394.114",
-      "subject": "public_finance",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: در مخزن استخر هیچ نشانی موضوعاً مرتبط با فرایند تعیین سیاست بودجه‌ای شورای اقتصاد و منابع تعیین آن وجود ندارد و نشانی تازه‌ای نیز بدون حدس برگزیده نمی‌شود.",
-      "originalReason": "در مخزن استخر هیچ نشانی موضوعاً مرتبط با فرایند تعیین سیاست بودجه‌ای شورای اقتصاد و منابع تعیین آن وجود ندارد و نشانی تازه‌ای نیز بدون حدس برگزیده نمی‌شود.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-public_finance-03a",
-      "sourceBatches": [
-        "exp-2026-12-13-public-finance-03",
-        "exp-2026-12-14-public_finance-03a"
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3210,14 +3040,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: شماره و عنوان عصرهای بودجه‌ریزی در متن سؤال بدون ارائهٔ چارچوب کتابی مشخص آمده است و منبع عمومی هم‌موضوع، شمارهٔ عصر مربوط به پرسش کلیدی نقل‌شده را تأیید نمی‌کند؛ نسبت دادن قطعی گزینهٔ دوم بدون حدس ممکن نیست.",
-      "originalReason": "شماره و عنوان عصرهای بودجه‌ریزی در متن سؤال بدون ارائهٔ چارچوب کتابی مشخص آمده است و منبع عمومی هم‌موضوع، شمارهٔ عصر مربوط به پرسش کلیدی نقل‌شده را تأیید نمی‌کند؛ نسبت دادن قطعی گزینهٔ دوم بدون حدس ممکن نیست.",
-      "note": null,
+      "reason": "نبود شاهد منبع: تقسیم‌بندی پنج دورهٔ بودجه‌ریزی و پرسش کلیدی دورهٔ چهارم در منابع بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: تقسیم‌بندی پنج دورهٔ بودجه‌ریزی و پرسش کلیدی دورهٔ چهارم در منابع بازشدنی تأیید نشد.",
+      "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-public_finance-04a",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-public-finance-04",
-        "exp-2026-12-14-public_finance-04a"
+        "exp-2026-12-14-public_finance-04a",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 2,
       "answerIssues": [],
@@ -3232,57 +3063,16 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: حل با کلید می‌خواند (بعد خط‌مشی انضباط بودجه)، اما شاهد بازشدهٔ تخصصی ابعاد انضباط بودجه در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "originalReason": "حل با کلید می‌خواند (بعد خط‌مشی انضباط بودجه)، اما شاهد بازشدهٔ تخصصی ابعاد انضباط بودجه در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: چهار بُعد انضباط بودجه و نسبت «عدم استفاده از تبصره‌های قانونی» با بُعد خط‌مشی در منابع بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: چهار بُعد انضباط بودجه و نسبت «عدم استفاده از تبصره‌های قانونی» با بُعد خط‌مشی در منابع بازشدنی تأیید نشد.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-12-public-finance-04",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
-        "exp-2026-12-12-public-finance-04"
+        "exp-2026-12-12-public-finance-04",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1397.121",
-      "subject": "public_finance",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: حل با کلید می‌خواند (کاهش کنترل پارلمانی)، اما شاهد بازشدهٔ تخصصی معایب بودجه‌ریزی تعهدی دولتی در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "originalReason": "حل با کلید می‌خواند (کاهش کنترل پارلمانی)، اما شاهد بازشدهٔ تخصصی معایب بودجه‌ریزی تعهدی دولتی در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-12-public-finance-04",
-      "sourceBatches": [
-        "exp-2026-12-12-public-finance-04"
-      ],
-      "bankCorrectOption": 2,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1397.123",
-      "subject": "public_finance",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: حل با کلید می‌خواند (روش‌های کمی برای مالیات بر درآمد)، اما شاهد بازشدهٔ تخصصی روش‌های پیش‌بینی درآمد در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "originalReason": "حل با کلید می‌خواند (روش‌های کمی برای مالیات بر درآمد)، اما شاهد بازشدهٔ تخصصی روش‌های پیش‌بینی درآمد در این نشست پیدا نشد؛ ردیف ساخته نشد.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-12-public-finance-04",
-      "sourceBatches": [
-        "exp-2026-12-12-public-finance-04"
-      ],
-      "bankCorrectOption": 2,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3295,36 +3085,16 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ یک یعنی پیام بودجه است. پیام بودجه در ادبیات بودجه‌ریزی ایران سندی است که تحلیل شرایط اقتصادی و گزارش عملیات و تعادل بودجهٔ سال جاری را همراه لایحه می‌آورد، ولی صفحهٔ بازشده‌ای که همین تعریف را با همین واژه بیاورد پیدا نشد. بدون متن کتاب درسی، نسبت دادن این تعریف به پیام بودجه حدس است.",
-      "originalReason": "کلید رسمی گزینهٔ یک یعنی پیام بودجه است. پیام بودجه در ادبیات بودجه‌ریزی ایران سندی است که تحلیل شرایط اقتصادی و گزارش عملیات و تعادل بودجهٔ سال جاری را همراه لایحه می‌آورد، ولی صفحهٔ بازشده‌ای که همین تعریف را با همین واژه بیاورد پیدا نشد. بدون متن کتاب درسی، نسبت دادن این تعریف به پیام بودجه حدس است.",
-      "note": null,
+      "reason": "نبود شاهد منبع: تعریف «پیام بودجه» با این سه جزء فقط در منابع کمک‌آموزشی آزمون آمده و منبع رسمی بازشدنی برای آن یافت نشد.",
+      "originalReason": "نبود شاهد منبع: تعریف «پیام بودجه» با این سه جزء فقط در منابع کمک‌آموزشی آزمون آمده و منبع رسمی بازشدنی برای آن یافت نشد.",
+      "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-public_finance-01",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
-        "exp-2026-12-14-public_finance-01"
+        "exp-2026-12-14-public_finance-01",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1397.125",
-      "subject": "public_finance",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "finalState": "adjudication_referral",
-      "route": "source_research",
-      "requiresOwnerDecision": false,
-      "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: کلید رسمی گزینهٔ سه یعنی حکمرانی بودجه‌ای است و تعریف صورت سؤال با تعریف حکمرانی بودجه در منابع بین‌المللی می‌خواند، ولی صفحهٔ مرجع سازمان همکاری اقتصادی و توسعه با خطای دسترسی ۴۰۳ باز نشد و صفحهٔ جایگزین بازشده‌ای برای همین تعریف پیدا نشد. بدون شاهد بازشده، ردیف نوشته نمی‌شود.",
-      "originalReason": "کلید رسمی گزینهٔ سه یعنی حکمرانی بودجه‌ای است و تعریف صورت سؤال با تعریف حکمرانی بودجه در منابع بین‌المللی می‌خواند، ولی صفحهٔ مرجع سازمان همکاری اقتصادی و توسعه با خطای دسترسی ۴۰۳ باز نشد و صفحهٔ جایگزین بازشده‌ای برای همین تعریف پیدا نشد. بدون شاهد بازشده، ردیف نوشته نمی‌شود.",
-      "note": null,
-      "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-public_finance-01",
-      "sourceBatches": [
-        "exp-2026-12-14-public_finance-01"
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
@@ -3337,15 +3107,16 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: پاسخ به نام اندیشمندِ طرفدار لزوم دخالت دولت در توزیع درآمد به متن مرجع مشخص وابسته است و از متن سؤال به‌تنهایی میان بوکانن، میل و بنتام تمایز قطعی ساخته نمی‌شود؛ در استخر منابع این دسته نیز منبع موضوعی متناسبی برای این نسبت تاریخی وجود ندارد.",
-      "originalReason": "پاسخ به نام اندیشمندِ طرفدار لزوم دخالت دولت در توزیع درآمد به متن مرجع مشخص وابسته است و از متن سؤال به‌تنهایی میان بوکانن، میل و بنتام تمایز قطعی ساخته نمی‌شود؛ در استخر منابع این دسته نیز منبع موضوعی متناسبی برای این نسبت تاریخی وجود ندارد.",
-      "note": null,
+      "reason": "نبود شاهد منبع: ناسازگاری کلید رسمی: منابع تاریخ اندیشهٔ اقتصادی دخالت دولت در توزیع درآمد را بیشتر به جان استوارت میل و جرمی بنتام نسبت می‌دهند و انتساب یکتا به جیمز بوکانن تأیید نشد.",
+      "originalReason": "ناسازگاری کلید رسمی: منابع تاریخ اندیشهٔ اقتصادی دخالت دولت در توزیع درآمد را بیشتر به جان استوارت میل و جرمی بنتام نسبت می‌دهند و انتساب یکتا به جیمز بوکانن تأیید نشد.",
+      "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-14-public_finance-05a",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-public-finance-05",
         "exp-2026-12-13-public-finance-05",
-        "exp-2026-12-14-public_finance-05a"
+        "exp-2026-12-14-public_finance-05a",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 2,
       "answerIssues": [],
@@ -3360,14 +3131,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: حل مستقل با کلید رسمی اختلاف دارد و متن قانون محاسبات عمومی گزینهٔ دو را پشتیبانی می‌کند. مادهٔ ده قانون محاسبات عمومی درآمد عمومی را درآمد وزارتخانه‌ها و مؤسسات دولتی و مالیات و سود سهام شرکت‌های دولتی و درآمد حاصل از انحصارات می‌داند که عیناً با گزینهٔ دو منطبق است. در مقابل، کلید رسمی گزینهٔ یک یعنی درآمد بابت خدمات ارائه‌شده همچون راه‌آهن و پست را درست می‌داند که در تعریف مادهٔ ده نیامده است. بدون داوری دربارهٔ اختلاف کلید و تعریف قانونی، حدس انجام نمی‌شود.",
-      "originalReason": "حل مستقل با کلید رسمی اختلاف دارد و متن قانون محاسبات عمومی گزینهٔ دو را پشتیبانی می‌کند. مادهٔ ده قانون محاسبات عمومی درآمد عمومی را درآمد وزارتخانه‌ها و مؤسسات دولتی و مالیات و سود سهام شرکت‌های دولتی و درآمد حاصل از انحصارات می‌داند که عیناً با گزینهٔ دو منطبق است. در مقابل، کلید رسمی گزینهٔ یک یعنی درآمد بابت خدمات ارائه‌شده همچون راه‌آهن و پست را درست می‌داند که در تعریف مادهٔ ده نیامده است. بدون داوری دربارهٔ اختلاف کلید و تعریف قانونی، حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: اصطلاح‌شناسی کتابی درآمدهای مستقیم دولت در بودجه در منبع بازشدنی فارسی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: اصطلاح‌شناسی کتابی درآمدهای مستقیم دولت در بودجه در منبع بازشدنی فارسی تأیید نشد.",
       "note": "اصطلاح‌نامهٔ خاص کتاب‌های بودجه‌ریزی ایران دربارهٔ «درآمدهای مستقیم دولت در بودجه» در برابر درآمدهای مالیاتی؛ نیازمند منبع متنی فارسی دقیق.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-13-public-finance-07",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-public-finance-07",
-        "exp-2026-12-13-public-finance-07"
+        "exp-2026-12-13-public-finance-07",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3382,14 +3154,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: صورت سؤال و کلید با نام‌گذاری استاندارد قراردادها تناقض ظاهری دارد و متن دقیق کتاب درسی باز نشده است. عبارت ساخت و تملک و انتقال به صورت لفظی به مدل ساخت، تملک، انتقال نزدیک‌تر است، اما کلید رسمی گزینهٔ دو یعنی قرارداد ساخت، بهره‌برداری، انتقال را درست می‌داند. معلوم نیست در منبع درسی، تملک در صورت سؤال به معنای بهره‌برداری گرفته شده یا گزینه‌ها جابه‌جا شده‌اند. بدون متن بازشدهٔ دقیق دربارهٔ همین اصطلاح در کتاب درسی، حدس انجام نمی‌شود.",
-      "originalReason": "صورت سؤال و کلید با نام‌گذاری استاندارد قراردادها تناقض ظاهری دارد و متن دقیق کتاب درسی باز نشده است. عبارت ساخت و تملک و انتقال به صورت لفظی به مدل ساخت، تملک، انتقال نزدیک‌تر است، اما کلید رسمی گزینهٔ دو یعنی قرارداد ساخت، بهره‌برداری، انتقال را درست می‌داند. معلوم نیست در منبع درسی، تملک در صورت سؤال به معنای بهره‌برداری گرفته شده یا گزینه‌ها جابه‌جا شده‌اند. بدون متن بازشدهٔ دقیق دربارهٔ همین اصطلاح در کتاب درسی، حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: صورت سؤال به قواعد خاص کتابی بودجه‌ریزی ایران وابسته است و منبع بازشدنی موضوعی یافت نشد.",
+      "originalReason": "نبود شاهد منبع: صورت سؤال به قواعد خاص کتابی بودجه‌ریزی ایران وابسته است و منبع بازشدنی موضوعی یافت نشد.",
       "note": "صورت سؤال «ساخت - تملک - انتقال» را می‌پرسد اما کلید ثبت‌شده BOT است (که معمولاً معادل ساخت - بهره‌برداری - انتقال است، نه تملک). نیازمند بررسی دستی منبع آزمون.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-13-public-finance-07",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-public-finance-07",
-        "exp-2026-12-13-public-finance-07"
+        "exp-2026-12-13-public-finance-07",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 2,
       "answerIssues": [],
@@ -3404,14 +3177,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: پشتوانهٔ بازشده تعریف انواع قدرت تصویبی پارلمان و جایگاه تسهیلات ویژه را اثبات نمی‌کند. صفحهٔ سؤال در کنکوراستادی فقط صورت سؤال و گزینه‌ها را نشان می‌دهد و پاسخ راهنما در متن بازشده نیامده است. اینکه در هنگام تصویب بودجه به یک دستگاه یا برنامه مجوز اختیار در مصرف اعتبارات داده می‌شود، نیازمند تعریف بازشدهٔ تسهیلات ویژه در برابر قانون بودجهٔ تخصیصی و قانون تنفیذی است و بدون آن حدس انجام نمی‌شود.",
-      "originalReason": "پشتوانهٔ بازشده تعریف انواع قدرت تصویبی پارلمان و جایگاه تسهیلات ویژه را اثبات نمی‌کند. صفحهٔ سؤال در کنکوراستادی فقط صورت سؤال و گزینه‌ها را نشان می‌دهد و پاسخ راهنما در متن بازشده نیامده است. اینکه در هنگام تصویب بودجه به یک دستگاه یا برنامه مجوز اختیار در مصرف اعتبارات داده می‌شود، نیازمند تعریف بازشدهٔ تسهیلات ویژه در برابر قانون بودجهٔ تخصیصی و قانون تنفیذی است و بدون آن حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: دسته‌بندی کتابی انواع قدرت تصویبی پارلمان در منبع بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: دسته‌بندی کتابی انواع قدرت تصویبی پارلمان در منبع بازشدنی تأیید نشد.",
       "note": "دسته‌بندی کتاب درسی فارسی دربارهٔ انواع قدرت تصویبی پارلمان («تسهیلات ویژه»، «قانون تنفیذی»، «لوایح یک‌شوری»)؛ بدون شاهد بازشده.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-13-public-finance-07",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-public-finance-07",
-        "exp-2026-12-13-public-finance-07"
+        "exp-2026-12-13-public-finance-07",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3426,14 +3200,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: پشتوانهٔ بازشده ادعای دقیق سؤال دربارهٔ حفظ کارایی اقتصادی پس از جایگزینی مالیات بر مصرف با مالیات بر درآمد را اثبات نمی‌کند. منابع یافت‌شده دربارهٔ برتری مالیات بر مصرف یا آثار رفاهی آن هستند و جهت جایگزینی آن‌ها برعکس صورت سؤال است و اثر درآمدی و کارایی را با همین ترکیب تأیید نمی‌کنند. بدون متن کتاب درسی با همین گزارهٔ دقیق، حدس انجام نمی‌شود.",
-      "originalReason": "پشتوانهٔ بازشده ادعای دقیق سؤال دربارهٔ حفظ کارایی اقتصادی پس از جایگزینی مالیات بر مصرف با مالیات بر درآمد را اثبات نمی‌کند. منابع یافت‌شده دربارهٔ برتری مالیات بر مصرف یا آثار رفاهی آن هستند و جهت جایگزینی آن‌ها برعکس صورت سؤال است و اثر درآمدی و کارایی را با همین ترکیب تأیید نمی‌کنند. بدون متن کتاب درسی با همین گزارهٔ دقیق، حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: نتیجهٔ حفظ کارایی در جایگزینی مالیات بر مصرف با مالیات بر درآمد به فرض ثابت بودن عرضهٔ کار وابسته است و منبع بازشدنی آن یافت نشد.",
+      "originalReason": "نبود شاهد منبع: نتیجهٔ حفظ کارایی در جایگزینی مالیات بر مصرف با مالیات بر درآمد به فرض ثابت بودن عرضهٔ کار وابسته است و منبع بازشدنی آن یافت نشد.",
       "note": "نتیجهٔ حفظ کارایی اقتصادی در جایگزینی مالیات بر مصرف کل کالاها با مالیات بر درآمد به فرض ثابت بودن عرضهٔ کار وابسته است و بدون متن درسنامهٔ منبع ممکن است با q.k1401.119 تناقض ظاهری ایجاد کند.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-13-public-finance-07",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-public-finance-07",
-        "exp-2026-12-13-public-finance-07"
+        "exp-2026-12-13-public-finance-07",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
@@ -3448,14 +3223,15 @@
       "route": "source_research",
       "requiresOwnerDecision": false,
       "quarantineCandidate": false,
-      "reason": "نبود شاهد منبع: پشتوانهٔ بازشده اصطلاح ترمیم بودجه پیش از اتمام تصویب پارلمان را اثبات نمی‌کند. منابع یافت‌شده متمم و اصلاح بودجه را پس از تصویب بودجه تعریف می‌کنند و دربارهٔ بازنگری قوهٔ مجریه پیش از پایان اقدامات تصویبی پارلمان، اصطلاح ترمیم بودجه را به همین صورت تصریح نمی‌کنند. تمایز ترمیم از اصلاح و متمم نیازمند متن کتاب درسی بازشده است و بدون آن حدس انجام نمی‌شود.",
-      "originalReason": "پشتوانهٔ بازشده اصطلاح ترمیم بودجه پیش از اتمام تصویب پارلمان را اثبات نمی‌کند. منابع یافت‌شده متمم و اصلاح بودجه را پس از تصویب بودجه تعریف می‌کنند و دربارهٔ بازنگری قوهٔ مجریه پیش از پایان اقدامات تصویبی پارلمان، اصطلاح ترمیم بودجه را به همین صورت تصریح نمی‌کنند. تمایز ترمیم از اصلاح و متمم نیازمند متن کتاب درسی بازشده است و بدون آن حدس انجام نمی‌شود.",
+      "reason": "نبود شاهد منبع: تمایز اصطلاحی «ترمیم»، «اصلاح» و «متمم بودجه» در منبع فارسی بازشدنی تأیید نشد.",
+      "originalReason": "نبود شاهد منبع: تمایز اصطلاحی «ترمیم»، «اصلاح» و «متمم بودجه» در منبع فارسی بازشدنی تأیید نشد.",
       "note": "تمایز اصطلاحی «ترمیم بودجه»، «اصلاح بودجه» و «متمم بودجه» در ادبیات بودجه‌ریزی ایران؛ نیازمند استناد دقیق به منبع فارسی.",
       "ownerAction": "تکمیل منبع مستقیم و بازشده یا پذیرش ارجاع بدون توضیح.",
-      "latestBatch": "exp-2026-12-13-public-finance-07",
+      "latestBatch": "exp-2026-12-18-public_finance-04a",
       "sourceBatches": [
         "exp-2026-12-12-public-finance-07",
-        "exp-2026-12-13-public-finance-07"
+        "exp-2026-12-13-public-finance-07",
+        "exp-2026-12-18-public_finance-04a"
       ],
       "bankCorrectOption": 1,
       "answerIssues": [],
