@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-18T23:33:45.554Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 11193,
+  "urlResults": [
+    {
+      "url": "https://archive.org/stream/in.ernet.dli.2015.13518/2015.13518.General-And-Industrial-Management_djvu.txt",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 299058,
+      "title": "Full text of &quot;General And Industrial Management&quot;"
+    },
+    {
+      "url": "https://ibimapublishing.com/articles/CIBIMA/2015/928262/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 129473,
+      "title": "The Effect of Knowledge Management Processes on Organizational Business Processes’ and Employees’ Benefits in an Academi"
+    }
+  ]
+}

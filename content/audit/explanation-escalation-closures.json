@@ -1,10 +1,10 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:34:03.718Z",
+  "generatedAt": "2026-12-18T23:34:06.002Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 546,
-    "closedByApplied": 481,
+    "uniqueClosed": 548,
+    "closedByApplied": 483,
     "closedByAuditComplete": 65,
     "escalationBatches": 473
   },
@@ -5749,6 +5749,29 @@
         "exp-2026-12-14-phd_specialized-09a"
       ],
       "reason": "No topically fitting source in referencePool for diagrammatic reasoning in geometric knowledge systems; pool has no diagrammatic-reasoning/KBS page."
+    },
+    {
+      "id": "q.phd2162.1404.820A.197",
+      "subject": "phd_specialized",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-phd_specialized-04a",
+      "escalationBatches": [
+        "exp-2026-12-14-phd_specialized-09a",
+        "exp-2026-12-18-phd_specialized-02a"
+      ],
+      "reason": "نبود شاهد منبع: متن دقیق مکانیسم‌های تسهیل‌کنندهٔ جهت‌دهی در منبع درسی در فایل بسته یا صفحهٔ قابل‌بازکردنی در دسترس نبود و صفحهٔ مستقل دیگری همین دسته را تأیید نمی‌کند."
+    },
+    {
+      "id": "q.phd2162.1404.820A.20",
+      "subject": "phd_specialized",
+      "auditStatus": "answer_incorrect_or_invalid",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-phd_specialized-04a",
+      "escalationBatches": [
+        "exp-2026-12-18-phd_specialized-01a"
+      ],
+      "reason": "ناسازگاری کلید رسمی: این سؤال در داوری پیشین به عنوان سؤال معیوب با کلید غیرمبتنی بر منبع اولیه علامت خورده است و نسبت دادن جاه‌طلبی و خویشاوندگرایی و تبعیض به یک اصل مشخص از اصول فایول با گزینه‌های داده‌شده هم‌خوان نیست."
     },
     {
       "id": "q.phd2162.1404.950A.18",

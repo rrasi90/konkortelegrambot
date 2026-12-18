@@ -1,0 +1,585 @@
+{
+  "batchId": "exp-2026-12-18-phd_specialized-04a",
+  "subject": "phd_specialized",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 12,
+  "slice": [
+    0,
+    20
+  ],
+  "count": 12,
+  "items": [
+    {
+      "id": "q.phd2162.1403.620C.13",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 13,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "«پیشی گرفتن رقبا» و «انحراف از برنامه تنظیم شده» به ترتیب جزو کدام روش‌های رسمی مسئله‌یابی است؟",
+      "passage": null,
+      "options": [
+        "مستقیم - غیرمستقیم",
+        "غیرمستقیم - مستقیم",
+        "مستقیم - مستقیم",
+        "غیرمستقیم - غیرمستقیم"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید بازداوری ۲۰۲۶-۱۲-۰۱ (docx-key-table-vs-evidence-registered): سبقت رقبا و انحراف از برنامه هر دو از نشانه‌های مستقیم مسئله‌یابی‌اند؛ گزینه ۳.؛ کلید جدول Word: گزینهٔ 3؛ کلید پیشین بانک: گزینهٔ 2؛ این پاسخ کلید رسمی نیست و از بازداوری مستقل با استدلال آمده است..",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور با کلید هم‌خوان است، اما صفحهٔ بازشدهٔ حل مسئله نگاشت «پیشی گرفتن رقبا» و «انحراف از برنامه» به روش‌های مستقیم و غیرمستقیم مسئله‌یابی را پشتیبانی نمی‌کند؛ بدون شاهد بازشدهٔ کافی، ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.172",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 172,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "تعریف «روتین» در سازمان چیست؟",
+      "passage": null,
+      "options": [
+        "بهینه عمل کردن سازمان‌ها در طول زمان و به خاطر توسعه‌های فردی در تولید محصول یا ارائه سرویس",
+        "عملکرد معمول در تولید محصول در سازمان‌ها و به خاطر توسعه محصول",
+        "عملکرد بهینه در ارائه سرویس در سازمان‌ها و به خاطر رضایت مشتریان",
+        "شفاف‌سازی فرایند سازمانی در عملکرد و به خاطر افزایش فروش"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۷۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 172 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل مستقل به گزینهٔ روشنی نرسید و متن گزینه‌ها با تعریف استاندارد روتین سازمانی هم‌خوان نیست. کلید رسمی گزینهٔ یکم را درست می‌داند که از «بهینه عمل کردن سازمان‌ها در طول زمان به خاطر توسعه‌های فردی» سخن می‌گوید، اما تعریف رایج روتین سازمانی الگوی تکرارشونده و قابل‌تشخیص از کنش‌های به‌هم‌پیوسته است؛ بنابراین بدون شاهد بازشدهٔ هم‌خوان، ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.185",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 185,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "مزیت رقابتی پایدار جزو کدام نوع اثربخشی مدیریت دانش است؟",
+      "passage": null,
+      "options": [
+        "تجربه مشترک",
+        "توسعه تولید",
+        "داخلی‌سازی",
+        "عملکرد سازمانی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 185 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "مزیت رقابتی پایدار در چارچوب اثربخشی مدیریت دانش، پیامد عملکرد سازمانی و نتیجهٔ راهبردی آن است و با کلید گزینهٔ چهارم هم‌خوان است، اما هیچ صفحهٔ قابل بازشدن در مخزن مرجع این طبقه‌بندی دقیق را مستقیم پشتیبانی نمی‌کند و اتصال گزینه به منبع موضوعی کافی احراز نشد؛ بدون شاهد بازشدهٔ کافی ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-phd_specialized-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.192",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 192,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اثر ساختار سازمانی در اشتراک‌گذاری یا مدیریت دانش در کدام نوع سازمان‌ها به وضوح دیده می‌شود؟",
+      "passage": null,
+      "options": [
+        "با تعدد دپارتمان‌ها یا سطوح مختلف",
+        "دارای ساختار سلسله مراتبی",
+        "غیرمتمرکز",
+        "غیرمسطح"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۹۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 192 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "پرسش نوع سازمانی را می‌پرسد که اثر ساختار بر اشتراک‌گذاری یا مدیریت دانش در آن واضح‌تر دیده می‌شود. گزینه‌های یکم، دوم و چهارم همگی سازمان‌هایی با دپارتمان‌ها یا سطوح متعدد، ساختار سلسله‌مراتبی و ساختار غیرمسطح را توصیف می‌کنند که در منابع مدیریت دانش نیز بر جریان دانش و اشتراک‌گذاری آن اثر می‌گذارند. هیچ منبع بازشدهٔ مرتبطی برتری روشن گزینهٔ سوم یعنی «غیرمتمرکز» را نسبت به این حالت‌ها پشتیبانی نمی‌کند و کلید رسمی گزینهٔ سوم است. حل مستقل به دلیل هم‌پوشانی گزینه‌ها و نبود شاهد روشن قطعی نیست.",
+        "note": null,
+        "batch": "exp-2026-12-16-phd_specialized-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.77",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 77,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در برنامه‌ریزی مبتنی بر سناریو اولویت‌بندی پیشران‌ها بر اساس کدام یک مورد تحلیل قرار می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "تجزیه و تحلیل روند - اثر",
+        "احتمال وقوع هم‌زمان رخدادها",
+        "تعیین آستانه و علایم بروز سناریوها",
+        "میزان اثر مستقیم و غیرمستقیم بر موضوع سناریو"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۷۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 77 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "No topically fitting source in referencePool for scenario planning driver prioritization by direct/indirect impact; Strategic_management page does not cover سناریو رانشگر اولویت‌بندی. Escalated per instruction: never attach topically-irrelevant URL.",
+        "note": null,
+        "batch": "exp-2026-12-14-phd_specialized-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.80",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 80,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "چارچوب پنج‌ضلعی مکنزی چه کاربردی دارد؟",
+      "passage": null,
+      "options": [
+        "بررسی افزایش سرعت یک شرکت چند کسب و کاره از طریق تغییر ساختار بنگاه",
+        "بررسی افزایش ارزش بازار یک شرکت چند کسب و کاره از طریق تغییر ساختار شرکت",
+        "بررسی فرصت‌های استراتژیک و عملیاتی شرکت از طریق تغییر فرایندهای یک شرکت",
+        "بررسی فرصت‌های از دست رفته استراتژیک و عملیاتی از طریق تغییر فرایندهای یک شرکت"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۸۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 80 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "No topically fitting source in referencePool for پنج‌ضلعی مکنزی (McKinsey pentagon / corporate pentagon) application to multi-business firm market value via structure change; pool has no McKinsey/corporate strategy page.",
+        "note": null,
+        "batch": "exp-2026-12-14-phd_specialized-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.156",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 156,
+      "primaryStatus": "answer_incorrect_or_invalid",
+      "questionText": "شرکت آلفا معادله هزینه تولید محصول خود را به صورت TC = Q^3 - 9Q^2 + 48Q تنظیم کرده است. چنانچه قیمت فروش هر واحد این محصول ثابت و برابر با ۱۰ واحد پولی باشد آنگاه بازه مناسب تولید کدام است؟",
+      "passage": null,
+      "options": [
+        "2 < Q < 16",
+        "2 < Q < 8",
+        "Q > 16",
+        "Q > 3"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": null,
+      "authoritativeOption1Based": null,
+      "keyMatch": true,
+      "verificationStatus": "no_correct_option",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۱۵۶ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (بالا)",
+      "currentExplanation": "آزمون دکتری مدیریت ۱۴۰۴ (کد 2162، دفترچهٔ 820A) — سؤال ۱۵۶. وضعیت: هیچ‌یک از چهار گزینه با تحلیل علمی سازگار نیست؛ صورت سؤال یا گزینه‌ها نقص دارد. استدلال: MC=3Q²−18Q+48. کمینهٔ MC در Q=3 برابر 21 است؛ چون قیمت فروش 10 کمتر از حداقل MC و حتی AC است، هیچ مقدار تولید مثبت سودآور نیست. نتیجه: این سؤال با کلید حدسی پر نمی‌شود و برای اصلاح منبع یا بازبینی انسانی علامت خورده است.",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ناسازگاری عددی: هزینهٔ نهایی برابر 3Q²−18Q+48 است و کمینهٔ آن در Q=3 برابر ۲۱ می‌شود؛ قیمت فروش ۱۰ کمتر از حداقل هزینهٔ نهایی و میانگین است و هیچ ناحیهٔ تولید سودآوری وجود ندارد.",
+        "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.173",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 173,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "به کدام دلایل امروزه همکاری و انجام کار تیمی اهمیت به سزایی دارد؟",
+      "passage": null,
+      "options": [
+        "تغییر ذات کاری - افزایش کار حرفه‌ای - تغییر دامنه هدف شرکت - تأکید بر نوآوری - تغییر فرهنگ کاری",
+        "بهره‌گیری از ظرفیت‌ها در اقصی نقاط جهان - فناوری‌های شبکه - توسعه زیرساخت‌ها - مدیریت‌های جوان - کارآمدی بیشتر",
+        "تغییرات محیطی فراوان - نیاز به توسعه فناوری - اهمیت کارکرد صحیح فناوری - مدیران نواندیش - گستردگی سازمان‌ها",
+        "بهره‌گیری از ظرفیت کشورها - جهانی‌سازی تجارت - فروش محصول در داخل و خارج - توسعه شبکه‌های اجتماعی - تغییر فرهنگ کاری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۱۷۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 173 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: فهرست کتابی دلایل اهمیت کار تیمی در منبع درسی لادون آمده است، اما نشانی قابل‌بازکردن و مستقلی از متن صفحه یافت نشد و ارجاع به فایل بسته‌شده امکان‌پذیر نیست.",
+        "note": "کلید معتبر با گزینهٔ یکم هم‌خوان است، اما بدون منبع بازشدهٔ مستقیم ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.179",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 179,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "تغییر فناوری به کدام عوامل یا افراد وابسته است؟",
+      "passage": null,
+      "options": [
+        "مشتریان سازمان - جهت و تغییر بازار - رقابت کسب و کار",
+        "تجارت جهانی - سهم بازار - تصمیم‌گیری در خصوص چه کسی، چگونه و چه زمانی",
+        "افرادی داخل و برون سازمان - نگرش فکری مدیران - نگرش فکری افراد برون‌سازمانی",
+        "افرادی که اطلاعات را در اختیار دارند یا کنترل می‌کنند - کسانی که حق دسترسی و به‌روزرسانی اطلاعات را دارند - افراد تصمیم‌گیر در خصوص چه کسی، چگونه و چه زمانی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۱۷۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 179 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: برای وابستگی تغییر فناوری به مشتریان، جهت بازار و رقابت هیچ منبع مستقلی پیدا نشد که همین فهرست را تأیید کند و گزینه‌های دیگر نیز پشتوانهٔ مستقل دارند.",
+        "note": "بدون شاهد مستقیم موضوعی، نسبت دادن پاسخ به کلید حدس‌آمیز است و ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.197",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 197,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "مکانیسم‌های تسهیل‌کننده جهت‌دهی در سیستم‌های کاربردی دانش شامل کدام دسته است؟",
+      "passage": null,
+      "options": [
+        "روابط سلسله مراتبی سنتی در سازمان‌ها - توسعه نرم‌افزاری - توسعه سخت‌افزاری",
+        "روابط سلسله مراتبی سنتی در سازمان‌ها - میزهای خدمت - مراکز پشتیبانی",
+        "توسعه نرم‌افزاری - مکانیسم‌های فناورانه - سیستم‌های سنتی اطلاعاتی",
+        "میزهای خدمت - سیستم‌های سنتی اطلاعاتی - مراکز پشتیبانی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۱۹۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 197 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: متن دقیق مکانیسم‌های تسهیل‌کنندهٔ جهت‌دهی در منبع درسی در فایل بسته یا صفحهٔ قابل‌بازکردنی در دسترس نبود و صفحهٔ مستقل دیگری همین دسته را تأیید نمی‌کند.",
+        "note": "کلید معتبر با گزینهٔ دوم هم‌خوان است، اما بدون منبع بازشدهٔ مستقیم ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.20",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 20,
+      "primaryStatus": "answer_incorrect_or_invalid",
+      "questionText": "بر اساس دیدگاه فایول «جاه‌طلبی و بلندپروازی افراد، خویشاوندگرایی، تبعیض و بی‌خردی» در نتیجه عدم رعایت کدام یک از اصول مدیریت حاصل می‌شود؟",
+      "passage": null,
+      "options": [
+        "نظم",
+        "انضباط",
+        "سلسله مراتب",
+        "روحیه همکاری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۲۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 20 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ناسازگاری کلید رسمی: این سؤال در داوری پیشین به عنوان سؤال معیوب با کلید غیرمبتنی بر منبع اولیه علامت خورده است و نسبت دادن جاه‌طلبی و خویشاوندگرایی و تبعیض به یک اصل مشخص از اصول فایول با گزینه‌های داده‌شده هم‌خوان نیست.",
+        "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.78",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 78,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "بر اساس کدام نظریه ریسک فرصت‌طلبی در هم‌رقابتی کمتر است؟",
+      "passage": null,
+      "options": [
+        "وابستگی به منابع",
+        "قابلیت‌های پویا",
+        "هزینه مبادله",
+        "بازی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۷۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 78 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "حل کور با کلید رسمی هم‌خوان است (گزینهٔ ۱، وابستگی به منابع)، اما صفحهٔ بازشدهٔ نظریهٔ وابستگی به منابع پشتیبانی دقیق و مستقیم برای ادعای «ریسک فرصت‌طلبی در هم‌رقابتی کمتر است» ارائه نمی‌کند؛ بنابراین به‌سبب نبود شاهد بازشدهٔ کافی ارجاع شد.",
+        "note": null,
+        "batch": "exp-2026-12-13-phd_specialized-13"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}
