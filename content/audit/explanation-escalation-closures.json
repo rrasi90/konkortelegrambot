@@ -1,10 +1,10 @@
 {
   "schema": "explanation-escalation-closures-v1",
-  "generatedAt": "2026-12-18T23:04:04.513Z",
+  "generatedAt": "2026-12-18T23:04:06.772Z",
   "criteria": "ارجاع قدیمی بسته می‌شود اگر توضیح آن در applied.json اعمال شده باشد یا ممیزی readiness وضعیت سؤال را complete ثبت کرده باشد.",
   "totals": {
-    "uniqueClosed": 531,
-    "closedByApplied": 466,
+    "uniqueClosed": 533,
+    "closedByApplied": 468,
     "closedByAuditComplete": 65,
     "escalationBatches": 469
   },
@@ -1046,6 +1046,19 @@
       "reason": "منبع موضوعی هم‌ارز برای تمایز رویکرد رفتاری و رویکرد ویژگی‌ها در رهیافت روان‌شناسی کارآفرینی؛ کلید با رویکرد ویژگی‌ها و تمرکز بر شخص نیز در تعارض تفسیری است و منبع مستقیم یافت نشد در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد."
     },
     {
+      "id": "q.k1393.211",
+      "subject": "entrepreneurship",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-entrepreneurship-03a",
+      "escalationBatches": [
+        "exp-2026-12-12-entrepreneurship-02",
+        "exp-2026-12-14-entrepreneurship-02a",
+        "exp-2026-12-14-entrepreneurship-02b"
+      ],
+      "reason": "نظریهٔ عرضهٔ کارآفرینی هوسلیتز و گروه‌های اقلیت فرهنگی در منبع مستقیم هم‌موضوع دسته بازیابی نشد."
+    },
+    {
       "id": "q.k1393.216",
       "subject": "entrepreneurship",
       "auditStatus": "complete",
@@ -1530,6 +1543,18 @@
         "exp-2026-12-12-entrepreneurship-03"
       ],
       "reason": "اگرچه ادبیات کلی حذف کارآفرین از اقتصاد نئوکلاسیک را پشتیبانی می‌کند، صفحه‌های بازشده (DOI و فصل تیلور و فرانسیس) متن کامل قابل استناد برای همین ادعا ارائه نکردند؛ پس برای احتیاط ردیف ساخته نشد."
+    },
+    {
+      "id": "q.k1394.220",
+      "subject": "entrepreneurship",
+      "auditStatus": "explanation_insufficient",
+      "closedBy": "applied_explanation",
+      "appliedBatch": "exp-2026-12-18-entrepreneurship-03a",
+      "escalationBatches": [
+        "exp-2026-12-12-entrepreneurship-03",
+        "exp-2026-12-14-entrepreneurship-03a"
+      ],
+      "reason": "تعریف مکتب هاروارد دربارهٔ فعالیت آگاهانهٔ سودمحور در منبع مستقیم هم‌موضوع دسته تأیید نشد."
     },
     {
       "id": "q.k1394.224",

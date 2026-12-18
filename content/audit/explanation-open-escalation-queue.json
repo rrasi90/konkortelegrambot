@@ -1,12 +1,12 @@
 {
   "schema": "explanation-open-escalation-queue-v1",
-  "generatedAt": "2026-12-18T23:04:04.513Z",
+  "generatedAt": "2026-12-18T23:04:06.772Z",
   "criteria": "ارجاع‌های یکتای باز: در هیچ دستهٔ اعمال‌شده نیستند و وضعیت ممیزی آن‌ها complete نیست. هر شناسه فقط یک ردیف دارد.",
   "totals": {
-    "openUnique": 757,
+    "openUnique": 755,
     "escalationBatches": 469,
     "byCategory": {
-      "نبود شاهد منبع": 211,
+      "نبود شاهد منبع": 209,
       "ناسازگاری عددی": 191,
       "ناسازگاری کلید": 130,
       "ابهام صورت سؤال": 107,
@@ -21,10 +21,10 @@
       "phd_specialized": 45,
       "transportation": 37,
       "business_transportation": 36,
-      "entrepreneurship": 26,
       "financial_management": 26,
       "public_finance": 26,
       "investment_risk": 25,
+      "entrepreneurship": 24,
       "management_theories": 21,
       "marketing": 21,
       "publishing": 21,
@@ -36,7 +36,7 @@
       "human_resources": 7
     },
     "byAuditStatus": {
-      "explanation_insufficient": 714,
+      "explanation_insufficient": 712,
       "answer_incorrect_or_invalid": 35,
       "explanation_missing": 7,
       "answer_conflict": 1
@@ -2340,42 +2340,6 @@
       "answerReason": "server_official_key_file"
     },
     {
-      "id": "q.k1393.211",
-      "subject": "entrepreneurship",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "نظریهٔ عرضهٔ کارآفرینی هوسلیتز و گروه‌های اقلیت فرهنگی در منبع مستقیم هم‌موضوع دسته بازیابی نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-entrepreneurship-02b",
-      "escalationCount": 4,
-      "sourceBatches": [
-        "exp-2026-12-12-entrepreneurship-02",
-        "exp-2026-12-14-entrepreneurship-02a",
-        "exp-2026-12-14-entrepreneurship-02b"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-12-entrepreneurship-02",
-          "reason": "نسبت گروه‌های اقلیت فرهنگی به نظریهٔ عرضهٔ کارآفرینی هوسلیتز با منبع بازشدهٔ مستقیم از آثار هوسلیتز پشتیبانی نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-entrepreneurship-02a",
-          "reason": "منبع موضوعی هم‌ارز برای موتورهای محرکهٔ توسعهٔ کارآفرینی و اقتصادی در نظریهٔ عرضهٔ کارآفرینی هوسلیتز دربارهٔ گروه‌های اقلیت فرهنگی در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-entrepreneurship-02b",
-          "reason": "نظریهٔ عرضهٔ کارآفرینی هوسلیتز و گروه‌های اقلیت فرهنگی در منبع مستقیم هم‌موضوع دسته بازیابی نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-entrepreneurship-02b",
-          "reason": "unspecified"
-        }
-      ],
-      "bankCorrectOption": 4,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
       "id": "q.k1393.213",
       "subject": "entrepreneurship",
       "auditStatus": "explanation_insufficient",
@@ -2614,37 +2578,6 @@
         }
       ],
       "bankCorrectOption": 1,
-      "answerIssues": [],
-      "answerReason": "server_official_key_file"
-    },
-    {
-      "id": "q.k1394.220",
-      "subject": "entrepreneurship",
-      "auditStatus": "explanation_insufficient",
-      "category": "نبود شاهد منبع",
-      "reason": "تعریف مکتب هاروارد دربارهٔ فعالیت آگاهانهٔ سودمحور در منبع مستقیم هم‌موضوع دسته تأیید نشد.",
-      "note": null,
-      "latestBatch": "exp-2026-12-14-entrepreneurship-03a",
-      "escalationCount": 3,
-      "sourceBatches": [
-        "exp-2026-12-12-entrepreneurship-03",
-        "exp-2026-12-14-entrepreneurship-03a"
-      ],
-      "history": [
-        {
-          "batch": "exp-2026-12-12-entrepreneurship-03",
-          "reason": "نسبت دادن تعریف فعالیت آگاهانهٔ سودمحور به «مکتب هاروارد» با شاهد بازشدهٔ دقیق تأیید نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-entrepreneurship-03a",
-          "reason": "تعریف مکتب هاروارد دربارهٔ فعالیت آگاهانهٔ سودمحور در منبع مستقیم هم‌موضوع دسته تأیید نشد."
-        },
-        {
-          "batch": "exp-2026-12-14-entrepreneurship-03a",
-          "reason": "unspecified"
-        }
-      ],
-      "bankCorrectOption": 3,
       "answerIssues": [],
       "answerReason": "server_official_key_file"
     },
