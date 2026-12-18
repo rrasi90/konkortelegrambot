@@ -1,0 +1,484 @@
+{
+  "batchId": "exp-2026-12-18-math_stats-01a",
+  "subject": "math_stats",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": true,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 20,
+  "slice": [
+    0,
+    10
+  ],
+  "count": 10,
+  "items": [
+    {
+      "id": "q.phd2162.1397.126D.11",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 11,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "رابطه بین کارایی سه برآوردکننده زیر کدام است؟ (X1, X2, X3 نمونه‌ای تصادفی از یک جامعه هستند)\nT1 = (4/8)X1 + (1/8)X2 + (9/24)X3 | T2 = (1/3)X1 + (1/3)X2 + (1/3)X3 | T3 = (1/3)X1 + (2/3)X2",
+      "passage": null,
+      "options": [
+        "کارایی T1 > کارایی T2 > کارایی T3",
+        "کارایی T3 > کارایی T1 > کارایی T2",
+        "کارایی T3 > کارایی T2 > کارایی T1",
+        "کارایی T2 > کارایی T1 > کارایی T3"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۱۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 11 (phd-docx-key-table).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1397.126D.14",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 14,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "برای آزمون فرض میانگین ناحیه رد فرض صفر به صورت شکل زیر است (ناحیه بحرانی α در دنباله سمت راست در Z_α). در این صورت فرض صفر این آزمون کدام است؟",
+      "passage": null,
+      "options": [
+        "H0 : μ = μ0",
+        "H0 : μ ≠ μ0",
+        "H0 : μ ≤ μ0",
+        "H0 : μ ≥ μ0"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۱۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 14 (phd-docx-key-table).",
+      "escalation": null,
+      "duplicateTwin": {
+        "id": "q.phd2169.1397.133E.14",
+        "orderIdentical": true,
+        "authoritativeOption1Based": 4,
+        "explanation": "پاسخ: گزینهٔ چهارم درست است و فرض صفر به‌صورت <bdi>μ ≥ μ₀</bdi> نوشته می‌شود.\n\nمفهوم: در آزمون فرض، ناحیهٔ رد سمت راست یعنی فرض مقابل بزرگ‌تر بودن میانگین از مقدار مرجع است و فرض صفر مکمل همین ناحیه نوشته می‌شود.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که ناحیهٔ بحرانی در دنبالهٔ راست قرار دارد، پس فرض مقابل میانگین بزرگ‌تر از مقدار مرجع است. مکمل این فرض، فرض صفر <bdi>μ ≥ μ₀</bdi> می‌شود؛ مرز برابری در فرض صفر می‌ماند و اندازهٔ آزمون روی همین مرز کنترل می‌شود.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: گزینهٔ یکم نادرست است زیرا برابری خالص فرض صفر آزمون دوطرفه می‌سازد و با ناحیهٔ رد یک‌طرفهٔ راست سازگار نیست.\nگزینهٔ 2: گزینهٔ دوم نادرست است زیرا نابرابری دوطرفه فرض صفر آزمون دوطرفه است و ناحیهٔ رد آن در هر دو دنباله قرار می‌گیرد.\nگزینهٔ 3: گزینهٔ سوم نادرست است زیرا فرض صفر <bdi>μ ≤ μ₀</bdi> با ناحیهٔ رد سمت چپ جفت می‌شود و جهت دنباله برعکس گزارهٔ سؤال است.\nگزینهٔ 4: گزینهٔ چهارم درست است زیرا ناحیهٔ رد سمت راست مکمل فرض صفر <bdi>μ ≥ μ₀</bdi> است و مرز برابری هم در فرض صفر می‌نشیند.\n\nنکتهٔ دام: دام سؤال جابه‌جایی فرض صفر و فرض مقابل است؛ ناحیهٔ رد سمت راست همیشه با فرض مقابل بزرگ‌تر بودن همراه است و فرض صفر آن نامساوی معکوس را می‌گیرد.\n\nمنبع: رابطهٔ به‌کاررفته در این حل با مدخل مرجع موضوعی همین مبحث پشتیبانی می‌شود و نشانی کامل منبع در فهرست منابع همین ردیف آمده است.\n\nوضعیت اعتبار: کلید رسمی سؤال با محاسبهٔ مستقل منطبق است و متن سؤال ابهام مؤثری ندارد.",
+        "sourceBatch": "exp-2026-12-14-math_stats-08a",
+        "sourceRefs": [
+          "https://en.wikipedia.org/wiki/Statistical_hypothesis_testing"
+        ]
+      }
+    },
+    {
+      "id": "q.phd2162.1397.126D.15",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 15,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "دو متغیر تصادفی X و Y با توزیع احتمال زیر در اختیار است (X=1: Y=1→1/2, Y=2→1/4 | X=2: Y=1→1/8, Y=2→1/8)؛ در این صورت کدام عبارت صحیح است؟",
+      "passage": null,
+      "options": [
+        "X و Y مستقل نیستند و کوواریانس آن‌ها صفر است.",
+        "X و Y مستقل هستند و کوواریانس آن‌ها صفر است.",
+        "X و Y مستقل نیستند و کوواریانس آن‌ها مثبت است.",
+        "X و Y مستقل نیستند و کوواریانس آن‌ها منفی است."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۱۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 15 (phd-docx-key-table).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1397.126D.2",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 2,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "بر اساس هیستوگرام زیر (توزیع دارای چولگی به راست با قله در بازه ۶ تا ۸ و دنباله کشیده تا ۱۸) کدام رابطه صحیح است؟",
+      "passage": null,
+      "options": [
+        "میانگین < میانه < نما (مد)",
+        "نما (مد) < میانه < میانگین",
+        "میانه < نما (مد)، میانگین ندارد",
+        "میانگین < میانه، نما (مد) ندارد"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 2 (phd-docx-key-table).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.51",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 51,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "تابع تجمعی احتمال متغیر تصادفی X به صورت F(x) = { 0 برای x < 0 ; (x² + 3x)/18 برای 0 ≤ x ≤ 3 ; 1 برای x > 3 } است. امید ریاضی متغیر تصادفی X کدام است؟",
+      "passage": null,
+      "options": [
+        "33/18",
+        "14/9",
+        "11/9",
+        "25/18"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 51 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.56",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 56,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "قیمت (x) و تقاضای کالایی (y) در ۵ بازار مختلف جمع‌آوری شده است (X: 12, 10, 13, 16, 9 | Y: 20, 15, 11, 7, 22). شیب خط رگرسیون کدام است؟",
+      "passage": null,
+      "options": [
+        "-۱/۷",
+        "-۱/۶",
+        "-۱/۹",
+        "-۱/۴"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 56 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.59",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 59,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کمترین مقدار تابع f(x, y, z) = x² + y² + z² - 2x با شرط x - y + 2z = 8 کدام است؟",
+      "passage": null,
+      "options": [
+        "۱",
+        "۲",
+        "۳",
+        "۴"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 59 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.62",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 62,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "معادلات عرضه و تقاضا به صورت y = 2x + 3 و y = 16 - 2x - x² است که در آن x مقدار و y قیمت کالا است؛ مازاد مصرف‌کننده کدام است؟",
+      "passage": null,
+      "options": [
+        "40/3",
+        "38/3",
+        "25/3",
+        "16/3"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 62 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.63",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 63,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "به ازای کدام مقدار k دستگاه معادلات زیر سازگار است؟\n{ 2x + y + 4 = 0 ; kx + 2y + 7 = 0 ; 3x - ky + 1 = 0 }",
+      "passage": null,
+      "options": [
+        "1, 9/4",
+        "2, 9/2",
+        "1, 3/2",
+        "2, 3/4"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 63 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.64",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 64,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اگر A = [[3, 1], [-1, 0]] باشد ماتریس X از رابطه XA = A^t - I کدام است؟",
+      "passage": null,
+      "options": [
+        "[[-1, 1], [4, -5]]",
+        "[[1, -2], [4, -5]]",
+        "[[1, -1], [5, -6]]",
+        "[[-1, 2], [5, -6]]"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 64 (docx-key-table+official-evidence-agree).",
+      "escalation": null,
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 171
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 152
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 109
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 75
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 72
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 50
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 44
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 42
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 22
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 17
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transportation_problem",
+      "sampleTopic": "تحلیل حساسیت در مسئله حمل و نقل و بازه تغییر هزینه یکخانه.",
+      "usedCount": 12
+    }
+  ]
+}
