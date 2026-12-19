@@ -1,0 +1,496 @@
+{
+  "batchId": "exp-2026-12-19-research-production-01a",
+  "subject": "production",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": "نبود شاهد منبع",
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 9,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 9,
+  "items": [
+    {
+      "id": "q.k1394.170",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 170,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "هفت قطعه به ترتیب توسط دو ماشین M1 و M2 پردازش می‌شوند. زمان‌های پردازش قطعات توسط ماشین‌ها در جدول زیر ارائه شده‌اند. بهترین توالی پردازش هفت قطعه توسط دو ماشین M1 و M2 از چپ به راست چگونه است؟\nقطعه | P1 | P2 | P3 | P4 | P5 | P6 | P7\nM1 | ۵ ساعت | ۳ ساعت | ۴ ساعت | ۶ ساعت | ۹ ساعت | ۲ ساعت | ۸ ساعت\nM2 | ۸ ساعت | ۲ ساعت | ۶ ساعت | ۵ ساعت | ۷ ساعت | ۱ ساعت | ۴ ساعت",
+      "passage": null,
+      "options": [
+        "P7, P6, P3, P2, P4, P5, P1",
+        "P3, P6, P2, P4, P5, P7, P1",
+        "P3, P7, P6, P2, P4, P5, P1",
+        "P6, P3, P7, P2, P4, P5, P1"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 170 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کلید رسمی با بهینهٔ مدل جانسون هم‌خوان نیست زیرا بهترین توالی با زمان تکمیل ۳۹ ساعت در گزینه‌ها وجود ندارد و میان گزینه‌ها بهترین زمان ۴۵ ساعت است درحالی‌که کلید زمان ۴۷ ساعت را انتخاب کرده است.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1396.179",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 179,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "با در نظر گرفتن موجودی انبار و درخت مونتاژ زیر (A با موجودی ۴۰ شامل B(2) و C(3)؛ B با موجودی ۲۰ شامل H(1) و J(2)؛ C با موجودی ۳۰ شامل H(3) و J(4)؛ J با موجودی ۵۰) اگر تقاضای A برابر ۶۰ واحد باشد میزان سفارش J کدام است؟",
+      "passage": null,
+      "options": [
+        "۱۱۴۰",
+        "۲۲۰",
+        "۱۵۰",
+        "۱۷۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۱۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 179 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نیاز خالص A برابر ۲۰ واحد و نیاز خالص B برابر ۲۰ واحد و نیاز خالص C برابر ۳۰ واحد می‌شود پس نیاز قطعهٔ J برابر ۱۶۰ منهای موجودی ۵۰ یعنی ۱۱۰ واحد است ولی کلید رسمی ۱۷۰ را برگزیده است و گزینهٔ ۱۱۰ در میان گزینه‌ها وجود ندارد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.190",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 190,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام روش مکانیابی هم ملاحظات کیفی و هم ملاحظات کمی را در نظر می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "مدل حمل و نقل",
+        "مدل تخصیص",
+        "تحلیل خرید - ساخت",
+        "وزن‌دهی به عوامل"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 190 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای روش وزن‌دهی به عوامل مکانیابی که هم‌زمان عوامل کیفی و کمی را پوشش دهد در حوضهٔ ارجاع و مدخل‌های بازیابی‌شده یافت نشد. مدخل مکانیابی بهینه بیشتر بر مسئلهٔ وبر و فاصلهٔ وزنی متمرکز است و روش امتیازدهی عوامل را مستقیم پشتیبانی نمی‌کند.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-05a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.183",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 183,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "ویژگی‌هایی از محصول یا خدمت که سفارش را در بازار جذب می‌کنند چه نام دارند؟",
+      "passage": null,
+      "options": [
+        "تعیین‌کننده سفارش",
+        "برنده سفارش",
+        "شایستگی‌های اصلی",
+        "مزیت‌های رقابتی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 183 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای اصطلاح برندهٔ سفارش و تعیین‌کنندهٔ سفارش در حوضهٔ ارجاع و مدخل‌های بازیابی‌شده یافت نشد. عنوان‌های عمومی بازیابی‌شده برای این مفهوم صفحهٔ معتبر ۲۰۰ برنگرداندند و چسباندن منبع نامرتبط مجاز نیست.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-06a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.184",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 184,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "نمودار رابطه فعالیت‌ها برای ۴ بخش به صورت زیر است (فواصل افقی: بخش ۱ تا ۲ = ۵ متر، بخش ۲ تا ۳ = ۵ متر، بخش ۳ تا ۴ = ۵ متر؛ روابط: (1,2)=E, (1,3)=I, (1,4)=U, (2,3)=E, (2,4)=O, (3,4)=A). گشتاور مربوط به طرح داده شده توسط کورلپ چقدر است؟ (A=6, E=5, I=4, O=3, U=2, X=1)",
+      "passage": null,
+      "options": [
+        "۱۵",
+        "۲۵",
+        "۲۰",
+        "۳۰"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 184 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "گشتاور کورلپ با فواصل پنج‌متری برابر ۱۸۰ می‌شود که در میان گزینه‌ها وجود ندارد. محاسبهٔ گام‌به‌گام: ۵×۵+۴×۱۰+۲×۱۵+۵×۵+۳×۱۰+۶×۵=۱۸۰. هیچ گزینهٔ ۱۵ یا ۲۵ یا ۲۰ یا ۳۰ با این حاصل منطبق نیست و صورت یا کلید ناسازگار است.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-06a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1400.181",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 181,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "درخت محصول نهایی X در زیر نشان داده شده است (X شامل A(1), B(2), C(3)؛ A شامل D(2)؛ B شامل F(2), C(1)؛ D شامل E(1), C(2)). اگر LT یا زمان انتظار دریافت سفارش برای همه انواع قطعات دو هفته باشد و بخواهیم در هفته دهم ۵۰ واحد محصول X تولید و تحویل نماییم کدام برنامه سفارش برای قطعه C درست است؟",
+      "passage": null,
+      "options": [
+        "سفارش ۱۰۰ عدد در هفته هشتم",
+        "سفارش ۱۵۰ عدد در هفته ششم",
+        "سفارش ۲۰۰ عدد در هفته چهارم",
+        "سفارش ۲۰۰ عدد در هفته ششم"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+      "currentExplanation": "کلید بازداوری ۲۰۲۶-۱۲-۰۱ (docx-key-table-vs-evidence-registered): نیاز C در مسیر X→A→D برابر 200 واحد است؛ دریافت هفته ۶ و آزادسازی سفارش هفته ۴؛ گزینه ۳.؛ کلید جدول Word: گزینهٔ 4؛ کلید پیشین بانک: گزینهٔ 3؛ این پاسخ کلید رسمی نیست و از بازداوری مستقل با استدلال آمده است..",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نیاز کل قطعهٔ C با انفجار کور برابر ۴۵۰ واحد است: مستقیم از X مقدار ۱۵۰، از راه B مقدار ۱۰۰ و از راه A و D مقدار ۲۰۰. گزینهٔ کلید فقط شاخهٔ D را با ۲۰۰ واحد پوشش می‌دهد و برنامهٔ سفارش درست کل قطعه در هیچ گزینه‌ای نیست. افزون بر آن شاهد منبع با کلید تعارض دارد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-06a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1400.184",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 184,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام سیستم تولید نقش پررنگ‌تری در توسعه دانش و فناوری ساخت و تولید دارند؟",
+      "passage": null,
+      "options": [
+        "سیستم‌های تولید سلولی",
+        "سیستم‌های تولید پروژه‌ای",
+        "سیستم‌های تولید فرایندگرا",
+        "سیستم‌های تولید محصول‌گرا"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 184 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای نقش پررنگ سیستم تولید در توسعهٔ دانش و فناوری ساخت در حوضهٔ ارجاع و مدخل‌های بازیابی‌شده یافت نشد. مدخل مدیریت پروژه فقط سیستم تولید پروژه‌ای را به‌صورت کلی توضیح می‌دهد و برتری آن در توسعهٔ دانش و فناوری را پشتیبانی نمی‌کند.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-06a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.172",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 172,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "یک فرایند تولید از سه مرحله با زمان‌های پردازش ۱ دقیقه (مرحله اول)، ۲ دقیقه (مرحله دوم) و ۳ دقیقه (مرحله سوم) تشکیل شده است. اگر فضایی برای نگهداری موجودی کالای نیمه‌تمام وجود نداشته باشد کدام حالت برای ایستگاه اول اتفاق می‌افتد؟",
+      "passage": null,
+      "options": [
+        "گلوگاه",
+        "بیکاری پیوسته",
+        "تغذیه نشدن (Starving)",
+        "مسدود شدن (Blocking)"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 172 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع هم‌موضوعی در استخر که پدیدهٔ مسدود شدن را صریح پشتیبانی کند نبود و صفحهٔ تخصصی جداگانه‌ای در این مرحله باز نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1403.169",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 169,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "سیستم موجودی مرور دوره‌ای (FOI) برای کدام حالت مناسب است؟",
+      "passage": null,
+      "options": [
+        "زمانی که اقلام موجودی دارای ارزش پایینی باشند.",
+        "زمانی که اقلام موجودی از یک یا چند منبع محدود تأمین شوند.",
+        "زمانی که اقلام موجودی در انبار به سادگی در معرض دید قرار داشته باشند.",
+        "زمانی که فاصله بین سفارشات کوچک‌تر از زمان تأخیر دریافت کالا (LT) باشد."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 169 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "کلید رسمی گزینهٔ دوم یعنی تأمین از یک یا چند منبع محدود را می‌دهد اما در بسته معیار مرجع گزینش سیستم مرور دوره‌ای تصریح نشده است و گزینه‌های ارزش پایین و دیده شدن آسان اقلام نیز از نظر کتابی می‌توانند با این سیستم خوانده شوند پس حل کور میان چند گزینه تردید دارد و تفکیک پاسخ یکتا بدون مرجع درسی ممکن نیست و این ردیف ارجاع می‌شود.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-08a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

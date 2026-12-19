@@ -1,0 +1,526 @@
+{
+  "batchId": "exp-2026-12-19-research-public_finance-01a",
+  "subject": "public_finance",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": "نبود شاهد منبع",
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 10,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 10,
+  "items": [
+    {
+      "id": "q.k1391.100",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 100,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد مسائل مربوط به نظام اداری و مالی ساختار بودجه‌ای ایران را شامل نمی‌شود؟",
+      "passage": null,
+      "options": [
+        "بحران مشروعیت",
+        "تداخل، تکرار و تشابه وظایف دستگاه‌های دولتی",
+        "فقدان تخصص‌های مورد نیاز",
+        "تخصیص اعتبارات جهت حفظ دستگاه اجرایی نه اجرای وظایف"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 100 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود منبع بازشدهٔ S1/S2 کافی برای صورت منفی سؤال",
+        "note": "مقالهٔ دانشگاه تهران دربارهٔ آسیب‌شناسی ساختار بودجه فهرستی از چالش‌ها می‌دهد، اما اثبات منفیِ سه گزینهٔ دیگر نسبت به «بحران مشروعیت» را کامل نمی‌کند.",
+        "batch": "exp-2026-12-12-public-finance-01"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.119",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 119,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "«چگونه دولت می‌تواند کنترل فرایند بودجه را تعیین نماید تا بتواند به صورت خودکار هدایتگر عملیات دستگاه‌های اجرایی باشد؟» به عنوان پرسش کلیدی کدام عصر بودجه‌ریزی است؟",
+      "passage": null,
+      "options": [
+        "دوره سوم: عصر برنامه‌ریزی",
+        "دوره چهارم: عصر خط مشی",
+        "دوره پنجم: عصر همکاری",
+        "دوره دوم: عصر یکپارچگی مدیریت"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 119 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: تقسیم‌بندی پنج دورهٔ بودجه‌ریزی و پرسش کلیدی دورهٔ چهارم در منابع بازشدنی تأیید نشد.",
+        "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.120",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 120,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کدام یک از ابعاد اصلی انضباط بودجه عدم استفاده از تبصره‌های قانونی بودجه مورد تأکید قرار می‌گیرد؟",
+      "passage": null,
+      "options": [
+        "خط مشی",
+        "زمانی",
+        "ارقامی",
+        "مالی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۲۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 120 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: چهار بُعد انضباط بودجه و نسبت «عدم استفاده از تبصره‌های قانونی» با بُعد خط‌مشی در منابع بازشدنی تأیید نشد.",
+        "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.124",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 124,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام یک از مفاهیم بودجه‌ریزی دولتی در بردارنده تحلیلی از شرایط اقتصادی دولت و گزارشی از عملیات و تعادل بودجه سال جاری است؟",
+      "passage": null,
+      "options": [
+        "پیام بودجه",
+        "بخش‌نامه بودجه",
+        "لایحه بودجه",
+        "متمم بودجه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۲۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 124 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: تعریف «پیام بودجه» با این سه جزء فقط در منابع کمک‌آموزشی آزمون آمده و منبع رسمی بازشدنی برای آن یافت نشد.",
+        "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.119",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 119,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "لزوم دخالت دولت در توزیع درآمد متعلق به کدام اندیشمند است؟",
+      "passage": null,
+      "options": [
+        "جان لاک",
+        "جیمز بوکانن",
+        "جان استوارت میل",
+        "جرمی بنتام"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۱۱۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 119 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ناسازگاری کلید رسمی: منابع تاریخ اندیشهٔ اقتصادی دخالت دولت در توزیع درآمد را بیشتر به جان استوارت میل و جرمی بنتام نسبت می‌دهند و انتساب یکتا به جیمز بوکانن تأیید نشد.",
+        "note": "کلید رسمی گزینهٔ دوم است و ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1401.123",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 123,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "درآمدهای مستقیم دولت در بودجه شامل کدام درآمدها هستند؟",
+      "passage": null,
+      "options": [
+        "بابت خدمات ارائه شده همچون راه‌آهن، بزرگراه‌ها، پست و امثال آن",
+        "مالیات و سود سهام شرکت‌های دولتی و درآمد حاصل از انحصارات",
+        "ناشی از اوراق بهادار و فروش قرضه و اسناد خزانه",
+        "مالیات‌ها، تعرفه‌ها، جرایم، عوارض و امثال آن"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۱۲۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 123 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: اصطلاح‌شناسی کتابی درآمدهای مستقیم دولت در بودجه در منبع بازشدنی فارسی تأیید نشد.",
+        "note": "کلید رسمی گزینهٔ مشخصی ندارد و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1401.125",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 125,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام نوع قرارداد حق بهره‌برداری قرارداد ساخت - تملک - انتقال محسوب می‌شود؟",
+      "passage": null,
+      "options": [
+        "BTO",
+        "BOT",
+        "BOM",
+        "BOO"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۱۲۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 125 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: صورت سؤال به قواعد خاص کتابی بودجه‌ریزی ایران وابسته است و منبع بازشدنی موضوعی یافت نشد.",
+        "note": "مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.106",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 106,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کدام یک از انواع قدرت تصویبی پارلمان، در هنگام تصویب بودجه به یک دستگاه دولتی یا یک برنامه مجوز داده می‌شود تا در مصرف اعتبارات از اختیار لازم برخوردار شود؟",
+      "passage": null,
+      "options": [
+        "تسهیلات ویژه",
+        "قانون بودجه تخصیصی",
+        "قانون تنفیذی",
+        "لوایح یک شوری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۰۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 106 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: دسته‌بندی کتابی انواع قدرت تصویبی پارلمان در منبع بازشدنی تأیید نشد.",
+        "note": "مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.112",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 112,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اگر به جای مالیات بر مصرف کلیه کالاها مالیات بر درآمد وضع شود در خصوص اثر درآمدی و کارایی اقتصادی چه می‌توان گفت؟",
+      "passage": null,
+      "options": [
+        "اثر درآمدی وجود دارد ولی کارایی اقتصادی حفظ می‌شود.",
+        "اثر درآمدی وجود ندارد ولی کارایی اقتصادی حفظ می‌شود.",
+        "اثر درآمدی وجود دارد و باعث به هم خوردن کارایی اقتصادی می‌شود.",
+        "اثر درآمدی وجود ندارد و باعث به هم خوردن کارایی اقتصادی می‌شود."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۱۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 112 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: نتیجهٔ حفظ کارایی در جایگزینی مالیات بر مصرف با مالیات بر درآمد به فرض ثابت بودن عرضهٔ کار وابسته است و منبع بازشدنی آن یافت نشد.",
+        "note": "مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.118",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 118,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اگر قوه مجریه قبل از آنکه اقدامات تصویبی پارلمان به اتمام برسد در بودجه پیشنهادی خود بازنگری کند اصطلاحاً چه نامیده می‌شود؟",
+      "passage": null,
+      "options": [
+        "ترمیم بودجه",
+        "اصلاح بودجه",
+        "متمم بودجه",
+        "بودجه اصلاحی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۱۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 118 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: تمایز اصطلاحی «ترمیم»، «اصلاح» و «متمم بودجه» در منبع فارسی بازشدنی تأیید نشد.",
+        "note": "مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-public_finance-04a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

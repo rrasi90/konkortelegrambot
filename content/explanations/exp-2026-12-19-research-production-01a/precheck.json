@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-19T02:33:23.717Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 9526,
+  "urlResults": [
+    {
+      "url": "https://courses.lumenlearning.com/suny-opmanagement/chapter/7-2-facility-location-and-layout/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 39242,
+      "title": "7.2: Facility Location and Layout | Saylor BUS300: Operations Management"
+    },
+    {
+      "url": "https://www.encyclopedia.com/management/encyclopedias-almanacs-transcripts-and-maps/order-winning-and-order-qualifying-criteria",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 27473,
+      "title": "Order-Winning and Order-Qualifying Criteria | Encyclopedia.com"
+    },
+    {
+      "url": "https://hdl.handle.net/11511/19858",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 12203,
+      "title": "Models of synchronous production lines with no intermediate buffers"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00170-025-17322-9",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 1376,
+      "title": "Client Challenge"
+    }
+  ]
+}
