@@ -85,4 +85,28 @@ describe('StudyPreferencesView — ویرایش هدف اصلی، بودجه و 
     await user.click(screen.getByRole('button', { name: /برای تأیید نهایی حذف حساب دوباره بزنید/ }));
     expect(onDeleteAccount).toHaveBeenCalledTimes(1);
   });
+
+  it('هنگام ویرایش هدف اصلی، شناسهٔ قدیمی phd_all درست نگاشت می‌شود و تاریخچهٔ مرور در localStorage دست‌نخورده می‌ماند', async () => {
+    localStorage.setItem('ael.history.guard', 'keep-me-safe');
+    const onUpdateOnboarding = vi.fn<(next: OnboardingResult) => void>();
+    const user = userEvent.setup();
+    render(
+      <StudyPreferencesView
+        onboarding={{
+          level: 'phd',
+          track: 'phd_all',
+          tracks: ['phd_all'],
+          examDate: '2027-06-01',
+          selectedSubjectIds: ['management_theories'],
+        }}
+        onUpdateOnboarding={onUpdateOnboarding}
+      />,
+    );
+
+    await user.click(screen.getByRole('button', { name: /ویرایش هدف اصلی/ }));
+    await user.click(screen.getByRole('button', { name: 'ذخیرهٔ هدف اصلی' }));
+
+    expect(onUpdateOnboarding).toHaveBeenCalledTimes(1);
+    expect(localStorage.getItem('ael.history.guard')).toBe('keep-me-safe');
+  });
 });

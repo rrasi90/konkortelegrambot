@@ -64,4 +64,27 @@ describe('آنبوردینگ سه‌مرحله‌ای داده‌محور', () =
     expect(Array.isArray(result.selectedSubjectIds)).toBe(true);
     expect((result.selectedSubjectIds ?? []).length).toBeGreaterThan(0);
   });
+
+  it('در دکتری تخصصی مسیر phd_all و تاریخ آزمون شمسی را درست ثبت می‌کند', async () => {
+    const onComplete = vi.fn<(result: OnboardingResult) => void>();
+    const user = userEvent.setup();
+    render(<OnboardingModal onComplete={onComplete} />);
+
+    await user.click(screen.getByText('دکتری تخصصی مدیریت (کد ۲۱۶۲)').closest('button')!);
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+
+    expect(screen.getByText('درس‌های مرتبط با رشتهٔ انتخابی شما')).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+
+    expect(screen.getByText('تاریخ آزمون و ساعت یادآوری روزانه')).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /شروع کنیم/ }));
+
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    const result = onComplete.mock.calls[0][0];
+    expect(result.level).toBe('phd');
+    expect(result.track).toBe('phd_all');
+    expect(result.tracks).toEqual(['phd_all']);
+    expect(result.reminder).toEqual({ enabled: true, timeLocal: '21:00' });
+    expect((result.selectedSubjectIds ?? []).length).toBeGreaterThan(0);
+  });
 });

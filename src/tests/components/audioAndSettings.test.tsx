@@ -9,6 +9,7 @@ import { AudioLessonsView } from '../../components/AudioLessonsView';
 import { CourseSelectionCard } from '../../components/CourseSelectionCard';
 import { PersonalFlashcardsView } from '../../components/PersonalFlashcardsView';
 import { addUserFlashcard } from '../../utils/userFlashcards';
+import * as serverGrading from '../../lib/serverGrading';
 
 beforeEach(() => {
   localStorage.clear();
@@ -48,7 +49,7 @@ describe('AudioLessonsView — پوشه‌های صوتی و پخش‌کننده
     expect(screen.queryByText(/STP/)).toBeNull();
   });
 
-  it('تغییر سرعت پخش، پرش ۱۵ ثانیه‌ای و کلیک روی فصل را انجام می‌دهد و موقعیت را ذخیره می‌کند', async () => {
+  it('در نبود فایل صوتی واقعی، پخش را شبیه‌سازی نمی‌کند و کنترل‌ها را صادقانه غیرفعال نگه می‌دارد', async () => {
     const user = userEvent.setup();
     render(<AudioLessonsView selectedSubjectIds={['marketing']} />);
 
@@ -56,8 +57,62 @@ describe('AudioLessonsView — پوشه‌های صوتی و پخش‌کننده
     await user.click(screen.getByRole('button', { name: /بازاریابی/ }));
     await user.click(screen.getByRole('button', { name: /داستان STP و چرخهٔ عمر محصول/ }));
 
+    // پیام صادقانه نمایش داده می‌شود
+    expect(screen.getByRole('status').textContent).toContain('فایل صوتی این اپیزود هنوز بارگذاری نشده است');
+
+    // کنترل‌های پخش غیرفعال هستند
+    const playBtn = screen.getByRole('button', { name: 'فایل صوتی هنوز بارگذاری نشده است' }) as HTMLButtonElement;
+    const speedBtn = screen.getByRole('button', { name: 'تغییر سرعت پخش' }) as HTMLButtonElement;
+    const backBtn = screen.getByRole('button', { name: '۱۵ ثانیه عقب' }) as HTMLButtonElement;
+    const fwdBtn = screen.getByRole('button', { name: '۱۵ ثانیه جلو' }) as HTMLButtonElement;
+    expect(playBtn.disabled).toBe(true);
+    expect(speedBtn.disabled).toBe(true);
+    expect(backBtn.disabled).toBe(true);
+    expect(fwdBtn.disabled).toBe(true);
+
+    // اسلایدر پیشرفت نباید در حالت نبود صوت نمایش داده شود
+    expect(screen.queryByLabelText('موقعیت پخش صوت')).toBeNull();
+
+    // فصل‌ها فقط متن قابل‌خواندن هستند (دکمهٔ پرش نیستند)
+    expect(screen.getByText('بخش‌بندی و هدف‌گیری بازار (STP)')).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /بخش‌بندی و هدف‌گیری بازار/ })).toBeNull();
+
+    // هیچ موقعیت جعلی ذخیره نمی‌شود
+    expect(localStorage.getItem('ael.audio.positions.v1')).toBeNull();
+  });
+
+  it('وقتی سرور فایل صوتی واقعی (hasAudio و streamUrl) برگرداند، کنترل‌ها و ذخیرهٔ موقعیت فعال می‌شوند', async () => {
+    vi.spyOn(serverGrading, 'authedFetch').mockResolvedValueOnce(
+      new Response(
+        JSON.stringify({
+          episodes: [
+            {
+              id: 'aud.marketing.01',
+              subjectId: 'marketing',
+              topicTagFa: 'STP و PLC',
+              titleFa: 'داستان STP و چرخهٔ عمر محصول در آزمون بازرگانی',
+              durationSec: 420,
+              summaryFa: 'خلاصه',
+              hasAudio: true,
+              streamUrl: 'https://cdn.example.invalid/audio/stp.opus?sig=test',
+              chapters: [{ timeSec: 95, titleFa: 'بخش‌بندی و هدف‌گیری بازار (STP)' }],
+              transcriptParagraphs: ['متن تست'],
+            },
+          ],
+        }),
+        { status: 200, headers: { 'Content-Type': 'application/json' } },
+      ),
+    );
+
+    const user = userEvent.setup();
+    render(<AudioLessonsView selectedSubjectIds={['marketing']} />);
+
+    await user.click(await screen.findByRole('button', { name: /بازاریابی/ }));
+    await user.click(screen.getByRole('button', { name: /داستان STP و چرخهٔ عمر محصول/ }));
+
     // تغییر سرعت: 1 -> 1.25
-    const speedBtn = screen.getByRole('button', { name: 'تغییر سرعت پخش' });
+    const speedBtn = screen.getByRole('button', { name: 'تغییر سرعت پخش' }) as HTMLButtonElement;
+    expect(speedBtn.disabled).toBe(false);
     expect(speedBtn.textContent).toContain('۱×');
     await user.click(speedBtn);
     expect(speedBtn.textContent).toContain('۱.۲۵×');
