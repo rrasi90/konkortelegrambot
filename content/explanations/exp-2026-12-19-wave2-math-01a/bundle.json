@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01a",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  0,
+  13
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1391.163",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 163,
+   "questionText": "اگر f(x) = { x² + 1 : x ≤ 2 ; x - 3 : 2 < x < 3 ; 2x - 5 : x ≥ 3 } باشد حاصل f(√(log_2 256)) کدام است؟",
+   "passage": null,
+   "options": [
+    "(2√2 - 1)/2",
+    "(√2 + 1)/2",
+    "(2√2 + 1)/2",
+    "(√2 - 1)/2"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.166",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 166,
+   "questionText": "حد عبارت (x² / (2x² - 4) - x² / (2x + 2)) وقتی x → +∞ کدام است؟",
+   "passage": null,
+   "options": [
+    "1/2",
+    "2/6",
+    "2/4",
+    "3/6"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.169",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 169,
+   "questionText": "معکوس تابع با ضابطه f(x) = { x : x < 1 ; x² : 1 ≤ x ≤ 3 ; 2 : x > 3 } کدام وضعیت را دارد؟",
+   "passage": null,
+   "options": [
+    "نزولی ناپیوسته",
+    "صعودی پیوسته",
+    "صعودی ناپیوسته",
+    "نزولی پیوسته"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.172",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 172,
+   "questionText": "اگر Z = (2 - i) / (2 + i) که در آن i = √(-1) باشد عدد Z^2 کدام است؟",
+   "passage": null,
+   "options": [
+    "4",
+    "-2",
+    "2",
+    "-4"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۷۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.173",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 173,
+   "questionText": "اگر y = x² - 3x و x = √(t² + 1) باشد مقدار dy/dt به ازای t = 2 کدام است؟",
+   "passage": null,
+   "options": [
+    "4/5",
+    "3",
+    "3/5",
+    "4"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.174",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 174,
+   "questionText": "مشتق مرتبه دوم تابع y = (2x - 1)² (4x² + 7)^{1/2} در نقطه x = 1/2 کدام است؟",
+   "passage": null,
+   "options": [
+    "۱۲",
+    "۱۶",
+    "۴",
+    "۸"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۷۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.178",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 178,
+   "questionText": "اگر A = [[2, 3, 5], [-1, 2, 0], [3, 3, 7]] باشد درایه مربوط به سطر دوم و ستون سوم ماتریس A^{-1} کدام است؟",
+   "passage": null,
+   "options": [
+    "4/7",
+    "-5/7",
+    "5/7",
+    "-4/7"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.179",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 179,
+   "questionText": "به ازای کدام مقدار a سه بردار 2i - j + k , i + 2j - k , i + a j موازی یک صفحه‌اند؟",
+   "passage": null,
+   "options": [
+    "-2",
+    "1/2",
+    "2",
+    "-1/2"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.181",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 181,
+   "questionText": "دامنه تابع با ضابطه z = (2x - y) / √(x² + y² - 4x + y + 5) کدام است؟",
+   "passage": null,
+   "options": [
+    "نقاط خارج بیضی",
+    "R² - {(2, -1/2)}",
+    "نقاط داخل دایره",
+    "R²"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.183",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 183,
+   "questionText": "دیفرانسیل تابع z = ∛(x³ + 4y³) در نقطه (2, 1) به ازای dx = 0.05 و dy = 0.06 کدام است؟",
+   "passage": null,
+   "options": [
+    "۰/۱۷۵",
+    "۰/۲۵",
+    "۰/۱۵",
+    "۰/۱۲۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.184",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 184,
+   "questionText": "اگر z = -x² y و x = rs - s² و y = r - 4 باشد مقدار ∂z/∂s به ازای r = 2 و s = 2 کدام است؟",
+   "passage": null,
+   "options": [
+    "۱۶",
+    "۲۴",
+    "۲۷",
+    "۱۵"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.185",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 185,
+   "questionText": "بیشترین مقدار عبارت U = x y z با شرط 2x + 3y + z = 3 کدام است؟",
+   "passage": null,
+   "options": [
+    "1/8",
+    "1/24",
+    "1/27",
+    "1/16"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1391.187",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 187,
+   "questionText": "میانگین قطر دایره‌هایی ۱۰ واحد با انحراف معیار ۲/۵ می‌باشد. میانگین مساحت این دایره‌ها چند برابر π است؟",
+   "passage": null,
+   "options": [
+    "۳۰",
+    "۳۱/۲۵",
+    "۲۷/۵",
+    "۳۰/۲۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۸۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  }
+ ]
+}

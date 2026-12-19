@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01l",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  143,
+  156
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.phd2162.1398.525B.10",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 10,
+   "questionText": "اگر تابع توزیع متغیر تصادفی X توزیع تجمعی به صورت زیر باشد احتمال آنکه X بین یک و سه باشد چقدر است؟\nF(x) = { 1 - 4/x² برای x > 2 ; 0 در غیر این صورت }",
+   "passage": null,
+   "options": [
+    "5/9",
+    "4/9",
+    "3/9",
+    "1"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1398 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 525B) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1398.525B.3",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 3,
+   "questionText": "اگر در جامعه‌ای میانگین ۱۲، مد (نما) ۱۴ و انحراف معیار ۲ باشد ضریب چولگی y که بر طبق رابطه y = x/2 - 10 از صفت x پیروی می‌کند کدام است؟",
+   "passage": null,
+   "options": [
+    "-1",
+    "-0.5",
+    "0.5",
+    "1"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1398 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 525B) — سؤال ۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1399.125D.10",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 10,
+   "questionText": "در آزمون فرضیه H0 : P ≤ 0.5 اگر نسبت موفقیت مشاهده شده در نمونه‌ای تصادفی ۰/۶ باشد حداقل نمونه لازم برای رد فرضیه H0 در سطح خطای ۲/۵٪ چقدر است؟ (راهنمایی: Z(α = 0.025) = 2)",
+   "passage": null,
+   "options": [
+    "۵۰",
+    "۱۵۰",
+    "۲۰۰",
+    "۴۰۰"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1399.125D.12",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 12,
+   "questionText": "ادعا شده است پراکندگی وزن محصولات شرکت A کمتر از شرکت B است. انحراف معیار وزن نمونه تصادفی ۸ تایی از محصولات شرکت A برابر ۲ و انحراف معیار وزن نمونه تصادفی ۱۶ تایی از محصولات شرکت B برابر ۴ است. اگر F_{0.05, 15, 7} = 3.5 باشد کدام جمله درست است؟",
+   "passage": null,
+   "options": [
+    "در سطح اطمینان ۹۵ درصد واریانس وزن محصولات شرکت B کمتر از واریانس شرکت A است.",
+    "پراکندگی وزن محصولات شرکت A از شرکت B کمتر است.",
+    "متوسط وزن محصولات شرکت A بیشتر از متوسط وزن محصولات شرکت B است.",
+    "در سطح خطای ۵ درصد پراکندگی وزن محصولات شرکت B از شرکت A بیشتر است."
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۱۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1399.125D.2",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 2,
+   "questionText": "جدول فراوانی زیر را در نظر بگیرید؛ فراوانی تجمعی طبقه دوم چقدر باشد تا مد برابر ۱۲/۵ شود؟\nحدود طبقه | ۵ - ۹ | ۱۰ - ۱۴ | ۱۵ - ۱۹ | ۲۰ - ۲۴\nفراوانی | ۳ | X | ۴ | ۵",
+   "passage": null,
+   "options": [
+    "۹",
+    "۱۰",
+    "۱۱",
+    "۱۲"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1399.125D.3",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 3,
+   "questionText": "میانگین، واریانس و ضریب چولگی متغیر y که طبق رابطه y = x/2 + 10 از صفت x تبعیت می‌کند به ترتیب ۸، ۲ و ۲ است. مد صفت x چقدر است؟",
+   "passage": null,
+   "options": [
+    "۴",
+    "۱۲",
+    "-۴",
+    "-۱۲"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1399.125D.5",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 5,
+   "questionText": "قانون توزیع متغیر تصادفی X در جامعه‌ای به صورت زیر حاصل شده است: f(x) = C(8, x) (3/4)^x (1/4)^{8-x}. ضریب تغییرات متغیر تصادفی X کدام است؟",
+   "passage": null,
+   "options": [
+    "3/2",
+    "1/2",
+    "1/6",
+    "2/3"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1399.125D.6",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 6,
+   "questionText": "فرض کنید متغیر تصادفی X دارای تابع چگالی احتمال زیر باشد: f(x) = (1/100) e^{-x/100} ; x > 0. مقدار P(X < 1000 | X > 800) کدام است؟",
+   "passage": null,
+   "options": [
+    "1 - e^{-2}",
+    "1 - e^{-18/2}",
+    "e^{-2}",
+    "e^{-18/2}"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1400.325B.1",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 1,
+   "questionText": "جدول فراوانی زیر را در نظر بگیرید؛ به ازای چه مقدار a میانه برابر ۱۰ است؟\nمیانه طبقات | ۳ | ۷ | ۱۱ | ۱۵\nفراوانی | a - 1 | a - 2 | a | a - 5",
+   "passage": null,
+   "options": [
+    "۲",
+    "۳",
+    "۴",
+    "۵"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1400 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325B) — سؤال ۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1400.325B.11",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 11,
+   "questionText": "فرضیه‌ای به این صورت بیان شده است: «پراکندگی هزینه حمل و نقل در نواحی شهری کمتر از نواحی روستایی است.» به منظور بررسی این فرضیه نمونه‌هایی به صورت تصادفی انتخاب شد که اطلاعات آن به صورت جدول زیر است. با فرض نرمال بودن توزیع هزینه حمل و نقل در نواحی شهری و روستایی آماره آزمون این فرضیه کدام است؟\nناحیه | تعداد نمونه | میانگین | انحراف معیار\nشهری | ۲۵ | ۱۰۰ | ۸\nروستایی | ۱۶ | ۶۴ | ۹",
+   "passage": null,
+   "options": [
+    "۱/۵۶",
+    "۱/۶۵",
+    "۰/۷۵",
+    "۰/۸۶"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1400 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325B) — سؤال ۱۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1400.325B.16",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 16,
+   "questionText": "پژوهشگری به دنبال بررسی تأثیر جنسیت بر معوق شدن مطالبات بانکی است؛ لذا با انتخاب ۱۰۰ نمونه تصادفی جدول زیر حاصل شده است. مقدار عددی آماره آزمون مناسب چقدر است؟\nجنسیت \\ وضعیت | مطالبات معوق | مطالبات جاری\nخانم | ۲۵ | ۲۰\nآقا | ۳۰ | ۲۵",
+   "passage": null,
+   "options": [
+    "۰/۰۶۸",
+    "۰/۱",
+    "۲",
+    "۲/۰۸"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1400 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325B) — سؤال ۱۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1401.125D.11",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 11,
+   "questionText": "عناصر یک جامعه آماری عبارتند از ۴، ۷، ۱۰، ۶ و ۳. واریانس توزیع نمونه‌گیری میانگین نمونه‌های ۴ تایی از این جامعه به روش با جایگذاری کدام است؟",
+   "passage": null,
+   "options": [
+    "۱/۶",
+    "۰/۸",
+    "۰/۴",
+    "۰/۲"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1401 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۱۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1401.125D.14",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 14,
+   "questionText": "در مدل تحلیل واریانس یک عامله زیر درجه آزادی صورت و مخرج آماره آزمون به ترتیب از راست به چپ چقدر است؟ (تیمار ۱: ۲۰، ۲۱، ۲۲، ۱۹ | تیمار ۲: ۱۸، ۲۲، ۲۲، ۲۳ | تیمار ۳: ۱۷، ۱۹، ۱۹، ۲۰)",
+   "passage": null,
+   "options": [
+    "۱۰ - ۲",
+    "۱۲ - ۲",
+    "۲ - ۱۵",
+    "۲ - ۱۲"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1401 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۱۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  }
+ ]
+}

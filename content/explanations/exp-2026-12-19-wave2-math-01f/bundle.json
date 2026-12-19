@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01f",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  65,
+  78
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1394.47",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 47,
+   "questionText": "در جدول توزیع فراوانی داده‌های دسته‌بندی شده زیر انحراف چارکی کدام است؟\n(حدود دسته: <12 با فراوانی 5 | 12-14 با 7 | 14-16 با 10 | 16-18 با 12 | ≥18 با 6)",
+   "passage": null,
+   "options": [
+    "۱/۹۸",
+    "۲/۰۸",
+    "۲/۱۲",
+    "۲/۱۴"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1394.48",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 48,
+   "questionText": "دو متغیر تصادفی X و Y با توزیع توأم در جدول زیر نشان داده شده‌اند؛ واریانس Z = X + Y کدام است؟\n(y=1: x=1→0.1, x=2→0.2, x=3→0.1 | y=2: x=1→0.2, x=2→0.1, x=3→0.3)",
+   "passage": null,
+   "options": [
+    "۰/۳۲",
+    "۰/۳۶",
+    "۰/۴۱",
+    "۰/۴۵"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1395.52",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 52,
+   "questionText": "در تابع احتمال توأم دو متغیر تصادفی x و y در جدول زیر cov(x, y) کدام است؟\n(x=3: y=1→0.1, y=2→0.2, y=4→0.2 | x=5: y=1→0.4, y=2→0.1, y=4→0)",
+   "passage": null,
+   "options": [
+    "-۰/۶",
+    "۰/۶",
+    "-۰/۸",
+    "۰/۷"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1395.53",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 53,
+   "questionText": "به ازای مقداری از k تابع با ضابطه f(x) = { k/x³ ; x > 2 , 0 در سایر نقاط } یک تابع چگالی متغیر تصادفی X است. مقدار P(X > 3) کدام است؟",
+   "passage": null,
+   "options": [
+    "5/18",
+    "5/36",
+    "7/18",
+    "4/9"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1395.57",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 57,
+   "questionText": "شیب خط قائم بر منحنی پارامتری { x = t² - 4t + 5 ; y = -t² + 2t + 1 } در نقطه (2, 1) واقع بر آن کدام است؟",
+   "passage": null,
+   "options": [
+    "۲",
+    "1/2",
+    "-۲",
+    "-1/2"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1395.62",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 62,
+   "questionText": "از رابطه z³ = 3x/y + ln(x - 2y) مقدار ∂z/∂y در نقطه (3, 1, -2) کدام است؟",
+   "passage": null,
+   "options": [
+    "5/3",
+    "-5/12",
+    "7/6",
+    "-11/6"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1395.63",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 63,
+   "questionText": "دیفرانسیل کامل تابع دو متغیری z = x y² + x² y در نقطه (2, -1) به ازای dx = 0.01 و dy = 0.02 کدام است؟",
+   "passage": null,
+   "options": [
+    "۰/۰۹",
+    "۰/۱۲",
+    "۰/۱۵",
+    "۰/۰۸"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۶۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1395.64",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 64,
+   "questionText": "به ازای کدام مقدار a دستگاه معادلات زیر جواب‌های غیرصفر دارد؟\n{ 2x - 3y + z = 0 ; x + 2y - 2z = 0 ; 5x + 3y + a z = 0 }",
+   "passage": null,
+   "options": [
+    "۴",
+    "۶",
+    "-۸",
+    "۷"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1395.65",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 65,
+   "questionText": "از رابطه ماتریسی زیر عدد x کدام است؟\n[1 2 3] [[0, 1], [1, 2], [2, 1]] [x - 2; x + 2] = -6",
+   "passage": null,
+   "options": [
+    "۱",
+    "۲",
+    "۳",
+    "۴"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1396.49",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 49,
+   "questionText": "در جدول توزیع احتمال دو متغیر تصادفی x و y مقدار واریانس (x - 2y) کدام است؟\n(y=2: x=1→0.2, x=3→0.1, x=5→0 | y=4: x=1→0.25, x=3→0.15, x=5→0.3)",
+   "passage": null,
+   "options": [
+    "۷",
+    "۸",
+    "۹",
+    "۱۰"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1396.52",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 52,
+   "questionText": "یکی از محققان مدیریت جهت بررسی میانگین رشد کاری کارمندان سازمانی دقت برآورد را ۴ نمره در نظر می‌گیرد. به فرض انحراف معیار نمره‌های رشد کاری کارمندان ۲۰ نمره باشد تعداد نمونه لازم در این بررسی در سطح خطای ۱۰ درصد کدام است؟ (Z_{-1.64} = 0.05)",
+   "passage": null,
+   "options": [
+    "۷۱",
+    "۶۷",
+    "۶۳",
+    "۵۹"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1396.55",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 55,
+   "questionText": "در تابع پارامتری { x = ln(t + 1) ; y = ln(t² - 1) } مقدار d²y/dx² در نقطه x = 2 ln 2 کدام است؟",
+   "passage": null,
+   "options": [
+    "۳",
+    "۲",
+    "-۲",
+    "-۳"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1396.61",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 61,
+   "questionText": "در وضعیت رقابت کامل توابع عرضه و تقاضا به صورت y = 2x + 5 و y = -(1/2)(x - 1)² + 16 است. مازاد مصرف‌کننده در نقطه تعادل کدام است؟",
+   "passage": null,
+   "options": [
+    "۴/۵",
+    "۳",
+    "۳/۵",
+    "۴"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  }
+ ]
+}

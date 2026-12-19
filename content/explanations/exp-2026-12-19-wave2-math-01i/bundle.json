@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01i",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  104,
+  117
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1400.53",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 53,
+   "questionText": "اگر A = [[2, 0, 0, 0], [1, 2, 0, 0], [0, 1, 2, 0], [0, 0, 1, 2]] و B = (b_ij) معکوس ماتریس A باشد مقدار b_32 کدام است؟",
+   "passage": null,
+   "options": [
+    "1/4",
+    "-1/4",
+    "-1/8",
+    "صفر"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1400.54",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 54,
+   "questionText": "کدام نمودار برای تحلیل سلسله مراتب نیازها بر اساس نظریه مازلو مناسب‌تر است؟",
+   "passage": null,
+   "options": [
+    "جعبه‌ای",
+    "بافت‌نگار",
+    "دایره‌ای",
+    "شاخه و برگ"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1400.56",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 56,
+   "questionText": "اگر میانگین و انحراف معیار متغیر x برابر ۵ و ۲ باشد و میانگین و واریانس متغیر y برابر با ۱۵ و ۴ باشد، در صورتی که رابطه این دو متغیر به صورت y = ax + b باشد مقدار a و b چقدر است؟",
+   "passage": null,
+   "options": [
+    "a = 1, b = 10",
+    "a = 2, b = 5",
+    "a = -1, b = 20",
+    "a = 4, b = -5"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1401.47",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 47,
+   "questionText": "اگر cos⁴ x - sin⁴ x = 0.4 باشد حاصل cos⁶ x - sin⁶ x کدام است؟",
+   "passage": null,
+   "options": [
+    "۰/۸۴",
+    "۰/۵۲",
+    "۰/۵۰۴",
+    "۰/۳۱۲"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1401.48",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 48,
+   "questionText": "فرض کنید lim(x → 2) [ (x² - 8) ... ]؛ اصلاح صورت سؤال: lim(x → 2) [ (x³ - 8)(x² + ax + b) / (x² - 4)² ] = 3 باشد، مقدار a + b کدام است؟",
+   "passage": null,
+   "options": [
+    "-۱۰",
+    "۱۰",
+    "-۸",
+    "۸"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1401.53",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 53,
+   "questionText": "مساحت ناحیه محصور بین نمودارهای دو تابع f(x) = x² و g(x) = |x| بر بازه [-1, 1] کدام است؟",
+   "passage": null,
+   "options": [
+    "1/12",
+    "1/6",
+    "1/3",
+    "1/2"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1401.56",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 56,
+   "questionText": "اگر واریانس X + Y برابر ۸ و کوواریانس X و Y برابر 2/3 باشد و σ_y = (1/4)σ_x باشد واریانس X چقدر است؟",
+   "passage": null,
+   "options": [
+    "۹/۹",
+    "۸/۲۵",
+    "۴/۵",
+    "۳/۷۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1401.57",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 57,
+   "questionText": "اگر P(A | B) = 1/4، P(B) = 1/3 و P(A) = 1/5 باشد آنگاه P(A' ∪ B') کدام است؟",
+   "passage": null,
+   "options": [
+    "21/20",
+    "19/20",
+    "7/8",
+    "6/8"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1401.61",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 61,
+   "questionText": "به ازای چه مقدار برای k تابع f(x) = { (16 - 4x)/9 برای 0 ≤ x ≤ k ؛ 0 در سایر مقادیر } تابع چگالی احتمال است؟",
+   "passage": null,
+   "options": [
+    "5/6",
+    "1/6",
+    "3/2",
+    "1/2"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1401.62",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 62,
+   "questionText": "میانگین توزیع نمونه‌گیری واریانس نمونه‌های ۳ تایی از جامعه‌ای نرمال با ۴ عضو برابر ۱۶ است. انحراف معیار توزیع نمونه‌گیری میانگین نمونه‌های ۳ تایی از این جامعه چقدر است؟",
+   "passage": null,
+   "options": [
+    "√16/3",
+    "12",
+    "4",
+    "2"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1402.44",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 44,
+   "questionText": "فرض کنید (1, 1) مختصات نقطه عطف تابع f(x) = ax³ + bx² + 3 باشد؛ در کدام نقطه تابع f ماکزیمم نسبی است؟",
+   "passage": null,
+   "options": [
+    "(2, 5)",
+    "(-2, 5)",
+    "(5, 2)",
+    "(0, 3)"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1402.51",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 51,
+   "questionText": "به ازای چه مقدار a، مد (نما) برای جدول فراوانی زیر ۱۳/۵ خواهد بود؟\n(دسته‌ها: 0-5 با فراوانی 4 | 5-10 با فراوانی 9 | 10-15 با فراوانی 14 | 15-20 با فراوانی a | 20-25 با فراوانی 5)",
+   "passage": null,
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1402.53",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 53,
+   "questionText": "سه فرد A، B و C در آزمونی شرکت کرده‌اند. اگر یک نفر از این سه نفر در آزمون قبول شود احتمال اینکه آن فرد B نباشد 3/7 است. در صورتی که احتمال قبولی فرد A و C در این آزمون به ترتیب 1/4 و 1/3 باشد احتمال قبولی B در این آزمون کدام است؟",
+   "passage": null,
+   "options": [
+    "1/3",
+    "2/7",
+    "4/7",
+    "2/3"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  }
+ ]
+}

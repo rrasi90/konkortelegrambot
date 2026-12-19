@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01e",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  52,
+  65
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1393.42",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 42,
+   "questionText": "ضریب همبستگی رتبه‌ای اسپیرمن (r_s) برای داده‌های زوجی (x, y) کدام است؟\n(X: 10, 11, 8, 7, 9 | Y: 8, 6, 5, 11, 9)",
+   "passage": null,
+   "options": [
+    "۰/۴۵",
+    "۰/۴",
+    "۰/۳۵",
+    "۰/۳"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.46",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 46,
+   "questionText": "برد تابع f(x) = [2/x] با دامنه R - {0} کدام است؟",
+   "passage": null,
+   "options": [
+    "{0}",
+    "{-1}",
+    "{-1, 0, 1}",
+    "(-1, 0, 1)"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.48",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 48,
+   "questionText": "اگر f(x) = 1 / (x² - x - 2) و g(x) = 1 / (x - 1) باشند مجموعه طول‌های نقاط ناپیوسته تابع f(g(x)) کدام است؟",
+   "passage": null,
+   "options": [
+    "{0, 1}",
+    "{0, 2/3}",
+    "{1, 2/3}",
+    "{0, 1, 2/3}"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.50",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 50,
+   "questionText": "خط به معادله 2y + x = 4 مجانب‌های منحنی تابع f(x) = (x - 2) / (x² - x - 6) را در دو نقطه A و B قطع می‌کند. فاصله این دو نقطه کدام است؟",
+   "passage": null,
+   "options": [
+    "2√3",
+    "2√2",
+    "3√5",
+    "2√5"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.56",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 56,
+   "questionText": "مساحت ناحیه محدود به منحنی y = x ln x و محور x ها و دو خط به معادلات x = 1 و x = e کدام است؟",
+   "passage": null,
+   "options": [
+    "(1/4)(e² - 1)",
+    "(1/4)(e² + 1)",
+    "(1/2)(e² + 1)",
+    "(1/2)(e² - 1)"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.57",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 57,
+   "questionText": "اگر x مقدار کالا و y قیمت واحد آن باشد در وضعیت رقابت کامل معادلات عرضه و تقاضا به صورت‌های y = 2x + 6 و y = -x² + 2x + 18 است. مازاد مصرف‌کننده در نقطه تعادل کدام است؟",
+   "passage": null,
+   "options": [
+    "5 1/3",
+    "8 2/3",
+    "11",
+    "10"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.58",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 58,
+   "questionText": "در تابع دو متغیری z = x y e^{y/x} مقدار ∂²z / (∂x ∂y) در نقطه (1, 2) کدام است؟",
+   "passage": null,
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.60",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 60,
+   "questionText": "رتبه (RANK) ماتریس A = [[1, 1, 2, 4], [2, 3, 5, 6], [0, 2, 1, 1], [1, 4, 4, 5]] کدام است؟",
+   "passage": null,
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1394.31",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 31,
+   "questionText": "مجموعه (A - B') ∪ (B - A') برابر کدام است؟",
+   "passage": null,
+   "options": [
+    "A ∩ B",
+    "A ∪ B",
+    "B ∪ A'",
+    "B' ∪ A"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1394.38",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 38,
+   "questionText": "نقاط ماکسیمم یا مینیمم نسبی تابع y = x² e^{1/x} در صورت وجود در کدام نقطه است؟",
+   "passage": null,
+   "options": [
+    "x = -1/2 مینیمم، x = 0 ماکسیمم",
+    "x = -1/2 ماکسیمم",
+    "x = 2 ماکسیمم",
+    "فاقد ماکسیمم یا مینیمم"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1394.42",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 42,
+   "questionText": "اگر A = [[2, 1, -1], [0, 2, 2], [1, 2, 0]] باشد درایه واقع در سطر دوم و ستون سوم معکوس ماتریس A کدام است؟",
+   "passage": null,
+   "options": [
+    "8/9",
+    "-8/9",
+    "2/3",
+    "-2/3"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1394.45",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 45,
+   "questionText": "میانگین هندسی داده‌های آماری 3/2, 27/16, 8/3, 3/24, 2 کدام است؟",
+   "passage": null,
+   "options": [
+    "1/6",
+    "1/5",
+    "1/4",
+    "1/2"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1394.46",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 46,
+   "questionText": "داده‌های آماری به صورت شاخه و برگ نشان داده شده‌اند (شاخه ۴ با برگ‌های ۱، ۱، ۲، ۴، ۸ | شاخه ۵ با برگ‌های ۲، ۲، ۳، ۵، ۶ | شاخه ۶ با برگ‌های ۱، ۴، ۵، ۹). در نمودار جعبه‌ای این داده‌ها واریانس داده‌های داخل جعبه تقریباً کدام است؟",
+   "passage": null,
+   "options": [
+    "۱۴/۹",
+    "۱۵/۱",
+    "۱۵/۳",
+    "۱۶/۲"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+  "batchId": "exp-2026-12-19-wave2-eng-01d",
+  "subject": "english",
+  "queueBatch": "eng-01d",
+  "phase": 3,
+  "count": 5,
+  "items": [
+    {
+      "id": "q.phd1405.5",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 5,
+      "questionText": "The editors did not feel my objectivity was compromised by those associations, and .................",
+      "passage": null,
+      "options": [
+        "I am neither",
+        "I neither do",
+        "neither am I",
+        "neither do I"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "derived_blind_solve_agrees_with_bank_and_server",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۵؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "حل مستقل از متن سؤال؛ کلید با حل کور و کلید سرور خواند."
+    },
+    {
+      "id": "q.phd1405.6",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 6,
+      "questionText": "Workers seldom take sick days and often push through illness, probably ................. low awareness of their entitlements.",
+      "passage": null,
+      "options": [
+        "because",
+        "due to",
+        "since",
+        "so as to"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "derived_blind_solve_agrees_with_bank_and_server",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۶؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "حل مستقل از متن سؤال؛ کلید با حل کور و کلید سرور خواند."
+    },
+    {
+      "id": "q.phd1405.7",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 7,
+      "questionText": "The authorities of the university had the students ................. the dormitory for unknown reasons.",
+      "passage": null,
+      "options": [
+        "evacuate",
+        "evacuated",
+        "to be evacuated",
+        "to evacuate"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "derived_blind_solve_agrees_with_bank_and_server",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۷؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "حل مستقل از متن سؤال؛ کلید با حل کور و کلید سرور خواند."
+    },
+    {
+      "id": "q.phd1405.8",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 8,
+      "questionText": "Will you please tell me when ................. to finish your M.A. thesis?",
+      "passage": null,
+      "options": [
+        "are you going",
+        "do you go",
+        "you are going",
+        "you be gone"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "derived_blind_solve_agrees_with_bank_and_server",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۸؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "حل مستقل از متن سؤال؛ کلید با حل کور و کلید سرور خواند."
+    },
+    {
+      "id": "q.phd1405.9",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 9,
+      "questionText": "The terminally-ill woman passed all her money to her grandchildren and gave her only child, ................. , merely a comforting hug.",
+      "passage": null,
+      "options": [
+        "who is a fifty-years-old",
+        "who is fifty year old",
+        "a fifty-years-old man",
+        "a fifty-year-old man"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "derived_blind_solve_agrees_with_bank_and_server",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۹؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "حل مستقل از متن سؤال؛ کلید با حل کور و کلید سرور خواند."
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://dictionary.cambridge.org/grammar/british-grammar/relative-clauses-defining-and-non-defining",
+      "sampleTopic": "قاعدهٔ دستوری بند موصولی و وارونگی پس از قیدهای منفی در دستور زبان کمبریج توضیح داده شده است.",
+      "usedCount": 5
+    }
+  ]
+}

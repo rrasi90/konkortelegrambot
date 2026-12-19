@@ -1,0 +1,295 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01m",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  156,
+  169
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.phd2162.1401.125D.5",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 5,
+   "questionText": "با در نظر گرفتن جدول احتمال توأم زیر احتمال وقوع A به شرط وقوع C کدام است؟\nY \\ X | A | B | مجموع\nC | ۰/۳ | - | -\nD | - | - | ۰/۶\nمجموع | ۰/۶ | - | -",
+   "passage": null,
+   "options": [
+    "۰/۴۰",
+    "۰/۲۵",
+    "۰/۲۴",
+    "۰/۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1401 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1402.325A.10",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 10,
+   "questionText": "به منظور بررسی رابطه خطی بین متغیر مستقل X و متغیر وابسته Y، ۱۰ نمونه به طور تصادفی انتخاب شده است که بر اساس آن‌ها داریم: ∑y_i² = 3092، ∑y_i = 820، ∑x_i y_i = 160، b = 3 و a = 76. خطای معیار برآورد (S_e) رابطه بین این دو متغیر کدام است؟",
+   "passage": null,
+   "options": [
+    "2.73",
+    "3",
+    "2.2",
+    "2"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1402.325A.5",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 5,
+   "questionText": "کدام مورد نادرست است؟",
+   "passage": null,
+   "options": [
+    "احتمال پذیرش H0 در حالی که H1 درست است بیانگر توان آزمون است.",
+    "احتمال رد فرض H0 در حالی که H0 درست است بیانگر خطای نوع اول است.",
+    "احتمال پذیرش فرض H0 در حالی که H0 نادرست است بیانگر خطای نوع دوم است.",
+    "احتمال پذیرش H0 در حالی که H1 نادرست است بیانگر فاصله اطمینان است."
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1402.325A.8",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 8,
+   "questionText": "ادعا شده است پراکندگی هزینه خانوارهای شهری و روستایی با هم برابر نیست. به منظور بررسی این ادعا به طور تصادفی ۱۰ خانوار شهری و ۸ خانوار روستایی انتخاب شده‌اند و هزینه‌های آن‌ها محاسبه شده است. اگر سطح زیر منحنی دنباله سمت راست توزیع F در سطح معناداری مورد نظر به صورت جدول زیر باشد به ازای چه مقادیری برای آماره آزمون ادعا را نمی‌توان پذیرفت؟\ndf1 \\ df2 | 7 | 8 | 9 | 10\n7 | 8.9 | 8.7 | 8.5 | 8.4\n8 | 7.7 | 7.5 | 7.3 | 7.2\n9 | 6.9 | 6.7 | 6.5 | 6.4\n10 | 6.3 | 6.1 | 6 | 5.8",
+   "passage": null,
+   "options": [
+    "0.13 ≤ F ≤ 6.9",
+    "0.14 ≤ F ≤ 6.9",
+    "0.14 ≤ F ≤ 6.1",
+    "0.16 ≤ F ≤ 6.1"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1396.133F.13",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 13,
+   "questionText": "اگر x̄ = ȳ = 5، σ_x² = 16، σ_y² = 25 و cov(x, y) = -19 باشد چند درصد تغییرات y توسط x بیان نمی‌شود؟",
+   "passage": null,
+   "options": [
+    "۸۱",
+    "۹۵/۵",
+    "۴/۵",
+    "۱۹"
+   ],
+   "serverCorrectOption": null,
+   "authoritativeOption1Based": null,
+   "keyMatch": false,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1396 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133F) — سؤال ۱۳ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (بالا)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1397.133E.2",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 2,
+   "questionText": "بر اساس هیستوگرام زیر (توزیع دارای چولگی به راست با قله در بازه ۶ تا ۸ و دنباله کشیده تا ۱۸) کدام رابطه صحیح است؟",
+   "passage": null,
+   "options": [
+    "میانگین < میانه < نما (مد)",
+    "نما (مد) < میانه < میانگین",
+    "میانه < نما (مد)، میانگین ندارد",
+    "میانگین < میانه، نما (مد) ندارد"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1397.133E.7",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 7,
+   "questionText": "به ازای چه مقداری از k، تابع زیر می‌تواند تابع چگالی احتمال باشد؟\nf(x) = { (x + k) / 9 برای 1 ≤ x ≤ 3 ; 0 در غیر این صورت }",
+   "passage": null,
+   "options": [
+    "2.75",
+    "2.5",
+    "-2.5",
+    "2.625"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1397 (کد 2169) — دفترچهٔ رسمی (کد کنترل 133E) — سؤال ۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1398.532A.10",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 10,
+   "questionText": "اگر تابع توزیع متغیر تصادفی X توزیع تجمعی به صورت زیر باشد احتمال آنکه X بین یک و سه باشد چقدر است؟\nF(x) = { 1 - 4/x² برای x > 2 ; 0 در غیر این صورت }",
+   "passage": null,
+   "options": [
+    "5/9",
+    "4/9",
+    "3/9",
+    "1"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1398 (کد 2169) — دفترچهٔ رسمی (کد کنترل 532A) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1398.532A.3",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 3,
+   "questionText": "اگر در جامعه‌ای میانگین ۱۲، مد (نما) ۱۴ و انحراف معیار ۲ باشد ضریب چولگی y که بر طبق رابطه y = x/2 - 10 از صفت x پیروی می‌کند کدام است؟",
+   "passage": null,
+   "options": [
+    "-1",
+    "-0.5",
+    "0.5",
+    "1"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1398 (کد 2169) — دفترچهٔ رسمی (کد کنترل 532A) — سؤال ۳ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1399.132E.3",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 3,
+   "questionText": "میانگین، واریانس و ضریب چولگی متغیر y که طبق رابطه y = x/2 + 10 از صفت x تبعیت می‌کند به ترتیب ۲۸، ۴ و ۲ است. مد صفت x چقدر است؟",
+   "passage": null,
+   "options": [
+    "۴",
+    "۱۲",
+    "-۴",
+    "-۱۲"
+   ],
+   "serverCorrectOption": null,
+   "authoritativeOption1Based": null,
+   "keyMatch": false,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1399 (کد 2169) — دفترچهٔ رسمی (کد کنترل 132E) — سؤال ۳ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (بالا)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1399.132E.5",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 5,
+   "questionText": "قانون توزیع متغیر تصادفی X در جامعه‌ای به صورت زیر حاصل شده است: f(x) = C(8, x) (3/4)^x (1/4)^{8-x}. ضریب تغییرات متغیر تصادفی X کدام است؟",
+   "passage": null,
+   "options": [
+    "3/2",
+    "1/2",
+    "1/6",
+    "2/3"
+   ],
+   "serverCorrectOption": null,
+   "authoritativeOption1Based": null,
+   "keyMatch": false,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1399 (کد 2169) — دفترچهٔ رسمی (کد کنترل 132E) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (بالا)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1400.332A.1",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 1,
+   "questionText": "جدول فراوانی زیر را در نظر بگیرید؛ به ازای چه مقدار a میانه برابر ۱۰ است؟\nمیانه طبقات | ۳ | ۷ | ۱۱ | ۱۵\nفراوانی | a - 1 | a - 2 | a | a - 5",
+   "passage": null,
+   "options": [
+    "۲",
+    "۳",
+    "۴",
+    "۵"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1400 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332A) — سؤال ۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2169.1400.332A.11",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1400,
+   "bookletQuestionNumber": 11,
+   "questionText": "فرضیه‌ای به این صورت بیان شده است: «پراکندگی هزینه حمل و نقل در نواحی شهری کمتر از نواحی روستایی است.» به منظور بررسی این فرضیه نمونه‌هایی به صورت تصادفی انتخاب شد که اطلاعات آن به صورت جدول زیر است. با فرض نرمال بودن توزیع هزینه حمل و نقل در نواحی شهری و روستایی آماره آزمون این فرضیه کدام است؟\nناحیه | تعداد نمونه | میانگین | انحراف معیار\nشهری | ۲۵ | ۱۰۰ | ۸\nروستایی | ۱۶ | ۶۴ | ۹",
+   "passage": null,
+   "options": [
+    "۱/۵۶",
+    "۱/۶۵",
+    "۰/۷۵",
+    "۰/۸۶"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1400 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332A) — سؤال ۱۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  }
+ ]
+}

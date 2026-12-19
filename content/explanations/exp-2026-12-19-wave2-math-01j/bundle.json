@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01j",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  117,
+  130
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1402.54",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 54,
+   "questionText": "توزیع احتمال مشترک دو متغیر تصادفی X و Y به صورت زیر است (X ∈ {A, B}، Y ∈ {C, D}؛ سطر B: C=0.2, D=0.6). اگر احتمال وقوع C به شرط A برابر ۰/۲۵ باشد احتمال وقوع C کدام است؟",
+   "passage": null,
+   "options": [
+    "0/5",
+    "0/4",
+    "0/2",
+    "0/25"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1402.56",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 56,
+   "questionText": "میانگین توزیع نمونه‌گیری واریانس نمونه‌های تصادفی ۳ تایی از جامعه‌ای نرمال برابر ۲۰ و انحراف معیار توزیع نمونه‌گیری میانگین نمونه‌های ۴ تایی از این جامعه ۲ است. تعداد اعضای این جامعه کدام است؟",
+   "passage": null,
+   "options": [
+    "4",
+    "5",
+    "16",
+    "25"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1402.58",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1402,
+   "bookletQuestionNumber": 58,
+   "questionText": "ادعا شده است «میانگین جامعه‌ای برابر 6 است». اگر از این جامعه نرمال نمونه تصادفی به حجم n انتخاب کنیم آماره آزمون مناسب دارای چه توزیعی است؟",
+   "passage": null,
+   "options": [
+    "t_{n-1}",
+    "t_{n-2}",
+    "Z ~ N(0, 1)",
+    "t_n"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۵۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1403.42",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 42,
+   "questionText": "مینیمم عبارت |3x - 2| - |5x + 3| کدام است؟",
+   "passage": null,
+   "options": [
+    "-۹",
+    "7/5",
+    "-17/5",
+    "-23/5"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1403.44",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 44,
+   "questionText": "اگر f(x + 2) + x f(2 - x) = 1 باشد آنگاه f(x) کدام است؟",
+   "passage": null,
+   "options": [
+    "(3 - x)/(x² - 4x + 5)",
+    "(3 - x)/(x² + 4x + 5)",
+    "(2 - x)/(x² + 4x + 5)",
+    "(2 - x)/(x² - 2x + 5)"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1403.50",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 50,
+   "questionText": "مساحت ناحیه بسته محدود به منحنی‌های y = 2x² و y = x² + x کدام است؟",
+   "passage": null,
+   "options": [
+    "1/12",
+    "1/6",
+    "5/12",
+    "2/6"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1403.51",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 51,
+   "questionText": "میانه، ضریب چولگی و ضریب تغییرات متغیر X به ترتیب ۹، ۱/۵ و ۰/۲۵ است؛ واریانس متغیر X کدام است؟",
+   "passage": null,
+   "options": [
+    "16",
+    "8",
+    "4",
+    "2"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1403.59",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 59,
+   "questionText": "از جامعه نرمال دوبعدی ۱۰ نمونه تصادفی انتخاب شده و مقادیر زیر محاسبه شده است: ∑xy = 2110, ∑x² = 120, ∑y² = 200000, x̄ = 3, ȳ = 70. مقدار عرض از مبدأ خط رگرسیونی y بر حسب x کدام است؟",
+   "passage": null,
+   "options": [
+    "20",
+    "35",
+    "33",
+    "80"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1403.60",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 60,
+   "questionText": "فراوانی مشاهده شده (oi) و فراوانی مورد انتظار (ei) به صورت زیر محاسبه شده است (oi: 4, 2, 6, 4 | ei: 6, 3, 5, 2). مقدار آماره آزمون برای آزمون همگونی کدام است؟",
+   "passage": null,
+   "options": [
+    "1/8",
+    "2/7",
+    "3/17",
+    "4/2"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1404.48",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 48,
+   "questionText": "اگر sin y = x + y - 1 نمایش یک منحنی در صفحه مختصات باشد، مقدار (d²y/dx²) - (dy/dx) در x = 1 کدام است؟",
+   "passage": null,
+   "options": [
+    "۱/۲",
+    "-۱/۲",
+    "۱/۴",
+    "-۱/۴"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1404.51",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 51,
+   "questionText": "نمونه تصادفی ۱۰ تایی از فیش حقوق کارکنان یک شرکت انتخاب شده که واریانس مبلغ حقوق آن‌ها ۱/۲۱ بوده است. با فرض نرمال بودن توزیع حقوق کارکنان این شرکت و بر اساس نمونه انتخاب شده مذکور، در سطح اطمینان ۹۵ درصد انحراف معیار حقوق کارکنان در بازه (0/8, 1/7) برآورد شده است. در این تخمین مقدار χ²_(α/2, df) چقدر است؟",
+   "passage": null,
+   "options": [
+    "۷/۵۶",
+    "۹/۰۷",
+    "۱۳/۶۱",
+    "۱۷/۱"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1404.54",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 54,
+   "questionText": "میانه، ضریب چولگی و ضریب تغییرات متغیری به ترتیب ۴، ۵/۵ و ۰/۴ است؛ واریانس این متغیر چقدر است؟",
+   "passage": null,
+   "options": [
+    "۰/۲۵",
+    "۰/۵",
+    "۱/۵",
+    "۲/۲۵"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1404.59",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 59,
+   "questionText": "از محصولات کارخانه A و B به ترتیب ۹ و ۱۰ نمونه تصادفی انتخاب و نسبت واریانس وزن محصولات کارخانه A به کارخانه B در سطح خطای α درصد در بازه (0/33, 11/4) برآورد گردیده است. اگر انحراف معیار وزن نمونه‌های انتخاب شده از محصولات کارخانه A برابر ۵ باشد، واریانس وزن نمونه‌های انتخاب شده از محصولات کارخانه B چقدر است؟ (جدول توزیع F در سطح α/2 مفروض است)",
+   "passage": null,
+   "options": [
+    "۱۷",
+    "۱۶",
+    "۱۵",
+    "۱۴"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "batchId": "exp-2026-12-19-wave2-similar-C2",
+ "subject": "mixed",
+ "source": "wave2-twin-map-C_review",
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1399.59",
+   "subject": "statistics.management",
+   "questionText": "مجموع سری ∑_{n=1}^{∞} 1 / (n(n + 2)) کدام است؟",
+   "options": [
+    "25/48",
+    "23/48",
+    "3/4 (یا 13/24)",
+    "11/24"
+   ],
+   "authoritativeOption1Based": 1,
+   "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 59
+  },
+  {
+   "id": "q.k1401.286",
+   "subject": "business_transportation",
+   "questionText": "کدام مورد درست است؟",
+   "options": [
+    "فن پرت و سی پی.ام در مدل های تصمیم گیری کاربرد دارند.",
+    "فن سی پی.ام تغییرات زمانی همراه با زمان مورد انتظار را تخمین می‌زند.",
+    "فن پرت بهطور مشخص زمان مورد انتظار یک پروژه را تعیین می‌کند.",
+    "فن پرت با مسئله عدم اطمینان زمانی، مستقیمتر از فن سی پی.ام برخورد می‌کند."
+   ],
+   "authoritativeOption1Based": 4,
+   "sourceReference": "کنکور ارشد مدیریت 1401 — سؤال 286 دفترچه — متن بازبینی‌شده از استخراج PDF",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1401,
+   "bookletQuestionNumber": 286
+  },
+  {
+   "id": "q.phd2162.1399.125D.6",
+   "subject": "statistics.management",
+   "questionText": "فرض کنید متغیر تصادفی X دارای تابع چگالی احتمال زیر باشد: f(x) = (1/100) e^{-x/100} ; x > 0. مقدار P(X < 1000 | X > 800) کدام است؟",
+   "options": [
+    "1 - e^{-2}",
+    "1 - e^{-18/2}",
+    "e^{-2}",
+    "e^{-18/2}"
+   ],
+   "authoritativeOption1Based": 2,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 6
+  },
+  {
+   "id": "q.phd2162.1403.750C.15",
+   "subject": "phd_aptitude",
+   "questionText": "اطلاعات سؤالات ۱۴ تا ۱۶: کودکی توسط ۵ آجر A, B, C, D و E که یکی از آن‌ها تیره است سازه‌ای را با گذاشتن سه آجر به طور عمودی و دو آجر به طور افقی ساخته است (یک آجر افقی در کف، روی آن دو آجر عمودی در چپ و راست، و روی آن‌ها یک آجر افقی در بالا و یک آجر عمودی در کنار آن). آجرهای B و C یکی به طور افقی و دیگری عمودی قرار گرفته‌اند و این اتفاق برای آجرهای D و E نیز رخ داده است. آجر A با آجر E در تماس است ولی با آجر B در تماس نیست. آجرهای B و D هیچ‌کدام تیره رنگ نیستند.\n\nاگر آجر D فقط با یک آجر در تماس باشد جایگاه چند آجر از ۴ آجر دیگر به طور قطع مشخص می‌شود؟",
+   "options": [
+    "۴",
+    "۲",
+    "۱",
+    "صفر"
+   ],
+   "authoritativeOption1Based": 2,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 750C) — سؤال ۱۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 15
+  },
+  {
+   "id": "q.phd2162.1403.750C.16",
+   "subject": "phd_aptitude",
+   "questionText": "اطلاعات سؤالات ۱۴ تا ۱۶: کودکی توسط ۵ آجر A, B, C, D و E که یکی از آن‌ها تیره است سازه‌ای را با گذاشتن سه آجر به طور عمودی و دو آجر به طور افقی ساخته است (یک آجر افقی در کف، روی آن دو آجر عمودی در چپ و راست، و روی آن‌ها یک آجر افقی در بالا و یک آجر عمودی در کنار آن). آجرهای B و C یکی به طور افقی و دیگری عمودی قرار گرفته‌اند و این اتفاق برای آجرهای D و E نیز رخ داده است. آجر A با آجر E در تماس است ولی با آجر B در تماس نیست. آجرهای B و D هیچ‌کدام تیره رنگ نیستند.\n\nاگر آجرهای B و E با هم در تماس نباشند جایگاه کدام آجر یا آجرهای زیر در سازه به طور قطع مشخص می‌شود؟ (I. A | II. D | III. E)",
+   "options": [
+    "فقط II",
+    "II و III",
+    "فقط III",
+    "I و II"
+   ],
+   "authoritativeOption1Based": 1,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 750C) — سؤال ۱۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 16
+  },
+  {
+   "id": "q.phd2162.1403.750C.5",
+   "subject": "phd_aptitude",
+   "questionText": "متن ۲: با آغاز دهه ۱۹۵۰ میلادی دولت‌های جوامع غربی و کشورهای صنعتی مجموعه‌ای از داشته‌های جامعه خود را در قالب مجموعه‌ای به نمایش گذاشتند و اذعان داشتند با آن‌ها مردمان این کشور به خوشبختی رسیده‌اند و می‌توانند آن‌ها را به کشورهای فقیر یا تازه به استقلال رسیده آسیایی و آفریقایی صادر کنند تا آن‌ها نیز آباد شوند. از طرف دیگر کشورهای فقیر هیچ کدام از چیزهای درون این مجموعه مانند بزرگراه، کارخانه‌ها، لوله‌کشی آب، جاده‌ها، مدرسه، دانشگاه، رستوران، هتل و ... را نداشتند و به آن احساس نیاز می‌کردند و خواستار وارد کردن آن بودند. به واقع توسعه منجر به ارتقا و بهبود سطح زندگی در بسیاری از زمینه‌ها مانند بهداشت، تغذیه، آموزش و درآمد کشورها شده است. با این حال توسعه بدون تفکر و بی‌مبالات در کشورها باعث به وجود آمدن مشکلاتی هم در کشورهای پیشرفته و هم صنعتی شد و منجر به آلودگی آب، هوا و خاک گشت [۱] اثرات این توسعه بی‌مبالات آسیب‌های زیادی به محیط زیست و فرهنگ وارد آورده و منجر به تغییراتی اساسی در تفکرات و شیوه‌های زندگی افراد گشته است. در اینجا بود که بحث توسعه پایدار مطرح شد.\nتوسعه پایدار که دربرگیرنده تعامل میان انسان و محیط و انسان و انسان است تنظیم و ساماندهی این رابطه را بر عهده دارد و بر اساس آنچه خود نتیجه تلاش‌های بسیاری بود مطرح گشت. سه دسته از عوامل منجر به رونق گرفتن تفکر توسعه پایدار شدند: نتایج بد کارکردی اجرای سیاست‌های تعدیل ساختاری که خود برای مقابله با بحران اقتصاد جهانی در دهه ۱۹۸۰ میلادی تدوین شده بود، افزایش بی‌امان و وقفه‌ناپذیر فقر و گرسنگی و نابرابری در جهان و نیز تخریب نگران‌کننده محیط زیست و منابع طبیعی در نتیجه کاربرد تکنولوژی‌ها [۲] توسعه پایدار منجر به ایجاد تغییرات در بنیاد هر چیزی می‌شود و همه چیز را در بر می‌گیرد نظیر عدالت اجتماعی، نگهداری و حفاظت میراث فرهنگی، نگهداری و حفاظت از محیط زیست، جامعه سالم، تأمین نیازهای نسل آینده و حال و بسیاری مسائل حیاتی از این دست [۳] به واقع همه این مباحث پایه و اساس توسعه پایدار را تشکیل می‌دهد. توسعه پایدار به عنوان اصل بنیادین خود فقط و فقط به مردم و تأمین نیاز و بهبود کیفیت زندگی آنان در چارچوبی ماندگار و عاقبت‌اندیشانه توجه دارد. بدین ترتیب کوشش‌هایی برای حفظ محیط زیست شروع شد. متفکران بسیاری بر این عقیده بودند که انسان‌ها شروع به تخریب محیط زیست خود کرده‌اند و فراموش نموده‌اند که سالیان سال در آن زندگی کرده و از لحاظ بیولوژیکی بدان وابسته هستند. [۴] بر این اساس در سال ۱۹۷۱ میلادی عده‌ای از کارشناسان محیط زیست و توسعه آن در کشور سوئیس گرد آمدند و مسئله حمایت و بهبود محیط زیست را به عنوان اصل و نیازی فوری برای کشورهای در حال توسعه مطرح کردند. حال سؤال این است که چرا این امر برای این کشورها مهم است؟\n\nاطلاعات کافی برای پاسخ به کدام پرسش در متن وجود دارد؟",
+   "options": [
+    "مبحث توسعه پایدار چرا مطرح شد؟",
+    "جلوه‌هایی از توسعه پایدار در بعد رابطه انسان و انسان کدام‌اند؟",
+    "آیا حفظ محیط زیست مهم‌ترین مؤلفه توسعه پایدار محسوب می‌شود؟",
+    "چرا در دهه پنجاه قرن بیستم آبادی و توسعه معادل خوشبختی قلمداد می‌شد؟"
+   ],
+   "authoritativeOption1Based": 4,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 750C) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 5
+  },
+  {
+   "id": "q.phd2162.1403.750C.6",
+   "subject": "phd_aptitude",
+   "questionText": "متن ۲: با آغاز دهه ۱۹۵۰ میلادی دولت‌های جوامع غربی و کشورهای صنعتی مجموعه‌ای از داشته‌های جامعه خود را در قالب مجموعه‌ای به نمایش گذاشتند و اذعان داشتند با آن‌ها مردمان این کشور به خوشبختی رسیده‌اند و می‌توانند آن‌ها را به کشورهای فقیر یا تازه به استقلال رسیده آسیایی و آفریقایی صادر کنند تا آن‌ها نیز آباد شوند. از طرف دیگر کشورهای فقیر هیچ کدام از چیزهای درون این مجموعه مانند بزرگراه، کارخانه‌ها، لوله‌کشی آب، جاده‌ها، مدرسه، دانشگاه، رستوران، هتل و ... را نداشتند و به آن احساس نیاز می‌کردند و خواستار وارد کردن آن بودند. به واقع توسعه منجر به ارتقا و بهبود سطح زندگی در بسیاری از زمینه‌ها مانند بهداشت، تغذیه، آموزش و درآمد کشورها شده است. با این حال توسعه بدون تفکر و بی‌مبالات در کشورها باعث به وجود آمدن مشکلاتی هم در کشورهای پیشرفته و هم صنعتی شد و منجر به آلودگی آب، هوا و خاک گشت [۱] اثرات این توسعه بی‌مبالات آسیب‌های زیادی به محیط زیست و فرهنگ وارد آورده و منجر به تغییراتی اساسی در تفکرات و شیوه‌های زندگی افراد گشته است. در اینجا بود که بحث توسعه پایدار مطرح شد.\nتوسعه پایدار که دربرگیرنده تعامل میان انسان و محیط و انسان و انسان است تنظیم و ساماندهی این رابطه را بر عهده دارد و بر اساس آنچه خود نتیجه تلاش‌های بسیاری بود مطرح گشت. سه دسته از عوامل منجر به رونق گرفتن تفکر توسعه پایدار شدند: نتایج بد کارکردی اجرای سیاست‌های تعدیل ساختاری که خود برای مقابله با بحران اقتصاد جهانی در دهه ۱۹۸۰ میلادی تدوین شده بود، افزایش بی‌امان و وقفه‌ناپذیر فقر و گرسنگی و نابرابری در جهان و نیز تخریب نگران‌کننده محیط زیست و منابع طبیعی در نتیجه کاربرد تکنولوژی‌ها [۲] توسعه پایدار منجر به ایجاد تغییرات در بنیاد هر چیزی می‌شود و همه چیز را در بر می‌گیرد نظیر عدالت اجتماعی، نگهداری و حفاظت میراث فرهنگی، نگهداری و حفاظت از محیط زیست، جامعه سالم، تأمین نیازهای نسل آینده و حال و بسیاری مسائل حیاتی از این دست [۳] به واقع همه این مباحث پایه و اساس توسعه پایدار را تشکیل می‌دهد. توسعه پایدار به عنوان اصل بنیادین خود فقط و فقط به مردم و تأمین نیاز و بهبود کیفیت زندگی آنان در چارچوبی ماندگار و عاقبت‌اندیشانه توجه دارد. بدین ترتیب کوشش‌هایی برای حفظ محیط زیست شروع شد. متفکران بسیاری بر این عقیده بودند که انسان‌ها شروع به تخریب محیط زیست خود کرده‌اند و فراموش نموده‌اند که سالیان سال در آن زندگی کرده و از لحاظ بیولوژیکی بدان وابسته هستند. [۴] بر این اساس در سال ۱۹۷۱ میلادی عده‌ای از کارشناسان محیط زیست و توسعه آن در کشور سوئیس گرد آمدند و مسئله حمایت و بهبود محیط زیست را به عنوان اصل و نیازی فوری برای کشورهای در حال توسعه مطرح کردند. حال سؤال این است که چرا این امر برای این کشورها مهم است؟\n\nموضوع احتمالی پاراگراف بعد از متن کدام است؟",
+   "options": [
+    "بررسی دلایل بی‌توجهی کشورهای در حال توسعه به راهکارهای مناسب در توسعه ملی",
+    "ارزیابی روند توسعه پایدار در کشورهای در حال توسعه در دهه هفتاد قرن بیستم",
+    "دلیل توجه کارشناسانی که در سال ۱۹۷۱ در سوئیس گرد آمدند به مسئله زیست‌محیطی",
+    "توضیح بیشتر درباره لزوم توجه به مسائل زیست‌محیطی در توسعه پایدار کشورهای در حال توسعه"
+   ],
+   "authoritativeOption1Based": 1,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 750C) — سؤال ۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1403,
+   "bookletQuestionNumber": 6
+  },
+  {
+   "id": "q.phd2162.1404.920A.39",
+   "subject": "english.language",
+   "questionText": "PASSAGE 2:\nHistorians don't know for certain if the first prosthetics were primarily functional or for appearances. According to Katherine Ott, Ph.D., curator for the Division of Medicine and Science at the Smithsonian Institution's National Museum of American History, this is partly because different cultures have their own ideas about what makes a person whole. The oldest known prosthetics are two different artificial toes from ancient Egypt. One prosthetic toe, known as the \"Greville Chester toe,\" was made from cartonnage, which is a kind of papier-mâché made from glue, linen, and plaster. It is thought to be between 2,600 and 3,400 years old, though its exact age is unknown. Because it doesn't bend, researchers believe it was cosmetic. The other prosthetic, a wooden and leather toe known as the \"Cairo toe,\" is estimated to be between 2,700 and 3,000 years old. It is thought to be the earliest known practical artificial limb due to its flexibility and because it was refitted for the wearer multiple times.\nApproximately 300 years later—300 B.C. in Italy, an ancient Roman nobleman used a prosthetic leg known as the \"Capua leg.\" The leg was made of bronze and hollowed-out wood and was held up with leather straps. Other known early prosthetics include artificial feet from Switzerland and Germany, crafted between the 5th and 8th centuries. These were made from wood, iron, or bronze and may have been strapped to the amputee's remaining limb.\nSoldiers who lost their limbs in battle often used early artificial limbs made of wood or iron. For instance, about 2,200 years ago, the Roman general Marcus Sergius Silus lost his right hand during the Second Punic War. He had it replaced with an iron one that was designed to hold his shield. Knights of the Middle Ages sometimes used wooden limbs for battle or to ride a horse. And in the 16th century, the reputable French surgeon Ambroise Paré designed and developed some of the first purely functional prosthetics for soldiers coming off the battlefield. He also published the earliest written reference to prosthetics in one of his detailed expositions about his ground-breaking discoveries on the subject.\n\nThe passage provides sufficient information to answer which of the following questions?\nI. What was the popular name of an extant prosthetic retrieved in Switzerland?\nII. What was the profession of the person to whom the \"Cairo toe\" belonged?\nIII. What was a material used to build prosthetics during the Medieval period?",
+   "options": [
+    "Only I",
+    "Only III",
+    "I and II",
+    "II and III"
+   ],
+   "authoritativeOption1Based": 3,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ زبان عمومی (کد کنترل 920A) — سؤال ۳۹ — متن از فایل Word رسمی مالک — کلید رسمی قبلی از q.phd1404.39",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 39
+  },
+  {
+   "id": "q.phd2162.1404.920A.40",
+   "subject": "english.language",
+   "questionText": "PASSAGE 2:\nHistorians don't know for certain if the first prosthetics were primarily functional or for appearances. According to Katherine Ott, Ph.D., curator for the Division of Medicine and Science at the Smithsonian Institution's National Museum of American History, this is partly because different cultures have their own ideas about what makes a person whole. The oldest known prosthetics are two different artificial toes from ancient Egypt. One prosthetic toe, known as the \"Greville Chester toe,\" was made from cartonnage, which is a kind of papier-mâché made from glue, linen, and plaster. It is thought to be between 2,600 and 3,400 years old, though its exact age is unknown. Because it doesn't bend, researchers believe it was cosmetic. The other prosthetic, a wooden and leather toe known as the \"Cairo toe,\" is estimated to be between 2,700 and 3,000 years old. It is thought to be the earliest known practical artificial limb due to its flexibility and because it was refitted for the wearer multiple times.\nApproximately 300 years later—300 B.C. in Italy, an ancient Roman nobleman used a prosthetic leg known as the \"Capua leg.\" The leg was made of bronze and hollowed-out wood and was held up with leather straps. Other known early prosthetics include artificial feet from Switzerland and Germany, crafted between the 5th and 8th centuries. These were made from wood, iron, or bronze and may have been strapped to the amputee's remaining limb.\nSoldiers who lost their limbs in battle often used early artificial limbs made of wood or iron. For instance, about 2,200 years ago, the Roman general Marcus Sergius Silus lost his right hand during the Second Punic War. He had it replaced with an iron one that was designed to hold his shield. Knights of the Middle Ages sometimes used wooden limbs for battle or to ride a horse. And in the 16th century, the reputable French surgeon Ambroise Paré designed and developed some of the first purely functional prosthetics for soldiers coming off the battlefield. He also published the earliest written reference to prosthetics in one of his detailed expositions about his ground-breaking discoveries on the subject.\n\nAccording to the passage, which of the following statements is true?",
+   "options": [
+    "Ambroise Paré stands as a seminal figure in the annals of the evolution of prosthetics, whose contributions to the field were not confined to his inventions but included his meticulously documented accounts of his findings.",
+    "Among the surviving ancient prosthetic devices, one fashioned from wood and bronze, known as the \"Capua leg,\" belonged to a Roman warrior who sustained the loss of a limb during a military conflict in Italy roughly in the 3rd century B.C.",
+    "The Roman general Marcus Sergius Silus, while engaged in the Second Punic War, which occurred sometime prior to 300 B.C., sustained the grievous loss of his right hand, deciding to substitute it with a prosthetic limb composed of iron.",
+    "The so-called \"Greville Chester toe,\" composed of glue, linen, and plaster, dating back approximately two to three millennia ago, is esteemed as the earliest extant manifestation of a functional prosthetic limb."
+   ],
+   "authoritativeOption1Based": 4,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ زبان عمومی (کد کنترل 920A) — سؤال ۴۰ — متن از فایل Word رسمی مالک — کلید رسمی قبلی از q.phd1404.40",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 40
+  },
+  {
+   "id": "q.phd2162.1404.950A.17",
+   "subject": "phd_aptitude",
+   "questionText": "اطلاعات سؤالات ۱۷ تا ۲۰: پنج میخ مطابق شکل زیر روی دیواری نصب شده و چهار عدد کش هر کدام دو میخ را به هم وصل کرده‌اند (مسیر خطی/زنجیره‌ای بین ۵ میخ که از بالا به پایین دارای یک میخ بالا، دو میخ میانی و دو میخ پایین است). هر کدام از کش‌ها به یکی از رنگ‌های سبز، زرد، قرمز و نارنجی هستند. قرار است میخ‌ها را به نام‌های A, B, C, D و E نه لزوماً به ترتیب نام‌گذاری کنیم به طوری که محدودیت‌های زیر رعایت شوند:\n• کش زرد میخ‌های A و D را به هم وصل کرده است.\n• دور میخ C دو کش افتاده که هیچ کدام به رنگ قرمز نیستند.\n• میخ A با کش قرمز و میخ E با کش سبز در تماس نیستند.\n\nاگر کش قرمز با بالاترین میخ در تماس باشد کدام میخ به طور قطع جزو پایین‌ترین میخ‌ها است؟",
+   "options": [
+    "E",
+    "D",
+    "B",
+    "A"
+   ],
+   "authoritativeOption1Based": 4,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 950A) — سؤال ۱۷ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 17
+  },
+  {
+   "id": "q.phd2162.1404.950A.20",
+   "subject": "phd_aptitude",
+   "questionText": "اطلاعات سؤالات ۱۷ تا ۲۰: پنج میخ مطابق شکل زیر روی دیواری نصب شده و چهار عدد کش هر کدام دو میخ را به هم وصل کرده‌اند (مسیر خطی/زنجیره‌ای بین ۵ میخ که از بالا به پایین دارای یک میخ بالا، دو میخ میانی و دو میخ پایین است). هر کدام از کش‌ها به یکی از رنگ‌های سبز، زرد، قرمز و نارنجی هستند. قرار است میخ‌ها را به نام‌های A, B, C, D و E نه لزوماً به ترتیب نام‌گذاری کنیم به طوری که محدودیت‌های زیر رعایت شوند:\n• کش زرد میخ‌های A و D را به هم وصل کرده است.\n• دور میخ C دو کش افتاده که هیچ کدام به رنگ قرمز نیستند.\n• میخ A با کش قرمز و میخ E با کش سبز در تماس نیستند.\n\nکدام مورد زیر نمی‌تواند بالاترین میخ باشد؟",
+   "options": [
+    "E",
+    "D",
+    "B",
+    "A"
+   ],
+   "authoritativeOption1Based": 2,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 950A) — سؤال ۲۰ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 20
+  },
+  {
+   "id": "q.phd2162.1404.950A.5",
+   "subject": "phd_aptitude",
+   "questionText": "متن ۲: در نگاه اول این ادعا که جوامع علمی دارای باورهای جمعی هستند غیرقابل بحث به نظر می‌رسد اما این امر به منظور ما از باور جمعی بستگی دارد. گیلبرت (۱۹۸۹) و (۲۰۰۰) در تعریف این موضوع به منزله داشتن باورها و فرضیاتی که بخشی از یک گروه هستند روایت «سوژه متکثر» باور جمعی را ارائه داد. علاوه بر این او استدلال کرد که در بررسی تغییرات علمی ماهیت باور جمعی باید به طور جدی مورد توجه قرار گیرد.\nروایت سوژه متکثر باور جمعی را می‌توان با روایت انباشتی باور جمعی مقایسه کرد. طبق روایت انباشتی یک گروه p را باور دارد اگر و تنها اگر تمام یا اکثر اعضای گروه p را باور دارند. این روایت به لحاظ حسی قانع‌کننده است. مثلاً گفتن اینکه جامعه فیزیک ذرات باور دارد که شش گونه ذره عناصر بنیادی ساختمان جهان هستند به این معنا است که همه یا اکثر فیزیکدانان ذرات آن را باور دارند. در این روایت برای اینکه یک جامعه علمی نظر خود را تغییر دهد تمام یا اکثر دانشمندان باید نظر فردی خود را تغییر دهند. [۱] با این حال گیلبرت از این دیدگاه انتقاد کرده است زیرا ممکن است مواردی وجود داشته باشند که دیدگاه یک گروه با دیدگاه مشترک تمام اعضای آن متفاوت باشد. تغییرات در دیدگاه گروه به لحاظ مفهومی از تغییرات در دیدگاه مشترک اعضای گروه متمایز هستند. در اصل این امکان وجود دارد که پیش از تغییر باور جامعه، باورهای اکثر اعضا در مورد یک موضوع خاص تغییر کنند یا اینکه باور یک جامعه به رغم تغییر باورهای اکثر اعضا تغییر نکند. [۲]\nدر مقابل روایت سوژه متکثر ادعا می‌کند در صورتی باوری جمعی به وجود دارد که اعضای جامعه به طور مشترک متعهد شده‌اند که به منزله یک مجموعه p را باور داشته باشند (گیلبرت ۲۰۰۰). مفهوم تعهد مشترک و کاربرد عبارت به منزله یک مجموعه را می‌توان از طریق مقایسه آن‌ها با تعهد شخصی بهتر درک کرد. یک فرد در صورتی دارای تعهد شخصی است که اگر و تنها اگر خودش تنها بانی تعهد و دارای این اختیار باشد که به طور یک‌جانبه آن را لغو کند. تعهد مشترک برابر با ترکیب تعهدات شخصی نیست بلکه صرفاً تعهد دو یا چند نفر است. [۳] این مفهومی کل‌نگرانه است که نمی‌توان آن را صرفاً به منزله مجموع تعهدات شخصی تحلیل کرد. تصور می‌شود که مشارکت‌کنندگان در تعهد مشترک به صورت یک واحد به یکدیگر پیوند می‌خورند. این با منظور گیلبرت از عبارت به منزله یک مجموعه در ارتباط است. باید توجه کرد که باور داشتن به منزله یک مجموعه به معنای این نیست که هر یک از مشارکت‌کنندگان p را باور دارند. این بدان معنی است که آن‌ها واحدی را تشکیل می‌دهند که p را باور دارد. در نتیجه اگر ما به منزله یک مجموعه p را باور داریم اقدامات هر یک از ما باید این باور را بازتاب دهند. هیچ مشارکت‌کننده‌ای نمی‌تواند صرفاً با تغییر نظر خود تعهدی مشترک را رها کند. اعضای یک جامعه به واسطه یک تعهد مشترک دارای حقوق و وظایفی هستند. [۴]\n\nکدام مورد زیر را می‌توان به درستی از متن استنباط کرد؟",
+   "options": [
+    "نخستین گام در راستای تغییر باورهای جمعی رها کردن تعهدات شخصی و مشارکت در تعهدات مشترک است.",
+    "به منظور پیشرفت یک جامعه علمی لازم است اقدامات هر یک از اعضای آن باورهای جمعی جامعه را بازتاب دهند.",
+    "ماهیت و محتوای یک باور نقشی در تقسیم‌بندی گیلبرت میان روایت سوژه متکثر و روایت انباشتی باور جمعی ایفا نمی‌کند.",
+    "نقش توافق اکثریت درباره یک باور در علوم انسانی به اندازه نقش آن در علوم طبیعی مانند فیزیک ذرات پررنگ نیست."
+   ],
+   "authoritativeOption1Based": 4,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 950A) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 5
+  },
+  {
+   "id": "q.phd2162.1404.950A.6",
+   "subject": "phd_aptitude",
+   "questionText": "متن ۲: در نگاه اول این ادعا که جوامع علمی دارای باورهای جمعی هستند غیرقابل بحث به نظر می‌رسد اما این امر به منظور ما از باور جمعی بستگی دارد. گیلبرت (۱۹۸۹) و (۲۰۰۰) در تعریف این موضوع به منزله داشتن باورها و فرضیاتی که بخشی از یک گروه هستند روایت «سوژه متکثر» باور جمعی را ارائه داد. علاوه بر این او استدلال کرد که در بررسی تغییرات علمی ماهیت باور جمعی باید به طور جدی مورد توجه قرار گیرد.\nروایت سوژه متکثر باور جمعی را می‌توان با روایت انباشتی باور جمعی مقایسه کرد. طبق روایت انباشتی یک گروه p را باور دارد اگر و تنها اگر تمام یا اکثر اعضای گروه p را باور دارند. این روایت به لحاظ حسی قانع‌کننده است. مثلاً گفتن اینکه جامعه فیزیک ذرات باور دارد که شش گونه ذره عناصر بنیادی ساختمان جهان هستند به این معنا است که همه یا اکثر فیزیکدانان ذرات آن را باور دارند. در این روایت برای اینکه یک جامعه علمی نظر خود را تغییر دهد تمام یا اکثر دانشمندان باید نظر فردی خود را تغییر دهند. [۱] با این حال گیلبرت از این دیدگاه انتقاد کرده است زیرا ممکن است مواردی وجود داشته باشند که دیدگاه یک گروه با دیدگاه مشترک تمام اعضای آن متفاوت باشد. تغییرات در دیدگاه گروه به لحاظ مفهومی از تغییرات در دیدگاه مشترک اعضای گروه متمایز هستند. در اصل این امکان وجود دارد که پیش از تغییر باور جامعه، باورهای اکثر اعضا در مورد یک موضوع خاص تغییر کنند یا اینکه باور یک جامعه به رغم تغییر باورهای اکثر اعضا تغییر نکند. [۲]\nدر مقابل روایت سوژه متکثر ادعا می‌کند در صورتی باوری جمعی به وجود دارد که اعضای جامعه به طور مشترک متعهد شده‌اند که به منزله یک مجموعه p را باور داشته باشند (گیلبرت ۲۰۰۰). مفهوم تعهد مشترک و کاربرد عبارت به منزله یک مجموعه را می‌توان از طریق مقایسه آن‌ها با تعهد شخصی بهتر درک کرد. یک فرد در صورتی دارای تعهد شخصی است که اگر و تنها اگر خودش تنها بانی تعهد و دارای این اختیار باشد که به طور یک‌جانبه آن را لغو کند. تعهد مشترک برابر با ترکیب تعهدات شخصی نیست بلکه صرفاً تعهد دو یا چند نفر است. [۳] این مفهومی کل‌نگرانه است که نمی‌توان آن را صرفاً به منزله مجموع تعهدات شخصی تحلیل کرد. تصور می‌شود که مشارکت‌کنندگان در تعهد مشترک به صورت یک واحد به یکدیگر پیوند می‌خورند. این با منظور گیلبرت از عبارت به منزله یک مجموعه در ارتباط است. باید توجه کرد که باور داشتن به منزله یک مجموعه به معنای این نیست که هر یک از مشارکت‌کنندگان p را باور دارند. این بدان معنی است که آن‌ها واحدی را تشکیل می‌دهند که p را باور دارد. در نتیجه اگر ما به منزله یک مجموعه p را باور داریم اقدامات هر یک از ما باید این باور را بازتاب دهند. هیچ مشارکت‌کننده‌ای نمی‌تواند صرفاً با تغییر نظر خود تعهدی مشترک را رها کند. اعضای یک جامعه به واسطه یک تعهد مشترک دارای حقوق و وظایفی هستند. [۴]\n\nدر متن اطلاعات کافی برای پاسخ دادن به کدام پرسش زیر وجود دارد؟",
+   "options": [
+    "طبق نظر نویسنده متن دلیل اصلی انتقاد گیلبرت به روایت سوژه متکثر باور جمعی چیست؟",
+    "آیا از دید نویسنده امکان ارائه روایتی دیگر از باورهای جمعی علاوه بر دو روایت مطرح شده در متن وجود دارد؟",
+    "نگرش فیزیکدانان ذرات درباره عناصر بنیادی ساختمان جهان چه تحولی در نگرش جامعه علمی فیزیک ایجاد کرده است؟",
+    "در روایت سوژه متکثر آیا در صورت جایگزینی باور p با باور q در ذهن یکی از اعضا تغییری در باور جامعه رخ خواهد داد؟"
+   ],
+   "authoritativeOption1Based": 3,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ استعداد تحصیلی (کد کنترل 950A) — سؤال ۶ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1404,
+   "bookletQuestionNumber": 6
+  }
+ ]
+}

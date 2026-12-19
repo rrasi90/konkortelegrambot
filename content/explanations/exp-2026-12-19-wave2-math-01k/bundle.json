@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01k",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  130,
+  143
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1405.44",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1405,
+   "bookletQuestionNumber": 44,
+   "questionText": "به ازای کدام مقدار a تابع f(x) = { x² + 3x + 1 : x ≥ 0 ; 4^{ax} : x < 0 } در R مشتق‌پذیر است؟",
+   "passage": null,
+   "options": [
+    "ln 2",
+    "2 / ln 2",
+    "3 / (2 ln 2)",
+    "1 / ln 2"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1405.46",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1405,
+   "bookletQuestionNumber": 46,
+   "questionText": "هر خط موازی با محور x دو خط 4y = x + 4 و x + 2y = 10 را به ترتیب در نقاط A و B قطع می‌کند. اگر پاره‌خط‌های AB در ربع اول صفحه مختصات واقع باشند آنگاه اندازه بلندترین پاره‌خط AB کدام است؟",
+   "passage": null,
+   "options": [
+    "۳",
+    "5/2",
+    "2/3",
+    "3/2"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1405.49",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1405,
+   "bookletQuestionNumber": 49,
+   "questionText": "به ازای کدام مقدار a و b دستگاه معادلات خطی زیر دارای بی‌شمار جواب است؟\nx + y + 3z = 5 ; ax + 2y + z = 1 ; 3x + 2y + 5z = b",
+   "passage": null,
+   "options": [
+    "a = 1 و b = 11",
+    "a = 1 و b = 10",
+    "a = -1 و b = 11",
+    "a = -1 و b = 10"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1405.53",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1405,
+   "bookletQuestionNumber": 53,
+   "questionText": "انحراف معیار متغیر y، دو برابر انحراف معیار متغیر x است. اگر انحراف معیار (x + y) و کوواریانس (x, y) به ترتیب ۳ و ۲/۵ باشد واریانس متغیر x چقدر است؟",
+   "passage": null,
+   "options": [
+    "10/3",
+    "4/5",
+    "16/4",
+    "14/5"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1405.56",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1405,
+   "bookletQuestionNumber": 56,
+   "questionText": "به طور متوسط هر ساعت ۱۲ نفر طبق توزیع پواسون با مرکز اورژانس تماس می‌گیرند. اگر در دو دقیقه اخیر با این مرکز تماس گرفته نشده باشد احتمال اینکه حداقل چند دقیقه دیگر با این مرکز تماس گرفته نشود برابر e^{-1.2} است؟",
+   "passage": null,
+   "options": [
+    "۵/۵",
+    "۶",
+    "۷/۵",
+    "۸"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1405.57",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1405,
+   "bookletQuestionNumber": 57,
+   "questionText": "تعداد روزهای غیبت کارکنان یک دفتر خدماتی در طی سال عبارت است از ۵، ۷، ۹، ۶ و ۳. میانگین توزیع نمونه‌گیری واریانس روزهای غیبت کارکنان این دفتر برای نمونه‌های تصادفی ۴ تایی چقدر است؟",
+   "passage": null,
+   "options": [
+    "۶",
+    "۵",
+    "۴",
+    "۳"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1405.60",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1405,
+   "bookletQuestionNumber": 60,
+   "questionText": "بر اساس نمونه ۲۵ تایی از یک جامعه نرمال دوبعدی (x, y)، معادلات رگرسیون x̂_y = 8 - 0.48 y و ŷ_x = 5 - 2x به دست آمده است. ضریب همبستگی x و y چقدر است؟",
+   "passage": null,
+   "options": [
+    "۰/۹۶",
+    "-۰/۹۶",
+    "۱/۲",
+    "-۱/۲"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۶۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd1395.202",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 202,
+   "questionText": "در یک مدل رگرسیون خطی ساده با $n = 22$ مشاهده، اگر مجموع مربعات کل $SST = 500$ و مجموع مربعات خطا (باقی‌مانده) $SSE = 100$ باشد، مقدار آماره $F$ آزمون معناداری کل رگرسیون کدام است؟",
+   "passage": null,
+   "options": [
+    "۸۰",
+    "۴۰",
+    "۲۰",
+    "۱۰۰"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت ۱۳۹۵ — درس آمار و کاربرد آن در مدیریت",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd1399.206",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 206,
+   "questionText": "در طراحی آزمایش‌های پژوهشی، کدام یک از عوامل زیر تهدیدی برای «روایی بیرونی (External Validity)» پژوهش محسوب می‌شود (و نه روایی درونی)؟",
+   "passage": null,
+   "options": [
+    "اثر تاریخ یا رویدادهای هم‌زمان (History)",
+    "اثر تعاملی پیش‌آزمون و متغیر آزمایشی (Interaction of Testing and Treatment)",
+    "اثر بالندگی یا رشد طبیعی آزمودنی‌ها (Maturation)",
+    "افت آزمودنی‌ها در طول آزمایش (Experimental Mortality)"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت ۱۳۹۹ — درس روش تحقیق و آمار",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1397.126D.11",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 11,
+   "questionText": "رابطه بین کارایی سه برآوردکننده زیر کدام است؟ (X1, X2, X3 نمونه‌ای تصادفی از یک جامعه هستند)\nT1 = (4/8)X1 + (1/8)X2 + (9/24)X3 | T2 = (1/3)X1 + (1/3)X2 + (1/3)X3 | T3 = (1/3)X1 + (2/3)X2",
+   "passage": null,
+   "options": [
+    "کارایی T1 > کارایی T2 > کارایی T3",
+    "کارایی T3 > کارایی T1 > کارایی T2",
+    "کارایی T3 > کارایی T2 > کارایی T1",
+    "کارایی T2 > کارایی T1 > کارایی T3"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۱۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1397.126D.15",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 15,
+   "questionText": "دو متغیر تصادفی X و Y با توزیع احتمال زیر در اختیار است (X=1: Y=1→1/2, Y=2→1/4 | X=2: Y=1→1/8, Y=2→1/8)؛ در این صورت کدام عبارت صحیح است؟",
+   "passage": null,
+   "options": [
+    "X و Y مستقل نیستند و کوواریانس آن‌ها صفر است.",
+    "X و Y مستقل هستند و کوواریانس آن‌ها صفر است.",
+    "X و Y مستقل نیستند و کوواریانس آن‌ها مثبت است.",
+    "X و Y مستقل نیستند و کوواریانس آن‌ها منفی است."
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۱۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1397.126D.2",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 2,
+   "questionText": "بر اساس هیستوگرام زیر (توزیع دارای چولگی به راست با قله در بازه ۶ تا ۸ و دنباله کشیده تا ۱۸) کدام رابطه صحیح است؟",
+   "passage": null,
+   "options": [
+    "میانگین < میانه < نما (مد)",
+    "نما (مد) < میانه < میانگین",
+    "میانه < نما (مد)، میانگین ندارد",
+    "میانگین < میانه، نما (مد) ندارد"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.phd2162.1397.126D.7",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_phd.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 7,
+   "questionText": "به ازای چه مقداری از k، تابع زیر می‌تواند تابع چگالی احتمال باشد؟\nf(x) = { (x + k) / 9 برای 1 ≤ x ≤ 3 ; 0 در غیر این صورت }",
+   "passage": null,
+   "options": [
+    "2.75",
+    "2.5",
+    "-2.5",
+    "2.625"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+   "currentExplanation": ""
+  }
+ ]
+}

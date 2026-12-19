@@ -1,0 +1,104 @@
+{
+  "batchId": "exp-2026-12-19-wave2-similar-B",
+  "subject": "mixed-similar-B",
+  "source": "twin-similarity-wave2",
+  "count": 6,
+  "items": [
+    {
+      "id": "q.k1400.255",
+      "subject": "transportation",
+      "questionText": "فرمول LBD/10 در تخلیه و بارگیری کالا در کشتی چه کاربردی دارد؟",
+      "options": [
+        "سقف مجاز ارتفاع کالای بالای عرشه",
+        "سقف مجاز مقدار بار در انبار پایین کشتی",
+        "سقف مجاز ارتفاع کالا در انبار پایین کشتی",
+        "سقف مجاز حجم کالای فله در انبار پایین کشتی"
+      ],
+      "authoritativeOption1Based": 2,
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۲۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید رسمی در دو منبع در دسترس نیست",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 255
+    },
+    {
+      "id": "q.phd2162.1399.125D.10",
+      "subject": "math_stats",
+      "questionText": "در آزمون فرضیه H0 : P ≤ 0.5 اگر نسبت موفقیت مشاهده شده در نمونه‌ای تصادفی ۰/۶ باشد حداقل نمونه لازم برای رد فرضیه H0 در سطح خطای ۲/۵٪ چقدر است؟ (راهنمایی: Z(α = 0.025) = 2)",
+      "options": [
+        "۵۰",
+        "۱۵۰",
+        "۲۰۰",
+        "۴۰۰"
+      ],
+      "authoritativeOption1Based": 2,
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۱۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 10
+    },
+    {
+      "id": "q.phd2162.1399.125D.12",
+      "subject": "math_stats",
+      "questionText": "ادعا شده است پراکندگی وزن محصولات شرکت A کمتر از شرکت B است. انحراف معیار وزن نمونه تصادفی ۸ تایی از محصولات شرکت A برابر ۲ و انحراف معیار وزن نمونه تصادفی ۱۶ تایی از محصولات شرکت B برابر ۴ است. اگر F_{0.05, 15, 7} = 3.5 باشد کدام جمله درست است؟",
+      "options": [
+        "در سطح اطمینان ۹۵ درصد واریانس وزن محصولات شرکت B کمتر از واریانس شرکت A است.",
+        "پراکندگی وزن محصولات شرکت A از شرکت B کمتر است.",
+        "متوسط وزن محصولات شرکت A بیشتر از متوسط وزن محصولات شرکت B است.",
+        "در سطح خطای ۵ درصد پراکندگی وزن محصولات شرکت B از شرکت A بیشتر است."
+      ],
+      "authoritativeOption1Based": 4,
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1399 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۱۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 12
+    },
+    {
+      "id": "q.phd2169.1400.332A.2",
+      "subject": "math_stats",
+      "questionText": "میانگین، مد و ضریب چولگی متغیر x به ترتیب ۵، ۳ و ۱ است. اگر متغیر y طبق رابطه y = 2x - 2 از صفت x تبعیت کند ضریب تغییرات y کدام است؟",
+      "options": [
+        "۰/۳۳",
+        "۰/۵",
+        "۲/۲۵",
+        "۳"
+      ],
+      "authoritativeOption1Based": 2,
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1400 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332A) — سؤال ۲ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 2
+    },
+    {
+      "id": "q.phd2169.1401.132F.79",
+      "subject": "entrepreneurship",
+      "questionText": "در استراتژی رهبری هزینه تأکید بیشتر بر کدام مورد می‌باشد؟",
+      "options": [
+        "بازاریابی",
+        "نوآوری",
+        "خدمات",
+        "متمایزسازی"
+      ],
+      "authoritativeOption1Based": 4,
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1401 (کد 2169) — دفترچهٔ رسمی (کد کنترل 132F) — سؤال ۷۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 79
+    },
+    {
+      "id": "q.phd2169.1402.332F.40",
+      "subject": "islamic",
+      "questionText": "در کدام نوع از سازمان‌ها کارکنان شعارهای آتشین می‌دهند و زمانی که باید عمل کنند از صحنه می‌گریزند؟",
+      "options": [
+        "دنیاگرا",
+        "مخرب",
+        "سرگردان",
+        "تعالی‌گرا"
+      ],
+      "authoritativeOption1Based": 1,
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1402 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332F) — سؤال ۴۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 40
+    }
+  ]
+}

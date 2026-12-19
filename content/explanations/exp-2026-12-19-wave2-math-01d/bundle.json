@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01d",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  39,
+  52
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1392.183",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 183,
+   "questionText": "به ازای کدام مقدار a دستگاه معادلات { x + 2y - z = 0 ; 2x - y + z = 0 ; ax + 2y - z = 0 } جواب‌های غیرصفر دارد؟",
+   "passage": null,
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.184",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 184,
+   "questionText": "رتبه (RANK) ماتریس [[2, 3, -1], [4, 6, -2], [-2, -3, 1]] کدام است؟",
+   "passage": null,
+   "options": [
+    "صفر",
+    "1",
+    "2",
+    "3"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۸۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.185",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 185,
+   "questionText": "اگر A = [[2, 3], [-2, 5]] مجموع درایه‌های ستون اول معکوس ماتریس A^{-1} کدام است؟",
+   "passage": null,
+   "options": [
+    "-2/16",
+    "3/16",
+    "-1/8",
+    "1/16"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.190",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 190,
+   "questionText": "در جدول توزیع فراوانی زیر ضریب چولگی چارکی کدام است؟\n(X: <7 فراوانی 5 | 7-11 فراوانی 10 | 11-15 فراوانی 12 | 15-19 فراوانی 15 | 19-23 فراوانی 12 | ≥23 فراوانی 6)",
+   "passage": null,
+   "options": [
+    "۰/۱۵۲",
+    "۰/۰۶۶",
+    "-۰/۰۲۲",
+    "۰/۲۴۵"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.191",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 191,
+   "questionText": "ارقام ۱، ۲، ۳، ۴، ۵، ۶ را از مقوا بریده به تصادف کنار هم قرار می‌دهیم تا عدد شش‌رقمی حاصل شود. با کدام احتمال مجموع دو رقم اول و آخر آن‌ها ۷ می‌باشد؟",
+   "passage": null,
+   "options": [
+    "1/4",
+    "1/6",
+    "1/5",
+    "4/15"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.192",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 192,
+   "questionText": "شخصی در یک مسابقه شرکت می‌کند. اگر امتیاز حداکثر بیاورد برنده شده دیگر در مسابقه بعدی شرکت نمی‌کند. اگر امتیاز حداقل بیاورد از دور مسابقات خارج می‌شود. در غیر این دو حالت آن‌قدر مسابقه می‌دهد تا برنده یا اخراج شود. در صورتی که در هر مسابقه احتمال برنده شدن 1/4 و احتمال اخراج 1/2 باشد با کدام احتمال حداکثر در ۴ مسابقه متوالی برنده می‌شود؟",
+   "passage": null,
+   "options": [
+    "1/4",
+    "2/8",
+    "5/16",
+    "7/16"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.193",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 193,
+   "questionText": "تابع احتمال دو متغیر تصادفی X و Y به صورت زیر است؛ cov(x, y) کدام است؟\n(x=1: y=2→0.2, y=5→0.15 | x=3: y=2→0.15, y=5→0.5)",
+   "passage": null,
+   "options": [
+    "۰/۴",
+    "۰/۲",
+    "۰/۴۴",
+    "۰/۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.195",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 195,
+   "questionText": "طبق اطلاعات قبلی از بین افرادی که هر ساله به استخدام سازمانی درمی‌آیند 1/6 آن‌ها قبل از دو سال کار سازمان را ترک می‌کنند، 1/2 آن‌ها کارآیی متوسط و 1/3 آن‌ها کارآیی خوب دارند. اگر ۵ نفر استخدام شوند با کدام احتمال ۲ نفر کارآیی خوب و ۲ نفر متوسط و یک نفر سازمان را ترک می‌کند؟",
+   "passage": null,
+   "options": [
+    "2/15",
+    "3/20",
+    "5/36",
+    "5/72"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۹۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1392.200",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 200,
+   "questionText": "برای فرضیه یکسان بودن کیفیت آموزشی در دوره شبانه و روزانه از هر گروه یک نمونه تصادفی انتخاب و مصاحبه به عمل آمده است که در جدول زیر است (روزانه: خوب ۲۰، متوسط ۳۴، ضعیف ۱۶ | شبانه: خوب ۱۰، متوسط ۱۶، ضعیف ۱۴). آماره آزمون کدام است؟",
+   "passage": null,
+   "options": [
+    "۱/۲۲۲",
+    "۱/۳۱۱",
+    "۱/۲۵۲",
+    "۱/۱۱۱"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.31",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 31,
+   "questionText": "داده‌های آماری به صورت نمودار شاخه و برگ داده شده است (شاخه ۴ با برگ‌های ۱، ۱، ۲، ۴، ۸ | شاخه ۵ با برگ‌های ۲، ۲، ۳، ۵، ۶ | شاخه ۶ با برگ‌های ۱، ۴، ۵، ۹). با حذف ۲۵ درصدی پایین و ۲۵ درصدی بالا تفاضل میانه از میانگین پیراسته کدام است؟",
+   "passage": null,
+   "options": [
+    "۰/۱",
+    "۰/۲",
+    "۰/۳",
+    "۰/۴"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.35",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 35,
+   "questionText": "در ۶۰ داده آماری طبقه‌بندی شده داریم ∑f_i(x_i - 17) = 0، ∑f_i(x_i - 17)² = 240 و ∑f_i(x_i - 17)⁴ = 2760. ضریب کشیدگی گشتاوری آن کدام است؟",
+   "passage": null,
+   "options": [
+    "۰/۲۵",
+    "۰/۱۲۵",
+    "-۰/۱۲۵",
+    "-۰/۲۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.37",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 37,
+   "questionText": "تابع احتمال توأم دو متغیر تصادفی x و y در جدول زیر آمده است. با تعیین α مقدار کوواریانس x و y کدام است؟\n(y=4: x=9→0.12, x=15→0.18 | y=6: x=9→0.08, x=15→0.3 | y=10: x=9→α, x=15→0.12)",
+   "passage": null,
+   "options": [
+    "۱/۸",
+    "صفر",
+    "۰/۵۲",
+    "۱/۰۲"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1393.38",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 38,
+   "questionText": "امید ریاضی متغیر تصادفی X با تابع چگالی f(x) = { 1/64 x ; 0 < x < 8 , 0 جای دیگر } کدام است؟",
+   "passage": null,
+   "options": [
+    "۲۱/۲۵",
+    "۲۱/۵",
+    "۲۱/۷۵",
+    "۲۲/۵"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "batchId": "exp-2026-12-19-wave2-math-01j",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "coordinator-independent-review-20261219-wave2",
+  "method": "بازبینی مستقل هماهنگ‌کنندهٔ موج دوم: تطبیق کلید بانک و سرور، گروه مالک، قبلاً اعمال‌نشده‌بودن، پیش‌چک ساختاری صفرخطا و بررسی URL. نویسنده و بازبین جدا.",
+  "totalReviewed": 1,
+  "approved": 1,
+  "rejected": 0,
+  "checkedSources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "opened": true,
+      "method": "precheck-http-2026-12-19 (urlsFailed=0)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chi-squared_distribution",
+      "opened": true,
+      "method": "precheck-http-2026-12-19 (urlsFailed=0)"
+    }
+  ]
+}

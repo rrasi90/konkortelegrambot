@@ -1,0 +1,298 @@
+{
+ "batchId": "exp-2026-12-19-wave2-math-01g",
+ "subject": "math_stats",
+ "source": "fastfix-wave2-blind-solve",
+ "slice": [
+  78,
+  91
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1396.64",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 64,
+   "questionText": "به ازای کدام مقدار m دستگاه معادلات زیر سازگار است؟\n{ 2x + m y = 1 ; m x + y = 5 ; x - 2y = 6 }",
+   "passage": null,
+   "options": [
+    "-9/4, 2",
+    "-5/2, 2",
+    "-9/4, 5",
+    "-2/3, 2"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۶۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1397.47",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 47,
+   "questionText": "در داده‌های دسته‌بندی شده زیر ضریب چولگی چارکی تقریباً کدام است؟\n(X: 15-18 با فراوانی 12 | 18-21 با فراوانی 11 | 21-24 با فراوانی 15 | 24-27 با فراوانی 9 | 27-30 با فراوانی 13)",
+   "passage": null,
+   "options": [
+    "-۰/۰۴۵",
+    "-۰/۰۵۴",
+    "۰/۰۵۴",
+    "۰/۰۶۵"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۴۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1397.48",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 48,
+   "questionText": "اگر V(X) = 2.5، V(Y) = 2 و V(X + Y) = 4.2 باشد مقدار V(2X - 1/2 Y) کدام است؟",
+   "passage": null,
+   "options": [
+    "۹/۹۵",
+    "۱۱/۵۵",
+    "۸/۷۵",
+    "۹/۳۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1397.52",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 52,
+   "questionText": "به ازای مقداری از k تابع زیر یک تابع چگالی احتمال است: f(x) = { k / (x√x) برای 1 < x < 9 ; 0 در سایر نقاط }. مقدار P(4 < X < 9) کدام است؟",
+   "passage": null,
+   "options": [
+    "2/3",
+    "5/21",
+    "1/7",
+    "4/21"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1397.54",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 54,
+   "questionText": "در فرضیه‌ای به صورت «میزان علاقه دو جنس مخالف و انتخاب رشته تحصیلی آنان ارتباط وجود دارد» یک نمونه ۱۰۰ نفری از بین دانشجویان مطابق جدول زیر انتخاب شده است. آماره آزمون و درجه آزادی آن کدام است؟\n(پسر: مهندسی ۳۵، فیزیک ۲۰، زبان ۱۰ | دختر: مهندسی ۱۵، فیزیک ۱۰، زبان ۱۵)",
+   "passage": null,
+   "options": [
+    "۲ و ۵/۵۵",
+    "۲ و ۵/۰۳",
+    "۳ و ۵/۵۵",
+    "۳ و ۵/۰۳"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1397.57",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 57,
+   "questionText": "با استفاده از حروف کلمه HESSABRAS چند رمز چهارحرفی می‌توان ساخت؟",
+   "passage": null,
+   "options": [
+    "۶۴۰",
+    "۶۲۰",
+    "۵۴۰",
+    "۷۲۰"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1397.61",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 61,
+   "questionText": "در وضعیت رقابت کامل توابع تقاضا و عرضه به صورت y = -(1/2)x² - x + 22 و y = (x + 1)² که در آن x مقدار کالا و y قیمت واحد می‌باشد. مازاد مصرف‌کننده در نقطه تعادل کدام است؟",
+   "passage": null,
+   "options": [
+    "۱۵",
+    "۱۳/۵",
+    "۲۷",
+    "۱۷/۵"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1397.65",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1397,
+   "bookletQuestionNumber": 65,
+   "questionText": "اگر A = [[3, 2, -2], [2, 5, 1], [-1, 2, 2]] باشد درایه واقع در سطر سوم و ستون دوم ماتریس A^{-1} کدام است؟",
+   "passage": null,
+   "options": [
+    "1/6",
+    "2/9",
+    "-2/9",
+    "-1/6"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1398.46",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 46,
+   "questionText": "در جدول فراوانی داده‌های پیوسته زیر تفاضل میانگین از مد جامعه کدام است؟\n(حدود دسته: 8-10 با فراوانی 2 | 10-12 با فراوانی 3 | 12-14 با فراوانی 6 | 14-16 با فراوانی 4 | 16-18 با فراوانی 1)",
+   "passage": null,
+   "options": [
+    "۰/۳۲۵",
+    "۰/۴۲۵",
+    "۰/۵۷۵",
+    "۰/۶۲۵"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1398.48",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 48,
+   "questionText": "در یک توزیع فراوانی تعداد مشاهدات ۳۰ با میانگین ۲۵ و ضریب تغییرات برابر ۰/۱۶ است. اگر ∑(x - 25)^4 = 960 باشد ضریب کشیدگی کدام است؟",
+   "passage": null,
+   "options": [
+    "۰/۱۵",
+    "۰/۲۵",
+    "۰/۵",
+    "صفر"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1398.49",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 49,
+   "questionText": "در جعبه‌ای ۷ مهره موجود است که ۴ مهره از آن‌ها سفید است. ۳ مهره از جعبه بیرون می‌آوریم. X تعداد مهره‌های سفید خارج شده است؛ واریانس X کدام است؟",
+   "passage": null,
+   "options": [
+    "24/49",
+    "27/49",
+    "18/49",
+    "12/49"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1398.50",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 50,
+   "questionText": "در یک توزیع یکنواخت با میانگین ۱۶ و واریانس ۳ مقدار P(X ≤ 15) کدام است؟",
+   "passage": null,
+   "options": [
+    "1/3",
+    "1/6",
+    "1/2",
+    "1/4"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  },
+  {
+   "id": "q.k1398.51",
+   "subject": "math_stats",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 51,
+   "questionText": "تابع تجمعی احتمال متغیر تصادفی X به صورت F(x) = { 0 برای x < 0 ; (x² + 3x)/18 برای 0 ≤ x ≤ 3 ; 1 برای x > 3 } است. امید ریاضی متغیر تصادفی X کدام است؟",
+   "passage": null,
+   "options": [
+    "33/18",
+    "14/9",
+    "11/9",
+    "25/18"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "independent_blind_solve_wave2",
+   "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": ""
+  }
+ ]
+}
