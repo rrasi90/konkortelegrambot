@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-19T02:19:22.944Z",
+  "draftRows": 1,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 14869,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Shadow_price",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 43518,
+      "title": "Shadow price - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 93957,
+      "title": "Linear programming - Wikipedia"
+    }
+  ]
+}

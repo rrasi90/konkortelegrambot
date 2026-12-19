@@ -1,0 +1,617 @@
+{
+  "batchId": "exp-2026-12-19-recovery-math_stats-01a",
+  "subject": "math_stats",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing",
+    "explanation_incorrect_or_conflicting"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 13,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1392.169",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 169,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "با کدام مجموعه مقادیر k خط به معادله y = k نمودار تابع y = x³ - 12x را در سه نقطه قطع می‌کند؟",
+      "passage": null,
+      "options": [
+        "-16 < k < 16",
+        "-12 < k < 12",
+        "|k| < 12",
+        "|k| > 16"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۱۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 169 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "حل کور با نود اکستریمم‌های نسبی تابع مکعبی را در دو و منفی دو می‌دهد و مقدار تابع در این دو نقطه منفی ۱۶ و ۱۶ است. خط افقی فقط برای قدر مطلق k کوچک‌تر از ۱۶ نمودار را در سه نقطه قطع می‌کند و کلید رسمی گزینهٔ چهار یعنی قدر مطلق k بزرگ‌تر از ۱۶ است که جهت نامساوی را برعکس می‌کند. بدون داوری، حدس انجام نمی‌شود.",
+        "note": null,
+        "batch": "exp-2026-12-14-math-stats-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1392.200",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 200,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "برای فرضیه یکسان بودن کیفیت آموزشی در دوره شبانه و روزانه از هر گروه یک نمونه تصادفی انتخاب و مصاحبه به عمل آمده است که در جدول زیر است (روزانه: خوب ۲۰، متوسط ۳۴، ضعیف ۱۶ | شبانه: خوب ۱۰، متوسط ۱۶، ضعیف ۱۴). آماره آزمون کدام است؟",
+      "passage": null,
+      "options": [
+        "۱/۲۲۲",
+        "۱/۳۱۱",
+        "۱/۲۵۲",
+        "۱/۱۱۱"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۰۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 200 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "ناسازگاری عددی",
+        "reason": "مقدار خی‌دو محاسباتی حدود ۱/۹۰۷ است؛ کلید ۱/۱۱۱ با آن نمی‌خواند.",
+        "note": null,
+        "batch": "exp-2026-12-12-math-stats-03"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1393.37",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 37,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "تابع احتمال توأم دو متغیر تصادفی x و y در جدول زیر آمده است. با تعیین α مقدار کوواریانس x و y کدام است؟\n(y=4: x=9→0.12, x=15→0.18 | y=6: x=9→0.08, x=15→0.3 | y=10: x=9→α, x=15→0.12)",
+      "passage": null,
+      "options": [
+        "۱/۸",
+        "صفر",
+        "۰/۵۲",
+        "۱/۰۲"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 37 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "کوواریانس محاسباتی حدود ‎−۱/۷۲۸‎ است؛ کلید صفر با داده‌های جدول نمی‌خواند.",
+        "note": null,
+        "batch": "exp-2026-12-12-math-stats-03"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1394.48",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 48,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "دو متغیر تصادفی X و Y با توزیع توأم در جدول زیر نشان داده شده‌اند؛ واریانس Z = X + Y کدام است؟\n(y=1: x=1→0.1, x=2→0.2, x=3→0.1 | y=2: x=1→0.2, x=2→0.1, x=3→0.3)",
+      "passage": null,
+      "options": [
+        "۰/۳۲",
+        "۰/۳۶",
+        "۰/۴۱",
+        "۰/۴۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 48 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "حل مستقل واریانس مجموع را ۱/۰۱ می‌دهد، ولی کلید رسمی گزینهٔ سه یعنی ۰/۴۱ است. میانگین زد ۳/۷ و امید ریاضی مربع زد ۱۴/۷ است و واریانس از تفاضل آن‌ها برابر ۱۴/۷ منهای ۱۳/۶۹ یعنی ۱/۰۱ می‌شود. مقدار ۱/۰۱ در گزینه‌ها نیست و بدون داوری دربارهٔ جدول توأم، حدس انجام نمی‌شود.",
+        "note": null,
+        "batch": "exp-2026-12-14-math-stats-05a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1396.49",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 49,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در جدول توزیع احتمال دو متغیر تصادفی x و y مقدار واریانس (x - 2y) کدام است؟\n(y=2: x=1→0.2, x=3→0.1, x=5→0 | y=4: x=1→0.25, x=3→0.15, x=5→0.3)",
+      "passage": null,
+      "options": [
+        "۷",
+        "۸",
+        "۹",
+        "۱۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 49 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "حل مستقل واریانس ایکس منهای دو ایگرگ را ۳/۷۹ می‌دهد، ولی کلید رسمی گزینهٔ چهار یعنی ۱۰ است. میانگین ترکیب منفی ۴/۱ و امید ریاضی مربع ترکیب ۲۰/۵۹ است و واریانس از تفاضل آن‌ها برابر ۳/۷۹ می‌شود. مقدار درست در گزینه‌ها نیست و بدون داوری دربارهٔ جدول توأم، حدس انجام نمی‌شود.",
+        "note": null,
+        "batch": "exp-2026-12-14-math-stats-06a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.54",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 54,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در فرضیه‌ای به صورت «میزان علاقه دو جنس مخالف و انتخاب رشته تحصیلی آنان ارتباط وجود دارد» یک نمونه ۱۰۰ نفری از بین دانشجویان مطابق جدول زیر انتخاب شده است. آماره آزمون و درجه آزادی آن کدام است؟\n(پسر: مهندسی ۳۵، فیزیک ۲۰، زبان ۱۰ | دختر: مهندسی ۱۵، فیزیک ۱۰، زبان ۱۵)",
+      "passage": null,
+      "options": [
+        "۲ و ۵/۵۵",
+        "۲ و ۵/۰۳",
+        "۳ و ۵/۵۵",
+        "۳ و ۵/۰۳"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 54 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "جمع فراوانی‌های جدول برابر ۱۰۵ است، نه ۱۰۰؛ هر دو جنس و هر سه رشته با همین جدول جمع می‌شوند. آمارهٔ کای‌دوِ استقلال با مجموع واقعی ۶٫۷۶ و درجهٔ آزادی دو می‌شود (محاسبهٔ فراوانی‌های مورد انتظار با نود انجام شد). مقدار ۵٫۵۵ کلیدی با جمع واقعی و با جمع اعلام‌شدهٔ ۱۰۰ هیچ‌کدام ساخته نمی‌شود. سؤال به بازبینی ارجاع شد و ردیفی نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-math-stats-06b"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1397.126D.15",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 15,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "دو متغیر تصادفی X و Y با توزیع احتمال زیر در اختیار است (X=1: Y=1→1/2, Y=2→1/4 | X=2: Y=1→1/8, Y=2→1/8)؛ در این صورت کدام عبارت صحیح است؟",
+      "passage": null,
+      "options": [
+        "X و Y مستقل نیستند و کوواریانس آن‌ها صفر است.",
+        "X و Y مستقل هستند و کوواریانس آن‌ها صفر است.",
+        "X و Y مستقل نیستند و کوواریانس آن‌ها مثبت است.",
+        "X و Y مستقل نیستند و کوواریانس آن‌ها منفی است."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1397 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 126D) — سؤال ۱۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 15 (phd-docx-key-table).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ناسازگاری عددی: با محاسبهٔ مستقیم از جدول احتمال، E[X] = 5/4، E[Y] = 11/8، E[XY] = 7/4 و کوواریانس برابر با 1/32 مثبت می‌شود؛ همچنین P(X=1,Y=1) = 1/2 با P(X=1)P(Y=1) = 15/32 برابر نیست، پس استقلال برقرار نیست. بنابراین گزینهٔ ۳ درست است. کلید بانک گزینهٔ ۱ (نبود استقلال و کوواریانس صفر) را ثبت کرده که با مقدار محاسبه‌شدهٔ 1/32 ناسازگار است.",
+        "note": "با محاسبهٔ مستقیم از جدول احتمال، E[X] = 5/4، E[Y] = 11/8، E[XY] = 7/4 و کوواریانس برابر با 1/32 مثبت می‌شود؛ همچنین P(X=1,Y=1) = 1/2 با P(X=1)P(Y=1) = 15/32 برابر نیست، پس استقلال برقرار نیست. بنابراین گزینهٔ ۳ درست است. کلید بانک گزینهٔ ۱ (نبود استقلال و کوواریانس صفر) را ثبت کرده که با مقدار محاسبه‌شدهٔ 1/32 ناسازگار است.",
+        "batch": "exp-2026-12-18-math_stats-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.48",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 48,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در ۳۰ داده آماری با میانه ۱۲/۵ که از چولگی معقولی برخوردار است، مقادیر ∑x_i = 360 و ∑x_i² = 4800 محاسبه شده است. ضریب چولگی کدام است؟",
+      "passage": null,
+      "options": [
+        "۵/۳۷۵",
+        "-۵/۳۷۵",
+        "-۰/۱۲۵",
+        "۰/۱۲۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 48 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ناسازگاری عددی: میانگین برابر ۱۲، واریانس جامعه برابر ۱۶ و انحراف معیار برابر ۴ است؛ ضریب چولگی پیرسون برابر سه ضرب در اختلاف میانگین و میانه تقسیم بر انحراف معیار یعنی منفی ۰٫۳۷۵ می‌شود، اما کلید رسمی گزینهٔ یکم با مقدار مثبت را برگزیده و مقدار منفی در گزینه‌ها به شکل درست نیامده است.",
+        "note": "مقدار محاسبه‌شده منفی ۰٫۳۷۵ است؛ کلید رسمی گزینهٔ یکم است که علامت مثبت دارد.",
+        "batch": "exp-2026-12-18-math_stats-01b"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1400.325B.1",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 1,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "جدول فراوانی زیر را در نظر بگیرید؛ به ازای چه مقدار a میانه برابر ۱۰ است؟\nمیانه طبقات | ۳ | ۷ | ۱۱ | ۱۵\nفراوانی | a - 1 | a - 2 | a | a - 5",
+      "passage": null,
+      "options": [
+        "۲",
+        "۳",
+        "۴",
+        "۵"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1400 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325B) — سؤال ۱ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 1 (phd-docx-key-table).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ناسازگاری عددی: فراوانی آخر برابر a منهای ۵ است و برای گزینهٔ کلید یعنی a=4 مقدار منفی ۱ می‌شود که فراوانی نامعتبر است؛ برای همهٔ گزینه‌های داده‌شده دست‌کم یک فراوانی صفر یا منفی می‌شود و جدول با میانهٔ ۱۰ سازگار نیست.",
+        "note": "با a=4 فراوانی طبقهٔ آخر منفی می‌شود و جدول نامعتبر است؛ داده‌های صورت سؤال با گزینه‌ها هم‌خوان نیست.",
+        "batch": "exp-2026-12-18-math_stats-01b"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1400.325B.16",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 16,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "پژوهشگری به دنبال بررسی تأثیر جنسیت بر معوق شدن مطالبات بانکی است؛ لذا با انتخاب ۱۰۰ نمونه تصادفی جدول زیر حاصل شده است. مقدار عددی آماره آزمون مناسب چقدر است؟\nجنسیت \\ وضعیت | مطالبات معوق | مطالبات جاری\nخانم | ۲۵ | ۲۰\nآقا | ۳۰ | ۲۵",
+      "passage": null,
+      "options": [
+        "۰/۰۶۸",
+        "۰/۱",
+        "۲",
+        "۲/۰۸"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1400 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325B) — سؤال ۱۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 16 (phd-docx-key-table).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ناسازگاری عددی: آمارهٔ خی دو جدول دو در دو با فراوانی‌های ۲۵ و ۲۰ و ۳۰ و ۲۵ برابر حدود ۰٫۰۱۱ می‌شود و آمارهٔ z برای اختلاف نسبتها هم حدود ۰٫۱ است؛ گزینهٔ کلید یعنی ۲ با هیچ‌کدام از این دو محاسبه هم‌خوان نیست.",
+        "note": "محاسبهٔ خی دو حدود ۰٫۰۱۱ و محاسبهٔ z حدود ۰٫۱ می‌دهد؛ کلید رسمی گزینهٔ ۲ است.",
+        "batch": "exp-2026-12-18-math_stats-01b"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2169.1400.332A.16",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 16,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "پژوهشگری به دنبال بررسی تأثیر جنسیت بر معوق شدن مطالبات بانکی است؛ لذا با انتخاب ۱۰۰ نمونه تصادفی جدول زیر حاصل شده است. مقدار عددی آماره آزمون مناسب چقدر است؟\nجنسیت \\ وضعیت | مطالبات معوق | مطالبات جاری\nخانم | ۲۵ | ۲۰\nآقا | ۳۰ | ۲۵",
+      "passage": null,
+      "options": [
+        "۰/۰۶۸",
+        "۰/۱",
+        "۲",
+        "۲/۰۸"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1400 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332A) — سؤال ۱۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1400، سؤال 16 (phd-docx-key-table).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "با فراوانی‌های جدول 25، 20، 30 و 25 آمارهٔ مجذور کای برابر 4.05 می‌شود و با تصحیح یتس برابر 3.28 می‌شود. هیچ‌یک از گزینه‌های 0.068، 0.1، 2 و 2.08 این مقادیر نیستند و کلید 2 با محاسبه احراز نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-math_stats-13a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1401.53",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 53,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "مساحت ناحیه محصور بین نمودارهای دو تابع f(x) = x² و g(x) = |x| بر بازه [-1, 1] کدام است؟",
+      "passage": null,
+      "options": [
+        "1/12",
+        "1/6",
+        "1/3",
+        "1/2"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۵۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 53 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "مساحت بین دو نمودار در بازه متقارن برابر 2*(1/2-1/3)=1/3 می‌شود. کلید 1/2 با انتگرال‌گیری مستقیم بازتولید نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-math_stats-14a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1401.125D.5",
+      "subject": "math_stats",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 5,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "با در نظر گرفتن جدول احتمال توأم زیر احتمال وقوع A به شرط وقوع C کدام است؟\nY \\ X | A | B | مجموع\nC | ۰/۳ | - | -\nD | - | - | ۰/۶\nمجموع | ۰/۶ | - | -",
+      "passage": null,
+      "options": [
+        "۰/۴۰",
+        "۰/۲۵",
+        "۰/۲۴",
+        "۰/۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1401 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 5 (phd-docx-key-table).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "از جدول، احتمال هم‌زمان نخستین ردیف و ستون برابر سه دهم و احتمال ردیف نخست برابر چهار دهم است، پس احتمال شرطی برابر هفتادوپنج صدم می‌شود، اما این مقدار در گزینه‌ها وجود ندارد و گزینهٔ دوم کلید با محاسبه ناسازگار است.",
+        "note": null,
+        "batch": "exp-2026-12-14-math-stats-15a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

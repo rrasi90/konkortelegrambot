@@ -1,0 +1,257 @@
+{
+  "batchId": "exp-2026-12-19-recovery-english-01a",
+  "subject": "english",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing",
+    "explanation_incorrect_or_conflicting"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 1,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 1,
+  "items": [
+    {
+      "id": "q.k1391.28",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 28,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "Attention to detail is something everyone can and should do especially in a tight job market. Bob Crossley, a human-resources expert notices this in the job applications that come across his desk every day. \"It's amazing how many candidates eliminate themselves,\" he says. Resumes arrive with stains. Some candidates don't bother to spell the company's name correctly. Once I see a mistake, I eliminate the candidate, Crossley concludes. \"If they cannot take care of these details, why should we trust them with a job?\"\nCan we pay too much attention to detail? Absolutely. Perfectionists struggle over little things at the cost of something larger they work toward. \"To keep from losing the forest for the trees\", says Charles Garfield, associate professor at the University of California, San Francisco, \"We must constantly ask ourselves how the details we're working on fit into the larger picture. If they don't, we should drop them and move to something else\".\nGarfield compares this process to his work as a computer scientist at NASA. \"The Apollo 11 moon launch was slightly off-course 90 percent of the time,\" says Garfield, \"But a successful landing was still likely because we knew the exact coordinates of our goal. This allowed us to make adjustments as necessary.\" Knowing where we want to go helps us judge the importance of every task we undertake.\nToo often we believe what accounts for others' success is some special secret or a lucky break. But rarely is success so mysterious. Again and again, we see that by doing little things within our grasp well, large rewards follow.\n\nWhich of the following is the author's advice to the reader?",
+      "passage": null,
+      "options": [
+        "Be aware of the importance of a task before undertaking it.",
+        "Don't forget details when drawing pictures.",
+        "Careless applicants are not to be trusted.",
+        "Although too much attention to details may be costly, they should not be overlooked."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+      "currentExplanation": "کلید بازداوری ۲۰۲۶-۱۲-۰۱ (docx-key-table-vs-evidence-registered): متن بر سنجش اهمیت جزئیات در نسبت با هدف نهایی تأکید می‌کند؛ گزینه ۱.؛ کلید جدول Word: گزینهٔ 1؛ کلید پیشین بانک: گزینهٔ 4؛ این پاسخ کلید رسمی نیست و از بازداوری مستقل با استدلال آمده است..",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ناسازگاری کلید رسمی: کلید رسمی جدول Word گزینهٔ ۱ را درست می‌داند، اما کلید پیشین بانک گزینهٔ ۴ را ثبت کرده و تعارض کلید در سابقهٔ همین شناسه وجود دارد. حل مستقل نویسنده گزینهٔ ۴ را مناسب‌تر می‌داند، چون متن هم از هزینهٔ توجه بیش از حد به جزئیات (کمال‌گرایی) می‌گوید و هم از نادیده نگرفتن جزئیات؛ با این حال گزینهٔ ۱ نیز با جملهٔ سنجش اهمیت هر کار پیش از اقدام قابل دفاع است. بنابراین پاسخ یکتا و بی‌ابهام نیست و ردیفی نوشته نشد.",
+        "note": "کلید رسمی جدول Word گزینهٔ ۱ را درست می‌داند، اما کلید پیشین بانک گزینهٔ ۴ را ثبت کرده و تعارض کلید در سابقهٔ همین شناسه وجود دارد. حل مستقل نویسنده گزینهٔ ۴ را مناسب‌تر می‌داند، چون متن هم از هزینهٔ توجه بیش از حد به جزئیات (کمال‌گرایی) می‌گوید و هم از نادیده نگرفتن جزئیات؛ با این حال گزینهٔ ۱ نیز با جملهٔ سنجش اهمیت هر کار پیش از اقدام قابل دفاع است. بنابراین پاسخ یکتا و بی‌ابهام نیست و ردیفی نوشته نشد.",
+        "batch": "exp-2026-12-18-english-06b"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

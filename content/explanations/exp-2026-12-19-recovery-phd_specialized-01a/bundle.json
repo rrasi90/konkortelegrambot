@@ -1,0 +1,407 @@
+{
+  "batchId": "exp-2026-12-19-recovery-phd_specialized-01a",
+  "subject": "phd_specialized",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing",
+    "explanation_incorrect_or_conflicting"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 6,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 6,
+  "items": [
+    {
+      "id": "q.phd2162.1403.620C.125",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 125,
+      "primaryStatus": "answer_incorrect_or_invalid",
+      "questionText": "جدول پایانی سیمپلکس برنامه ریزی آرمانی به صورت زیر است (Z4: d1^-=1, d2^-=-5/8, d2^+=5/8, RHS=15؛ سطر x2: d2^-=-1/2, d2^+=1/2, RHS=20؛ سطر d1^+: d1^-=-1, d2^-=-3/8, d2^+=5/8, RHS=15؛ سطر x1: d2^-=-3/8, d2^+=5/8, RHS=15). میزان تحقق آرمان‌های اول، دوم و سوم به ترتیب چقدر است؟",
+      "passage": null,
+      "options": [
+        "۵۵، ۱۶۰ و ۱۲۰",
+        "۴۰، ۱۴۵ و ۱۳۵",
+        "۲۵، ۱۸۰ و ۱۱۵",
+        "۶۰، ۱۷۵ و ۱۴۰"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": null,
+      "authoritativeOption1Based": null,
+      "keyMatch": true,
+      "verificationStatus": "unresolved_after_research",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۲۵ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (پایین)",
+      "currentExplanation": "آزمون دکتری مدیریت ۱۴۰۳ (کد 2162، دفترچهٔ 620C) — سؤال ۱۲۵. وضعیت: پاسخ یکتا از متن سؤال و گزینه‌ها قابل استنتاج نیست. استدلال: سطرهای جدول نهایی سیمپلکس در متن استخراج‌شده ناقص/قطع شده‌اند؛ بدون تمام ضرایب ستون‌ها، بازسازی قید آرمانی قابل اتکا نیست. نتیجه: این سؤال با کلید حدسی پر نمی‌شود و برای اصلاح منبع یا بازبینی انسانی علامت خورده است.",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "شکل یا جدول: سطرهای جدول نهایی سیمپلکس در متن استخراج‌شده ناقص و بریده‌اند و بدون همهٔ ضرایب ستون‌ها، بازسازی قید آرمانی و محاسبهٔ میزان تحقق آرمان‌ها ممکن نیست.",
+        "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.137",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 137,
+      "primaryStatus": "answer_incorrect_or_invalid",
+      "questionText": "در یکی از تکرارهای حل مسئله برنامه‌ریزی خطی به روش کارمارکار جواب اولیه [2, 1, 2]^T و بردار تصویر گرادیان [1/8, -3/8, 3/8]^T و جواب این تکرار [8.5, 0.5, 8.25]^T است. طول گام برای حل این مسئله چقدر بوده است؟",
+      "passage": null,
+      "options": [
+        "3/4",
+        "1/2",
+        "3/8",
+        "1/16"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": null,
+      "authoritativeOption1Based": null,
+      "keyMatch": true,
+      "verificationStatus": "no_correct_option",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۳۷ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (بالا)",
+      "currentExplanation": "آزمون دکتری مدیریت ۱۴۰۳ (کد 2162، دفترچهٔ 620C) — سؤال ۱۳۷. وضعیت: هیچ‌یک از چهار گزینه با تحلیل علمی سازگار نیست؛ صورت سؤال یا گزینه‌ها نقص دارد. استدلال: اختلاف بردار جواب جدید و قدیم با بردار گرادیانِ تصویر داده‌شده متناسب نیست؛ α از مؤلفه‌ها به‌ترتیب ۵۲، ۴/۳ و ۱۶٫۶۷ به‌دست می‌آید و یک طول گام مشترک وجود ندارد. نتیجه: این سؤال با کلید حدسی پر نمی‌شود و برای اصلاح منبع یا بازبینی انسانی علامت خورده است.",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ناسازگاری عددی: اختلاف بردار جواب جدید و قدیم با بردار گرادیان تصویر داده‌شده متناسب نیست؛ طول گام از مؤلفه‌ها مقادیر متفاوت ۵۲ و ۴/۳ و ۱۶٫۶۷ می‌دهد و یک طول گام مشترک وجود ندارد.",
+        "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.187",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 187,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد جزو فناوری برای سیستم‌های کاربردی دانش است؟",
+      "passage": null,
+      "options": [
+        "استدلال نموداری",
+        "سیستم‌های بدون قاعده",
+        "استدلال مبتنی بر کارکرد",
+        "استدلال کاربردی گسترده"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 187 (phd-docx-key-table).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "اصطلاح‌های گزینه‌ها در طبقه‌بندی فناوری سیستم‌های کاربردی دانش هم‌پوشانی مفهومی دارند و «استدلال نموداری» و «استدلال مبتنی بر کارکرد» و «استدلال کاربردی گسترده» هر سه صورت‌هایی از استدلال ماشین‌اند که متن کتابی آن‌ها را جدا نمی‌کند؛ بدون متن سورس درس، تعیین قطعی صورت درست ممکن نشد و حدس زده نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-phd_specialized-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1403.620C.188",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 188,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "مشکلات فرهنگی عدم انجام مدیریت دانش در سازمان‌ها کدام‌اند؟",
+      "passage": null,
+      "options": [
+        "حمایت مدیران در جمع‌آوری - عمر کوتاه مدیریتی در سازمان‌ها - عدم وجود فضای رقابتی",
+        "عدم همکاری کارکنان با یکدیگر در جمع‌آوری - ساختار ناهنجار دانش در سازمان - عدم ایجاد عادت یا روتین",
+        "ناتوانی در اندازه‌گیری منافع مالی حاصل - عدم اعتماد کارکنان از انجام - دید ناصحیح مدیران از مدیریت دانش",
+        "نبود زمان کافی برای کارکنان جهت انجام - نبود فرهنگ تشویقی در این خصوص در سازمان - درک ناکافی از مدیریت دانش و مزایای آن"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1403 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 620C) — سؤال ۱۸۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 188 (phd-docx-key-table).",
+      "escalation": {
+        "category": "متن یا گزینهٔ بریده",
+        "reason": "هر چهار گزینه فهرست کوتاهی از موانع فرهنگی‌اند و ترکیب دقیق «نبود وقت کافی و نبود فرهنگ تشویقی و درک ناکافی» بدون متن سورس درس از ترکیب‌های رقیب قابل تفکیک قطعی نیست؛ حل کور به‌تنهایی یکی را بر دیگری ترجیح نمی‌دهد و حدس زده نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-phd_specialized-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.125",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 125,
+      "primaryStatus": "answer_incorrect_or_invalid",
+      "questionText": "جدول سیمپلکس برنامه‌ریزی آرمانی زیر را در نظر بگیرید (سطر x1: d1^+=-8, RHS=150؛ سطر x2: d1^+=2, RHS=100؛ سطر s3: d1^+=5, d2^+=-2, s3=1, RHS=750). محدودیت آرمانی اول مسئله کدام است؟",
+      "passage": null,
+      "options": [
+        "-x1 + x2 + d1^- - d1^+ = 0",
+        "x1 - x2 + d1^- - d1^+ = 0",
+        "x1 - x2 + d1^- - d1^+ = 50",
+        "-x1 + x2 + d1^- - d1^+ = 50"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": null,
+      "authoritativeOption1Based": null,
+      "keyMatch": true,
+      "verificationStatus": "unresolved_after_research",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۱۲۵ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (پایین)",
+      "currentExplanation": "آزمون دکتری مدیریت ۱۴۰۴ (کد 2162، دفترچهٔ 820A) — سؤال ۱۲۵. وضعیت: پاسخ یکتا از متن سؤال و گزینه‌ها قابل استنتاج نیست. استدلال: ستون d1+ در جدول نهایی به‌تنهایی برای بازسازی یکتای قید اولیه کافی نیست؛ ماتریس کامل پایه و ستون‌های مربوط به x1، x2 و s3 لازم است. نتیجه: این سؤال با کلید حدسی پر نمی‌شود و برای اصلاح منبع یا بازبینی انسانی علامت خورده است.",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ابهام صورت سؤال: ستون متغیر انحراف d1+ در جدول نهایی به‌تنهایی برای بازسازی یکتای قید آرمانی اول کافی نیست و ماتریس کامل پایه و ستون‌های متغیرهای دیگر لازم است.",
+        "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1404.820A.130",
+      "subject": "phd_specialized",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 130,
+      "primaryStatus": "answer_incorrect_or_invalid",
+      "questionText": "بر اساس اطلاعات جدول زیر (A: ورودی ۲، خروجی ۱=۸، خروجی ۲=۱۲ | B: ورودی ۱، خروجی ۱=۹، خروجی ۲=۸ | C: ورودی ۳، خروجی ۱=۲، خروجی ۲=۷ | D: ورودی ۲، خروجی ۱=۲، خروجی ۲=۱ | E: ورودی ۴، خروجی ۱=۱۶، خروجی ۲=۱۵) کارایی واحد C با روش CCR محاسبه شده است که مقادیر جواب عبارت‌اند از: θ_3^* = 1/3 و λ_2 = 0.7 و λ_5 = 0.15. مقدار بردار (ورودی، خروجی ۱، خروجی ۲) بهبود یافته واحد C کدام است؟",
+      "passage": null,
+      "options": [
+        "(2, 30.9, 8)",
+        "(3, 8.7, 10.1)",
+        "(3.6, 9, 8)",
+        "(3, 11.7, 10.4)"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": null,
+      "authoritativeOption1Based": null,
+      "keyMatch": true,
+      "verificationStatus": "no_correct_option",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1404 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 820A) — سؤال ۱۳۰ — متن از فایل Word رسمی مالک — کلید رسمی در دسترس نیست — پاسخ تحلیلی مشتق‌شده ۲۰۲۶-۱۲-۰۷ (بالا)",
+      "currentExplanation": "آزمون دکتری مدیریت ۱۴۰۴ (کد 2162، دفترچهٔ 820A) — سؤال ۱۳۰. وضعیت: هیچ‌یک از چهار گزینه با تحلیل علمی سازگار نیست؛ صورت سؤال یا گزینه‌ها نقص دارد. استدلال: تصویر ترکیب مرجع از λ₂=.7 و λ₅=.15، ورودی 1.3، خروجی اول 8.7 و خروجی دوم 7.85 می‌دهد؛ این بردار در گزینه‌ها نیست. نتیجه: این سؤال با کلید حدسی پر نمی‌شود و برای اصلاح منبع یا بازبینی انسانی علامت خورده است.",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "ناسازگاری عددی: تصویر ترکیب مرجع با وزن‌های ۰٫۷ و ۰٫۱۵ ورودی ۱٫۳ و خروجی اول ۸٫۷ و خروجی دوم ۷٫۸۵ می‌دهد که در هیچ‌یک از گزینه‌ها نیامده است.",
+        "note": "این شناسه در ممیزی آمادگی با وضعیت پاسخ نادرست یا نامعتبر و در داوری پیشین به عنوان سؤال معیوب علامت خورده است؛ با کلید حدسی توضیح نوشته نشد.",
+        "batch": "exp-2026-12-18-phd_specialized-01a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

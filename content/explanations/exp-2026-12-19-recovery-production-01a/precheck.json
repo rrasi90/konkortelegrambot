@@ -1,0 +1,48 @@
+{
+  "checkedAt": "2026-12-19T02:19:30.336Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 4,
+  "urlsFailed": 0,
+  "urlCheckMs": 7339,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Job-shop_scheduling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 37226,
+      "title": "Job-shop scheduling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Flow-shop_scheduling",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 26173,
+      "title": "Flow-shop scheduling - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Gantt_chart",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41595,
+      "title": "Gantt chart - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Program_evaluation_and_review_technique",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 47429,
+      "title": "Program evaluation and review technique - Wikipedia"
+    }
+  ]
+}

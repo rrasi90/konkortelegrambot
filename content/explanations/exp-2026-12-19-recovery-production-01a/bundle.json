@@ -1,0 +1,617 @@
+{
+  "batchId": "exp-2026-12-19-recovery-production-01a",
+  "subject": "production",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing",
+    "explanation_incorrect_or_conflicting"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 13,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1391.229",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 229,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "با فرض اینکه در سیستم زیر قابلیت اطمینان تک تک عناصر R باشد (ساختار پل ۵ عنصری) قابلیت اطمینان کل سیستم کدام است؟",
+      "passage": null,
+      "options": [
+        "R - 2R² - 2R³ + 2R⁴ - R⁵",
+        "R² + 2R³ - 2R⁴ + R⁵",
+        "R",
+        "2R² + 2R³"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 229 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "قابلیت اطمینان ساختار پل پنج‌عنصری با عناصر یکسان برابر ۲R² + ۲R³ − ۵R⁴ + ۲R⁵ است و هیچ‌یک از چهار گزینه این عبارت نیست. گزینهٔ کلید یعنی R² + ۲R³ − ۲R⁴ + R⁵ با بسط مدار پل نمی‌خواند و شکل مدار هم در متن سؤال ثبت نشده است.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-01"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1391.234",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 234,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "با توجه به درخت (BOM) محصول A (A(1) شامل B(5), C(4), D(4)؛ B(5) شامل E(1), F(3), J(3)؛ D(4) شامل B(3), G(2)؛ C(4) شامل B(4), H(1)؛ G(2) شامل I(1), J(3)؛ H(1) شامل I(1), J(3)) چنانچه ۹۹۰۰۰ عدد از قطعه I موجود باشد چند محصول A را می‌توان تولید نمود؟",
+      "passage": null,
+      "options": [
+        "۱۵۰۰",
+        "۲۰۰۰",
+        "۵۰۰۰",
+        "۳۰۰۰"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 234 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "متن یا گزینهٔ بریده",
+        "reason": "با انفجار درخت محصول، شمار قطعهٔ I برای هر محصول A برابر ۱۲ می‌شود: ۴ ضرب در ۲ از مسیر D و G و ۴ ضرب در ۱ از مسیر C و H. تقسیم ۹۹٬۰۰۰ بر ۱۲ برابر ۸٬۲۵۰ است و این رقم در گزینه‌ها نیست. ساختار درخت در متن ناقص ثبت شده است.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1392.221",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 221,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "صد برگ نامه از هر ماشین‌نویس از میان ۲۰ نفر به عنوان نمونه تحت کنترل آماری فرآیند قرار گرفته است. حد بالا و پایین کنترل با سطح اطمینان ۹۹/۷٪ (Z = 3) چقدر است؟",
+      "passage": null,
+      "options": [
+        "۰/۲ و ۰/۱",
+        "صفر و ۰/۱۵",
+        "۰/۱۵ و ۰/۰۵",
+        "صفر و ۰/۰۵"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۲۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 221 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "جدول تعداد برگ‌های معیوب هر ماشین‌نویس در صورت سؤال نیامده است و بدون نسبت میانگین خطا حدود کنترل قابل محاسبه نیست؛ کلید گزینهٔ دوم از متن موجود قابل بازبینی نیست و شکل یا جدول لازم در بسته وجود ندارد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-01a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1392.232",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 232,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "نمودار از - به زیر مفروض است (مجموع جریان‌ها با ایستگاه ۱: 40+25+40+60=165؛ ایستگاه ۲: 75+30=105؛ ایستگاه ۳: 25+100=125؛ ایستگاه ۴: 40+75+25+30+100+85=355؛ ایستگاه ۵: 85+100=185). در صورتی که بخواهیم ایستگاه‌های کاری را به صورت یک شبکه Z شکل مربوطه جانمایی کنیم چه ایستگاه‌هایی بهتر است در دو دایره وسط شبکه مستقر شوند؟",
+      "passage": null,
+      "options": [
+        "1/4",
+        "2/3",
+        "3/4",
+        "2/5"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۲۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 232 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "مجموع جریان‌های داده‌شده برای ایستگاه‌ها برابر <bdi>۱۶۵</bdi> و <bdi>۱۰۵</bdi> و <bdi>۱۲۵</bdi> و <bdi>۳۵۵</bdi> و <bdi>۱۸۵</bdi> است و شکل شبکهٔ <bdi>زد</bdi> و معنای دو دایرهٔ وسط در بسته نیامده است؛ بدون شکل، جانمایی از حل کور احراز نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1393.170",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 170,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "با توجه به شکل زیر از چه نوع روش استقراری به ترتیب در مناطق ۱ و ۹ استفاده می‌شود؟ (در محور عمودی تنوع تولید: کم، متوسط، زیاد؛ در محور افقی کمیت تولید: زیاد، متوسط، کم)",
+      "passage": null,
+      "options": [
+        "ثابت و فرایندگرا",
+        "فرایندگرا و محصول‌گرا",
+        "محصول‌گرا و فرایندگرا",
+        "محصول‌گرا و ثابت"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 170 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "شماره‌گذاری مناطق یک و نه در شکل ماتریس فرایند در بسته به‌صورت خوانا نیامده است؛ بدون دانستن جای دقیق مناطق در شبکهٔ نه‌خانه‌ای، روش استقراری هر منطقه از متن به‌تنهایی قابل احراز نیست.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1396.190",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 190,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "با فرض برابر بودن مساحت بخش‌ها در نمودار رابطه فعالیت‌های زیر (بخش‌های ۱ تا ۶) بهتر است کدام بخش در مرکز طرح استقرار قرار گیرد؟ (اهمیت فعالیت‌ها: A=6, E=5, I=4, O=3, U=2, X=1)",
+      "passage": null,
+      "options": [
+        "۱",
+        "۴",
+        "۵",
+        "۶"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۱۹۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 190 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "متن سؤال شکل بخش‌ها و همسایگی آن‌ها را نمی‌دهد و بدون چیدمان بخش‌ها نمی‌توان مرکز طرح استقرار را از روی اهمیت فعالیت‌ها تعیین کرد پس حدس زده نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.185",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 185,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در یک کارگاه صنعتی مدت زمان پردازش سفارش‌ها بر روی ۳ دستگاه به شرح زیر است. ترتیب انجام سفارش‌ها به ترتیب از چپ به راست چگونه است؟\nسفارش / دستگاه | دستگاه شماره ۱ | دستگاه شماره ۲ | دستگاه شماره ۳\nسفارش A | ۱۵ | ۱۱ | ۹\nسفارش B | ۸ | ۱۳ | ۱۴\nسفارش C | ۱۷ | ۹ | ۱۲\nسفارش D | ۱۴ | ۱۱ | ۱۲",
+      "passage": null,
+      "options": [
+        "A - C - D - B",
+        "A - B - D - C",
+        "B - D - C - A",
+        "A - D - B - C"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۱۸۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 185 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "حل کور با نیروی جامع روی هر ۲۴ ترتیب، بهترین زمان تکمیل ۷۴ را برای ترتیب‌های B-C-D-A و B-D-C-A و C-B-D-A و D-B-C-A نشان می‌دهد که هیچ‌کدام گزینهٔ کلید نیستند. ترتیب کلید A-C-D-B بهینه نیست و نمایش جدول هم ناقص است، پس ردیف حدس زده نمی‌شود.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-05a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.186",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 186,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام نمودار تصویر بهتری در مورد طراحی یک فعالیت استاتیک صنعتی را نشان می‌دهد؟ (منحنی رابطه درصد استفاده از ماهیچه و حداکثر مدت زمان انجام کار به دقیقه به صورت نزولی و غیرخطی)",
+      "passage": null,
+      "options": [
+        "نمودار نزولی مقعر",
+        "نمودار خطی نزولی",
+        "نمودار صعودی",
+        "نمودار نزولی محدب با مجانب"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 186 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "منبع موضوعی هم‌ارز برای شکل منحنی رابطهٔ درصد استفادهٔ ماهیچه و حداکثر مدت کار استاتیک در حوضهٔ ارجاع و مدخل‌های بازیابی‌شده یافت نشد. مدخل ارگونومی فقط به‌صورت کلی به خستگی ماهیچه اشاره دارد و شکل دقیق منحنی را پشتیبانی نمی‌کند.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-05a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1401.183",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 183,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "یک جواهرفروش می‌خواهد سفارش‌دهی سنگ‌های قیمتی خود را مانند الماس، زمرد و یاقوت برنامه‌ریزی کند؛ با توجه به جدول زیر کدام سیاست برای این منظور مناسب است؟",
+      "passage": null,
+      "options": [
+        "سفارش‌دهی ثابت (t ثابت، Q ثابت)",
+        "بازتکمیلی (t ثابت، Q متغیر)",
+        "متغیر (t متغیر، Q متغیر)",
+        "ROP (سفارش‌دهی بر اساس ROP: t متغیر، Q ثابت)"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۱۸۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 183 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "جدول سیاست سفارش‌دهی جواهرفروش در متن بسته نیست؛ بدون جدول، مقادیر و امتیازها قابل تعیین نیست.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1401.189",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 189,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "برای تولید یک محصول خاص توالی انجام فعالیت‌ها به شکل نمودار زیر است (a:0.8, b:1.5, c:1.6, d:0.4, e:1.8, f:1.2, g:2, h:1.4). اگر فعالیت‌های a, b, c, d و f به ایستگاه اول و فعالیت‌های e, g و h به ایستگاه دوم واگذار شوند و خط با حداکثر بازده خود تولید کند زمان توقف ماشین‌آلات ایستگاه دوم چند دقیقه است؟ زمان انجام فعالیت‌ها برحسب دقیقه است.",
+      "passage": null,
+      "options": [
+        "صفر",
+        "۰/۷",
+        "۳/۴",
+        "۵"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1401 (کد 517A) — سؤال ۱۸۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1401، سؤال 189 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "کلید ۱ صفر با بازمحاسبه ناسازگار است: بار ایستگاه اول ۵٫۵ و ایستگاه دوم ۵٫۲ دقیقه است پس بیکاری ایستگاه دوم پس از تراز خط ۰٫۳ دقیقه می‌شود، نه صفر، و نمودار توالی هم در متن نیست؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.168",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 168,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "نحوه پردازش ۵ قطعه توسط ۸ ماشین صنعتی در یک سلول تولیدی به صورت جدول قطعه-ماشین زیر است. اعداد داخل جدول اولویت‌های پردازش قطعات توسط ماشین‌ها را نشان می‌دهند. اگر بخواهیم ماشین‌ها را به صورت خطی به دنبال هم مستقر کنیم بین کدام زوج ماشین‌ها تداخل جریان تولیدی وجود دارد؟\nP \\ M | M1 | M2 | M3 | M4 | M5 | M6 | M7 | M8\nP1 | ۱ | - | ۲ | ۴ | - | ۳ | ۵ | ۶\nP2 | - | ۱ | - | ۲ | - | ۳ | ۴ | ۵\nP3 | ۱ | ۲ | ۳ | - | ۴ | - | ۵ | -\nP4 | - | ۱ | ۳ | ۲ | - | ۴ | ۵ | ۶\nP5 | ۱ | ۲ | - | - | ۳ | - | ۴ | ۵",
+      "passage": null,
+      "options": [
+        "M2 و M3",
+        "M6 و M5",
+        "M5 و M4",
+        "M6 و M4"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 168 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "تعریف زوج ماشین‌های دارای تداخل جریان در استقرار خطی و روش امتیازدهی بدون منبع و قاعدهٔ صریح در بسته مبهم است و با جدول به یک زوج یکتا نمی‌رسد؛ ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.170",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 170,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در سیستم تولیدی شکل زیر (دو شاخه موازی بالایی و پایینی که با قابلیت اطمینان‌های 0.90، 0.92، 0.95، 0.98 ترکیب شده‌اند) قابلیت اطمینان کدام است؟",
+      "passage": null,
+      "options": [
+        "۰/۹۶۶",
+        "۰/۹۸۶",
+        "۰/۹۹۶",
+        "۰/۹۹۸"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 170 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "شکل سامانه و نحوهٔ ترکیب دو شاخهٔ موازی در متن بسته نیست؛ فقط چهار قابلیت اطمینان آمده و بدون شکل، جفت‌بندی شاخه‌ها قابل تعیین نیست.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-07a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.171",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 171,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد از محدودیت‌های نمودار گانت به شمار می‌رود؟",
+      "passage": null,
+      "options": [
+        "توالی انجام کارها را مشخص نمی‌کند.",
+        "روابط پیش‌نیازی را ضرورتاً نشان نمی‌دهد.",
+        "هم‌پوشانی زمانی مراحل را به طور دقیق نشان نمی‌دهد.",
+        "در محاسبه زمان بیکاری ایستگاه‌های تولیدی کاربردی ندارد."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 171 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "شکل یا جدول",
+        "reason": "منبع هم‌موضوعی در استخر که محدودیت نمودار گانت را صریح پشتیبانی کند نبود و صفحهٔ تخصصی جداگانه‌ای در این مرحله باز نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-production-07a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}
