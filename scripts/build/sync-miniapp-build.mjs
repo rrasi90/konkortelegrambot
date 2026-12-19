@@ -13,8 +13,8 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const source = join(root, 'dist-miniapp');
 const target = join(root, 'apps', 'miniapp');
-// هر فایل JS/CSS خروجی Vite، از جمله چانک‌های پویا، بخشی از بیلد است.
-const generatedAsset = /\.(?:js|css)$/;
+// هر فایل خروجی Vite (JS/CSS/فونت/تصویر) بخشی از بیلد است.
+const generatedAsset = /\.(?:js|css|woff2?|svg|png|webp|jpg)$/i;
 
 async function assertDirectory(path) {
   try {

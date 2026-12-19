@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-19",
+  "purpose": "Lightweight index for fast, low-token AI and build-time access to catalog, question banks, flashcards, and audio lessons.",
+  "qualityGate": {
+    "registryCanonicalCount": 6696,
+    "keyDebtBaseline": 482,
+    "keyDebtOpenHidden": 17,
+    "keyDebtResolved": 465,
+    "publishPolicy": "hide_until_verified"
+  },
+  "catalog": {
+    "levels": "data/catalog/levels.json",
+    "majors": "data/catalog/majors.json",
+    "subjects": "data/catalog/subjects.json",
+    "mappings": "data/catalog/mappings.json"
+  },
+  "contentSources": {
+    "canonicalQuestionRegistry": "apps/worker/src/data/canonical-question-registry.json",
+    "ankiRescuedCards": "src/data/flashcardsAnkiImport.ts",
+    "authoredFlashcards": "src/data/flashcards.ts",
+    "audioScriptsDir": "data/audio-scripts"
+  },
+  "audioEpisodes": [
+    {
+      "id": "aud.marketing.01",
+      "subjectId": "marketing",
+      "titleFa": "داستان STP و چرخه عمر محصول در آزمون بازرگانی",
+      "scriptPath": "data/audio-scripts/marketing/ep01-stp-plc.md",
+      "durationSec": 420,
+      "format": "opus"
+    },
+    {
+      "id": "aud.management_theories.01",
+      "subjectId": "management_theories",
+      "titleFa": "ارکان پنج‌گانه مینتزبرگ و ساختار مکانیکی در برابر ارگانیک",
+      "scriptPath": "data/audio-scripts/management_theories/ep01-mintzberg.md",
+      "durationSec": 480,
+      "format": "opus"
+    }
+  ],
+  "archivedLegacy": {
+    "directory": "archive/removed-2026-12",
+    "reason": "Removed book/chapter/lesson tutorials and offline build to keep the app focused on MCQ practice, flashcards, and audio lessons."
+  }
+}

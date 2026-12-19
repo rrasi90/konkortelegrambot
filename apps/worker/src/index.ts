@@ -1,4 +1,9 @@
 import { COURSES_LESSONS, findLessonForNode } from './lessons-data';
+import {
+  AUDIO_EPISODES,
+  signAudioStreamToken,
+  verifyAudioStreamToken,
+} from './audio-catalog';
 let globalMemoryStore: DataStore | null = null;
 
 // حالت محدودکنندهٔ نرخ باید ماژول-سطح باشد: entrypoint Workers به‌ازای هر درخواست
@@ -68,7 +73,14 @@ import {
 import type { NormalizedExamLevel, ProfileExamLevel } from '@ael/contracts';
 import { answerLearningQuiz, finishLearningQuiz, learningOverview, startLearningQuiz, startTransferQuiz } from './learning-paths';
 import { learningCourses } from './learning-catalog';
-import { initializeFSRSState, Rating, scheduleNextFSRS } from '@ael/engine';
+import {
+  detectExamPhase,
+  initializeFSRSState,
+  Rating,
+  scheduleNextFSRS,
+  scoreAdaptiveCandidate,
+  type SelectionReasonCode,
+} from '@ael/engine';
 import type { LearningCourse } from '@ael/engine';
 import { FormativeQuizError } from '@ael/engine';
 import { constantTimeEqual, issueSessionToken, verifySessionToken, verifyTelegramInitData } from './auth';
@@ -98,6 +110,7 @@ export interface Env {
   TELEGRAM_BOT_TOKEN?: string;
   TELEGRAM_WEBHOOK_SECRET?: string;
   ADMIN_API_TOKEN?: string;
+  AUDIO_SIGNING_SECRET?: string;
   /** مأموریت v2 — کد ده‌رقمی ورود ادمین (فقط Secret Store، هرگز در کد Seed نشود) */
   ADMIN_ENTRY_CODE?: string;
   APP_URL?: string;
@@ -1263,6 +1276,20 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     });
   });
 
+  app.delete('/api/me', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const deleteUserAccount = store.deleteUserAccount?.bind(store);
+    if (typeof deleteUserAccount !== 'function') {
+      return c.json({ error: 'حذف حساب کاربری در این محیط فعال نیست.' }, 503);
+    }
+    const deleted = await deleteUserAccount(user.id);
+    if (!deleted) {
+      return c.json({ error: 'حساب کاربری پیدا نشد.' }, 404);
+    }
+    return c.json({ ok: true, deleted: true }, 200, { 'Cache-Control': 'private, no-store' });
+  });
+
   /* ---------- گزارش محتوا و پیام به ادمین از داخل مینی‌اپ ---------- */
   app.post('/api/feedback', async (c) => {
     const user = await currentUser(c);
@@ -1534,6 +1561,75 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       selections,
       active: selections.filter((row) => row.isActive).map((row) => row.courseId),
     });
+  });
+
+  /* ---------- آموزش صوتی با امضای موقت (بدون لینک دانلود مستقیم) ---------- */
+  app.get('/api/audio/episodes', async (c) => {
+    const user = await currentUser(c);
+    if (!user) return authError(c);
+    const subjectId = c.req.query('subjectId')?.trim() || null;
+    const expSec = Math.floor(Date.now() / 1000) + 15 * 60;
+    const signingSecret = String(
+      env.SESSION_SECRET || env.AUDIO_SIGNING_SECRET || 'ael-dev-audio-signing-secret',
+    );
+    const list = AUDIO_EPISODES.filter((ep) => !subjectId || ep.subjectId === subjectId);
+    const episodes = await Promise.all(
+      list.map(async (ep) => {
+        let streamUrl: string | undefined;
+        if (ep.hasAudio && ep.objectKey) {
+          const sig = await signAudioStreamToken(signingSecret, ep.id, user.id, expSec);
+          streamUrl = `/api/audio/stream/${encodeURIComponent(ep.id)}?uid=${encodeURIComponent(user.id)}&exp=${expSec}&sig=${sig}`;
+        }
+        return {
+          id: ep.id,
+          subjectId: ep.subjectId,
+          titleFa: ep.titleFa,
+          durationSec: ep.durationSec,
+          summaryFa: ep.summaryFa,
+          hasAudio: ep.hasAudio,
+          ...(streamUrl ? { streamUrl } : {}),
+          chapters: ep.chapters,
+          transcriptParagraphs: ep.transcriptParagraphs,
+        };
+      }),
+    );
+    return c.json({ episodes }, 200, { 'Cache-Control': 'private, no-store' });
+  });
+
+  app.get('/api/audio/stream/:episodeId', async (c) => {
+    const episodeId = c.req.param('episodeId');
+    const uid = c.req.query('uid') ?? '';
+    const expRaw = c.req.query('exp') ?? '';
+    const sig = c.req.query('sig') ?? '';
+    const expSec = Number(expRaw);
+    const signingSecret = String(
+      env.SESSION_SECRET || env.AUDIO_SIGNING_SECRET || 'ael-dev-audio-signing-secret',
+    );
+    const valid = await verifyAudioStreamToken(signingSecret, episodeId, uid, expSec, sig);
+    if (!valid) {
+      return c.json({ error: 'نشانی پخش نامعتبر یا منقضی شده است.' }, 403, {
+        'Cache-Control': 'private, no-store',
+      });
+    }
+    const episode = AUDIO_EPISODES.find((ep) => ep.id === episodeId);
+    if (!episode) {
+      return c.json({ error: 'اپیزود صوتی پیدا نشد.' }, 404, {
+        'Cache-Control': 'private, no-store',
+      });
+    }
+    if (!episode.hasAudio || !episode.objectKey) {
+      return c.json(
+        { error: 'فایل صوتی این اپیزود هنوز بارگذاری نشده است؛ فعلاً نسخهٔ متنی در دسترس است.' },
+        404,
+        { 'Cache-Control': 'private, no-store' },
+      );
+    }
+    // وقتی R2/ذخیره‌سازی خصوصی متصل شود، پاسخ Range-aware با هدر inline اینجا ارسال می‌شود.
+    return c.json(
+      { error: 'ذخیره‌سازی فایل صوتی هنوز متصل نشده است.' },
+      501,
+      { 'Cache-Control': 'private, no-store' },
+    );
   });
 
   app.put('/api/tracks', async (c) => {
@@ -2448,18 +2544,52 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const now = new Date();
     const masteryMap = state.mastery;
     const examDate = stats.examDate ? new Date(`${stats.examDate}T00:00:00Z`) : undefined;
+    const scoreNowMs = now.getTime();
+    const daysToExam =
+      examDate && Number.isFinite(examDate.getTime())
+        ? Math.max(0, (examDate.getTime() - scoreNowMs) / 86400000)
+        : null;
+    const queuePhase = detectExamPhase(daysToExam, masteryMap.size);
+
+    // ساخت نقشهٔ واقعی وزن آزمونی از فراوانی سؤال‌ها و ضریب گره‌ها (جایگزین Map خالی قبلی)
+    const examPackWeights = new Map<string, number>();
+    const nodeQuestionCounts = new Map<string, number>();
+    for (const q of state.questions.values()) {
+      nodeQuestionCounts.set(q.nodeId, (nodeQuestionCounts.get(q.nodeId) ?? 0) + 1);
+    }
+    let maxQuestionCount = 1;
+    for (const cnt of nodeQuestionCounts.values()) {
+      if (cnt > maxQuestionCount) maxQuestionCount = cnt;
+    }
+    for (const node of state.nodes.values()) {
+      const freqWeight = (nodeQuestionCounts.get(node.id) ?? 0) / maxQuestionCount;
+      const rawNodeWeight = (node as { examWeight?: number; coefficient?: number }).examWeight
+        ?? (node as { coefficient?: number }).coefficient
+        ?? 0;
+      const normalized = rawNodeWeight > 0 ? Math.min(1, rawNodeWeight / 4) : 0;
+      examPackWeights.set(node.id, Math.max(0.1, Math.min(1, Math.max(freqWeight, normalized))));
+    }
+
     const prereqByNode = new Map<string, string[]>();
+    const dependentsCountByNode = new Map<string, number>();
     for (const dep of state.dependencies) {
       if (dep.relation !== 'prerequisite') continue;
       const list = prereqByNode.get(dep.source) ?? [];
       list.push(dep.target);
       prereqByNode.set(dep.source, list);
+      dependentsCountByNode.set(dep.target, (dependentsCountByNode.get(dep.target) ?? 0) + 1);
     }
-    const scoreNowMs = now.getTime();
+    let maxDependents = 1;
+    for (const cnt of dependentsCountByNode.values()) {
+      if (cnt > maxDependents) maxDependents = cnt;
+    }
     type QueueScore = {
       minutes: number;
       activityType: 'proof' | 'remedial' | 'review';
       needsDiagnostic: boolean;
+      evidenceLevel: 'none' | 'partial' | 'strong';
+      reasonCode: SelectionReasonCode;
+      reasonFa: string;
       priority: number;
     };
     const scoreCache = new Map<string, QueueScore>();
@@ -2480,13 +2610,24 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         ? 1
         : Math.min(1, Math.max(0, (100 - masteryRaw) / 100));
 
+      const skill = skillForNode(nodeId);
+      const skillEvidence = skill ? (state.skillStates?.get(skill.id)?.evidenceCount ?? 0) : 0;
+      const totalEvidence = Math.max(card.timesSeen ?? 0, skillEvidence);
+      const evidenceLevel: QueueScore['evidenceLevel'] = isUnassessed
+        ? 'none'
+        : totalEvidence >= 3
+          ? 'strong'
+          : 'partial';
+
       let forgettingRisk: number;
+      let retrievability: number | null = null;
       if (card.fsrs && card.fsrs.stability > 0) {
         const lastReviewMs = Date.parse(card.fsrs.lastReviewedAt);
         const elapsedDays = Number.isFinite(lastReviewMs)
           ? Math.max(0, (scoreNowMs - lastReviewMs) / 86400000)
           : 0;
-        forgettingRisk = 1 - calculateRetrievability(card.fsrs.stability, elapsedDays);
+        retrievability = calculateRetrievability(card.fsrs.stability, elapsedDays);
+        forgettingRisk = 1 - retrievability;
       } else {
         // کارت بدون وضعیت FSRS: فقط تأخیر واقعی نسبت به موعد، نه فاصلهٔ آینده.
         const dueMs = Date.parse(card.dueAt);
@@ -2498,33 +2639,60 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       }
 
       // پیش‌نیاز ارزیابی‌نشده محافظه‌کارانه ۰ است؛ مجهول را تسلط فرض نمی‌کنیم.
-      const prereqScores = (prereqByNode.get(nodeId) ?? []).map(
-        (pid) => masteryMap.get(pid) ?? 0,
-      );
+      const prereqs = prereqByNode.get(nodeId) ?? [];
+      const prereqScores = prereqs.map((pid) => masteryMap.get(pid) ?? 0);
       const prereqMultiplier = derivePrereqMultiplier(prereqScores);
+      const prereqsSatisfiedRatio =
+        prereqs.length === 0
+          ? 1
+          : prereqs.filter((pid) => (masteryMap.get(pid) ?? 0) >= 75).length / prereqs.length;
+      const centrality = (dependentsCountByNode.get(nodeId) ?? 0) / maxDependents;
 
-      let examProximity01 = 0;
-      if (examDate && Number.isFinite(examDate.getTime())) {
-        const daysLeft = Math.max(0, (examDate.getTime() - scoreNowMs) / 86400000);
-        examProximity01 = Math.max(0, Math.min(1, 1 - daysLeft / 90));
-      }
+      const examProximity01 =
+        daysToExam !== null ? Math.max(0, Math.min(1, 1 - daysToExam / 90)) : 0;
 
+      const examWeight = examPackWeights.get(nodeId) ?? 0.35;
       const examValue = calculateExamValue(nodeId, {
-        examPackWeights: new Map<string, number>(),
-        currentPack: '',
+        examPackWeights,
+        currentPack: selection?.subGroupId ?? '',
         masteryMap,
       });
       const benefit = isUnassessed
         ? calculateExpectedBenefit('diagnostic', { masteryMap, evidenceLevel: 'none' })
         : calculateExpectedBenefit(activityType, {
             masteryMap,
-            evidenceLevel: 'partial',
+            evidenceLevel: evidenceLevel === 'strong' ? 'complete' : 'partial',
           });
       const minutes = estimatedMinutesForNode(nodeId);
+      const node = state.nodes.get(nodeId);
+      const adaptiveExplain = scoreAdaptiveCandidate(
+        {
+          id: card.id,
+          source: card.isProof ? 'mcq_proof' : card.isRepair ? 'mcq_repair' : 'mcq_verified',
+          kind: 'question',
+          nodeId,
+          subjectId: node?.course ?? node?.track ?? 'general',
+          examWeight,
+          mastery: isUnassessed ? null : masteryRaw,
+          evidenceCount: totalEvidence,
+          retrievability,
+          isEligible: true,
+          isOverdue: forgettingRisk > 0.15,
+          isRepair: card.isRepair === true,
+          isProof: card.isProof === true,
+          prereqsSatisfiedRatio,
+          centrality,
+          estimatedMinutes: minutes,
+        },
+        queuePhase,
+      );
       const result: QueueScore = {
         minutes,
         activityType,
         needsDiagnostic: isUnassessed,
+        evidenceLevel,
+        reasonCode: adaptiveExplain.reasonCode,
+        reasonFa: adaptiveExplain.reasonFa,
         priority: computePriorityV3({
           examValue,
           knowledgeGap01,
@@ -2569,14 +2737,48 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         const n = state.nodes.get(nodeId);
         return !!n && isTrackInCandidateScope(n.track, candidateScope);
       };
-      const freshQuestions = [...state.questions.values()].filter(
-        (q) =>
-          allowed(q.nodeId) &&
-          eligibleQuestionIds.has(q.id) &&
-          !seenQuestionIds.has(q.id) &&
-          !isProofQuestion(q) &&
-          isConceptualNode(q.nodeId),
-      );
+      const freshQuestions = [...state.questions.values()]
+        .filter(
+          (q) =>
+            allowed(q.nodeId) &&
+            eligibleQuestionIds.has(q.id) &&
+            !seenQuestionIds.has(q.id) &&
+            !isProofQuestion(q) &&
+            isConceptualNode(q.nodeId),
+        )
+        .sort((qa, qb) => {
+          const scoreFresh = (q: typeof qa) => {
+            const prereqs = prereqByNode.get(q.nodeId) ?? [];
+            const prereqsSatisfiedRatio =
+              prereqs.length === 0
+                ? 1
+                : prereqs.filter((pid) => (masteryMap.get(pid) ?? 0) >= 75).length / prereqs.length;
+            const node = state.nodes.get(q.nodeId);
+            const m = masteryMap.get(q.nodeId);
+            return scoreAdaptiveCandidate(
+              {
+                id: q.id,
+                source: 'mcq_verified',
+                kind: 'question',
+                nodeId: q.nodeId,
+                subjectId: node?.course ?? node?.track ?? 'general',
+                examWeight: examPackWeights.get(q.nodeId) ?? 0.35,
+                mastery: m === undefined ? null : m,
+                evidenceCount: m === undefined ? 0 : 1,
+                retrievability: null,
+                isEligible: true,
+                isOverdue: false,
+                isRepair: false,
+                isProof: false,
+                prereqsSatisfiedRatio,
+                centrality: (dependentsCountByNode.get(q.nodeId) ?? 0) / maxDependents,
+                estimatedMinutes: estimatedMinutesForNode(q.nodeId),
+              },
+              queuePhase,
+            ).score;
+          };
+          return scoreFresh(qb) - scoreFresh(qa) || qa.id.localeCompare(qb.id);
+        });
       const newCards: ReviewCard[] = [];
       for (const q of freshQuestions) {
         if (queue.length + newCards.length >= limit) break;
@@ -2676,16 +2878,42 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const proofMinutes = proofItems.reduce((acc, s) => acc + s.minutes, 0);
     const remainingBudget = budgetMinutes === undefined ? Infinity : Math.max(0, budgetMinutes - proofMinutes);
     let spendableMinutes = 0;
+    const remainingNonProof = [...nonProof];
     const selected: typeof scored = [...proofItems];
-    for (const s of nonProof) {
-      // سقف تعداد BEFORE افزودن بررسی می‌شود؛ با بررسی پس از push، وقتی
-      // آیتم‌های اثبات خودِ limit را پر می‌کردند یک آیتم اضافه (limit+1) می‌ماند.
-      if (selected.length >= limit) break;
-      if (budgetMinutes !== undefined && spendableMinutes + s.minutes > remainingBudget) {
-        continue;
+    while (selected.length < limit && remainingNonProof.length > 0) {
+      let chosenIdx = -1;
+      for (let i = 0; i < remainingNonProof.length; i += 1) {
+        const s = remainingNonProof[i]!;
+        if (budgetMinutes !== undefined && spendableMinutes + s.minutes > remainingBudget) {
+          continue;
+        }
+        const prev = selected[selected.length - 1];
+        const prev2 = selected[selected.length - 2];
+        const nodeId = s.item.card.nodeId;
+        const subjectId = state.nodes.get(nodeId)?.course ?? state.nodes.get(nodeId)?.track ?? 'general';
+        if (prev && prev.item.card.nodeId === nodeId) continue;
+        if (
+          prev &&
+          prev2 &&
+          (state.nodes.get(prev.item.card.nodeId)?.course ?? state.nodes.get(prev.item.card.nodeId)?.track ?? 'general') === subjectId &&
+          (state.nodes.get(prev2.item.card.nodeId)?.course ?? state.nodes.get(prev2.item.card.nodeId)?.track ?? 'general') === subjectId
+        ) {
+          continue;
+        }
+        chosenIdx = i;
+        break;
       }
-      selected.push(s);
-      spendableMinutes += s.minutes;
+      // fallback اگر همهٔ گزینه‌های باقی‌مانده از یک درس/گره باشند
+      if (chosenIdx === -1) {
+        chosenIdx = remainingNonProof.findIndex(
+          (s) => budgetMinutes === undefined || spendableMinutes + s.minutes <= remainingBudget,
+        );
+      }
+      if (chosenIdx === -1) break;
+      const [picked] = remainingNonProof.splice(chosenIdx, 1);
+      if (!picked) break;
+      selected.push(picked);
+      spendableMinutes += picked.minutes;
     }
     const spentMinutes = proofMinutes + spendableMinutes;
 
@@ -2773,7 +3001,10 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         // §8.1: وضعیت دانش پیش از این تلاش — بدون حدس ساختگی
         assessmentState: s.needsDiagnostic ? ('unknown' as const) : ('assessed' as const),
         masteryEstimate: s.needsDiagnostic ? null : masteryMap.get(s.item.card.nodeId) ?? null,
-        evidenceLevel: s.needsDiagnostic ? ('none' as const) : ('partial' as const),
+        evidenceLevel: s.evidenceLevel,
+        phase: queuePhase,
+        reasonCode: s.reasonCode,
+        reasonFa: s.reasonFa,
         estimatedMinutes: s.minutes,
         priority: Math.round(s.priority * 100) / 100,
         proofLabel: s.isProof ? '🎯 تست اثبات تسلط (سؤال دیده‌نشده)' : undefined,

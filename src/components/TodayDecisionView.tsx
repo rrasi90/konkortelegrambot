@@ -244,7 +244,7 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
 
           <ListRow
             title="تحلیل و اولویت‌های مطالعه"
-            subtitle="تسلط درس به درس، روند پیشرفت و نقشهٔ مهارت"
+            subtitle="تسلط درس به درس، اولویت‌ها و روند پیشرفت"
             leading={
               <span className="ael-icon-chip" aria-hidden="true">
                 <TrendingUp className="h-4 w-4" />

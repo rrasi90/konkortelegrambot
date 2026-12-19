@@ -1,19 +1,43 @@
-import React, { useState } from 'react';
-import { GraduationCap, CalendarDays, ArrowLeft, Sparkles, CheckSquare, Square, ChevronRight, Bell } from 'lucide-react';
+import React, { useMemo, useState } from 'react';
+import {
+  GraduationCap,
+  CalendarDays,
+  ArrowLeft,
+  Sparkles,
+  CheckSquare,
+  Square,
+  ChevronRight,
+  Bell,
+  BookOpen,
+} from 'lucide-react';
 import { jalaliToIso, gregorianToJalaliFromIso, formatJalaliFa } from '../utils/jalali';
 import { isValidTime } from '../utils/studySettings';
+import {
+  getMajorsByLevel,
+  getSubjectsForMajors,
+  type CatalogLevelId,
+} from '../data/catalog';
+import { toFaDigits } from '../utils/persianDigits';
+import { Switch } from './ui/switch';
 
 /**
- * OnboardingModal — جریان سطح‌محور (طبق درخواست: اول مقطع، بعد گرایش، نه همه با هم)
- * گام ۱: مقطع — کارشناسی ارشد، دکتری تخصصی یا کارشناسی (مسیر مطالعه)
- * گام ۲: گرایش — ارشد: چندانتخابی گرایش‌های ارشد؛ دکتری: phd_all (شامل پیش‌نیاز ارشد)
- * گام ۳: تاریخ آزمون (اختیاری) — شمارش معکوس
- * گام ۴: ساعت یادآور روزانهٔ ربات (همین مقدار در تنظیمات قابل تغییر است)
+ * OnboardingModal — ثبت‌نام سه‌مرحله‌ای داده‌محور (مقطع ← رشته ← درس‌ها) + تاریخ و یادآور
+ *
+ * داده‌های مقطع، رشته و درس از `src/data/catalog.ts` (`data/catalog/*.json`)
+ * خوانده می‌شوند تا افزودن کنکورهای جدید بدون تغییر کد رابط کاربری انجام شود.
  */
 
 export type OnboardTrack =
-  | 'phd_all' | 'business' | 'industrial' | 'technology' | 'public'
-  | 'financial' | 'media' | 'foresight' | 'stpolicy' | 'amad'
+  | 'phd_all'
+  | 'business'
+  | 'industrial'
+  | 'technology'
+  | 'public'
+  | 'financial'
+  | 'media'
+  | 'foresight'
+  | 'stpolicy'
+  | 'amad'
   | 'bachelor_general';
 
 export type OnboardLevel = 'arshad' | 'phd' | 'bachelor';
@@ -23,26 +47,25 @@ export interface OnboardingResult {
   tracks: OnboardTrack[];
   examDate: string | null;
   level: OnboardLevel;
+  /** شناسهٔ درس‌هایی که کاربر در گام انتخاب درس برگزیده است (در تنظیمات قابل تغییر). */
+  selectedSubjectIds?: string[];
   /** ساعت یادآور روزانه که بعداً از تنظیمات هم قابل تغییر است. */
   reminder?: { enabled: boolean; timeLocal: string };
 }
 
-const ARSHAD_TRACKS: Array<{ id: OnboardTrack; title: string; hint: string }> = [
-  { id: 'business', title: 'مدیریت بازرگانی', hint: 'بازاریابی ضریب ۴ + تئوری، اقتصاد، OR، زبان' },
-  { id: 'industrial', title: 'مدیریت صنعتی', hint: 'تحقیق در عملیات ضریب ۳ + تولید، آمار، زبان' },
-  { id: 'technology', title: 'مدیریت تکنولوژی', hint: 'تئوری و زبان ضریب ۳ + اقتصاد، OR' },
-  { id: 'public', title: 'مدیریت دولتی', hint: 'نظریه‌های دولتی و خط‌مشی‌گذاری + حقوق اداری' },
-  { id: 'financial', title: 'مدیریت مالی', hint: 'ریسک و سرمایه‌گذاری + بازارهای مالی (بستهٔ ۸)' },
-  { id: 'media', title: 'مدیریت رسانه و اطلاعات', hint: 'MIS پیشرفته + مدیریت دانش (بستهٔ ۶)' },
-  { id: 'foresight', title: 'آینده‌پژوهی', hint: 'نظریه‌ها و روش‌های آینده‌پژوهی + نوآوری' },
-  { id: 'stpolicy', title: 'سیاست‌گذاری علم و فناوری', hint: 'سیاست‌گذاری علم + مدیریت فناوری' },
-  { id: 'amad', title: 'مدیریت آماد و پشتیبانی', hint: 'ارتباط و رفتار سازمانی + استراتژیک (بستهٔ ۹)' },
-];
+function toCatalogLevelId(level: OnboardLevel): CatalogLevelId {
+  if (level === 'phd') return 'doctorate';
+  if (level === 'bachelor') return 'bachelor';
+  return 'master';
+}
 
-export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => void }> = ({ onComplete }) => {
+export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => void }> = ({
+  onComplete,
+}) => {
   const [step, setStep] = useState<1 | 2 | 3 | 4>(1);
   const [level, setLevel] = useState<OnboardLevel | null>(null);
   const [selected, setSelected] = useState<Set<OnboardTrack>>(new Set());
+  const [selectedSubjects, setSelectedSubjects] = useState<Set<string>>(new Set());
   const [examDate, setExamDate] = useState<string>('');
   const [jalaliYear, setJalaliYear] = useState<string>('');
   const [jalaliMonth, setJalaliMonth] = useState<string>('');
@@ -51,31 +74,11 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
   const [reminderEnabled, setReminderEnabled] = useState<boolean>(true);
   const [reminderTime, setReminderTime] = useState<string>('21:00');
   const [reminderError, setReminderError] = useState<string>('');
-  const applyJalali = () => {
-    const jy = Number(jalaliYear), jm = Number(jalaliMonth), jd = Number(jalaliDay);
-    const iso = jalaliToIso(jy, jm, jd);
-    if (iso) { setExamDate(iso); setJalaliError(''); }
-    else setJalaliError('تاریخ شمسی معتبر نیست.');
-  };
-  const syncFromDateInput = (iso: string) => {
-    setExamDate(iso);
-    if (iso) {
-      const p = gregorianToJalaliFromIso(iso);
-      if (p) { setJalaliYear(String(p.jy)); setJalaliMonth(String(p.jm)); setJalaliDay(String(p.jd)); }
-    } else { setJalaliYear(''); setJalaliMonth(''); setJalaliDay(''); setJalaliError(''); }
-  };
 
-  const toggle = (id: OnboardTrack) => {
-    setSelected((prev) => {
-      const next = new Set(prev);
-      if (next.has(id)) {
-        if (next.size > 1) next.delete(id); // حداقل یک گرایش
-      } else {
-        next.add(id);
-      }
-      return next;
-    });
-  };
+  const availableMajors = useMemo(
+    () => (level ? getMajorsByLevel(toCatalogLevelId(level)) : []),
+    [level],
+  );
 
   const tracks: OnboardTrack[] =
     level === 'phd'
@@ -87,16 +90,91 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
           : [];
   const primary: OnboardTrack = tracks[0] ?? 'business';
 
+  const availableSubjects = useMemo(
+    () => getSubjectsForMajors(tracks),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [level, tracks.join(',')],
+  );
+
+  const applyJalali = () => {
+    const jy = Number(jalaliYear);
+    const jm = Number(jalaliMonth);
+    const jd = Number(jalaliDay);
+    const iso = jalaliToIso(jy, jm, jd);
+    if (iso) {
+      setExamDate(iso);
+      setJalaliError('');
+    } else {
+      setJalaliError('تاریخ شمسی معتبر نیست.');
+    }
+  };
+
+  const syncFromDateInput = (iso: string) => {
+    setExamDate(iso);
+    if (iso) {
+      const p = gregorianToJalaliFromIso(iso);
+      if (p) {
+        setJalaliYear(String(p.jy));
+        setJalaliMonth(String(p.jm));
+        setJalaliDay(String(p.jd));
+      }
+    } else {
+      setJalaliYear('');
+      setJalaliMonth('');
+      setJalaliDay('');
+      setJalaliError('');
+    }
+  };
+
+  const toggleTrack = (id: OnboardTrack) => {
+    setSelected((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) {
+        if (next.size > 1) next.delete(id);
+      } else {
+        next.add(id);
+      }
+      return next;
+    });
+  };
+
+  const goToSubjectsStep = () => {
+    const nextSubjects = getSubjectsForMajors(tracks);
+    if (nextSubjects.length > 0) {
+      setSelectedSubjects(new Set(nextSubjects.map((s) => s.id)));
+    } else {
+      setSelectedSubjects(new Set());
+    }
+    setStep(3);
+  };
+
+  const toggleSubject = (id: string) => {
+    setSelectedSubjects((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) {
+        if (next.size > 1) next.delete(id);
+      } else {
+        next.add(id);
+      }
+      return next;
+    });
+  };
+
   const finish = () => {
     if (!isValidTime(reminderTime)) {
       setReminderError('ساعت را به شکل ساعت و دقیقه انتخاب کنید.');
       return;
     }
+    const subjectIds =
+      selectedSubjects.size > 0
+        ? [...selectedSubjects]
+        : availableSubjects.map((s) => s.id);
     onComplete({
       track: primary,
       tracks,
       examDate: examDate || null,
       level: level ?? 'arshad',
+      selectedSubjectIds: subjectIds,
       reminder: { enabled: reminderEnabled, timeLocal: reminderTime },
     });
   };
@@ -110,270 +188,337 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
         if (l === 'arshad') setSelected(new Set(['business']));
         setStep(2);
       }}
-      className="text-right px-5 py-5 rounded-2xl border border-slate-700 bg-slate-800/60 text-slate-100 transition-all cursor-pointer hover:border-blue-400"
+      className="w-full min-h-[48px] rounded-2xl border border-slate-700 bg-slate-800/70 px-5 py-4 text-start text-slate-100 transition-colors cursor-pointer hover:border-[var(--brand-border)]"
     >
-      <div className="text-base font-extrabold">{title}</div>
-      <div className="text-[11px] text-slate-400 mt-1 leading-5">{hint}</div>
-      <div className="flex items-center gap-1 text-[11px] text-blue-300 mt-2">
-        انتخاب <ChevronRight className="w-3.5 h-3.5" />
+      <div className="text-base font-bold">{title}</div>
+      <div className="mt-1 text-xs leading-6 text-slate-400">{hint}</div>
+      <div className="mt-2 flex items-center gap-1 text-xs font-medium text-[var(--brand)]">
+        انتخاب <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
       </div>
     </button>
   );
 
   return (
-    <div className="fixed inset-0 z-[120] flex items-center justify-center bg-slate-950/70 backdrop-blur-sm p-4">
-      <div className="w-full max-w-md rounded-3xl border border-white/10 bg-slate-900 shadow-2xl overflow-hidden">
-        <div className="px-6 pt-6 pb-4 bg-gradient-to-l from-blue-900/40 to-slate-900">
-          <div className="flex items-center gap-2 text-blue-300 text-xs font-bold mb-1">
-            <Sparkles className="w-4 h-4" />
-            <span>خوش آمدید — فقط ۲۰ ثانیه</span>
+    <div className="fixed inset-0 z-[120] flex items-center justify-center bg-slate-950/75 p-4">
+      <div className="max-h-[90vh] w-full max-w-md overflow-y-auto rounded-2xl border border-slate-800 bg-slate-900">
+        <div className="border-b border-slate-800 px-6 pb-4 pt-6">
+          <div className="mb-1 flex items-center gap-2 text-xs font-bold text-[var(--brand)]">
+            <Sparkles className="h-4 w-4" aria-hidden="true" />
+            <span>خوش آمدید — تنظیم مسیر مطالعه</span>
           </div>
-          <h2 className="text-lg font-extrabold text-white leading-7">
+          <h2 className="text-lg font-bold leading-7 text-white">
             {step === 1 && 'مقطع هدف شما چیست؟'}
-            {step === 2 && 'گرایش‌های هدف — چند انتخاب مجاز است'}
-            {step === 3 && 'تاریخ آزمون (اختیاری — قابل تغییر بعداً)'}
-            {step === 4 && 'ساعت یادآوری روزانه'}
+            {step === 2 && 'رشته و گرایش خود را انتخاب کنید'}
+            {step === 3 && 'درس‌های موردنظر خود را انتخاب کنید'}
+            {step === 4 && 'تاریخ آزمون و ساعت یادآوری روزانه'}
           </h2>
-          <div className="flex gap-1.5 mt-3" dir="ltr">
+          <div className="mt-3 flex gap-1.5" dir="ltr">
             {[1, 2, 3, 4].map((s) => (
               <div
                 key={s}
-                className={`h-1 rounded-full flex-1 transition-all ${s <= step ? 'bg-blue-500' : 'bg-slate-700'}`}
+                className={`h-1 flex-1 rounded-full transition-colors ${
+                  s <= step ? 'bg-[var(--brand)]' : 'bg-slate-700'
+                }`}
               />
             ))}
           </div>
         </div>
 
         {step === 1 && (
-          <div className="p-5 space-y-3">
+          <div className="space-y-3 p-5">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
-              <GraduationCap className="w-4 h-4 text-blue-400" />
+              <GraduationCap className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
               در چه مقطعی شرکت می‌کنید؟
             </div>
-            {levelButton('arshad', 'کارشناسی ارشد (کد ۱۱۴۲)', 'گرایش‌های بازرگانی، صنعتی، دولتی، مالی، رسانه، تکنولوژی، آینده‌پژوهی، سیاست‌گذاری و آماد')}
-            {levelButton('phd', 'دکتری تخصصی مدیریت (کد ۲۱۶۲)', 'مبانی سازمان، تئوری‌ها، روش تحقیق، آمار، زبان — مسیر دکتری شامل پوشش کامل مباحث ارشد (پیش‌نیاز) هم می‌شود')}
-            {levelButton('bachelor', 'کارشناسی (مسیر مطالعه)', 'دفترچه/بانک سؤال کارشناسی در مخزن نیست؛ این گزینه فقط مسیر مطالعه و برنامه‌ریزی را فعال می‌کند و آزمون شبیه‌سازی یا کارنامهٔ کارشناسی نمی‌سازد.')}
+            {levelButton(
+              'arshad',
+              'کارشناسی ارشد (کد ۱۱۴۲)',
+              'گرایش‌های بازرگانی، صنعتی، دولتی، مالی، رسانه، تکنولوژی، آینده‌پژوهی، سیاست‌گذاری و آماد',
+            )}
+            {levelButton(
+              'phd',
+              'دکتری تخصصی مدیریت (کد ۲۱۶۲)',
+              'مبانی سازمان، تئوری‌ها، روش تحقیق، آمار، زبان — مسیر دکتری شامل پوشش کامل مباحث ارشد (پیش‌نیاز) هم می‌شود',
+            )}
+            {levelButton(
+              'bachelor',
+              'کارشناسی (مسیر مطالعه)',
+              'دفترچه و بانک سؤال کارشناسی هنوز در مخزن نیست؛ این گزینه فقط مسیر مطالعه و برنامه‌ریزی را فعال می‌کند.',
+            )}
           </div>
         )}
 
         {step === 2 && level === 'arshad' && (
-          <div className="p-5 space-y-3">
+          <div className="space-y-3 p-5">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
-              <GraduationCap className="w-4 h-4 text-blue-400" />
+              <GraduationCap className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
               ارشد — گرایش(های) هدف شما؟
             </div>
             <div className="grid grid-cols-1 gap-2">
-              {ARSHAD_TRACKS.map((t) => {
-                const active = selected.has(t.id);
+              {availableMajors.map((major) => {
+                const trackId = major.id as OnboardTrack;
+                const active = selected.has(trackId);
                 return (
                   <button
-                    key={t.id}
+                    key={major.id}
                     type="button"
-                    onClick={() => toggle(t.id)}
-                    className={`text-right px-4 py-3 rounded-2xl border transition-all cursor-pointer flex items-start gap-3 ${
+                    onClick={() => toggleTrack(trackId)}
+                    className={`flex min-h-[48px] items-start gap-3 rounded-2xl border px-4 py-3 text-start transition-colors cursor-pointer ${
                       active
-                        ? 'bg-blue-600/20 border-blue-500 text-white'
-                        : 'bg-slate-800/60 border-slate-700 text-slate-200 hover:border-blue-400'
+                        ? 'border-[var(--brand)] bg-[var(--brand-soft)] text-white'
+                        : 'border-slate-700 bg-slate-800/60 text-slate-200 hover:border-[var(--brand-border)]'
                     }`}
                   >
-                    {active
-                      ? <CheckSquare className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
-                      : <Square className="w-5 h-5 text-slate-500 shrink-0 mt-0.5" />
-                    }
+                    {active ? (
+                      <CheckSquare className="mt-0.5 h-5 w-5 shrink-0 text-[var(--brand)]" aria-hidden="true" />
+                    ) : (
+                      <Square className="mt-0.5 h-5 w-5 shrink-0 text-slate-500" aria-hidden="true" />
+                    )}
                     <div>
-                      <div className="text-sm font-bold">{t.title}</div>
-                      <div className="text-[11px] text-slate-400 mt-0.5">{t.hint}</div>
+                      <div className="text-sm font-bold">{major.titleFa}</div>
+                      <div className="mt-0.5 text-xs text-slate-400">{major.hintFa}</div>
                     </div>
                   </button>
                 );
               })}
             </div>
-            {selected.size > 1 && (
-              <p className="rounded-xl bg-amber-500/10 border border-amber-500/30 px-3 py-2 text-[11px] leading-5 text-amber-200">
-                انتخاب چند گرایش مجاز است — درس‌های مشترک یک‌بار خوانده می‌شوند و دروس اختصاصی هر گرایش با ضریب خودش وارد برنامه می‌شود.
-              </p>
-            )}
             <div className="flex items-center justify-between gap-2 pt-1">
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="px-3 py-2 rounded-xl text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+                className="min-h-[44px] rounded-xl px-3 text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
               >
                 تغییر مقطع
               </button>
               <button
                 type="button"
-                onClick={() => setStep(3)}
+                onClick={goToSubjectsStep}
                 disabled={selected.size === 0}
-                className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white text-sm font-extrabold cursor-pointer"
+                className="flex min-h-[44px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] disabled:opacity-40 cursor-pointer"
               >
                 ادامه
-                <ArrowLeft className="w-4 h-4" />
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           </div>
         )}
 
         {step === 2 && level === 'bachelor' && (
-          <div className="p-5 space-y-3">
+          <div className="space-y-3 p-5">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
-              <GraduationCap className="w-4 h-4 text-blue-400" />
+              <GraduationCap className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
               کارشناسی — مسیر مطالعه
             </div>
-            <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 px-4 py-4 text-sm text-slate-100 leading-6">
+            <div className="rounded-2xl border border-amber-500/40 bg-amber-500/10 px-4 py-4 text-sm leading-7 text-slate-100">
               برای کارشناسی هیچ دفترچهٔ رسمی، بانک سؤال یا محتوای درسی در این مخزن ثبت نشده است. این انتخاب فقط برنامه‌ریزی و مسیر مطالعه را فعال می‌کند؛ آزمون شبیه‌سازی، کارنامه و کلید پاسخ برای این مقطع ساخته نمی‌شود.
             </div>
-            <p className="text-[11px] leading-5 text-slate-400">
-              هر زمان محتوای کارشناسی اضافه شد، می‌توانید از تنظیمات همین مقطع را تغییر دهید. انتخاب فعلی سابقه‌های ارشد/دکتری شما را پاک نمی‌کند.
-            </p>
             <div className="flex items-center justify-between gap-2 pt-1">
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="px-3 py-2 rounded-xl text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+                className="min-h-[44px] rounded-xl px-3 text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
               >
                 تغییر مقطع
               </button>
               <button
                 type="button"
-                onClick={() => setStep(3)}
-                className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-extrabold cursor-pointer"
+                onClick={goToSubjectsStep}
+                className="flex min-h-[44px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] cursor-pointer"
               >
                 ادامه
-                <ArrowLeft className="w-4 h-4" />
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           </div>
         )}
 
         {step === 2 && level === 'phd' && (
-          <div className="p-5 space-y-3">
+          <div className="space-y-3 p-5">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
-              <GraduationCap className="w-4 h-4 text-blue-400" />
+              <GraduationCap className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
               دکتری تخصصی مدیریت
             </div>
-            <div className="rounded-2xl border border-blue-500/40 bg-blue-600/10 px-4 py-4 text-sm text-slate-100 leading-6">
-              <div className="font-bold mb-1">مجموعه مدیریت — همه گرایش‌ها (کد ۲۱۶۲)</div>
-              آزمون دکتری همهٔ گرایش‌ها زیر یک مجموعه برگزار می‌شود؛ برنامهٔ شما همهٔ درس‌ها را با ضریب رسمی پوشش می‌دهد.
+            <div className="rounded-2xl border border-[var(--brand-border)] bg-[var(--brand-soft)] px-4 py-4 text-sm leading-7 text-slate-100">
+              <div className="mb-1 font-bold">مجموعه مدیریت — همه گرایش‌ها (کد ۲۱۶۲)</div>
+              آزمون دکتری همهٔ گرایش‌ها زیر یک مجموعه برگزار می‌شود؛ در گام بعد می‌توانید درس‌هایی را که می‌خواهید روی آن‌ها تمرکز کنید انتخاب کنید.
             </div>
-            <p className="rounded-xl bg-amber-500/10 border border-amber-500/30 px-3 py-2 text-[11px] leading-5 text-amber-200">
-              مسیر دکتری شامل پوشش کامل مباحث ارشد (پیش‌نیاز) هم می‌شود.
-            </p>
             <div className="flex items-center justify-between gap-2 pt-1">
               <button
                 type="button"
                 onClick={() => setStep(1)}
-                className="px-3 py-2 rounded-xl text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+                className="min-h-[44px] rounded-xl px-3 text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
               >
                 تغییر مقطع
               </button>
               <button
                 type="button"
-                onClick={() => setStep(3)}
-                className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-extrabold cursor-pointer"
+                onClick={goToSubjectsStep}
+                className="flex min-h-[44px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] cursor-pointer"
               >
                 ادامه
-                <ArrowLeft className="w-4 h-4" />
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           </div>
         )}
 
         {step === 3 && (
-          <div className="p-5 space-y-4">
+          <div className="space-y-3 p-5">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
-              <CalendarDays className="w-4 h-4 text-blue-400" />
-              تاریخ آزمون (اختیاری — قابل تغییر بعداً)
+              <BookOpen className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
+              درس‌های مرتبط با رشتهٔ انتخابی شما
             </div>
-            <p className="text-xs text-slate-400 leading-5">
-              روز شمار تا آزمون بالای صفحه می‌ماند. اگر هنوز تاریخ را نمی‌دانید، خالی بگذارید.
+            <p className="text-xs leading-6 text-slate-400">
+              درس‌هایی را که الان می‌خواهید بخوانید انتخاب کنید. هر زمان خواستید از بخش تنظیمات می‌توانید درس اضافه یا حذف کنید.
             </p>
-            <input
-              type="date"
-              value={examDate}
-              onChange={(e) => syncFromDateInput(e.target.value)}
-              className="w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2.5 text-slate-100 text-sm"
-              dir="ltr"
-            />
-            <div className="grid grid-cols-3 gap-2" dir="ltr">
-              <input inputMode="numeric" placeholder="1404" value={jalaliYear} onChange={(e) => setJalaliYear(e.target.value)} className="rounded-xl bg-slate-800 border border-slate-700 px-3 py-2.5 text-slate-100 text-sm" />
-              <input inputMode="numeric" placeholder="12" value={jalaliMonth} onChange={(e) => setJalaliMonth(e.target.value)} className="rounded-xl bg-slate-800 border border-slate-700 px-3 py-2.5 text-slate-100 text-sm" />
-              <input inputMode="numeric" placeholder="29" value={jalaliDay} onChange={(e) => setJalaliDay(e.target.value)} className="rounded-xl bg-slate-800 border border-slate-700 px-3 py-2.5 text-slate-100 text-sm" />
-            </div>
-            <button type="button" onClick={applyJalali} className="w-full rounded-xl border border-slate-600 px-3 py-2 text-xs text-slate-200 cursor-pointer">اعمال تاریخ شمسی</button>
-            {jalaliError && <p className="text-xs text-red-400">{jalaliError}</p>}
-            {examDate && <p className="text-xs text-slate-400">تاریخ انتخاب‌شده (شمسی): {formatJalaliFa(examDate)}</p>}
+            {availableSubjects.length === 0 ? (
+              <p className="rounded-xl border border-slate-700 bg-slate-800/60 px-3 py-3 text-xs leading-6 text-slate-300">
+                هنوز درس فعالی برای این مقطع در کاتالوگ ثبت نشده است؛ پس از افزودن محتوا می‌توانید از تنظیمات انتخاب کنید.
+              </p>
+            ) : (
+              <div className="grid grid-cols-1 gap-2">
+                {availableSubjects.map((subject) => {
+                  const active = selectedSubjects.has(subject.id);
+                  return (
+                    <Switch
+                      key={subject.id}
+                      checked={active}
+                      onChange={() => toggleSubject(subject.id)}
+                      label={subject.titleFa}
+                      description={active ? 'در برنامهٔ شروع قرار گرفت' : 'برای افزودن روشن کنید'}
+                      leading={
+                        <span
+                          className="h-2.5 w-2.5 rounded-full"
+                          style={{ backgroundColor: subject.hue }}
+                          aria-hidden="true"
+                        />
+                      }
+                    />
+                  );
+                })}
+              </div>
+            )}
             <div className="flex items-center justify-between gap-2 pt-1">
               <button
                 type="button"
                 onClick={() => setStep(2)}
-                className="px-3 py-2 rounded-xl text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+                className="min-h-[44px] rounded-xl px-3 text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
               >
-                تغییر گرایش
+                تغییر رشته
               </button>
               <button
                 type="button"
                 onClick={() => setStep(4)}
-                className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-extrabold cursor-pointer shadow-lg shadow-blue-600/20"
+                className="flex min-h-[44px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] cursor-pointer"
               >
-                ادامه
-                <ArrowLeft className="w-4 h-4" />
+                ادامه ({availableSubjects.length > 0 ? toFaDigits(selectedSubjects.size) : 'رد شدن'})
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           </div>
         )}
 
         {step === 4 && (
-          <div className="p-5 space-y-4">
-            <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
-              <Bell className="w-4 h-4 text-blue-400" />
-              یادآوری روزانهٔ ربات
-            </div>
-            <p className="text-xs text-slate-400 leading-5">
-              هر روز در ساعتی که انتخاب می‌کنید، ربات تلگرام یک پیام یادآور برای مطالعه می‌فرستد. همین ساعت را بعداً از تنظیمات هم می‌توانید عوض کنید.
-            </p>
-            <label className="block text-xs font-bold text-slate-300">
-              ساعت یادآوری
+          <div className="space-y-4 p-5">
+            <div className="space-y-2">
+              <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
+                <CalendarDays className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
+                تاریخ آزمون (اختیاری)
+              </div>
               <input
-                type="time"
-                step={900}
-                aria-label="ساعت یادآوری"
-                value={reminderTime}
-                onChange={(event) => {
-                  setReminderTime(event.target.value);
-                  setReminderError('');
-                }}
+                type="date"
+                value={examDate}
+                onChange={(e) => syncFromDateInput(e.target.value)}
+                className="w-full rounded-xl border border-slate-700 bg-slate-800 px-3 py-2.5 text-sm text-slate-100"
                 dir="ltr"
-                className="mt-1 w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2.5 text-slate-100 text-sm"
               />
-            </label>
-            <button
-              type="button"
-              onClick={() => setReminderEnabled((value) => !value)}
-              className={`min-h-[44px] w-full rounded-xl border px-3 text-xs font-bold cursor-pointer ${
-                reminderEnabled
-                  ? 'border-blue-500 bg-blue-600/20 text-white'
-                  : 'border-slate-700 bg-slate-800/60 text-slate-300'
-              }`}
-            >
-              {reminderEnabled ? 'یادآور روزانه روشن است' : 'یادآور روزانه خاموش است'}
-            </button>
-            {reminderError && <p className="text-xs text-red-400">{reminderError}</p>}
+              <div className="grid grid-cols-3 gap-2" dir="ltr">
+                <input
+                  inputMode="numeric"
+                  placeholder="1405"
+                  value={jalaliYear}
+                  onChange={(e) => setJalaliYear(e.target.value)}
+                  className="rounded-xl border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-slate-100"
+                />
+                <input
+                  inputMode="numeric"
+                  placeholder="12"
+                  value={jalaliMonth}
+                  onChange={(e) => setJalaliMonth(e.target.value)}
+                  className="rounded-xl border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-slate-100"
+                />
+                <input
+                  inputMode="numeric"
+                  placeholder="29"
+                  value={jalaliDay}
+                  onChange={(e) => setJalaliDay(e.target.value)}
+                  className="rounded-xl border border-slate-700 bg-slate-800 px-3 py-2 text-sm text-slate-100"
+                />
+              </div>
+              <button
+                type="button"
+                onClick={applyJalali}
+                className="min-h-[40px] w-full rounded-xl border border-slate-600 px-3 text-xs text-slate-200 cursor-pointer"
+              >
+                اعمال تاریخ شمسی
+              </button>
+              {jalaliError && <p className="text-xs text-rose-400">{jalaliError}</p>}
+              {examDate && (
+                <p className="text-xs text-slate-400">
+                  تاریخ انتخاب‌شده (شمسی): {formatJalaliFa(examDate)}
+                </p>
+              )}
+            </div>
+
+            <div className="space-y-2 border-t border-slate-800 pt-4">
+              <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
+                <Bell className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
+                ساعت یادآوری روزانه
+              </div>
+              <label className="block text-xs font-bold text-slate-300">
+                ساعت یادآوری
+                <input
+                  type="time"
+                  step={900}
+                  aria-label="ساعت یادآوری"
+                  value={reminderTime}
+                  onChange={(event) => {
+                    setReminderTime(event.target.value);
+                    setReminderError('');
+                  }}
+                  dir="ltr"
+                  className="mt-1 w-full rounded-xl border border-slate-700 bg-slate-800 px-3 py-2.5 text-sm text-slate-100"
+                />
+              </label>
+              <button
+                type="button"
+                onClick={() => setReminderEnabled((value) => !value)}
+                className={`min-h-[44px] w-full rounded-xl border px-3 text-xs font-bold cursor-pointer ${
+                  reminderEnabled
+                    ? 'border-[var(--brand)] bg-[var(--brand-soft)] text-white'
+                    : 'border-slate-700 bg-slate-800/60 text-slate-300'
+                }`}
+              >
+                {reminderEnabled ? 'یادآور روزانه روشن است' : 'یادآور روزانه خاموش است'}
+              </button>
+              {reminderError && <p className="text-xs text-rose-400">{reminderError}</p>}
+            </div>
+
             <div className="flex items-center justify-between gap-2 pt-1">
               <button
                 type="button"
                 onClick={() => setStep(3)}
-                className="px-3 py-2 rounded-xl text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+                className="min-h-[44px] rounded-xl px-3 text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
               >
-                تغییر تاریخ آزمون
+                بازگشت به درس‌ها
               </button>
               <button
                 type="button"
                 onClick={finish}
-                className="flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-extrabold cursor-pointer shadow-lg shadow-blue-600/20"
+                className="flex min-h-[48px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] cursor-pointer"
               >
                 شروع کنیم
-                <ArrowLeft className="w-4 h-4" />
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
           </div>

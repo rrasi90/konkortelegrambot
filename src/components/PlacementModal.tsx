@@ -71,18 +71,18 @@ export const PlacementModal: React.FC<PlacementModalProps> = ({
 
   return (
     <div className="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
-      <div className="w-full max-w-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-xl space-y-5 my-8">
-        <div className="flex items-center justify-between gap-4 pb-3 border-b border-slate-200 dark:border-slate-800">
+      <div className="glass w-full max-w-2xl p-6 space-y-5 my-8">
+        <div className="flex items-center justify-between gap-4 pb-3 border-b border-[var(--border)]">
           <div className="flex items-center gap-2">
-            <Sparkles className="w-5 h-5 text-blue-500" />
-            <h3 className="text-base font-bold text-slate-900 dark:text-white">
+            <Sparkles className="w-5 h-5 text-[var(--brand)]" />
+            <h3 className="text-base font-bold text-[var(--text)]">
               تعیین سطح سریع (سؤالات کلیدی کنکور)
             </h3>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white transition-colors cursor-pointer"
+            className="p-1.5 rounded-lg text-[var(--text-3)] hover:text-[var(--text)] transition-colors cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -90,16 +90,16 @@ export const PlacementModal: React.FC<PlacementModalProps> = ({
 
         {!finalDeltas && currentQ ? (
           <div className="space-y-4">
-            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-2)]">
               <span>
                 سؤال {step + 1} از {questions.length} · {currentNode?.course} ({currentNode?.topic})
               </span>
-              <span className="text-blue-600 dark:text-blue-400 font-medium">
+              <span className="text-[var(--brand)] font-medium">
                 منبع: {currentQ.sourceReference || currentNode?.sourceBookCitation}
               </span>
             </div>
 
-            <div className="text-sm font-medium text-slate-900 dark:text-slate-100 leading-7 bg-slate-50 dark:bg-slate-800/50 p-4 rounded-xl border border-slate-200/70 dark:border-slate-800">
+            <div className="glass-subcard text-sm font-medium text-[var(--text)] leading-7 p-4">
               <MathText text={currentQ.text} />
             </div>
 
@@ -109,9 +109,9 @@ export const PlacementModal: React.FC<PlacementModalProps> = ({
                   key={idx}
                   type="button"
                   onClick={() => handleSelect(idx)}
-                  className="w-full text-right p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-blue-500 dark:hover:border-blue-400 hover:bg-blue-50/30 dark:hover:bg-blue-950/30 text-xs font-medium text-slate-800 dark:text-slate-200 transition-all flex items-center gap-3 cursor-pointer"
+                  className="glass-subcard w-full text-right p-3.5 hover:border-[var(--brand-border)] hover:bg-[var(--brand-soft)] text-xs font-medium text-[var(--text)] transition-all flex items-center gap-3 cursor-pointer"
                 >
-                  <span className="w-6 h-6 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-bold flex items-center justify-center shrink-0 tabular-nums">
+                  <span className="w-6 h-6 rounded-lg bg-[var(--surface-2)] text-[var(--text-2)] font-bold flex items-center justify-center shrink-0 tabular-nums">
                     {idx + 1}
                   </span>
                   <span className="leading-6">
@@ -182,7 +182,7 @@ export const PlacementModal: React.FC<PlacementModalProps> = ({
               <button
                 type="button"
                 onClick={onClose}
-                className="px-6 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-2 transition-colors cursor-pointer"
+                className="cta px-6 py-2.5 text-xs font-bold flex items-center gap-2 cursor-pointer"
               >
                 <span>مشاهده برنامه شخصی در میز کار</span>
                 <ArrowLeft className="w-4 h-4" />

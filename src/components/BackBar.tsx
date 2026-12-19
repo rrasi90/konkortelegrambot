@@ -14,7 +14,7 @@ export const BackBar: React.FC<{
   <button
     type="button"
     onClick={onBack}
-    className={`mb-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-200/70 dark:bg-slate-800/70 border border-slate-300 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-300/70 dark:hover:bg-slate-700 active:scale-95 transition-all cursor-pointer ${className}`}
+    className={`mb-3 inline-flex min-h-[44px] items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[var(--surface-2)]/80 border border-[var(--border-strong)] text-xs font-bold text-[var(--text)] hover:border-[var(--brand-border)] hover:text-[var(--brand)] active:scale-95 transition-all cursor-pointer ${className}`}
   >
     <ArrowRight className="w-3.5 h-3.5" />
     {label}

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { toFaDigits } from '../utils/persianDigits';
 import { studyPlanFocusLabel, type StudyPlan } from '../lib/studyPlan';
 import { CalendarDays, Clock3, RefreshCcw, ShieldAlert } from 'lucide-react';
+import { RangeSlider } from './ui/range-slider';
 
 interface StudyPlanCardProps {
   plan: StudyPlan;
@@ -78,21 +79,20 @@ export const StudyPlanCard: React.FC<StudyPlanCardProps> = ({ plan, dailyMinutes
       </p>
 
       <div className="space-y-2 border-t border-[var(--card-outline)] pt-3">
-        <label className="flex items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-300">
-          <span>ظرفیت روزانه (دقیقه)</span>
-          <input
-            type="number"
-            min={5}
-            max={720}
-            step={5}
-            value={nextMinutes}
-            onChange={(event) => {
-              setNextMinutes(Math.max(5, Math.min(720, Number(event.target.value) || 5)));
-              setConfirmOpen(false);
-            }}
-            className="field-input w-24 text-center tabular-nums"
-          />
-        </label>
+        <RangeSlider
+          label="ظرفیت روزانه"
+          value={Math.max(15, Math.min(240, nextMinutes))}
+          min={15}
+          max={240}
+          step={5}
+          valueLabel={`${toFaDigits(nextMinutes)} دقیقه`}
+          startIcon="clock"
+          endIcon="gauge"
+          onChange={(val) => {
+            setNextMinutes(val);
+            setConfirmOpen(false);
+          }}
+        />
         {!confirmOpen ? (
           <button
             type="button"

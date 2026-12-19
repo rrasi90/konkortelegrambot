@@ -318,7 +318,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
       <div className="flex flex-wrap items-start justify-between gap-4 pb-4 border-b border-slate-200/60 dark:border-slate-800/80">
         <div className="space-y-1">
           <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-            <span className="font-bold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
+            <span className="font-bold text-[var(--brand)] flex items-center gap-1.5">
               <Activity className="w-3.5 h-3.5" />
               <span>تحلیل ۳۰ روزه سرعت یادگیری (Learning Velocity)</span>
             </span>
@@ -404,7 +404,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
                 onClick={() => setSelectedTrack(item.id as 'all' | TrackId)}
                 className={`px-2.5 py-1 rounded-lg font-medium transition-colors cursor-pointer whitespace-nowrap ${
                   active
-                    ? 'bg-blue-600 text-white font-bold'
+                    ? 'bg-[var(--brand)] text-[var(--brand-ink)] font-bold'
                     : 'glass-subcard text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
@@ -416,7 +416,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
 
         <div className="flex items-center gap-4 text-[11px] text-slate-500 dark:text-slate-400 tabular-nums">
           <span className="flex items-center gap-1.5">
-            <span className="w-2.5 h-2.5 rounded-xs bg-blue-600 inline-block" />
+            <span className="w-2.5 h-2.5 rounded-xs bg-[var(--brand)] inline-block" />
             <span>{viewMode === 'progression' ? 'تسلط شما (٪)' : 'شتاب روزانه (٪)'}</span>
           </span>
           <span className="flex items-center gap-1.5">
@@ -433,7 +433,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
         <div className="glass-subcard p-3.5 space-y-1">
           <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
             <span>تسلط فعلی مبحث</span>
-            <Target className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+            <Target className="w-3.5 h-3.5 text-[var(--brand)]" />
           </div>
           <div className="text-xl font-bold text-slate-900 dark:text-white font-mono tabular-nums">
             {velocitySummary.currentScore}٪
@@ -460,7 +460,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
         <div className="glass-subcard p-3.5 space-y-1">
           <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
             <span>بازده کل ۳۰ روزه</span>
-            <TrendingUp className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+            <TrendingUp className="w-3.5 h-3.5 text-[var(--brand)]" />
           </div>
           <div className="text-xl font-bold text-slate-900 dark:text-white font-mono tabular-nums">
             {velocitySummary.gain30d >= 0 ? '+' : ''}
@@ -532,7 +532,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
                         className="rounded-xl bg-slate-900/95 text-white p-3.5 shadow-xl border border-slate-700/80 text-xs space-y-2 min-w-[210px]"
                       >
                         <div className="flex items-center justify-between gap-3 pb-1.5 border-b border-slate-700/80">
-                          <span className="font-bold text-blue-300">{dataPoint.dayLabel}</span>
+                          <span className="font-bold text-[var(--brand)]">{dataPoint.dayLabel}</span>
                           <span className="text-[11px] text-slate-400 tabular-nums">
                             {dataPoint.dateLabel}
                           </span>
@@ -633,7 +633,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
                         className="rounded-xl bg-slate-900/95 text-white p-3.5 shadow-xl border border-slate-700/80 text-xs space-y-2 min-w-[210px]"
                       >
                         <div className="flex items-center justify-between gap-3 pb-1.5 border-b border-slate-700/80">
-                          <span className="font-bold text-blue-300">{dataPoint.dayLabel}</span>
+                          <span className="font-bold text-[var(--brand)]">{dataPoint.dayLabel}</span>
                           <span className="text-[11px] text-slate-400 tabular-nums">
                             {dataPoint.dateLabel}
                           </span>
@@ -641,7 +641,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
                         <div className="space-y-1 tabular-nums">
                           <div className="flex items-center justify-between gap-4">
                             <span className="text-slate-300">شتاب تسلط در این روز:</span>
-                            <span className="font-mono font-bold text-blue-400">
+                            <span className="font-mono font-bold text-[var(--brand)]">
                               +{dataPoint.dailyDelta}٪
                             </span>
                           </div>
@@ -702,7 +702,7 @@ export const MasteryVelocityChart: React.FC<MasteryVelocityChartProps> = ({
                 <button
                   type="button"
                   onClick={onStartDailySession}
-                  className="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold flex items-center gap-1.5 transition-colors cursor-pointer"
+                  className="cta px-3.5 py-1.5 font-bold flex items-center gap-1.5 cursor-pointer"
                 >
                   <Play className="w-3.5 h-3.5 fill-current" />
                   <span>ثبت اولین گام مطالعه</span>

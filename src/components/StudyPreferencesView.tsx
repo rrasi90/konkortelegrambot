@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Bell, CalendarDays, CheckCircle2, MessageSquare, Target, Clock3 } from 'lucide-react';
-import type { OnboardingResult, OnboardTrack } from './OnboardingModal';
+import { Bell, CalendarDays, CheckCircle2, MessageSquare, Pencil, Target, Clock3, Trash2 } from 'lucide-react';
+import type { OnboardingResult, OnboardLevel, OnboardTrack } from './OnboardingModal';
 import {
   CAPACITY_OPTIONS,
   REVIEW_CAP_OPTIONS,
@@ -12,6 +12,17 @@ import {
 } from '../utils/studySettings';
 import { loadReminderRemote, saveReminderRemote, sendAdminMessage, sendTestReminder } from '../lib/feedbackApi';
 import { AdminContentReportsView } from './AdminContentReportsView';
+import { getMajorsByLevel, type CatalogLevelId } from '../data/catalog';
+import { toFaDigits } from '../utils/persianDigits';
+import { RangeSlider } from './ui/range-slider';
+import { GlassSelect } from './ui/glass-select';
+import { Switch } from './ui/switch';
+
+function toCatalogLevelId(level: OnboardLevel): CatalogLevelId {
+  if (level === 'bachelor') return 'bachelor';
+  if (level === 'phd') return 'doctorate';
+  return 'master';
+}
 
 const ARSHAD_TRACKS: Array<{ id: OnboardTrack; title: string }> = [
   { id: 'business', title: 'مدیریت بازرگانی' },
@@ -33,13 +44,51 @@ function statusClass(ok: boolean): string {
     : 'border-rose-500/30 bg-rose-500/10 text-rose-700 dark:text-rose-300';
 }
 
-export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | null }> = ({ onboarding }) => {
-  const [settings, setSettings] = useState<StudySettings>(() => loadStudySettings());
+export interface StudyPreferencesViewProps {
+  onboarding: OnboardingResult | null;
+  onUpdateOnboarding?: (next: OnboardingResult) => void;
+  dailyMinutesOverride?: number;
+  onDailyMinutesChange?: (minutes: number) => void;
+  onDeleteAccount?: () => Promise<boolean> | boolean | void;
+}
+
+export const StudyPreferencesView: React.FC<StudyPreferencesViewProps> = ({
+  onboarding,
+  onUpdateOnboarding,
+  dailyMinutesOverride,
+  onDailyMinutesChange,
+  onDeleteAccount,
+}) => {
+  const [settings, setSettings] = useState<StudySettings>(() => {
+    const loaded = loadStudySettings();
+    return typeof dailyMinutesOverride === 'number' && dailyMinutesOverride > 0
+      ? { ...loaded, dailyMinutes: dailyMinutesOverride }
+      : loaded;
+  });
   const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(null);
   const [saving, setSaving] = useState(false);
   const [testing, setTesting] = useState(false);
   const [message, setMessage] = useState('');
   const [messageState, setMessageState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
+  const [editingPrimary, setEditingPrimary] = useState(false);
+  const [draftLevel, setDraftLevel] = useState<OnboardLevel>(onboarding?.level ?? 'arshad');
+  const [draftTrack, setDraftTrack] = useState<string>(onboarding?.track ?? 'business');
+  const [draftExamDate, setDraftExamDate] = useState<string>(onboarding?.examDate ?? '');
+  const [primarySavedNotice, setPrimarySavedNotice] = useState<string | null>(null);
+  const [deleteArmed, setDeleteArmed] = useState(false);
+  const [deleting, setDeleting] = useState(false);
+
+  useEffect(() => {
+    setDraftLevel(onboarding?.level ?? 'arshad');
+    setDraftTrack(onboarding?.track ?? (onboarding?.level === 'phd' ? 'phd_all' : 'business'));
+    setDraftExamDate(onboarding?.examDate ?? '');
+  }, [onboarding?.level, onboarding?.track, onboarding?.examDate]);
+
+  useEffect(() => {
+    if (typeof dailyMinutesOverride === 'number' && dailyMinutesOverride > 0) {
+      setSettings((prev) => (prev.dailyMinutes === dailyMinutesOverride ? prev : { ...prev, dailyMinutes: dailyMinutesOverride }));
+    }
+  }, [dailyMinutesOverride]);
 
   useEffect(() => {
     let cancelled = false;
@@ -111,20 +160,65 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
     }
   };
 
+  const draftMajors = getMajorsByLevel(toCatalogLevelId(draftLevel));
   const secondary = settings.secondaryGoal;
   const primaryLabel = onboarding?.level === 'phd'
     ? 'دکتری تخصصی'
     : onboarding?.level === 'bachelor'
-      ? 'کارشناسی (مسیر مطالعه)'
-      : (ARSHAD_TRACKS.find((track) => track.id === onboarding?.track)?.title ?? onboarding?.track ?? 'ثبت نشده');
+      ? (getMajorsByLevel('bachelor').find((m) => m.id === onboarding?.track)?.titleFa ?? 'کارشناسی (مسیر مطالعه)')
+      : (ARSHAD_TRACKS.find((track) => track.id === onboarding?.track)?.title
+        ?? getMajorsByLevel('master').find((m) => m.id === onboarding?.track)?.titleFa
+        ?? onboarding?.track
+        ?? 'ثبت نشده');
+
+  const handleSavePrimary = () => {
+    const validMajor = draftMajors.find((m) => m.id === draftTrack)?.id ?? draftMajors[0]?.id ?? null;
+    const resolvedTrack: OnboardTrack = draftLevel === 'bachelor'
+      ? ((validMajor ?? 'bachelor_general') as OnboardTrack)
+      : draftLevel === 'phd'
+        ? ((validMajor ?? 'phd_all') as OnboardTrack)
+        : ((validMajor ?? 'business') as OnboardTrack);
+    const sameGoal = onboarding?.level === draftLevel && onboarding?.track === resolvedTrack;
+    const next: OnboardingResult = {
+      level: draftLevel,
+      track: resolvedTrack,
+      tracks: [resolvedTrack],
+      examDate: draftExamDate.trim() ? draftExamDate.trim() : null,
+      selectedSubjectIds: sameGoal ? onboarding?.selectedSubjectIds : undefined,
+      reminder: onboarding?.reminder ?? {
+        enabled: settings.reminder.enabled,
+        timeLocal: settings.reminder.timeLocal,
+      },
+    };
+    onUpdateOnboarding?.(next);
+    setEditingPrimary(false);
+    setPrimarySavedNotice('هدف اصلی به‌روزرسانی شد. اگر مقطع یا گرایش تغییر کرده است، درس‌های خود را در بخش پایین بررسی کنید.');
+  };
 
   return (
     <div className="max-w-xl mx-auto space-y-4 my-4">
       <div className="panel p-4">
-        <h1 className="text-base font-extrabold text-slate-900 dark:text-white">هدف دوم و ظرفیت</h1>
-        <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-slate-400">
-          هدف اصلی از آنبوردینگ خوانده می‌شود. هدف دوم اختیاری است و فقط وقتی ظرفیت کافی باشد برنامهٔ کامل می‌گیرد.
-        </p>
+        <div className="flex items-start justify-between gap-2">
+          <div>
+            <h1 className="text-base font-extrabold text-slate-900 dark:text-white">هدف اصلی، هدف دوم و ظرفیت</h1>
+            <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-slate-400">
+              مقطع، گرایش و تاریخ آزمون اصلی همین‌جا قابل تغییر است. هدف دوم اختیاری است.
+            </p>
+          </div>
+          {onUpdateOnboarding && (
+            <button
+              type="button"
+              onClick={() => {
+                setPrimarySavedNotice(null);
+                setEditingPrimary((prev) => !prev);
+              }}
+              className="flex min-h-[44px] shrink-0 items-center gap-1.5 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper)] px-3 text-xs font-bold text-[var(--brand)] cursor-pointer"
+            >
+              <Pencil className="w-3.5 h-3.5" aria-hidden="true" />
+              {editingPrimary ? 'بستن' : 'ویرایش هدف اصلی'}
+            </button>
+          )}
+        </div>
         <div className="mt-3 rounded-[var(--card-radius-sm)] bg-[var(--paper)] px-3 py-2 text-xs leading-5 text-slate-600 dark:text-slate-300">
           هدف اصلی: {onboarding
             ? onboarding.level === 'phd'
@@ -135,59 +229,102 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
             : 'هنوز ثبت نشده'}
           {onboarding?.examDate ? ` · ${onboarding.examDate}` : ''}
         </div>
+        {editingPrimary && onUpdateOnboarding && (
+          <div className="mt-3 space-y-3 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <GlassSelect
+                label="مقطع اصلی"
+                ariaLabel="مقطع اصلی"
+                value={draftLevel}
+                options={[
+                  { value: 'bachelor', label: 'کارشناسی' },
+                  { value: 'arshad', label: 'کارشناسی ارشد' },
+                  { value: 'phd', label: 'دکتری تخصصی' },
+                ]}
+                onValueChange={(val) => {
+                  const nextLevel = val as OnboardLevel;
+                  setDraftLevel(nextLevel);
+                  const majors = getMajorsByLevel(toCatalogLevelId(nextLevel));
+                  setDraftTrack(majors[0]?.id ?? '');
+                }}
+              />
+              <GlassSelect
+                label="رشته یا گرایش"
+                ariaLabel="رشته یا گرایش"
+                value={draftTrack}
+                options={draftMajors.map((major) => ({ value: major.id, label: major.titleFa }))}
+                onValueChange={(val) => setDraftTrack(val)}
+              />
+            </div>
+            <label className="field-label">
+              تاریخ آزمون اصلی (اختیاری)
+              <input
+                aria-label="تاریخ آزمون اصلی"
+                type="date"
+                value={draftExamDate}
+                onChange={(event) => setDraftExamDate(event.target.value)}
+                dir="ltr"
+                className="field-input mt-1"
+              />
+            </label>
+            <p className="text-[11px] leading-5 text-amber-700 dark:text-amber-300">
+              با تغییر مقطع یا گرایش، فهرست درس‌های پیشنهادی در بخش انتخاب درس به‌روز می‌شود.
+            </p>
+            <button
+              type="button"
+              onClick={handleSavePrimary}
+              className="cta"
+            >
+              ذخیرهٔ هدف اصلی
+            </button>
+          </div>
+        )}
+        {primarySavedNotice && (
+          <div className={`mt-3 rounded-[var(--card-radius-sm)] border px-3 py-2 text-xs leading-5 ${statusClass(true)}`}>
+            {primarySavedNotice}
+          </div>
+        )}
       </div>
 
       <div className="panel p-4 space-y-3">
-        <div className="flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
-            <Target className="w-4 h-4 text-emerald-600" /> هدف دوم
-          </div>
-          <button
-            type="button"
-            onClick={() => update({ secondaryGoal: secondary ? null : { level: 'arshad', track: 'business', examDate: null, weeklyShare: 30 } })}
-            className={`min-h-[44px] rounded-full px-3 text-xs font-bold cursor-pointer ${secondary ? 'bg-[var(--brand)] text-white' : 'bg-[var(--paper)] text-slate-600 dark:text-slate-300'}`}
-          >
-            {secondary ? 'فعال' : 'خاموش'}
-          </button>
-        </div>
+        <Switch
+          checked={Boolean(secondary)}
+          onChange={(checked) => update({ secondaryGoal: checked ? { level: 'arshad', track: 'business', examDate: null, weeklyShare: 30 } : null })}
+          label="هدف دوم"
+          description={secondary ? 'فعال در برنامهٔ هفتگی' : 'خاموش'}
+          leading={<Target className="w-4 h-4 text-[var(--brand)]" aria-hidden="true" />}
+        />
         {secondary && (
           <div className="space-y-3">
             <div className="grid grid-cols-2 gap-2">
-              <label className="field-label">
-                مقطع
-                <select
-                  value={secondary.level}
-                  onChange={(event) => update({ secondaryGoal: { ...secondary, level: event.target.value as 'arshad' | 'phd' } })}
-                  className="field-input mt-1"
-                >
-                  <option value="arshad">کارشناسی ارشد</option>
-                  <option value="phd">دکتری</option>
-                </select>
-              </label>
-              <label className="field-label">
-                سهم هفتگی: {secondary.weeklyShare}٪
-                <input
-                  type="range"
-                  min={20}
-                  max={50}
-                  step={5}
-                  value={secondary.weeklyShare}
-                  onChange={(event) => update({ secondaryGoal: { ...secondary, weeklyShare: Number(event.target.value) } })}
-                  className="mt-2 w-full accent-[var(--brand)]"
-                />
-              </label>
+              <GlassSelect
+                label="مقطع"
+                value={secondary.level}
+                options={[
+                  { value: 'arshad', label: 'کارشناسی ارشد' },
+                  { value: 'phd', label: 'دکتری' },
+                ]}
+                onValueChange={(val) => update({ secondaryGoal: { ...secondary, level: val as 'arshad' | 'phd' } })}
+              />
+              <RangeSlider
+                label="سهم هفتگی"
+                value={secondary.weeklyShare}
+                min={20}
+                max={50}
+                step={5}
+                valueLabel={`${toFaDigits(secondary.weeklyShare)}٪`}
+                startIcon="moon"
+                endIcon="sun"
+                onChange={(nextShare) => update({ secondaryGoal: { ...secondary, weeklyShare: nextShare } })}
+              />
             </div>
             {secondary.level === 'arshad' && (
-              <label className="field-label">
-                گرایش
-                <select
-                  value={secondary.track}
-                  onChange={(event) => update({ secondaryGoal: { ...secondary, track: event.target.value } })}
-                  className="field-input mt-1"
-                >
-                  {ARSHAD_TRACKS.map((track) => <option key={track.id} value={track.id}>{track.title}</option>)}
-                </select>
-              </label>
+              <GlassSelect
+                label="گرایش"
+                value={secondary.track}
+                options={ARSHAD_TRACKS.map((track) => ({ value: track.id, label: track.title }))}
+                onValueChange={(val) => update({ secondaryGoal: { ...secondary, track: val } })}
+              />
             )}
             <label className="field-label">
               تاریخ آزمون هدف دوم (اختیاری)
@@ -204,68 +341,75 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
             </p>
           </div>
         )}
-        <label className="field-label">
-          بودجهٔ دقیقهٔ روزانه
-          <input
-            type="number"
-            min={5}
-            max={720}
+        <div className="ael-surface-muted space-y-2.5 !p-3.5">
+          <RangeSlider
+            label="بودجهٔ دقیقهٔ روزانه"
+            value={Math.max(15, Math.min(240, settings.dailyMinutes))}
+            min={15}
+            max={240}
             step={5}
-            value={settings.dailyMinutes}
-            onChange={(event) =>
-              update({ dailyMinutes: Math.max(5, Math.min(720, Number(event.target.value) || 5)) })
-            }
-            className="field-input mt-1"
+            valueLabel={`${toFaDigits(settings.dailyMinutes)} دقیقه`}
+            startIcon="clock"
+            endIcon="gauge"
+            onChange={(nextMinutes) => {
+              update({ dailyMinutes: nextMinutes });
+              saveStudySettings({ ...settings, dailyMinutes: nextMinutes });
+              onDailyMinutesChange?.(nextMinutes);
+            }}
           />
-        </label>
-        <label className="field-label">
-          ظرفیت امروز
-          <select
-            value={settings.capacity}
-            onChange={(event) => update({ capacity: event.target.value as StudyCapacity })}
-            className="field-input mt-1"
-          >
-            {CAPACITY_OPTIONS.map((option) => <option key={option.id} value={option.id}>{option.label}، {option.hint}</option>)}
-          </select>
-        </label>
-        <label className="field-label">
-          ساعت مطالعهٔ هفتگی
-          <input
-            type="number"
+          <label className="flex items-center justify-between gap-2 text-xs text-[var(--text-2)]">
+            <span>مقدار دقیق (۵ تا ۷۲۰ دقیقه):</span>
+            <input
+              type="number"
+              min={5}
+              max={720}
+              step={5}
+              value={settings.dailyMinutes}
+              onChange={(event) => {
+                const nextMinutes = Math.max(5, Math.min(720, Number(event.target.value) || 5));
+                update({ dailyMinutes: nextMinutes });
+                saveStudySettings({ ...settings, dailyMinutes: nextMinutes });
+                onDailyMinutesChange?.(nextMinutes);
+              }}
+              className="field-input !min-h-[38px] !w-24 text-center tabular-nums"
+            />
+          </label>
+        </div>
+        <GlassSelect
+          label="ظرفیت امروز"
+          value={settings.capacity}
+          options={CAPACITY_OPTIONS.map((option) => ({ value: option.id, label: `${option.label}، ${option.hint}` }))}
+          onValueChange={(val) => update({ capacity: val as StudyCapacity })}
+        />
+        <div className="ael-surface-muted !p-3.5">
+          <RangeSlider
+            label="ساعت مطالعهٔ هفتگی"
+            value={Math.max(2, Math.min(80, settings.weeklyHours))}
             min={2}
             max={80}
-            value={settings.weeklyHours}
-            onChange={(event) => update({ weeklyHours: Math.max(2, Math.min(80, Number(event.target.value) || 2)) })}
-            className="field-input mt-1"
+            step={1}
+            valueLabel={`${toFaDigits(settings.weeklyHours)} ساعت`}
+            startIcon="clock"
+            endIcon="gauge"
+            onChange={(nextHours) => update({ weeklyHours: nextHours })}
           />
-        </label>
-        <label className="field-label">
-          سقف کارت در هر جلسهٔ مرور
-          <select
-            value={settings.reviewCap}
-            onChange={(event) => update({ reviewCap: Number(event.target.value) })}
-            className="field-input mt-1"
-          >
-            {REVIEW_CAP_OPTIONS.map((cap) => (
-              <option key={cap} value={cap}>{cap} کارت</option>
-            ))}
-          </select>
-        </label>
+        </div>
+        <GlassSelect
+          label="سقف کارت در هر جلسهٔ مرور"
+          value={String(settings.reviewCap)}
+          options={REVIEW_CAP_OPTIONS.map((cap) => ({ value: String(cap), label: `${toFaDigits(cap)} کارت` }))}
+          onValueChange={(val) => update({ reviewCap: Number(val) })}
+        />
       </div>
 
       <div className="panel p-4 space-y-3">
-        <div className="flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
-            <Bell className="w-4 h-4 text-emerald-600" /> یادآور روزانه
-          </div>
-          <button
-            type="button"
-            onClick={() => updateReminder({ enabled: !settings.reminder.enabled })}
-            className={`min-h-[44px] rounded-full px-3 text-xs font-bold cursor-pointer ${settings.reminder.enabled ? 'bg-[var(--brand)] text-white' : 'bg-[var(--paper)] text-slate-600 dark:text-slate-300'}`}
-          >
-            {settings.reminder.enabled ? 'روشن' : 'خاموش'}
-          </button>
-        </div>
+        <Switch
+          checked={settings.reminder.enabled}
+          onChange={(checked) => updateReminder({ enabled: checked })}
+          label="یادآور روزانه"
+          description={settings.reminder.enabled ? 'روشن' : 'خاموش'}
+          leading={<Bell className="w-4 h-4 text-[var(--brand)]" aria-hidden="true" />}
+        />
         <div className="grid grid-cols-2 gap-2">
           <label className="field-label">
             ساعت ارسال
@@ -390,6 +534,53 @@ export const StudyPreferencesView: React.FC<{ onboarding: OnboardingResult | nul
       </div>
 
       <AdminContentReportsView />
+
+      {onDeleteAccount && (
+        <div className="panel p-4 space-y-3 border border-rose-500/30">
+          <div className="flex items-center gap-2 text-sm font-bold text-rose-700 dark:text-rose-300">
+            <Trash2 className="w-4 h-4" aria-hidden="true" /> حذف کامل حساب کاربری
+          </div>
+          <p className="text-xs leading-5 text-slate-600 dark:text-slate-300">
+            با حذف حساب، انتخاب درس‌ها، تاریخچهٔ مطالعه، یادآورها و داده‌های ذخیره‌شده روی این دستگاه و سرور پاک می‌شوند. گزارش‌های محتوا به‌صورت ناشناس نگهداری می‌شوند.
+          </p>
+          <button
+            type="button"
+            disabled={deleting}
+            onClick={async () => {
+              if (!deleteArmed) {
+                setDeleteArmed(true);
+                return;
+              }
+              setDeleting(true);
+              try {
+                await onDeleteAccount();
+              } finally {
+                setDeleting(false);
+                setDeleteArmed(false);
+              }
+            }}
+            className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-[var(--card-radius-sm)] border border-rose-500/40 bg-rose-500/10 px-4 text-xs font-bold text-rose-700 dark:text-rose-300 cursor-pointer disabled:opacity-50"
+          >
+            <Trash2 className="w-4 h-4" aria-hidden="true" />
+            <span>
+              {deleting
+                ? 'در حال حذف حساب…'
+                : deleteArmed
+                  ? 'برای تأیید نهایی حذف حساب دوباره بزنید'
+                  : 'حذف کامل حساب کاربری'}
+            </span>
+          </button>
+          {deleteArmed && !deleting && (
+            <button
+              type="button"
+              onClick={() => setDeleteArmed(false)}
+              className="min-h-[40px] w-full rounded-[var(--card-radius-sm)] text-xs font-bold text-slate-500 dark:text-slate-400 cursor-pointer"
+            >
+              انصراف
+            </button>
+          )}
+        </div>
+      )}
 
       <div className="flex items-start gap-2 rounded-[var(--card-radius-sm)] border border-[var(--card-outline)] px-3 py-2 text-[11px] leading-5 text-slate-500 dark:text-slate-400">
         <CalendarDays className="w-4 h-4 shrink-0 mt-0.5" />

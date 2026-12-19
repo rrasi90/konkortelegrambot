@@ -1,0 +1,123 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-19",
+  "majors": [
+    {
+      "id": "bachelor_management_general",
+      "levelId": "bachelor",
+      "family": "management",
+      "titleFa": "مدیریت (عمومی و پایه)",
+      "hintFa": "اصول مدیریت، اقتصاد، ریاضی و آمار پایه",
+      "examCode": null,
+      "active": true
+    },
+    {
+      "id": "business",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "مدیریت بازرگانی",
+      "hintFa": "بازاریابی ضریب ۴، تئوری‌های مدیریت، اقتصاد، تحقیق در عملیات و زبان",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "industrial",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "مدیریت صنعتی",
+      "hintFa": "تحقیق در عملیات ضریب ۳، تولید، آمار، تئوری‌های مدیریت و زبان",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "technology",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "مدیریت تکنولوژی",
+      "hintFa": "تئوری‌های مدیریت و زبان ضریب ۳، اقتصاد و تحقیق در عملیات",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "public",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "مدیریت دولتی",
+      "hintFa": "تئوری‌های مدیریت، مدیریت اسلامی، اقتصاد و آمار",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "financial",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "مدیریت مالی",
+      "hintFa": "مدیریت مالی، ریسک و سرمایه‌گذاری، اقتصاد و آمار",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "media",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "مدیریت رسانه و اطلاعات",
+      "hintFa": "تئوری‌های مدیریت، مدیریت اسلامی، آمار و زبان",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "foresight",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "آینده‌پژوهی",
+      "hintFa": "تئوری‌های مدیریت، اقتصاد، آمار و زبان",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "stpolicy",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "سیاست‌گذاری علم و فناوری",
+      "hintFa": "تئوری‌های مدیریت، اقتصاد، آمار و زبان",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "amad",
+      "levelId": "master",
+      "family": "management",
+      "titleFa": "مدیریت آماد و پشتیبانی",
+      "hintFa": "تئوری‌های مدیریت، تحقیق در عملیات، آمار و مدیریت اسلامی",
+      "examCode": "1142",
+      "active": true
+    },
+    {
+      "id": "phd_management_all",
+      "levelId": "doctorate",
+      "family": "management",
+      "titleFa": "دکتری تخصصی مدیریت (همهٔ گرایش‌ها)",
+      "hintFa": "تئوری‌های مدیریت، بازاریابی پیشرفته، آمار و روش تحقیق، مالی و زبان",
+      "examCode": "2117",
+      "active": true
+    },
+    {
+      "id": "phd_business",
+      "levelId": "doctorate",
+      "family": "management",
+      "titleFa": "دکتری مدیریت بازرگانی",
+      "hintFa": "تئوری‌های مدیریت، بازاریابی، آمار و روش تحقیق و مدیریت اسلامی",
+      "examCode": "2162",
+      "active": true
+    },
+    {
+      "id": "phd_financial",
+      "levelId": "doctorate",
+      "family": "management",
+      "titleFa": "دکتری مدیریت مالی",
+      "hintFa": "مدیریت مالی، اقتصاد، آمار و روش تحقیق و زبان",
+      "examCode": "2117",
+      "active": true
+    }
+  ]
+}

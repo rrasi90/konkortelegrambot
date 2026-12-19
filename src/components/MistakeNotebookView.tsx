@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { toFaDigits } from '../utils/persianDigits';
+import { GlassSelect } from './ui/glass-select';
 import { KnowledgeNode } from '../data/konkorData';
 import { MathText } from './MathText';
 import { classifyErrorCause, errorCauseSentence } from '../lib/errorCause';
@@ -140,18 +141,18 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
             />
           </div>
 
-          <select
-            value={course}
-            onChange={(e) => setCourse(e.target.value)}
-            className="field-input w-auto text-xs"
-          >
-            <option value="all">همه درس‌ها</option>
-            {courses.map((c) => (
-              <option key={c} value={c}>
-                {c}
-              </option>
-            ))}
-          </select>
+          <div className="min-w-[140px]">
+            <GlassSelect
+              ariaLabel="فیلتر درس"
+              size="sm"
+              value={course}
+              options={[
+                { value: 'all', label: 'همه درس‌ها' },
+                ...courses.map((c) => ({ value: c, label: c })),
+              ]}
+              onValueChange={(val) => setCourse(val)}
+            />
+          </div>
 
           <div className="flex flex-wrap items-center gap-1">
             {(
@@ -240,7 +241,7 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
                 <button
                   type="button"
                   onClick={() => toggleOpen(entry.questionId)}
-                  className="text-[11px] font-bold text-blue-600 dark:text-blue-400 flex items-center gap-1 cursor-pointer"
+                  className="text-[11px] font-bold text-[var(--brand)] flex items-center gap-1 cursor-pointer"
                 >
                   {isOpen ? (
                     <>
@@ -304,7 +305,7 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
                     className={`rounded-[var(--card-radius-xs)] px-2.5 py-2 text-[11px] leading-6 ${
                       cause.origin === 'unknown'
                         ? 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
-                        : 'bg-blue-500/10 text-blue-900 dark:text-blue-200'
+                        : 'bg-[var(--brand-soft)] text-[var(--text)] border border-[var(--brand-border)]'
                     }`}
                   >
                     {errorCauseSentence(cause)}
@@ -342,17 +343,6 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
                       <Target className="w-3.5 h-3.5" />
                       تمرین دوباره همین سؤال
                     </button>
-
-                    {node && (
-                      <button
-                        type="button"
-                        onClick={() => onOpenLessonNode(entry.nodeId)}
-                        className="min-h-[44px] px-3 py-2 rounded-[12px] bg-blue-600/10 text-blue-700 dark:text-blue-300 border border-blue-500/30 text-[11px] font-bold flex items-center gap-1.5 cursor-pointer"
-                      >
-                        <BookOpen className="w-3.5 h-3.5" />
-                        درسنامه این مبحث
-                      </button>
-                    )}
 
                     <button
                       type="button"

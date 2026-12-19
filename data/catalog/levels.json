@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-19",
+  "levels": [
+    {
+      "id": "bachelor",
+      "titleFa": "کارشناسی (لیسانس)",
+      "shortTitleFa": "لیسانس",
+      "descriptionFa": "مسیر آمادگی و یادگیری پایه‌ای دروس مدیریت و علوم انسانی",
+      "order": 1,
+      "active": true
+    },
+    {
+      "id": "master",
+      "titleFa": "کارشناسی ارشد",
+      "shortTitleFa": "ارشد",
+      "descriptionFa": "آزمون کارشناسی ارشد با انتخاب رشته/گرایش و درس‌های همان رشته",
+      "order": 2,
+      "active": true
+    },
+    {
+      "id": "doctorate",
+      "titleFa": "دکتری تخصصی",
+      "shortTitleFa": "دکتری",
+      "descriptionFa": "آزمون دکتری تخصصی با دروس پایه و تخصصی گرایش انتخابی",
+      "order": 3,
+      "active": true
+    }
+  ]
+}

@@ -238,7 +238,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             <div className="mentor-mark" aria-hidden="true">A</div>
             <div className="mentor-bubble">
               <div className="mentor-head">
-                <span className="mentor-name">همراه AEL <span className="mentor-tag">راهنما</span></span>
+                <span className="mentor-name">همراه مطالعه <span className="mentor-tag">راهنما</span></span>
                 <span className="text-xs font-bold text-amber-700 dark:text-amber-300">{toFaDigits(Math.min(90, Math.max(15, activeTargetQ * 3)))} دقیقه</span>
               </div>
               <p className="mentor-msg">
@@ -439,7 +439,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 }}
                 className={`min-h-[44px] px-3.5 py-2 rounded-xl text-xs font-bold flex items-center gap-2 transition-colors cursor-pointer ${
                   isActive
-                    ? 'bg-teal-700 text-white shadow-sm'
+                    ? 'bg-[var(--brand)] text-[var(--brand-ink)] shadow-sm'
                     : 'glass-subcard text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white'
                 }`}
               >
@@ -469,7 +469,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
             </span>
           </span>
           {examDate && (
-            <span className="glass-subcard px-3 py-1.5 font-bold inline-flex items-center gap-1.5 text-blue-700 dark:text-blue-300 tabular-nums">
+            <span className="glass-subcard px-3 py-1.5 font-bold inline-flex items-center gap-1.5 text-[var(--brand)] tabular-nums">
               <CalendarClock className="w-3.5 h-3.5" />
               <span>{examCountdownLabel(examDate)}</span>
             </span>
@@ -546,18 +546,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div className="bento-span-5 bento-card glass-panel p-5 space-y-4">
             <div className="flex items-center justify-between gap-2 pb-3 border-b border-slate-200/60 dark:border-slate-800/80">
               <div className="flex items-center gap-2">
-                <TrendingUp className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+                <TrendingUp className="w-4 h-4 text-[var(--brand)]" />
                 <h2 className="text-sm font-bold text-slate-900 dark:text-white">
                   اولویت‌های پیشنهادی امروز شما (بر اساس ضریب گرایش)
                 </h2>
               </div>
-              <button
-                type="button"
-                onClick={() => onNavigateTab('lessons')}
-                className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
-              >
-                همه درسنامه‌ها
-              </button>
             </div>
 
             <div className="space-y-2.5">
@@ -579,15 +572,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   <div className="flex items-center gap-1.5 shrink-0">
                     <button
                       type="button"
-                      onClick={() => onOpenLessonNode(item.node.id)}
-                      className="px-2.5 py-1.5 rounded-lg bg-slate-200/70 dark:bg-slate-700/70 hover:bg-blue-600 text-slate-700 dark:text-slate-200 hover:text-white text-[11px] font-bold transition-colors cursor-pointer"
-                    >
-                      درسنامه
-                    </button>
-                    <button
-                      type="button"
                       onClick={() => onStartPracticeNode(item.node.id, 'practice')}
-                      className="px-2.5 py-1.5 rounded-lg bg-blue-600/10 hover:bg-blue-600 text-blue-600 hover:text-white dark:text-blue-400 text-[11px] font-bold transition-colors cursor-pointer"
+                      className="px-2.5 py-1.5 rounded-lg bg-[var(--brand-soft)] hover:bg-[var(--brand)] text-[var(--brand)] hover:text-[var(--brand-ink)] text-[11px] font-bold transition-colors cursor-pointer"
                     >
                       تست
                     </button>
@@ -618,7 +604,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       onClick={() => onToggleTrack(t)}
                       className={`px-2.5 py-1 rounded-lg text-[11px] font-medium transition-colors cursor-pointer ${
                         isActive
-                          ? 'bg-blue-600/15 text-blue-700 dark:text-blue-300 font-bold'
+                          ? 'bg-[var(--brand-soft)] text-[var(--brand)] font-bold'
                           : 'text-slate-500 hover:text-slate-800 dark:hover:text-slate-200'
                       }`}
                     >
@@ -657,19 +643,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                       </p>
                     </div>
 
-                    <div className="pt-2 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-between gap-2 text-xs">
-                      <button
-                        type="button"
-                        onClick={() => onOpenLessonNode(node.id)}
-                        className="font-bold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1 cursor-pointer"
-                      >
-                        <BookOpen className="w-3.5 h-3.5" />
-                        <span>مطالعه درسنامه</span>
-                      </button>
+                    <div className="pt-2 border-t border-slate-200/60 dark:border-slate-700/60 flex items-center justify-end gap-2 text-xs">
                       <button
                         type="button"
                         onClick={() => onStartPracticeNode(node.id, 'practice')}
-                        className="px-2.5 py-1 rounded-lg bg-slate-900 dark:bg-slate-700 hover:bg-blue-600 text-white text-[11px] font-bold flex items-center gap-1 transition-colors cursor-pointer"
+                        className="px-2.5 py-1 rounded-lg bg-[var(--surface-2)] hover:bg-[var(--brand)] text-[var(--text)] hover:text-[var(--brand-ink)] text-[11px] font-bold flex items-center gap-1 transition-colors cursor-pointer"
                       >
                         <Play className="w-3 h-3" />
                         <span>حل تست</span>
@@ -706,18 +684,18 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                     tmaHaptic.impact('medium');
                     onOpenTelegramBotSimulator();
                   }}
-                  className="glass-subcard px-3.5 py-2 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center gap-1.5 cursor-pointer hover:border-sky-400"
+                  className="glass-subcard px-3.5 py-2 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center gap-1.5 cursor-pointer hover:border-[var(--brand-border)]"
                 >
-                  <Bot className="w-3.5 h-3.5 text-sky-500" />
+                  <Bot className="w-3.5 h-3.5 text-[var(--brand)]" />
                   <span>شبیه‌ساز ربات تلگرام</span>
                 </button>
 
                 <button
                   type="button"
                   onClick={handleShareTelegram}
-                  className="glass-subcard px-3.5 py-2 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center gap-1.5 cursor-pointer hover:border-sky-400"
+                  className="glass-subcard px-3.5 py-2 text-slate-700 dark:text-slate-200 text-xs font-bold flex items-center gap-1.5 cursor-pointer hover:border-[var(--brand-border)]"
                 >
-                  <Share2 className="w-3.5 h-3.5 text-sky-500" />
+                  <Share2 className="w-3.5 h-3.5 text-[var(--brand)]" />
                   <span>اشتراک کارنامه</span>
                 </button>
 
@@ -754,8 +732,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                   }}
                   className={`w-full p-2.5 rounded-xl border text-right transition-all cursor-pointer ${
                     activeBranch === 'phd_all'
-                      ? 'bg-blue-600 text-white border-blue-500 font-bold shadow-xs'
-                      : 'bg-white/60 dark:bg-slate-900/50 border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-blue-400'
+                      ? 'bg-[var(--brand)] text-[var(--brand-ink)] border-[var(--brand)] font-bold shadow-xs'
+                      : 'bg-[var(--surface)]/60 border-[var(--border)] text-[var(--text-2)] hover:border-[var(--brand-border)]'
                   }`}
                 >
                   🎓 دکتری تخصصی مدیریت — مجموعهٔ ۲۱۶۲ (همه گرایش‌ها + پیش‌نیاز ارشد)
@@ -797,8 +775,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                         }}
                         className={`p-2.5 rounded-xl border text-right transition-all cursor-pointer ${
                           active
-                            ? 'bg-blue-600 text-white border-blue-500 font-bold shadow-xs'
-                            : 'bg-white/60 dark:bg-slate-900/50 border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-blue-400'
+                            ? 'bg-[var(--brand)] text-[var(--brand-ink)] border-[var(--brand)] font-bold shadow-xs'
+                            : 'bg-[var(--surface)]/60 border-[var(--border)] text-[var(--text-2)] hover:border-[var(--brand-border)]'
                         }`}
                       >
                         {b.label}
@@ -862,8 +840,8 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                         }}
                         className={`py-2.5 px-3 rounded-xl border text-center transition-all cursor-pointer tabular-nums ${
                           active
-                            ? 'bg-blue-600 text-white border-blue-500 font-bold shadow-xs'
-                            : 'bg-white/60 dark:bg-slate-900/50 border-slate-200/80 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:border-blue-400'
+                            ? 'bg-[var(--brand)] text-[var(--brand-ink)] border-[var(--brand)] font-bold shadow-xs'
+                            : 'bg-[var(--surface)]/60 border-[var(--border)] text-[var(--text-2)] hover:border-[var(--brand-border)]'
                         }`}
                       >
                         {hrs} ساعت در روز

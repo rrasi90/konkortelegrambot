@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-19",
+  "majorSubjects": {
+    "bachelor_management_general": ["management_theories", "economics", "math_stats", "marketing", "islamic", "english"],
+    "business": ["marketing", "management_theories", "economics", "or_production", "math_stats", "islamic", "english"],
+    "industrial": ["or_production", "math_stats", "management_theories", "economics", "islamic", "english"],
+    "technology": ["management_theories", "english", "economics", "or_production", "math_stats", "islamic"],
+    "public": ["management_theories", "islamic", "economics", "math_stats", "english"],
+    "financial": ["financial_management", "economics", "math_stats", "management_theories", "english"],
+    "media": ["management_theories", "islamic", "math_stats", "marketing", "english"],
+    "foresight": ["management_theories", "economics", "math_stats", "research_methodology", "english"],
+    "stpolicy": ["management_theories", "economics", "research_methodology", "math_stats", "english"],
+    "amad": ["management_theories", "or_production", "math_stats", "islamic", "english"],
+    "phd_management_all": ["management_theories", "marketing", "math_stats", "research_methodology", "financial_management", "islamic", "english"],
+    "phd_business": ["marketing", "management_theories", "math_stats", "research_methodology", "islamic", "english"],
+    "phd_financial": ["financial_management", "economics", "math_stats", "research_methodology", "english"]
+  }
+}

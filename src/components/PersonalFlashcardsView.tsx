@@ -1,6 +1,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import { AlertCircle, CheckCircle2, Plus, Trash2, Upload } from 'lucide-react';
 import { FLASHCARD_COURSES } from '../data/flashcards';
+import { ContentReportButton } from './ContentReportButton';
 import { DECK_STATS } from '../data/flashcardDeck';
 import {
   addUserFlashcard,
@@ -12,6 +13,7 @@ import {
   type UserFlashcard,
 } from '../utils/userFlashcards';
 import type { CardLayer } from '../data/flashcardDeck';
+import { GlassSelect } from './ui/glass-select';
 
 const LAYER_HINT: Record<CardLayer, string> = {
   L1: 'یادآوری: تعریف، فاکت یا فرمول کوتاه.',
@@ -152,30 +154,22 @@ export const PersonalFlashcardsView: React.FC = () => {
           />
         </label>
         <div className="grid grid-cols-2 gap-2">
-          <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
-            درس
-            <select
-              value={courseId}
-              onChange={(event) => setCourseId(event.target.value)}
-              className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
-            >
-              {courseOptions.map((course) => (
-                <option key={course.id} value={course.id}>{course.title}</option>
-              ))}
-            </select>
-          </label>
-          <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
-            لایه
-            <select
-              value={layer}
-              onChange={(event) => setLayer(event.target.value as CardLayer)}
-              className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2.5 text-sm text-slate-900 dark:text-slate-100"
-            >
-              <option value="L1">L1 — یادآوری</option>
-              <option value="L2">L2 — فهم</option>
-              <option value="L3">L3 — مرز</option>
-            </select>
-          </label>
+          <GlassSelect
+            label="درس"
+            value={courseId}
+            options={courseOptions.map((course) => ({ value: course.id, label: course.title }))}
+            onValueChange={(val) => setCourseId(val)}
+          />
+          <GlassSelect
+            label="لایه"
+            value={layer}
+            options={[
+              { value: 'L1', label: 'L1 — یادآوری' },
+              { value: 'L2', label: 'L2 — فهم' },
+              { value: 'L3', label: 'L3 — مرز' },
+            ]}
+            onValueChange={(val) => setLayer(val as CardLayer)}
+          />
         </div>
         <p className="text-[11px] leading-5 text-slate-500 dark:text-slate-400">{LAYER_HINT[layer]}</p>
         <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
@@ -306,6 +300,14 @@ export const PersonalFlashcardsView: React.FC = () => {
                   </div>
                   <div className="mt-2 text-sm font-bold leading-6 text-slate-900 dark:text-white">{card.front}</div>
                   <div className="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-300">{card.back}</div>
+                  <div className="mt-2">
+                    <ContentReportButton
+                      contentType="flashcard"
+                      contentId={card.id}
+                      screen="کارت‌های من"
+                      label="گزارش مشکل این کارت"
+                    />
+                  </div>
                 </div>
                 <button
                   type="button"

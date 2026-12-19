@@ -39,6 +39,7 @@ const TARGET_LABEL: Record<string, string> = {
   question: 'سؤال',
   card: 'کارت درس',
   flashcard: 'فلش‌کارت',
+  audio_episode: 'آموزش صوتی',
   lesson: 'درس',
   book: 'کتاب',
   exam: 'آزمون',

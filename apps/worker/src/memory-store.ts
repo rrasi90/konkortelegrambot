@@ -800,6 +800,56 @@ export class MemoryStore implements DataStore {
     return updated;
   }
 
+  async deleteUserAccount(userId: string): Promise<boolean> {
+    const user = this.users.get(userId);
+    if (!user) return false;
+    this.users.delete(userId);
+    if (typeof user.telegramUserId === 'number') {
+      this.tgIndex.delete(user.telegramUserId);
+    }
+    for (const [uname, uid] of [...this.usernameIndex.entries()]) {
+      if (uid === userId) this.usernameIndex.delete(uname);
+    }
+    for (const key of [...this.mastery.keys()]) {
+      if (key.startsWith(`${userId}:`)) this.mastery.delete(key);
+    }
+    for (const [id, card] of [...this.cards.entries()]) {
+      if ((card as { userId?: string }).userId === userId || id.startsWith(`${userId}:`)) {
+        this.cards.delete(id);
+      }
+    }
+    for (const key of [...this.examSelections.keys()]) {
+      if (key.startsWith(`${userId}:`)) this.examSelections.delete(key);
+    }
+    this.courseSelections.delete(userId);
+    this.stats.delete(userId);
+    this.reminders.delete(userId);
+    for (const key of [...this.skillStates.keys()]) {
+      if (key.startsWith(`${userId}:`)) this.skillStates.delete(key);
+    }
+    for (const [id, ticket] of [...this.tickets.entries()]) {
+      if (ticket.userId === userId) this.tickets.delete(id);
+    }
+    for (const [id, session] of [...this.examSessions.entries()]) {
+      if ((session as { userId?: string }).userId === userId) this.examSessions.delete(id);
+    }
+    for (const [id, attempt] of [...this.learningAttempts.entries()]) {
+      if (attempt.userId === userId) this.learningAttempts.delete(id);
+    }
+    for (const key of [...this.topicMastery.keys()]) {
+      if (key.startsWith(`${userId}:`)) this.topicMastery.delete(key);
+    }
+    // گزارش‌های محتوا برای حفظ کیفیت بانک ناشناس‌سازی می‌شوند.
+    for (const thread of this.feedbackThreads) {
+      if (thread.user_id === userId) {
+        thread.user_id = null;
+        thread.telegram_user_id = null;
+        thread.chat_id = null;
+      }
+    }
+    return true;
+  }
+
   /** فقط برای تست/ممیزی */
   debugTopicMastery(userId: string): Array<{ key: string; mastery: number; correct: number; wrong: number }> {
     return [...this.topicMastery.entries()]

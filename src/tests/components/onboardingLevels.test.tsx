@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 /**
- * سه سطح مقطع در آنبوردینگ: کارشناسی فقط مسیر مطالعه است و آزمون جعلی نمی‌سازد.
+ * ثبت‌نام سه‌مرحله‌ای داده‌محور: مقطع ← رشته ← درس‌ها + تاریخ و یادآور.
  */
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
@@ -12,7 +12,7 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe('آنبوردینگ سه‌سطحی', () => {
+describe('آنبوردینگ سه‌مرحله‌ای داده‌محور', () => {
   it('هر سه مقطع را نشان می‌دهد', () => {
     render(<OnboardingModal onComplete={() => {}} />);
     expect(screen.getByText('کارشناسی ارشد (کد ۱۱۴۲)')).toBeTruthy();
@@ -29,6 +29,7 @@ describe('آنبوردینگ سه‌سطحی', () => {
     expect(screen.getByText(/هیچ دفترچهٔ رسمی، بانک سؤال یا محتوای درسی/)).toBeTruthy();
 
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    expect(screen.getByText('درس‌های موردنظر خود را انتخاب کنید')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
     await user.click(screen.getByRole('button', { name: /شروع کنیم/ }));
 
@@ -39,16 +40,18 @@ describe('آنبوردینگ سه‌سطحی', () => {
     expect(result.tracks).toEqual(['bachelor_general']);
   });
 
-  it('در پایان ثبت‌نام ساعت یادآور روزانه را می‌پرسد', async () => {
+  it('در ارشد درس‌های مرتبط با گرایش را نشان می‌دهد و در پایان یادآور می‌پرسد', async () => {
     const onComplete = vi.fn<(result: OnboardingResult) => void>();
     const user = userEvent.setup();
     render(<OnboardingModal onComplete={onComplete} />);
 
     await user.click(screen.getByText('کارشناسی ارشد (کد ۱۱۴۲)').closest('button')!);
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
+
+    expect(screen.getByText('درس‌های مرتبط با رشتهٔ انتخابی شما')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
 
-    expect(screen.getByText('ساعت یادآوری روزانه')).toBeTruthy();
+    expect(screen.getByText('تاریخ آزمون و ساعت یادآوری روزانه')).toBeTruthy();
     const timeInput = screen.getByLabelText('ساعت یادآوری') as HTMLInputElement;
     expect(timeInput.value).toBe('21:00');
 
@@ -58,5 +61,7 @@ describe('آنبوردینگ سه‌سطحی', () => {
 
     const result = onComplete.mock.calls[0][0];
     expect(result.reminder).toEqual({ enabled: false, timeLocal: '07:30' });
+    expect(Array.isArray(result.selectedSubjectIds)).toBe(true);
+    expect((result.selectedSubjectIds ?? []).length).toBeGreaterThan(0);
   });
 });

@@ -14,6 +14,7 @@ import {
   applyPlacementResults,
   applyLessonUnderstandingRating,
   analyzeMultiYearExamFrequency,
+  calculateCardRetrievability,
   classifyNodeCourseCategory,
   getNodeEffectiveBranchCoefficient,
   getMultiBranchEffectiveCoefficient,
@@ -48,12 +49,16 @@ import {
 import { ProgressScreen } from './components/ProgressScreen';
 import { StudySessionView } from './components/StudySessionView';
 import { gradeAnswerOnServer, GradingUnavailableError } from './lib/serverGrading';
-import { LessonsLibraryView } from './components/LessonsLibraryView';
+import { AudioLessonsView } from './components/AudioLessonsView';
 import { PlacementModal } from './components/PlacementModal';
 import { OnboardingModal, OnboardingResult } from './components/OnboardingModal';
 import { syncExamProfile } from './lib/examSelection';
+import { authedFetch } from './lib/serverGrading';
+import { getSubjectById } from './data/catalog';
+import { selectAdaptiveQueue, type AdaptiveCandidate } from '@ael/engine';
 import { StudyPreferencesView } from './components/StudyPreferencesView';
 import { CourseSelectionCard } from './components/CourseSelectionCard';
+import { readCourseSelectionCache, syncCourseSelection } from './lib/learningProfile';
 import { loadStudySettings, saveStudySettings } from './utils/studySettings';
 import { saveReminderRemote } from './lib/feedbackApi';
 import { TodayDecisionView } from './components/TodayDecisionView';
@@ -74,9 +79,11 @@ import {
   setMistakeReviewCardSuspended,
 } from './utils/userFlashcards';
 import { TelegramBotSimulatorModal } from './components/TelegramBotSimulatorModal';
+import { AppSplashReveal } from './components/AppSplashReveal';
+import { LiquidNavbar } from './components/ui/liquid-navbar';
+import { ThemeSwitch } from './components/ui/theme-switch';
 import { YearlyKonkorExamView } from './components/YearlyKonkorExamView';
 import { MistakeNotebookView } from './components/MistakeNotebookView';
-import { SubjectDedicatedHubView } from './components/SubjectDedicatedHubView';
 import { ExamBuilderView } from './components/ExamBuilderView';
 import { StudyPlanCard } from './components/StudyPlanCard';
 import { buildWeeklyPlan } from './lib/studyPlan';
@@ -117,9 +124,16 @@ import {
   Zap,
   BarChart3,
   FileCode2,
+  Headphones,
 } from 'lucide-react';
+import { GlassButton } from './components/ui/glass-button';
+import { GlassToaster, toast as glassToast } from './components/ui/glass-toast';
+import {
+  PlasmaFlowShader,
+  PLASMA_DARK_COLORS,
+  PLASMA_LIGHT_COLORS,
+} from './components/ui/plasma-flow-shader';
 
-const SkillTreeGraph = lazyWithRetry(() => import('./components/SkillTreeGraph').then((module) => ({ default: module.SkillTreeGraph })), 'SkillTreeGraph');
 const ReviewBookView = lazyWithRetry(() => import('./components/ReviewBookView').then((module) => ({ default: module.ReviewBookView })), 'ReviewBookView');
 const CodePatchesView = lazyWithRetry(() => import('./components/CodePatchesView').then((module) => ({ default: module.CodePatchesView })), 'CodePatchesView');
 
@@ -134,8 +148,7 @@ type ActiveTab =
   | 'study'
   | 'exams'
   | 'map'
-  | 'lessons'
-  | 'subject_hub'
+  | 'audio'
   | 'notebook'
   | 'patches'
   | 'flashcards'
@@ -209,6 +222,17 @@ export default function App() {
       return raw ? (JSON.parse(raw) as OnboardingResult) : null;
     } catch {
       return null;
+    }
+  });
+  const [activeSubjectIds, setActiveSubjectIds] = useState<string[]>(() => {
+    const cached = readCourseSelectionCache();
+    if (cached && cached.active.length > 0) return cached.active;
+    try {
+      const raw = window.localStorage.getItem('ael.onboarding');
+      const parsed = raw ? (JSON.parse(raw) as OnboardingResult) : null;
+      return parsed?.selectedSubjectIds ?? [];
+    } catch {
+      return [];
     }
   });
   // کارشناسی مسیر مطالعه است، نه آزمون؛ برای همین examLevel/گرایش به سرور نمی‌رود.
@@ -409,12 +433,105 @@ export default function App() {
       return true;
     });
 
-    const pool = filteredCards.length > 0 ? filteredCards : cards;
+    const selectedSubjectTitles = activeSubjectIds
+      .map((id) => getSubjectById(id)?.titleFa)
+      .filter((title): title is string => Boolean(title));
+    const subjectFilteredCards = activeSubjectIds.length > 0
+      ? filteredCards.filter((c) => {
+          const node = nodes.find((n) => n.id === c.nodeId);
+          if (!node) return true;
+          return (
+            activeSubjectIds.includes(node.course) ||
+            selectedSubjectTitles.some((title) => node.course.includes(title) || title.includes(node.course))
+          );
+        })
+      : filteredCards;
+
+    const pool = subjectFilteredCards.length > 0
+      ? subjectFilteredCards
+      : filteredCards.length > 0
+        ? filteredCards
+        : cards;
+
+    const nowMs = Date.now();
+    const examMs = onboarding?.examDate ? Date.parse(`${onboarding.examDate}T00:00:00Z`) : NaN;
+    const daysToExam = Number.isFinite(examMs) ? Math.max(0, (examMs - nowMs) / 86400000) : null;
+    const assessedNodeCount = Object.values(nodeStates).filter(
+      (ns) => (ns.evidenceCount ?? 0) > 0,
+    ).length;
+
+    const nodeById = new Map(nodes.map((n) => [n.id, n]));
+    const cardById = new Map(pool.map((c) => [c.id, c]));
+    let maxFreq = 1;
+    for (const insight of examFrequencyList) {
+      if (insight.appearanceCount > maxFreq) maxFreq = insight.appearanceCount;
+    }
+
+    const candidates: AdaptiveCandidate[] = pool.map((c) => {
+      const node = nodeById.get(c.nodeId);
+      const ns = nodeStates[c.nodeId];
+      const freq = examFrequencyMap[c.nodeId]?.appearanceCount ?? 0;
+      const coeff = getNodeEffectiveBranchCoefficient(
+        node ?? ({ id: c.nodeId, course: 'general' } as (typeof nodes)[number]),
+        branch,
+      );
+      const examWeight = Math.max(0.15, Math.min(1, Math.max(freq / maxFreq, coeff / 4)));
+      const evidenceCount = ns?.evidenceCount ?? 0;
+      const mastery = evidenceCount > 0 ? ns?.masteryScore ?? null : null;
+      const isRepair =
+        Boolean(c.isLeech) || Boolean(c.createdByRippleFrom) || c.id.startsWith('mistake.');
+      const isProof = c.attemptType === 'proof';
+      const dueMs = Date.parse(c.dueAt);
+      const isOverdue = Number.isFinite(dueMs) && dueMs <= nowMs;
+      return {
+        id: c.id,
+        source: isProof ? 'mcq_proof' : isRepair ? 'mcq_repair' : 'mcq_verified',
+        kind: 'question',
+        nodeId: c.nodeId,
+        subjectId: node?.course ?? 'general',
+        examWeight,
+        mastery,
+        evidenceCount,
+        retrievability:
+          c.fsrs && c.fsrs.stability > 0 && c.fsrs.lastReviewedAt
+            ? calculateCardRetrievability(
+                c.fsrs.stability,
+                Math.max(0, (nowMs - Date.parse(c.fsrs.lastReviewedAt)) / 86400000),
+              )
+            : null,
+        isEligible: true,
+        isOverdue,
+        isRepair,
+        isProof,
+        estimatedMinutes: 2,
+      };
+    });
+
+    const adaptive = selectAdaptiveQueue(candidates, {
+      daysToExam,
+      assessedNodeCount,
+      budgetMinutes: Math.max(30, targetCount * 2),
+      limit: targetCount,
+      maxConsecutiveSameSubject: 2,
+      maxConsecutiveSameNode: 1,
+    });
+
+    if (adaptive.items.length > 0) {
+      return adaptive.items
+        .map((entry) => cardById.get(entry.candidate.id))
+        .filter((card): card is ReviewCard => Boolean(card));
+    }
+
     const sorted = [...pool].sort((a, b) => b.priorityScore - a.priorityScore);
     return sorted.slice(0, targetCount);
   }, [
     cards,
     nodes,
+    nodeStates,
+    examFrequencyMap,
+    examFrequencyList,
+    onboarding?.examDate,
+    activeSubjectIds,
     stats.dailyTargetQuestions,
     stats.selectedMajorBranch,
     stats.selectedMajorBranches,
@@ -434,6 +551,80 @@ export default function App() {
     setCards(fresh.cards);
     setStats(fresh.stats);
     setCustomSessionQueue(null);
+  };
+
+  // به‌روزرسانی هدف اصلی (مقطع، رشته، تاریخ آزمون) از صفحهٔ ترجیحات
+  const handleUpdateOnboarding = (next: OnboardingResult) => {
+    setOnboarding(next);
+    try {
+      window.localStorage.setItem('ael.onboarding', JSON.stringify(next));
+    } catch {
+      /* ذخیرهٔ محلی نباید تجربه را بشکند */
+    }
+    if (next.selectedSubjectIds && next.selectedSubjectIds.length > 0) {
+      setActiveSubjectIds(next.selectedSubjectIds);
+    } else if (
+      onboarding &&
+      (onboarding.level !== next.level || onboarding.track !== next.track)
+    ) {
+      setActiveSubjectIds([]);
+    }
+    if (next.level !== 'bachelor') {
+      setStats((prev) => ({
+        ...prev,
+        selectedMajorBranch: next.track as typeof prev.selectedMajorBranch,
+        selectedMajorBranches: (next.tracks ?? [next.track]) as typeof prev.selectedMajorBranches,
+      }));
+      void syncExamProfile({ level: next.level, track: next.track, examDate: next.examDate });
+    }
+    showToast('هدف اصلی ذخیره شد');
+  };
+
+  // همگام‌سازی بودجهٔ دقیقهٔ روزانه بین شیت تنظیمات و صفحهٔ ترجیحات
+  const handleDailyMinutesChange = (minutes: number) => {
+    const safeMinutes = Math.max(5, Math.min(720, Math.round(minutes)));
+    saveStudySettings({ ...loadStudySettings(), dailyMinutes: safeMinutes });
+    setStats((prev) => ({
+      ...prev,
+      dailyTargetQuestions: Math.max(1, Math.round(safeMinutes / 3)),
+      dailyStudyHours: Math.round((safeMinutes / 60) * 10) / 10,
+    }));
+  };
+
+  // حذف کامل حساب کاربری در سرور و پاک‌سازی تمام کلیدهای محلی و ابری
+  const handleDeleteAccount = async (): Promise<boolean> => {
+    let remoteDeleted = false;
+    try {
+      const res = await authedFetch('/api/me', { method: 'DELETE' });
+      remoteDeleted = res.ok;
+    } catch {
+      remoteDeleted = false;
+    }
+    try {
+      const keysToRemove: string[] = [];
+      for (let i = 0; i < window.localStorage.length; i += 1) {
+        const key = window.localStorage.key(i);
+        if (key && (key.startsWith('ael.') || key.startsWith('ael_'))) {
+          keysToRemove.push(key);
+        }
+      }
+      for (const key of keysToRemove) {
+        window.localStorage.removeItem(key);
+      }
+    } catch {
+      /* خطای دسترسی به localStorage نباید جریان پاک‌سازی را متوقف کند */
+    }
+    handleResetToZeroState();
+    setOnboarding(null);
+    setActiveSubjectIds([]);
+    setIsSettingsOpen(false);
+    setActiveTab('home');
+    showToast(
+      remoteDeleted
+        ? 'حساب کاربری و همهٔ داده‌ها حذف شدند'
+        : 'داده‌های این دستگاه پاک شدند؛ برای حذف قطعی از سرور در حالت آنلاین دوباره تلاش کنید'
+    );
+    return remoteDeleted;
   };
 
   // هندلر امتیازدهی ۱ تا ۵ به درسنامه و آپدیت زنده برنامه درسی
@@ -722,7 +913,7 @@ export default function App() {
       handleResetToZeroState();
     } else if (cmd.type === 'lesson') {
       setSelectedLessonNodeId(cmd.nodeId);
-      setActiveTab('lessons');
+      setActiveTab('audio');
     } else if (cmd.type === 'practice') {
       handleStartPracticeNode(cmd.nodeId, 'practice');
     } else if (cmd.type === 'proof') {
@@ -734,7 +925,7 @@ export default function App() {
     } else if (cmd.type === 'yearly_exams') {
       setActiveTab('exams');
     } else if (cmd.type === 'lessons') {
-      setActiveTab('lessons');
+      setActiveTab('audio');
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -752,22 +943,24 @@ export default function App() {
     return () => window.clearTimeout(timer);
   }, [toast]);
 
-  const showToast = (message: string) => setToast(message);
+  const showToast = (message: string, description?: string) => {
+    setToast(null);
+    glassToast(message, description ? { description } : undefined);
+  };
 
   const SHELL_TAB_TITLES: Record<ActiveTab, string> = {
     home: 'امروز',
     study: 'جلسهٔ مرور',
-    exams: 'تمرین',
+    exams: 'تست',
     map: 'پیشرفت',
-    lessons: 'درسنامه‌ها',
-    subject_hub: 'مطالعه',
+    audio: 'صوت',
     notebook: 'دفتر خطا',
     patches: 'مستندات فنی',
-    flashcards: 'مرور کارت‌ها',
-    preferences: 'هدف و یادآور',
+    flashcards: 'فلش‌کارت',
+    preferences: 'هدف و انتخاب درس',
   };
 
-  const DOCK_DESTINATIONS: ActiveTab[] = ['home', 'subject_hub', 'exams', 'map'];
+  const DOCK_DESTINATIONS: ActiveTab[] = ['home', 'exams', 'flashcards', 'audio'];
   const isDockVisible = DOCK_DESTINATIONS.includes(activeTab);
 
   const greeting = (() => {
@@ -795,10 +988,6 @@ export default function App() {
       } else {
         setActiveTab(originTabRef.current ?? 'home');
       }
-      return;
-    }
-    if (activeTab === 'lessons') {
-      setActiveTab('subject_hub');
       return;
     }
     if (activeTab === 'notebook') {
@@ -849,7 +1038,7 @@ export default function App() {
       onStartMistakeSession={handleStartMistakeSession}
       onOpenLessonNode={(nodeId) => {
         setSelectedLessonNodeId(nodeId);
-        setActiveTab('lessons');
+        setActiveTab('audio');
       }}
       onToggleResolved={(questionId, resolved) => {
         setMistakeEntries((prev) =>
@@ -877,6 +1066,13 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col ambient-bento-bg text-[var(--text)] transition-colors">
+      <PlasmaFlowShader
+        colors={isDark ? PLASMA_DARK_COLORS : PLASMA_LIGHT_COLORS}
+        speed={isDark ? 0.65 : 0.55}
+        intensity={isDark ? 0.78 : 0.58}
+        grain={isDark ? 0.03 : 0.02}
+      />
+      <AppSplashReveal isDark={isDark} />
       {!learnerStateHydrated && (
         <div
           role="status"
@@ -944,18 +1140,15 @@ export default function App() {
             >
               ★ {toFaDigits(stats.streakDays)} روز
             </button>
-            <button
-              type="button"
-              onClick={() => {
+            <ThemeSwitch
+              checked={isDark}
+              onChange={(nextDark) => {
                 tmaHaptic.selection();
-                setIsDark((prev) => !prev);
+                setIsDark(nextDark);
               }}
-              className="ael-icon-btn"
-              aria-label={isDark ? 'تغییر به تم روشن' : 'تغییر به تم تیره'}
-              title={isDark ? 'تم روشن' : 'تم تیره'}
-            >
-              {isDark ? <Sun className="h-4 w-4" aria-hidden="true" /> : <Moon className="h-4 w-4" aria-hidden="true" />}
-            </button>
+              size={9}
+              ariaLabel={isDark ? 'تغییر به تم روشن' : 'تغییر به تم تیره'}
+            />
             <button
               type="button"
               onClick={() => {
@@ -1111,15 +1304,15 @@ export default function App() {
             onStartPracticeNode={handleStartPracticeNode}
             onOpenLessonNode={(nodeId) => {
               setSelectedLessonNodeId(nodeId);
-              setActiveTab('lessons');
+              setActiveTab('audio');
             }}
             onNavigateTab={(t) => {
               setHomeSection('today');
-              setActiveTab(t);
+              setActiveTab(t === 'lessons' || t === 'subject_hub' ? 'audio' : t);
             }}
             onSelectSubject={(subjId) => {
               setSelectedSubjectId(subjId);
-              setActiveTab('subject_hub');
+              setActiveTab('audio');
             }}
             onResetToZeroState={handleResetToZeroState}
           />
@@ -1242,7 +1435,7 @@ export default function App() {
             }}
             onOpenLessonNode={(nodeId) => {
               setSelectedLessonNodeId(nodeId);
-              setActiveTab('lessons');
+              setActiveTab('audio');
             }}
             onOpenMistakeNotebook={() => setActiveTab('notebook')}
             onRestartMistakes={handleStartMistakeSession}
@@ -1255,23 +1448,12 @@ export default function App() {
           />
         )}
 
-        {activeTab === 'lessons' && (
-          <div className="space-y-3">
-            <button type="button" onClick={() => setActiveTab('subject_hub')} className="ael-row-card min-h-[48px] text-sm font-bold text-slate-700 dark:text-slate-200">
-              <BookOpen className="h-5 w-5 text-slate-500" aria-hidden="true" />
-              بازگشت به پیشخوان مطالعه
-            </button>
-            <LessonsLibraryView
-            nodes={nodes}
-            lessons={lessons}
-            questions={questions}
-            nodeStates={nodeStates}
-            examFrequencyMap={examFrequencyMap}
-            initialSelectedNodeId={selectedLessonNodeId}
-            onStartPracticeNode={handleStartPracticeNode}
-            onRateLessonUnderstanding={handleRateLessonUnderstanding}
-            />
-          </div>
+        {activeTab === 'audio' && (
+          <AudioLessonsView
+            selectedSubjectIds={activeSubjectIds}
+            isDark={isDark}
+            onStartPractice={() => setActiveTab('exams')}
+          />
         )}
 
         {activeTab === 'notebook' && renderMistakeNotebook()}
@@ -1341,6 +1523,7 @@ export default function App() {
               <ExamBuilderView
                 nodes={nodes}
                 questions={questions}
+                selectedSubjectIds={activeSubjectIds}
                 onStart={handleStartCustomQuestions}
                 onCancel={() => setPracticeSeg('exams')}
               />
@@ -1349,6 +1532,7 @@ export default function App() {
             nodes={nodes}
             lessons={lessons}
             selectedBranch={stats.selectedMajorBranch || 'business'}
+            selectedSubjectIds={activeSubjectIds}
             initialYear={selectedExamYear}
             onChangeBranch={(branch) =>
               setStats((prev) => ({
@@ -1436,60 +1620,10 @@ export default function App() {
             }}
             onOpenLessonNode={(nodeId) => {
               setSelectedLessonNodeId(nodeId);
-              setActiveTab('lessons');
+              setActiveTab('audio');
             }}
               />
             )}
-          </div>
-        )}
-
-        {activeTab === 'subject_hub' && (
-          <div className="space-y-3">
-            <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
-              <button
-                type="button"
-                onClick={() => setActiveTab('lessons')}
-                className="ael-list-row min-h-[48px] justify-center text-xs font-bold"
-              >
-                <BookOpen className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
-                <span>کتابخانهٔ درسنامه</span>
-              </button>
-              <button
-                type="button"
-                onClick={() => setActiveTab('flashcards')}
-                className="ael-list-row min-h-[48px] justify-center text-xs font-bold"
-              >
-                <Layers className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
-                <span>مرور کتاب و فلش‌کارت</span>
-                {dueMistakeCards > 0 && (
-                  <span className="chip chip-warn">{toFaDigits(dueMistakeCards)}</span>
-                )}
-              </button>
-              <button
-                type="button"
-                onClick={() => setActiveTab('preferences')}
-                className="ael-list-row min-h-[48px] justify-center text-xs font-bold"
-              >
-                <Target className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
-                <span>هدف و انتخاب درس</span>
-              </button>
-            </div>
-            <SubjectDedicatedHubView
-              initialSubjectId={selectedSubjectId ?? undefined}
-              nodes={nodes}
-              lessons={lessons}
-              questions={questions}
-              yearlyQuestions={MASTER_YEARLY_KONKOR_QUESTIONS}
-              onStartCoursePractice={handleStartCoursePractice}
-              onOpenLesson={(nodeId) => {
-                setSelectedLessonNodeId(nodeId);
-                setActiveTab('lessons');
-              }}
-              onRecordMistake={(q, opt) => recordAnswerInNotebook(q, opt, false, 'concept_gap')}
-              dependencies={dependencies}
-              nodeStates={nodeStates}
-              onStartNodePractice={(nodeId) => handleStartPracticeNode(nodeId, 'practice')}
-            />
           </div>
         )}
 
@@ -1502,9 +1636,11 @@ export default function App() {
         {activeTab === 'flashcards' && (
           <Suspense fallback={<ViewLoading />}>
             <ReviewBookView
+              selectedSubjectIds={activeSubjectIds}
+              isDark={isDark}
               onOpenLessonNode={(nodeId) => {
                 setSelectedLessonNodeId(nodeId);
-                setActiveTab('lessons');
+                setActiveTab('audio');
               }}
               onExit={() => setActiveTab('home')}
             />
@@ -1513,7 +1649,13 @@ export default function App() {
 
         {activeTab === 'preferences' && (
           <div className="mx-auto max-w-xl space-y-4">
-            <StudyPreferencesView onboarding={onboarding} />
+            <StudyPreferencesView
+              onboarding={onboarding}
+              onUpdateOnboarding={handleUpdateOnboarding}
+              dailyMinutesOverride={budgetMinutes}
+              onDailyMinutesChange={handleDailyMinutesChange}
+              onDeleteAccount={handleDeleteAccount}
+            />
             <CourseSelectionCard
               examLevel={
                 onboardLevel === 'bachelor'
@@ -1529,7 +1671,20 @@ export default function App() {
                   ? null
                   : onboarding?.track ?? (onboardLevel === 'phd' ? 'phd_all' : null)
               }
-              onSaved={() => {
+              onSaved={(savedIds) => {
+                setActiveSubjectIds(savedIds);
+                if (onboarding) {
+                  const nextOnboarding: OnboardingResult = {
+                    ...onboarding,
+                    selectedSubjectIds: savedIds,
+                  };
+                  setOnboarding(nextOnboarding);
+                  try {
+                    window.localStorage.setItem('ael.onboarding', JSON.stringify(nextOnboarding));
+                  } catch {
+                    /* ignore */
+                  }
+                }
                 void fetchLearnerScope().then((scope) => {
                   if (scope) setLearnerScope(scope);
                 });
@@ -1539,42 +1694,33 @@ export default function App() {
         )}
       </main>
 
-      {/* نوار ناوبری پایین: چهار مقصد ثابت بدون FAB مزاحم */}
-      {isDockVisible && (
-        <nav className="ael-nav" aria-label="ناوبری اصلی">
-          <div className="ael-nav-inner">
-            {[
-              { id: 'home' as ActiveTab, label: 'امروز', icon: Home },
-              { id: 'subject_hub' as ActiveTab, label: 'مطالعه', icon: BookOpen },
-              { id: 'exams' as ActiveTab, label: 'تمرین', icon: Target },
-              { id: 'map' as ActiveTab, label: 'پیشرفت', icon: BarChart3 },
-            ].map((item) => {
-              const Icon = item.icon;
-              const isActive =
-                activeTab === item.id ||
-                (item.id === 'subject_hub' && (activeTab === 'lessons' || activeTab === 'flashcards')) ||
-                (item.id === 'exams' && activeTab === 'notebook');
-              return (
-                <button
-                  key={item.id}
-                  type="button"
-                  data-active={isActive}
-                  aria-current={isActive ? 'page' : undefined}
-                  onClick={() => {
-                    tmaHaptic.selection();
-                    if (item.id === 'subject_hub') setSelectedSubjectId(null);
-                    setActiveTab(item.id);
-                  }}
-                  className="ael-nav-btn"
-                >
-                  <Icon aria-hidden="true" />
-                  <span>{item.label}</span>
-                </button>
-              );
-            })}
-          </div>
-        </nav>
-      )}
+      {/* نوار ناوبری پایین: کپسول شیشه‌ای مایع با چهار مقصد ثابت (امروز · تست · فلش‌کارت · صوت) */}
+      {isDockVisible && (() => {
+        const dockItems = [
+          { id: 'home' as ActiveTab, label: 'امروز', icon: <Home aria-hidden="true" />, fx: 'glow' as const },
+          { id: 'exams' as ActiveTab, label: 'تست', icon: <Target aria-hidden="true" />, fx: 'pop' as const },
+          { id: 'flashcards' as ActiveTab, label: 'فلش‌کارت', icon: <Layers aria-hidden="true" />, fx: 'wave' as const },
+          { id: 'audio' as ActiveTab, label: 'صوت', icon: <Headphones aria-hidden="true" />, fx: 'drop' as const },
+        ];
+        const activeIdx = Math.max(
+          0,
+          dockItems.findIndex(
+            (item) => activeTab === item.id || (item.id === 'exams' && activeTab === 'notebook')
+          )
+        );
+        return (
+          <LiquidNavbar
+            items={dockItems}
+            activeIndex={activeIdx}
+            tone={isDark ? 'dark' : 'light'}
+            ariaLabel="ناوبری اصلی"
+            onChange={(_idx, item) => {
+              tmaHaptic.selection();
+              setActiveTab(item.id as ActiveTab);
+            }}
+          />
+        );
+      })()}
 
       {/* شیت تنظیمات */}
       <dialog
@@ -1601,156 +1747,120 @@ export default function App() {
           </div>
 
           <div className="space-y-5 text-sm">
-            <div className="space-y-2">
-              <span className="block text-xs font-bold text-[var(--text-2)]">
-                تم ظاهری
-              </span>
-              <div className="flex gap-2">
-                {[
-                  { id: 'dark', label: 'تیره', icon: Moon },
-                  { id: 'light', label: 'روشن', icon: Sun },
-                ].map((option) => {
-                  const Icon = option.icon;
-                  const active = (option.id === 'dark') === isDark;
-                  return (
-                    <button
-                      key={option.id}
-                      type="button"
-                      data-active={active}
-                      onClick={() => {
-                        tmaHaptic.selection();
-                        setIsDark(option.id === 'dark');
-                      }}
-                      className="seg-pill flex items-center gap-1.5"
-                    >
-                      <Icon className="h-4 w-4" aria-hidden="true" />
-                      {option.label}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <div className="space-y-2">
-              <label
-                htmlFor="ael-budget"
-                className="flex items-center justify-between text-xs font-bold text-[var(--text-2)]"
-              >
-                <span>بودجهٔ مطالعهٔ روزانه</span>
-                <span className="tabular-nums text-[var(--brand)]">
-                  {toFaDigits(budgetMinutes)} دقیقه
+            <div className="ael-surface-muted flex items-center justify-between gap-3 py-3">
+              <div className="space-y-0.5">
+                <span className="block text-sm font-bold text-[var(--text)]">
+                  تم ظاهری
                 </span>
-              </label>
-              <input
-                id="ael-budget"
-                type="range"
-                min={15}
-                max={90}
-                step={15}
-                value={budgetMinutes}
-                onChange={(e) => {
-                  const minutes = Number(e.target.value);
-                  setStats((prev) => ({
-                    ...prev,
-                    dailyTargetQuestions: Math.round(minutes / 3),
-                    dailyStudyHours: Math.round((minutes / 60) * 10) / 10,
-                  }));
+                <span className="block text-xs text-[var(--text-2)]">
+                  {isDark ? 'حالت تیره (شب)' : 'حالت روشن (روز)'}
+                </span>
+              </div>
+              <ThemeSwitch
+                checked={isDark}
+                onChange={(nextDark) => {
+                  tmaHaptic.selection();
+                  setIsDark(nextDark);
                 }}
-                className="w-full accent-[var(--brand)]"
+                size={13}
               />
             </div>
 
-            <div className="space-y-2">
-              <span className="block text-xs font-bold text-[var(--text-2)]">
-                برنامه و مرور
-              </span>
-              <div className="grid grid-cols-1 gap-2">
-                {[
-                  {
-                    label: 'هدف دوم و یادآور روزانه',
-                    icon: Target,
-                    onClick: () => {
-                      setIsSettingsOpen(false);
-                      setActiveTab('preferences');
-                    },
-                  },
-                  {
-                    label: 'مرور کتاب و فلش‌کارت',
-                    icon: Layers,
-                    onClick: () => {
-                      setIsSettingsOpen(false);
-                      setActiveTab('flashcards');
-                    },
-                  },
-                ].map((item) => {
-                  const Icon = item.icon;
-                  return (
-                    <button
-                      key={item.label}
-                      type="button"
-                      onClick={() => {
-                        tmaHaptic.selection();
-                        item.onClick();
-                      }}
-                      className="ael-list-row"
-                    >
-                      <Icon className="h-4 w-4 shrink-0 text-[var(--brand)]" aria-hidden="true" />
-                      <span className="text-sm font-bold text-[var(--text)]">{item.label}</span>
-                    </button>
-                  );
-                })}
+            {isSettingsOpen && (
+              <div className="space-y-4">
+                <StudyPreferencesView
+                  onboarding={onboarding}
+                  onUpdateOnboarding={handleUpdateOnboarding}
+                  dailyMinutesOverride={budgetMinutes}
+                  onDailyMinutesChange={handleDailyMinutesChange}
+                  onDeleteAccount={handleDeleteAccount}
+                />
+                <CourseSelectionCard
+                  examLevel={
+                    onboardLevel === 'bachelor'
+                      ? null
+                      : onboarding
+                        ? onboardLevel === 'phd'
+                          ? 'doctorate'
+                          : 'master'
+                        : null
+                  }
+                  subGroupId={
+                    onboardLevel === 'bachelor'
+                      ? null
+                      : onboarding?.track ?? (onboardLevel === 'phd' ? 'phd_all' : null)
+                  }
+                  onSaved={(savedIds) => {
+                    setActiveSubjectIds(savedIds);
+                    if (onboarding) {
+                      const nextOnboarding: OnboardingResult = {
+                        ...onboarding,
+                        selectedSubjectIds: savedIds,
+                      };
+                      setOnboarding(nextOnboarding);
+                      try {
+                        window.localStorage.setItem('ael.onboarding', JSON.stringify(nextOnboarding));
+                      } catch {
+                        /* ignore */
+                      }
+                    }
+                    void fetchLearnerScope().then((scope) => {
+                      if (scope) setLearnerScope(scope);
+                    });
+                  }}
+                />
               </div>
+            )}
 
-              {isDevToolsEnabled && (
-                <details className="rounded-xl border border-[var(--border)] bg-[var(--surface-2)] p-3">
-                  <summary className="min-h-[40px] cursor-pointer text-xs font-bold text-[var(--text-2)]">
-                    ابزار توسعه (dev)
-                  </summary>
-                  <div className="mt-2 grid grid-cols-1 gap-2">
-                    {[
-                      {
-                        label: 'شبیه‌ساز ربات تلگرام',
-                        icon: Bot,
-                        onClick: () => {
-                          setIsSettingsOpen(false);
-                          setIsBotSimulatorOpen(true);
-                        },
+            {isDevToolsEnabled && (
+              <details className="rounded-xl border border-[var(--border)] bg-[var(--surface-2)] p-3">
+                <summary className="min-h-[40px] cursor-pointer text-xs font-bold text-[var(--text-2)]">
+                  ابزار توسعه (dev)
+                </summary>
+                <div className="mt-2 grid grid-cols-1 gap-2">
+                  {[
+                    {
+                      label: 'شبیه‌ساز ربات تلگرام',
+                      icon: Bot,
+                      onClick: () => {
+                        setIsSettingsOpen(false);
+                        setIsBotSimulatorOpen(true);
                       },
-                      {
-                        label: isTmaMobileFrame
-                          ? 'بازگشت به نمای عریض'
-                          : 'پیش‌نمایش قاب موبایل مینی‌اپ',
-                        icon: isTmaMobileFrame ? Monitor : Smartphone,
-                        onClick: () => {
-                          setIsTmaMobileFrame((prev) => !prev);
-                        },
+                    },
+                    {
+                      label: isTmaMobileFrame
+                        ? 'بازگشت به نمای عریض'
+                        : 'پیش‌نمایش قاب موبایل مینی‌اپ',
+                      icon: isTmaMobileFrame ? Monitor : Smartphone,
+                      onClick: () => {
+                        setIsTmaMobileFrame((prev) => !prev);
                       },
-                      {
-                        label: 'مستندات فنی و کد ربات',
-                        icon: FileCode2,
-                        onClick: () => {
-                          setIsSettingsOpen(false);
-                          setActiveTab('patches');
-                        },
+                    },
+                    {
+                      label: 'مستندات فنی و کد ربات',
+                      icon: FileCode2,
+                      onClick: () => {
+                        setIsSettingsOpen(false);
+                        setActiveTab('patches');
                       },
-                    ].map((item) => {
-                      const Icon = item.icon;
-                      return (
-                        <button
-                          key={item.label}
-                          type="button"
-                          onClick={item.onClick}
-                          className="ael-list-row"
-                        >
-                          <Icon className="h-4 w-4 shrink-0 text-[var(--text-3)]" aria-hidden="true" />
-                          <span className="text-xs font-bold text-[var(--text)]">{item.label}</span>
-                        </button>
-                      );
-                    })}
-                  </div>
-                </details>
-              )}
-            </div>
+                    },
+                  ].map((item) => {
+                    const Icon = item.icon;
+                    return (
+                      <button
+                        key={item.label}
+                        type="button"
+                        onClick={item.onClick}
+                        className="ael-list-row"
+                      >
+                        <Icon className="h-4 w-4 shrink-0 text-[var(--text-3)]" aria-hidden="true" />
+                        <span className="text-xs font-bold text-[var(--text)]">{item.label}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+              </details>
+            )}
 
             {!stats.isZeroStateNewUser && (
               <button
@@ -1775,26 +1885,23 @@ export default function App() {
               </button>
             )}
 
-            <button
-              type="button"
+            <GlassButton
+              size="lg"
+              material="tinted"
+              className="w-full justify-center"
               onClick={() => {
                 tmaHaptic.impact('light');
                 setIsSettingsOpen(false);
-                showToast('تنظیمات ذخیره شد');
+                showToast('تنظیمات ذخیره شد', 'همهٔ ترجیحات و درس‌های شما به‌روز شد.');
               }}
-              className="cta"
             >
               ذخیره و بستن
-            </button>
+            </GlassButton>
           </div>
         </div>
       </dialog>
 
-      {toast && (
-        <div className="ael-toast" role="status">
-          {toast}
-        </div>
-      )}
+      <GlassToaster toaster={glassToast} title="اعلان‌ها" />
 
       {/* مودال شبیه‌ساز ربات تلگرام و کیبوردهای شیشه‌ای (@KonkorAELBot) */}
       {isBotSimulatorOpen && (
@@ -1816,7 +1923,7 @@ export default function App() {
               handleResetToZeroState();
             } else if (action.type === 'lesson' && action.nodeId) {
               setSelectedLessonNodeId(action.nodeId);
-              setActiveTab('lessons');
+              setActiveTab('audio');
             } else if (action.type === 'practice' && action.nodeId) {
               handleStartPracticeNode(action.nodeId, 'practice');
             } else if (action.type === 'proof' && action.nodeId) {
@@ -1857,6 +1964,15 @@ export default function App() {
         <OnboardingModal
           onComplete={(r) => {
             setOnboarding(r);
+            if (r.selectedSubjectIds && r.selectedSubjectIds.length > 0) {
+              setActiveSubjectIds(r.selectedSubjectIds);
+              if (r.level !== 'bachelor') {
+                void syncCourseSelection(r.selectedSubjectIds, {
+                  examLevel: r.level === 'phd' ? 'doctorate' : 'master',
+                  subGroupId: r.track ?? (r.level === 'phd' ? 'phd_all' : null),
+                });
+              }
+            }
             try {
               window.localStorage.setItem('ael.onboarding', JSON.stringify(r));
             } catch {

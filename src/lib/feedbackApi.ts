@@ -39,6 +39,7 @@ export type ReportTargetType =
   | 'question'
   | 'card'
   | 'flashcard'
+  | 'audio_episode'
   | 'lesson'
   | 'book'
   | 'exam'
@@ -50,6 +51,7 @@ export const REPORT_TARGET_LABELS: Record<ReportTargetType, string> = {
   question: 'سؤال',
   card: 'کارت درس',
   flashcard: 'فلش‌کارت',
+  audio_episode: 'آموزش صوتی',
   lesson: 'درس',
   book: 'کتاب',
   exam: 'آزمون',
@@ -77,6 +79,7 @@ function categoryForTarget(input: ContentReportInput): string {
       return input.contentId.startsWith('q.') ? 'question_report' : 'technical';
     case 'card':
     case 'flashcard':
+    case 'audio_episode':
     case 'lesson':
     case 'book':
     case 'section':

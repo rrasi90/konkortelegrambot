@@ -60,7 +60,7 @@ export class AppErrorBoundary extends Component<
             <button
               type="button"
               onClick={this.reset}
-              className="min-h-[44px] rounded-xl bg-blue-500 px-4 py-2 text-base font-bold text-slate-950 transition-colors hover:bg-blue-400"
+              className="min-h-[44px] rounded-xl bg-[var(--brand)] px-4 py-2 text-base font-bold text-[var(--brand-ink)] transition-colors hover:bg-[var(--brand-hover)]"
             >
               تلاش دوباره
             </button>

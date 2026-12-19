@@ -861,3 +861,6 @@ export * from './readiness-copy';
 
 // AEL-405/406 — تحلیل محتوا (تشخیص تکرار و کلید)
 export * from './analysis';
+
+// موتور انتخاب تطبیقی، FIRe، درهم‌آمیزی و نقشهٔ پوشش درس
+export * from './adaptive-engine';

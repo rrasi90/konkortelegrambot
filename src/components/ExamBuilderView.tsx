@@ -21,12 +21,14 @@ import {
   PRACTICE_MODE_ORDER,
 } from '../lib/practiceModes';
 import type { KnowledgeNode, QuestionItem } from '../data/konkorData';
-import { getCourseSectionForQuestion } from '../data/subjectHubMeta';
+import { getCourseSectionForNode, getCourseSectionForQuestion } from '../data/subjectHubMeta';
+import { isNodeAllowedBySubjects, isSectionAllowedBySubjects } from '../lib/subjectFilter';
 import { ChevronLeft, ChevronRight, Play, Filter, Clock } from 'lucide-react';
 
 interface ExamBuilderViewProps {
   nodes: KnowledgeNode[];
   questions: QuestionItem[];
+  selectedSubjectIds?: string[];
   onStart: (questions: QuestionItem[]) => void;
   onCancel?: () => void;
 }
@@ -41,18 +43,27 @@ interface ExamBuilderViewProps {
 export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
   nodes,
   questions,
+  selectedSubjectIds = [],
   onStart,
   onCancel,
 }) => {
   const [step, setStep] = useState<BuilderStepId>('scope');
   const [draft, setDraft] = useState<BuilderDraft>(EMPTY_BUILDER_DRAFT);
 
+  const allowedNodes = useMemo(
+    () => nodes.filter((node) => isNodeAllowedBySubjects(node, selectedSubjectIds)),
+    [nodes, selectedSubjectIds],
+  );
+
+  const allowedNodeIds = useMemo(() => new Set(allowedNodes.map((n) => n.id)), [allowedNodes]);
+
   const candidates = useMemo<BuilderCandidate[]>(
     () =>
       questions
         .filter((question) => !question.isQuarantinedProof)
+        .filter((question) => selectedSubjectIds.length === 0 || allowedNodeIds.has(question.nodeId))
         .map((question) => {
-          const sectionId = getCourseSectionForQuestion(question, nodes);
+          const sectionId = getCourseSectionForQuestion(question, allowedNodes);
           return {
             id: question.id,
             nodeId: question.nodeId,
@@ -60,17 +71,20 @@ export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
             courseSectionId: sectionId === 'unmapped' ? undefined : sectionId,
             expectedTimeMs: question.expectedTimeMs,
           };
-        }),
-    [questions, nodes],
+        })
+        .filter((candidate) => !candidate.courseSectionId || isSectionAllowedBySubjects(candidate.courseSectionId, selectedSubjectIds)),
+    [questions, allowedNodes, allowedNodeIds, selectedSubjectIds],
   );
 
   const courses = useMemo(() => {
-    const seen = new Map<string, string>();
-    for (const node of nodes) {
-      if (!seen.has(node.course)) seen.set(node.course, node.course);
+    const seen = new Map<string, { id: string; label: string }>();
+    for (const node of allowedNodes) {
+      const sectionId = getCourseSectionForNode(node);
+      if (sectionId === 'unmapped') continue;
+      if (!seen.has(sectionId)) seen.set(sectionId, { id: sectionId, label: node.course });
     }
-    return [...seen.values()].sort();
-  }, [nodes]);
+    return [...seen.values()].sort((a, b) => a.label.localeCompare(b.label, 'fa'));
+  }, [allowedNodes]);
 
   const scopedNodes = useMemo(() => {
     const scopedIds = new Set(
@@ -167,17 +181,17 @@ export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
           <div className="flex flex-wrap gap-2">
             {courses.map((course) => (
               <button
-                key={course}
+                key={course.id}
                 type="button"
-                aria-pressed={draft.courseSectionIds.includes(course)}
-                onClick={() => toggleCourse(course)}
+                aria-pressed={draft.courseSectionIds.includes(course.id)}
+                onClick={() => toggleCourse(course.id)}
                 className={`min-h-[44px] rounded-xl border px-3 text-xs font-bold ${
-                  draft.courseSectionIds.includes(course)
+                  draft.courseSectionIds.includes(course.id)
                     ? 'border-[var(--brand)] bg-[var(--brand)]/10 text-slate-900 dark:text-white'
                     : 'border-[var(--card-outline)] text-slate-600 dark:text-slate-300'
                 }`}
               >
-                {course}
+                {course.label}
               </button>
             ))}
           </div>

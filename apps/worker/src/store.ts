@@ -379,6 +379,9 @@ export interface DataStore {
   upsertDomainRow?(table: string, row: Record<string, unknown>): Promise<Record<string, unknown>>;
   listDomainRows?(table: string, filters: Array<{ column: string; value: string }>, limit: number): Promise<Array<Record<string, unknown>>>;
   updateDomainRow?(table: string, filters: Array<{ column: string; value: string }>, patch: Record<string, unknown>): Promise<Array<Record<string, unknown>>>;
+
+  /* ---------- حذف کامل حساب کاربری (حریم خصوصی) ---------- */
+  deleteUserAccount?(userId: string): Promise<boolean>;
 }
 
 /* ------------------------------------------------------------------ */
@@ -1611,5 +1614,25 @@ export class SupabaseStore implements DataStore {
     const clause = filters.map(f => `${f.column}=eq.${encodeURIComponent(f.value)}`).join('&');
     const rows = await this.request('PATCH', `${table}?${clause}`, patch) as Array<Record<string, unknown>> | null;
     return rows ?? [];
+  }
+
+  async deleteUserAccount(userId: string): Promise<boolean> {
+    const encoded = encodeURIComponent(userId);
+    // پاک‌سازی اختیاری جدول‌های وابسته (در صورت نبود ON DELETE CASCADE در DB).
+    const dependentTables = [
+      'reminder_preferences',
+      'user_course_selections',
+      'user_exam_selections',
+      'learner_skill_states',
+      'user_node_mastery',
+      'review_cards',
+      'user_stats',
+    ];
+    for (const table of dependentTables) {
+      await this.request('DELETE', table, undefined, `?user_id=eq.${encoded}`).catch(() => undefined);
+    }
+    await this.request('PATCH', 'feedback_threads', { user_id: null, telegram_user_id: null, chat_id: null }, `?user_id=eq.${encoded}`).catch(() => undefined);
+    await this.request('DELETE', 'users', undefined, `?id=eq.${encoded}`);
+    return true;
   }
 }

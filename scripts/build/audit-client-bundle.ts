@@ -17,7 +17,7 @@ export interface ClientBundleFinding {
 
 const SCAN_EXTENSIONS = new Set(['.js', '.mjs', '.cjs', '.json', '.html', '.map']);
 /** Vite emits an entry chunk and dynamic chunks, each with an eight-character hash. */
-const HASHED_BUNDLE = /^(?:index-[A-Za-z0-9_-]+|[A-Za-z0-9][\w.-]*-[A-Za-z0-9_-]{8})\.(?:js|css)$/;
+const HASHED_BUNDLE = /^(?:index-[A-Za-z0-9_-]+|[A-Za-z0-9][\w.-]*-[A-Za-z0-9_-]{8})\.(?:js|css|woff2?)$/;
 /**
  * R-036 گارد سخت — بدون هیچ استثنا (مأموریت v4 §3.2):
  *  - الگوی فیلد+مقدار: کلید پاسخ داده‌شده (نه خواندن خصوصیت مثل q.correctOption).

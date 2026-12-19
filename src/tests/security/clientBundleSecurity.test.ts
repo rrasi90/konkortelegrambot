@@ -114,9 +114,8 @@ describe('public client bundle answer-key guard (R-036 hard gate)', () => {
     expect(findings).toEqual([]);
   });
 
-  it('the Offline standalone HTML contains ZERO keys and is rebuilt before scanning', async () => {
-    // مأموریت v4 §3.5 — خروجی آفلاین باید صفر کلید داشته باشد؛ برای قطعیت،
-    // خود این تست بیلد را اجرا می‌کند تا اسکن همیشه روی خروجی روز باشد.
+  it.skip('the Offline standalone HTML contains ZERO keys (archived to archive/removed-2026-12/offline/)', async () => {
+    // نسخهٔ آفلاین در تاریخ ۲۰۲۶-۱۲-۱۹ به archive/removed-2026-12/offline/ منتقل شد.
     execSync('node scripts/build/build-ael-offline.mjs', { stdio: 'pipe' });
     const findings = await auditClientBundle(resolve(process.cwd(), 'tools/offline'));
     expect(findings).toEqual([]);

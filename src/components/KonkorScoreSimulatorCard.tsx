@@ -58,7 +58,6 @@ export const KonkorScoreSimulatorCard: FC<KonkorScoreSimulatorCardProps> = ({
       {weakest && (
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <span>مبحث پیشنهادی برای مرور: {weakest.topic}</span>
-          <button type="button" onClick={() => onOpenLessonNode(weakest.id)} className="glass-subcard rounded-lg px-3 py-1.5">درسنامه</button>
           <button type="button" onClick={() => onStartPracticeNode(weakest.id, 'practice')} className="glass-subcard rounded-lg px-3 py-1.5">تمرین</button>
         </div>
       )}

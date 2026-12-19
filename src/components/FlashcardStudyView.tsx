@@ -10,8 +10,13 @@
  */
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  BookOpen, CheckCircle2, ChevronDown, Flag, Layers, RotateCw, Undo2, Volume2,
+  BookOpen, CheckCircle2, ChevronDown, ChevronRight, Flag, Layers, RotateCw, Undo2, Volume2,
 } from 'lucide-react';
+import { GlassFolder, type ArtPreset } from './ui/glass-folder-cards';
+import { GlassButton } from './ui/glass-button';
+import { GlassSelect } from './ui/glass-select';
+import { LiquidGlassFlipCard } from './ui/liquid-glass-flip-card';
+import { isFlashcardCourseAllowedBySubjects } from '../lib/subjectFilter';
 import { FLASHCARD_COURSES } from '../data/flashcards';
 import {
   ANKI_STUDY_CARDS,
@@ -73,23 +78,19 @@ const REVIEW_REASON_HINTS: Record<string, string> = {
 const RATING_LABELS: Record<FlashcardRating, { label: string; className: string }> = {
   1: {
     label: 'دوباره',
-    className:
-      'border-[var(--danger)]/40 text-[var(--danger)] hover:bg-[var(--danger-soft)]',
+    className: 'bg-rose-600/90 text-white',
   },
   2: {
     label: 'سخت',
-    className:
-      'border-[var(--attention-border)] text-[var(--attention)] hover:bg-[var(--attention-soft)]',
+    className: 'bg-amber-500/90 text-neutral-950',
   },
   3: {
     label: 'خوب',
-    className:
-      'border-[var(--subject-line)] text-[var(--subject-text)] bg-[var(--subject-soft)] hover:opacity-90',
+    className: 'bg-emerald-600/90 text-white',
   },
   4: {
     label: 'آسان',
-    className:
-      'border-[var(--success)]/40 text-[var(--success)] hover:bg-[var(--success-soft)]',
+    className: 'bg-[var(--brand)] text-[var(--brand-ink)]',
   },
 };
 
@@ -117,13 +118,15 @@ function loadDeck(): StudyCard[] {
 }
 
 export const FlashcardStudyView: React.FC<{
+  selectedSubjectIds?: string[];
+  isDark?: boolean;
   onOpenLessonNode?: (nodeId: string) => void;
   onExit?: () => void;
-}> = ({ onOpenLessonNode, onExit }) => {
+}> = ({ selectedSubjectIds = [], isDark = true, onOpenLessonNode, onExit }) => {
   const [schedules, setSchedules] = useState<Record<string, CardSchedule>>(() => loadCardSchedules());
   const schedulesRef = useRef(schedules);
   const [deck, setDeck] = useState<StudyCard[]>(() => loadDeck());
-  const [selectedCourse, setSelectedCourse] = useState('all');
+  const [selectedCourse, setSelectedCourse] = useState<string | null>(null);
   const [layerFilter, setLayerFilter] = useState<'all' | CardLayer>('all');
   const [mode, setMode] = useState<SessionMode>('reveal');
   const [sessionCards, setSessionCards] = useState<StudyCard[]>([]);
@@ -165,21 +168,52 @@ export const FlashcardStudyView: React.FC<{
     };
   }, []);
 
+  const allowedDeck = useMemo(
+    () => deck.filter((card) => isFlashcardCourseAllowedBySubjects(card.courseId, selectedSubjectIds)),
+    [deck, selectedSubjectIds],
+  );
+
   const courseOptions = useMemo(() => {
     const map = new Map<string, string>();
-    for (const course of FLASHCARD_COURSES) map.set(course.id, course.title);
-    for (const card of deck) if (!map.has(card.courseId)) map.set(card.courseId, card.courseTitle);
-    return [...map.entries()].map(([id, title]) => ({ id, title }));
-  }, [deck]);
+    for (const course of FLASHCARD_COURSES) {
+      if (isFlashcardCourseAllowedBySubjects(course.id, selectedSubjectIds)) {
+        map.set(course.id, course.title);
+      }
+    }
+    for (const card of allowedDeck) {
+      if (!map.has(card.courseId)) map.set(card.courseId, card.courseTitle);
+    }
+    return [...map.entries()]
+      .map(([id, title]) => {
+        const cardsInCourse = allowedDeck.filter((card) => card.courseId === id);
+        return {
+          id,
+          title,
+          count: cardsInCourse.length,
+          previewFiles: cardsInCourse.slice(0, 3).map((card) => ({
+            name: card.front.slice(0, 28) + (card.front.length > 28 ? '…' : ''),
+            meta: card.layer ?? 'L1',
+          })),
+        };
+      })
+      .filter((option) => option.count > 0);
+  }, [allowedDeck, selectedSubjectIds]);
+
+  // اگر کاربر دروس را تغییر دهد و پوشهٔ فعلی دیگر جزو دروس انتخابی نباشد، برمی‌گردیم به لیست پوشه‌ها
+  useEffect(() => {
+    if (selectedCourse && !courseOptions.some((c) => c.id === selectedCourse)) {
+      setSelectedCourse(null);
+    }
+  }, [courseOptions, selectedCourse]);
 
   const buildQueue = useCallback(() => {
-    return buildFlashcardQueue(deck, schedulesRef.current, {
-      courseId: selectedCourse,
+    return buildFlashcardQueue(allowedDeck, schedulesRef.current, {
+      courseId: selectedCourse ?? 'all',
       layer: layerFilter,
       mode,
       cap: reviewCap,
     });
-  }, [deck, layerFilter, mode, selectedCourse, reviewCap]);
+  }, [allowedDeck, layerFilter, mode, selectedCourse, reviewCap]);
 
   useEffect(() => {
     const queue = buildQueue();
@@ -386,17 +420,49 @@ export const FlashcardStudyView: React.FC<{
         <div className="mt-3 text-xs leading-6 text-[var(--text-2)] text-start">{current.extra}</div>
       )}
       <div className="mt-2 text-xs text-[var(--text-3)] text-end" dir="auto">{current.source}</div>
-      {current.nodeId && onOpenLessonNode && (
-        <button
-          type="button"
-          onClick={() => onOpenLessonNode(current.nodeId!)}
-          className="cta-secondary mt-3 text-xs"
-        >
-          <BookOpen className="h-3.5 w-3.5" aria-hidden="true" /> درسنامهٔ این مبحث
-        </button>
-      )}
     </>
   ) : null;
+
+  // نمای اول: پوشه‌های شیشه‌ای دروس انتخاب‌شده (Glass Folder Cards)
+  if (selectedCourse === null) {
+    const artCycle: ArtPreset[] = ['sapphire', 'aurora', 'verdant', 'dusk', 'ember', 'glacier'];
+    return (
+      <div className="mx-auto my-4 w-full max-w-2xl space-y-4">
+        <div className="space-y-1 px-1">
+          <h2 className="text-lg font-extrabold text-[var(--text)]">پوشهٔ فلش‌کارت درس‌های شما</h2>
+          <p className="text-xs leading-6 text-[var(--text-2)]">
+            {selectedSubjectIds.length > 0
+              ? 'فقط درس‌هایی که انتخاب کرده‌اید نمایش داده می‌شوند. روی هر پوشه بزنید تا مرور همان درس شروع شود.'
+              : 'برای شروع مرور، روی پوشهٔ یکی از درس‌ها بزنید.'}
+          </p>
+        </div>
+        {courseOptions.length === 0 ? (
+          <div className="ael-surface py-10 text-center">
+            <p className="text-sm text-[var(--text-2)]">
+              برای درس‌های انتخابی شما هنوز فلش‌کارتی ثبت نشده است.
+            </p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-2 place-items-center gap-4 py-2 sm:gap-6">
+            {courseOptions.map((option, idx) => (
+              <GlassFolder
+                key={option.id}
+                label={option.title}
+                meta={`${toFaDigits(option.count)} فلش‌کارت`}
+                tone={isDark ? 'dark' : 'light'}
+                art={artCycle[idx % artCycle.length]}
+                seed={idx * 7 + 3}
+                files={option.previewFiles}
+                width={162}
+                appearDelay={idx * 70}
+                onOpen={() => setSelectedCourse(option.id)}
+              />
+            ))}
+          </div>
+        )}
+      </div>
+    );
+  }
 
   if (sessionDone) {
     return (
@@ -407,7 +473,7 @@ export const FlashcardStudyView: React.FC<{
         </h2>
         <p className="mt-2 text-sm leading-6 text-[var(--text-2)]">
           {sessionCards.length === 0
-            ? 'برای این فیلتر کارتی نمانده است. فیلتر را تغییر دهید یا کارت شخصی بسازید.'
+            ? 'برای این درس کارتی در صف نمانده است. به پوشهٔ درس‌ها برگردید یا کارت شخصی بسازید.'
             : `${toFaDigits(ratedCount)} مرور ثبت شد · دوباره: ${toFaDigits(stats.again)} · سخت: ${toFaDigits(stats.hard)} · خوب: ${toFaDigits(stats.good)} · آسان: ${toFaDigits(stats.easy)}`}
         </p>
         {ratedCount > 0 && (
@@ -432,6 +498,13 @@ export const FlashcardStudyView: React.FC<{
           </p>
         )}
         <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => setSelectedCourse(null)}
+            className="cta-secondary"
+          >
+            <ChevronRight className="h-4 w-4" aria-hidden="true" /> بازگشت به پوشهٔ درس‌ها
+          </button>
           <button
             type="button"
             onClick={restart}
@@ -476,6 +549,19 @@ export const FlashcardStudyView: React.FC<{
       data-subject={subjectKey}
       className="mx-auto my-4 max-w-xl space-y-3.5"
     >
+      <div className="flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => setSelectedCourse(null)}
+          className="inline-flex min-h-[40px] items-center gap-1 rounded-[var(--radius-pill)] border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-bold text-[var(--text)] cursor-pointer hover:bg-[var(--surface-2)]"
+        >
+          <ChevronRight className="h-4 w-4" aria-hidden="true" />
+          پوشهٔ درس‌ها
+        </button>
+        <span className="truncate text-xs font-bold text-[var(--text-2)]">
+          {courseOptions.find((c) => c.id === selectedCourse)?.title ?? ''}
+        </span>
+      </div>
       {/* نوار پیشرفت ۲ پیکسل با رنگ هویتی درس */}
       <div className="h-[2px] w-full overflow-hidden rounded-full bg-[var(--surface-2)]">
         <div
@@ -505,46 +591,39 @@ export const FlashcardStudyView: React.FC<{
             </span>
           </div>
           <div className="grid grid-cols-3 gap-2">
-            <label className="text-xs font-bold text-[var(--text-2)]">
-              درس
-              <select
-                value={selectedCourse}
-                onChange={(event) => setSelectedCourse(event.target.value)}
-                className="field-input mt-1 min-h-[40px] px-2 text-xs"
-              >
-                <option value="all">همه</option>
-                {courseOptions.map((course) => <option key={course.id} value={course.id}>{course.title}</option>)}
-              </select>
-            </label>
-            <label className="text-xs font-bold text-[var(--text-2)]">
-              لایه
-              <select
-                value={layerFilter}
-                onChange={(event) => setLayerFilter(event.target.value as 'all' | CardLayer)}
-                className="field-input mt-1 min-h-[40px] px-2 text-xs"
-              >
-                <option value="all">همه</option>
-                <option value="L1">L1</option>
-                <option value="L2">L2</option>
-                <option value="L3">L3</option>
-              </select>
-            </label>
-            <label className="text-xs font-bold text-[var(--text-2)]">
-              حالت
-              <select
-                value={mode}
-                onChange={(event) => setMode(event.target.value as SessionMode)}
-                className="field-input mt-1 min-h-[40px] px-2 text-xs"
-              >
-                {(['main', 'more'] as const).map((group) => (
-                  <optgroup key={group} label={group === 'main' ? 'حالت‌های اصلی' : 'بیشتر'}>
-                    {STUDY_MODES.filter((item) => item.group === group).map((item) => (
-                      <option key={item.id} value={item.id}>{item.label}</option>
-                    ))}
-                  </optgroup>
-                ))}
-              </select>
-            </label>
+            <GlassSelect
+              label="درس"
+              size="sm"
+              value={selectedCourse}
+              options={[
+                { value: 'all', label: 'همه' },
+                ...courseOptions.map((course) => ({ value: course.id, label: course.title })),
+              ]}
+              onValueChange={(val) => setSelectedCourse(val)}
+            />
+            <GlassSelect
+              label="لایه"
+              size="sm"
+              value={layerFilter}
+              options={[
+                { value: 'all', label: 'همه' },
+                { value: 'L1', label: 'L1' },
+                { value: 'L2', label: 'L2' },
+                { value: 'L3', label: 'L3' },
+              ]}
+              onValueChange={(val) => setLayerFilter(val as 'all' | CardLayer)}
+            />
+            <GlassSelect
+              label="حالت"
+              size="sm"
+              value={mode}
+              options={STUDY_MODES.map((item) => ({
+                value: item.id,
+                label: item.label,
+                group: item.group === 'main' ? 'حالت‌های اصلی' : 'بیشتر',
+              }))}
+              onValueChange={(val) => setMode(val as SessionMode)}
+            />
           </div>
           <p className="text-xs leading-5 text-[var(--text-3)]">
             {STUDY_MODES.find((item) => item.id === mode)?.hint}
@@ -569,167 +648,240 @@ export const FlashcardStudyView: React.FC<{
         </span>
       </div>
 
-      {/* کارت اصلی مرور با ستون فقرات رنگی ۳ پیکسل */}
-      <div className="ael-surface subject-spine flex min-h-[250px] flex-col justify-center p-5">
-        <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-[var(--text-3)]">
-          <span className="rounded bg-[var(--surface-2)] px-2 py-0.5 font-bold text-[var(--text-2)]">
-            {current.layer}
-          </span>
-          <span>
-            {current.tags.includes('مرور خطا')
-              ? 'مرور خطا'
-              : current.origin === 'anki'
-                ? 'انکی'
-                : current.origin === 'user'
-                  ? 'کارت شخصی'
-                  : 'دستی'}
-          </span>
-          <span aria-hidden="true">·</span>
-          <span>
-            {current.type === 'term'
-              ? 'اصطلاح'
-              : current.type === 'formula'
-                ? 'فرمول'
-                : current.type === 'comparison'
-                  ? 'مقایسه'
-                  : current.type === 'question'
-                    ? 'پرسش'
-                    : 'مفهوم'}
-          </span>
-          <span aria-hidden="true">·</span>
-          <span>
-            {current.difficulty === 'basic'
-              ? 'پایه'
-              : current.difficulty === 'intermediate'
-                ? 'متوسط'
-                : 'پیشرفته'}
-          </span>
-        </div>
-
-        {current.reviewReason && REVIEW_REASON_HINTS[current.reviewReason] && (
-          <div className="paper-callout mb-3 px-3.5 py-2.5 text-sm leading-7 text-[var(--text)]">
-            {REVIEW_REASON_HINTS[current.reviewReason]}
+      {/* کارت اصلی مرور — در حالت‌های مفهومی با ضربه روی خود کارت به‌صورت سه‌بعدی می‌چرخد */}
+      {isTypedMode(mode) || isChoiceMode(mode) ? (
+        <div className="glass subject-spine flex min-h-[250px] flex-col justify-center p-5">
+          <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-[var(--text-3)]">
+            <span className="rounded bg-[var(--surface-2)] px-2 py-0.5 font-bold text-[var(--text-2)]">
+              {current.layer}
+            </span>
+            <span>
+              {current.tags.includes('مرور خطا')
+                ? 'مرور خطا'
+                : current.origin === 'anki'
+                  ? 'انکی'
+                  : current.origin === 'user'
+                    ? 'کارت شخصی'
+                    : 'دستی'}
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>
+              {current.type === 'term'
+                ? 'اصطلاح'
+                : current.type === 'formula'
+                  ? 'فرمول'
+                  : current.type === 'comparison'
+                    ? 'مقایسه'
+                    : current.type === 'question'
+                      ? 'پرسش'
+                      : 'مفهوم'}
+            </span>
+            <span aria-hidden="true">·</span>
+            <span>
+              {current.difficulty === 'basic'
+                ? 'پایه'
+                : current.difficulty === 'intermediate'
+                  ? 'متوسط'
+                  : 'پیشرفته'}
+            </span>
           </div>
-        )}
 
-        {isTypedMode(mode) ? (
-          <div className="space-y-3">
-            <div className="text-xs font-bold text-[var(--text-2)]">
-              {mode === 'type'
-                ? 'اصطلاح مناسب برای این تعریف چیست؟'
-                : mode === 'reverse'
-                  ? 'صورت پرسش این پاسخ چیست؟'
-                  : mode === 'cloze'
-                    ? 'واژهٔ حذف‌شده چیست؟'
-                    : 'پاسخ یا قدم اول را بنویسید.'}
+          {current.reviewReason && REVIEW_REASON_HINTS[current.reviewReason] && (
+            <div className="paper-callout mb-3 px-3.5 py-2.5 text-sm leading-7 text-[var(--text)]">
+              {REVIEW_REASON_HINTS[current.reviewReason]}
             </div>
-            <div className="whitespace-pre-line text-base font-semibold leading-8 text-[var(--text)]">
-              {prompt}
-            </div>
-            <input
-              value={typed}
-              onChange={(event) => setTyped(event.target.value)}
-              onKeyDown={(event) => { if (event.key === 'Enter') handleTypedSubmit(); }}
-              placeholder="پاسخ را تایپ کنید"
-              className="field-input py-3 text-base"
-            />
-            {!flipped && (
-              <button
-                type="button"
-                onClick={handleTypedSubmit}
-                disabled={!typed.trim()}
-                className="cta-subject disabled:opacity-40"
-              >
-                بررسی پاسخ
-              </button>
-            )}
-            {typedResult !== null && (
-              <div
-                className={`rounded-xl border px-3.5 py-2.5 text-sm leading-6 ${
-                  typedResult
-                    ? 'border-[var(--success)]/35 bg-[var(--success-soft)] text-[var(--success)]'
-                    : 'border-[var(--danger)]/35 bg-[var(--danger-soft)] text-[var(--danger)]'
-                }`}
-              >
-                {typedResult ? 'درست بود.' : 'پاسخ درست:'} {!typedResult && <strong>{expected}</strong>}
+          )}
+
+          {isTypedMode(mode) ? (
+            <div className="space-y-3">
+              <div className="text-xs font-bold text-[var(--text-2)]">
+                {mode === 'type'
+                  ? 'اصطلاح مناسب برای این تعریف چیست؟'
+                  : mode === 'reverse'
+                    ? 'صورت پرسش این پاسخ چیست؟'
+                    : mode === 'cloze'
+                      ? 'واژهٔ حذف‌شده چیست؟'
+                      : 'پاسخ یا قدم اول را بنویسید.'}
               </div>
-            )}
-            {flipped && answerFooter}
-          </div>
-        ) : isChoiceMode(mode) ? (
-          <div className="space-y-3">
-            <div className="whitespace-pre-line text-base font-semibold leading-8 text-[var(--text)]">
-              {prompt}
-            </div>
-            <div className="grid grid-cols-1 gap-2">
-              {choiceOptions.map((option, index) => (
+              <div className="whitespace-pre-line text-base font-semibold leading-8 text-[var(--text)]">
+                {prompt}
+              </div>
+              <input
+                value={typed}
+                onChange={(event) => setTyped(event.target.value)}
+                onKeyDown={(event) => { if (event.key === 'Enter') handleTypedSubmit(); }}
+                placeholder="پاسخ را تایپ کنید"
+                className="field-input py-3 text-base"
+              />
+              {!flipped && (
                 <button
-                  key={`${option}-${index}`}
                   type="button"
-                  onClick={() => handleChoice(option)}
-                  disabled={flipped}
-                  className={`min-h-[46px] rounded-xl border px-3.5 py-2.5 text-start text-sm leading-6 transition-colors ${
-                    flipped && option === expected
-                      ? 'border-[var(--success)] bg-[var(--success-soft)] text-[var(--success)] font-bold'
-                      : flipped && option === selectedChoice
-                        ? 'border-[var(--danger)] bg-[var(--danger-soft)] text-[var(--danger)] font-bold'
-                        : 'border-[var(--border-strong)] bg-[var(--surface-2)] text-[var(--text)] hover:border-[var(--subject-line)]'
+                  onClick={handleTypedSubmit}
+                  disabled={!typed.trim()}
+                  className="cta-subject disabled:opacity-40"
+                >
+                  بررسی پاسخ
+                </button>
+              )}
+              {typedResult !== null && (
+                <div
+                  className={`rounded-xl border px-3.5 py-2.5 text-sm leading-6 ${
+                    typedResult
+                      ? 'border-[var(--success)]/35 bg-[var(--success-soft)] text-[var(--success)]'
+                      : 'border-[var(--danger)]/35 bg-[var(--danger-soft)] text-[var(--danger)]'
                   }`}
                 >
-                  {toFaDigits(index + 1)}) {option}
-                </button>
-              ))}
+                  {typedResult ? 'درست بود.' : 'پاسخ درست:'} {!typedResult && <strong>{expected}</strong>}
+                </div>
+              )}
+              {flipped && answerFooter}
             </div>
-            {flipped && (
-              <div
-                className={`rounded-xl border px-3.5 py-2.5 text-sm leading-6 ${
-                  selectedChoice === expected
-                    ? 'border-[var(--success)]/35 bg-[var(--success-soft)] text-[var(--success)]'
-                    : 'border-[var(--danger)]/35 bg-[var(--danger-soft)] text-[var(--danger)]'
-                }`}
-              >
-                {selectedChoice === expected ? 'درست بود.' : `پاسخ درست: ${expected}`}
+          ) : (
+            <div className="space-y-3">
+              <div className="whitespace-pre-line text-base font-semibold leading-8 text-[var(--text)]">
+                {prompt}
               </div>
-            )}
-            {flipped && answerFooter}
-          </div>
-        ) : (
-          <>
-            <div className="whitespace-pre-line text-start text-[17px] font-bold leading-8 text-[var(--text)]">
-              {mode === 'self'
-                ? 'با صدای بلند توضیح دهید؛ سپس پاسخ را ببینید.'
-                : mode === 'scenario'
-                  ? 'این مفهوم را در یک موقعیت واقعی توضیح دهید؛ سپس پاسخ را ببینید.'
-                  : prompt}
+              <div className="grid grid-cols-1 gap-2">
+                {choiceOptions.map((option, index) => (
+                  <button
+                    key={`${option}-${index}`}
+                    type="button"
+                    onClick={() => handleChoice(option)}
+                    disabled={flipped}
+                    className={`min-h-[46px] rounded-xl border px-3.5 py-2.5 text-start text-sm leading-6 transition-colors ${
+                      flipped && option === expected
+                        ? 'border-[var(--success)] bg-[var(--success-soft)] text-[var(--success)] font-bold'
+                        : flipped && option === selectedChoice
+                          ? 'border-[var(--danger)] bg-[var(--danger-soft)] text-[var(--danger)] font-bold'
+                          : 'border-[var(--border-strong)] bg-[var(--surface-2)] text-[var(--text)] hover:border-[var(--subject-line)]'
+                    }`}
+                  >
+                    {toFaDigits(index + 1)}) {option}
+                  </button>
+                ))}
+              </div>
+              {flipped && (
+                <div
+                  className={`rounded-xl border px-3.5 py-2.5 text-sm leading-6 ${
+                    selectedChoice === expected
+                      ? 'border-[var(--success)]/35 bg-[var(--success-soft)] text-[var(--success)]'
+                      : 'border-[var(--danger)]/35 bg-[var(--danger-soft)] text-[var(--danger)]'
+                  }`}
+                >
+                  {selectedChoice === expected ? 'درست بود.' : `پاسخ درست: ${expected}`}
+                </div>
+              )}
+              {flipped && answerFooter}
             </div>
-            {(mode === 'self' || mode === 'scenario') && !flipped && (
-              <div className="mt-2.5 text-sm leading-7 text-[var(--text-2)]">{current.front}</div>
-            )}
-            {mode === 'audio' && !flipped && (
-              <button
-                type="button"
-                onClick={handleSpeak}
-                className="cta-secondary mt-4 w-fit"
-              >
-                <Volume2 className="h-4 w-4" aria-hidden="true" /> شنیدن صورت پرسش
-              </button>
-            )}
-            {speechUnavailable && (
-              <p className="mt-2 text-xs leading-5 text-[var(--attention)]">
-                صدای مرورگر در این دستگاه در دسترس نیست؛ صورت پرسش را بخوانید و ادامه دهید.
-              </p>
-            )}
-            {mode === 'free_recall' && !flipped && (
-              <textarea
-                value={freeRecall}
-                onChange={(event) => setFreeRecall(event.target.value)}
-                rows={4}
-                placeholder="هرچه از این مبحث به خاطر دارید بنویسید."
-                className="field-input mt-4 py-3 text-base leading-7"
-              />
-            )}
-            {flipped && (
-              <div className="mt-5 border-t border-[var(--border)] pt-4">
+          )}
+        </div>
+      ) : (
+        <LiquidGlassFlipCard
+          flipped={flipped}
+          onToggleFlip={() => setFlipped((prev) => !prev)}
+          ariaLabel={flipped ? 'برای دیدن پرسش روی کارت بزنید' : 'برای دیدن پاسخ روی کارت بزنید'}
+          front={
+            <>
+              <div>
+                <div className="mb-3 flex flex-wrap items-center gap-2 text-xs text-[var(--text-3)]">
+                  <span className="rounded bg-[var(--surface-2)] px-2 py-0.5 font-bold text-[var(--text-2)]">
+                    {current.layer}
+                  </span>
+                  <span>
+                    {current.tags.includes('مرور خطا')
+                      ? 'مرور خطا'
+                      : current.origin === 'anki'
+                        ? 'انکی'
+                        : current.origin === 'user'
+                          ? 'کارت شخصی'
+                          : 'دستی'}
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>
+                    {current.type === 'term'
+                      ? 'اصطلاح'
+                      : current.type === 'formula'
+                        ? 'فرمول'
+                        : current.type === 'comparison'
+                          ? 'مقایسه'
+                          : current.type === 'question'
+                            ? 'پرسش'
+                            : 'مفهوم'}
+                  </span>
+                  <span aria-hidden="true">·</span>
+                  <span>
+                    {current.difficulty === 'basic'
+                      ? 'پایه'
+                      : current.difficulty === 'intermediate'
+                        ? 'متوسط'
+                        : 'پیشرفته'}
+                  </span>
+                </div>
+
+                {current.reviewReason && REVIEW_REASON_HINTS[current.reviewReason] && (
+                  <div className="paper-callout mb-3 px-3.5 py-2.5 text-sm leading-7 text-[var(--text)]">
+                    {REVIEW_REASON_HINTS[current.reviewReason]}
+                  </div>
+                )}
+
+                <div className="whitespace-pre-line text-start text-[17px] font-bold leading-8 text-[var(--text)]">
+                  {mode === 'self'
+                    ? 'با صدای بلند توضیح دهید؛ سپس برای دیدن پاسخ روی کارت بزنید.'
+                    : mode === 'scenario'
+                      ? 'این مفهوم را در یک موقعیت واقعی توضیح دهید؛ سپس روی کارت بزنید.'
+                      : prompt}
+                </div>
+                {(mode === 'self' || mode === 'scenario') && (
+                  <div className="mt-2.5 text-sm leading-7 text-[var(--text-2)]">{current.front}</div>
+                )}
+                {mode === 'audio' && (
+                  <button
+                    type="button"
+                    onClick={(event) => {
+                      event.stopPropagation();
+                      handleSpeak();
+                    }}
+                    className="cta-secondary mt-4 w-fit"
+                  >
+                    <Volume2 className="h-4 w-4" aria-hidden="true" /> شنیدن صورت پرسش
+                  </button>
+                )}
+                {speechUnavailable && (
+                  <p className="mt-2 text-xs leading-5 text-[var(--attention)]">
+                    صدای مرورگر در این دستگاه در دسترس نیست؛ صورت پرسش را بخوانید و ادامه دهید.
+                  </p>
+                )}
+                {mode === 'free_recall' && (
+                  <textarea
+                    value={freeRecall}
+                    onClick={(event) => event.stopPropagation()}
+                    onChange={(event) => setFreeRecall(event.target.value)}
+                    rows={4}
+                    placeholder="هرچه از این مبحث به خاطر دارید بنویسید."
+                    className="field-input mt-4 py-3 text-base leading-7"
+                  />
+                )}
+              </div>
+
+              <div className="mt-6 flex items-center justify-center gap-1.5 border-t border-[var(--border)] pt-3 text-xs font-semibold text-[var(--text-3)]">
+                <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>برای دیدن پاسخ روی کارت بزنید</span>
+              </div>
+            </>
+          }
+          back={
+            <>
+              <div>
+                <div className="mb-3 flex items-center justify-between gap-2 text-xs text-[var(--text-3)]">
+                  <span className="rounded bg-[var(--brand-soft)] px-2.5 py-0.5 font-bold text-[var(--brand)]">
+                    پاسخ
+                  </span>
+                  <span className="inline-flex items-center gap-1 text-[11px]">
+                    <RotateCw className="h-3 w-3" aria-hidden="true" />
+                    بازگشت به پرسش
+                  </span>
+                </div>
+
                 <div className="whitespace-pre-line text-start text-base leading-8 text-[var(--text)]">
                   {answer}
                 </div>
@@ -739,14 +891,17 @@ export const FlashcardStudyView: React.FC<{
                   </div>
                 )}
                 {mode === 'confidence' && (
-                  <div className="mt-3.5">
+                  <div className="mt-3.5" onClick={(event) => event.stopPropagation()}>
                     <div className="text-xs font-bold text-[var(--text-2)]">چقدر مطمئن بودید؟</div>
                     <div className="mt-2 grid grid-cols-3 gap-2">
                       {([1, 2, 3] as const).map((value) => (
                         <button
                           key={value}
                           type="button"
-                          onClick={() => setConfidence(value)}
+                          onClick={(event) => {
+                            event.stopPropagation();
+                            setConfidence(value);
+                          }}
                           className={`min-h-[44px] rounded-lg border px-2 py-2 text-xs font-bold transition-colors ${
                             confidence === value
                               ? 'border-[var(--subject-line)] bg-[var(--subject-soft)] text-[var(--subject-text)]'
@@ -761,33 +916,34 @@ export const FlashcardStudyView: React.FC<{
                 )}
                 {answerFooter}
               </div>
-            )}
-            {!flipped && (
-              <button
-                type="button"
-                onClick={() => setFlipped(true)}
-                className="cta-subject mt-6"
-              >
-                <RotateCw className="h-4 w-4" aria-hidden="true" />
-                {mode === 'free_recall' ? 'دیدن پاسخ' : 'نمایش پاسخ'}
-              </button>
-            )}
-          </>
-        )}
-      </div>
 
-      {/* دکمه‌های خودارزیابی خنثی و آرام (بدون رنگین‌کمان تند) */}
+              <div className="mt-5 flex items-center justify-center gap-1.5 border-t border-[var(--border)] pt-3 text-xs text-[var(--text-3)]">
+                <RotateCw className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>برای برگشت به پرسش روی کارت بزنید</span>
+              </div>
+            </>
+          }
+        />
+      )}
+
+      {/* چهار دکمهٔ شیشهٔ مایع (Liquid Glass) خودارزیابی یادآوری */}
       {flipped && (
-        <div className="grid grid-cols-4 gap-2" role="group" aria-label="خودارزیابی یادآوری">
+        <div
+          className="relative isolate grid grid-cols-4 gap-2.5"
+          role="group"
+          aria-label="خودارزیابی یادآوری"
+        >
           {(Object.keys(RATING_LABELS) as unknown as FlashcardRating[]).map((rating) => (
-            <button
+            <GlassButton
               key={rating}
-              type="button"
+              material="tinted"
+              size="lg"
+              pull
               onClick={() => handleRate(rating)}
-              className={`min-h-[48px] rounded-xl border bg-[var(--surface)] px-2 text-xs font-bold transition-colors ${RATING_LABELS[rating].className}`}
+              className={`w-full px-1 text-xs font-extrabold ${RATING_LABELS[rating].className}`}
             >
               {RATING_LABELS[rating].label}
-            </button>
+            </GlassButton>
           ))}
         </div>
       )}

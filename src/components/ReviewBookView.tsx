@@ -1,27 +1,27 @@
 import React, { useState } from 'react';
-import { BookOpen, Layers, PenLine } from 'lucide-react';
+import { Layers, PenLine } from 'lucide-react';
 import { FlashcardStudyView } from './FlashcardStudyView';
-import { BookFlipStudyView } from './BookFlipStudyView';
 import { PersonalFlashcardsView } from './PersonalFlashcardsView';
 
-type ReviewTab = 'review' | 'book' | 'mine';
+type ReviewTab = 'review' | 'mine';
 
 const TABS: Array<{ id: ReviewTab; label: string; icon: React.ComponentType<{ className?: string }> }> = [
   { id: 'review', label: 'مرور', icon: Layers },
-  { id: 'book', label: 'کتاب', icon: BookOpen },
   { id: 'mine', label: 'کارت‌های من', icon: PenLine },
 ];
 
 export const ReviewBookView: React.FC<{
+  selectedSubjectIds?: string[];
+  isDark?: boolean;
   onOpenLessonNode?: (nodeId: string) => void;
   onExit?: () => void;
-}> = ({ onOpenLessonNode, onExit }) => {
+}> = ({ selectedSubjectIds = [], isDark = true, onOpenLessonNode, onExit }) => {
   const [tab, setTab] = useState<ReviewTab>('review');
   return (
-    <div className="mx-auto w-full max-w-xl">
+    <div className="mx-auto w-full max-w-2xl">
       <div
         role="tablist"
-        aria-label="بخش‌های مرور کتاب و فلش‌کارت"
+        aria-label="بخش‌های فلش‌کارت"
         className="ael-surface mt-2 flex gap-1 p-1.5"
       >
         {TABS.map((item) => {
@@ -34,7 +34,7 @@ export const ReviewBookView: React.FC<{
               role="tab"
               aria-selected={active}
               onClick={() => setTab(item.id)}
-              className={`flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-[var(--radius-sm)] px-3 text-xs font-bold transition-colors ${
+              className={`flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-[var(--radius-sm)] px-3 text-xs font-bold transition-colors cursor-pointer ${
                 active
                   ? 'border border-[var(--border-strong)] bg-[var(--surface-2)] text-[var(--text)]'
                   : 'border border-transparent text-[var(--text-2)] hover:bg-[var(--surface-2)]/60 hover:text-[var(--text)]'
@@ -46,8 +46,14 @@ export const ReviewBookView: React.FC<{
           );
         })}
       </div>
-      {tab === 'review' && <FlashcardStudyView onOpenLessonNode={onOpenLessonNode} onExit={onExit} />}
-      {tab === 'book' && <BookFlipStudyView />}
+      {tab === 'review' && (
+        <FlashcardStudyView
+          selectedSubjectIds={selectedSubjectIds}
+          isDark={isDark}
+          onOpenLessonNode={onOpenLessonNode}
+          onExit={onExit}
+        />
+      )}
       {tab === 'mine' && <PersonalFlashcardsView />}
     </div>
   );

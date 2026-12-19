@@ -105,7 +105,7 @@ export const SessionReport: React.FC<SessionReportProps> = ({
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
             <h2 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Award className="w-5 h-5 text-blue-500" />
+              <Award className="w-5 h-5 text-[var(--brand)]" />
               <span>کارنامه این جلسه · ۱. چه شد</span>
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-6">
@@ -144,7 +144,7 @@ export const SessionReport: React.FC<SessionReportProps> = ({
             { label: 'غلط', value: wrong.length, tone: 'text-rose-600 dark:text-rose-400' },
             { label: 'نزده', value: skipped.length, tone: 'text-slate-600 dark:text-slate-300' },
             { label: 'بی‌دقتی', value: slips.length, tone: 'text-amber-600 dark:text-amber-400' },
-            { label: 'میانگین زمان', value: `${avgSeconds} ثانیه`, tone: 'text-blue-600 dark:text-blue-400' },
+            { label: 'میانگین زمان', value: `${avgSeconds} ثانیه`, tone: 'text-[var(--brand)]' },
           ].map((item) => (
             <div
               key={item.label}
@@ -213,7 +213,7 @@ export const SessionReport: React.FC<SessionReportProps> = ({
                 <button
                   type="button"
                   onClick={() => onOpenLessonNode(topic.nodeId)}
-                  className="px-3 py-1.5 rounded-lg bg-blue-600/10 text-blue-700 dark:text-blue-300 border border-blue-500/30 text-[11px] font-bold flex items-center gap-1.5 cursor-pointer shrink-0"
+                  className="px-3 py-1.5 rounded-lg bg-[var(--brand-soft)] text-[var(--brand)] border border-[var(--brand-border)] text-[11px] font-bold flex items-center gap-1.5 cursor-pointer shrink-0"
                 >
                   <BookOpen className="w-3.5 h-3.5" />
                   درسنامه
@@ -259,7 +259,7 @@ export const SessionReport: React.FC<SessionReportProps> = ({
           <button
             type="button"
             onClick={onExitSession}
-            className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold flex items-center gap-1.5 cursor-pointer"
+            className="cta px-4 py-2 text-xs font-bold flex items-center gap-1.5 cursor-pointer"
           >
             {exitLabel}
             <ArrowLeft className="w-4 h-4" />

@@ -1,54 +1,54 @@
-/* AEL Design Tokens — SINGLE SOURCE OF TRUTH
-   مرجع: docs/design/MINIAPP_REDESIGN_PLAN_FA.md §5.2 و docs/design/prototypes/ael-today-v2.html
-   قانون ۶۰-۳۰-۱۰:
-     - ۶۰٪ بوم و سطح‌های خنثی (Ink / Surface / Surface-2)
-     - ۳۰٪ متن، خطوط و ساختار (Text / Text-2 / Text-3 / Border)
-     - ۱۰٪ اقدام و توجه (Mint برای کروم، Mango فقط برای توجه، سبز/قرمز فقط برای بازخورد پاسخ)
-   قانون رنگ درس: رنگ هویتی درس فقط در بستر محتوای همان درس می‌آید؛ در جلسهٔ فلش‌کارت Mint خاموش می‌شود.
-   کنتراست: همهٔ جفت‌های متن ≥ ۴.۵:۱ (WCAG AA) در هر دو تم روشن و تیره. */
+/* Apple HIG Design Tokens — SINGLE SOURCE OF TRUTH
+   مرجع: سیستم طراحی اپل (dickwu/apple-design + emilkowalski/apple-design)
+   اصول:
+     - بوم خنثی روشن (#f5f5f7) و تیره (#0b0b0d) با کارت‌های شفاف و سایهٔ بسیار نرم
+     - یک رنگ تأکید سیستم اپل (#0071e3 در روشن، #2997ff در تیره)
+     - خطوط جداکنندهٔ بسیار نازک (hairline) به‌جای کادرهای سنگین
+     - کنتراست همهٔ جفت‌های متن ≥ ۴.۵:۱ (WCAG AA) در هر دو تم روشن و تیره
+     - احترام کامل به prefers-reduced-motion و prefers-reduced-transparency */
 
 :root {
   color-scheme: light;
 
-  /* 60%: بوم کاغذی گرم و سطح‌های خنثی (تم روشن) */
-  --ink: #f7f3ea;
-  --surface: #fffdf8;
-  --surface-2: #f0eadd;
+  /* 60%: بوم و سطح‌های خنثی معدنی (Mineral Daylight — Hue ~225°) */
+  --ink: #f3f5f9;
+  --surface: #ffffff;
+  --surface-2: #e8ecf3;
   --surface-elevated: #ffffff;
 
-  /* 30%: متن، خطوط و ساختار — کنتراست همهٔ سطوح ≥ ۴.۵:۱ */
-  --text: #1e1c19;
-  --text-2: #524b40;
-  --text-3: #635b4e;
-  --border: rgba(30, 28, 25, 0.1);
-  --border-strong: rgba(30, 28, 25, 0.2);
+  /* 30%: متن، خطوط و ساختار — کنتراست همه ≥ ۵.۵:۱ (WCAG AA+) */
+  --text: #11141c;
+  --text-2: #464e5c;
+  --text-3: #5a6373;
+  --border: rgba(17, 20, 28, 0.08);
+  --border-strong: rgba(17, 20, 28, 0.16);
 
-  /* 10%: اقدام و توجه — کنتراست دکمهٔ اصلی (#fff روی #0c7461) = ۵.۵:۱ */
-  --brand: #0c7461;
-  --brand-hover: #096151;
+  /* 10%: آبی کبالت کالیبره‌شده — کنتراست سفید روی #0066dc = ۵.۴:۱ (WCAG AA+) */
+  --brand: #0066dc;
+  --brand-hover: #0052b3;
   --brand-ink: #ffffff;
-  --brand-soft: rgba(12, 116, 97, 0.1);
-  --brand-border: rgba(12, 116, 97, 0.26);
+  --brand-soft: rgba(0, 102, 220, 0.1);
+  --brand-border: rgba(0, 102, 220, 0.28);
 
-  /* Attention (Mango) — کنتراست روی #fffdf8 = ۵.۳:۱ */
-  --attention: #8f600a;
-  --attention-soft: rgba(143, 96, 10, 0.11);
-  --attention-border: rgba(143, 96, 10, 0.26);
+  /* Attention (کهربایی تیره برای خوانایی روی بوم روشن — ۵.۹:۱) */
+  --attention: #944c00;
+  --attention-soft: rgba(235, 134, 0, 0.12);
+  --attention-border: rgba(148, 76, 0, 0.28);
 
   /* Semantic — فقط برای بازخورد صحیح/غلط و هشدار تخریبی */
-  --success: #15803d;
-  --success-soft: rgba(21, 128, 61, 0.1);
-  --danger: #b42318;
-  --danger-soft: rgba(180, 35, 24, 0.09);
+  --success: #146c3a;
+  --success-soft: rgba(20, 108, 58, 0.1);
+  --danger: #b82525;
+  --danger-soft: rgba(184, 37, 37, 0.09);
 
   /* Focus ring */
-  --focus-ring: #0c7461;
+  --focus-ring: #0066dc;
 
-  /* Radius — مقیاس دو سطحی ۱۲/۸ + pill */
-  --radius: 12px;
-  --radius-sm: 8px;
+  /* Radius — هندسهٔ نرم اپل */
+  --radius: 16px;
+  --radius-sm: 10px;
   --radius-pill: 999px;
-  --radius-sheet: 20px;
+  --radius-sheet: 24px;
 
   /* Spacing (8px base, 4px grid) */
   --space-1: 4px;
@@ -60,7 +60,7 @@
   --space-7: 28px;
   --space-8: 32px;
 
-  /* Type scale (6 levels, body >= 16px, no text < 12px) */
+  /* Type scale (body >= 16px) */
   --fs-micro: 0.75rem;     /* 12px */
   --fs-caption: 0.8125rem; /* 13px */
   --fs-row: 0.9375rem;     /* 15px */
@@ -70,9 +70,32 @@
   --fs-metric: 1.75rem;    /* 28px */
   --fs-reading: 1.0625rem; /* 17px */
 
-  /* Shadows — کارت‌ها بدون سایه؛ سایه فقط برای نوار پایین و شیت */
-  --shadow-nav: 0 -4px 20px rgba(30, 28, 25, 0.08);
-  --shadow-sheet: 0 -12px 36px rgba(30, 28, 25, 0.18);
+  /* Shadows — عمق نرم و گستردهٔ اپل */
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px -16px rgba(15, 23, 42, 0.16);
+  --shadow-raised: 0 14px 36px -18px rgba(15, 23, 42, 0.22), 0 2px 6px rgba(0, 0, 0, 0.04);
+  --shadow-nav: 0 -1px 0 rgba(0, 0, 0, 0.08);
+  --shadow-sheet: 0 -16px 48px -12px rgba(15, 23, 42, 0.22);
+
+  /* Liquid Glass Material Tokens (Light) — Mineral Daylight + فرمول ۲۰۲۶ */
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.72);
+  --glass-bg-muted: rgba(232, 236, 243, 0.52);
+  --glass-bg-input: rgba(255, 255, 255, 0.76);
+  --glass-slab-bg: radial-gradient(ellipse 130% 90% at 50% 0%, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.56) 45%, rgba(243, 245, 249, 0.44) 100%);
+  --glass-slab-focus-bg: radial-gradient(ellipse 130% 90% at 50% 0%, rgba(0, 102, 220, 0.14) 0%, rgba(255, 255, 255, 0.7) 48%, rgba(243, 245, 249, 0.54) 100%);
+  --glass-slab-shadow: 0 15px 45px -11px rgba(17, 20, 28, 0.13), 0 1px 2px rgba(17, 20, 28, 0.07), inset 0 0 8px rgba(255, 255, 255, 0.35), inset 0 4px 8px -4px rgba(17, 20, 28, 0.04), inset 0 -1px 1px rgba(255, 255, 255, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.94), inset 0 0 0 1px rgba(255, 255, 255, 0.6);
+  --glass-slab-after: inset 0 0 0 0.5px rgba(255, 255, 255, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 -1px 0 rgba(17, 20, 28, 0.06);
+  --glass-rim: inset 0 0 8px rgba(255, 255, 255, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.9), inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  --glass-rim-strong: inset 0 0 10px rgba(255, 255, 255, 0.42), inset 0 1px 1px rgba(255, 255, 255, 1), inset 0 0 0 1px rgba(0, 102, 220, 0.24);
+  --glass-border: rgba(255, 255, 255, 0.58);
+  --glass-border-strong: rgba(0, 102, 220, 0.26);
+  --glass-blur: blur(14px) saturate(180%);
+  --glass-blur-heavy: blur(18px) saturate(190%);
+  --glass-ambient-1: rgba(0, 102, 220, 0.06);
+  --glass-ambient-2: rgba(90, 99, 115, 0.05);
+  --glass-ambient-3: rgba(0, 102, 220, 0.04);
+  --glass-cta-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.38), inset 0 -1px 0 rgba(17, 20, 28, 0.14);
+  --glass-shadow-cta: 0 10px 24px -10px rgba(0, 102, 220, 0.5), 0 2px 6px rgba(0, 102, 220, 0.18);
 
   /* Font */
   --ael-font: 'Dastkhat FaNum', 'Vazirmatn FD', 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -143,46 +166,69 @@
   --ael-space-8: var(--space-8);
 }
 
-/* تم تیره (پیش‌فرض مینی‌اپ) — Ink سبز-زغالی عمیق از ael-today-v2.html */
+/* تم تیره (پیش‌فرض مینی‌اپ) — پالت علمی Obsidian Sapphire برای جلوگیری از Halation */
 .dark {
   color-scheme: dark;
 
-  /* 60%: بوم و سطح‌های خنثی */
-  --ink: #0b1412;
-  --surface: #14201d;
-  --surface-2: #1d2c28;
-  --surface-elevated: #233530;
+  /* 60%: مشکی ابسیدین عمیق (به‌جای #000000 خالص برای حذف هالهٔ دور حروف فارسی) */
+  --ink: #07090e;
+  --surface: #121620;
+  --surface-2: #1c2230;
+  --surface-elevated: #272f40;
 
-  /* 30%: متن، خطوط و ساختار — کنتراست همه ≥ ۴.۸:۱ */
-  --text: #f3faf6;
-  --text-2: #a8bbb4;
-  --text-3: #8da69e;
-  --border: rgba(180, 255, 235, 0.1);
-  --border-strong: rgba(180, 255, 235, 0.18);
+  /* 30%: متن، خطوط و ساختار — کنتراست همه ≥ ۶.۵:۱ (WCAG AA+) */
+  --text: #f2f4f8;
+  --text-2: #b6bdc9;
+  --text-3: #949cad;
+  --border: rgba(242, 244, 248, 0.1);
+  --border-strong: rgba(242, 244, 248, 0.18);
 
-  /* 10%: Mint اقدام + Mango توجه — کنتراست #04231b روی #2fe0b0 = ۱۰.۹:۱ */
-  --brand: #2fe0b0;
-  --brand-hover: #4be8bd;
-  --brand-ink: #04231b;
-  --brand-soft: rgba(47, 224, 176, 0.12);
-  --brand-border: rgba(47, 224, 176, 0.34);
+  /* 10%: آبی یاقوتی روشن — کنتراست #031326 روی #3a9bff = ۶.۹:۱ */
+  --brand: #3a9bff;
+  --brand-hover: #5aadff;
+  --brand-ink: #031326;
+  --brand-soft: rgba(58, 155, 255, 0.15);
+  --brand-border: rgba(58, 155, 255, 0.36);
 
-  --attention: #ffb45e;
-  --attention-soft: rgba(255, 180, 94, 0.12);
-  --attention-border: rgba(255, 180, 94, 0.3);
+  --attention: #ffa928;
+  --attention-soft: rgba(255, 169, 40, 0.14);
+  --attention-border: rgba(255, 169, 40, 0.32);
 
-  --success: #4ade80;
-  --success-soft: rgba(74, 222, 128, 0.14);
-  --danger: #ff8a7a;
-  --danger-soft: rgba(255, 138, 122, 0.14);
+  --success: #34d36e;
+  --success-soft: rgba(52, 211, 110, 0.14);
+  --danger: #ff5c52;
+  --danger-soft: rgba(255, 92, 82, 0.14);
 
-  --focus-ring: #2fe0b0;
+  --focus-ring: #3a9bff;
 
-  --shadow-nav: 0 -6px 24px rgba(0, 0, 0, 0.45);
-  --shadow-sheet: 0 -14px 40px rgba(0, 0, 0, 0.65);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.34), 0 12px 30px -20px rgba(0, 0, 0, 0.72);
+  --shadow-raised: 0 18px 42px -18px rgba(0, 0, 0, 0.78), 0 2px 8px rgba(0, 0, 0, 0.38);
+  --shadow-nav: 0 -1px 0 rgba(242, 244, 248, 0.08);
+  --shadow-sheet: 0 -18px 50px -10px rgba(0, 0, 0, 0.78);
+
+  /* Liquid Glass Material Tokens (Dark) — Obsidian Sapphire + فرمول ۲۰۲۶ */
+  --glass-bg: rgba(18, 22, 32, 0.54);
+  --glass-bg-elevated: rgba(28, 34, 48, 0.68);
+  --glass-bg-muted: rgba(28, 34, 48, 0.42);
+  --glass-bg-input: rgba(18, 22, 32, 0.64);
+  --glass-slab-bg: radial-gradient(ellipse 130% 90% at 50% 0%, rgba(242, 244, 248, 0.12) 0%, rgba(18, 22, 32, 0.52) 45%, rgba(7, 9, 14, 0.44) 100%);
+  --glass-slab-focus-bg: radial-gradient(ellipse 130% 90% at 50% 0%, rgba(58, 155, 255, 0.2) 0%, rgba(58, 155, 255, 0.08) 45%, rgba(18, 22, 32, 0.48) 100%);
+  --glass-slab-shadow: 0 15px 45px -11px rgba(0, 0, 0, 0.46), 0 1px 2px rgba(0, 0, 0, 0.26), inset 0 0 8px rgba(242, 244, 248, 0.07), inset 0 4px 8px -4px rgba(0, 0, 0, 0.1), inset 0 -1px 1px rgba(242, 244, 248, 0.14), inset 0 1px 1px rgba(242, 244, 248, 0.46), inset 0 0 0 1px rgba(242, 244, 248, 0.15);
+  --glass-slab-after: inset 0 0 0 0.5px rgba(242, 244, 248, 0.26), inset 0 1px 0 rgba(242, 244, 248, 0.58), inset 0 -1px 0 rgba(242, 244, 248, 0.1);
+  --glass-rim: inset 0 0 8px rgba(242, 244, 248, 0.08), inset 0 1px 1px rgba(242, 244, 248, 0.42), inset 0 0 0 1px rgba(242, 244, 248, 0.14);
+  --glass-rim-strong: inset 0 0 10px rgba(242, 244, 248, 0.12), inset 0 1px 1px rgba(242, 244, 248, 0.58), inset 0 0 0 1px rgba(58, 155, 255, 0.28);
+  --glass-border: rgba(242, 244, 248, 0.14);
+  --glass-border-strong: rgba(242, 244, 248, 0.24);
+  --glass-blur: blur(14px) saturate(180%);
+  --glass-blur-heavy: blur(18px) saturate(190%);
+  --glass-ambient-1: rgba(58, 155, 255, 0.1);
+  --glass-ambient-2: rgba(148, 156, 173, 0.06);
+  --glass-ambient-3: rgba(58, 155, 255, 0.05);
+  --glass-cta-sheen: inset 0 1px 0 rgba(255, 255, 255, 0.4), inset 0 -1px 0 rgba(3, 19, 38, 0.22);
+  --glass-shadow-cta: 0 12px 26px -10px rgba(58, 155, 255, 0.5), 0 2px 8px rgba(58, 155, 255, 0.2);
 
   --app-bg: var(--ink);
-  --app-bg-deep: #080f0e;
+  --app-bg-deep: #05070c;
   --paper: var(--ink);
   --paper-raised: var(--surface);
   --paper-line: var(--border);
@@ -190,24 +236,44 @@
   --highlight: var(--attention);
 }
 
-/* ساختار پایهٔ کارت — یک سیستم کارت واحد */
+/* ساختار پایهٔ کارت — یک سیستم کارت واحد شیشه‌ای (Liquid Glass 2025–26) */
 .ael-card {
-  background-color: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--glass-slab-bg);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  backdrop-filter: blur(14px) saturate(180%);
+  border: none;
+  border-radius: 24px;
+  box-shadow: var(--glass-slab-shadow);
   padding: var(--space-4);
   min-width: 0;
 }
+.ael-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: var(--glass-slab-after);
+  pointer-events: none;
+  z-index: 1;
+}
+.ael-card > * {
+  position: relative;
+  z-index: 2;
+}
 .ael-card--lg { padding: var(--space-5); }
-.ael-card--sm { border-radius: var(--radius-sm); padding: var(--space-3); }
+.ael-card--sm { border-radius: 16px; padding: var(--space-3); }
 
 .ael-card--clickable {
   cursor: pointer;
-  transition: transform 120ms ease, border-color 150ms ease, background-color 150ms ease;
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), border-color 160ms ease, background-color 160ms ease, box-shadow 180ms ease;
 }
 .ael-card--clickable:hover {
-  border-color: var(--border-strong);
-  background-color: var(--surface-2);
+  border-color: var(--glass-border-strong);
+  background-color: var(--glass-bg-elevated);
+  box-shadow: var(--glass-rim-strong), var(--shadow-raised);
 }
 .ael-card--clickable:active { transform: scale(0.985); }
 .ael-card--clickable:focus-visible {
@@ -215,6 +281,14 @@
   outline-offset: 2px;
 }
 .ael-card--static { cursor: default; }
+
+@media (prefers-reduced-transparency: reduce) {
+  .ael-card {
+    background-color: var(--surface);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .ael-card--clickable { transition: none; }

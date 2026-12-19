@@ -91,7 +91,7 @@ async function handleBotUpdate(update, store, engine) {
     }
     await sendTelegramMessage(
       chatId,
-      '👋 به سامانه یادگیری تطبیقی کنکور دکتری (AEL v3.0) خوش آمدید!\\n' +
+      '👋 به همراه مطالعهٔ کنکور خوش آمدید!\\n' +
       'تمامی رکوردهای اولیه از نقطه صفر (۰٪ تسلط) آغاز می‌شوند و با امتیاز ۱ تا ۵ شما به هر درسنامه یا پاسخ به تست‌ها کالیبره می‌گردند.',
       {
         inline_keyboard: [
