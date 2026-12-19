@@ -1,0 +1,616 @@
+{
+  "batchId": "exp-2026-12-19-research-islamic-05e",
+  "subject": "islamic",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": "نبود شاهد منبع",
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 13,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1402.34",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 34,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اینکه کارگزاران از کوچک شمردن مردم خودداری کرده و در حد توانشان از آن‌ها کار بخواهند بیانگر کدام اصل در مدیریت اسلامی است؟",
+      "passage": null,
+      "options": [
+        "مدارا",
+        "مهرورزی",
+        "همدلی",
+        "رهبری اعتدالی"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 34 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود منبع موضوعی مرتبط در referencePool و صفحهٔ واقعی مرتبط با وضعیت ۲۰۰ برای این پرسش یافت نشد؛ کلید با حل کور سازگار بود ولی بدون منبع مرتبط ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-10a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.35",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 35,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "بهره گیری از کدام اصل برنامه‌ریزی مبتنی بر آموزه‌های قرآن کریم به مثابه نسیم‌های رحمت و ضامن سعادت در نظر گرفته شده است؟",
+      "passage": null,
+      "options": [
+        "بصیرت",
+        "تهدیدزدایی",
+        "پیش‌بینی",
+        "فرصت‌گرایی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 35 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود منبع موضوعی مرتبط در referencePool و صفحهٔ واقعی مرتبط با وضعیت ۲۰۰ برای این پرسش یافت نشد؛ کلید با حل کور سازگار بود ولی بدون منبع مرتبط ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-10a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.36",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 36,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "بر اساس آموزه‌های قرآن کریم در مبحث سلسله مراتب نیازها در سازمان آخرت‌گرا از چه کسانی به عنوان عادون یاد می‌شود؟",
+      "passage": null,
+      "options": [
+        "تأمین‌کنندگان نیازهای مشروع",
+        "تجاوزکنندگان از حدود تعیین شده",
+        "اولویت قائل شدگان به نیازهای طبیعی",
+        "توجه‌کنندگان به نیاز اجتماعی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 36 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود منبع موضوعی مرتبط در referencePool و صفحهٔ واقعی مرتبط با وضعیت ۲۰۰ برای این پرسش یافت نشد؛ کلید با حل کور سازگار بود ولی بدون منبع مرتبط ردیف نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-10a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2162.1402.325A.40",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 40,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کدام نوع از سازمان‌ها کارکنان شعارهای آتشین می‌دهند و زمانی که باید عمل کنند از صحنه می‌گریزند؟",
+      "passage": null,
+      "options": [
+        "دنیاگرا",
+        "مخرب",
+        "سرگردان",
+        "تعالی‌گرا"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۴۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 40 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "no_topically_fitting_source",
+        "note": "استخر فقط منابع نامرتبط دارد و صفحهٔ بازشدهٔ معتبر دربارهٔ تیپ‌بندی سازمان‌های دنیاگرا نسبت به شعار و عمل یافت نشد؛ حدس ممنوع است.",
+        "batch": "exp-2026-12-14-islamic-11a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2169.1402.332F.36",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 36,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام یک از موارد زیر بیانگر اصل اعتدال به عنوان یکی از اصول برنامه‌ریزی مبتنی بر آموزه‌های قرآن کریم است؟",
+      "passage": null,
+      "options": [
+        "حد وسط نتیجه و حاصل عمل",
+        "تفسیر کمی و عددی از نتایج",
+        "اعتدال در صرف نیرو و امکانات",
+        "کمتر از حد خرج کردن منابع"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1402 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332F) — سؤال ۳۶ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 36 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "source_not_sufficiently_specific",
+        "note": "اصل اعتدال و خرج‌کردن کمتر از حد در برنامه‌ریزی قرآنی صفحهٔ مستقیم معتبر در استخر ندارد.",
+        "batch": "exp-2026-12-14-islamic-11a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2169.1402.332F.37",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 37,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام یک از رویکردهای اسلامی‌سازی علوم با اشکال منطقی روبه‌رو نیستند و استفاده از مضامین دینی در علم را به پیش‌فرض‌ها محدود کرده و فقط روش تجربی را معیار داوری می‌دانند؟",
+      "passage": null,
+      "options": [
+        "میانی",
+        "حداقلی",
+        "حداکثری",
+        "میانی و حداکثری"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1402 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332F) — سؤال ۳۷ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 37 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "no_topically_fitting_source",
+        "note": "رویکرد حداکثری اسلامی‌سازی علوم و معیار روش تجربی نیازمند منبع مستقیم ناموجود در استخر است.",
+        "batch": "exp-2026-12-14-islamic-11a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd2169.1402.332F.40",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 40,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کدام نوع از سازمان‌ها کارکنان شعارهای آتشین می‌دهند و زمانی که باید عمل کنند از صحنه می‌گریزند؟",
+      "passage": null,
+      "options": [
+        "دنیاگرا",
+        "مخرب",
+        "سرگردان",
+        "تعالی‌گرا"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1402 (کد 2169) — دفترچهٔ رسمی (کد کنترل 332F) — سؤال ۴۰ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 40 (phd-docx-key-table).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "no_topically_fitting_source",
+        "note": "تکرار سؤال تیپ سازمان دنیاگرا است و منبع مستقیم موضوعی در استخر یافت نشد.",
+        "batch": "exp-2026-12-14-islamic-11a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1403.26",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 26,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام مورد در اصل عدالت در پاداش به عنوان اصل کنترل در سازمان آخرت‌گرا مطرح می‌شود؟",
+      "passage": null,
+      "options": [
+        "سخت‌کیفری و آمرزش‌گری",
+        "مژده‌دهنده و بیم‌دهنده",
+        "تجسم اعمال و عفو سازنده",
+        "سیاست کیفرزدایی و محکومیت‌زدایی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 26 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "no_topically_fitting_source",
+        "note": "اصل عدالت در پاداش و تجسم اعمال در سازمان آخرت‌گرا منبع مستقیم در استخر ندارد.",
+        "batch": "exp-2026-12-14-islamic-11a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.29",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 29,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "بر پایه قرآن کریم اینکه انسان همانند حیوانات گرفتار شهوت و غضب است بیانگر کدام بعد و لایه هویت حقیقی انسان است؟",
+      "passage": null,
+      "options": [
+        "وجود مادی انسان",
+        "وجود عقلی انسان",
+        "وجود مثالی انسان",
+        "وجود نباتی انسان"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۲۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 29 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای انتساب گرفتاری انسان به شهوت و غضب به لایهٔ مثالی هویت حقیقی انسان بر پایهٔ قرآن کریم در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-12c"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.30",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 30,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "فکر صحیح، جستجو و کاوش زیاد، استفاده از تجربه‌های نیکو، عبرت از گذشته و استفاده از اهل عقل و دانش و ارباب تجارب از مهم‌ترین عناصر کدام مورد است؟",
+      "passage": null,
+      "options": [
+        "متانت رأی",
+        "عزم الرجال",
+        "عزم الملوک",
+        "شورا"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۳۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 30 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای تشخیص متانت رأی از عناصر فکر صحیح و کاوش و تجربه و عبرت و مشورت با اهل عقل در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-12c"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.34",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 34,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در فقه و مدیریت اسلامی مبتنی بر فقه بیشترین تمسک و استناد به کدام یک از منابع است؟",
+      "passage": null,
+      "options": [
+        "اجماع (اتفاق و همگرایی)",
+        "عقل (منبع مستقل و کارآمد مدیریتی)",
+        "کتاب (نص قرآن کریم)",
+        "سنت (قول و فعل و تقریر پیامبر و معصومین)"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 34 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای بیشترین تمسک در فقه و مدیریت اسلامی مبتنی بر فقه به سنت در میان منابع فقهی در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-12c"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.36",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 36,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "حضرت امام علی (ع) در تبیین مشخصه‌های مدیران شایسته (زمامداران) در «نامه ۵۳»، مسند مدیریت را با چه تعبیری تبیین نموده است که اساس تمام ویژگی‌های دیگر است؟",
+      "passage": null,
+      "options": [
+        "دارای جایگاه بزرگ است و متصدی آن باید روحیه‌اش مقهور آن نشود.",
+        "بسان فرمان خداست که بر مبنای استصلاح بنا نهاده شده است.",
+        "اجرای احکام الهی بدون ملاحظه‌کاری و عفو و گذشت است.",
+        "دارای چهار رکن خداباوری، امانتداری، ساده‌زیستی و جهاد است."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 36 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای تعبیر امام علی (ع) در نامهٔ ۵۳ از مسند مدیریت به‌عنوان اساسی‌ترین مشخصهٔ زمامداران در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-12c"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1404.37",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1404,
+      "bookletQuestionNumber": 37,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در مقوله روش‌شناسی مرتبط با اجرائیات مدیریت کدام مورد ضعیف‌ترین روش شناخت است که مدیران را گاهی گرفتار قضاوت پیش‌رس می‌کند؟",
+      "passage": null,
+      "options": [
+        "شهودی",
+        "عقلی",
+        "تجربی یا حسی",
+        "نقلی"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1404 (کد 519C) — سؤال ۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1404، سؤال 37 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "منبع موضوعی هم‌ارز برای ضعیف‌ترین روش شناخت در روش‌شناسی اجرائیات مدیریت و زمینهٔ قضاوت پیش‌رس مدیران در حوضهٔ ارجاع همین دسته یافت نشد؛ مدخل‌های بازیابی‌شدهٔ همین دسته این نگاشت آموزشی خاص را مستقیم پشتیبانی نمی‌کنند. حدس زده نشد و ردیفی نوشته نشد.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-12c"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

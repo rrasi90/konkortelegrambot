@@ -1,0 +1,17 @@
+{
+  "batchId": "exp-2026-12-19-research-math_stats-01a",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "research-review-wave3-20261219",
+  "method": "بازبینی مستقل ردیف‌های پیش‌نویس: حل کور سؤال از bundle.json پیش از دیدن کلید، مقایسهٔ answerOption با authoritativeOption1Based، بازتولید محاسبات عددی با اسکریپت node، بازکردن همهٔ نشانی‌های sourceRefs با HTTP روی IPv4 و تطبیق متن صفحه با ادعای parts.source و validity، بررسی قواعد نگارش فارسی و تکرار پیشوند استدلال، و کنترل پوشش کامل شناسه‌های bundle در draft و escalations.",
+  "totalReviewed": 0,
+  "approved": 0,
+  "rejected": 0,
+  "findings": [],
+  "checkedSources": [],
+  "escalationsChecked": 3,
+  "coverage": {
+    "missing": [],
+    "duplicate": [],
+    "extra": []
+  }
+}
