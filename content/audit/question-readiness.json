@@ -65636,11 +65636,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_contradicts_answer"
-        ],
-        "kind": "contradicts_answer",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -65655,9 +65653,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_incorrect_or_conflicting",
+      "primaryStatus": "complete",
       "questionId": "q.k1392.86",
-      "recommendedAction": "rewrite_explanation_to_match_answer",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -67018,11 +67016,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_contradicts_answer"
-        ],
-        "kind": "contradicts_answer",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -67037,9 +67033,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_incorrect_or_conflicting",
+      "primaryStatus": "complete",
       "questionId": "q.k1393.103",
-      "recommendedAction": "rewrite_explanation_to_match_answer",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -263425,11 +263421,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_contradicts_answer"
-        ],
-        "kind": "contradicts_answer",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -263444,9 +263438,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_incorrect_or_conflicting",
+      "primaryStatus": "complete",
       "questionId": "q.k1402.207",
-      "recommendedAction": "rewrite_explanation_to_match_answer",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -393777,11 +393771,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_contradicts_answer"
-        ],
-        "kind": "contradicts_answer",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -393796,9 +393788,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_incorrect_or_conflicting",
+      "primaryStatus": "complete",
       "questionId": "q.phd2162.1403.620C.4",
-      "recommendedAction": "rewrite_explanation_to_match_answer",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",
@@ -395322,11 +395314,9 @@
         "practiceReasons": []
       },
       "explanation": {
-        "defects": [
-          "explanation_contradicts_answer"
-        ],
-        "kind": "contradicts_answer",
-        "score": 1
+        "defects": [],
+        "kind": "structured",
+        "score": 3
       },
       "mapping": {
         "chapterMapStatus": "unmapped",
@@ -395341,9 +395331,9 @@
         "bank",
         "clientKey"
       ],
-      "primaryStatus": "explanation_incorrect_or_conflicting",
+      "primaryStatus": "complete",
       "questionId": "q.phd2162.1403.620C.6",
-      "recommendedAction": "rewrite_explanation_to_match_answer",
+      "recommendedAction": "none",
       "record": {
         "blockReason": null,
         "contentOrigin": "official_traced",

@@ -4,8 +4,8 @@
       "answer_conflict": 6,
       "answer_incorrect_or_invalid": 23,
       "answer_unverified": 49,
-      "complete": 1647,
-      "explanation_incorrect_or_conflicting": 2,
+      "complete": 1649,
+      "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 107,
       "explanation_missing": 5,
       "missing_answer": 0,
@@ -16,8 +16,8 @@
       "answer_conflict": 4,
       "answer_incorrect_or_invalid": 18,
       "answer_unverified": 2,
-      "complete": 3874,
-      "explanation_incorrect_or_conflicting": 3,
+      "complete": 3877,
+      "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 577,
       "explanation_missing": 2,
       "missing_answer": 0,
@@ -38,7 +38,6 @@
     }
   },
   "explanationDefectCounts": {
-    "explanation_contradicts_answer": 5,
     "explanation_empty": 7,
     "explanation_is_key_provenance": 691,
     "explanation_no_option_analysis": 1056,
@@ -47,12 +46,11 @@
   },
   "explanationKindCounts": {
     "absent": 7,
-    "contradicts_answer": 5,
     "key_provenance": 691,
     "not_in_bank": 55,
     "partial": 47,
     "shallow": 271,
-    "structured": 5620
+    "structured": 5625
   },
   "generatedAt": "2026-12-09T16:09:30.976Z",
   "listFiles": {
@@ -61,9 +59,9 @@
   },
   "rubricCounts": {
     "0": 7,
-    "1": 967,
+    "1": 962,
     "2": 47,
-    "3": 5620,
+    "3": 5625,
     "unscored": 55
   },
   "rubricVersion": "explanation-screen/1.0.0",
@@ -71,10 +69,10 @@
   "scope": {
     "auditedQuestions": 6696,
     "examQuestions": 6319,
-    "healthyQuestions": 5521,
+    "healthyQuestions": 5526,
     "measuredQuestions": 6696,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 798,
+    "problemQuestions": 793,
     "unmeasurableQuestions": 0
   },
   "source": "scripts/audit/question-readiness.mjs",
@@ -82,8 +80,8 @@
     "answer_conflict": 10,
     "answer_incorrect_or_invalid": 41,
     "answer_unverified": 51,
-    "complete": 5521,
-    "explanation_incorrect_or_conflicting": 5,
+    "complete": 5526,
+    "explanation_incorrect_or_conflicting": 0,
     "explanation_insufficient": 684,
     "explanation_missing": 7,
     "missing_answer": 0,

@@ -1,0 +1,275 @@
+{
+  "batchId": "exp-2026-12-19-rewrite-public_finance-01a",
+  "subject": "public_finance",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_incorrect_or_conflicting"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 2,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 2,
+  "items": [
+    {
+      "id": "q.k1392.86",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1392,
+      "bookletQuestionNumber": 86,
+      "primaryStatus": "explanation_incorrect_or_conflicting",
+      "questionText": "کدام گزینه در ارتباط با اقتصاد اسلامی صحیح نمی‌باشد؟",
+      "passage": null,
+      "options": [
+        "در اقتصاد اسلامی مالکیت مشروع است.",
+        "در اقتصاد اسلامی انتقال مالیات وجود ندارد.",
+        "در اقتصاد اسلامی مخارج مصرفی بستگی به مالیات خواهد داشت.",
+        "در اقتصاد اسلامی تعیین میزان مالیات بر درآمد بستگی به مخارج مصرفی دارد."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۸۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "پاسخ: گزینهٔ ۳ نادرست است و پاسخ سؤال «کدام نادرست است» همین گزینه است.\n\nمفهوم: در اقتصاد اسلامی مالکیت خصوصی مشروع و محترم شمرده می‌شود و مالیات‌ها و پرداخت‌های شرعی مانند زکات برای تأمین مخارج عمومی و تنظیم مصارف جامعه به کار می‌رود؛ جهت وابستگی میان مالیات و مخارج نیز باید درست فهمیده شود.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که رابطهٔ درست این است که میزان مالیات ابتدا بر پایهٔ نیازها و مخارج عمومی تعیین می‌شود تا هزینه‌های لازم دولت تأمین گردد، نه اینکه مخارج مصرفی پیشاپیش وابسته به دریافت مالیات باشد. گزینهٔ ۴ همین جهت درست را بیان می‌کند و گزینهٔ ۳ آن را وارونه می‌گوید؛ پس گزینهٔ ۳ گزارهٔ نادرست است. مالکیت مشروع نیز با ساختار مالکیت در اقتصاد اسلامی سازگار است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: گزینهٔ ۱ درست است، زیرا در اقتصاد اسلامی مالکیت خصوصی مشروع شناخته می‌شود و با ضوابط شرعی حمایت می‌شود.\nگزینهٔ 2: گزینهٔ ۲ نادرست نیست، زیرا انتقال بار مالیاتی به معنای متعارف آن در چارچوب مالیات‌های شرعی موضوعیت ندارد و بار پرداخت بر عهدهٔ مؤدی باقی می‌ماند.\nگزینهٔ 3: گزینهٔ ۳ نادرست است، زیرا مخارج مصرفی را وابسته به مالیات می‌داند، در حالی که مالیات برای پوشش مخارج عمومیِ لازم تعیین می‌شود و جهت رابطه وارونه شده است.\nگزینهٔ 4: گزینهٔ ۴ درست است، زیرا میزان مالیات بر درآمد را تابع مخارج مصرفی و نیازهای عمومی می‌داند و جهت رابطه را صحیح بیان می‌کند.\n\nنکتهٔ دام: دام سؤال در وارونه شدن جهت رابطهٔ میان مالیات و مخارج است؛ اگر فقط آشنا بودن هر دو مفهوم در ذهن بماند، گزینهٔ ۳ ممکن است درست به نظر برسد.\n\nمنبع: منبع توضیح، مدخل اقتصاد اسلامی در ویکی‌پدیای انگلیسی است که مالکیت خصوصی، زکات و مالیات‌های اسلامی و مالیهٔ عمومی اسلامی را در چارچوب شرع شرح می‌دهد و بر مشروعیت مالکیت خصوصی تصریح دارد.\n\nوضعیت اعتبار: official",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1393.103",
+      "subject": "public_finance",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 103,
+      "primaryStatus": "explanation_incorrect_or_conflicting",
+      "questionText": "ویلیام پتی در کتاب «رساله‌ای در باب مالیات و عوارض» معتقد است که:",
+      "passage": null,
+      "options": [
+        "گرفتن مالیات یک نوع ظلم و تعدی حکومتی است.",
+        "مخارج حکومت باید از طریق مالیات مستقیم و غیرمستقیم تأمین شود و نه از طریق فروش املاک دولتی.",
+        "افراد باید از گرسنگی بمیرند و دولت بایستی با گرفتن مالیات از افراد پردرآمد هزینه ارائه کالای عمومی را فراهم کند.",
+        "قوانین انسانی در صورتی مفید خواهند بود که منطبق با قوانین طبیعی باشند و دخالت دولت از طریق اخذ مالیات موجب شکست قوانین طبیعی می‌گردد."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۰۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "پاسخ: گزینهٔ ۲ دیدگاه ویلیام پتی دربارهٔ تأمین مخارج حکومت از راه مالیات را بیان می‌کند.\n\nمفهوم: ویلیام پتی در رسالهٔ مالیات‌ها و عوارض، مخارج حکومت را امری لازم برای ادارهٔ کشور می‌دانست که باید از درآمدهای منظم، یعنی مالیات‌های مستقیم و غیرمستقیم، تأمین شود، نه از فروش دارایی‌های عمومی.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که بر اساس دیدگاه پتی، دولت برای انجام وظایف عمومی به درآمد پایدار نیاز دارد و این درآمد از مالیات‌ها به دست می‌آید؛ مالیات نیز باید با قاعده و متناسب گرفته شود. فروش املاک و دارایی‌های دولتی درآمدی پایدار و منظم برای تأمین مخارج جاری حکومت فراهم نمی‌کند، پس گزینهٔ ۲ با نظر او مطابق است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: گزینهٔ ۱ درست نیست، زیرا پتی مالیات را ذاتاً ظلم نمی‌دانست و آن را ابزار تأمین هزینه‌های لازم حکومت تلقی می‌کرد.\nگزینهٔ 2: گزینهٔ ۲ پاسخ درست است، زیرا مخارج حکومت را از محل مالیات‌های مستقیم و غیرمستقیم می‌داند و تأمین آن از فروش املاک دولتی را نفی می‌کند.\nگزینهٔ 3: گزینهٔ ۳ درست نیست، زیرا نسبت دادن مرگ افراد از گرسنگی به‌عنوان مبنای سیاست مالی با اندیشهٔ پتی دربارهٔ تناسب مالیات و توان پرداخت سازگار نیست.\nگزینهٔ 4: گزینهٔ ۴ درست نیست، زیرا پیوند سودمندی قوانین انسانی با انطباق آن‌ها با قوانین طبیعی و شکست مالیات از آن قوانین، سخن پتی در این رساله نیست.\n\nنکتهٔ دام: دام سؤال بار منفی واژهٔ مالیات است؛ ممکن است گمان شود پتی مخالف مالیات بوده است، در حالی که او مالیات را هزینهٔ لازم ادارهٔ کشور می‌دانست که باید عادلانه وضع شود.\n\nمنبع: منبع توضیح، فصل مالیات و کشش در کتاب اقتصاد اصول دانشگاه آزاد است که وقوع مالیات و نقش آن در تأمین درآمد دولت را شرح می‌دهد.\n\nوضعیت اعتبار: official",
+      "escalation": null,
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

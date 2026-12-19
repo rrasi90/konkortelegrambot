@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-19T01:01:40.190Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 16596,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cumulative_distribution_function",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45464,
+      "title": "Cumulative distribution function - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Paired_difference_test",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 30894,
+      "title": "Paired difference test - Wikipedia"
+    }
+  ]
+}

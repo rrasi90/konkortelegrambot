@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-12-19T01:01:50.971Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 5,
+  "urlsOk": 5,
+  "urlsFailed": 0,
+  "urlCheckMs": 10730,
+  "urlResults": [
+    {
+      "url": "https://ejip.ir/article-1-731-fa.html",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 8067,
+      "title": "مالیات های اسلامی وجایگاه آن درتامین منابع مالی - مجله اقتصادی- ماهنامه بررسی مسایل و سیاستهای اقتصادی"
+    },
+    {
+      "url": "https://fa.wikifeqh.ir/%D9%85%D8%A7%D9%84%DB%8C%D8%A7%D8%AA_%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 54803,
+      "title": "مالیات اسلامی - ویکی فقه"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_economics",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 134965,
+      "title": "Islamic economics - Wikipedia"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/61588/61588-h/61588-h.htm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 180575,
+      "title": "The Project Gutenberg eBook of A Treatise of Taxes &amp; Contributions, by William Petty."
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/Life_of_Sir_William_Petty_1623_-_1687/Chapter_VII",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 155280,
+      "title": "Life of Sir William Petty 1623 - 1687/Chapter VII - Wikisource, the free online library"
+    }
+  ]
+}
