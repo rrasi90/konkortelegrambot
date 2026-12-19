@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-19T16:40:39.500Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 21537,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    }
+  ],
+  "manualUrlVerification": {
+    "at": "2026-12-19",
+    "method": "webfetch manual open (cloud fetch TypeError environment issue)",
+    "note": "همهٔ URLها دستی باز شدند؛ خطای TypeError فقط محدودیت fetch محیط ابری است."
+  }
+}

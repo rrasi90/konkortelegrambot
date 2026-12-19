@@ -1,0 +1,72 @@
+{
+  "batchId": "exp-2026-12-19-fastfix-near-01b",
+  "subject": "mixed-near",
+  "source": "near-review",
+  "count": 4,
+  "items": [
+    {
+      "id": "q.k1394.262",
+      "subject": "transportation",
+      "questionText": "عوامل مؤثر در توسعه حمل و نقل ترکیبی کدام است؟",
+      "options": [
+        "فناوری در صنعت حمل و نقل دریایی و توسعه فعالیت‌های لجستیکی در بنادر",
+        "ارتباط بهتر بین بنادر و پسکرانه و ارتباط بهتر بین پسکرانه و حمل و نقل دریایی",
+        "فناوری در تخلیه و بارگیری و مقررات‌زدایی حمل و نقل",
+        "ارزان بودن این نوع حمل و نقل"
+      ],
+      "authoritativeOption1Based": 3,
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 262
+    },
+    {
+      "id": "q.k1402.118",
+      "subject": "public_finance",
+      "questionText": "اگر قوه مجریه قبل از آنکه اقدامات تصویبی پارلمان به اتمام برسد در بودجه پیشنهادی خود بازنگری کند اصطلاحاً چه نامیده می‌شود؟",
+      "options": [
+        "ترمیم بودجه",
+        "اصلاح بودجه",
+        "متمم بودجه",
+        "بودجه اصلاحی"
+      ],
+      "authoritativeOption1Based": 1,
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۱۱۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 118
+    },
+    {
+      "id": "q.k1405.146",
+      "subject": "operations_research",
+      "questionText": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: x3=3/5, s1=26/5, R=M - 3/5, RHS=55؛ سطر x2: x2=1, x3=-1/5, s1=2/5, R=-1/5, RHS=3؛ سطر x1: x1=1, x3=7/5, s1=-1/5, R=3/5, RHS=6). اگر عدد سمت راست محدودیت اول ۳۵ افزایش و عدد سمت راست محدودیت دوم ۹ کاهش یابد به ازای چه مقدار M، مقدار Z تغییر نخواهد داشت؟",
+      "options": [
+        "2/3",
+        "-2/3",
+        "3",
+        "2"
+      ],
+      "authoritativeOption1Based": 4,
+      "sourceReference": "کنکور ارشد مدیریت 1405 (کد 319A) — سؤال ۱۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 146
+    },
+    {
+      "id": "q.phd2169.1401.132F.79",
+      "subject": "entrepreneurship",
+      "questionText": "در استراتژی رهبری هزینه تأکید بیشتر بر کدام مورد می‌باشد؟",
+      "options": [
+        "بازاریابی",
+        "نوآوری",
+        "خدمات",
+        "متمایزسازی"
+      ],
+      "authoritativeOption1Based": 4,
+      "sourceReference": "کنکور دکتری تخصصی کارآفرینی/آینده‌پژوهی/تکنولوژی 1401 (کد 2169) — دفترچهٔ رسمی (کد کنترل 132F) — سؤال ۷۹ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 79
+    }
+  ]
+}

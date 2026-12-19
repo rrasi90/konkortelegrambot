@@ -1,0 +1,412 @@
+{
+ "batchId": "exp-2026-12-19-fastfix-research-01a",
+ "subject": "islamic",
+ "source": "readiness-audit",
+ "auditGeneratedAt": "2026-12-18T23:55:48.523Z",
+ "statuses": [
+  "explanation_insufficient"
+ ],
+ "filters": {
+  "category": "نبود شاهد منبع",
+  "subject": "islamic"
+ },
+ "totalForFilter": 13,
+ "slice": [
+  0,
+  13
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1394.117",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 117,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "مفاهیم میانجی بین اصول دین و اصول مدیریت اسلامی در توحید کدام است؟",
+   "passage": null,
+   "options": [
+    "عمل و عکس‌العمل",
+    "عمل‌گرایی و آخرت‌گرایی",
+    "خدا محوری و عدم تقدم بر خدا",
+    "بشارت و انذار و عدم تقدم بر رسول (ص)"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۱۷ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 117 (official-evidence).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "مفاهیم میانجی میان اصول دین و اصول مدیریت اسلامی در توحید یک نگاشت کتابی اختصاصی است و صفحه‌های عمومی بررسی‌شده فقط توحید را به‌صورت عام توضیح می‌دهند و این نگاشت را تأیید نمی‌کنند.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-01a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1395.41",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 41,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "«سازمان آخرت‌گرا» چگونه سازمانی است؟",
+   "passage": null,
+   "options": [
+    "دنیا را وا می‌گذارد و به آخرت می‌پردازد.",
+    "سازمانی دنیاساز است ولی دنیاگرا نیست.",
+    "در دنیا به حساب و کتاب آخرت مردم می‌رسد.",
+    "دنیا را در کارهای مربوط به آخرت می‌جوید."
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 41 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای سازمان آخرت‌گرا و مدیریت اسلامی وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1395.45",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 45,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "امام علی (ع) می‌فرماید: «هنگامی که عزم و اراده با دوراندیشی همراه شد سعادت و نیکبختی کامل گردد»؛ این سخن ناظر بر کدام مبنا و اصل در مدیریت اسلامی است؟",
+   "passage": null,
+   "options": [
+    "عزم و اراده مدیران",
+    "تصمیم‌گیری",
+    "رفتار و جلوه‌های آن در سازمان",
+    "برنامه‌ریزی"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 45 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای مبنای عزم و دوراندیشی در مدیریت اسلامی وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.31",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 31,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "کدام اندیشمند اسلامی بر این باور است که از ویژگی‌های حکومت اسلامی وحدت «فرمانروایی در یک شخص» است که در نظام سیاسی شیعی (امامت) به خوبی تجلی یافته است؟",
+   "passage": null,
+   "options": [
+    "خواجه نصیرالدین طوسی",
+    "خوانساری",
+    "محقق اردبیلی",
+    "محقق کرکی"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 31 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای وحدت فرمانروایی در حکومت اسلامی وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.33",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 33,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "زمانی که به جای قوای فطری و عقل عملی قوای طبیعی مسیر جذب و دفع انسان را معین می‌کند افراد دچار کدام نوع مغالطه می‌شوند؟",
+   "passage": null,
+   "options": [
+    "رفتاری",
+    "عاطفی",
+    "منطقی",
+    "هویتی"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 33 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای مغالطهٔ هویتی در قوا وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.34",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 34,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "کدام ویژگی‌های امام و رهبر صالح بیشتر جلوه می‌کنند؟",
+   "passage": null,
+   "options": [
+    "توکل دائمی، حسن خلق، نرمش اقتضایی",
+    "حسن خلق، نرمش اقتضایی، عدالت و ظلم‌ستیزی",
+    "شیوه برخورد با دشمنان، توکل دائمی، عدالت و ظلم‌ستیزی",
+    "عدالت و ظلم‌ستیزی، دانش‌گستری، توکل دائمی"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 34 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای ویژگی‌های امام و رهبر صالح وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.35",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 35,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "بر اساس کدام استراتژی مدیریت تعارض خواجه نصیر طوسی علاوه بر دوراندیشی در روابط سیاسی با دیگران از نقاط ضعف دشمن آگاهی حاصل می‌شود؟",
+   "passage": null,
+   "options": [
+    "راهبرد مقاوله‌ای",
+    "راهبرد اقدام متقابل",
+    "راهبرد تعارض مهربانانه",
+    "راهبرد برد - برد"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 35 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای راهبرد تعارض خواجه نصیر طوسی وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.36",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 36,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "از دیدگاه نجم‌الدین رازی اساس و پایه حکومت و همچنین اصل و رکن اساسی مملکت به ترتیب کدام مؤلفه است؟",
+   "passage": null,
+   "options": [
+    "شریعت و رعیت",
+    "شریعت و عدالت",
+    "عدالت و رعیت",
+    "مدیریت و رعیت"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 36 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای دیدگاه نجم‌الدین رازی دربارهٔ حکومت وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.37",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 37,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "کدام یک از مصادیق نیازها در سطح سازمان‌های آخرت‌گرا جزو «نیازهای مدنی» است؟",
+   "passage": null,
+   "options": [
+    "خودسازی معنوی و دستیابی به کمالات معنوی",
+    "فراهم‌سازی امکان بهره‌گیری از خلاقیت‌ها و توانایی‌های فکری افراد",
+    "مشارکت در فعالیت‌ها و تعاملات اجتماعی برای حل مسایل سازمانی و فردی",
+    "حس مفید بودن برای جامعه و تلاش برای پیاده‌سازی آرمان‌های فردی و سازمانی"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 37 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای نیازهای مدنی در سازمان آخرت‌گرا وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.39",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 39,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "با عنایت به آیات ۲۰ و ۲۱ سوره نمل سیره مدیریتی حضرت سلیمان (ع) در نظام کنترلی بیانگر کدام اصل نظارت سازمانی است؟",
+   "passage": null,
+   "options": [
+    "قاطعیت در اجرای تنبیهات",
+    "توبه‌پذیری و بخشش",
+    "تناسب جرم با مجازات",
+    "پاداش و تنبیه به صورت توأمان"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۳۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 39 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای سیرهٔ کنترلی حضرت سلیمان وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.40",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 40,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "از میان ابزارهای گوناگون در کدام صورت می‌توان از ابزارهای حرام استفاده کرد؟",
+   "passage": null,
+   "options": [
+    "هنگام مواجهه با سیطره استکبار جهانی",
+    "موقتاً در شرایطی که ابزار دیگری وجود نداشته باشد",
+    "هنگامی که عمل مهمی باید در جهت مبارزه با طاغوت انجام پذیرد",
+    "هنگامی که عمل واجب در شرایط اضطرار ناگزیر به استفاده از ابزار حرام باشد."
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 40 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای کاربرد ابزار حرام در اضطرار وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.41",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 41,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "اگر میان آیات شریفه قرآن و روایت منسوب به اهل بیت اختلاف صریح دیده شود تکلیف چیست؟",
+   "passage": null,
+   "options": [
+    "باید روایت را درست تفسیر کرد",
+    "باید به تفسیر قوی‌تری مراجعه کرد",
+    "حتماً روایت جعلی است",
+    "حتماً اشتباهی در فهم روایت رخ داده است"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 41 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای تعارض صریح روایت و قرآن وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+    "note": null,
+    "batch": "exp-2026-12-14-islamic-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.42",
+   "subject": "islamic",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 42,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "«خودشناسی» و «خودسازی» کدام یک از سفرهای چهارگانه را برای مدیر مسلمان نشان می‌دهد؟",
+   "passage": null,
+   "options": [
+    "از حق تا خلق",
+    "از خلق تا حق",
+    "از خلق به سوی خلق با حق",
+    "از حق به سوی امر حق به مدد حق"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 42 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "نبود شاهد منبع",
+    "reason": "نسبت «خودشناسی و خودسازی» با سفر «از خلق تا حق» در منبع بازشدهٔ اسفار اربعه در این دور مقابله نشد.",
+    "note": null,
+    "batch": "exp-2026-12-12-islamic-02"
+   },
+   "duplicateTwin": null
+  }
+ ],
+ "referencePool": []
+}

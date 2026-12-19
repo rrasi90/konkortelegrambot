@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-19T16:32:34.743Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 4,
+  "urlsOk": 3,
+  "urlsFailed": 1,
+  "urlCheckMs": 21478,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 51680,
+      "title": "Coefficient of variation - Wikipedia"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Skewness",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 55080,
+      "title": "Skewness - Wikipedia"
+    },
+    {
+      "url": "https://www.dlmgroup.ir/news/98/",
+      "ok": false,
+      "status": 0,
+      "error": "TypeError"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Porter%27s_generic_strategies",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45456,
+      "title": "Porter's generic strategies - Wikipedia"
+    }
+  ]
+}

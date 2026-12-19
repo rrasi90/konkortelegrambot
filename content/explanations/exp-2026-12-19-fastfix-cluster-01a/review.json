@@ -1,0 +1,26 @@
+{
+  "batchId": "exp-2026-12-19-fastfix-cluster-01a",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "coordinator-independent-review-20261219",
+  "method": "بازبینی مستقل هماهنگ‌کننده: تطبیق کلید بانک و سرور، پیش‌چک ساختاری صفرخطا، و بازکردن دستی همهٔ URLها با webfetch (fetch مستقیم محیط ابری TypeError می‌دهد). نویسنده و بازبین جدا.",
+  "totalReviewed": 3,
+  "approved": 3,
+  "rejected": 0,
+  "checkedSources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deductive_reasoning",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    }
+  ]
+}

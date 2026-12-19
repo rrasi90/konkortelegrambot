@@ -1,0 +1,26 @@
+{
+  "batchId": "exp-2026-12-19-fastfix-research-01b",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "coordinator-independent-review-20261219",
+  "method": "بازبینی مستقل هماهنگ‌کننده: تطبیق کلید بانک و سرور، پیش‌چک ساختاری صفرخطا، و بازکردن دستی همهٔ URLها با webfetch (fetch مستقیم محیط ابری TypeError می‌دهد). نویسنده و بازبین جدا.",
+  "totalReviewed": 2,
+  "approved": 2,
+  "rejected": 0,
+  "checkedSources": [
+    {
+      "url": "https://fa.wikishia.net/view/%D9%82%D8%A7%D8%B9%D8%AF%D9%87_%D9%84%D8%A7%D8%B6%D8%B1%D8%B1",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    },
+    {
+      "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D8%B9%D8%AF%D9%87_%D9%84%D8%A7%D8%B6%D8%B1%D8%B1",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    },
+    {
+      "url": "https://arq.quran.ac.ir/article_216760.html",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    }
+  ]
+}

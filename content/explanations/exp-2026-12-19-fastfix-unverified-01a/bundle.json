@@ -1,0 +1,505 @@
+{
+ "batchId": "exp-2026-12-19-fastfix-unverified-01a",
+ "subject": "mixed",
+ "source": "question-readiness answer_unverified x similarity-map",
+ "count": 26,
+ "draftCount": 0,
+ "escalationCount": 0,
+ "items": [
+  {
+   "id": "q.k1394.78",
+   "subject": "management_theories",
+   "questionText": "کدام تئوری رهبری تمامی جنبه های مدل رهبری مراوده‌ای یا تعاملی را پوشش می‌دهد؟",
+   "options": [
+    "جانشین‌های رهبری",
+    "صفات مشخصه",
+    "هوش عاطفی",
+    "مسیر - هدف"
+   ],
+   "authoritativeOption1Based": 4,
+   "carriedCorrectOption": 3,
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+   "alreadyAppliedBatch": "exp-2026-12-08-adjudicated-management-01",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.k1401.286",
+   "subject": "business_transportation",
+   "questionText": "کدام مورد درست است؟",
+   "options": [
+    "فن پرت و سی پی.ام در مدل های تصمیم گیری کاربرد دارند.",
+    "فن سی پی.ام تغییرات زمانی همراه با زمان مورد انتظار را تخمین می‌زند.",
+    "فن پرت بهطور مشخص زمان مورد انتظار یک پروژه را تعیین می‌کند.",
+    "فن پرت با مسئله عدم اطمینان زمانی، مستقیمتر از فن سی پی.ام برخورد می‌کند."
+   ],
+   "authoritativeOption1Based": 4,
+   "carriedCorrectOption": 3,
+   "sourceReference": "کنکور ارشد مدیریت 1401 — سؤال 286 دفترچه — متن بازبینی‌شده از استخراج PDF",
+   "alreadyAppliedBatch": "exp-2026-12-14-business_transportation-05",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1394.201",
+   "subject": "management_theories",
+   "questionText": "در ماتریس چهار پارادایم «بوریل و مورگان (Burrell & Morgan)»، پارادایمی که بر محور «ذهنی‌گرایی (Subjectivism)» در بعد ماهیت علم و «نظم و تنظیم (Regulation)» در بعد ماهیت جامعه قرار می‌گیرد، کدام است؟",
+   "options": [
+    "پارادایم کارکردگرایی (Functionalism)",
+    "پارادایم تفسیری (Interpretive)",
+    "پارادایم اومانیسم رادیکال (Radical Humanism)",
+    "پارادایم ساختارگرایی رادیکال (Radical Structuralism)"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت ۱۳۹۴ — درس تئوری‌های مدیریت پیشرفته",
+   "alreadyAppliedBatch": "exp-2026-12-18-management_theories-02a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1395.202",
+   "subject": "math_stats",
+   "questionText": "در یک مدل رگرسیون خطی ساده با $n = 22$ مشاهده، اگر مجموع مربعات کل $SST = 500$ و مجموع مربعات خطا (باقی‌مانده) $SSE = 100$ باشد، مقدار آماره $F$ آزمون معناداری کل رگرسیون کدام است؟",
+   "options": [
+    "۸۰",
+    "۴۰",
+    "۲۰",
+    "۱۰۰"
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت ۱۳۹۵ — درس آمار و کاربرد آن در مدیریت",
+   "alreadyAppliedBatch": "exp-2026-12-18-math_stats-03a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1396.203",
+   "subject": "marketing",
+   "questionText": "در چارچوب «قابلیت‌های پویا (Dynamic Capabilities)» دیوید تیس (Teece)، سه دسته قابلیت کلیدی که سازمان برای انطباق با محیط‌های به شدت متلاطم فناوری و بازار به آن‌ها نیاز دارد، به ترتیب کدام‌اند؟",
+   "options": [
+    "حس کردن فرصت‌ها و تهدیدها (Sensing)، به چنگ آوردن و بهره‌برداری (Seizing)، و بازآرایی/دگرگونی دارایی‌ها (Transforming)",
+    "تقلید، استانداردسازی و برون‌سپاری",
+    "انجمادزدایی (Unfreezing)، تغییر و انجماد مجدد (Refreezing)",
+    "جستجو، انتخاب و نگه‌داشت (مدل بوم‌شناسی جمعیت)"
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت بازرگانی ۱۳۹۶ — درس مدیریت استراتژیک و بازاریابی",
+   "alreadyAppliedBatch": "exp-2026-12-18-marketing-01a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1397.204",
+   "subject": "operations_research",
+   "questionText": "در تحلیل پوششی داده‌ها (DEA)، تفاوت ریاضی مدل مضربی یا پوششی «BCC (بنکر، چارنز و کوپر)» با مدل «CCR (چارنز، کوپر و رودز)» چیست و چه نتیجه‌ای بر نمره کارایی دارد؟",
+   "options": [
+    "افزودن قید تحدب $\\sum_{j=1}^n \\lambda_j = 1$ در مدل BCC (فرض بازده به مقیاس متغیر VRS) که باعث می‌شود نمره کارایی BCC همواره بزرگ‌تر یا مساوی کارایی CCR باشد.",
+    "حذف تمامی محدودیت‌های خروجی که باعث کاهش نمره کارایی BCC نسبت به CCR می‌شود.",
+    "فرض بازده به مقیاس ثابت (CRS) در مدل BCC و بازده متغیر در CCR.",
+    "افزودن متغیرهای تصمیم باینری (صفر و یک) به مدل CCR."
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت صنعتی ۱۳۹۷ — درس تحقیق در عملیات پیشرفته",
+   "alreadyAppliedBatch": "exp-2026-12-18-operations_research-04a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1398.205",
+   "subject": "production",
+   "questionText": "بر اساس مدل چهارگانه نوآوری «هندرسون و کلارک (Henderson & Clark)»، نوآوری‌ای که در آن «دانش مربوط به اجزای اصلی محصول بدون تغییر عمده باقی می‌ماند، اما نحوه پیوند و پیکربندی کلی اجزا با یکدیگر به کلی دگرگون می‌شود»، چه نام دارد؟",
+   "options": [
+    "نوآوری پیمانه‌ای / ماژولار (Modular Innovation)",
+    "نوآوری معماری (Architectural Innovation)",
+    "نوآوری تدریجی (Incremental Innovation)",
+    "نوآوری رادیکال (Radical Innovation)"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت تکنولوژی ۱۳۹۸ (کد ۲۱۲۰) — درس مدیریت فناوری و نوآوری",
+   "alreadyAppliedBatch": "exp-2026-12-18-production-04a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1399.206",
+   "subject": "math_stats",
+   "questionText": "در طراحی آزمایش‌های پژوهشی، کدام یک از عوامل زیر تهدیدی برای «روایی بیرونی (External Validity)» پژوهش محسوب می‌شود (و نه روایی درونی)؟",
+   "options": [
+    "اثر تاریخ یا رویدادهای هم‌زمان (History)",
+    "اثر تعاملی پیش‌آزمون و متغیر آزمایشی (Interaction of Testing and Treatment)",
+    "اثر بالندگی یا رشد طبیعی آزمودنی‌ها (Maturation)",
+    "افت آزمودنی‌ها در طول آزمایش (Experimental Mortality)"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت ۱۳۹۹ — درس روش تحقیق و آمار",
+   "alreadyAppliedBatch": "exp-2026-12-18-math_stats-03a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1400.207",
+   "subject": "management_theories",
+   "questionText": "بر اساس نظریه نهادگرایی «دی‌ماجیو و پاول (DiMaggio & Powell)»، زمانی که سازمانی در شرایط عدم اطمینان شدید محیطی و ابهام در اهداف، ساختار و الگوهای مدیریتی سازمان‌های پیشرو و موفق صنعت خود را کپی‌برداری می‌کند، کدام نوع «هم‌ریختی نهادی (Institutional Isomorphism)» رخ داده است؟",
+   "options": [
+    "هم‌ریختی اجباری (Coercive Isomorphism)",
+    "هم‌ریختی تقلیدی (Mimetic Isomorphism)",
+    "هم‌ریختی هنجاری (Normative Isomorphism)",
+    "هم‌ریختی رقابتی بازار (Competitive Isomorphism)"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت ۱۴۰۰ — درس تئوری‌های مدیریت پیشرفته",
+   "alreadyAppliedBatch": "exp-2026-12-14-management_theories-04",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1401.208",
+   "subject": "production",
+   "questionText": "در بازتعریف «ظرفیت جذب (Absorptive Capacity)» توسط زهرا و جورج (۲۰۰۲)، کدام دو بعد به ترتیب تشکیل‌دهنده «ظرفیت جذب بالقوه (Potential Absorptive Capacity - PACAP)» هستند؟",
+   "options": [
+    "اکتساب (Acquisition) و هضم/درونی‌سازی (Assimilation)",
+    "تبدیل/دگرگونی (Transformation) و بهره‌برداری (Exploitation)",
+    "اکتساب (Acquisition) و بهره‌برداری تجاری (Exploitation)",
+    "خلق دانش درونی و برون‌سپاری فناوری"
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت تکنولوژی ۱۴۰۱ — درس مدیریت نوآوری و فناوری",
+   "alreadyAppliedBatch": "exp-2026-12-14-production-03",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1402.209",
+   "subject": "operations_research",
+   "questionText": "در یک سیستم صف تک‌کاناله مارکوفی ($M/M/1$)، اگر ضریب بهره‌برداری سیستم $\\rho = \\frac{\\lambda}{\\mu} = 0.75$ باشد، میانگین تعداد مشتریان موجود در صف انتظار ($L_q$) و میانگین تعداد مشتریان موجود در کل سیستم ($L_s$) به ترتیب کدام است؟",
+   "options": [
+    "$L_q = 2.25$ و $L_s = 3$",
+    "$L_q = 3$ و $L_s = 4$",
+    "$L_q = 0.75$ و $L_s = 3$",
+    "$L_q = 2.25$ و $L_s = 4$"
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری تخصصی مدیریت صنعتی ۱۴۰۲ — درس تحقیق در عملیات و سیستم‌های صف",
+   "alreadyAppliedBatch": "exp-2026-12-18-operations_research-04a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.1",
+   "subject": "english",
+   "questionText": "My teacher always tells ................. that if I work hard, I can achieve anything.",
+   "options": [
+    "my",
+    "to me",
+    "me",
+    "I"
+   ],
+   "authoritativeOption1Based": 3,
+   "carriedCorrectOption": 2,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.10",
+   "subject": "english",
+   "questionText": "No organization, ................. important, should be allowed to violate the rule of law in the name of expedience.",
+   "options": [
+    "despite",
+    "however",
+    "nevertheless",
+    "notwithstanding"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۰؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.11",
+   "subject": "english",
+   "questionText": "Not until the 1890s, when there was enough evidence confirming its benefits, .................",
+   "options": [
+    "did pasteurized milk began to be used experimentally",
+    "an experimental pasteurized milk began to be used",
+    "did an experimental use of pasteurized milk begin",
+    "using of experimental pasteurized milk had begun"
+   ],
+   "authoritativeOption1Based": 3,
+   "carriedCorrectOption": 2,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۱؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.12",
+   "subject": "english",
+   "questionText": "One of the moving narratives of modern history is the story of how people ................. at great personal cost, the knowledge necessary to understand their condition.",
+   "options": [
+    "who languishing under oppression, often coming to acquire,",
+    "who languishing under oppression, have acquired, often is",
+    "languishing under oppression, often having acquired,",
+    "languishing under oppression came to acquire, often"
+   ],
+   "authoritativeOption1Based": 4,
+   "carriedCorrectOption": 3,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۲؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.13",
+   "subject": "english",
+   "questionText": "The argument that epistemic justification can be maintained independently of the cognitive ................. once one acknowledges that the meta-theoretical commitments invoked defeat the purpose.",
+   "options": [
+    "architecture that produces it collapses",
+    "architectural products which collapse",
+    "architectures producing it collapse",
+    "architectures produced that collapses"
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۳؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.14",
+   "subject": "english",
+   "questionText": "................. a logophile, she reveled in the arcane obscurities of ancient language.",
+   "options": [
+    "That she was",
+    "Something of",
+    "Given that being",
+    "She was"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۴؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.15",
+   "subject": "english",
+   "questionText": "His professor said that he could directly ................. her by email whenever he wanted.",
+   "options": [
+    "send",
+    "contact",
+    "start",
+    "appear"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۵؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.16",
+   "subject": "english",
+   "questionText": "The issue is now quite ................. and you can easily find out the truth.",
+   "options": [
+    "sudden",
+    "relative",
+    "foreign",
+    "clear"
+   ],
+   "authoritativeOption1Based": 4,
+   "carriedCorrectOption": 3,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۶؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.17",
+   "subject": "english",
+   "questionText": "We are free to accept the things that help us and ................. the ones that harm us.",
+   "options": [
+    "complain",
+    "generate",
+    "reject",
+    "wait"
+   ],
+   "authoritativeOption1Based": 3,
+   "carriedCorrectOption": 2,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۷؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.18",
+   "subject": "english",
+   "questionText": "A scholar has recently identified the ................. behind students’ enrolment in higher degree programs as well as their expectations.",
+   "options": [
+    "graduation",
+    "equipment",
+    "motivation",
+    "certificate"
+   ],
+   "authoritativeOption1Based": 3,
+   "carriedCorrectOption": 2,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۸؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.19",
+   "subject": "english",
+   "questionText": "Dr. Jackson’s ................. from Director of Social Programming to his current post indicates his talent in this field.",
+   "options": [
+    "promotion",
+    "occupation",
+    "execution",
+    "realization"
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۱۹؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.2",
+   "subject": "english",
+   "questionText": "My roommate’s cooking is so terrible that it is hardly better ................. food poisoning.",
+   "options": [
+    "to",
+    "than",
+    "from",
+    "as"
+   ],
+   "authoritativeOption1Based": 2,
+   "carriedCorrectOption": 1,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.20",
+   "subject": "english",
+   "questionText": "The current plan did not work, so the court gave the government a year to work out a/an ................. solution that is satisfactory.",
+   "options": [
+    "contemptible",
+    "deficient",
+    "impulsive",
+    "alternative"
+   ],
+   "authoritativeOption1Based": 4,
+   "carriedCorrectOption": 3,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۰؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.21",
+   "subject": "english",
+   "questionText": "No matter what the result of this exam will be, remember that you have done your best and this is what really .................",
+   "options": [
+    "earns",
+    "calculates",
+    "counts",
+    "regards"
+   ],
+   "authoritativeOption1Based": 3,
+   "carriedCorrectOption": 2,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۱؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  },
+  {
+   "id": "q.phd1405.22",
+   "subject": "english",
+   "questionText": "Children ................. to two languages from an early age often show enhanced cognitive flexibility and executive functioning.",
+   "options": [
+    "exposed",
+    "vulnerable",
+    "indispensible",
+    "qualified"
+   ],
+   "authoritativeOption1Based": 1,
+   "carriedCorrectOption": 0,
+   "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۲؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+   "alreadyAppliedBatch": "exp-2026-12-18-english-11a",
+   "serverKeyPresent": true,
+   "keyMatch": true,
+   "reason": "answer_unverified_derived",
+   "note": "سؤال پیش‌تر اعمال شده است؛ پیش‌نویس تازه نوشته نشد."
+  }
+ ],
+ "note": "هر ۵۱ سؤال در applied.json حاضر است (alreadyApplied=true در نقشهٔ تشابه)؛ طبق دستور، روی اعمال‌شده‌ها کار نشد و پیش‌نویس تازه‌ای ساخته نشد. کلیدها از دفتر داوری derive شده‌اند و شاهد اولیهٔ رسمی سرور برای رتبهٔ رسمی ندارند."
+}

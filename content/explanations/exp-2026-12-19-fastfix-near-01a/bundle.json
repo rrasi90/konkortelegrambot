@@ -1,0 +1,72 @@
+{
+  "batchId": "exp-2026-12-19-fastfix-near-01a",
+  "subject": "mixed-near",
+  "source": "near-review",
+  "count": 4,
+  "items": [
+    {
+      "id": "q.k1391.181",
+      "subject": "math_stats",
+      "questionText": "دامنه تابع با ضابطه z = (2x - y) / √(x² + y² - 4x + y + 5) کدام است؟",
+      "options": [
+        "نقاط خارج بیضی",
+        "R² - {(2, -1/2)}",
+        "نقاط داخل دایره",
+        "R²"
+      ],
+      "authoritativeOption1Based": 2,
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۱۸۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 181
+    },
+    {
+      "id": "q.k1391.28",
+      "subject": "english",
+      "questionText": "Attention to detail is something everyone can and should do especially in a tight job market. Bob Crossley, a human-resources expert notices this in the job applications that come across his desk every day. \"It's amazing how many candidates eliminate themselves,\" he says. Resumes arrive with stains. Some candidates don't bother to spell the company's name correctly. Once I see a mistake, I eliminate the candidate, Crossley concludes. \"If they cannot take care of these details, why should we trust them with a job?\"\nCan we pay too much attention to detail? Absolutely. Perfectionists struggle over little things at the cost of something larger they work toward. \"To keep from losing the forest for the trees\", says Charles Garfield, associate professor at the University of California, San Francisco, \"We must constantly ask ourselves how the details we're working on fit into the larger picture. If they don't, we should drop them and move to something else\".\nGarfield compares this process to his work as a computer scientist at NASA. \"The Apollo 11 moon launch was slightly off-course 90 percent of the time,\" says Garfield, \"But a successful landing was still likely because we knew the exact coordinates of our goal. This allowed us to make adjustments as necessary.\" Knowing where we want to go helps us judge the importance of every task we undertake.\nToo often we believe what accounts for others' success is some special secret or a lucky break. But rarely is success so mysterious. Again and again, we see that by doing little things within our grasp well, large rewards follow.\n\nWhich of the following is the author's advice to the reader?",
+      "options": [
+        "Be aware of the importance of a task before undertaking it.",
+        "Don't forget details when drawing pictures.",
+        "Careless applicants are not to be trusted.",
+        "Although too much attention to details may be costly, they should not be overlooked."
+      ],
+      "authoritativeOption1Based": 1,
+      "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۲۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول همان فایل؛ با شاهد قدیمی تعارض دارد و در known-key-conflicts ثبت شده است",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1391,
+      "bookletQuestionNumber": 28
+    },
+    {
+      "id": "q.k1393.37",
+      "subject": "math_stats",
+      "questionText": "تابع احتمال توأم دو متغیر تصادفی x و y در جدول زیر آمده است. با تعیین α مقدار کوواریانس x و y کدام است؟\n(y=4: x=9→0.12, x=15→0.18 | y=6: x=9→0.08, x=15→0.3 | y=10: x=9→α, x=15→0.12)",
+      "options": [
+        "۱/۸",
+        "صفر",
+        "۰/۵۲",
+        "۱/۰۲"
+      ],
+      "authoritativeOption1Based": 2,
+      "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۳۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1393,
+      "bookletQuestionNumber": 37
+    },
+    {
+      "id": "q.k1394.209",
+      "subject": "entrepreneurship",
+      "questionText": "کدام دسته از کارآفرینان سعی در به کمال رسیدن در کسب و کارهایشان دارند، با محرک سود هدایت می‌شوند و مهارت‌های تجاری را برای کسب سود بیشتر به کار می‌گیرند؟",
+      "options": [
+        "تاب",
+        "خودجوش",
+        "کلاسیک",
+        "نسل اول"
+      ],
+      "authoritativeOption1Based": 1,
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۰۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 209
+    }
+  ]
+}

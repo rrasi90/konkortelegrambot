@@ -1,0 +1,412 @@
+{
+ "batchId": "exp-2026-12-19-fastfix-recovery-01b",
+ "subject": "operations_research",
+ "source": "readiness-audit",
+ "auditGeneratedAt": "2026-12-18T23:55:48.523Z",
+ "statuses": [
+  "explanation_insufficient"
+ ],
+ "filters": {
+  "category": "شکل یا جدول و متن یا گزینهٔ بریده",
+  "subject": "operations_research"
+ },
+ "totalForFilter": 13,
+ "slice": [
+  0,
+  13
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1392.78",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 78,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "تابلو بهینه سیمپلکس زیر را برای یک برنامه‌ریزی خطی در نظر بگیرید (سطر Z: x2=9, x3=0, s1=3, R1=0, s2=2, RHS=200؛ سطر x1: x1=1, x2=6, x3=1, s1=4, R1=4, s2=-2, RHS=36). اگر منبع دوم به میزان ۱۵ واحد اضافه شود:",
+   "passage": null,
+   "options": [
+    "مقدار بهینه هدف کمتر از ۳۰ واحد اضافه می‌شود.",
+    "مقدار بهینه هدف به میزان ۳۰ واحد اضافه می‌شود.",
+    "مقدار بهینه هدف بیشتر از ۳۰ واحد اضافه می‌شود.",
+    "مقدار بهینه هدف به میزان ۴۵ واحد اضافه می‌شود."
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۷۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 78 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول بهینه ناقص است: سطر x1 و سطر Z داده شده اما سطرهای x2 و x3 و متغیرهای پایه و دامنهٔ مجاز منبع دوم بریده‌اند. افزایش منبع دوم ۱۵ واحدی و تعیین علامت/مقدار تغییر هدف بدون جدول کامل ممکن نیست و ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1392.79",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 79,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "ناحیه امکان‌پذیر یک برنامه‌ریزی خطی به صورت منطقه هاشور زده زیر است (رأس A در پایین چپ، رأس B در پایین راست، رأس C در بالا). اگر S_i و R_i به ترتیب متغیرهای کمکی کمبود یا مازاد و مصنوعی محدودیت i ام باشند کدام عبارت در مورد متغیرهای پایه‌ای در نقاط رأسی ذکر شده صحیح است؟",
+   "passage": null,
+   "options": [
+    "در رأس A متغیرهای x1, x2 و s2 پایه‌ای هستند.",
+    "در رأس B متغیرهای x1, x2, s2, s3, s4 پایه‌ای هستند.",
+    "در رأس B متغیرهای x1, x2, s1, R2, s3 پایه‌ای هستند.",
+    "در رأس C متغیرهای x1, x2, s2, R3, s4 پایه‌ای هستند."
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۷۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 79 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "شکل ناحیهٔ موجه و رأس‌ها در صورت ارسالی به‌صورت جدول متنی نیامده و فقط توصیف کلی رأس‌ها داده شده است؛ بدون شکل، تعیین متغیرهای پایه‌ای هر رأس یکتا نیست، پس ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1393.143",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1393,
+   "bookletQuestionNumber": 143,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "جدول مسأله برنامه‌ریزی خطی با تابع هدف Min Z = -2x4 - x5 - 2x6 و متغیرهای کمکی x4, x5, x6 را در نظر بگیرید (سطر Z: x1=b, x2=c, x3=g, RHS=14؛ سطر x1: x1=2, x2=3, x3=a, RHS=5؛ سطر x2: x1=3, x2=d, x3=5/2, RHS=14/3؛ سطر x3: x2=e, x3=f). در مورد مقادیر (∂x2/∂x1, ∂Z/∂x5, ∂x6/∂b2) به ترتیب کدام گزینه درست است؟",
+   "passage": null,
+   "options": [
+    "(-2, 5, 14/3)",
+    "(-2, -5, -14/3)",
+    "(2, -5, -17/2)",
+    "(-2, 5, -17/2)"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1393 (کد 103A) — سؤال ۱۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1393، سؤال 143 (official-evidence).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول ارسالی همهٔ درایه‌های a و d و e و f و سمت راست سطر سوم را ندارد و مشتق‌های خواسته‌شده از روی جدول بریده قابل بازسازی یکتا نیستند، پس ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-03a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1394.132",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 132,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "جدول بهینه یک مسأله برنامه‌ریزی خطی به شکل زیر است (سطر Z: x3=11/5, s1=7/5, s2=1/5, RHS=206/5؛ سطر x1: x1=1, x3=4/5, s1=2/5, s2=-1/5, RHS=9/5؛ سطر x2: x2=1, x3=-2/5, s1=2/5, s2=2/5, RHS=22/5). درایه a_{1,1} چقدر می‌تواند تغییر کند تا جدول همچنان بهینه باقی بماند؟",
+   "passage": null,
+   "options": [
+    "a_{1,1} ≤ 2/3",
+    "a_{1,1} ≥ 2/3",
+    "1/2 < a_{1,1} ≤ 2/3",
+    "1/2 ≤ a_{1,1} ≤ 2/3"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 132 (official-evidence).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "با بازسازی ماتریس پایه از جدول بهینه، کران‌های لازم برای ماندن جدول بهینهٔ پس از تغییر درایهٔ نخست بازه‌ای بزرگ‌تر از همهٔ گزینه‌ها می‌دهند و هیچ گزینه‌ای بازهٔ درست را کامل نشان نمی‌دهد، پس ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-03a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1394.133",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 133,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "مسأله ترابری زیر که دارای جواب پایه‌ای تبهگن است را در نظر بگیرید. هدف مسأله کمینه‌سازی هزینه‌های ترابری است. فرض کنید مضارب متناظر با این جواب پایه‌ای برای مبدأهای اول، دوم و سوم برابر با ۱، ۱ و ۳ و برای مقصدهای ۱، ۲ و ۳ برابر با ۱، ۲ و ۵ باشند. همچنین فرض کنید برای تمام متغیرهای پایه‌ای و غیرپایه‌ای صفر داشته باشیم و c_{ij} = i + j θ که c_{ij} هزینه ارسال هر واحد از مبدأ i به مقصد j است. اگر این جواب بهینه باشد مقدار تابع هدف چقدر است؟",
+   "passage": null,
+   "options": [
+    "۱۶۰",
+    "۱۸۰",
+    "۱۶۵",
+    "۲۰۰"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 133 (official-evidence).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "مقدار هدف به عرضه و تقاضای جدول ترابری و تخصیص پایه‌ای تبهگن وابسته است، اما جدول کامل و مقادیر مضرب‌ها در صورت ارسالی ناقص‌اند و مقدار هدف یکتا به دست نمی‌آید، پس ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-03a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1394.134",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1394,
+   "bookletQuestionNumber": 134,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در مسأله ترابری ۱۳۳ مقدار θ که به ازای آن این جواب پایه‌ای و بهینه باشد متغیر یا متغیرهای پایه‌ای صفر کدام است؟",
+   "passage": null,
+   "options": [
+    "x_{12} = 0 و x_{22} = 0",
+    "θ = 1 ; x_{32} = 0 یا x_{12} = 0",
+    "x_{21}, x_{12} ; θ ≥ 1",
+    "x_{21} = 1 و x_{22} = 1"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۱۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 134 (official-evidence).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "این سؤال به جواب پایه‌ای سؤال ۱۳۳ و جدول ترابری آن وابسته است که در صورت ارسالی کامل نیست، پس دامنهٔ تتا و متغیر پایه‌ای صفر یکتا تعیین نمی‌شود و ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-03a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1395.146",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 146,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "قسمتی از حل یک مدل برنامه‌ریزی خطی مینیمم‌سازی از روش سیمپلکس ثانویه به صورت زیر است (سطر Z: s1=a, s2=b, RHS=20؛ سطر x1: s1=2, s2=2, RHS=-10؛ سطر s1: s1=4, s2=-1, RHS=20) که در آن a, b < 0. مسأله دارای کدام حالت خاص است؟",
+   "passage": null,
+   "options": [
+    "تبهگن",
+    "فاقد منطقه موجه",
+    "منطقه موجه نامحدود",
+    "تبهگن و منطقه موجه نامحدود"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۴۶ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 146 (official-evidence).",
+   "escalation": {
+    "category": "متن یا گزینهٔ بریده",
+    "reason": "تنها بخشی از تابلو سیمپلکس ثانویه داده شده و سطرها و ستون‌های دیگر بریده‌اند؛ از روی همین بخش نمی‌توان هم تبهگنی و هم نامحدود بودن را یکجا اثبات کرد، پس ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-03a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1395.152",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 152,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "مدل برنامه‌ریزی خطی زیر و تابلوی بهینه (در λ = 0) در دسترس است:\nMax Z = (6 + λ)x1 + 2x2 + (12 - λ)x3\ns.t: 4x1 + x2 + 2x3 ≤ 24 - 2λ ; 2x1 + 8x2 + 2x3 ≤ 20 ; x1, x2, x3 ≥ 0\n(جدول بهینه: Z: x1=18, x2=4, s1=6 | x3: x1=4/3, x2=1/2, s1=1/2, RHS=8 | s2: x1=2, x2=5, s1=-1, s2=1, RHS=6)\nجواب مسئله در چه دامنه‌ای از λ بدون تغییر خواهد ماند؟",
+   "passage": null,
+   "options": [
+    "-3 ≤ λ ≤ 2",
+    "-2 ≤ λ ≤ 3",
+    "0 ≤ λ ≤ 30/7",
+    "-3 ≤ λ ≤ 30/7"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۵۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 152 (official-evidence).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول بهینهٔ داده‌شده با مدل نمی‌خواند، رأس کور با جدول سازگار نیست و دامنهٔ یکتای بدون تغییر به دست نمی‌آید.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-04a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1395.155",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1395,
+   "bookletQuestionNumber": 155,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "اگر متغیرهای اساسی جدول نهایی سیمپلکس مدل برنامه‌ریزی خطی زیر به ترتیب x2 و s2 باشد جواب بهینه مسئله (x1, x2, s1, s2) کدام است؟\nMax Z = 10x1 + 20x2 ; s.t: 3x1 + 4x2 ≤ 12 ; 2x1 + 2x2 ≤ 8 ; x1, x2 ≥ 0",
+   "passage": null,
+   "options": [
+    "(0, 8, 0,",
+    "(۲) (0, 2, 0, 8)",
+    "(0, 3, 0, 2)",
+    "(0, 2, 0, 3)"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۱۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 155 (official-evidence).",
+   "escalation": {
+    "category": "متن یا گزینهٔ بریده",
+    "reason": "گزینهٔ یکم ناقص چاپ شده است و بهینهٔ بازمحاسبه‌شده با کلید نمی‌خواند.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-04a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.149",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 149,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "جدول ابتدایی و نهایی یک مسئله برنامه‌ریزی خطی به صورت زیر است: جدول ابتدایی (سطر Z: s1=0, s2=0, RHS=0؛ سطر s1: x1=2, x2=1, RHS=15؛ سطر s2: x1=1, x2=3, RHS=25) | جدول نهایی (سطر x1: RHS=4؛ سطر x2: RHS=7). مقدار بهینه تابع هدف چند است؟",
+   "passage": null,
+   "options": [
+    "۶۰",
+    "۱۰۰",
+    "۱۲۰",
+    "۲۰۰"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۱۴۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 149 (official-evidence).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "ضرایب تابع هدف در جدول ابتدایی داده نشده است و مقدار بهینه یکتا به دست نمی‌آید.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-04a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1396.150",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1396,
+   "bookletQuestionNumber": 150,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در یک مسئله حداکثرسازی ضرایب تابع هدف [1 + λ, 3 - 2λ]^T و اعداد سمت راست [8 + 4λ, 16 + λ, 6 + λ]^T است. اگر جدول بهینه به ازاء λ = 0 دارای سطر Z (s1=0.5, s3=0.5, RHS=20)، سطر x1 (s1=2.5, s3=1.5, RHS=12)، سطر s2 (RHS=2) و سطر x2 (s1=0.5, s3=0.5, RHS=6) باشد با حفظ جواب موجود λ چقدر باشد تا حداکثر تابع هدف حاصل شود؟",
+   "passage": null,
+   "options": [
+    "1/2",
+    "2/3",
+    "3/4",
+    "4"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۱۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 150 (official-evidence).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "سطر s2 در جدول بهینه ناقص است و دامنهٔ پارامتریک کامل بازسازی نمی‌شود.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-04a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1398.150",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1398,
+   "bookletQuestionNumber": 150,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "برای یک مسئله برنامه‌ریزی خطی با متغیرهای عدد صحیح تابلو بهینه سیمپلکس برای مسئله ساده شده خطی آن به صورت زیر است:\nMin Z = 3x1 + 5x2 ; s.t: 2x1 + x2 ≤ 6 ; x2 + x3 ≥ 5 ; x1 + x2 + x3 = 10 ; x_j ≥ 0\n(جدول بهینه: Z=31, x2=11/2, x3=7/2)\nاگر برش کسری نظیر محدودیت دوم را اضافه کنیم به کدام جواب (x1, x2, x3) می‌رسیم؟",
+   "passage": null,
+   "options": [
+    "(2, 5/2,",
+    "(۲) (3/2, 1, 1)",
+    "(1, 4,",
+    "(۴) (2, 5, 5)"
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۱۵۰ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 150 (official-evidence).",
+   "escalation": {
+    "category": "متن یا گزینهٔ بریده",
+    "reason": "دو گزینه ناقص چاپ شده‌اند و برش کسری از متن موجود یکتا بازسازی نمی‌شود.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-05a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1399.148",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1399,
+   "bookletQuestionNumber": 148,
+   "primaryStatus": "answer_incorrect_or_invalid",
+   "questionText": "جدول نهایی سیمپلکس یک مسئله برنامه‌ریزی خطی به صورت زیر است (سطر Z: x2=4, s1=-3, s2=-2؛ سطر x1: s1=1, RHS=4؛ سطر x3: s2=1, RHS=10). تابع هدف مسئله کدام است؟",
+   "passage": null,
+   "options": [
+    "Max Z = -3x1 + x2 - 2x3",
+    "Max Z = -3x1 + x2 - 2x3",
+    "Max Z = 3x1 - 2x2 + 2x3",
+    "Min Z = 3x1 - 4x2 + 2x3"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۱۴۸ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 148 (official-evidence).",
+   "escalation": {
+    "category": "متن یا گزینهٔ بریده",
+    "reason": "متن گزینه‌های ۱ و ۲ در بانک سؤال یکسان است و دو گزینه تکراری دارد؛ ردیف به بانک نرفت تا متن گزینه‌ها اصلاح شود.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-15"
+   },
+   "duplicateTwin": null
+  }
+ ],
+ "referencePool": []
+}

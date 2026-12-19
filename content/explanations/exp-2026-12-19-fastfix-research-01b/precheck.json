@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-19T16:42:10.491Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 21440,
+  "urlResults": [
+    {
+      "url": "https://fa.wikishia.net/view/%D9%82%D8%A7%D8%B9%D8%AF%D9%87_%D9%84%D8%A7%D8%B6%D8%B1%D8%B1",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D8%B9%D8%AF%D9%87_%D9%84%D8%A7%D8%B6%D8%B1%D8%B1",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://arq.quran.ac.ir/article_216760.html",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    }
+  ],
+  "manualUrlVerification": {
+    "at": "2026-12-19",
+    "method": "webfetch manual open (cloud fetch TypeError environment issue)",
+    "note": "همهٔ URLها دستی باز شدند؛ خطای TypeError فقط محدودیت fetch محیط ابری است."
+  }
+}

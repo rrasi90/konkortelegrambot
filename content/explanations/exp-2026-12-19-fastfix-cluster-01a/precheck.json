@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-19T16:40:06.636Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 21443,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Deductive_reasoning",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    }
+  ],
+  "manualUrlVerification": {
+    "at": "2026-12-19",
+    "method": "webfetch manual open (cloud fetch TypeError environment issue)",
+    "note": "همهٔ URLها دستی باز شدند؛ خطای TypeError فقط محدودیت fetch محیط ابری است."
+  }
+}

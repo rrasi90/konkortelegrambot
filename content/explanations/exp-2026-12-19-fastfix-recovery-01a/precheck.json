@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-19T16:41:15.312Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 1,
+  "urlsOk": 1,
+  "urlsFailed": 0,
+  "urlCheckMs": 13229,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 61741,
+      "title": "Simplex algorithm - Wikipedia",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    }
+  ],
+  "manualUrlVerification": {
+    "at": "2026-12-19",
+    "method": "webfetch manual open (cloud fetch TypeError environment issue)",
+    "note": "همهٔ URLها دستی باز شدند؛ خطای TypeError فقط محدودیت fetch محیط ابری است."
+  }
+}

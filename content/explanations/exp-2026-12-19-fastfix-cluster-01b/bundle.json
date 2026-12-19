@@ -1,0 +1,56 @@
+{
+  "batchId": "exp-2026-12-19-fastfix-cluster-01b",
+  "subject": "mixed-cluster",
+  "source": "cluster-representative",
+  "count": 3,
+  "items": [
+    {
+      "id": "q.phd2162.1401.125D.14",
+      "subject": "math_stats",
+      "questionText": "در مدل تحلیل واریانس یک عامله زیر درجه آزادی صورت و مخرج آماره آزمون به ترتیب از راست به چپ چقدر است؟ (تیمار ۱: ۲۰، ۲۱، ۲۲، ۱۹ | تیمار ۲: ۱۸، ۲۲، ۲۲، ۲۳ | تیمار ۳: ۱۷، ۱۹، ۱۹، ۲۰)",
+      "options": [
+        "۱۰ - ۲",
+        "۱۲ - ۲",
+        "۲ - ۱۵",
+        "۲ - ۱۲"
+      ],
+      "authoritativeOption1Based": 1,
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1401 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۱۴ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 14
+    },
+    {
+      "id": "q.phd2162.1401.125D.5",
+      "subject": "math_stats",
+      "questionText": "با در نظر گرفتن جدول احتمال توأم زیر احتمال وقوع A به شرط وقوع C کدام است؟\nY \\ X | A | B | مجموع\nC | ۰/۳ | - | -\nD | - | - | ۰/۶\nمجموع | ۰/۶ | - | -",
+      "options": [
+        "۰/۴۰",
+        "۰/۲۵",
+        "۰/۲۴",
+        "۰/۵"
+      ],
+      "authoritativeOption1Based": 2,
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1401 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 125D) — سؤال ۵ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 5
+    },
+    {
+      "id": "q.phd2162.1402.325A.8",
+      "subject": "math_stats",
+      "questionText": "ادعا شده است پراکندگی هزینه خانوارهای شهری و روستایی با هم برابر نیست. به منظور بررسی این ادعا به طور تصادفی ۱۰ خانوار شهری و ۸ خانوار روستایی انتخاب شده‌اند و هزینه‌های آن‌ها محاسبه شده است. اگر سطح زیر منحنی دنباله سمت راست توزیع F در سطح معناداری مورد نظر به صورت جدول زیر باشد به ازای چه مقادیری برای آماره آزمون ادعا را نمی‌توان پذیرفت؟\ndf1 \\ df2 | 7 | 8 | 9 | 10\n7 | 8.9 | 8.7 | 8.5 | 8.4\n8 | 7.7 | 7.5 | 7.3 | 7.2\n9 | 6.9 | 6.7 | 6.5 | 6.4\n10 | 6.3 | 6.1 | 6 | 5.8",
+      "options": [
+        "0.13 ≤ F ≤ 6.9",
+        "0.14 ≤ F ≤ 6.9",
+        "0.14 ≤ F ≤ 6.1",
+        "0.16 ≤ F ≤ 6.1"
+      ],
+      "authoritativeOption1Based": 1,
+      "sourceReference": "کنکور دکتری تخصصی مدیریت 1402 (کد 2162) — دفترچهٔ تخصصی (کد کنترل 325A) — سؤال ۸ — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 8
+    }
+  ]
+}

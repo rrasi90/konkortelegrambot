@@ -1,0 +1,412 @@
+{
+ "batchId": "exp-2026-12-19-fastfix-recovery-01a",
+ "subject": "operations_research",
+ "source": "readiness-audit",
+ "auditGeneratedAt": "2026-12-18T23:55:48.523Z",
+ "statuses": [
+  "explanation_insufficient"
+ ],
+ "filters": {
+  "category": "شکل یا جدول و متن یا گزینهٔ بریده",
+  "subject": "operations_research"
+ },
+ "totalForFilter": 13,
+ "slice": [
+  0,
+  13
+ ],
+ "count": 13,
+ "items": [
+  {
+   "id": "q.k1391.56",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 56,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "با توجه به شکل تغییر محدودیت سوم (2x1 + x2 ≤ 15) به کدام صورت زیر مسأله را به حالت خاص تبهگن (تباهیده - Degenerate) و منطقه موجه نامحدود تبدیل می‌کند؟ (محدودیت اول و دوم در نقطه (3, 3) متقاطع‌اند)",
+   "passage": null,
+   "options": [
+    "2x1 + x2 ≤ 9",
+    "2x1 + x2 ≥ 9",
+    "2x1 + x2 ≥ 15",
+    "2x1 + x2 = 9"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۵۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 56 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "پرسش به شکل منطقهٔ موجه و محدودیت‌های اول و دوم وابسته است و در متن فقط نقطهٔ برخورد (۳، ۳) ثبت شده است. بدون شکل نمی‌توان سنجید که کدام تغییر محدودیت سوم هم‌زمان تبهگنی و منطقهٔ نامحدود می‌سازد و کلید گزینهٔ دو با این داده‌ها قابل بازسازی نیست.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-11"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1391.57",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 57,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "با توجه به شکل مقابل (ناحیه محدود به چهار خط x1 ≥ 4، خط ۱ با عرض از مبدأ ۴، خط ۲ و خط ۴ با تقاطع در ۱۵) برای هر یک از موارد الف، ب و ج کدام یک از گزینه‌ها صحیح است؟\nالف) مدل دارای چند متغیر است؟ ب) کدام حالت خاص در مدل وجود دارد؟ ج) متغیر R با چه مقداری وارد پایه خواهد شد؟",
+   "passage": null,
+   "options": [
+    "۲ متغیر، جواب بهینه چندگانه با مقدار ۱۵",
+    "۷ متغیر، حالت تباهیدگی با مقدار ۴",
+    "۶ متغیر، حالت تباهیدگی، با مقدار 15/4",
+    "۸ متغیر، جواب بهینه چندگانه با مقدار ۴"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۵۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 57 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "پرسش سه بخشی دربارهٔ شمار متغیرها و حالت خاص و مقدار متغیر R دارد و همه به شکل مقابل وابسته‌اند. در متن فقط چند عدد پراکنده ثبت شده و شمار متغیرها و خطوط شکل روشن نیست، پس هیچ گزینه‌ای از داده‌های موجود بازسازی نمی‌شود.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-11"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1391.59",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 59,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "جدول سیمپلکس زیر را در نظر بگیرید؛ همه متغیرها غیرمصنوعی هستند (سطر Z: x3=a, x4=b, RHS=2؛ سطر x1: x1=1, x4=d, RHS=1؛ سطر x2: x2=1, x3=1, x4=2, RHS=3؛ سطر x5: x3=c, x4=5, x5=1, RHS=e). به ازای چه مقادیری از پارامترها مسأله دارای جواب بهینه نامحدود است؟ (با فرض e > 0)",
+   "passage": null,
+   "options": [
+    "c ≤ 0 و a > 0",
+    "b ≤ 0 و d ≤ 0",
+    "a < 0 و c ≤ 0",
+    "یکی از a یا b صفر باشد و دیگری نامنفی"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 59 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول سیمپلکس در متن ناقص ثبت شده و ضریب‌های پارامتری a و b و c و d و e در ستون‌های روشن جای نگرفته‌اند. شرط جواب نامحدود به علامت درایه‌های سطر Z و نسبت‌های ستون وابسته است و با این متن قابل بازسازی نیست.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-11"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1391.65",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 65,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "مسأله و جدول نهایی یک مدل برنامه‌ریزی خطی به صورت زیر است:\nMax Z = x1 + 3x2 + 5x3 ; s.t: x1 + 3x2 + x3 ≤ 40 ; 2x1 + 2x2 ≤ 20 ; x1 + 4x2 ≤ 20 ; x1, x2, x3 ≥ 0\n(جدول نهایی: سطر Z: x1=4, s1=1, s2=2, RHS=160؛ سطر x2: x1=-1/4, x2=1, s1=1/2, s2=-1/4, RHS=5؛ سطر x3: x1=3/2, x3=1, s2=1/2, RHS=35؛ سطر s3: x1=2, s1=2, s2=1, s3=1, RHS=10)\nمعادلات معرف نقطه بهینه کدام است؟",
+   "passage": null,
+   "options": [
+    "x1 + 4x2 = 20 , x1 + 2x2 = 20 , x3 = 0",
+    "x1 + 2x2 = 20 , x1 + 3x2 + x3 = 20 , x1 = 0",
+    "2x1 + 2x2 = 20 , x1 + 3x2 + x3 = 40 , x1 = 0",
+    "x1 = x2 = s3 = 0 , s1 = 10 , x3 = 30 , x2 = 5"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 65 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول نهایی متناقض است. سطر x3 مقدار ۳۵ دارد ولی با x1 صفر مقدار محدودیت اول ۱۵ به‌علاوهٔ ۳۵ برابر ۵۰ می‌شود که از ۴۰ بیش‌تر است و شدنی نیست. مقدار Z هم با سطرهای جدول نمی‌خواند، پس معادلات معرف نقطهٔ بهینه از این جدول بازسازی نمی‌شوند.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-11"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1391.69",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 69,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "برنامه‌ریزی تولید ۳ محصول را در یک کارگاه با در نظر گرفتن دو محدودیت مربوط به ماده اولیه و ساعت کار نیروی انسانی مورد نیاز به ترتیب به صورت زیر در نظر بگیرید:\nMax Z = 3x1 + x2 + 5x3 ; s.t: 6x1 + 3x2 + 5x3 ≤ 45 (ماده اولیه) ; 3x1 + 4x2 + 5x3 ≤ 30 (ساعت کار) ; x1, x2, x3 ≥ 0\nاگر جدول بهینه سیمپلکس برای آن به صورت زیر بوده (سطر Z: x2=3, s2=1, RHS=35؛ سطر x1: x1=1, x2=-1/3, s1=1/3, s2=-1/3, RHS=5؛ سطر x3: x2=1, x3=1, s1=-1/5, s2=2/5, RHS=3) و قرار باشد یک محصول جدید در برنامه‌ریزی تولید قرار گیرد کدام یک از گزینه‌های زیر صحیح بوده و اقتصادی بودن تولید محصول را نشان می‌دهد؟ محصول x4 که هر واحد آن سود ................... واحد پولی دارد و به ................... واحد ماده اولیه و ................... ساعت کار نیروی انسانی احتیاج دارد.",
+   "passage": null,
+   "options": [
+    "۴، ۳، ۵ و ۲",
+    "۶، ۵، ۱ و ۶",
+    "۵، ۴، ۲ و ۵",
+    "۷، ۲، ۱ و ۳"
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۶۹ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 69 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "سطر Z جدول بهینه با مقدار ۳۵ و مقادیر پایه‌ای x1 برابر ۵ و x3 برابر ۳ سازگار نیست، چون سود این پایه برابر ۳۰ می‌شود. جدول کامل در متن نیست و کلید رسمی گزینهٔ یکم است.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-01a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1391.70",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 70,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در مسأله سؤال ۶۹، اگر جدول بهینه سیمپلکس برای آن به قرار زیر باشد برای سود C_2 = 5 از محصول دوم:",
+   "passage": null,
+   "options": [
+    "تولید محصول دوم همچنان غیراقتصادی است.",
+    "تولید محصول دوم اقتصادی و تولید محصول سوم قطع می‌شود.",
+    "هر سه محصول اول، دوم و سوم تولید خواهند شد.",
+    "تولید محصول دوم اقتصادی و تولید محصول اول قطع می‌شود."
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۰ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 70 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول بهینهٔ مسئلهٔ ۶۹ در متن این سؤال نیست و اثر تغییر سود محصول دوم بر تولید قابل تعیین نیست. کلید رسمی گزینهٔ دوم است.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-01a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1391.71",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1391,
+   "bookletQuestionNumber": 71,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در یک مسأله برنامه‌ریزی خطی پارامتری یکی از تکرارها به صورت جدول زیر است (سطر Z: x3 = 20 - 3θ, s1 = 9 - θ؛ سطر x1: x1=1, s1=1, s2=1, RHS = 15 - 2θ؛ سطر x2: x2=1, x3=8, s1=3, s2=2, RHS = 25 + 3θ). با فرض θ ≥ 0 در ادامه مسأله:",
+   "passage": null,
+   "options": [
+    "مسأله ادامه ندارد.",
+    "از روش سیمپلکس ثانویه استفاده می‌شود.",
+    "از روش سیمپلکس استفاده می‌شود.",
+    "از هر یک از روش‌های سیمپلکس استفاده می‌شود."
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1391 (کد 103D) — سؤال ۷۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1391، سؤال 71 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "شرط ادامهٔ پارامتری به علامت نسبت‌های آزمون ورود و خروج وابسته است و جدول کامل با همهٔ ضرایب در متن نیست. کلید رسمی گزینهٔ سوم است و از متن ناقص قابل اثبات نیست.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-01a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1392.61",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 61,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در جدول سیمپلکس زیر و در خصوص عبارت (b_i / a_{ij})(x_j - e_j) کدام گزینه صحیح است؟ (x_j متغیر ورودی و e_j متغیر خروجی)",
+   "passage": null,
+   "options": [
+    "مقدار این عبارت همواره مثبت است.",
+    "مقدار این عبارت همواره منفی است.",
+    "مقدار این عبارت می‌تواند صفر باشد.",
+    "اگر مسأله دارای جواب بهینه چندگانه باشد این مقدار مثبت است."
+   ],
+   "bankCorrectOption": 3,
+   "serverCorrectOption": 3,
+   "authoritativeOption1Based": 4,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۶۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 61 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول سیمپلکس در متن نیست و عبارت (b_i / a_{ij})(x_j - e_j) به مقادیر جدول وابسته است. کلید رسمی گزینهٔ چهارم است و از متن ناقص قابل اثبات نیست.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-01a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1392.65",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 65,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "مدل اولیه و جدول سیمپلکس نهایی یک مسأله برنامه‌ریزی خطی به شکل زیر است:\nMax Z = 2x1 + 3x2 ; s.t: x1 + x2 ≤ 8 ; 2x1 - x2 ≤ 2 ; 2x1 + x2 ≤ 6 ; x1 + x2 ≤ 4 ; x1 + x2 ≥ 2 ; x1, x2 ≥ 0\n(جدول نهایی: سطر s1: x1=-1, s5=1, RHS=2؛ سطر s2: x1=4, s5=1, RHS=10؛ سطر x2: x1=2, s5=1, RHS=6؛ سطر Z: x1=4, s5=3, RHS=18)\nمقدار تابع هدف عبارتست از:",
+   "passage": null,
+   "options": [
+    "۱۵",
+    "۱۶",
+    "۱۸",
+    "۱۹"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۶۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 65 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "با قیدهای داده‌شده، رأس بهینه (۰،۴) با مقدار هدف ۱۲ است و هیچ نقطهٔ مجاز دیگری مقدار ۱۸ نمی‌دهد. گزینه‌ها ۱۵، ۱۶، ۱۸ و ۱۹ هستند و عدد ۱۲ میان آن‌ها نیست؛ کلید گزینهٔ سوم (۱۸) با حل مستقل نمی‌خواند و جدول نهاییِ بریده‌شده در صورت سؤال نیز با این قیدها سازگار نیست.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1392.66",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 66,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در جدول نهایی سؤال ۶۵، مقدار s1 چقدر است؟",
+   "passage": null,
+   "options": [
+    "صفر",
+    "۵",
+    "۱۰",
+    "۲"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۶۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 66 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "مقدار s1 به جدول نهایی سؤال ۶۵ وابسته است، اما همان جدول با قیدهای سؤال ۶۵ در نقطهٔ بهینهٔ مستقل (۰،۴) نمی‌خواند و مقدار هدف درست ۱۲ است نه ۱۸. چون جدول گمشده یا مخدوش است، مقدار s1 قابل بازسازی مطمئن نیست و ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1392.67",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 67,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در جدول نهایی سؤال ۶۵، وضعیت منابع در جدول نهایی به چه صورت است؟",
+   "passage": null,
+   "options": [
+    "s1 = 0, s2 = 4, s3 = 100",
+    "s1 = 2, s2 = 10, s3 = 2",
+    "s1 = 5, s2 = 10, s3 = 0",
+    "s1 = 0, s2 = 0, s3 = 10"
+   ],
+   "bankCorrectOption": 1,
+   "serverCorrectOption": 1,
+   "authoritativeOption1Based": 2,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۶۷ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 67 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "وضعیت منابع در جدول نهایی سؤال ۶۵ خواسته شده، اما جدول نهایی ارسالی با قیدهای همان سؤال سازگار نیست و نقطهٔ بهینهٔ مستقل (۰،۴) است. گزینهٔ کلید <bdi>مقادیر دو و ده و دو</bdi> از این نقطه به دست نمی‌آید و ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1392.68",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 68,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "در جدول نهایی سؤال ۶۵، ارزش هر یک از منابع (قیمت‌های سایه‌ای) عبارتنداز:",
+   "passage": null,
+   "options": [
+    "y1 = 0, y2 = 10, y3 = 4",
+    "y1 = 0, y2 = 0, y3 = 3",
+    "y1 = 3, y2 = 1, y3 = 1/2",
+    "y1 = 1, y2 = 2, y3 = 2"
+   ],
+   "bankCorrectOption": 2,
+   "serverCorrectOption": 2,
+   "authoritativeOption1Based": 3,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۶۸ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 68 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "قیمت‌های سایه‌ای از جدول نهایی سؤال ۶۵ خوانده می‌شوند، اما آن جدول با قیدهای سؤال ۶۵ سازگار نیست و مقدار هدف بهینهٔ مستقل ۱۲ است نه ۱۸. بدون جدول سالم، قیمت‌های سایه‌ای قابل تعیین نیست و ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-02a"
+   },
+   "duplicateTwin": null
+  },
+  {
+   "id": "q.k1392.73",
+   "subject": "operations_research",
+   "bankFile": "content/questions/bank-official_traced_arshad.json",
+   "examYear": 1392,
+   "bookletQuestionNumber": 73,
+   "primaryStatus": "explanation_insufficient",
+   "questionText": "مرحله نهایی حل یک مسأله برنامه‌ریزی خطی با تابع هدف Max Z = 2x1 + 4x2 + x3 به صورت زیر است (سطر Z: s1=2, RHS=16؛ سطر x1: x1=1, x3=1, s2=2, RHS=4؛ سطر x2: x3=0, RHS=2). با اضافه شدن محدودیت جدید x1 + x3 ≤ 4 به مسأله، مسأله چند حالت استثنایی خواهد داشت؟",
+   "passage": null,
+   "options": [
+    "یک حالت و آن هم تبهگن",
+    "یک حالت و آن هم چندین جواب مطلوب",
+    "دو حالت هم تبهگن هم چندین جواب مطلوب",
+    "اصلاً حالت استثنایی نخواهد داشت."
+   ],
+   "bankCorrectOption": 0,
+   "serverCorrectOption": 0,
+   "authoritativeOption1Based": 1,
+   "keyMatch": true,
+   "verificationStatus": "official_key_cited_in_reference",
+   "sourceReference": "کنکور ارشد مدیریت 1392 (کد 103A) — سؤال ۷۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+   "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1392، سؤال 73 (docx-key-table+official-evidence-agree).",
+   "escalation": {
+    "category": "شکل یا جدول",
+    "reason": "جدول نهایی ارسالی ناقص است (سطر <bdi>x2</bdi> فقط <bdi>x3=0</bdi> و مقدار سمت راست دو) و سطر Z کامل نیست؛ مقدار s1 در سطر x1 و RHS سطر Z داده شده اما جدول بریده است و ارزیابی قید جدید <bdi>x1+x3<=4</bdi> و حالت تبهگنی/چندجوابی از روی آن ممکن نیست. جدول گمشده است و ردیف ساخته نشد.",
+    "note": null,
+    "batch": "exp-2026-12-14-operations_research-02a"
+   },
+   "duplicateTwin": null
+  }
+ ],
+ "referencePool": []
+}

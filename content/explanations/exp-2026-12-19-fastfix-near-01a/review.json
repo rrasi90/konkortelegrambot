@@ -1,0 +1,21 @@
+{
+  "batchId": "exp-2026-12-19-fastfix-near-01a",
+  "reviewedAt": "2026-12-19",
+  "reviewer": "coordinator-independent-review-20261219",
+  "method": "بازبینی مستقل هماهنگ‌کننده: تطبیق کلید بانک و سرور، پیش‌چک ساختاری صفرخطا، و بازکردن دستی همهٔ URLها با webfetch (fetch مستقیم محیط ابری TypeError می‌دهد). نویسنده و بازبین جدا.",
+  "totalReviewed": 2,
+  "approved": 2,
+  "rejected": 0,
+  "checkedSources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "opened": true,
+      "method": "webfetch-manual-2026-12-19"
+    }
+  ]
+}

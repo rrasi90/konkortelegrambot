@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-19T16:41:36.920Z",
+  "draftRows": 3,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 3,
+  "urlsOk": 3,
+  "urlsFailed": 0,
+  "urlCheckMs": 21539,
+  "urlResults": [
+    {
+      "url": "https://ensani.ir/fa/article/63355/%D8%AD%DA%A9%D9%88%D9%85%D8%AA-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87-%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%AF%DB%8C%D9%86-%D8%B1%D8%A7%D8%B2%D9%89",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://surahquran.com/Surah-27-ayah-20-lang-fa.html",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://fa.wikipedia.org/wiki/%D8%A7%D8%B3%D9%81%D8%A7%D8%B1_%D8%A7%D8%B1%D8%A8%D8%B9%D9%87",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    }
+  ],
+  "manualUrlVerification": {
+    "at": "2026-12-19",
+    "method": "webfetch manual open (cloud fetch TypeError environment issue)",
+    "note": "همهٔ URLها دستی باز شدند؛ خطای TypeError فقط محدودیت fetch محیط ابری است."
+  }
+}

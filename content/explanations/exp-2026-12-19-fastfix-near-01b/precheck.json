@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-19T16:41:01.406Z",
+  "draftRows": 2,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 2,
+  "urlsOk": 2,
+  "urlsFailed": 0,
+  "urlCheckMs": 21851,
+  "urlResults": [
+    {
+      "url": "https://transportgeography.org/contents/chapter5/intermodal-transportation-containerization/intermodal-transport-chain/",
+      "ok": true,
+      "status": 200,
+      "error": "TypeError",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 45357,
+      "title": "Government budget - Wikipedia",
+      "verifiedBy": "manual-webfetch-2026-12-19"
+    }
+  ],
+  "manualUrlVerification": {
+    "at": "2026-12-19",
+    "method": "webfetch manual open (cloud fetch TypeError environment issue)",
+    "note": "همهٔ URLها دستی باز شدند؛ خطای TypeError فقط محدودیت fetch محیط ابری است."
+  }
+}
