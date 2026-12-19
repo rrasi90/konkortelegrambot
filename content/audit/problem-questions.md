@@ -1,7 +1,7 @@
 # فهرست سؤال‌های مشکل‌دار
 
-- کل سؤال‌های مشکل‌دار: 798
-- از این میان مشکل پاسخ یا توضیح نادرست: 107
+- کل سؤال‌های مشکل‌دار: 748
+- از این میان مشکل پاسخ یا توضیح نادرست: 102
 
 ## شمار بر پایهٔ وضعیت
 
@@ -10,34 +10,34 @@
 | answer_incorrect_or_invalid | پاسخ نادرست یا نامعتبر | 41 |
 | answer_conflict | تعارض در پاسخ | 10 |
 | answer_unverified | پاسخ تأییدنشده | 51 |
-| explanation_incorrect_or_conflicting | توضیح نادرست یا متعارض | 5 |
+| explanation_incorrect_or_conflicting | توضیح نادرست یا متعارض | 0 |
 | explanation_missing | توضیح نبود | 7 |
-| explanation_insufficient | توضیح ناکافی | 684 |
+| explanation_insufficient | توضیح ناکافی | 639 |
 
 ## شمار بر پایهٔ درس
 
 | درس | کل مشکل‌دار | مشکل پاسخ یا توضیح نادرست |
 | --- | --- | --- |
-| math_stats | 178 | 14 |
-| islamic | 91 | 1 |
-| operations_research | 76 | 5 |
-| production | 55 | 3 |
-| phd_specialized | 52 | 27 |
+| math_stats | 177 | 14 |
+| islamic | 78 | 1 |
+| operations_research | 75 | 5 |
+| production | 50 | 3 |
+| phd_specialized | 49 | 25 |
 | english | 49 | 40 |
-| business_transportation | 33 | 1 |
 | financial_management | 30 | 4 |
-| transportation | 28 | 0 |
-| investment_risk | 26 | 1 |
+| business_transportation | 26 | 1 |
 | management_theories | 25 | 5 |
+| investment_risk | 25 | 0 |
 | entrepreneurship | 24 | 1 |
-| public_finance | 24 | 2 |
-| marketing | 22 | 1 |
 | economics | 20 | 1 |
-| publishing | 16 | 0 |
+| marketing | 20 | 1 |
+| public_finance | 20 | 0 |
+| transportation | 17 | 0 |
 | accounting | 15 | 1 |
+| publishing | 15 | 0 |
 | phd_aptitude | 14 | 0 |
 | governmental_accounting | 13 | 0 |
-| human_resources | 7 | 0 |
+| human_resources | 6 | 0 |
 
 ## ردیف‌ها
 
@@ -145,11 +145,6 @@
 | q.phd1402.209 | operations_research | پاسخ تأییدنشده | adjudication_ledger:adjudication-ledger-20261212.json | valid | 0 | structured | 3 |
 | q.phd1398.205 | production | پاسخ تأییدنشده | adjudication_ledger:adjudication-ledger-20261212.json | valid | 1 | structured | 3 |
 | q.phd1401.208 | production | پاسخ تأییدنشده | adjudication_ledger:adjudication-ledger-20261212.json | valid | 0 | structured | 3 |
-| q.k1402.207 | investment_risk | توضیح نادرست یا متعارض | server_official_key_file | valid | 0 | contradicts_answer | 1 |
-| q.phd2162.1403.620C.4 | phd_specialized | توضیح نادرست یا متعارض | server_official_key_file | valid | 2 | contradicts_answer | 1 |
-| q.phd2162.1403.620C.6 | phd_specialized | توضیح نادرست یا متعارض | server_official_key_file | valid | 1 | contradicts_answer | 1 |
-| q.k1392.86 | public_finance | توضیح نادرست یا متعارض | server_official_key_file | valid | 2 | contradicts_answer | 1 |
-| q.k1393.103 | public_finance | توضیح نادرست یا متعارض | server_official_key_file | valid | 1 | contradicts_answer | 1 |
 | q.k1400.288 | business_transportation | توضیح نبود | server_official_key_file | valid | 1 | absent | 0 |
 | q.phd2162.1404.950A.10 | phd_aptitude | توضیح نبود | server_official_key_file | valid | 1 | absent | 0 |
 | q.phd2162.1404.950A.17 | phd_aptitude | توضیح نبود | server_official_key_file | valid | 3 | absent | 0 |
@@ -189,16 +184,9 @@
 | q.k1398.283 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1398.295 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1399.282 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
-| q.k1400.271 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1400.282 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1401.266 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1403.271 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1403.272 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1403.274 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
-| q.k1404.263 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1404.268 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1404.282 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1405.264 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1405.276 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1405.282 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1405.285 | business_transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -298,7 +286,6 @@
 | q.k1403.124 | human_resources | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1403.126 | human_resources | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1403.127 | human_resources | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
-| q.k1405.124 | human_resources | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1391.102 | investment_risk | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1391.117 | investment_risk | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1392.104 | investment_risk | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
@@ -327,10 +314,8 @@
 | q.k1394.117 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1394.121 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1395.41 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1395.42 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1395.45 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1396.31 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1396.32 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1396.33 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1396.34 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1396.35 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
@@ -352,9 +337,7 @@
 | q.k1398.32 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1398.33 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1398.34 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1398.35 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1398.36 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1398.37 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1398.38 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1398.39 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1398.40 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -371,15 +354,11 @@
 | q.k1399.43 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1399.44 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1399.45 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1401.43 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1401.44 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1402.26 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1402.29 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1402.31 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1402.33 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1402.34 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1402.35 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1402.36 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1403.26 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1404.29 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1404.30 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -390,19 +369,14 @@
 | q.k1404.38 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1404.39 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1404.40 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1405.28 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1405.29 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1405.30 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1405.31 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
-| q.k1405.32 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1405.33 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1405.34 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1405.36 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.phd2162.1398.525B.35 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.phd2162.1398.525B.43 | islamic | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.phd2162.1399.125D.33 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.phd2162.1400.325B.38 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.phd2162.1401.125D.39 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.phd2162.1402.325A.36 | islamic | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.phd2162.1402.325A.37 | islamic | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.phd2162.1402.325A.40 | islamic | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -438,7 +412,6 @@
 | q.k1393.177 | marketing | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1393.178 | marketing | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1393.180 | marketing | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1395.191 | marketing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1395.205 | marketing | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1396.191 | marketing | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1396.195 | marketing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -453,7 +426,6 @@
 | q.phd2162.1397.126D.48 | marketing | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.phd2162.1398.525B.79 | marketing | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.phd2162.1400.325B.55 | marketing | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.phd2162.1401.125D.50 | marketing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.phd2162.1402.325A.57 | marketing | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1391.163 | math_stats | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1391.166 | math_stats | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
@@ -579,7 +551,6 @@
 | q.k1405.44 | math_stats | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1405.46 | math_stats | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1405.49 | math_stats | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1405.52 | math_stats | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1405.53 | math_stats | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1405.56 | math_stats | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1405.57 | math_stats | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
@@ -655,7 +626,6 @@
 | q.k1395.153 | operations_research | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1395.155 | operations_research | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1395.156 | operations_research | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
-| q.k1395.158 | operations_research | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1395.159 | operations_research | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1396.146 | operations_research | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1396.147 | operations_research | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -713,7 +683,6 @@
 | q.phd2162.1403.620C.76 | phd_specialized | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.phd2162.1403.620C.77 | phd_specialized | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.phd2162.1403.620C.80 | phd_specialized | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.phd2162.1404.820A.173 | phd_specialized | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.phd2162.1404.820A.177 | phd_specialized | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.phd2162.1404.820A.179 | phd_specialized | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.phd2162.1404.820A.187 | phd_specialized | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
@@ -752,10 +721,8 @@
 | q.k1396.190 | production | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1397.178 | production | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1397.185 | production | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1397.190 | production | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1398.181 | production | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1398.186 | production | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1399.183 | production | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1399.184 | production | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1399.185 | production | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1400.181 | production | توضیح ناکافی | adjudication_ledger:adjudicated-docx-conflicts-2026-12-01.json | valid | 2 | shallow | 1 |
@@ -764,11 +731,8 @@
 | q.k1401.183 | production | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1401.188 | production | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1401.189 | production | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1402.168 | production | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1402.169 | production | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1402.170 | production | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1402.171 | production | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1402.172 | production | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1403.169 | production | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1403.172 | production | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1403.178 | production | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
@@ -791,11 +755,9 @@
 | q.k1399.119 | public_finance | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1399.122 | public_finance | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1401.123 | public_finance | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1401.125 | public_finance | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1401.130 | public_finance | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1402.106 | public_finance | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1402.109 | public_finance | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
-| q.k1402.112 | public_finance | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1402.118 | public_finance | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1405.118 | public_finance | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1392.288 | publishing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -808,7 +770,6 @@
 | q.k1393.248 | publishing | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1393.249 | publishing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1394.250 | publishing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1395.254 | publishing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1395.255 | publishing | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1395.258 | publishing | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1395.259 | publishing | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
@@ -822,22 +783,11 @@
 | q.k1394.262 | transportation | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1395.269 | transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1395.270 | transportation | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
-| q.k1395.275 | transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1395.279 | transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1397.257 | transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1397.259 | transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1399.251 | transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1399.254 | transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1401.255 | transportation | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
 | q.k1401.257 | transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1401.261 | transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1402.243 | transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1402.244 | transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
 | q.k1402.245 | transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1402.248 | transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1402.251 | transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
 | q.k1402.252 | transportation | توضیح ناکافی | server_official_key_file | valid | 3 | key_provenance | 1 |
-| q.k1402.253 | transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
-| q.k1402.255 | transportation | توضیح ناکافی | server_official_key_file | valid | 1 | key_provenance | 1 |
 | q.k1403.242 | transportation | توضیح ناکافی | server_official_key_file | valid | 0 | key_provenance | 1 |
-| q.k1405.255 | transportation | توضیح ناکافی | server_official_key_file | valid | 2 | key_provenance | 1 |
