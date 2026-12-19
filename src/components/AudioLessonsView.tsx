@@ -175,30 +175,15 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
     return currentSubject.episodes.find((ep) => ep.id === activeEpisodeId) ?? null;
   }, [currentSubject, activeEpisodeId]);
 
-  const currentSec = active ? (positions[active.id] ?? 0) : 0;
+  const hasPlayableAudio = Boolean(active?.hasAudio && active?.streamUrl);
+  const currentSec = active && hasPlayableAudio ? (positions[active.id] ?? 0) : 0;
 
   useEffect(() => {
-    if (!active) return;
+    if (!active || !hasPlayableAudio) return;
     if (audioRef.current) {
       audioRef.current.playbackRate = speed;
     }
-  }, [speed, active]);
-
-  useEffect(() => {
-    if (!playing || !active || active.streamUrl) return;
-    // شبیه‌سازی پیشرفت پخش تا زمانی که فایل صوتی واقعی به streamUrl متصل شود.
-    const timer = window.setInterval(() => {
-      setPositions((prev) => {
-        const nextSec = Math.min(active.durationSec, (prev[active.id] ?? 0) + speed);
-        if (nextSec >= active.durationSec) {
-          setPlaying(false);
-        }
-        savePosition(active.id, nextSec);
-        return { ...prev, [active.id]: nextSec };
-      });
-    }, 1000);
-    return () => window.clearInterval(timer);
-  }, [playing, active, speed]);
+  }, [speed, active, hasPlayableAudio]);
 
   /* ─── نمای اول: پوشه‌های شیشه‌ای درس‌های انتخاب‌شده (هم‌الگو با فلش‌کارت) ─── */
   if (selectedSubjectId === null || !currentSubject) {
@@ -359,6 +344,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
   const progressPct = active.durationSec > 0 ? Math.min(100, (currentSec / active.durationSec) * 100) : 0;
 
   const seekTo = (sec: number) => {
+    if (!hasPlayableAudio) return;
     const clamped = Math.max(0, Math.min(active.durationSec, sec));
     setPositions((prev) => ({ ...prev, [active.id]: clamped }));
     savePosition(active.id, clamped);
@@ -368,20 +354,18 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
   };
 
   const togglePlay = () => {
-    if (active.streamUrl && audioRef.current) {
-      if (playing) {
-        audioRef.current.pause();
-        setPlaying(false);
-      } else {
-        void audioRef.current.play();
-        setPlaying(true);
-      }
-      return;
+    if (!hasPlayableAudio || !audioRef.current) return;
+    if (playing) {
+      audioRef.current.pause();
+      setPlaying(false);
+    } else {
+      void audioRef.current.play();
+      setPlaying(true);
     }
-    setPlaying((p) => !p);
   };
 
   const cycleSpeed = () => {
+    if (!hasPlayableAudio) return;
     const idx = SPEEDS.indexOf(speed as (typeof SPEEDS)[number]);
     setSpeed(SPEEDS[(idx + 1) % SPEEDS.length]);
   };
@@ -413,7 +397,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
 
       {/* پخش‌کنندهٔ اصلی شیشه‌ای بدون دکمه دانلود مستقیم */}
       <section className="glass p-5 sm:p-6 space-y-5">
-        {active.streamUrl && (
+        {hasPlayableAudio && active.streamUrl && (
           <audio
             ref={audioRef}
             src={active.streamUrl}
@@ -462,40 +446,56 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
             size="xl"
             tint={0}
             pull
+            disabled={!hasPlayableAudio}
             onClick={togglePlay}
-            aria-label={playing ? 'مکث پخش' : 'شروع پخش'}
+            aria-label={
+              !hasPlayableAudio
+                ? 'فایل صوتی هنوز بارگذاری نشده است'
+                : playing
+                  ? 'مکث پخش'
+                  : 'شروع پخش'
+            }
             icon={
-              playing ? (
+              playing && hasPlayableAudio ? (
                 <Pause className="h-5 w-5" aria-hidden="true" />
               ) : (
                 <Play className="h-5 w-5" aria-hidden="true" />
               )
             }
             iconPosition="start"
-            className="min-w-[148px] text-[var(--text)]"
+            className="min-w-[148px] text-[var(--text)] disabled:opacity-55 disabled:cursor-not-allowed"
           >
-            {playing ? 'مکث' : 'پخش'}
+            {!hasPlayableAudio ? 'صوت آماده نیست' : playing ? 'مکث' : 'پخش'}
           </GlassButton>
         </div>
 
-        {/* نوار پیشرفت و زمان شیشه‌ای */}
-        <div className="space-y-1.5">
-          <RangeSlider
-            label="موقعیت پخش صوت"
-            value={Math.floor(currentSec)}
-            min={0}
-            max={active.durationSec}
-            step={1}
-            valueLabel={`${toFaDigits(Math.round(progressPct))}٪ شنیده شده`}
-            startIcon="volume-off"
-            endIcon="volume"
-            onChange={seekTo}
-          />
-          <div className="flex items-center justify-between text-xs tabular-nums text-[var(--text-3)]">
-            <span>{formatTime(currentSec)}</span>
-            <span>{formatTime(active.durationSec)}</span>
+        {/* نوار پیشرفت و زمان شیشه‌ای — فقط برای صوت واقعی */}
+        {hasPlayableAudio ? (
+          <div className="space-y-1.5">
+            <RangeSlider
+              label="موقعیت پخش صوت"
+              value={Math.floor(currentSec)}
+              min={0}
+              max={active.durationSec}
+              step={1}
+              valueLabel={`${toFaDigits(Math.round(progressPct))}٪ شنیده شده`}
+              startIcon="volume-off"
+              endIcon="volume"
+              onChange={seekTo}
+            />
+            <div className="flex items-center justify-between text-xs tabular-nums text-[var(--text-3)]">
+              <span>{formatTime(currentSec)}</span>
+              <span>{formatTime(active.durationSec)}</span>
+            </div>
           </div>
-        </div>
+        ) : (
+          <div
+            role="status"
+            className="glass-subcard border border-amber-500/30 bg-amber-500/10 py-3 px-3.5 text-xs leading-6 text-[var(--text)]"
+          >
+            فایل صوتی این اپیزود هنوز بارگذاری نشده است. پخش شبیه‌سازی نمی‌شود؛ متن کامل و بخش‌های آن را پایین‌تر بخوانید.
+          </div>
+        )}
 
         {/* کنترل‌های فرعی با GlassButton */}
         <div className="relative isolate flex flex-wrap items-center justify-between gap-2.5">
@@ -504,6 +504,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
               material="clear"
               size="md"
               tint={0.26}
+              disabled={!hasPlayableAudio}
               onClick={() => seekTo(currentSec - 15)}
               aria-label="۱۵ ثانیه عقب"
               icon={<RotateCcw className="h-4 w-4" aria-hidden="true" />}
@@ -515,6 +516,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
               material="clear"
               size="md"
               tint={0.26}
+              disabled={!hasPlayableAudio}
               onClick={() => seekTo(currentSec + 15)}
               aria-label="۱۵ ثانیه جلو"
               icon={<RotateCw className="h-4 w-4" aria-hidden="true" />}
@@ -528,6 +530,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
             material="clear"
             size="md"
             tint={0.26}
+            disabled={!hasPlayableAudio}
             onClick={cycleSpeed}
             aria-label="تغییر سرعت پخش"
             className="tabular-nums"
@@ -536,30 +539,36 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
           </GlassButton>
         </div>
 
-        {!active.streamUrl && (
-          <p className="glass-subcard py-2.5 px-3.5 text-xs leading-6 text-[var(--text-2)]">
-            پیش‌نمایش متن داستانی فعال است؛ پس از بارگذاری فایل صوتی در فضای ذخیره‌سازی خصوصی، پخش زنده از همین‌جا انجام می‌شود.
-          </p>
-        )}
-
         {/* فصل‌های تایم‌استمپ‌دار */}
         {active.chapters.length > 0 && (
           <div className="space-y-2 border-t border-[var(--border)] pt-4">
-            <div className="text-xs font-bold text-[var(--text-2)]">بخش‌های این صوت</div>
+            <div className="text-xs font-bold text-[var(--text-2)]">بخش‌های این اپیزود</div>
             <div className="grid gap-2">
-              {active.chapters.map((ch) => (
-                <button
-                  key={ch.timeSec}
-                  type="button"
-                  onClick={() => seekTo(ch.timeSec)}
-                  className="glass-subcard min-h-[46px] px-3.5 py-2.5 flex items-center justify-between text-sm text-start cursor-pointer hover:border-[var(--brand-border)]"
-                >
-                  <span className="text-[var(--text)]">{ch.titleFa}</span>
-                  <span className="tabular-nums text-xs font-bold text-[var(--brand)]">
-                    {formatTime(ch.timeSec)}
-                  </span>
-                </button>
-              ))}
+              {active.chapters.map((ch) =>
+                hasPlayableAudio ? (
+                  <button
+                    key={ch.timeSec}
+                    type="button"
+                    onClick={() => seekTo(ch.timeSec)}
+                    className="glass-subcard min-h-[46px] px-3.5 py-2.5 flex items-center justify-between text-sm text-start cursor-pointer hover:border-[var(--brand-border)]"
+                  >
+                    <span className="text-[var(--text)]">{ch.titleFa}</span>
+                    <span className="tabular-nums text-xs font-bold text-[var(--brand)]">
+                      {formatTime(ch.timeSec)}
+                    </span>
+                  </button>
+                ) : (
+                  <div
+                    key={ch.timeSec}
+                    className="glass-subcard min-h-[46px] px-3.5 py-2.5 flex items-center justify-between text-sm text-start"
+                  >
+                    <span className="text-[var(--text)]">{ch.titleFa}</span>
+                    <span className="tabular-nums text-xs font-bold text-[var(--text-3)]">
+                      {formatTime(ch.timeSec)}
+                    </span>
+                  </div>
+                )
+              )}
             </div>
           </div>
         )}

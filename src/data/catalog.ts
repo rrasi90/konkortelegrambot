@@ -50,6 +50,25 @@ export const CATALOG_SUBJECTS: CatalogSubject[] = subjectsData.subjects as Catal
 
 const MAJOR_SUBJECT_MAP = mappingsData.majorSubjects as Record<string, string[]>;
 
+/**
+ * نگاشت صریح شناسه‌های محصول/پروفایل قدیمی به شناسهٔ رسمی کاتالوگ.
+ * شناسه‌های ذخیره‌شده در پروفایل‌ها و قراردادهای API حفظ می‌شوند تا
+ * هیچ سازگاری عقب‌رو یا سابقهٔ کاربری شکسته نشود.
+ */
+export const LEGACY_MAJOR_ID_ALIASES: Readonly<Record<string, string>> = Object.freeze({
+  phd_all: 'phd_management_all',
+  bachelor_general: 'bachelor_management_general',
+});
+
+export function resolveCatalogMajorId(majorOrTrackId: string): string {
+  return LEGACY_MAJOR_ID_ALIASES[majorOrTrackId] ?? majorOrTrackId;
+}
+
+export function isKnownCatalogMajorId(majorOrTrackId: string): boolean {
+  const canonicalId = resolveCatalogMajorId(majorOrTrackId);
+  return Object.prototype.hasOwnProperty.call(MAJOR_SUBJECT_MAP, canonicalId);
+}
+
 export function getMajorsByLevel(levelId: CatalogLevelId): CatalogMajor[] {
   return CATALOG_MAJORS.filter((major) => major.levelId === levelId);
 }
@@ -59,7 +78,8 @@ export function getSubjectById(subjectId: string): CatalogSubject | undefined {
 }
 
 export function getSubjectsForMajor(majorId: string): CatalogSubject[] {
-  const ids = MAJOR_SUBJECT_MAP[majorId] ?? [];
+  const canonicalId = resolveCatalogMajorId(majorId);
+  const ids = MAJOR_SUBJECT_MAP[canonicalId] ?? [];
   return ids
     .map((id) => getSubjectById(id))
     .filter((subject): subject is CatalogSubject => Boolean(subject));

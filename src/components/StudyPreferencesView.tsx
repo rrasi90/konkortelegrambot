@@ -12,7 +12,7 @@ import {
 } from '../utils/studySettings';
 import { loadReminderRemote, saveReminderRemote, sendAdminMessage, sendTestReminder } from '../lib/feedbackApi';
 import { AdminContentReportsView } from './AdminContentReportsView';
-import { getMajorsByLevel, type CatalogLevelId } from '../data/catalog';
+import { getMajorsByLevel, resolveCatalogMajorId, type CatalogLevelId } from '../data/catalog';
 import { toFaDigits } from '../utils/persianDigits';
 import { RangeSlider } from './ui/range-slider';
 import { GlassSelect } from './ui/glass-select';
@@ -72,7 +72,9 @@ export const StudyPreferencesView: React.FC<StudyPreferencesViewProps> = ({
   const [messageState, setMessageState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [editingPrimary, setEditingPrimary] = useState(false);
   const [draftLevel, setDraftLevel] = useState<OnboardLevel>(onboarding?.level ?? 'arshad');
-  const [draftTrack, setDraftTrack] = useState<string>(onboarding?.track ?? 'business');
+  const [draftTrack, setDraftTrack] = useState<string>(
+    resolveCatalogMajorId(onboarding?.track ?? (onboarding?.level === 'phd' ? 'phd_all' : onboarding?.level === 'bachelor' ? 'bachelor_general' : 'business'))
+  );
   const [draftExamDate, setDraftExamDate] = useState<string>(onboarding?.examDate ?? '');
   const [primarySavedNotice, setPrimarySavedNotice] = useState<string | null>(null);
   const [deleteArmed, setDeleteArmed] = useState(false);
@@ -80,7 +82,11 @@ export const StudyPreferencesView: React.FC<StudyPreferencesViewProps> = ({
 
   useEffect(() => {
     setDraftLevel(onboarding?.level ?? 'arshad');
-    setDraftTrack(onboarding?.track ?? (onboarding?.level === 'phd' ? 'phd_all' : 'business'));
+    setDraftTrack(
+      resolveCatalogMajorId(
+        onboarding?.track ?? (onboarding?.level === 'phd' ? 'phd_all' : onboarding?.level === 'bachelor' ? 'bachelor_general' : 'business')
+      )
+    );
     setDraftExamDate(onboarding?.examDate ?? '');
   }, [onboarding?.level, onboarding?.track, onboarding?.examDate]);
 

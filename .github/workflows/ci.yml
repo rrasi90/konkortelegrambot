@@ -48,8 +48,8 @@ jobs:
       - run: npm run check:preflight
       - run: npm run build:worker
       - run: npm run audit:miniapp
-      - run: npm run build:offline
-      - run: npm run audit:offline  # R-036/m4 §3.5: offline output must contain zero keys
+      # Offline bundle archived in archive/removed-2026-12/offline/ (see docs/architecture/MINIAPP_ARCHITECTURE_DECISIONS_FA.md).
+      # Online bundle security gates remain active via audit:client-bundle and audit:miniapp.
       - name: Validate Wrangler bundle without deploying
         run: npx --yes wrangler deploy --dry-run --config apps/worker/wrangler.jsonc
       - name: Data-quality reconciliation audit

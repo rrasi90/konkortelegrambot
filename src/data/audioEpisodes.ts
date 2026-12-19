@@ -17,7 +17,9 @@ export interface AudioEpisodeItem {
   titleFa: string;
   durationSec: number;
   summaryFa: string;
-  /** نشانی پخش جریانی امضاشده (اختیاری؛ در نبود فایل صوتی واقعی، حالت متنی/پیش‌نمایش نشان داده می‌شود). */
+  /** وضعیت واقعی موجود بودن فایل صوتی معتبر در ذخیره‌سازی خصوصی. */
+  hasAudio?: boolean;
+  /** نشانی پخش جریانی امضاشده (اختیاری؛ فقط وقتی hasAudio برابر true است پخش می‌شود). */
   streamUrl?: string;
   chapters: AudioChapter[];
   transcriptParagraphs: string[];

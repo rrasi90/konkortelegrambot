@@ -263,13 +263,25 @@ export const PlasmaFlowShader: React.FC<PlasmaFlowShaderProps> = ({
     start();
 
     const onVisibility = () => (document.hidden ? stop() : start());
+    const onContextLost = (event: Event) => {
+      event.preventDefault();
+      stop();
+    };
+    const onContextRestored = () => {
+      resize();
+      start();
+    };
     window.addEventListener('resize', resize);
     document.addEventListener('visibilitychange', onVisibility);
+    canvas.addEventListener('webglcontextlost', onContextLost, false);
+    canvas.addEventListener('webglcontextrestored', onContextRestored, false);
 
     return () => {
       stop();
       window.removeEventListener('resize', resize);
       document.removeEventListener('visibilitychange', onVisibility);
+      canvas.removeEventListener('webglcontextlost', onContextLost, false);
+      canvas.removeEventListener('webglcontextrestored', onContextRestored, false);
       gl!.deleteBuffer(buf);
       gl!.deleteProgram(program);
       gl!.deleteShader(vs);
