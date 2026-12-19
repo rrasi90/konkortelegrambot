@@ -1,0 +1,466 @@
+{
+  "batchId": "exp-2026-12-19-research-transportation-01a",
+  "subject": "transportation",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": "نبود شاهد منبع",
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 8,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 8,
+  "items": [
+    {
+      "id": "q.k1394.262",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1394,
+      "bookletQuestionNumber": 262,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "عوامل مؤثر در توسعه حمل و نقل ترکیبی کدام است؟",
+      "passage": null,
+      "options": [
+        "فناوری در صنعت حمل و نقل دریایی و توسعه فعالیت‌های لجستیکی در بنادر",
+        "ارتباط بهتر بین بنادر و پسکرانه و ارتباط بهتر بین پسکرانه و حمل و نقل دریایی",
+        "فناوری در تخلیه و بارگیری و مقررات‌زدایی حمل و نقل",
+        "ارزان بودن این نوع حمل و نقل"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1394 (کد 103C) — سؤال ۲۶۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1394، سؤال 262 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: فهرست عوامل توسعهٔ حمل‌ونقل ترکیبی به متن کتابی مشخص وابسته است و صفحهٔ هم‌موضوع قابل‌بازکردنی همین فهرست را تأیید نکرد.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1395.275",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1395,
+      "bookletQuestionNumber": 275,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اولین کشتی با نیروی محرکه مکانیکی در چه سالی و در کجا آزمایش گردید؟",
+      "passage": null,
+      "options": [
+        "سال ۱۷۹۰ در رودخانه دلاویر (Delaware River)",
+        "سال ۱۷۹۰ در رودخانه میسیسیپی (Mississippi)",
+        "سال ۱۸۹۰ در رودخانه دلاویر (Delaware River)",
+        "سال ۱۸۹۰ در رودخانه میسیسیپی (Mississippi)"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1395 (کد 107A) — سؤال ۲۷۵ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1395، سؤال 275 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ناسازگاری کلید رسمی: آزمون نخستین کشتی بخار روی رودخانهٔ دلاویر در منابع سال ۱۷۸۷ ثبت شده است و سال ۱۷۹۰ در گزینه‌ها با شاهد تاریخی هم‌خوان نیست.",
+        "note": "ردیف با شاهد قطعی قابل‌بازکردن نوشته نشد؛ مورد در مسیر تکمیل منبع یا داوری می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-03a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.259",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 259,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "طول بلندترین خط لوله برای انتقال مواد نفتی چند کیلومتر بوده و کدام مناطق را به هم متصل می‌سازد؟",
+      "passage": null,
+      "options": [
+        "۹۳۴۴ - روسیه به اروپای غربی",
+        "۹۴۳۳ - چین به اروپای غربی",
+        "۱۱۳۰۰ - آفریقای شمالی به اروپا",
+        "۱۳۱۰۰ - خلیج فارس به ژاپن"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۲۵۹ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 259 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ناسازگاری عددی: طول خط لولهٔ دروژبا در منبع بهره‌بردار ۵۱۰۰ کیلومتر است و رقم ۹۳۴۴ کیلومتر تأیید نشد.",
+        "note": "کلید رسمی گزینهٔ یکم است و ردیف نوشته نشد.",
+        "batch": "exp-2026-12-18-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.251",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 251,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کرئوزوت (Creosote) چه نوع باری است و تحت چه شرایطی باید حمل شود؟",
+      "passage": null,
+      "options": [
+        "کالایی جامد و نیاز به سرمایش ثابت در طول سفر دارد.",
+        "کالای جامد و نیاز به چرخش هوای تازه در طول سفر دارد.",
+        "کالایی بسیار سنگین و نیاز به سرمایش ثابت در طول سفر دارد.",
+        "کالایی بسیار سنگین و نیاز به گرمایش ثابت در طول سفر دارد."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۱ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 251 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: گرمایش ثابت کرئوزوت در شاهد حقوقی آمده اما صفحهٔ HTML قابل‌بازکردنی نبود و ویژگی «بسیار سنگین» نیز با تعبیر منبع هم‌خوان نبود.",
+        "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1399.254",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1399,
+      "bookletQuestionNumber": 254,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در چه حالتی Lateral Drag در کشتی به وجود می‌آید؟",
+      "passage": null,
+      "options": [
+        "با تخلیه آب توازن کشتی",
+        "با بارگیری کالاهای کانتینری",
+        "با انتقال بار از یک انبار کشتی به انبار دیگر",
+        "با بلند کردن کالاهای بسیار سنگین توسط جرثقیل کشتی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1399 (کد 316A) — سؤال ۲۵۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1399، سؤال 254 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: تعریف اصطلاح کشش جانبی فقط در بازنشر HTML کتاب درسی در دسترس بود که برای ابزار بررسی با خطای ۴۰۳ باز نشد.",
+        "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1400.255",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1400,
+      "bookletQuestionNumber": 255,
+      "primaryStatus": "explanation_missing",
+      "questionText": "فرمول LBD/10 در تخلیه و بارگیری کالا در کشتی چه کاربردی دارد؟",
+      "passage": null,
+      "options": [
+        "سقف مجاز ارتفاع کالای بالای عرشه",
+        "سقف مجاز مقدار بار در انبار پایین کشتی",
+        "سقف مجاز ارتفاع کالا در انبار پایین کشتی",
+        "سقف مجاز حجم کالای فله در انبار پایین کشتی"
+      ],
+      "bankCorrectOption": null,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1400 (کد 716C) — سؤال ۲۵۵ دفترچه — متن از فایل Word رسمی مالک — کلید رسمی در دو منبع در دسترس نیست",
+      "currentExplanation": "",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: فرمول LBD/10 در منابع بازشدنی دریایی یافت نشد و فرمول‌های محدودیت بار انبار پایین متفاوت‌اند.",
+        "note": "کلید رسمی گزینهٔ دوم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1402.244",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1402,
+      "bookletQuestionNumber": 244,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "عبارت Kilindo Rope بیانگر کدام نوع طناب است؟",
+      "passage": null,
+      "options": [
+        "ضد پاره شدن",
+        "مخصوص مهار کانتینر",
+        "دارای حلقه‌های فلزی در دو انتها",
+        "دارای قابلیت ضد پیچش و گره خوردن"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1402 (کد 818C) — سؤال ۲۴۴ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1402، سؤال 244 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: تعریف طناب کیلندو فقط در کتاب درسی و بازنشر HTML با خطای ۴۰۳ در دسترس بود و ویژگی «ضد گره خوردن» نیز در منبع نیامده است.",
+        "note": "کلید رسمی گزینهٔ چهارم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1403.242",
+      "subject": "transportation",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1403,
+      "bookletQuestionNumber": 242,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در مبحث تخلیه و بارگیری کالاهای یخچالی صدور Certificate of Spaces به چه معنی است؟",
+      "passage": null,
+      "options": [
+        "تخلیه کشتی به پایان رسیده است و انبارها تمیز و آماده بارگیری است.",
+        "سفر کشتی به پایان رسیده و آماده تخلیه و بارگیری است.",
+        "بارگیری کشتی به پایان رسیده و آماده سفر است.",
+        "انبارها تمیز ولی هنوز آماده بارگیری نیست."
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1403 (کد 141C) — سؤال ۲۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از شاهد رسمی بازیابی‌شده",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1403، سؤال 242 (official-evidence).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نبود شاهد منبع: اصطلاح «گواهی فضاها» در منابع بازشدنی تعریف نشد و شاهد موجود فقط بازرسی مستقل انبارهای تمیز پیش از بارگیری را توصیف می‌کند.",
+        "note": "کلید رسمی گزینهٔ یکم است و مورد در صف می‌ماند.",
+        "batch": "exp-2026-12-18-transportation-04a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

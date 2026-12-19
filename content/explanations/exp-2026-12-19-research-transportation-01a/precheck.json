@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-19T02:54:57.388Z",
+  "draftRows": 4,
+  "structuralFailures": 0,
+  "rowIssues": [],
+  "uniqueUrls": 6,
+  "urlsOk": 6,
+  "urlsFailed": 0,
+  "urlCheckMs": 19247,
+  "urlResults": [
+    {
+      "url": "https://en.wikipedia.org/wiki/John_Fitch_(inventor)",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 36243,
+      "title": "John Fitch (inventor) - Wikipedia"
+    },
+    {
+      "url": "https://www.cultofsea.com/glossary-of-marine-terms/kilindo-rope/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 38772,
+      "title": "Kilindo rope - Cult of Sea"
+    },
+    {
+      "url": "https://www.marineinsight.com/design-of-asphalt-and-bitumen-tankers/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 516486,
+      "title": "Design Of Asphalt And Bitumen Tankers"
+    },
+    {
+      "url": "https://www.wartsila.com/encyclopedia/term/asphalt-carrier-asphalt-seminole",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 12939,
+      "title": "Asphalt carrier ASPHALT SEMINOLE"
+    },
+    {
+      "url": "https://www.cultofsea.com/cargo-work/heavylift/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 41960,
+      "title": "Heavy Lift Cargo - Precautions and Stability Changes Onboard Merchant Ships"
+    },
+    {
+      "url": "https://owaysonline.com/heavy-lift-cargoes/",
+      "ok": true,
+      "status": 200,
+      "contentType": "text/html",
+      "isPdf": false,
+      "textLen": 97338,
+      "title": "Heavy Lift Cargoes | Preparations, Precautions before loading"
+    }
+  ]
+}
