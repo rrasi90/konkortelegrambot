@@ -1,0 +1,616 @@
+{
+  "batchId": "exp-2026-12-19-research-islamic-02b",
+  "subject": "islamic",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "explanation_insufficient",
+    "explanation_missing"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": "نبود شاهد منبع",
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 13,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.k1396.41",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 41,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اگر میان آیات شریفه قرآن و روایت منسوب به اهل بیت اختلاف صریح دیده شود تکلیف چیست؟",
+      "passage": null,
+      "options": [
+        "باید روایت را درست تفسیر کرد",
+        "باید به تفسیر قوی‌تری مراجعه کرد",
+        "حتماً روایت جعلی است",
+        "حتماً اشتباهی در فهم روایت رخ داده است"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 41 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "هیچ نشانی مرتبط موضوعی در استخر مرجع برای تعارض صریح روایت و قرآن وجود ندارد و نشانی نامرتبط به‌کار نبردم.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-02a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1396.42",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 42,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "«خودشناسی» و «خودسازی» کدام یک از سفرهای چهارگانه را برای مدیر مسلمان نشان می‌دهد؟",
+      "passage": null,
+      "options": [
+        "از حق تا خلق",
+        "از خلق تا حق",
+        "از خلق به سوی خلق با حق",
+        "از حق به سوی امر حق به مدد حق"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 42 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نسبت «خودشناسی و خودسازی» با سفر «از خلق تا حق» در منبع بازشدهٔ اسفار اربعه در این دور مقابله نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1396.43",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 43,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "بر اساس فرمایش امام علی (ع) زمانی که در شرایط تنش‌زا طرف مقابل از دوستان واقعی فرد باشد باید از کدام سبک رفتاری استفاده نمود؟",
+      "passage": null,
+      "options": [
+        "جدال احسن",
+        "اصل برادری و عدالت",
+        "رفتار متواضعانه",
+        "رابطه ابوت و بنوت"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 43 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "سبک رفتاری «رفتار متواضعانه» هنگام تنش با دوست واقعی بر اساس فرمایش امام علی (ع) با شاهد S1/S2 بازشده تأیید نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1396.45",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1396,
+      "bookletQuestionNumber": 45,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "کدام عنصر فرهنگ سازمانی عاشورایی باعث انسجام، یکپارچگی و همدلی افراد در سازمان آخرت‌گرا می‌شود؟",
+      "passage": null,
+      "options": [
+        "رفتارهای فضیلت‌گرایانه",
+        "حفظ شعائر الهی",
+        "مشارکت فراگیر",
+        "بصیرت عاشورایی"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1396 (کد 106C) — سؤال ۴۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1396، سؤال 45 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نقش «حفظ شعائر الهی» در انسجام و همدلی سازمان آخرت‌گرا با شاهد S1/S2 بازشده تأیید نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.31",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 31,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اینکه اقدامات مدیریت در سازمان‌های آخرت‌گرا باید به گونه‌ای باشد که توجیهات کافی برای انجام آن‌ها در برابر خداوند و مردم وجود داشته باشد ناظر بر کدام مورد است؟",
+      "passage": null,
+      "options": [
+        "قرب الهی",
+        "رضایت عامه مردم",
+        "عاقبت به خیری",
+        "اجرای قوانین الهی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 31 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نسبت توجیه‌پذیری اقدامات سازمان آخرت‌گرا در برابر خدا و مردم با «اجرای قوانین الهی» در منبع S1/S2 بازشده تصریح نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.32",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 32,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "اساسی‌ترین انتظار از حکومت و مدیریت دینی و مهم‌ترین وظیفه آن کدام است؟",
+      "passage": null,
+      "options": [
+        "آخرت‌گرا نمودن منابع انسانی",
+        "حفظ مصالح عمومی",
+        "اجرای عدالت",
+        "هدفمندی"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 32 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ادعای «هدفمندی» به عنوان اساسی‌ترین انتظار از حکومت دینی با شاهد S1/S2 بازشده تأیید نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.33",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 33,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در نظام کنترلی سازمان آخرت‌گرا مدیریت سازمان به جای تحقیر کردن فرد این فرصت را برای او ایجاد می‌کند که گذشته خود را اصلاح کند و بر اساس آموزه‌های قرآنی اگر به کار نیک روی آورد و گذشته را جبران کند مستحق پاداش نیز می‌باشد. این دیدگاه بر مبنای کدام اصل کنترلی در مدیریت اسلامی است؟",
+      "passage": null,
+      "options": [
+        "تضایف در کنترل",
+        "توبه و بخشش",
+        "تناسب جرم با مجازات",
+        "شکیبایی در مجازات"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۳۳ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 33 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "هرچند مضمون توبه و بخشش از ظاهر سؤال روشن است، مبنای کنترلی دقیق «اصلاح گذشته به جای تحقیر» در منبع S1/S2 بازشده با همان صورت به دست نیامد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.34",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 34,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "براساس دیدگاه امام خمینی (قدس سره) به ترتیب کدام نوع مصلحت به عنوان اساس حکومت و کارکرد یا وظایف حکومت است؟",
+      "passage": null,
+      "options": [
+        "مصلحت عامه - مصلحت در تشخیص موضوعات",
+        "مصلحت عامه - مصلحت فردی و گروهی",
+        "مصلحت فردی و گروهی - مصلحت حفظ اصل اسلام",
+        "مصلحت در تشخیص موضوعات - مصلحت عامه"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 34 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "ترتیب «مصلحت عامه، مصلحت در تشخیص موضوعات» از دید امام خمینی در منبع S1/S2 بازشده تأیید نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.35",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 35,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در جابه‌جایی و عزل محمد بن ابی‌بکر به وسیله امام علی (ع) از فرمانداری مصر و نصب مالک اشتر به جای وی کدام گزینه مورد عنایت امام علی (ع) بوده است؟",
+      "passage": null,
+      "options": [
+        "انتخاب مدیران بر اساس خط مشی جدید و لوازم ضروری عملکرد آینده",
+        "انتخاب مدیران بر اساس تخصص و سوابق مبارزاتی",
+        "انتخاب مدیران بر اساس تجارب و ملاحظات منافع عامه مردم",
+        "انتخاب مدیران منطبق با مقتضیات زمانی و مکانی و شرایط حادث"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۳۵ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 35 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "نامهٔ ۳۸ علّت جابه‌جایی محمد بن ابی‌بکر را تصریح نمی‌کند؛ نسبت آن با «انطباق با مقتضیات زمانی و مکانی و شرایط حادث» در منبع بازشده اثبات نشد.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1397.36",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1397,
+      "bookletQuestionNumber": 36,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "سلسله قواعد کنترل‌کننده همانند قاعده «لاحرج و لاضرر» که به مقررات اسلامی خاصیت انعطاف و تحرک و انطباق می‌بخشد اصطلاحاً چه نامیده می‌شود؟",
+      "passage": null,
+      "options": [
+        "قواعد حاکمه فقهی",
+        "قانون شرع",
+        "آیات الاحکام",
+        "لوح محو و اثبات"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1397 (کد 116A) — سؤال ۳۶ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1397، سؤال 36 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "اصطلاح «قواعد حاکمه فقهی» برای سلسلهٔ لاحرج و لاضرر در منبع بازشده در این دور مقابله نشد؛ نیازمند بازکردن متن مرجع است.",
+        "note": null,
+        "batch": "exp-2026-12-12-islamic-02"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.31",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 31,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "براساس کدام دیدگاه رهنمودهای دین در قالب اصول و چارچوب‌های کلی است که می‌توان از دل آن‌ها فروع و جزئیات بسیاری را استخراج نمود؟",
+      "passage": null,
+      "options": [
+        "حداکثری بودن هدایت دینی",
+        "حداکثری بودن عقل و نقل",
+        "حداکثری بودن گزاره‌های دینی",
+        "حداکثری بودن نقل"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۳۱ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 31 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "دیدگاه حداکثری بودن هدایت دینی در قالب اصول کلی که فروع از آن استخراج می‌شود، طبقه‌بندی خاص منابع مدیریت اسلامی است. صفحه‌های عمومی اجتهاد این تقسیم‌بندی دیدگاهی را با همین صورت‌بندی بیان نمی‌کنند و احراز گزینه بدون متن درسی ممکن نیست.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.32",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 32,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "در کدام پایه گفتمان سازنده در مهارت ارتباطی بحث بر اساس حق‌طلبی، امانتداری و راستگویی استوار است؟",
+      "passage": null,
+      "options": [
+        "قول سدید",
+        "موعظه حسنه",
+        "مجادله نیکو",
+        "گفتار حکیمانه"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۳۲ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 32 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "پایهٔ گفتمان سازنده بر اساس حق‌طلبی، امانتداری و راستگویی در متن درسی مهارت ارتباطی دینی با اصطلاح قول سدید تعریف شده است. صفحهٔ عمومی قرآن واژگان قرآنی را فهرست می‌کند، اما این سطح‌بندی مهارت ارتباطی را بیان نمی‌کند و نسبت دادن گزینه بدون منبع دقیق حدس است.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-04a"
+      },
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.k1398.34",
+      "subject": "islamic",
+      "bankFile": "content/questions/bank-official_traced_arshad.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 34,
+      "primaryStatus": "explanation_insufficient",
+      "questionText": "آیه شریفه ۴ سوره بلد که می‌فرماید «لَقَدْ خَلَقْنَا الإِنْسانَ فی کَبَدٍ: هر آینه آدمی را در سختی و رنج آفریده‌ایم» ناظر به کدام مؤلفه است؟",
+      "passage": null,
+      "options": [
+        "تمشیت امور برحسب جبر الهی",
+        "پذیرش قضا و قدر الهی و تسلیم امور",
+        "رفتارهای سازمانی سازنده، خنثی و مخرب",
+        "بهداشت روانی از طریق مدیریت استرس"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "official_key_cited_in_reference",
+      "sourceReference": "کنکور ارشد مدیریت 1398 (کد 716C) — سؤال ۳۴ دفترچه — متن از فایل Word رسمی مالک — کلید از جدول کلید همان فایل و شاهد رسمی بازیابی‌شده (توافق هر دو)",
+      "currentExplanation": "کلید رسمی بازیابی‌شدهٔ آزمون ارشد 1398، سؤال 34 (docx-key-table+official-evidence-agree).",
+      "escalation": {
+        "category": "نبود شاهد منبع",
+        "reason": "آیهٔ «لقد خلقنا الإنسان فی کبد» و نسبت دادن آن به مؤلفهٔ بهداشت روانی از طریق مدیریت استرس، تفسیر تخصصی منابع مدیریت اسلامی است. صفحه‌های عمومی قرآن متن آیه را دارند، اما این مؤلفه‌بندی سازمانی را بیان نمی‌کنند و احراز پاسخ بدون منبع درسی ممکن نیست.",
+        "note": null,
+        "batch": "exp-2026-12-14-islamic-04a"
+      },
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}
