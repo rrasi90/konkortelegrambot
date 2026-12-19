@@ -1,0 +1,250 @@
+{
+  "batchId": "exp-2026-12-19-verify-english-04d",
+  "subject": "english",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "answer_unverified"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 1,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 1,
+  "items": [
+    {
+      "id": "q.phd1405.9",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 9,
+      "primaryStatus": "answer_unverified",
+      "questionText": "The terminally-ill woman passed all her money to her grandchildren and gave her only child, ................. , merely a comforting hug.",
+      "passage": null,
+      "options": [
+        "who is a fifty-years-old",
+        "who is fifty year old",
+        "a fifty-years-old man",
+        "a fifty-year-old man"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۹؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ چهارم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ صفت مرکب سن با اسم مفرد و خط پیوند ساخته می‌شود، پس <bdi>a fifty-year-old man</bdi> درست است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. صفت مرکب سن با اسم مفرد و خط پیوند ساخته می‌شود، پس <bdi>a fifty-year-old man</bdi> درست است. بنابراین گزینهٔ چهارم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ صفت مرکب سن با اسم مفرد و خط پیوند ساخته می‌شود، پس <bdi>a fifty-year-old man</bdi> درست است.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۹ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

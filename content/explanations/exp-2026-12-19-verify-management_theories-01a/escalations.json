@@ -1,0 +1,53 @@
+[
+  {
+    "id": "q.k1394.78",
+    "key": 4,
+    "category": "نبود شاهد منبع",
+    "issues": [
+      "adjudicated_supersedes_conflicting_evidence",
+      "official_answer_non_primary_source"
+    ],
+    "sourceGrade": "secondary",
+    "reason": "پاسخ با مفهوم «استنباطی» و بر پایهٔ adjudication:adjudication-ledger-20261212.json#q.k1394.78 ثبت شده است؛ شاهد کلید در سجل کیفیت «secondary» است و منبع اولیهٔ رسمی سازمان سنجش برای آن در دسترس نیست و سطح کلید «official_key_cited_in_reference» است. شاهدهای این شناسه با هم تعارض داشتند و چون شاهد اولیهٔ رسمی برای رفع تعارض موجود نیست، این مورد به تصمیم مالک نیاز دارد.",
+    "evidence": [
+      "adjudication:adjudication-ledger-20261212.json#q.k1394.78",
+      "exam-docx-keys.json",
+      "exam-derived-keys.json",
+      "adjudicated_supersedes_conflicting_evidence"
+    ],
+    "proposedDecision": "نسخهٔ اولیهٔ دفترچه یا پاسخنامهٔ رسمی سازمان سنجش برای تأیید کلید بازبینی شود تا پاسخ «تأییدشده» شود؛ تا آن زمان کلید و توضیح موجود بدون تغییر می‌ماند و شناسه از چرخهٔ تأیید خودکار بیرون است.",
+    "note": "این مورد بی‌پاسخ‌نامهٔ رسمی اولیه قابل تأیید نیست؛ حدس یا ارتقای درجهٔ منبع جایز نیست."
+  },
+  {
+    "id": "q.phd1394.201",
+    "key": 2,
+    "category": "نبود شاهد منبع",
+    "issues": [
+      "official_answer_non_primary_source"
+    ],
+    "sourceGrade": "secondary",
+    "reason": "پاسخ با مفهوم «استنباطی» و بر پایهٔ adjudication:adjudication-ledger-20261212.json#q.phd1394.201 ثبت شده است؛ شاهد کلید در سجل کیفیت «secondary» است و منبع اولیهٔ رسمی سازمان سنجش برای آن در دسترس نیست و سطح کلید «transcribed_pending_key_review» است. منبع ثبت‌شده: «کنکور دکتری تخصصی مدیریت ۱۳۹۴ — درس تئوری‌های مدیریت پیشرفته».",
+    "evidence": [
+      "adjudication:adjudication-ledger-20261212.json#q.phd1394.201",
+      "exam-phd-docx-carried.json"
+    ],
+    "proposedDecision": "نسخهٔ اولیهٔ دفترچه یا پاسخنامهٔ رسمی سازمان سنجش برای تأیید کلید بازبینی شود تا پاسخ «تأییدشده» شود؛ تا آن زمان کلید و توضیح موجود بدون تغییر می‌ماند و شناسه از چرخهٔ تأیید خودکار بیرون است.",
+    "note": "این مورد بی‌پاسخ‌نامهٔ رسمی اولیه قابل تأیید نیست؛ حدس یا ارتقای درجهٔ منبع جایز نیست."
+  },
+  {
+    "id": "q.phd1400.207",
+    "key": 2,
+    "category": "نبود شاهد منبع",
+    "issues": [
+      "official_answer_non_primary_source"
+    ],
+    "sourceGrade": "secondary",
+    "reason": "پاسخ با مفهوم «استنباطی» و بر پایهٔ adjudication:adjudication-ledger-20261212.json#q.phd1400.207 ثبت شده است؛ شاهد کلید در سجل کیفیت «secondary» است و منبع اولیهٔ رسمی سازمان سنجش برای آن در دسترس نیست و سطح کلید «transcribed_pending_key_review» است. منبع ثبت‌شده: «کنکور دکتری تخصصی مدیریت ۱۴۰۰ — درس تئوری‌های مدیریت پیشرفته».",
+    "evidence": [
+      "adjudication:adjudication-ledger-20261212.json#q.phd1400.207",
+      "exam-phd-docx-carried.json"
+    ],
+    "proposedDecision": "نسخهٔ اولیهٔ دفترچه یا پاسخنامهٔ رسمی سازمان سنجش برای تأیید کلید بازبینی شود تا پاسخ «تأییدشده» شود؛ تا آن زمان کلید و توضیح موجود بدون تغییر می‌ماند و شناسه از چرخهٔ تأیید خودکار بیرون است.",
+    "note": "این مورد بی‌پاسخ‌نامهٔ رسمی اولیه قابل تأیید نیست؛ حدس یا ارتقای درجهٔ منبع جایز نیست."
+  }
+]

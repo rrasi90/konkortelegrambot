@@ -1,0 +1,275 @@
+{
+  "batchId": "exp-2026-12-19-verify-production-01a",
+  "subject": "production",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "answer_unverified"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 2,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 2,
+  "items": [
+    {
+      "id": "q.phd1398.205",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1398,
+      "bookletQuestionNumber": 205,
+      "primaryStatus": "answer_unverified",
+      "questionText": "بر اساس مدل چهارگانه نوآوری «هندرسون و کلارک (Henderson & Clark)»، نوآوری‌ای که در آن «دانش مربوط به اجزای اصلی محصول بدون تغییر عمده باقی می‌ماند، اما نحوه پیوند و پیکربندی کلی اجزا با یکدیگر به کلی دگرگون می‌شود»، چه نام دارد؟",
+      "passage": null,
+      "options": [
+        "نوآوری پیمانه‌ای / ماژولار (Modular Innovation)",
+        "نوآوری معماری (Architectural Innovation)",
+        "نوآوری تدریجی (Incremental Innovation)",
+        "نوآوری رادیکال (Radical Innovation)"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت تکنولوژی ۱۳۹۸ (کد ۲۱۲۰) — درس مدیریت فناوری و نوآوری",
+      "currentExplanation": "پاسخ: گزینهٔ دوم (نوآوری معماری) درست است.\n\nمفهوم: مدل چهارگانهٔ هندرسون و کلارک نوآوری را بر پایهٔ تغییر در دانش اجزا و تغییر در دانش معماری و پیوند اجزا دسته‌بندی می‌کند.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در ماتریس هندرسون و کلارک، وقتی دانش اجزای اصلی حفظ می‌شود اما پیوند و پیکربندی کلی اجزا به کلی دگرگون می‌شود، نوآوری معماری رخ می‌دهد. نوآوری ماژولار تغییر اجزا با حفظ معماری است، نوآوری تدریجی تقویت هر دو است و نوآوری رادیکال تغییر هم‌زمان اجزا و معماری.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه نادرست است؛ نوآوری ماژولار اجزا را دگرگون می‌کند اما معماری کلی را حفظ می‌کند.\nگزینهٔ 2: این گزینه درست است؛ حفظ اجزا همراه با دگرگونی پیوند و پیکربندی کلی تعریف نوآوری معماری است.\nگزینهٔ 3: این گزینه نادرست است؛ نوآوری تدریجی هم دانش اجزا و هم معماری را تقویت می‌کند.\nگزینهٔ 4: این گزینه نادرست است؛ نوآوری رادیکال هم اجزا و هم معماری را هم‌زمان دگرگون می‌کند.\n\nنکتهٔ دام: دام این سؤال جابه‌جا گرفتن نوآوری معماری و ماژولار است؛ هر دو فقط یک بعد را تغییر می‌دهند اما کدام بعد تغییر کند تفاوت را می‌سازد.\n\nمنبع: منبع آموزشی: مدخل «نوآوری» در ویکی‌پدیای انگلیسی و مدل چهارگانهٔ هندرسون و کلارک.\n\nوضعیت اعتبار: پاسخ با رأی بازداوری ثبت‌شده و تعریف هندرسون و کلارک هم‌خوان است و ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1401.208",
+      "subject": "production",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1401,
+      "bookletQuestionNumber": 208,
+      "primaryStatus": "answer_unverified",
+      "questionText": "در بازتعریف «ظرفیت جذب (Absorptive Capacity)» توسط زهرا و جورج (۲۰۰۲)، کدام دو بعد به ترتیب تشکیل‌دهنده «ظرفیت جذب بالقوه (Potential Absorptive Capacity - PACAP)» هستند؟",
+      "passage": null,
+      "options": [
+        "اکتساب (Acquisition) و هضم/درونی‌سازی (Assimilation)",
+        "تبدیل/دگرگونی (Transformation) و بهره‌برداری (Exploitation)",
+        "اکتساب (Acquisition) و بهره‌برداری تجاری (Exploitation)",
+        "خلق دانش درونی و برون‌سپاری فناوری"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری تخصصی مدیریت تکنولوژی ۱۴۰۱ — درس مدیریت نوآوری و فناوری",
+      "currentExplanation": "پاسخ: گزینه یک درست است؛ در بازتعریف زهرا و جورج، ظرفیت جذب بالقوه از اکتساب و هضم تشکیل می‌شود.\n\nمفهوم: ابعاد ظرفیت جذب بالقوه در مدل زهرا و جورج.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که زهرا و جورج ظرفیت جذب را در چهار بعد اکتساب، هضم، تبدیل و بهره‌برداری سازمان دادند. دو بعد نخست یعنی اکتساب و هضم، ظرفیت جذب بالقوه و دو بعد دیگر ظرفیت جذب بالفعل را می‌سازند.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: اکتساب و هضم همان دو بعد ظرفیت جذب بالقوه‌اند.\nگزینهٔ 2: تبدیل و بهره‌برداری ظرفیت جذب بالفعل را می‌سازند.\nگزینهٔ 3: اکتساب با بهره‌برداری ترکیب شده و از دو دسته متفاوت گرفته شده است.\nگزینهٔ 4: خلق دانش درونی و برون‌سپاری فناوری در مدل زهرا و جورج جای این ابعاد را ندارد.\n\nنکتهٔ دام: گزینه دو فریب‌دهنده است؛ چون دو بعد درست ظرفیت جذب را دارد، اما آن‌ها ظرفیت بالفعل‌اند نه بالقوه.\n\nمنبع: متن مدیریت تولید و نوآوری، ظرفیت جذب؛ با تکیه بر مدخل ظرفیت جذب در ویکی‌پدیا.\n\nوضعیت اعتبار: با کلید بانک سؤال هم‌خوان و از نظر محتوایی قابل دفاع است.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

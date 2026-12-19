@@ -1,0 +1,550 @@
+{
+  "batchId": "exp-2026-12-19-verify-english-02b",
+  "subject": "english",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "answer_unverified"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 13,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.phd1405.21",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 21,
+      "primaryStatus": "answer_unverified",
+      "questionText": "No matter what the result of this exam will be, remember that you have done your best and this is what really .................",
+      "passage": null,
+      "options": [
+        "earns",
+        "calculates",
+        "counts",
+        "regards"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۱؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ سوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ عبارت <bdi>this is what counts</bdi> یعنی این همان چیزی است که اهمیت دارد.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. عبارت <bdi>this is what counts</bdi> یعنی این همان چیزی است که اهمیت دارد. بنابراین گزینهٔ سوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ عبارت <bdi>this is what counts</bdi> یعنی این همان چیزی است که اهمیت دارد.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۱ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.22",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 22,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Children ................. to two languages from an early age often show enhanced cognitive flexibility and executive functioning.",
+      "passage": null,
+      "options": [
+        "exposed",
+        "vulnerable",
+        "indispensible",
+        "qualified"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۲؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ یکم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ ساختار وجه وصفی <bdi>Children exposed to two languages</bdi> معنای مجهول را می‌رساند و پس از اسم می‌آید.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. ساختار وجه وصفی <bdi>Children exposed to two languages</bdi> معنای مجهول را می‌رساند و پس از اسم می‌آید. بنابراین گزینهٔ یکم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ ساختار وجه وصفی <bdi>Children exposed to two languages</bdi> معنای مجهول را می‌رساند و پس از اسم می‌آید.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۲ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.23",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 23,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Conservatism of thought refers to the inability of a person to perceive information that ................. her own opinions, ideas, and dogmas.",
+      "passage": null,
+      "options": [
+        "contradicts",
+        "invokes",
+        "inspires",
+        "conveys"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۳؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ یکم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ اطلاعاتی که با باورها تضاد دارد با فعل <bdi>contradicts</bdi> بیان می‌شود.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. اطلاعاتی که با باورها تضاد دارد با فعل <bdi>contradicts</bdi> بیان می‌شود. بنابراین گزینهٔ یکم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ اطلاعاتی که با باورها تضاد دارد با فعل <bdi>contradicts</bdi> بیان می‌شود.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۳ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.24",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 24,
+      "primaryStatus": "answer_unverified",
+      "questionText": "The quality of teacher-training courses is to be put under ................. by a government-commissioned review, after it was revealed that teachers’ performance in classrooms was subpar.",
+      "passage": null,
+      "options": [
+        "complication",
+        "commendation",
+        "rubric",
+        "scrutiny"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۴؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ چهارم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ عبارت <bdi>put under scrutiny</bdi> یعنی زیر بررسی دقیق قرار گرفتن.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. عبارت <bdi>put under scrutiny</bdi> یعنی زیر بررسی دقیق قرار گرفتن. بنابراین گزینهٔ چهارم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ عبارت <bdi>put under scrutiny</bdi> یعنی زیر بررسی دقیق قرار گرفتن.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۴ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.25",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 25,
+      "primaryStatus": "answer_unverified",
+      "questionText": "The Department of Health said that it did not recognize the figures, dismissing Jackson’s work as a highly ................. report which is full of inconsistencies.",
+      "passage": null,
+      "options": [
+        "erudite",
+        "speculative",
+        "tenable",
+        "discreet"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۵؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ دوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ گزارش بدون شواهد کافی و پر از ناسازگاری <bdi>speculative</bdi> است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. گزارش بدون شواهد کافی و پر از ناسازگاری <bdi>speculative</bdi> است. بنابراین گزینهٔ دوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ گزارش بدون شواهد کافی و پر از ناسازگاری <bdi>speculative</bdi> است.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۵ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.26",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 26,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Students cannot change apartments or switch rooms at their own ................. ; they should first inform the superintendent.",
+      "passage": null,
+      "options": [
+        "assortment",
+        "misgivings",
+        "insurgency",
+        "discretion"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۶؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ چهارم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ عبارت <bdi>at their own discretion</bdi> یعنی به تشخیص خود.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. عبارت <bdi>at their own discretion</bdi> یعنی به تشخیص خود. بنابراین گزینهٔ چهارم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ عبارت <bdi>at their own discretion</bdi> یعنی به تشخیص خود.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۶ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.27",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 27,
+      "primaryStatus": "answer_unverified",
+      "questionText": "The agency’s continued failure to provide any ................. of transparency is rightly met with legal prosecution.",
+      "passage": null,
+      "options": [
+        "enormity",
+        "invective",
+        "modicum",
+        "minority"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۷؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ سوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ عبارت <bdi>any modicum of transparency</bdi> یعنی کمترین میزان شفافیت.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. عبارت <bdi>any modicum of transparency</bdi> یعنی کمترین میزان شفافیت. بنابراین گزینهٔ سوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ عبارت <bdi>any modicum of transparency</bdi> یعنی کمترین میزان شفافیت.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۷ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.28",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 28,
+      "primaryStatus": "answer_unverified",
+      "questionText": "It is important that we do not ................. institutions by assuming they are simply given and that they determine what we do.",
+      "passage": null,
+      "options": [
+        "reify",
+        "mollify",
+        "descry",
+        "impugn"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۸؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ یکم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ فعل <bdi>reify</bdi> یعنی مفهوم انتزاعی را عینی و ثابت انگاشتن و با فرض <bdi>simply given</bdi> هم‌خوان است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. فعل <bdi>reify</bdi> یعنی مفهوم انتزاعی را عینی و ثابت انگاشتن و با فرض <bdi>simply given</bdi> هم‌خوان است. بنابراین گزینهٔ یکم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ فعل <bdi>reify</bdi> یعنی مفهوم انتزاعی را عینی و ثابت انگاشتن و با فرض <bdi>simply given</bdi> هم‌خوان است.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۸ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.29",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 29,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Recent scholarship has focused on the ................. effect of multitasking, demonstrating that it affects concentration negatively.",
+      "passage": null,
+      "options": [
+        "delectable",
+        "deleterious",
+        "facetious",
+        "perspicacious"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۲۹؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ دوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ اثر زیان‌بار چندوظیفگی با صفت <bdi>deleterious</bdi> بیان می‌شود.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. اثر زیان‌بار چندوظیفگی با صفت <bdi>deleterious</bdi> بیان می‌شود. بنابراین گزینهٔ دوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ اثر زیان‌بار چندوظیفگی با صفت <bdi>deleterious</bdi> بیان می‌شود.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۲۹ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.3",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 3,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Discipline is remembering who you said you wanted .................",
+      "passage": null,
+      "options": [
+        "you will be",
+        "you be",
+        "to be",
+        "being"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ سوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ پس از <bdi>wanted</bdi> مصدر با <bdi>to</bdi> می‌آید و ساختار <bdi>wanted to be</bdi> درست است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. پس از <bdi>wanted</bdi> مصدر با <bdi>to</bdi> می‌آید و ساختار <bdi>wanted to be</bdi> درست است. بنابراین گزینهٔ سوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ پس از <bdi>wanted</bdi> مصدر با <bdi>to</bdi> می‌آید و ساختار <bdi>wanted to be</bdi> درست است.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.30",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 30,
+      "primaryStatus": "answer_unverified",
+      "questionText": "On account of her draconian approach in teaching and managing the class, students considered her to be a veritable .................",
+      "passage": null,
+      "options": [
+        "scintilla",
+        "martinet",
+        "philatelist",
+        "pedologist"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۰؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ دوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ معلم سخت‌گیر و مستبد را <bdi>martinet</bdi> می‌نامند.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. معلم سخت‌گیر و مستبد را <bdi>martinet</bdi> می‌نامند. بنابراین گزینهٔ دوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ معلم سخت‌گیر و مستبد را <bdi>martinet</bdi> می‌نامند.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۰ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.31",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 31,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: A very fundamental factor in the supervision of Ph.D. students is the supervisor's availability, where availability does not only refer to frequent physical presence, but also to having frequent meetings with the Ph.D. student, and providing timely answers to questions via email and feedback on the student's written work. Several studies show that Ph.D. students attach great value to their supervisors' availability, e.g. timely feedback, timely responses to questions, and frequent meetings. Moreover, some studies reported that there is a relationship between frequent supervision and a lower attrition risk. In addition to the quality of supervision (support and relationship), quantity thus also seems to matter.  An aspect related to Ph.D. supervision that—to our knowledge—has not been quantitatively investigated as a factor that could be related to Ph.D. students' success is the level of expectation the supervisor holds regarding their achievement. Previous qualitative research shows that Ph.D. supervisors expect high levels of commitment and independence from their Ph.D. students. Circumstantial evidence also reveals that a few supervisors occasionally seem to expect a lot from their Ph.D. students; for instance, that they all publish papers based on their Ph.D. dissertation, and only publish them in high-impact journals, and build international networks, among other things. Although this may be achievable for some Ph.D. students, for the vast majority it is probably not. Such high expectations can result in dissatisfaction or cause the Ph.D. student to miss the deadlines or even consider quitting.  QUESTION: The underlined word “fundamental” in paragraph 1 is closest in meaning to .................",
+      "passage": null,
+      "options": [
+        "unknown",
+        "insignificant",
+        "new",
+        "basic"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۱؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ چهارم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌ترین معنا <bdi>basic</bdi> است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌ترین معنا <bdi>basic</bdi> است. بنابراین گزینهٔ چهارم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌ترین معنا <bdi>basic</bdi> است.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۱ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.32",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 32,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: A very fundamental factor in the supervision of Ph.D. students is the supervisor's availability, where availability does not only refer to frequent physical presence, but also to having frequent meetings with the Ph.D. student, and providing timely answers to questions via email and feedback on the student's written work. Several studies show that Ph.D. students attach great value to their supervisors' availability, e.g. timely feedback, timely responses to questions, and frequent meetings. Moreover, some studies reported that there is a relationship between frequent supervision and a lower attrition risk. In addition to the quality of supervision (support and relationship), quantity thus also seems to matter.  An aspect related to Ph.D. supervision that—to our knowledge—has not been quantitatively investigated as a factor that could be related to Ph.D. students' success is the level of expectation the supervisor holds regarding their achievement. Previous qualitative research shows that Ph.D. supervisors expect high levels of commitment and independence from their Ph.D. students. Circumstantial evidence also reveals that a few supervisors occasionally seem to expect a lot from their Ph.D. students; for instance, that they all publish papers based on their Ph.D. dissertation, and only publish them in high-impact journals, and build international networks, among other things. Although this may be achievable for some Ph.D. students, for the vast majority it is probably not. Such high expectations can result in dissatisfaction or cause the Ph.D. student to miss the deadlines or even consider quitting.  QUESTION: The underlined word “their” in paragraph 1 refers to .................",
+      "passage": null,
+      "options": [
+        "questions",
+        "several studies",
+        "Ph.D. students",
+        "supervisors"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۲؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ سوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ ضمیر <bdi>their</bdi> به <bdi>Ph.D. students</bdi> در جملهٔ <bdi>Ph.D. students attach great value to their supervisors availability</bdi> برمی‌گردد.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. ضمیر <bdi>their</bdi> به <bdi>Ph.D. students</bdi> در جملهٔ <bdi>Ph.D. students attach great value to their supervisors availability</bdi> برمی‌گردد. بنابراین گزینهٔ سوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ ضمیر <bdi>their</bdi> به <bdi>Ph.D. students</bdi> در جملهٔ <bdi>Ph.D. students attach great value to their supervisors availability</bdi> برمی‌گردد.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۲ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}

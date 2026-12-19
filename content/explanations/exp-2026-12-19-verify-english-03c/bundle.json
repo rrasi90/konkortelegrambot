@@ -1,0 +1,550 @@
+{
+  "batchId": "exp-2026-12-19-verify-english-03c",
+  "subject": "english",
+  "source": "readiness-audit",
+  "auditGeneratedAt": "2026-12-09T16:09:30.976Z",
+  "statuses": [
+    "answer_unverified"
+  ],
+  "filters": {
+    "year": null,
+    "escalationCategory": null,
+    "excludeEscalated": false,
+    "onlyEscalated": false
+  },
+  "totalForFilter": 13,
+  "slice": [
+    0,
+    13
+  ],
+  "count": 13,
+  "items": [
+    {
+      "id": "q.phd1405.33",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 33,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: A very fundamental factor in the supervision of Ph.D. students is the supervisor's availability, where availability does not only refer to frequent physical presence, but also to having frequent meetings with the Ph.D. student, and providing timely answers to questions via email and feedback on the student's written work. Several studies show that Ph.D. students attach great value to their supervisors' availability, e.g. timely feedback, timely responses to questions, and frequent meetings. Moreover, some studies reported that there is a relationship between frequent supervision and a lower attrition risk. In addition to the quality of supervision (support and relationship), quantity thus also seems to matter.  An aspect related to Ph.D. supervision that—to our knowledge—has not been quantitatively investigated as a factor that could be related to Ph.D. students' success is the level of expectation the supervisor holds regarding their achievement. Previous qualitative research shows that Ph.D. supervisors expect high levels of commitment and independence from their Ph.D. students. Circumstantial evidence also reveals that a few supervisors occasionally seem to expect a lot from their Ph.D. students; for instance, that they all publish papers based on their Ph.D. dissertation, and only publish them in high-impact journals, and build international networks, among other things. Although this may be achievable for some Ph.D. students, for the vast majority it is probably not. Such high expectations can result in dissatisfaction or cause the Ph.D. student to miss the deadlines or even consider quitting.  QUESTION: Which of the following is NOT explicitly mentioned in paragraph 1 among supervisors’ responsibilities?",
+      "passage": null,
+      "options": [
+        "Providing students with scholarship",
+        "Meeting students in person",
+        "Commenting on students’ work",
+        "Answering students’ questions"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۳؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ یکم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ بند نخست حضور، جلسه، پاسخ ایمیل و بازخورد کتبی را نام می‌برد و از بورسیه ذکری نمی‌کند، پس گزینهٔ یکم درست است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. بند نخست حضور، جلسه، پاسخ ایمیل و بازخورد کتبی را نام می‌برد و از بورسیه ذکری نمی‌کند، پس گزینهٔ یکم درست است. بنابراین گزینهٔ یکم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ بند نخست حضور، جلسه، پاسخ ایمیل و بازخورد کتبی را نام می‌برد و از بورسیه ذکری نمی‌کند، پس گزینهٔ یکم درست است.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۳ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.34",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 34,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: A very fundamental factor in the supervision of Ph.D. students is the supervisor's availability, where availability does not only refer to frequent physical presence, but also to having frequent meetings with the Ph.D. student, and providing timely answers to questions via email and feedback on the student's written work. Several studies show that Ph.D. students attach great value to their supervisors' availability, e.g. timely feedback, timely responses to questions, and frequent meetings. Moreover, some studies reported that there is a relationship between frequent supervision and a lower attrition risk. In addition to the quality of supervision (support and relationship), quantity thus also seems to matter.  An aspect related to Ph.D. supervision that—to our knowledge—has not been quantitatively investigated as a factor that could be related to Ph.D. students' success is the level of expectation the supervisor holds regarding their achievement. Previous qualitative research shows that Ph.D. supervisors expect high levels of commitment and independence from their Ph.D. students. Circumstantial evidence also reveals that a few supervisors occasionally seem to expect a lot from their Ph.D. students; for instance, that they all publish papers based on their Ph.D. dissertation, and only publish them in high-impact journals, and build international networks, among other things. Although this may be achievable for some Ph.D. students, for the vast majority it is probably not. Such high expectations can result in dissatisfaction or cause the Ph.D. student to miss the deadlines or even consider quitting.  QUESTION: According to paragraph 2, which of the following best expresses the writer’s opinion about the originality of employing the quantitative approach to investigate supervisors’ expectation?",
+      "passage": null,
+      "options": [
+        "He confirms it without reservation.",
+        "He cautiously acknowledges it.",
+        "He dismisses it as insignificant.",
+        "He completely denies it."
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۴؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ دوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ نویسنده با عبارت <bdi>to our knowledge</bdi> و <bdi>has not been quantitatively investigated</bdi> تازگی رویکرد کمی را با احتیاط می‌پذیرد.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. نویسنده با عبارت <bdi>to our knowledge</bdi> و <bdi>has not been quantitatively investigated</bdi> تازگی رویکرد کمی را با احتیاط می‌پذیرد. بنابراین گزینهٔ دوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ نویسنده با عبارت <bdi>to our knowledge</bdi> و <bdi>has not been quantitatively investigated</bdi> تازگی رویکرد کمی را با احتیاط می‌پذیرد.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۴ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.35",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 35,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: A very fundamental factor in the supervision of Ph.D. students is the supervisor's availability, where availability does not only refer to frequent physical presence, but also to having frequent meetings with the Ph.D. student, and providing timely answers to questions via email and feedback on the student's written work. Several studies show that Ph.D. students attach great value to their supervisors' availability, e.g. timely feedback, timely responses to questions, and frequent meetings. Moreover, some studies reported that there is a relationship between frequent supervision and a lower attrition risk. In addition to the quality of supervision (support and relationship), quantity thus also seems to matter.  An aspect related to Ph.D. supervision that—to our knowledge—has not been quantitatively investigated as a factor that could be related to Ph.D. students' success is the level of expectation the supervisor holds regarding their achievement. Previous qualitative research shows that Ph.D. supervisors expect high levels of commitment and independence from their Ph.D. students. Circumstantial evidence also reveals that a few supervisors occasionally seem to expect a lot from their Ph.D. students; for instance, that they all publish papers based on their Ph.D. dissertation, and only publish them in high-impact journals, and build international networks, among other things. Although this may be achievable for some Ph.D. students, for the vast majority it is probably not. Such high expectations can result in dissatisfaction or cause the Ph.D. student to miss the deadlines or even consider quitting.  QUESTION: According to the passage, which of the following statements is NOT true?",
+      "passage": null,
+      "options": [
+        "Ph.D. supervisors’ high expectations could potentially result in their students finally dropping out of the university.",
+        "The proper definition of availability is not limited to merely the physical meeting of supervisors with their Ph.D. students.",
+        "There is some evidence suggesting that Ph.D. supervisors’ frequent supervision and their students’ lower attrition risk are related.",
+        "There is a consensus among Ph.D. supervisors that students must publish only in high-impact journals as a requirement for graduation."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۵؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ چهارم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ متن فقط می‌گوید برخی ناظران گاهی چنین انتظاری دارند و از اجماع ناظران سخنی نمی‌گوید، پس گزینهٔ چهارم نادرست است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. متن فقط می‌گوید برخی ناظران گاهی چنین انتظاری دارند و از اجماع ناظران سخنی نمی‌گوید، پس گزینهٔ چهارم نادرست است. بنابراین گزینهٔ چهارم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ متن فقط می‌گوید برخی ناظران گاهی چنین انتظاری دارند و از اجماع ناظران سخنی نمی‌گوید، پس گزینهٔ چهارم نادرست است.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۵ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.36",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 36,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: A very fundamental factor in the supervision of Ph.D. students is the supervisor's availability, where availability does not only refer to frequent physical presence, but also to having frequent meetings with the Ph.D. student, and providing timely answers to questions via email and feedback on the student's written work. Several studies show that Ph.D. students attach great value to their supervisors' availability, e.g. timely feedback, timely responses to questions, and frequent meetings. Moreover, some studies reported that there is a relationship between frequent supervision and a lower attrition risk. In addition to the quality of supervision (support and relationship), quantity thus also seems to matter.  An aspect related to Ph.D. supervision that—to our knowledge—has not been quantitatively investigated as a factor that could be related to Ph.D. students' success is the level of expectation the supervisor holds regarding their achievement. Previous qualitative research shows that Ph.D. supervisors expect high levels of commitment and independence from their Ph.D. students. Circumstantial evidence also reveals that a few supervisors occasionally seem to expect a lot from their Ph.D. students; for instance, that they all publish papers based on their Ph.D. dissertation, and only publish them in high-impact journals, and build international networks, among other things. Although this may be achievable for some Ph.D. students, for the vast majority it is probably not. Such high expectations can result in dissatisfaction or cause the Ph.D. student to miss the deadlines or even consider quitting.  QUESTION: Which of the following techniques is used in paragraph 1?",
+      "passage": null,
+      "options": [
+        "Process description",
+        "Irony",
+        "Classification",
+        "Personal anecdote"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۶؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ سوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ بند نخست اجزای <bdi>availability</bdi> را دسته‌بندی و برمی‌شمارد، پس تکنیک <bdi>classification</bdi> به کار رفته است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. بند نخست اجزای <bdi>availability</bdi> را دسته‌بندی و برمی‌شمارد، پس تکنیک <bdi>classification</bdi> به کار رفته است. بنابراین گزینهٔ سوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ بند نخست اجزای <bdi>availability</bdi> را دسته‌بندی و برمی‌شمارد، پس تکنیک <bdi>classification</bdi> به کار رفته است.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۶ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.37",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 37,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: In just its first year of scientific operations, the $10-billion infrared telescope has delivered stunning views of the nascent universe, finding large numbers of surprisingly bright galaxies that existed at a time when the cosmos was in its infancy. With its 6.5-meter mirror, the James Webb Space Telescope (JWST) was designed to investigate this early era, which was mostly out of reach for its predecessor, the 2.4-meter Hubble Space Telescope (HST). [1] Observations thus far have astonished researchers and left them trying to digest exactly what they are seeing. According to the standard model of cosmology, after the fiery Big Bang 13.8 billion years ago, the universe cooled, and energy turned into matter that eventually coalesced during the first few hundred million years, forming the first generation of stars and galaxies. [2]  But JWST's initial results may suggest that stars and galaxies were forming far faster than anyone expected. The telescope had done nothing less, read the headlines, than \"break the universe\" and upend models of cosmic history. [3] Subsequent data have ruled out some of the more dramatic findings, and new simulations can accommodate at least a few of the strange observations. But some bright, massive, and early galaxies continue to confound theorists, suggesting that our understanding could shift in the coming years. \"No data at the moment has broken the universe,\" says Priyamvada Natarajan, a theoretical astrophysicist at Yale University in New Haven. [4] \"But I think there are interesting potential tensions emerging on different scales.\" Resolving these tensions will require researchers to revisit their deep-seated assumptions about galactic evolution. That could mean bringing some ideas to the forefront—while leaving others in the cosmic dustbin.  QUESTION: According to paragraph 2, which of the following is true about JWST?",
+      "passage": null,
+      "options": [
+        "JWST corroborated previous data regarding the velocity of galaxies’ formation.",
+        "Popular narratives of the technological feats of JWST are at best underrated.",
+        "All of JWST’s findings have to date been demonstrably accurate.",
+        "The discoveries made by JWST were in a sense hyped in the media."
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۷؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ چهارم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ تیترها از عبارت <bdi>break the universe</bdi> سخن گفتند و بعداً بخشی از یافته‌ها رد شد، پس یافته‌ها در رسانه‌ها بزرگ‌نمایی شده بود.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. تیترها از عبارت <bdi>break the universe</bdi> سخن گفتند و بعداً بخشی از یافته‌ها رد شد، پس یافته‌ها در رسانه‌ها بزرگ‌نمایی شده بود. بنابراین گزینهٔ چهارم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ تیترها از عبارت <bdi>break the universe</bdi> سخن گفتند و بعداً بخشی از یافته‌ها رد شد، پس یافته‌ها در رسانه‌ها بزرگ‌نمایی شده بود.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۷ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.38",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 38,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: In just its first year of scientific operations, the $10-billion infrared telescope has delivered stunning views of the nascent universe, finding large numbers of surprisingly bright galaxies that existed at a time when the cosmos was in its infancy. With its 6.5-meter mirror, the James Webb Space Telescope (JWST) was designed to investigate this early era, which was mostly out of reach for its predecessor, the 2.4-meter Hubble Space Telescope (HST). [1] Observations thus far have astonished researchers and left them trying to digest exactly what they are seeing. According to the standard model of cosmology, after the fiery Big Bang 13.8 billion years ago, the universe cooled, and energy turned into matter that eventually coalesced during the first few hundred million years, forming the first generation of stars and galaxies. [2]  But JWST's initial results may suggest that stars and galaxies were forming far faster than anyone expected. The telescope had done nothing less, read the headlines, than \"break the universe\" and upend models of cosmic history. [3] Subsequent data have ruled out some of the more dramatic findings, and new simulations can accommodate at least a few of the strange observations. But some bright, massive, and early galaxies continue to confound theorists, suggesting that our understanding could shift in the coming years. \"No data at the moment has broken the universe,\" says Priyamvada Natarajan, a theoretical astrophysicist at Yale University in New Haven. [4] \"But I think there are interesting potential tensions emerging on different scales.\" Resolving these tensions will require researchers to revisit their deep-seated assumptions about galactic evolution. That could mean bringing some ideas to the forefront—while leaving others in the cosmic dustbin.  QUESTION: The passage provides sufficient information to answer which of the following questions?I. What was the specific mission for which HST was originally launched?II. Is it possible that our knowledge of early galaxies changes in the future?III. In which year did the James Webb Space Telescope become functional?",
+      "passage": null,
+      "options": [
+        "Only II",
+        "Only III",
+        "I and II",
+        "I and III"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۸؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ یکم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ متن هدف جیمز وب را بررسی دوران آغازین کیهان می‌داند و از تغییر احتمالی دانش می‌گوید، اما مأموریت اولیهٔ هابل را نمی‌گوید؛ پس فقط عبارت دوم پاسخ‌پذیر است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. متن هدف جیمز وب را بررسی دوران آغازین کیهان می‌داند و از تغییر احتمالی دانش می‌گوید، اما مأموریت اولیهٔ هابل را نمی‌گوید؛ پس فقط عبارت دوم پاسخ‌پذیر است. بنابراین گزینهٔ یکم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ متن هدف جیمز وب را بررسی دوران آغازین کیهان می‌داند و از تغییر احتمالی دانش می‌گوید، اما مأموریت اولیهٔ هابل را نمی‌گوید؛ پس فقط عبارت دوم پاسخ‌پذیر است.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۸ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.39",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 39,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: In just its first year of scientific operations, the $10-billion infrared telescope has delivered stunning views of the nascent universe, finding large numbers of surprisingly bright galaxies that existed at a time when the cosmos was in its infancy. With its 6.5-meter mirror, the James Webb Space Telescope (JWST) was designed to investigate this early era, which was mostly out of reach for its predecessor, the 2.4-meter Hubble Space Telescope (HST). [1] Observations thus far have astonished researchers and left them trying to digest exactly what they are seeing. According to the standard model of cosmology, after the fiery Big Bang 13.8 billion years ago, the universe cooled, and energy turned into matter that eventually coalesced during the first few hundred million years, forming the first generation of stars and galaxies. [2]  But JWST's initial results may suggest that stars and galaxies were forming far faster than anyone expected. The telescope had done nothing less, read the headlines, than \"break the universe\" and upend models of cosmic history. [3] Subsequent data have ruled out some of the more dramatic findings, and new simulations can accommodate at least a few of the strange observations. But some bright, massive, and early galaxies continue to confound theorists, suggesting that our understanding could shift in the coming years. \"No data at the moment has broken the universe,\" says Priyamvada Natarajan, a theoretical astrophysicist at Yale University in New Haven. [4] \"But I think there are interesting potential tensions emerging on different scales.\" Resolving these tensions will require researchers to revisit their deep-seated assumptions about galactic evolution. That could mean bringing some ideas to the forefront—while leaving others in the cosmic dustbin.  QUESTION: According to the passage, which of the following statements is true?",
+      "passage": null,
+      "options": [
+        "Addressing the burgeoning tensions resulting from JWST entails a wholesale repudiation of the postulates underlying our understanding of galactic evolution.",
+        "The observations JWST has made possible are so anomalous that none of them can be elucidated even by modern cutting-edge simulations.",
+        "Priyamvada Natarajan entertains a comparatively more circumspect estimation of the current function of JWST as a groundbreaking technology.",
+        "With its state-of-the-art technology, JWST is particularly launched to anticipate the impending galactic phenomena on a cosmological scale."
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۳۹؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ سوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ ناتاراجان می‌گوید داده‌ها جهان را نشکسته‌اند اما تنش‌های بالقوهٔ جالبی پدید آمده و این برآورد محتاطانه‌تری است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. ناتاراجان می‌گوید داده‌ها جهان را نشکسته‌اند اما تنش‌های بالقوهٔ جالبی پدید آمده و این برآورد محتاطانه‌تری است. بنابراین گزینهٔ سوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ ناتاراجان می‌گوید داده‌ها جهان را نشکسته‌اند اما تنش‌های بالقوهٔ جالبی پدید آمده و این برآورد محتاطانه‌تری است.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۳۹ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.4",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 4,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Allow yourself to move past projects that were not good enough, focusing instead ................. your accomplishments.",
+      "passage": null,
+      "options": [
+        "on",
+        "of",
+        "for",
+        "at"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۴؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ یکم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ فعل <bdi>focus</bdi> با حرف اضافهٔ <bdi>on</bdi> به کار می‌رود.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. فعل <bdi>focus</bdi> با حرف اضافهٔ <bdi>on</bdi> به کار می‌رود. بنابراین گزینهٔ یکم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ فعل <bdi>focus</bdi> با حرف اضافهٔ <bdi>on</bdi> به کار می‌رود.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۴ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.40",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 40,
+      "primaryStatus": "answer_unverified",
+      "questionText": "READING PASSAGE: In just its first year of scientific operations, the $10-billion infrared telescope has delivered stunning views of the nascent universe, finding large numbers of surprisingly bright galaxies that existed at a time when the cosmos was in its infancy. With its 6.5-meter mirror, the James Webb Space Telescope (JWST) was designed to investigate this early era, which was mostly out of reach for its predecessor, the 2.4-meter Hubble Space Telescope (HST). [1] Observations thus far have astonished researchers and left them trying to digest exactly what they are seeing. According to the standard model of cosmology, after the fiery Big Bang 13.8 billion years ago, the universe cooled, and energy turned into matter that eventually coalesced during the first few hundred million years, forming the first generation of stars and galaxies. [2]  But JWST's initial results may suggest that stars and galaxies were forming far faster than anyone expected. The telescope had done nothing less, read the headlines, than \"break the universe\" and upend models of cosmic history. [3] Subsequent data have ruled out some of the more dramatic findings, and new simulations can accommodate at least a few of the strange observations. But some bright, massive, and early galaxies continue to confound theorists, suggesting that our understanding could shift in the coming years. \"No data at the moment has broken the universe,\" says Priyamvada Natarajan, a theoretical astrophysicist at Yale University in New Haven. [4] \"But I think there are interesting potential tensions emerging on different scales.\" Resolving these tensions will require researchers to revisit their deep-seated assumptions about galactic evolution. That could mean bringing some ideas to the forefront—while leaving others in the cosmic dustbin.  QUESTION: In which position marked by [1], [2], [3] or [4], can the following sentence best be inserted in the passage?“Astronomers thought they had a decent understanding of this process.”",
+      "passage": null,
+      "options": [
+        "[1]",
+        "[2]",
+        "[3]",
+        "[4]"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۴۰؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ دوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ جملهٔ حذفی خلاصهٔ مدل استاندارد کیهان‌شناسی است و درست پیش از <bdi>But JWST initial results</bdi> در جایگاه دوم می‌نشیند.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. جملهٔ حذفی خلاصهٔ مدل استاندارد کیهان‌شناسی است و درست پیش از <bdi>But JWST initial results</bdi> در جایگاه دوم می‌نشیند. بنابراین گزینهٔ دوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ جملهٔ حذفی خلاصهٔ مدل استاندارد کیهان‌شناسی است و درست پیش از <bdi>But JWST initial results</bdi> در جایگاه دوم می‌نشیند.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۴۰ دفترچه. منبع آموزشی: مدخل «درک مطلب» در ویکی‌پدیای انگلیسی که روش‌های فهم متن و واژگان را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.5",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 5,
+      "primaryStatus": "answer_unverified",
+      "questionText": "The editors did not feel my objectivity was compromised by those associations, and .................",
+      "passage": null,
+      "options": [
+        "I am neither",
+        "I neither do",
+        "neither am I",
+        "neither do I"
+      ],
+      "bankCorrectOption": 3,
+      "serverCorrectOption": 3,
+      "authoritativeOption1Based": 4,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۵؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ چهارم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ برای هم‌آیندی منفی با فعل کمکی <bdi>do</bdi> ساختار <bdi>neither do I</bdi> درست است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. برای هم‌آیندی منفی با فعل کمکی <bdi>do</bdi> ساختار <bdi>neither do I</bdi> درست است. بنابراین گزینهٔ چهارم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ برای هم‌آیندی منفی با فعل کمکی <bdi>do</bdi> ساختار <bdi>neither do I</bdi> درست است.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۵ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.6",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 6,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Workers seldom take sick days and often push through illness, probably ................. low awareness of their entitlements.",
+      "passage": null,
+      "options": [
+        "because",
+        "due to",
+        "since",
+        "so as to"
+      ],
+      "bankCorrectOption": 1,
+      "serverCorrectOption": 1,
+      "authoritativeOption1Based": 2,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۶؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ دوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ پس از <bdi>due to</bdi> عبارت اسمی می‌آید و <bdi>low awareness</bdi> عبارت اسمی است، در حالی که <bdi>because</bdi> و <bdi>since</bdi> جملهٔ کامل می‌خواهند.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. پس از <bdi>due to</bdi> عبارت اسمی می‌آید و <bdi>low awareness</bdi> عبارت اسمی است، در حالی که <bdi>because</bdi> و <bdi>since</bdi> جملهٔ کامل می‌خواهند. بنابراین گزینهٔ دوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ پس از <bdi>due to</bdi> عبارت اسمی می‌آید و <bdi>low awareness</bdi> عبارت اسمی است، در حالی که <bdi>because</bdi> و <bdi>since</bdi> جملهٔ کامل می‌خواهند.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۶ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.7",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 7,
+      "primaryStatus": "answer_unverified",
+      "questionText": "The authorities of the university had the students ................. the dormitory for unknown reasons.",
+      "passage": null,
+      "options": [
+        "evacuate",
+        "evacuated",
+        "to be evacuated",
+        "to evacuate"
+      ],
+      "bankCorrectOption": 0,
+      "serverCorrectOption": 0,
+      "authoritativeOption1Based": 1,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۷؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ یکم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ ساختار سببی <bdi>have</bdi> با مفعول و مصدر بدون <bdi>to</bdi> درست است، پس <bdi>had the students evacuate</bdi> می‌آید.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. ساختار سببی <bdi>have</bdi> با مفعول و مصدر بدون <bdi>to</bdi> درست است، پس <bdi>had the students evacuate</bdi> می‌آید. بنابراین گزینهٔ یکم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ ساختار سببی <bdi>have</bdi> با مفعول و مصدر بدون <bdi>to</bdi> درست است، پس <bdi>had the students evacuate</bdi> می‌آید.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه با قاعدهٔ خواسته‌شده در این پرسش سازگار نیست و رد می‌شود.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۷ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    },
+    {
+      "id": "q.phd1405.8",
+      "subject": "english",
+      "bankFile": "content/questions/bank-official_traced_phd.json",
+      "examYear": 1405,
+      "bookletQuestionNumber": 8,
+      "primaryStatus": "answer_unverified",
+      "questionText": "Will you please tell me when ................. to finish your M.A. thesis?",
+      "passage": null,
+      "options": [
+        "are you going",
+        "do you go",
+        "you are going",
+        "you be gone"
+      ],
+      "bankCorrectOption": 2,
+      "serverCorrectOption": 2,
+      "authoritativeOption1Based": 3,
+      "keyMatch": true,
+      "verificationStatus": "transcribed_pending_key_review",
+      "sourceReference": "کنکور دکتری (نیمه‌متمرکز) ۱۴۰۵ — دفترچهٔ زبان عمومی (کد 720A)، سؤال ۸؛ کلید: تحلیل تطبیقی متن و گزینه‌ها",
+      "currentExplanation": "پاسخ: گزینهٔ سوم درست است و پاسخ با قاعدهٔ دستوری و معنای جمله هم‌خوان است.\n\nمفهوم: این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ در جملهٔ غیرمستقیم پس از <bdi>when</bdi> ترتیب فاعل و فعل حفظ می‌شود و <bdi>when you are going</bdi> درست است.\n\nاستدلال: دلیل انتخاب این پاسخ آن است که در جای خالی جمله باید ساختار یا واژه‌ای بیاید که با دستور زبان و معنای جمله هم‌خوان باشد. در جملهٔ غیرمستقیم پس از <bdi>when</bdi> ترتیب فاعل و فعل حفظ می‌شود و <bdi>when you are going</bdi> درست است. بنابراین گزینهٔ سوم پاسخ درست است.\n\nتحلیل گزینه‌ها:\nگزینهٔ 1: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\nگزینهٔ 2: این گزینه معنای لازم برای بافت جمله را نمی‌رساند و پاسخ درست نیست.\nگزینهٔ 3: این گزینه درست است زیرا با ساختار و معنای خواسته‌شده در جمله هم‌خوان است؛ در جملهٔ غیرمستقیم پس از <bdi>when</bdi> ترتیب فاعل و فعل حفظ می‌شود و <bdi>when you are going</bdi> درست است.\nگزینهٔ 4: این گزینه با ساختار دستوری جمله هم‌خوان نیست و در جای خالی درست نمی‌نشیند.\n\nنکتهٔ دام: دام این پرسش، انتخاب گزینه‌ای است که در ظاهر نزدیک می‌نماید اما با ساختار دستوری یا معنای بافت جمله هم‌خوان نیست.\n\nمنبع: منبع سؤال: کنکور دکتری مدیریت ۱۴۰۵، سؤال ۸ دفترچه. منبع آموزشی: مدخل «دستور زبان انگلیسی» در ویکی‌پدیای انگلیسی که ساختارهای دستوری پایه را توضیح می‌دهد.\n\nوضعیت اعتبار: پاسخ این شناسه با رأی بازداوری ثبت‌شده هم‌خوان است و متن سؤال ابهام مؤثری ندارد.\n\nیادداشت بازداوری: این پاسخ کلید رسمی نیست و بر پایهٔ بازداوری مستقل با استدلال ثبت‌شده در دفتر داوری انتخاب شده است.",
+      "escalation": null,
+      "duplicateTwin": null
+    }
+  ],
+  "referencePool": [
+    {
+      "url": "https://en.wikipedia.org/wiki/English_grammar",
+      "sampleTopic": "معنای واژه در بافت جمله سنجیده می‌شود و هدف‌هایی که بالا ولی دست‌یافتنی نامیده شده‌اند باید با واژه‌ای هم‌معنا",
+      "usedCount": 182
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entrepreneurship",
+      "sampleTopic": "کارآفرینی سازمانی یعنی کارآفرینی درون شرکت موجود که واحد یا محصول تازه را در همان سازمان پیش می‌برد.",
+      "usedCount": 176
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strategic_management",
+      "sampleTopic": "مدل جامع دیوید سه مرحلهٔ تدوین و اجرای و ارزیابی استراتژی را دارد و نهادینه‌سازی عنوان مستقل مرحله‌ای در آن نی",
+      "usedCount": 116
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_structure",
+      "sampleTopic": "ساختار وظیفه‌ای (functional structure) سازمان را بر پایهٔ تخصص‌ها و کارکردها گروه‌بندی می‌کند و هماهنگی و تخصص",
+      "usedCount": 77
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Human_resource_management",
+      "sampleTopic": "مدل مدیریت منابع انسانی هاروارد و گروه‌های ذی‌نفع در آن.",
+      "usedCount": 76
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing_management",
+      "sampleTopic": "تقاضای کامل یعنی تقاضای بازار با ظرفیت عرضه و اهداف سازمان هماهنگ است و مدیر بازاریابی می‌کوشد شرایط آن را حفظ",
+      "usedCount": 74
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Linear_programming",
+      "sampleTopic": "در جدول حمل‌ونقل تغییر یک جریان پایه با چرخهٔ بسته انجام می‌شود و هزینهٔ کل به اندازهٔ جریان جابه‌جا شده ضرب د",
+      "usedCount": 54
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "sampleTopic": "سهم حمل‌ونقل از بودجهٔ خانوار در میانگین کشورها در بازهٔ ده تا پانزده درصد قرار می‌گیرد.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Nahj_al-Balagha",
+      "sampleTopic": "شرح صدر ظرفیت درونی شنونده را برای پذیرفتن حقیقت گشوده می‌کند و شنود مؤثر از همین‌جا آغاز می‌شود.",
+      "usedCount": 51
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Innovation",
+      "sampleTopic": "سلاست فکر در فرایند خلاقیت یعنی توان تولید سریع شمار زیادی فکر متنوع دربارهٔ یک مسئله.",
+      "usedCount": 46
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Marketing",
+      "sampleTopic": "الگوهای رفتار خرید سازمانی و جایگاه عوامل اقتصادی در میان عوامل محیطی، سازمانی و بین‌فردی.",
+      "usedCount": 38
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Governmental_accounting",
+      "sampleTopic": "پرداخت‌های غیرقطعی از پیش‌پرداخت و علی‌الحساب و تنخواه گردان پرداخت ساخته می‌شوند و سفارش کالا و خدمات تأمین ا",
+      "usedCount": 34
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Simplex_algorithm",
+      "sampleTopic": "در جدول بهینه، متغیرهای اساسی و ضرایب ستون‌های غیراساسی از رابطهٔ <bdi>cB B⁻¹</bdi> و <bdi>B⁻¹b</bdi> بازسازی ",
+      "usedCount": 32
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Scientific_management",
+      "sampleTopic": "مکتب کلاسیک مدیریت (classical management) با مدیریت علمی تیلور پیوند دارد و بر اصول، گونه‌شناسی و یافتن یک بهت",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Performance_appraisal",
+      "sampleTopic": "خطای نماینده یعنی ارزیاب عملکرد فرد را با نمونه‌ای ذهنی از افراد مشابه یا تیپ مورد انتظار مقایسه می‌کند و شایس",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+      "sampleTopic": "احتمال شرطی اشتراک دو پیشامد را از حاصل‌ضرب احتمال شرطی در احتمال پیشامد شرط می‌دهد.",
+      "usedCount": 27
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Accounting_equation",
+      "sampleTopic": "فروش دارایی ثابت جریان نقد ورودی سرمایه‌گذاری است و سود فروش به‌خودی‌خود جریان نقد عملیاتی تازه‌ای نمی‌سازد.",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_ethics",
+      "sampleTopic": "احسان و انصاف در رفتار حاکم، گروه‌های مختلف جامعه را به هم نزدیک می‌کند و انسجام میان نخبگان و مردم عادی را می",
+      "usedCount": 26
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Public_finance",
+      "sampleTopic": "ریچارد ماسگریو سه وظیفهٔ اصلی مالیهٔ عمومی را تعریف کرد: تخصیص منابع، توزیع درآمد و تثبیت اقتصاد. این سه وظیفه",
+      "usedCount": 25
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Organizational_citizenship_behavior",
+      "sampleTopic": "از دیدگاه امام علی تأمین نیازهای معنوی و منزلتی مانند قدرشناسی انگیزهٔ عمل شجاعانه و خطرپذیری را پدید می‌آورد.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Islamic_philosophy",
+      "sampleTopic": "اصول موضوعه و مبادی تصدیقی به عنوان لایه بنیادین فلسفه علوم.",
+      "usedCount": 24
+    },
+    {
+      "url": "https://coin.wne.uw.edu.pl/gzakrzewski/materials/financeII/L12_capital_market_models_2020.html",
+      "sampleTopic": "در چارچوب CAPM بازده لازم هر دارایی از نرخ بدون ریسک به‌علاوهٔ بتا ضربدر صرف ریسک بازار به دست می‌آید. هر پرتف",
+      "usedCount": 23
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quran",
+      "sampleTopic": "موعظه شیوه‌ای قرآنی است که در آن حقیقت از راه نشان‌دادن آثار و عواقب عمل به مخاطب شناسانده می‌شود تا انگیزه حر",
+      "usedCount": 23
+    },
+    {
+      "url": "https://www.accountingcoach.com/adjusting-entries/explanation",
+      "sampleTopic": "بیمهٔ پرداخت‌شده که بخشی از آن به دوره‌های بعد مربوط است، دارایی است. اگر تمام آن به هزینه برود، دارایی و هزین",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Process_costing",
+      "sampleTopic": "بهایابی مرحله‌ای، بهای واحدهای ناتمام را با واحدهای معادل می‌سنجد. مواد در آغاز مرحله صد درصد کامل است، اما دس",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Inventory",
+      "sampleTopic": "نسبت سود ناخالص به بهای تمام‌شده، سود را بر هزینهٔ کالا می‌سنجد. با معلوم بودن سود و این نسبت، بهای تمام‌شده ب",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "sampleTopic": "مفهوم رویکرد سیستمی کاربرد هم‌زمان نظریهٔ عمومی سیستم‌ها و سایبرنتیک در مسائل صنعتی و اجتماعی است؛ مسئله به‌صو",
+      "usedCount": 21
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Modern_portfolio_theory",
+      "sampleTopic": "مطلوبیت میانگین و واریانس بازده مورد انتظار را می‌ستاید و واریانس را جریمه می‌کند؛ ضریب ریسک‌گریزی وزن جریمه ر",
+      "usedCount": 20
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Production_planning",
+      "sampleTopic": "نمودار گانت فعالیت‌ها را روی محور زمان نشان می‌دهد و از روش‌های شبکه‌ای ساده‌تر و قدیمی‌تر است.",
+      "usedCount": 19
+    },
+    {
+      "url": "https://theorem.ca/~csloss/publications/exam_9_notes/Exam+9+Notes+BKM+A2-A4.html",
+      "sampleTopic": "جریان نقد عملیاتی از سود خالص آغاز می‌شود و هزینه‌های غیرنقدی به آن افزوده می‌شوند، در حالی که افزایش دارایی ج",
+      "usedCount": 17
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+      "sampleTopic": "این پرسش کاربرد قاعدهٔ دستوری یا درک متن را می‌سنجد؛ واژهٔ <bdi>fundamental</bdi> به معنای بنیادی است و نزدیک‌",
+      "usedCount": 16
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Integer_programming",
+      "sampleTopic": "متغیرهای صفر و یک انتخاب یا عدم انتخاب را نشان می‌دهند. گزارهٔ «اگر پروژهٔ ۱ یا ۲ انتخاب شود پروژهٔ ۳ انتخاب ن",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Publishing",
+      "sampleTopic": "مفهوم هزینه‌های نشر بر تفکیک هزینهٔ ثابت آماده‌سازی از هزینهٔ متغیر چاپ استوار است؛ لیتوگرافی پیش از چاپ و برا",
+      "usedCount": 15
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Government_budget",
+      "sampleTopic": "ارتباط بودجهٔ دولت با حسابداری ملی از مسیر منابع و مصارف بودجه در درآمدها و هزینه‌های اقتصاد کشور دیده می‌شود.",
+      "usedCount": 14
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/5-3-elasticity-and-pricing",
+      "sampleTopic": "وقوع مالیات میان خریدار و فروشنده بر پایهٔ کشش نسبی تقاضا و عرضه تعیین می‌شود. هر طرفی که کمتر می‌تواند از معا",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partnership",
+      "sampleTopic": "در تصفیهٔ شرکت تضامنی، سود یا زیان تصفیه از واگذاری دارایی‌ها به ارزش توافق‌شده و تسویهٔ بدهی با تخفیف ساخته م",
+      "usedCount": 13
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+      "sampleTopic": "وقتی توزیع جامعه غیرنرمال است، برای ساخت بازهٔ اطمینان میانگین از نابرابری چبیشف استفاده می‌شود و ضریب پوشش از",
+      "usedCount": 13
+    },
+    {
+      "url": "https://www.epa.gov/ems/what-ems",
+      "sampleTopic": "موضوع متن سامانهٔ مدیریت زیست‌محیطی است که چارچوب کنترل عملیات برای دستیابی به اهداف زیست‌محیطی شرکت را توضیح ",
+      "usedCount": 12
+    },
+    {
+      "url": "https://openstax.org/books/principles-economics-3e/pages/7-3-costs-in-the-short-run",
+      "sampleTopic": "هزینهٔ ثابت متوسط، هزینهٔ ثابت کل تقسیم بر مقدار تولید است. در کوتاه‌مدت هزینهٔ ثابت کل تغییر نمی‌کند، پس با ب",
+      "usedCount": 12
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Product_life_cycle",
+      "sampleTopic": "پیشگامان نخستین عرضه‌کنندگان بازار نو هستند و با معرفی محصول یا ارزش تازه، خود مرحلهٔ گشایش بازار را پدید می‌آ",
+      "usedCount": 12
+    }
+  ]
+}
