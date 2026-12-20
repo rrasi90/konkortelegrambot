@@ -242,7 +242,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
               setActiveEpisodeId(null);
               setSelectedSubjectId(null);
             }}
-            className="cta-secondary min-h-[40px] px-3.5 text-xs font-bold inline-flex items-center gap-1.5"
+            className="cta-secondary min-h-[44px] px-3.5 text-xs font-bold inline-flex items-center gap-1.5"
           >
             <ChevronRight className="h-4 w-4" aria-hidden="true" />
             <span>بازگشت به پوشهٔ درس‌ها</span>
@@ -379,7 +379,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
             setPlaying(false);
             setActiveEpisodeId(null);
           }}
-          className="cta-secondary min-h-[40px] px-3.5 text-xs font-bold inline-flex items-center gap-1.5"
+          className="cta-secondary min-h-[44px] px-3.5 text-xs font-bold inline-flex items-center gap-1.5"
         >
           <ChevronRight className="h-4 w-4" aria-hidden="true" />
           <span>بازگشت به صوت‌های {currentSubject.title}</span>
@@ -463,7 +463,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
               )
             }
             iconPosition="start"
-            className="min-w-[148px] text-[var(--text)] disabled:opacity-55 disabled:cursor-not-allowed"
+            className="w-full sm:w-auto sm:min-w-[148px] text-[var(--text)] disabled:opacity-55 disabled:cursor-not-allowed"
           >
             {!hasPlayableAudio ? 'صوت آماده نیست' : playing ? 'مکث' : 'پخش'}
           </GlassButton>

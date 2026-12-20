@@ -11,6 +11,7 @@ mod practice_keys;
 mod questions;
 mod reminders;
 mod reports;
+mod selections;
 mod telegram;
 mod users;
 
@@ -145,6 +146,23 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         .route("/api/me", get(users::get_me))
         .route("/api/me/profile", put(users::update_profile))
         .route("/api/me/subjects", put(users::update_subjects))
+        .route(
+            "/api/exam-selection",
+            get(selections::get_exam_selection).put(selections::save_exam_selection),
+        )
+        .route(
+            "/api/course-selections",
+            get(selections::get_course_selections).put(selections::save_course_selections),
+        )
+        .route("/api/audio/episodes", get(selections::list_audio_episodes))
+        .route(
+            "/api/exam-simulation",
+            get(selections::list_exam_simulations),
+        )
+        .route(
+            "/api/exam-simulation/{id}",
+            get(selections::get_exam_simulation),
+        )
         .route("/api/subjects", get(questions::list_subjects))
         .route("/api/majors", get(questions::list_majors))
         .route("/api/catalog", get(questions::list_catalog))

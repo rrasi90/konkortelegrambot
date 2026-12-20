@@ -40,6 +40,7 @@ import {
   syncTelegramBackButton,
   setTelegramClosingConfirmation,
   parseTelegramStartParam,
+  getTelegramUserInfo,
   saveStateToTelegramStorage,
   loadStateFromTelegramStorage,
   loadLatestStateFromTelegramStorage,
@@ -58,7 +59,11 @@ import { getSubjectById } from './data/catalog';
 import { selectAdaptiveQueue, type AdaptiveCandidate } from '@ael/engine';
 import { StudyPreferencesView } from './components/StudyPreferencesView';
 import { CourseSelectionCard } from './components/CourseSelectionCard';
-import { readCourseSelectionCache, syncCourseSelection } from './lib/learningProfile';
+import {
+  readCourseSelectionCache,
+  retryPendingCourseSelection,
+  syncCourseSelection,
+} from './lib/learningProfile';
 import { loadStudySettings, saveStudySettings } from './utils/studySettings';
 import { saveReminderRemote } from './lib/feedbackApi';
 import { TodayDecisionView } from './components/TodayDecisionView';
@@ -239,6 +244,10 @@ export default function App() {
   const onboardLevel = onboarding?.level ?? null;
   const [isBotSimulatorOpen, setIsBotSimulatorOpen] = useState<boolean>(false);
   const [isTmaMobileFrame, setIsTmaMobileFrame] = useState<boolean>(false);
+  const [avatarFailed, setAvatarFailed] = useState<boolean>(false);
+  const telegramUser = useMemo(() => getTelegramUserInfo(), []);
+  const avatarUrl = telegramUser.photo_url && !avatarFailed ? telegramUser.photo_url : null;
+  const avatarInitial = (telegramUser.first_name || 'م').trim().charAt(0) || 'م';
   const [isNightQuizMode, setIsNightQuizMode] = useState<boolean>(false);
   const [mistakeEntries, setMistakeEntries] = useState<MistakeEntry[]>(() =>
     loadMistakeNotebook()
@@ -343,6 +352,20 @@ export default function App() {
       window.removeEventListener('ael:flashcard-schedule-changed', refreshDue);
       window.removeEventListener(USER_FLASHCARDS_EVENT, refreshDue);
       window.removeEventListener('storage', refreshDue);
+    };
+  }, []);
+
+  // ۳.۴ بازپخش انتخاب درس‌هایی که قبلاً روی دستگاه ذخیره شده و سرور ندیده است.
+  useEffect(() => {
+    let cancelled = false;
+    void retryPendingCourseSelection().then((ok) => {
+      if (cancelled || !ok) return;
+      void fetchLearnerScope().then((scope) => {
+        if (!cancelled && scope) setLearnerScope(scope);
+      });
+    });
+    return () => {
+      cancelled = true;
     };
   }, []);
 
@@ -1104,7 +1127,31 @@ export default function App() {
       {/* نوار بالای یکپارچه: بازگشت + نام صفحه + پیوستگی + تم + تنظیمات */}
       <header className="ael-header w-full">
         <div className="ael-topbar">
-          <div className="flex min-w-0 flex-1 items-center gap-2.5">
+          <button
+            type="button"
+            onClick={() => {
+              tmaHaptic.selection();
+              setResetArmed(false);
+              setIsSettingsOpen(true);
+            }}
+            className="ael-avatar-btn"
+            aria-label="پروفایل و تنظیمات"
+            title={telegramUser.first_name ? `${telegramUser.first_name} — پروفایل و تنظیمات` : 'پروفایل و تنظیمات'}
+          >
+            {avatarUrl ? (
+              <img
+                src={avatarUrl}
+                alt=""
+                className="h-full w-full object-cover"
+                referrerPolicy="no-referrer"
+                onError={() => setAvatarFailed(true)}
+              />
+            ) : (
+              <span aria-hidden="true">{avatarInitial}</span>
+            )}
+          </button>
+
+          <div className="flex min-w-0 flex-1 items-center gap-2">
             {activeTab !== 'home' ? (
               <button
                 type="button"
@@ -1116,11 +1163,12 @@ export default function App() {
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
               </button>
             ) : (
-              <span className="ael-brand-mark" aria-hidden="true">م</span>
+              <span className="ael-brand-mark hidden sm:inline-flex" aria-hidden="true">م</span>
             )}
             <div className="min-w-0 flex-1">
               <div className="truncate text-xs text-[var(--text-3)]">
                 {greeting}
+                {telegramUser.first_name ? `، ${telegramUser.first_name}` : ''}
               </div>
               <div className="truncate text-sm font-extrabold text-[var(--text)]">
                 {SHELL_TAB_TITLES[activeTab]}
@@ -1128,7 +1176,7 @@ export default function App() {
             </div>
           </div>
 
-          <div className="flex shrink-0 items-center gap-1.5">
+          <div className="flex shrink-0 items-center gap-1">
             <button
               type="button"
               onClick={() => {

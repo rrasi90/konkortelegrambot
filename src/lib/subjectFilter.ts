@@ -16,9 +16,31 @@ const SUBJECT_TO_SECTIONS: Record<string, KonkorCourseSectionId[]> = {
   economics: ['economics'],
   or_production: ['operations_research', 'production'],
   marketing: ['marketing'],
-  financial_management: ['financial_management', 'investment_risk', 'accounting'],
+  financial_management: ['financial_management', 'investment_risk', 'accounting', 'public_finance'],
   research_methodology: ['phd_specialized'],
 };
+
+/**
+ * درس‌های انتخابی کاربر که هیچ بخش آزمون سالانه‌ای در کاتالوگ فعلی ندارند.
+ * برای نمایش صادقانهٔ پوشش به‌جای پنهان‌کردن بی‌صدا.
+ */
+export function getUncoveredSubjectsForSections(
+  selectedSubjectIds: string[],
+  availableSectionIds: Iterable<string>,
+): string[] {
+  if (!selectedSubjectIds || selectedSubjectIds.length === 0) return [];
+  const available = new Set(availableSectionIds);
+  const uncovered: string[] = [];
+  for (const id of selectedSubjectIds) {
+    const mapped = SUBJECT_TO_SECTIONS[id] ?? [];
+    const hasCoverage = mapped.some((sectionId) => available.has(sectionId));
+    if (!hasCoverage) {
+      const subject = getSubjectById(id);
+      uncovered.push(subject?.shortTitleFa ?? subject?.titleFa ?? id);
+    }
+  }
+  return uncovered;
+}
 
 export function getAllowedSectionIds(selectedSubjectIds: string[]): Set<KonkorCourseSectionId> | null {
   if (!selectedSubjectIds || selectedSubjectIds.length === 0) return null;

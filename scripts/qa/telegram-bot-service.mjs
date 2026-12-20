@@ -13,7 +13,7 @@ if (!BOT_TOKEN) {
 }
 // مینی‌اپ باید از دامنهٔ Worker سرو شود: تصحیح سمت سرور (R-036) از مسیرهای نسبی
 // /api استفاده می‌کند و فقط هم‌مبأ با Worker کار می‌کند. Pages تعطیل است (پلن ریپو).
-const APP_URL = process.env.APP_URL || 'https://adaptive-exam-worker.ael-worker.workers.dev';
+const APP_URL = process.env.APP_URL || 'https://konkortelegrambot.go.altare.global';
 const API_BASE = `https://api.telegram.org/bot${BOT_TOKEN}`;
 
 async function tg(method, body = {}) {

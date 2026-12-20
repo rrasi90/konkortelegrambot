@@ -1274,7 +1274,7 @@ export const SkillTreeGraph: React.FC<SkillTreeGraphProps> = ({
               tmaHaptic.impact('light');
               onOpenLessonNode(selectedNode.id);
             }}
-            className="min-h-[42px] w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors duration-200 shadow-xs cursor-pointer"
+            className="min-h-[44px] w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors duration-200 shadow-xs cursor-pointer"
           >
             <BookOpen className="w-4 h-4" />
             <span>۱. مطالعه درسنامه گام‌به‌گام و ثبت امتیاز ۱ تا ۵</span>
@@ -1286,7 +1286,7 @@ export const SkillTreeGraph: React.FC<SkillTreeGraphProps> = ({
               tmaHaptic.impact('medium');
               onStartPracticeNode(selectedNode.id, 'practice');
             }}
-            className="min-h-[42px] w-full py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-900 dark:text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors duration-200 cursor-pointer"
+            className="min-h-[44px] w-full py-2.5 px-4 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-900 dark:text-white font-bold text-xs flex items-center justify-center gap-2 transition-colors duration-200 cursor-pointer"
           >
             <Play className="w-4 h-4 text-blue-500" />
             <span>۲. شروع تمرین و حل تست استاندارد (Start Practice)</span>

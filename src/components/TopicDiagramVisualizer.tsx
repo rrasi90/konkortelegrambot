@@ -35,7 +35,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
           <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-normal">مدیریت اسلامی مقیمی</span>
         </div>
         <div className="w-full overflow-x-auto py-1">
-          <svg viewBox="0 0 560 230" className="w-full min-w-[420px] h-auto select-none">
+          <svg viewBox="0 0 560 230" className="w-full min-w-0 h-auto select-none">
             <rect x="120" y="8" width="320" height="38" rx="8" fill="#0d9488" fillOpacity="0.16" stroke="#0d9488" strokeWidth="1.5" />
             <text x="280" y="26" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-teal-900 dark:text-teal-200">مدیریت اسلامی</text>
             <text x="280" y="40" textAnchor="middle" fill="currentColor" className="text-[9px] text-slate-500 dark:text-slate-400">هدف: تعالی انسان و آبادانی با امانت‌داری</text>
@@ -85,7 +85,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
           <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-normal">کنترل اسلامی</span>
         </div>
         <div className="w-full overflow-x-auto py-1">
-          <svg viewBox="0 0 560 200" className="w-full min-w-[420px] h-auto select-none">
+          <svg viewBox="0 0 560 200" className="w-full min-w-0 h-auto select-none">
             <rect x="300" y="20" width="240" height="120" rx="8" fill="#10b981" fillOpacity="0.14" stroke="#10b981" strokeWidth="1.5" />
             <text x="420" y="42" textAnchor="middle" fill="currentColor" className="text-[11px] font-bold text-emerald-900 dark:text-emerald-200">نظارت درونی</text>
             <text x="420" y="64" textAnchor="middle" fill="currentColor" className="text-[10px] text-slate-600 dark:text-slate-300">تقوا و محاسبهٔ نفس</text>
@@ -119,7 +119,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
           <span className="text-[10px] text-blue-600 dark:text-blue-400 font-normal">منبع پرتکرار کنکور</span>
         </div>
         <div className="w-full overflow-x-auto py-1">
-          <svg viewBox="0 0 700 240" className="w-full min-w-[500px] h-auto select-none">
+          <svg viewBox="0 0 700 240" className="w-full min-w-0 h-auto select-none">
             {/* Background & Margin wedge */}
             <path d="M 30,20 L 590,20 L 670,120 L 590,220 L 30,220 Z" fill="currentColor" className="text-slate-100 dark:text-slate-800/60" stroke="#0d9488" strokeWidth="1.5" />
             <path d="M 590,20 L 670,120 L 590,220 Z" fill="#0d9488" fillOpacity="0.2" stroke="#0d9488" strokeWidth="1.5" />
@@ -174,7 +174,7 @@ export const TopicDiagramVisualizer: React.FC<TopicDiagramVisualizerProps> = ({
           <span className="text-[10px] text-rose-600 dark:text-rose-400 font-normal">تحلیل جذابیت صنعت</span>
         </div>
         <div className="w-full overflow-x-auto py-1">
-          <svg viewBox="0 0 540 280" className="w-full min-w-[420px] h-auto select-none">
+          <svg viewBox="0 0 540 280" className="w-full min-w-0 h-auto select-none">
             {/* Center: Rivalry */}
             <rect x="180" y="100" width="180" height="80" rx="10" fill="#f43f5e" fillOpacity="0.18" stroke="#f43f5e" strokeWidth="2" />
             <text x="270" y="135" textAnchor="middle" fill="currentColor" className="text-xs font-bold text-rose-900 dark:text-rose-100">شدت رقابت بین رقبا</text>

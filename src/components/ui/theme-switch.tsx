@@ -84,9 +84,14 @@ const THEME_SWITCH_CSS = `
   --transition: .5s cubic-bezier(0, -0.02, 0.4, 1.25);
   --circle-transition: .3s cubic-bezier(0, -0.02, 0.35, 1.17);
   position: relative;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
   flex-shrink: 0;
   line-height: 0;
+  cursor: pointer;
 }
 
 .theme-switch,

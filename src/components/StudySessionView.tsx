@@ -533,7 +533,13 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             {ccReveal !== null && (
               <div className="text-xs text-[var(--text-2)] pt-2 border-t border-[var(--border)]">
                 <span className="font-bold text-[var(--success)]">توضیح: </span>
-                <MathText text={ccReveal?.explanation ?? ''} />
+                {ccReveal?.explanation && ccReveal.explanation.trim().length > 0 ? (
+                  <MathText text={ccReveal.explanation} />
+                ) : (
+                  <span className="text-[var(--text-3)]">
+                    توضیح تشریحی برای این سؤال ثبت نشده است؛ گزینهٔ صحیح سمت سرور تأیید شد.
+                  </span>
+                )}
               </div>
             )}
           </div>
@@ -543,7 +549,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               <Star className="w-4 h-4 text-[var(--attention)] fill-[var(--attention)]" />
               <span>میزان تسلط خود بر این درسنامه را ثبت کنید:</span>
             </h4>
-            <div className="grid grid-cols-5 gap-1.5 sm:gap-2">
+            <div className="grid grid-cols-3 gap-1.5 sm:grid-cols-5 sm:gap-2">
               {([1, 2, 3, 4, 5] as const).map((r) => (
                 <button
                   key={r}
@@ -553,14 +559,14 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                     const msg = onRateLessonInSession(node.id, r);
                     setLessonRatingMsg(msg);
                   }}
-                  className={`py-2 px-2 rounded-2xl text-xs font-bold transition-all cursor-pointer ${
+                  className={`min-h-[52px] py-2 px-2 rounded-2xl text-sm font-bold transition-all cursor-pointer ${
                     lessonRatingChosen === r
                       ? 'bg-[var(--brand)] text-[var(--brand-ink)] shadow-sm'
                       : 'glass-subcard text-[var(--text)]'
                   }`}
                 >
                   <div>{r} از ۵</div>
-                  <div className="text-[10px] font-normal opacity-80 mt-0.5">
+                  <div className="text-xs font-normal opacity-80 mt-0.5">
                     {r === 1
                       ? 'نیاز به مرور'
                       : r === 2
@@ -586,7 +592,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               type="button"
               disabled={lessonRatingChosen === null}
               onClick={handleNextCard}
-              className="min-h-[42px] px-6 rounded-full bg-[var(--brand)] disabled:opacity-40 text-[var(--brand-ink)] text-xs font-bold shadow-md transition-all cursor-pointer"
+              className="min-h-[44px] px-6 rounded-full bg-[var(--brand)] disabled:opacity-40 text-[var(--brand-ink)] text-sm font-bold shadow-md transition-all cursor-pointer"
             >
               ادامه به گام بعدی ←
             </button>

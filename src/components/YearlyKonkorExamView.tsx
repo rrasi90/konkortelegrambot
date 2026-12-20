@@ -18,7 +18,7 @@ import { MISTAKE_ERROR_LABELS, type MistakeErrorType } from '../utils/mistakeNot
 import { toFaDigits } from '../utils/persianDigits';
 import { AnswerSheet } from './AnswerSheet';
 import { isFlagEnabled } from '../lib/flags';
-import { isSectionAllowedBySubjects } from '../lib/subjectFilter';
+import { isSectionAllowedBySubjects, getUncoveredSubjectsForSections } from '../lib/subjectFilter';
 import { PRACTICE_MODE_LABELS, practiceModeFromView } from '../lib/practiceModes';
 import {
   EXAM_SESSION_STATUS_LABELS,
@@ -414,6 +414,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
               courseIds.includes(section.id) &&
               isSectionAllowedBySubjects(section.id, selectedSubjectIds)
           );
+    const uncoveredSubjects = getUncoveredSubjectsForSections(selectedSubjectIds, courseIds);
     return (
       <div className="space-y-4 pb-20">
         <SectionHeader title="کنکورهای سالانه" accent="var(--ael-accent-blue)" />
@@ -423,10 +424,14 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
         {courseSections.length === 0 ? (
           <div className="glass p-6 text-center space-y-2">
             <div className="text-sm font-bold text-[var(--text)]">
-              هنوز درسی انتخاب نشده است
+              {selectedSubjectIds.length === 0
+                ? 'هنوز درسی انتخاب نشده است'
+                : 'برای درس‌های انتخابی شما کنکور سالانه‌ای ثبت نشده است'}
             </div>
             <p className="text-xs leading-6 text-[var(--text-2)]">
-              برای دیدن کنکورهای سالانه، از بخش تنظیمات (بالای صفحه) درس‌های خود را انتخاب کنید.
+              {selectedSubjectIds.length === 0
+                ? 'برای دیدن کنکورهای سالانه، از بخش تنظیمات (بالای صفحه) درس‌های خود را انتخاب کنید.'
+                : 'در بانک فعلی برای این درس‌ها دفترچهٔ آزمون سالانه‌ای موجود نیست. از بخش تنظیمات می‌توانید درس‌های دیگری هم انتخاب کنید.'}
             </p>
           </div>
         ) : (
@@ -467,6 +472,12 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                 </button>
               );
             })}
+          </div>
+        )}
+        {selectedSubjectIds.length > 0 && uncoveredSubjects.length > 0 && (
+          <div className="glass p-3.5 text-xs leading-6 text-[var(--text-2)]">
+            برای این درس‌های انتخابی در بانک فعلی دفترچهٔ آزمون سالانه ثبت نشده است:{' '}
+            <span className="font-bold text-[var(--text)]">{uncoveredSubjects.join('، ')}</span>
           </div>
         )}
       </div>
@@ -586,11 +597,62 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
           <button
             type="button"
             onClick={() => setIsTimerRunning((running) => !running)}
-            className="cta-secondary min-h-[40px] px-3.5 text-xs font-bold"
+            className="cta-secondary min-h-[44px] px-3.5 text-xs font-bold"
           >
             {isTimerRunning ? 'توقف تایمر' : 'شروع تایمر'}
           </button>
         </div>
+      </div>
+      <div className="glass p-3.5 space-y-2">
+        <button
+          type="button"
+          onClick={() => {
+            const next = !historyOpen;
+            setHistoryOpen(next);
+            if (next && history === null && !historyBusy) void refreshHistory();
+          }}
+          className="min-h-[44px] w-full flex items-center justify-between gap-2 text-xs font-bold text-[var(--text)] cursor-pointer"
+        >
+          <span>تاریخچهٔ آزمون‌های من</span>
+          {historyOpen ? (
+            <ChevronUp className="w-4 h-4 text-[var(--text-2)]" aria-hidden="true" />
+          ) : (
+            <ChevronDown className="w-4 h-4 text-[var(--text-2)]" aria-hidden="true" />
+          )}
+        </button>
+        {historyOpen && (
+          <div className="space-y-2">
+            {historyBusy && history === null ? (
+              <div className="text-xs text-[var(--text-2)]">در حال بارگذاری…</div>
+            ) : history && history.length > 0 ? (
+              history.map((session) => (
+                <div
+                  key={session.id}
+                  className="glass-subcard flex flex-wrap items-center justify-between gap-2 p-2.5 text-xs"
+                >
+                  <span className="text-[var(--text)]">
+                    کنکور {toFaDigits(session.examYear)} ·{' '}
+                    {EXAM_SESSION_STATUS_LABELS[session.status] ?? session.status}
+                  </span>
+                  {session.resumable && (
+                    <button
+                      type="button"
+                      onClick={() => void resumeSession(session.id)}
+                      disabled={historyBusy}
+                      className="cta-secondary min-h-[44px] px-3 text-xs font-bold"
+                    >
+                      ادامهٔ جلسه
+                    </button>
+                  )}
+                </div>
+              ))
+            ) : (
+              <div className="text-xs leading-6 text-[var(--text-2)]">
+                هنوز جلسهٔ ذخیره‌شده‌ای وجود ندارد. جلسه‌های شبیه‌سازی‌شده از بخش آزمون‌ساز اینجا نمایش داده می‌شوند.
+              </div>
+            )}
+          </div>
+        )}
       </div>
       {gradingNotice && (
         <div className="glass p-3.5 text-xs text-[var(--attention)] ring-1 ring-[var(--attention-border)]">
@@ -863,7 +925,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                       [currentQuestion.id]: !prev[currentQuestion.id],
                     }))
                   }
-                  className="cta-secondary min-h-[40px] px-4 text-xs font-bold"
+                  className="cta-secondary min-h-[44px] px-4 text-xs font-bold"
                 >
                   {revealedQuestions[currentQuestion.id]
                     ? 'پنهان کردن پاسخ تشریحی'
@@ -888,7 +950,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                   type="button"
                   disabled={activeQuestionIndex === 0}
                   onClick={() => setActiveQuestionIndex((i) => Math.max(0, i - 1))}
-                  className="cta-secondary min-h-[40px] px-4 text-xs font-bold disabled:opacity-40"
+                  className="cta-secondary min-h-[44px] px-4 text-xs font-bold disabled:opacity-40"
                 >
                   سؤال قبلی
                 </button>
@@ -900,7 +962,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                       Math.min(yearQuestions.length - 1, i + 1)
                     )
                   }
-                  className="min-h-[40px] rounded-full bg-[var(--brand)] px-4 text-xs font-bold text-[var(--brand-ink)] shadow-md transition-transform hover:brightness-105 active:scale-[0.97] disabled:opacity-40 cursor-pointer"
+                  className="min-h-[44px] rounded-full bg-[var(--brand)] px-4 text-xs font-bold text-[var(--brand-ink)] shadow-md transition-transform hover:brightness-105 active:scale-[0.97] disabled:opacity-40 cursor-pointer"
                 >
                   سؤال بعدی در دفترچه ←
                 </button>
@@ -936,7 +998,13 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                           </span>
                         </div>
                         <div className="text-sm text-[var(--text)] leading-7 whitespace-pre-line">
-                          <MathText text={serverReveal.explanation} />
+                          {serverReveal.explanation && serverReveal.explanation.trim().length > 0 ? (
+                            <MathText text={serverReveal.explanation} />
+                          ) : (
+                            <span className="text-[var(--text-2)]">
+                              توضیح تشریحی برای این سؤال ثبت نشده است؛ کلید سرور نمایش داده می‌شود.
+                            </span>
+                          )}
                         </div>
                       </div>
 
@@ -1050,7 +1118,13 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                           : `پاسخ تشریحی کامل (گزینه ${activeReveal.correctOption + 1}):`}
                       </div>
                       <div className="text-[var(--text)] leading-7 whitespace-pre-line">
-                        <MathText text={activeReveal.explanation} />
+                        {activeReveal.explanation && activeReveal.explanation.trim().length > 0 ? (
+                          <MathText text={activeReveal.explanation} />
+                        ) : (
+                          <span className="text-[var(--text-2)]">
+                            توضیح تشریحی برای این سؤال ثبت نشده است؛ کلید سرور نمایش داده می‌شود.
+                          </span>
+                        )}
                       </div>
                       {activeReveal.trapNote && (
                         <div className="pt-2.5 border-t border-[var(--border)] text-[var(--attention)]">
@@ -1131,7 +1205,14 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                 <div className="pt-2 border-t border-[var(--border)] text-[var(--text-2)] leading-6">
                   {activeReveal ? (
                     <>
-                      <strong className="text-[var(--text)]">پاسخ تشریحی:</strong> <MathText text={activeReveal.explanation} />
+                      <strong className="text-[var(--text)]">پاسخ تشریحی:</strong>{' '}
+                      {activeReveal.explanation && activeReveal.explanation.trim().length > 0 ? (
+                        <MathText text={activeReveal.explanation} />
+                      ) : (
+                        <span className="text-[var(--text-3)]">
+                          توضیح تشریحی برای این سؤال ثبت نشده است؛ کلید سرور نمایش داده می‌شود.
+                        </span>
+                      )}
                     </>
                   ) : (
                     <span className="text-[var(--text-3)]">کلید و تشریح پس از تأیید سمت سرور نمایش داده می‌شود.</span>

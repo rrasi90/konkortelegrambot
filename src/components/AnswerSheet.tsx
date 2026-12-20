@@ -85,7 +85,7 @@ export const AnswerSheet: React.FC<AnswerSheetProps> = ({
         </button>
       </div>
 
-      <div className="grid max-h-[320px] grid-cols-5 gap-1.5 overflow-y-auto sm:grid-cols-6">
+      <div className="grid max-h-[320px] grid-cols-4 gap-1.5 overflow-y-auto sm:grid-cols-6">
         {rows.map((row, index) => {
           const answer = answers[row.questionId];
           const serverKey = correctOptions[row.questionId];

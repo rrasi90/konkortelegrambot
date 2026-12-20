@@ -241,47 +241,72 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-2);
-  padding: 5px var(--space-3);
+  gap: 6px;
+  min-height: 56px;
+  padding: 6px var(--space-3);
   max-width: 960px;
   margin-inline: auto;
   width: 100%;
 }
 
 .ael-brand-mark {
-  width: 28px;
-  height: 28px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-sm);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 15px;
+  font-size: 16px;
   color: var(--brand-ink);
   background-color: var(--brand);
   flex-shrink: 0;
 }
 
-.ael-avatar {
-  width: 36px;
-  height: 36px;
+.ael-avatar,
+.ael-avatar-btn {
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-sm);
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   font-weight: 800;
-  font-size: 15px;
+  font-size: 18px;
   color: var(--brand-ink);
   background-color: var(--brand);
   flex-shrink: 0;
+}
+
+.ael-avatar-btn {
+  overflow: hidden;
+  padding: 0;
+  border: 2px solid var(--brand-border, var(--glass-border));
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.ael-avatar-btn:hover {
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+
+.ael-avatar-btn:active {
+  transform: scale(0.96);
+}
+
+.ael-avatar-btn:focus-visible,
+.ael-icon-btn:focus-visible,
+.ael-rank-pill:focus-visible {
+  outline: 2px solid var(--focus-ring, var(--brand));
+  outline-offset: 2px;
 }
 
 .ael-rank-pill {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  min-height: 26px;
-  padding: 2px 8px;
+  min-height: 44px;
+  padding: 0 12px;
   border-radius: var(--radius-pill);
   font-size: var(--fs-micro);
   font-weight: 700;
@@ -289,11 +314,12 @@
   background: var(--attention-soft);
   border: 1px solid var(--attention-border);
   white-space: nowrap;
+  cursor: pointer;
 }
 
 .ael-icon-btn {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   border-radius: var(--radius-sm);
   display: inline-flex;
   align-items: center;
@@ -303,6 +329,15 @@
   border: 1px solid var(--glass-border);
   transition: color 0.12s ease, background-color 0.12s ease, transform 0.12s ease;
   flex-shrink: 0;
+}
+
+@media (max-width: 440px) {
+  .ael-rank-pill {
+    display: none;
+  }
+  .ael-topbar {
+    padding-inline: 10px;
+  }
 }
 
 .ael-icon-btn:hover {

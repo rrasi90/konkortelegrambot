@@ -131,7 +131,7 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
 
       {entries.length > 0 && (
         <div className="panel p-3 flex flex-wrap items-center gap-2">
-          <div className="relative flex-1 min-w-[180px]">
+          <div className="relative min-w-0 flex-1 basis-full sm:basis-auto sm:min-w-[180px]">
             <Search className="w-4 h-4 text-slate-400 absolute right-3 top-1/2 -translate-y-1/2" />
             <input
               value={search}
@@ -141,7 +141,7 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
             />
           </div>
 
-          <div className="min-w-[140px]">
+          <div className="w-full sm:w-auto sm:min-w-[140px]">
             <GlassSelect
               ariaLabel="فیلتر درس"
               size="sm"
@@ -178,7 +178,7 @@ export const MistakeNotebookView: React.FC<MistakeNotebookViewProps> = ({
             <button
               type="button"
               onClick={onClearResolved}
-              className="px-2.5 py-2 rounded-[var(--card-radius-sm)] text-[11px] font-bold text-slate-500 hover:text-rose-500 border border-[var(--card-outline)] transition-colors cursor-pointer"
+              className="min-h-[44px] px-3 py-2 rounded-[var(--card-radius-sm)] text-xs font-bold text-slate-500 hover:text-rose-500 border border-[var(--card-outline)] transition-colors cursor-pointer"
             >
               پاک‌سازی یادگرفته‌ها
             </button>

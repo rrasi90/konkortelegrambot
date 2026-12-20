@@ -553,7 +553,7 @@ export const FlashcardStudyView: React.FC<{
         <button
           type="button"
           onClick={() => setSelectedCourse(null)}
-          className="inline-flex min-h-[40px] items-center gap-1 rounded-[var(--radius-pill)] border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-bold text-[var(--text)] cursor-pointer hover:bg-[var(--surface-2)]"
+          className="inline-flex min-h-[44px] items-center gap-1 rounded-[var(--radius-pill)] border border-[var(--border)] bg-[var(--surface)] px-3 text-xs font-bold text-[var(--text)] cursor-pointer hover:bg-[var(--surface-2)]"
         >
           <ChevronRight className="h-4 w-4" aria-hidden="true" />
           پوشهٔ درس‌ها
