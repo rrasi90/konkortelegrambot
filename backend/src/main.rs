@@ -1,3 +1,4 @@
+mod admin;
 mod auth;
 mod common;
 mod config;
@@ -7,6 +8,7 @@ mod flashcards;
 mod fsrs;
 mod importer;
 mod questions;
+mod reminders;
 mod reports;
 mod telegram;
 mod users;
@@ -151,6 +153,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         .route("/api/health", get(health))
         .route("/api/telegram/webhook", post(telegram::handle_webhook))
         .route("/api/auth/telegram", post(users::auth_telegram))
+        .route("/api/auth/demo", post(users::auth_demo))
         .route("/api/me", get(users::get_me))
         .route("/api/me/profile", put(users::update_profile))
         .route("/api/me/subjects", put(users::update_subjects))
@@ -164,6 +167,44 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         .route("/api/flashcards", get(flashcards::list_flashcards))
         .route("/api/flashcards/{id}/review", post(flashcards::review_flashcard))
         .route("/api/reports", post(reports::create_report))
+        .route("/api/feedback", post(reports::create_feedback))
+        .route(
+            "/api/reminders",
+            get(reminders::get_reminder).put(reminders::save_reminder),
+        )
+        .route("/api/reminders/test", post(reminders::test_reminder))
+        .route("/api/admin/me", get(admin::me))
+        .route("/api/admin/stats", get(admin::stats))
+        .route("/api/admin/content-reports", get(admin::list_reports))
+        .route("/api/admin/reports", get(admin::list_reports))
+        .route(
+            "/api/admin/reports/{id}/messages",
+            get(admin::list_report_messages),
+        )
+        .route(
+            "/api/admin/reports/{id}/reply",
+            post(admin::reply_to_report),
+        )
+        .route(
+            "/api/admin/reports/{id}/status",
+            post(admin::update_report_status),
+        )
+        .route(
+            "/api/admin/telegram-messages",
+            get(admin::list_telegram_messages),
+        )
+        .route(
+            "/api/admin/settings",
+            get(admin::get_settings).put(admin::update_settings),
+        )
+        .route(
+            "/api/admin/telegram/webhook-info",
+            get(admin::telegram_webhook_info),
+        )
+        .route(
+            "/api/admin/telegram/webhook/set",
+            post(admin::set_telegram_webhook),
+        )
         .with_state(state);
 
     let app = if has_static {

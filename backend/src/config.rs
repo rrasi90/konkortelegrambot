@@ -12,6 +12,8 @@ pub struct AppConfig {
     pub session_secret: String,
     pub static_dir: String,
     pub allow_demo_auth: bool,
+    pub admin_telegram_ids: Vec<i64>,
+    pub admin_api_token: Option<String>,
 }
 
 impl AppConfig {
@@ -76,6 +78,18 @@ impl AppConfig {
             .unwrap_or(false)
             && app_env != "production";
 
+        let admin_telegram_ids: Vec<i64> = env::var("ADMIN_TELEGRAM_IDS")
+            .unwrap_or_default()
+            .split(|c: char| c == ',' || c == ';' || c.is_whitespace())
+            .filter_map(|part| part.trim().parse::<i64>().ok())
+            .filter(|id| *id > 0)
+            .collect();
+
+        let admin_api_token = env::var("ADMIN_API_TOKEN")
+            .ok()
+            .map(|v| v.trim().to_string())
+            .filter(|v| v.len() >= 16);
+
         Ok(Self {
             app_env,
             port,
@@ -87,6 +101,8 @@ impl AppConfig {
             session_secret,
             static_dir,
             allow_demo_auth,
+            admin_telegram_ids,
+            admin_api_token,
         })
     }
 }

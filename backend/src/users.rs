@@ -69,8 +69,74 @@ pub async fn auth_telegram(
 
     sqlx::query(
         r#"
-        INSERT INTO user_settings (user_id)
-        VALUES ($1)
+        INSERT INTO user_settings (user_id, daily_goal_questions, daily_goal_cards)
+        VALUES (
+            $1,
+            COALESCE((SELECT (value #>> '{}')::int FROM app_settings WHERE key = 'default_daily_goal_questions'), 20),
+            COALESCE((SELECT (value #>> '{}')::int FROM app_settings WHERE key = 'default_daily_goal_cards'), 15)
+        )
+        ON CONFLICT (user_id) DO NOTHING
+        "#,
+    )
+    .bind(user.id)
+    .execute(&state.pool)
+    .await?;
+
+    let claims = SessionClaims {
+        uid: user.id,
+        tgid: user.telegram_user_id,
+        exp: Utc::now().timestamp() + 7 * 86_400,
+    };
+    let token = issue_session_token(&claims, &state.config.session_secret)?;
+
+    Ok(Json(json!({
+        "ok": true,
+        "token": token,
+        "user": user
+    })))
+}
+
+#[derive(Debug, Deserialize)]
+pub struct TelegramDemoRequest {
+    #[serde(rename = "deviceLabel")]
+    pub device_label: Option<String>,
+}
+
+/// Local-only demo login used by the Mini App when opened outside Telegram.
+/// Disabled unless `ALLOW_DEMO_AUTH=1` and the environment is not production.
+pub async fn auth_demo(
+    State(state): State<Arc<AppState>>,
+    Json(_payload): Json<TelegramDemoRequest>,
+) -> Result<Json<Value>, AppError> {
+    if !state.config.allow_demo_auth {
+        return Err(AppError::Forbidden(
+            "ورود آزمایشی در این محیط فعال نیست".into(),
+        ));
+    }
+
+    let demo_tg_id: i64 = 900_000_000_001;
+    let user = sqlx::query_as::<_, UserRow>(
+        r#"
+        INSERT INTO users (id, telegram_user_id, username, first_name, language_code)
+        VALUES ($1, $2, 'demo_browser', 'کاربر آزمایشی', 'fa')
+        ON CONFLICT (telegram_user_id) DO UPDATE SET
+            updated_at = NOW()
+        RETURNING id, telegram_user_id, username, first_name, last_name, level_id, major_id, status
+        "#,
+    )
+    .bind(Uuid::new_v4())
+    .bind(demo_tg_id)
+    .fetch_one(&state.pool)
+    .await?;
+
+    sqlx::query(
+        r#"
+        INSERT INTO user_settings (user_id, daily_goal_questions, daily_goal_cards)
+        VALUES (
+            $1,
+            COALESCE((SELECT (value #>> '{}')::int FROM app_settings WHERE key = 'default_daily_goal_questions'), 20),
+            COALESCE((SELECT (value #>> '{}')::int FROM app_settings WHERE key = 'default_daily_goal_cards'), 15)
+        )
         ON CONFLICT (user_id) DO NOTHING
         "#,
     )

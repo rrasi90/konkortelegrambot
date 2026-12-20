@@ -54,3 +54,108 @@ pub async fn create_report(
 
     Ok((StatusCode::CREATED, Json(json!({ "ok": true, "id": id }))))
 }
+
+#[derive(Debug, Deserialize)]
+pub struct CreateFeedbackRequest {
+    pub category: Option<String>,
+    pub body: Option<String>,
+    #[serde(rename = "relatedEntityType")]
+    pub related_entity_type: Option<String>,
+    #[serde(rename = "relatedEntityId")]
+    pub related_entity_id: Option<String>,
+}
+
+const FEEDBACK_CATEGORIES: &[&str] = &[
+    "general",
+    "question_report",
+    "content_issue",
+    "technical",
+    "suggestion",
+];
+
+/// `POST /api/feedback` — Mini App «اعلام مشکل» and «پیام به ادمین».
+/// Persists a feedback thread plus its first user message for the admin inbox.
+pub async fn create_feedback(
+    State(state): State<Arc<AppState>>,
+    headers: HeaderMap,
+    Json(payload): Json<CreateFeedbackRequest>,
+) -> Result<(StatusCode, Json<Value>), AppError> {
+    let session = extract_session_from_headers(&headers, &state.config.session_secret)?;
+
+    let text = payload
+        .body
+        .as_deref()
+        .map(str::trim)
+        .filter(|v| !v.is_empty())
+        .ok_or_else(|| AppError::BadRequest("متن پیام الزامی است".into()))?
+        .to_string();
+    let len = text.chars().count();
+    if !(5..=4000).contains(&len) {
+        return Err(AppError::BadRequest(
+            "متن پیام باید بین ۵ تا ۴۰۰۰ نویسه باشد".into(),
+        ));
+    }
+
+    let category = payload
+        .category
+        .as_deref()
+        .map(str::trim)
+        .filter(|c| FEEDBACK_CATEGORIES.contains(c))
+        .unwrap_or("general");
+
+    let related_entity_type = payload
+        .related_entity_type
+        .as_deref()
+        .map(str::trim)
+        .filter(|v| !v.is_empty())
+        .map(|v| v.chars().take(32).collect::<String>());
+    let related_entity_id = payload
+        .related_entity_id
+        .as_deref()
+        .map(str::trim)
+        .filter(|v| !v.is_empty())
+        .map(|v| v.chars().take(160).collect::<String>());
+
+    let thread_id = Uuid::new_v4();
+    let mut tx = state.pool.begin().await?;
+
+    sqlx::query(
+        r#"
+        INSERT INTO feedback_threads (
+            id, user_id, telegram_user_id, chat_id, category, body,
+            related_entity_type, related_entity_id
+        )
+        VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+        "#,
+    )
+    .bind(thread_id)
+    .bind(session.uid)
+    .bind(session.tgid)
+    .bind(session.tgid)
+    .bind(category)
+    .bind(&text)
+    .bind(related_entity_type)
+    .bind(related_entity_id)
+    .execute(&mut *tx)
+    .await?;
+
+    sqlx::query(
+        r#"
+        INSERT INTO feedback_messages (id, thread_id, author_kind, author_id, body, is_internal_note)
+        VALUES ($1, $2, 'user', $3, $4, FALSE)
+        "#,
+    )
+    .bind(Uuid::new_v4())
+    .bind(thread_id)
+    .bind(session.uid.to_string())
+    .bind(&text)
+    .execute(&mut *tx)
+    .await?;
+
+    tx.commit().await?;
+
+    Ok((
+        StatusCode::CREATED,
+        Json(json!({ "ok": true, "threadId": thread_id })),
+    ))
+}

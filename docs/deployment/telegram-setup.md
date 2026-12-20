@@ -27,6 +27,8 @@ curl -sS "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getWebhookInfo"
 
 در خروجی <bdi>`getWebhookInfo`</bdi> باید <bdi>`url`</bdi> برابر نشانی <bdi>HTTPS</bdi> اپ باشد و <bdi>`last_error_message`</bdi> خالی باشد.
 
+ادمین می‌تواند همین بررسی و تنظیم وب‌هوک را از تب تنظیمات پنل مدیریت در مینی‌اپ انجام دهد. همهٔ پیام‌های ورودی ربات، شامل متن، فرستنده و زمان، در جدول <bdi>`telegram_messages`</bdi> ذخیره می‌شوند و در تب «پیام‌های تلگرام» پنل مدیریت دیده می‌شوند. متن پاسخ <bdi>`/start`</bdi> و <bdi>`/help`</bdi> از تنظیمات اپراتور خوانده می‌شود.
+
 ## تنظیم دکمهٔ <bdi>Mini App</bdi> در <bdi>BotFather</bdi>
 
 ۱. در <bdi>`@BotFather`</bdi> ربات را انتخاب کنید.

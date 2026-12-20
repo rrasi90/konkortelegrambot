@@ -12,6 +12,13 @@
 - فلش‌کارت و مرور زمان‌بندی‌شده: <bdi>`flashcards`</bdi>، <bdi>`fsrs_state`</bdi> و <bdi>`flashcard_reviews`</bdi>
 - تلگرام و گزارش محتوا: <bdi>`telegram_updates`</bdi> و <bdi>`content_reports`</bdi>
 
+فایل <bdi>`backend/migrations/0002_feedback_admin.sql`</bdi> به‌صورت افزودنی این جدول‌ها را می‌سازد:
+
+- صندوق بازخورد: <bdi>`feedback_threads`</bdi> و <bdi>`feedback_messages`</bdi>
+- آرشیو پیام‌های تلگرام: <bdi>`telegram_messages`</bdi>
+- تنظیمات اپراتور: <bdi>`app_settings`</bdi> با کلیدهای متن خوش‌آمد و اهداف پیش‌فرض روزانه
+- ستون <bdi>`reminder_pref`</bdi> روی <bdi>`user_settings`</bdi> برای یادآور روزانه
+
 مهاجرت‌ها با <bdi>`sqlx::migrate!("./migrations")`</bdi> به‌صورت خودکار هنگام بالا آمدن سرویس و همچنین هنگام اجرای <bdi>`import_content`</bdi> اجرا می‌شوند.
 
 ## بارگذاری تکرارپذیر محتوا
