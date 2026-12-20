@@ -110,23 +110,6 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     let pool = database::connect_and_migrate(&cfg.database_url, cfg.max_db_connections).await?;
 
     let repo_root = PathBuf::from(std::env::var("REPO_ROOT").unwrap_or_else(|_| ".".to_string()));
-    match importer::import_if_needed(&pool, &repo_root).await {
-        Ok(summary) if !summary.skipped => tracing::info!(
-            levels = summary.levels,
-            subjects = summary.subjects,
-            majors = summary.majors,
-            major_subjects = summary.major_subjects,
-            arshad = summary.arshad_imported,
-            arshad_corrupt_skipped = summary.arshad_corrupt_skipped,
-            phd = summary.phd_imported,
-            phd_corrupt_skipped = summary.phd_corrupt_skipped,
-            "bootstrap content import completed"
-        ),
-        Ok(_) => tracing::info!("content already imported; skipping bootstrap import"),
-        Err(err) => {
-            tracing::error!(error = %err, "bootstrap content import failed");
-        }
-    }
 
     let http = reqwest::Client::builder()
         .timeout(Duration::from_secs(10))
@@ -205,7 +188,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
             "/api/admin/telegram/webhook/set",
             post(admin::set_telegram_webhook),
         )
-        .with_state(state);
+        .with_state(state.clone());
 
     let app = if has_static {
         let serve_dir = ServeDir::new(&static_dir).fallback(ServeFile::new(index_file));
@@ -226,6 +209,31 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     );
 
     let listener = tokio::net::TcpListener::bind(addr).await?;
+
+    // Content import runs in the background AFTER the port is bound, so the
+    // platform health check passes immediately even when the first import of
+    // the multi-megabyte question banks takes several minutes.
+    let import_state = state.clone();
+    tokio::spawn(async move {
+        match importer::import_if_needed(&import_state.pool, &repo_root).await {
+            Ok(summary) if !summary.skipped => tracing::info!(
+                levels = summary.levels,
+                subjects = summary.subjects,
+                majors = summary.majors,
+                major_subjects = summary.major_subjects,
+                arshad = summary.arshad_imported,
+                arshad_corrupt_skipped = summary.arshad_corrupt_skipped,
+                phd = summary.phd_imported,
+                phd_corrupt_skipped = summary.phd_corrupt_skipped,
+                "bootstrap content import completed"
+            ),
+            Ok(_) => tracing::info!("content already imported; skipping bootstrap import"),
+            Err(err) => {
+                tracing::error!(error = %err, "bootstrap content import failed");
+            }
+        }
+    });
+
     axum::serve(listener, app)
         .with_graceful_shutdown(shutdown_signal())
         .await?;
