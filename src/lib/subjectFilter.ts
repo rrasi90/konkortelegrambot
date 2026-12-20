@@ -29,7 +29,9 @@ export function getAllowedSectionIds(selectedSubjectIds: string[]): Set<KonkorCo
       for (const sec of mapped) set.add(sec);
     }
   }
-  return set.size > 0 ? set : null;
+  // Fail-closed: وقتی کاربر درس انتخاب کرده اما هیچ شناسه‌ای معتبر نبود،
+  // به‌جای بازگرداندن null (نمایش همه)، مجموعهٔ خالی برگردان.
+  return set;
 }
 
 export function isSectionAllowedBySubjects(
@@ -64,7 +66,7 @@ export function isNodeAllowedBySubjects(
 export function mapFlashcardCourseToSubjectId(courseId: string): string | null {
   const id = courseId.toLowerCase();
   if (id === 'lang' || id.includes('eng')) return 'english';
-  if (id === 'islamic' || id.includes('eslam')) return 'islamic';
+  if (id === 'islamic' || id.includes('eslam') || id.includes('islam')) return 'islamic';
   if (id === 'stats' || id.includes('stat') || id.includes('math')) return 'math_stats';
   if (id === 'mb' || id === 'sm' || id === 'hr' || id === 'pa' || id.includes('org') || id.includes('theor')) {
     return 'management_theories';
@@ -73,20 +75,54 @@ export function mapFlashcardCourseToSubjectId(courseId: string): string | null {
   if (id === 'ind' || id.includes('oper') || id.includes('prod')) return 'or_production';
   if (id === 'fin' || id.includes('finan') || id.includes('risk')) return 'financial_management';
   if (id === 'rm' || id.includes('research')) return 'research_methodology';
-  if (id === 'bus' || id.includes('econ')) return 'economics';
+  if (id.includes('econ')) return 'economics';
+  // `bus` به‌تنهایی مبهم است (بین اقتصاد، اسلام و زبان مشترک بوده) و بدون متادیتای
+  // منبع نباید به یک درس خاص نگاشت شود.
   return null;
+}
+
+export function resolveFlashcardSubjectId(card: {
+  courseId: string;
+  source?: string;
+  courseTitle?: string;
+}): string | null {
+  const direct = mapFlashcardCourseToSubjectId(card.courseId);
+  if (direct) return direct;
+  if (card.courseId.toLowerCase() === 'bus') {
+    const src = (card.source ?? '').toLowerCase();
+    // منبع کارت دقیق‌تر از عنوان مشترک درس است (برای جلوگیری از برچسب‌گذاری اشتباه
+    // کارت‌های اقتصاد به‌عنوان مدیریت اسلامی وقتی courseTitle هر دو نام را دارد).
+    if (src.includes('islam') || src.includes('اسلام') || src.includes('مالک اشتر')) return 'islamic';
+    if (src.includes('english') || src.includes('زبان') || src.includes('انگلیسی')) return 'english';
+    if (src.includes('econ') || src.includes('اقتصاد') || src.includes('mankiw') || src.includes('نظری')) {
+      return 'economics';
+    }
+    const title = (card.courseTitle ?? '').toLowerCase();
+    if (title.includes('islam') || title.includes('اسلام')) return 'islamic';
+    if (title.includes('english') || title.includes('زبان') || title.includes('انگلیسی')) return 'english';
+    if (title.includes('econ') || title.includes('اقتصاد')) return 'economics';
+  }
+  return null;
+}
+
+export function isFlashcardAllowedBySubjects(
+  card: { courseId: string; source?: string; courseTitle?: string },
+  selectedSubjectIds: string[],
+): boolean {
+  if (!selectedSubjectIds || selectedSubjectIds.length === 0) return true;
+  const subjectId = resolveFlashcardSubjectId(card);
+  if (!subjectId) return false;
+  return selectedSubjectIds.includes(subjectId);
 }
 
 export function isFlashcardCourseAllowedBySubjects(
   courseId: string,
-  selectedSubjectIds: string[]
+  selectedSubjectIds: string[],
 ): boolean {
   if (!selectedSubjectIds || selectedSubjectIds.length === 0) return true;
-  // کارت‌های ترکیبی `bus` (اقتصاد، اسلام، زبان) اگر هر کدام از این ۳ درس انتخاب شده باشد نمایش داده می‌شوند
-  if (courseId.toLowerCase() === 'bus') {
-    return selectedSubjectIds.some((id) => id === 'economics' || id === 'islamic' || id === 'english');
-  }
+  // برای فیلتر سطح درس (بدون شیء کارت)، فقط اگر courseId یکتاست اجازه می‌دهیم؛
+  // شناسه‌های مبهم یا ناشناخته (از جمله `bus`, `inno`, `mis`) fail-closed می‌شوند.
   const subjectId = mapFlashcardCourseToSubjectId(courseId);
-  if (!subjectId) return true; // کارت‌های عمومی/شخصی بدون نگاشت را پنهان نکن
+  if (!subjectId) return false;
   return selectedSubjectIds.includes(subjectId);
 }

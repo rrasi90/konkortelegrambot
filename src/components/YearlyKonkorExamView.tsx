@@ -77,6 +77,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   const [viewMode, setViewMode] = useState<'simulator' | 'descriptive' | 'pdf_split'>('simulator');
   const [userAnswers, setUserAnswers] = useState<Record<string, number | null>>({});
   const [revealedQuestions, setRevealedQuestions] = useState<Record<string, boolean>>({});
+  const [gradingStatus, setGradingStatus] = useState<Record<string, 'pending' | 'graded' | 'failed'>>({});
   const [activeQuestionIndex, setActiveQuestionIndex] = useState<number>(0);
   const [showBudgetTable, setShowBudgetTable] = useState<boolean>(false);
   const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; acceptedCorrectOptions?: number[]; explanation: string; trapNote: string }>>({});
@@ -301,21 +302,19 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
   }, [allQuestionsOfSelectedYear, currentBooklet, selectedBranch, userAnswers, questionReveals]);
 
   const handleSelectOption = (q: YearlyKonkorQuestion, optIdx: number) => {
-    const alreadyAnswered = userAnswers[q.id] !== undefined && userAnswers[q.id] !== null;
+    const status = gradingStatus[q.id];
+    // جلوگیری از درخواست هم‌زمان / دوبارکلیک روی همان سؤال در حال ارزیابی
+    if (status === 'pending') return;
+    const alreadyGraded = status === 'graded' || !!questionReveals[q.id];
     setUserAnswers((prev) => ({
       ...prev,
       [q.id]: optIdx,
     }));
-    setRevealedQuestions((prev) => ({
-      ...prev,
-      [q.id]: true,
-    }));
-    if (!alreadyAnswered && onRecordQuestionAttempt) {
-      onRecordQuestionAttempt(q, optIdx);
-    }
-    // R-036: ثبت پاسخ و تصحیح فقط سمت سرور — کلید هرگز به کلاینت ارسال نمی‌شود
-    if (!alreadyAnswered) {
-      setGradingNotice(null);
+    // R-036 / Server-authoritative: پاسخ صحیح و توضیح تشریحی فقط پس از تأیید
+    // واقعی سرور نمایش داده می‌شوند؛ پیش از آن هیچ reveal یا پیام «ثبت شد» نشان نده.
+    if (!alreadyGraded) {
+      setGradingStatus((prev) => ({ ...prev, [q.id]: 'pending' }));
+      setGradingNotice('در حال ارسال و بررسی پاسخ توسط سرور…');
       setReviewNotice(null);
       void (async () => {
         try {
@@ -324,6 +323,12 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
             ...prev,
             [q.id]: { correctOption: reveal.correctOption, acceptedCorrectOptions: reveal.acceptedCorrectOptions, explanation: reveal.explanation, trapNote: reveal.trapNote },
           }));
+          setGradingStatus((prev) => ({ ...prev, [q.id]: 'graded' }));
+          setRevealedQuestions((prev) => ({ ...prev, [q.id]: true }));
+          setGradingNotice(null);
+          if (onRecordQuestionAttempt) {
+            onRecordQuestionAttempt(q, optIdx);
+          }
           if (!(reveal.acceptedCorrectOptions ?? [reveal.correctOption]).includes(optIdx)) {
             const outcome = queueMistakeReview(q, optIdx, reveal);
             if (outcome.queued) {
@@ -335,7 +340,9 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
             }
           }
         } catch {
-          setGradingNotice('تصحیح آنلاین در دسترس نیست — پاسخ شما ثبت شد اما نتیجه/کارنامه تا اتصال به سرور محاسبه نمی‌شود.');
+          setGradingStatus((prev) => ({ ...prev, [q.id]: 'failed' }));
+          setRevealedQuestions((prev) => ({ ...prev, [q.id]: false }));
+          setGradingNotice('تصحیح آنلاین در دسترس نیست — این پاسخ هنوز توسط سرور ثبت و تأیید نشده است. پس از برقراری اتصال دوباره تلاش کنید.');
         }
       })();
     }

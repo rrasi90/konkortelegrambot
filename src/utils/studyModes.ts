@@ -76,7 +76,7 @@ function hash(value: string): number {
   return out;
 }
 
-/** گزینه‌های یک سؤال چهارگزینه‌ای را از کارت‌های همان درس می‌سازد. */
+/** گزینه‌های یک سؤال چهارگزینه‌ای را فقط از کارت‌های همان درس می‌سازد. */
 export function buildChoiceOptions(
   card: StudyCard,
   deck: StudyCard[],
@@ -85,9 +85,9 @@ export function buildChoiceOptions(
   const correct = kind === 'front' ? card.front : card.back;
   const seen = new Set([normalizeCardText(correct)]);
   const pool: string[] = [];
+  // هیچ گزینه‌ای از درس‌های دیگر قرض گرفته نمی‌شود تا سؤال نامعتبر یا گمراه‌کننده ساخته نشود.
   const sameCourse = deck.filter((item) => item.id !== card.id && item.courseId === card.courseId);
-  const others = deck.filter((item) => item.id !== card.id && item.courseId !== card.courseId);
-  for (const item of [...sameCourse, ...others]) {
+  for (const item of sameCourse) {
     const value = kind === 'front' ? item.front : item.back;
     const key = normalizeCardText(value);
     if (!key || seen.has(key) || value.length > 220) continue;

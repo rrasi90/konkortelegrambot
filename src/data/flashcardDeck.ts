@@ -182,7 +182,9 @@ export function clozeFront(front: string): string | null {
 
 export function normalizeTypedAnswer(value: string): string {
   return normalizeCardText(value)
+    .replace(/\u200c/g, ' ')
     .replace(/^ال|^یک\s+/g, '')
+    .replace(/[.،؛:!؟?()]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 }
@@ -191,9 +193,10 @@ export function isTypedAnswerCorrect(expected: string, typed: string): boolean {
   const a = normalizeTypedAnswer(expected);
   const b = normalizeTypedAnswer(typed);
   if (!a || !b) return false;
-  if (a === b) return true;
-  // پاسخ کوتاه‌تر یا بلندتر با فاصلهٔ کم پذیرفته می‌شود؛ نه تطبیق سستِ دلخواه.
-  return a.includes(b) && b.length >= Math.max(3, Math.floor(a.length * 0.6));
+  // فقط برابری پس از نرمال‌سازی نگارشی پذیرفته می‌شود؛ تطبیق زیررشته‌ای
+  // بر اساس نسبت طول حذف شد تا پاسخ ناقص (مثل «مدیریت» برای «مدیریت علمی»)
+  // به‌اشتباه درست علامت زده نشود.
+  return a === b;
 }
 
 /** فقط برای آمار و نمایش در UI. */

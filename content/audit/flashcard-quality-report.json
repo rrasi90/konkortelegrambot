@@ -1,0 +1,6078 @@
+{
+  "schema": "ael.flashcard-quality-report.v1",
+  "generatedAt": "2026-12-20T00:49:22.471Z",
+  "deckStats": {
+    "authored": 75,
+    "ankiUsable": 427,
+    "ankiRaw": 873,
+    "quarantinedImages": 443,
+    "quarantinedIncomplete": 3,
+    "rewritten": 50
+  },
+  "totals": {
+    "builtInActive": 502,
+    "unmappedSubject": 8,
+    "ambiguousBus": 28,
+    "shortTermFront": 137,
+    "longBackSplitCandidate": 56,
+    "multiConceptCandidate": 41,
+    "ocrCorruption": 0,
+    "needsRewrite": 206,
+    "byCourse": {
+      "mb": 14,
+      "sm": 95,
+      "stats": 9,
+      "mkt": 321,
+      "ind": 6,
+      "inno": 3,
+      "pa": 5,
+      "mis": 5,
+      "fin": 4,
+      "rm": 6,
+      "hr": 2,
+      "lang": 4,
+      "bus": 28
+    },
+    "byResolvedSubject": {
+      "management_theories": 116,
+      "math_stats": 9,
+      "marketing": 321,
+      "or_production": 6,
+      "unmapped": 8,
+      "financial_management": 4,
+      "research_methodology": 6,
+      "english": 4,
+      "economics": 23,
+      "islamic": 5
+    },
+    "byType": {
+      "comparison": 17,
+      "term": 420,
+      "concept": 6,
+      "formula": 6,
+      "question": 53
+    }
+  },
+  "items": [
+    {
+      "id": "fc-mb-001",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "comparison",
+      "frontWords": 14,
+      "backLength": 217,
+      "source": "دفت، فصل ۴؛ رابینز",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-002",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 124,
+      "source": "دفت فصل ۴",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mb-003",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "comparison",
+      "frontWords": 13,
+      "backLength": 125,
+      "source": "Woodward (1965), Industrial Organization: Theory and Practice, Exhibit 7.4؛ Robbins/Daft",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mb-004",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "concept",
+      "frontWords": 7,
+      "backLength": 251,
+      "source": "دفت؛ رابینز",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-005",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 13,
+      "backLength": 237,
+      "source": "شاین، رابینز",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mb-006",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 218,
+      "source": "Denison & Mishra (1995), Toward a Theory of Organizational Culture and Effectiveness",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-sm-001",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 14,
+      "backLength": 306,
+      "source": "Barney (1991)؛ منابع آموزشی VRIO",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-sm-002",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 197,
+      "source": "Porter (1985) Ch. 2",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-sm-003",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "comparison",
+      "frontWords": 13,
+      "backLength": 255,
+      "source": "فرد دیوید؛ BCG",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-sm-004",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 192,
+      "source": "Teece (2007)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-stats-001",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "comparison",
+      "frontWords": 8,
+      "backLength": 238,
+      "source": "آذر-مؤمنی",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-stats-002",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "formula",
+      "frontWords": 13,
+      "backLength": 191,
+      "source": "آذر-مؤمنی",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-stats-003",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "question",
+      "frontWords": 15,
+      "backLength": 127,
+      "source": "آذر-مؤمنی",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-stats-004",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "question",
+      "frontWords": 14,
+      "backLength": 274,
+      "source": "فیلد؛ آذر-مؤمنی",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-stats-005",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "term",
+      "frontWords": 13,
+      "backLength": 211,
+      "source": "آذر-مؤمنی جلد ۲",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mkt-001",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "comparison",
+      "frontWords": 9,
+      "backLength": 185,
+      "source": "کاتلر؛ PLC",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mkt-002",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "comparison",
+      "frontWords": 12,
+      "backLength": 226,
+      "source": "کوین لین کلر؛ مدیریت برند",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mkt-003",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 15,
+      "backLength": 209,
+      "source": "پتی و کاچیوپو",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-ind-001",
+      "courseId": "ind",
+      "resolvedSubject": "or_production",
+      "type": "formula",
+      "frontWords": 6,
+      "backLength": 172,
+      "source": "Heizer & Render؛ جعفرنژاد",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-ind-002",
+      "courseId": "ind",
+      "resolvedSubject": "or_production",
+      "type": "comparison",
+      "frontWords": 8,
+      "backLength": 224,
+      "source": "Heizer & Render",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-ind-003",
+      "courseId": "ind",
+      "resolvedSubject": "or_production",
+      "type": "term",
+      "frontWords": 15,
+      "backLength": 178,
+      "source": "جعفرنژاد؛ Hillier",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-inno-001",
+      "courseId": "inno",
+      "resolvedSubject": null,
+      "type": "term",
+      "frontWords": 14,
+      "backLength": 229,
+      "source": "Foster (1986)؛ شیلینگ",
+      "issues": [
+        "unmapped_subject",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-inno-002",
+      "courseId": "inno",
+      "resolvedSubject": null,
+      "type": "term",
+      "frontWords": 14,
+      "backLength": 262,
+      "source": "اورایلی و تاشمن ۲۰۰۴",
+      "issues": [
+        "unmapped_subject",
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-inno-003",
+      "courseId": "inno",
+      "resolvedSubject": null,
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 253,
+      "source": "Chesbrough (2003)",
+      "issues": [
+        "unmapped_subject"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-pa-001",
+      "courseId": "pa",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 235,
+      "source": "Hood (1991)؛ Osborne & Gaebler (1992)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-pa-002",
+      "courseId": "pa",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 254,
+      "source": "کینگدون؛ اندرسون",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mis-001",
+      "courseId": "mis",
+      "resolvedSubject": null,
+      "type": "comparison",
+      "frontWords": 12,
+      "backLength": 187,
+      "source": "Laudon & Laudon",
+      "issues": [
+        "unmapped_subject",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mis-002",
+      "courseId": "mis",
+      "resolvedSubject": null,
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 268,
+      "source": "Nonaka & Takeuchi (1995)",
+      "issues": [
+        "unmapped_subject",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-fin-001",
+      "courseId": "fin",
+      "resolvedSubject": "financial_management",
+      "type": "formula",
+      "frontWords": 8,
+      "backLength": 215,
+      "source": "Bodie, Kane & Marcus",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-fin-002",
+      "courseId": "fin",
+      "resolvedSubject": "financial_management",
+      "type": "comparison",
+      "frontWords": 9,
+      "backLength": 256,
+      "source": "Fama (1970)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-rm-001",
+      "courseId": "rm",
+      "resolvedSubject": "research_methodology",
+      "type": "comparison",
+      "frontWords": 6,
+      "backLength": 205,
+      "source": "حافظ‌نیا",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-rm-002",
+      "courseId": "rm",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 18,
+      "backLength": 277,
+      "source": "حافظ‌نیا؛ هومن",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-rm-003",
+      "courseId": "rm",
+      "resolvedSubject": "research_methodology",
+      "type": "comparison",
+      "frontWords": 11,
+      "backLength": 231,
+      "source": "حافظ‌نیا؛ هومن",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-hr-001",
+      "courseId": "hr",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 10,
+      "backLength": 262,
+      "source": "Bass & Avolio (1993/1994)؛ Robbins & Judge",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-hr-002",
+      "courseId": "hr",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 200,
+      "source": "Ulrich (1997)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-lang-001",
+      "courseId": "lang",
+      "resolvedSubject": "english",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 214,
+      "source": "متون آکادمیک مدیریت",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-lang-002",
+      "courseId": "lang",
+      "resolvedSubject": "english",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 193,
+      "source": "متون آکادمیک",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-bus-econ-001",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "formula",
+      "frontWords": 6,
+      "backLength": 181,
+      "source": "نظری، اقتصاد خرد",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-bus-econ-002",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "concept",
+      "frontWords": 7,
+      "backLength": 197,
+      "source": "نظری؛ Mankiw",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-bus-islamic-001",
+      "courseId": "bus",
+      "resolvedSubject": "islamic",
+      "type": "concept",
+      "frontWords": 16,
+      "backLength": 192,
+      "source": "مقیمی؛ عهدنامهٔ مالک اشتر",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-007",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "comparison",
+      "frontWords": 13,
+      "backLength": 253,
+      "source": "Maslow (1943)؛ Wahba & Bridwell (1976)؛ رابینز",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-008",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "comparison",
+      "frontWords": 9,
+      "backLength": 185,
+      "source": "Herzberg (1959)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mb-009",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 224,
+      "source": "Vroom (1964)",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-010",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "comparison",
+      "frontWords": 8,
+      "backLength": 190,
+      "source": "McGregor (1960)؛ Ouchi (1981), Theory Z",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-011",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 181,
+      "source": "Adams (1963)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mb-012",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 12,
+      "backLength": 165,
+      "source": "Locke & Latham (1990)؛ Locke (1978), The Ubiquity of the Technique of Goal Setting",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-013",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 299,
+      "source": "Mintzberg (1980), Structure in 5s, Management Science, 26(3), 322–341",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mb-014",
+      "courseId": "mb",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 184,
+      "source": "Lewin (1947)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-sm-005",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 170,
+      "source": "Porter (1980)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-sm-006",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 252,
+      "source": "Porter (1980)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-sm-007",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 298,
+      "source": "فرد دیوید",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-sm-008",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 188,
+      "source": "Prahalad & Hamel (1990)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-stats-006",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "formula",
+      "frontWords": 4,
+      "backLength": 136,
+      "source": "آذر-مؤمنی؛ رنجبران",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-stats-007",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 149,
+      "source": "آذر-مؤمنی جلد ۲",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-stats-008",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "concept",
+      "frontWords": 7,
+      "backLength": 236,
+      "source": "آذر-مؤمنی جلد ۲؛ Wooldridge",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-stats-009",
+      "courseId": "stats",
+      "resolvedSubject": "math_stats",
+      "type": "comparison",
+      "frontWords": 9,
+      "backLength": 186,
+      "source": "آذر-مؤمنی",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mkt-004",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 166,
+      "source": "کاتلر و آرمسترانگ",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mkt-005",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "comparison",
+      "frontWords": 7,
+      "backLength": 195,
+      "source": "کاتلر؛ مک‌کارتی",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mkt-006",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 163,
+      "source": "کاتلر",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-ind-004",
+      "courseId": "ind",
+      "resolvedSubject": "or_production",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 232,
+      "source": "Taha؛ Hillier",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-ind-005",
+      "courseId": "ind",
+      "resolvedSubject": "or_production",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 166,
+      "source": "Taha؛ اکوت",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-ind-006",
+      "courseId": "ind",
+      "resolvedSubject": "or_production",
+      "type": "concept",
+      "frontWords": 7,
+      "backLength": 166,
+      "source": "Heizer & Render",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-pa-003",
+      "courseId": "pa",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 237,
+      "source": "الوانی؛ Wilson (1887)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-pa-004",
+      "courseId": "pa",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 202,
+      "source": "وبر؛ الوانی",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-pa-005",
+      "courseId": "pa",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 234,
+      "source": "اندرسون",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mis-003",
+      "courseId": "mis",
+      "resolvedSubject": null,
+      "type": "term",
+      "frontWords": 10,
+      "backLength": 222,
+      "source": "لائودون؛ جعفرنژاد",
+      "issues": [
+        "unmapped_subject"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-mis-004",
+      "courseId": "mis",
+      "resolvedSubject": null,
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 176,
+      "source": "جعفرنژاد؛ لائودون",
+      "issues": [
+        "unmapped_subject",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-mis-005",
+      "courseId": "mis",
+      "resolvedSubject": null,
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 244,
+      "source": "Dalkir؛ دفت",
+      "issues": [
+        "unmapped_subject"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-fin-003",
+      "courseId": "fin",
+      "resolvedSubject": "financial_management",
+      "type": "formula",
+      "frontWords": 13,
+      "backLength": 152,
+      "source": "گیتمان؛ بودی",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-fin-004",
+      "courseId": "fin",
+      "resolvedSubject": "financial_management",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 243,
+      "source": "میرجمالی؛ بودی",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-rm-004",
+      "courseId": "rm",
+      "resolvedSubject": "research_methodology",
+      "type": "comparison",
+      "frontWords": 10,
+      "backLength": 196,
+      "source": "Creswell؛ حافظ‌نیا",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-rm-005",
+      "courseId": "rm",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 13,
+      "backLength": 261,
+      "source": "Hair et al.",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-rm-006",
+      "courseId": "rm",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 185,
+      "source": "Fornell & Larcker (1981)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc-lang-003",
+      "courseId": "lang",
+      "resolvedSubject": "english",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 211,
+      "source": "متون مدیریت",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc-lang-004",
+      "courseId": "lang",
+      "resolvedSubject": "english",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 216,
+      "source": "متون حکمروایی",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_1",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 55,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_2",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 14,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_3",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 24,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_4",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 59,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_5",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 70,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_6",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 47,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_7",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 66,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_8",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 65,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_9",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 25,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_10",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 116,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_11",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 191,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_12",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 78,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_13",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 110,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_14",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 123,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_15",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 40,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_16",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 208,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_17",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 101,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_18",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 105,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_19",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 230,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_20",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 183,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_21",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 135,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_22",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 156,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_24",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 174,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_25",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 166,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_26",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 75,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_27",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 137,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_28",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 67,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_29",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 48,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_30",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 46,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_31",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 31,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_32",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 46,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_33",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 45,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_35",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 146,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_36",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 144,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_37",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 199,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_38",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 129,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_39",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 46,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_40",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 149,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_41",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 44,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_42",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 152,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_43",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 69,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_44",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 96,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_45",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 73,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_46",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 73,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_47",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 88,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_48",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 10,
+      "backLength": 169,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_50",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 3,
+      "backLength": 161,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_51",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 206,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_52",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 122,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_53",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 104,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_54",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 233,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_55",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 326,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_56",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 120,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_57",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 132,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_58",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 295,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_59",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 211,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_60",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 228,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_61",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 164,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_62",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 90,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_63",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 75,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_64",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 70,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_65",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 64,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_66",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 86,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_67",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 67,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_68",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 200,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_69",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 143,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_70",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 68,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_71",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 251,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_72",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 129,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_73",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 66,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_74",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 180,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_75",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 62,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_76",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 84,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_77",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 80,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_78",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 177,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_79",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 116,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_80",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 109,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_81",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 109,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_82",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 91,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_83",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 127,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_84",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 135,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_85",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 134,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_86",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 51,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_87",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 171,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_88",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 118,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_89",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 150,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_90",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 151,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_91",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 197,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_92",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 21,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_93",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 96,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_94",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 126,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_95",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 116,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_96",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 163,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_97",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 108,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_98",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 139,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_99",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 208,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_100",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 64,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_101",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 104,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_102",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 172,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_103",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 145,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_106",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 32,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_108",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 134,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_109",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 126,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_110",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 101,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_111",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 61,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_113",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 34,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_114",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 126,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_115",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 31,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_116",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 25,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_117",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 40,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_118",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 37,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_119",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 64,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_120",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 97,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_121",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 15,
+      "backLength": 66,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_123",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 13,
+      "backLength": 101,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_124",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 99,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_125",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 149,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_126",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 155,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_127",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 168,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_130",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 304,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_132",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 120,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_133",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 66,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_134",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 193,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_135",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 72,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_136",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 230,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_137",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 179,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_138",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 53,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_139",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 159,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_140",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 49,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_141",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 95,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_142",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 42,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_143",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 57,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_144",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 235,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_145",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 155,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_146",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 126,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_147",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 43,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_148",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 98,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_149",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 71,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_150",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 91,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_151",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 196,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_152",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 45,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_153",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 72,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_154",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 178,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_155",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 147,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_156",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 191,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_157",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 48,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_158",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 64,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_159",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 182,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_160",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 194,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_162",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 142,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_163",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 118,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_164",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 168,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_165",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 66,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_166",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 83,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_167",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 62,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_168",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 147,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_169",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 33,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_170",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 22,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_171",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 52,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_172",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 13,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_173",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 150,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_174",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 117,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_175",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 119,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_176",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 74,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_178",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 15,
+      "backLength": 22,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_179",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 15,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_180",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 100,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_181",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 63,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_183",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 176,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_184",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 268,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_185",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 142,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_186",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 40,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_187",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 69,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_188",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 108,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_189",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 73,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_190",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 44,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_191",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 74,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_192",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 128,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_194",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 154,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_195",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 182,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_196",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 205,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_197",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 199,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_198",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 146,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_199",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 317,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_200",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 358,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_201",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 309,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_202",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 127,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_203",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 266,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_204",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 98,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_205",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 52,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_206",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 86,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_207",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 84,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_208",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 82,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_209",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 47,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_210",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 31,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_211",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 208,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_212",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 482,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_214",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 128,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_215",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 114,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_216",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 77,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_217",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 94,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_218",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 465,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_219",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 39,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_220",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 108,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_221",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 115,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_222",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 282,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_223",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 316,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_224",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 237,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_225",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 234,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_226",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 125,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_227",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 158,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_228",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 343,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_229",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 257,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_230",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 116,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_231",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 123,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_232",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 10,
+      "backLength": 82,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_233",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 287,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_236",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 63,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_237",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 30,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_238",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 62,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_239",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 156,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_240",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 65,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_241",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 88,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_242",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 70,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_243",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 125,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_244",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 92,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_245",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 136,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_246",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 116,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_247",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 112,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_248",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 62,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_249",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 66,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_251",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 64,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_252",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 103,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_253",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 236,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_254",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 216,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_255",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 87,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_256",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 81,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_257",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 97,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_258",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 12,
+      "backLength": 65,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_259",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 112,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_260",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 99,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_262",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 138,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_263",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 82,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_264",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 49,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_265",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 63,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_266",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 192,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_267",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 129,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_268",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 153,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_269",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 89,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_270",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 94,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_271",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 76,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_272",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 52,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_273",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 178,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_274",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 160,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_275",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 251,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_276",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 267,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_278",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 410,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_280",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 54,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_281",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 110,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_282",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 169,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_283",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 66,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_284",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 344,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_285",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 142,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_286",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 143,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_287",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 165,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_288",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 327,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_289",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 139,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_290",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 114,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_291",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 187,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_292",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 76,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_293",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 205,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_294",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 181,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_295",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 186,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_296",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 221,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_297",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 186,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_298",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 360,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_299",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 57,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_301",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 118,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_302",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 101,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_303",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 310,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_304",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 71,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_305",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 96,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_306",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 287,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_307",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 463,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_308",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 221,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_309",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 10,
+      "backLength": 125,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_310",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 110,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_311",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 118,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_312",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 486,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_315",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 196,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_316",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 212,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_317",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 299,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_318",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 183,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_319",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 120,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_320",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 156,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_321",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 114,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_322",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 149,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_323",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 149,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_324",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 117,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_326",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 10,
+      "backLength": 124,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_327",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 395,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_328",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 91,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_329",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 164,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_330",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 10,
+      "backLength": 156,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_331",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 112,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_332",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 123,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_333",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 87,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_334",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 140,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_335",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 174,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_337",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 184,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_338",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 239,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_339",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 63,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_340",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 255,
+      "source": "ورودی انکی: marketing",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_marketing_341",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 111,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_marketing_361",
+      "courseId": "mkt",
+      "resolvedSubject": "marketing",
+      "type": "term",
+      "frontWords": 15,
+      "backLength": 16,
+      "source": "ورودی انکی: marketing",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_593",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 27,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_594",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 63,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_economics_micro_595",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 72,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_economics_micro_596",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 88,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_economics_micro_597",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 79,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_economics_micro_599",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 83,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_600",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 81,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_601",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 104,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_economics_micro_615",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 95,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_616",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 154,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_617",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 34,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_economics_micro_618",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 76,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_621",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 54,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_622",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 70,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_623",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 17,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_624",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 105,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_economics_micro_625",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 157,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_626",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 63,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_627",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 122,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_628",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 214,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_economics_micro_629",
+      "courseId": "bus",
+      "resolvedSubject": "economics",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 53,
+      "source": "ورودی انکی: economics",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_755",
+      "courseId": "bus",
+      "resolvedSubject": "islamic",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 104,
+      "source": "ورودی انکی: islam",
+      "issues": [
+        "ambiguous_course_id_bus",
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_756",
+      "courseId": "bus",
+      "resolvedSubject": "islamic",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 30,
+      "source": "ورودی انکی: islam",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_758",
+      "courseId": "bus",
+      "resolvedSubject": "islamic",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 26,
+      "source": "ورودی انکی: islam",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_759",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 328,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_760",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 132,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_761",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 125,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_762",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 87,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_764",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 10,
+      "backLength": 176,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_766",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 128,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_767",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 522,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_768",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 15,
+      "backLength": 292,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_770",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 291,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_771",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 216,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_772",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 197,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_773",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 252,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_774",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 135,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_775",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 190,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_776",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 171,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_778",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 99,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_779",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 39,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_780",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 48,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_781",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 152,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_783",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 85,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_784",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 89,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_785",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 17,
+      "backLength": 67,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_786",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 267,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_787",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 173,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_788",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 224,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_789",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 247,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_790",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 276,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_791",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 281,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_792",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 117,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_793",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 135,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_794",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 200,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_796",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 337,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_797",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 81,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_798",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 289,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_799",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 63,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_800",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 204,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_801",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 82,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_802",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 144,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_803",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 156,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_804",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 276,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_805",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 181,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_806",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 12,
+      "backLength": 261,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_807",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 533,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_810",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 207,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_811",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 136,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_812",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 206,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_813",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 196,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_814",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 232,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_815",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 116,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_817",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 141,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_818",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 102,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_819",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 189,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_820",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 128,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_821",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 200,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_822",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 136,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_823",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 355,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_824",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 102,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_825",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 23,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_826",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 403,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_827",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 240,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_828",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 188,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_829",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 154,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_831",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 101,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_832",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 301,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_833",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 109,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_834",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 31,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_835",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 218,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_836",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 201,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_837",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 155,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_840",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 299,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate",
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_842",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 311,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_843",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 187,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_844",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 303,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_845",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 146,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_852",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 3,
+      "backLength": 43,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_856",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 285,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_857",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 322,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_859",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 174,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_860",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 157,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_861",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 165,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_863",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 306,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_865",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 1,
+      "backLength": 192,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_866",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 153,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_867",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 133,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_868",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 360,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front",
+        "long_back_split_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_870",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 156,
+      "source": "ورودی انکی: management_theory",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "anki.anki_management_theory_871",
+      "courseId": "sm",
+      "resolvedSubject": "management_theories",
+      "type": "term",
+      "frontWords": 2,
+      "backLength": 248,
+      "source": "ورودی انکی: management_theory",
+      "issues": [
+        "short_term_front"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "anki.anki_management_theory_873",
+      "courseId": "bus",
+      "resolvedSubject": "islamic",
+      "type": "term",
+      "frontWords": 23,
+      "backLength": 21,
+      "source": "ورودی انکی: islam",
+      "issues": [
+        "ambiguous_course_id_bus"
+      ],
+      "needsRewrite": false
+    }
+  ]
+}

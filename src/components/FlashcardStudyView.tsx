@@ -16,7 +16,7 @@ import { GlassFolder, type ArtPreset } from './ui/glass-folder-cards';
 import { GlassButton } from './ui/glass-button';
 import { GlassSelect } from './ui/glass-select';
 import { LiquidGlassFlipCard } from './ui/liquid-glass-flip-card';
-import { isFlashcardCourseAllowedBySubjects } from '../lib/subjectFilter';
+import { isFlashcardAllowedBySubjects, isFlashcardCourseAllowedBySubjects } from '../lib/subjectFilter';
 import { FLASHCARD_COURSES } from '../data/flashcards';
 import {
   ANKI_STUDY_CARDS,
@@ -169,7 +169,7 @@ export const FlashcardStudyView: React.FC<{
   }, []);
 
   const allowedDeck = useMemo(
-    () => deck.filter((card) => isFlashcardCourseAllowedBySubjects(card.courseId, selectedSubjectIds)),
+    () => deck.filter((card) => isFlashcardAllowedBySubjects(card, selectedSubjectIds)),
     [deck, selectedSubjectIds],
   );
 
