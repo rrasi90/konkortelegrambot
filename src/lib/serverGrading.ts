@@ -43,26 +43,66 @@ function readTelegramInitData(): string | null {
   return tg?.WebApp?.initData || null;
 }
 
+const SESSION_STORAGE_KEY = 'ael.server-session-token';
+
+/** بازیابی توکن نشست قبلی تا احراز هویت دوباره فقط هنگام انقضا انجام شود. */
+function loadStoredSession(): string | null {
+  try {
+    return typeof localStorage !== 'undefined' ? localStorage.getItem(SESSION_STORAGE_KEY) : null;
+  } catch {
+    return null;
+  }
+}
+
+function storeSession(token: string | null): void {
+  try {
+    if (typeof localStorage === 'undefined') return;
+    if (token) localStorage.setItem(SESSION_STORAGE_KEY, token);
+    else localStorage.removeItem(SESSION_STORAGE_KEY);
+  } catch {
+    // حالت خصوصی یا پر بودن حافظه: نشست فقط در حافظه می‌ماند.
+  }
+}
+
 async function authenticate(force = false): Promise<boolean> {
   if (!force && sessionToken) return true;
   if (!force && authPromise) return authPromise;
-  const pending = (async () => {
-    try {
-      const initData = readTelegramInitData();
-      const body = initData ? { initData } : { deviceLabel: 'miniapp-browser' };
-      const res = await fetch(initData ? '/api/auth/telegram' : '/api/auth/demo', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(body),
-      });
-      if (!res.ok) return false;
-      const data = (await res.json()) as { token?: string };
-      if (!data.token) return false;
-      sessionToken = data.token;
+  if (!force) {
+    const stored = loadStoredSession();
+    if (stored) {
+      sessionToken = stored;
       return true;
-    } catch {
-      return false;
     }
+  }
+  const pending = (async () => {
+    for (let attempt = 0; attempt < 2; attempt += 1) {
+      try {
+        const initData = readTelegramInitData();
+        if (!initData && attempt === 0) {
+          // دمو فقط وقتی فعال است که سرور صریحاً اجازه بدهد؛ در غیر این صورت
+          // این تلاش بی‌نتیجه است و تلاش دوم هم همان مسیر را تکرار نمی‌کند.
+        }
+        const body = initData ? { initData } : { deviceLabel: 'miniapp-browser' };
+        const res = await fetch(initData ? '/api/auth/telegram' : '/api/auth/demo', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body),
+        });
+        if (!res.ok) {
+          if (res.status === 401 && initData && attempt === 0) continue;
+          return false;
+        }
+        const data = (await res.json()) as { token?: string };
+        if (!data.token) return false;
+        sessionToken = data.token;
+        storeSession(data.token);
+        return true;
+      } catch {
+        if (attempt === 0) continue;
+        return false;
+      }
+    }
+    return false;
   })();
   authPromise = pending;
   try {
@@ -88,6 +128,7 @@ export async function authedFetch(path: string, init: RequestInit): Promise<Resp
   // نشست منقضی یا نامعتبر (۴۰۱): توکن پاک شود، یک‌بار دوباره احراز هویت و یک‌بار تلاش دوباره. بدون حلقه.
   if (res.status === 401) {
     sessionToken = null;
+    storeSession(null);
     authPromise = null;
     if (!(await authenticate(true))) throw new GradingUnavailableError(SESSION_EXPIRED_MESSAGE);
     res = await doFetch();

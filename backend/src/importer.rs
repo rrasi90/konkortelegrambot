@@ -396,11 +396,21 @@ pub async fn import_if_needed(pool: &PgPool, root: &Path) -> ImportResult<Import
     .fetch_one(pool)
     .await?;
 
+    // کاتالوگ همیشه به‌صورت idempotent اجرا می‌شود تا رشته‌ها/درس‌های جدید
+    // (مثل گردشگری دکتری) بدون ایمپورت مجدد بانک سؤال به دیتابیس اضافه شوند.
+    let (levels, subjects, majors, major_subjects) = import_catalog(pool, root).await?;
+
     if present >= 3 {
-        return Ok(ImportSummary { skipped: true, ..Default::default() });
+        return Ok(ImportSummary {
+            levels,
+            subjects,
+            majors,
+            major_subjects,
+            skipped: true,
+            ..Default::default()
+        });
     }
 
-    let (levels, subjects, majors, major_subjects) = import_catalog(pool, root).await?;
     let mut summary = ImportSummary {
         levels,
         subjects,

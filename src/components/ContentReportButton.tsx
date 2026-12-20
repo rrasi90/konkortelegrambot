@@ -32,6 +32,7 @@ export const ContentReportButton: React.FC<ContentReportButtonProps> = ({
   const [reason, setReason] = useState<ReportReason>('other');
   const [note, setNote] = useState('');
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
+  const [errorMessage, setErrorMessage] = useState<string>('ارسال نشد؛ اتصال را بررسی کن و دوباره تلاش کن.');
   const noteReady = note.trim().length >= MIN_NOTE_LENGTH;
 
   const submit = async () => {
@@ -41,7 +42,12 @@ export const ContentReportButton: React.FC<ContentReportButtonProps> = ({
       await sendContentReport({ contentType, contentId, reason, details: note, screen });
       setState('sent');
       setNote('');
-    } catch {
+    } catch (error) {
+      setErrorMessage(
+        error instanceof Error && error.message
+          ? error.message
+          : 'ارسال نشد؛ اتصال را بررسی کن و دوباره تلاش کن.',
+      );
       setState('error');
     }
   };
@@ -116,7 +122,7 @@ export const ContentReportButton: React.FC<ContentReportButtonProps> = ({
           )}
           {state === 'error' && (
             <div className="rounded-xl bg-rose-500/10 px-3 py-2 text-xs text-rose-700 dark:text-rose-300">
-              ارسال نشد؛ اتصال را بررسی کن.
+              {errorMessage}
             </div>
           )}
         </div>

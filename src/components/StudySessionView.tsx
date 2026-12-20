@@ -104,6 +104,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
   const [questionReveals, setQuestionReveals] = useState<Record<string, { correctOption: number; acceptedCorrectOptions?: number[]; explanation: string; trapNote: string; keySource?: 'official' | 'derived' }>>({});
   const [gradingNotice, setGradingNotice] = useState<string | null>(null);
+  const [isGrading, setIsGrading] = useState(false);
   const [reviewNotice, setReviewNotice] = useState<string | null>(null);
   const [mistakeReasonSaved, setMistakeReasonSaved] = useState<MistakeErrorType | null>(null);
   const [activeReport, setActiveReport] = useState<RippleReport | null>(null);
@@ -142,6 +143,10 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
     setLessonRatingChosen(null);
     setLessonRatingMsg(null);
     setElapsedSeconds(0);
+    setGradingNotice(null);
+    setIsGrading(false);
+    setCcReveal(null);
+    setCcChecking(false);
   }, [currentIndex, currentCard?.id]);
 
   useEffect(() => {
@@ -222,9 +227,18 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
     COMPARISON_TABLES['sm.rbv'];
 
   const handleAnswerSubmit = (choice: number | null) => {
-    if (activeReport) return;
+    if (activeReport || isGrading) return;
     if (gradingNotice) setGradingNotice(null);
     setSelectedOption(choice);
+    // پاسخ فوری لمسی: قبل از رسیدن پاسخ سرور، گزینه انتخاب‌شده برجسته می‌شود
+    // تا کلیک کاربر «بی‌پاسخ» به‌نظر نرسد (کلید همچنان فقط از سرور می‌آید).
+    try {
+      const tg = (typeof window !== 'undefined' ? (window as any) : undefined)?.Telegram?.WebApp;
+      if (tg?.HapticFeedback) tg.HapticFeedback.selectionChanged();
+    } catch {
+      // نادیده گرفتن هپتیک در نبود تلگرام
+    }
+    setIsGrading(true);
 
     void (async () => {
     let reveal: { correctOption: number; acceptedCorrectOptions?: number[]; explanation: string; trapNote: string; keySource?: 'official' | 'derived' } | undefined;
@@ -247,16 +261,20 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
       );
     } catch (err) {
       if (err instanceof GradingUnavailableError) {
+        setIsGrading(false);
         setGradingNotice('تصحیح آنلاین در دسترس نیست — پاسخ شما بدون ثبت نتیجه ماند. برای تمرین معتبر به اینترنت متصل شوید.');
         return;
       }
-      throw err;
+      setIsGrading(false);
+      setGradingNotice('ثبت پاسخ انجام نشد؛ دوباره تلاش کن.');
+      return;
     }
 
     if (reveal) setQuestionReveals((prev) => ({ ...prev, [currentCard.questionId ?? '']: reveal! }));
 
     setActiveReport(report);
     setActiveSnapshot(snapshot);
+    setIsGrading(false);
 
     if (
       currentCard.cardType === 'question' ||
@@ -785,6 +803,11 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               let optionStyle =
                 'glass-subcard hover:border-[var(--brand-border)] text-[var(--text)]';
 
+              if (isSelected && !activeReport) {
+                optionStyle =
+                  'glass bg-[var(--brand-soft)] ring-2 ring-[var(--brand-border)] text-[var(--text)] font-bold';
+              }
+
               if (activeReport) {
                 if (isCorrectOption) {
                   optionStyle =
@@ -802,9 +825,10 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 <button
                   key={idx}
                   type="button"
-                  disabled={!!activeReport}
+                  disabled={!!activeReport || isGrading}
+                  aria-pressed={isSelected}
                   onClick={() => handleAnswerSubmit(idx)}
-                  className={`w-full text-right p-4 rounded-2xl text-sm leading-7 transition-all flex items-start justify-between gap-3 cursor-pointer disabled:cursor-default active:scale-[0.99] ${optionStyle}`}
+                  className={`w-full text-right p-4 rounded-2xl text-sm leading-7 transition-[background-color,border-color,opacity,transform] duration-150 flex items-start justify-between gap-3 cursor-pointer disabled:cursor-default active:scale-[0.99] ${optionStyle}`}
                 >
                   <div className="flex items-start gap-3">
                     <span className="w-7 h-7 rounded-full bg-[var(--surface-2)] text-[var(--text)] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5 tabular-nums">
@@ -821,10 +845,34 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                   {activeReport && isSelected && !isCorrectOption && (
                     <XCircle className="w-5 h-5 text-[var(--danger)] shrink-0 mt-1" />
                   )}
+                  {!activeReport && isSelected && isGrading && (
+                    <span className="text-[11px] font-bold text-[var(--brand)] shrink-0 mt-1 animate-pulse">در حال تصحیح…</span>
+                  )}
                 </button>
               );
             })}
           </div>
+
+          {isGrading && !activeReport && gradingNotice === null && (
+            <div role="status" className="text-center text-xs font-bold text-[var(--text-2)]">پاسخ شما در حال ثبت و تصحیح است…</div>
+          )}
+
+          {gradingNotice && (
+            <div role="alert" className="rounded-2xl bg-[var(--danger-soft)] ring-1 ring-[var(--danger)]/40 px-4 py-3 space-y-2">
+              <p className="text-xs leading-6 text-[var(--text)]">{gradingNotice}</p>
+              <button
+                type="button"
+                onClick={() => {
+                  setGradingNotice(null);
+                  setIsGrading(false);
+                  handleAnswerSubmit(selectedOption);
+                }}
+                className="min-h-[40px] px-4 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold cursor-pointer active:scale-[0.97] transition-transform"
+              >
+                تلاش دوباره
+              </button>
+            </div>
+          )}
 
           {/* ۳. پنل بازخورد و پاسخ تشریحی یکپارچه */}
           <div className="mt-3 flex justify-end">

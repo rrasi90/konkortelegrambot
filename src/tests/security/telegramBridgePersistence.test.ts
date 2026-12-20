@@ -244,13 +244,13 @@ describe('Telegram CloudStorage full learner snapshots', () => {
   it('refuses an oversized snapshot without replacing the committed cloud manifest', async () => {
     const oversized = payload(
       '2026-11-02T12:00:00.000Z',
-      'x'.repeat(3000 * 240 + 1),
+      'x'.repeat(4000 * 250 + 1),
     );
     const result = await saveStateToTelegramStorage(oversized);
 
     expect(result.localSaved).toBe(true);
     expect(result.cloudSaved).toBe(false);
-    expect(result.error).toContain('max 240');
+    expect(result.error).toContain('max 250');
     expect(cloud.has('ael_tma_v4_manifest')).toBe(false);
   });
 

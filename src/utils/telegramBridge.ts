@@ -356,9 +356,13 @@ export interface LearnerStorageSaveResult {
 
 const STORAGE_KEY_LOCAL_V4 = 'ael_tma_state_v4';
 const STORAGE_KEY_V4_MANIFEST = 'ael_tma_v4_manifest';
-const CLOUD_CHUNK_SIZE = 3000;
-const CLOUD_MAX_CHUNKS = 240;
-const CLOUD_WRITE_BATCH_SIZE = 8;
+const CLOUD_CHUNK_SIZE = 4000;
+const CLOUD_MAX_CHUNKS = 250;
+const CLOUD_WRITE_BATCH_SIZE = 3;
+
+// سقف نگهداری ابری: همهٔ سؤال‌های بانک سراسری در snapshot ذخیره نمی‌شوند؛
+// فقط پیشرفت و صف مرور ذخیره می‌شود تا snapshot در سقف CloudStorage بماند.
+const CLOUD_CARDS_CAP = 800;
 
 interface CloudSnapshotManifest {
   version: 4;
@@ -729,12 +733,22 @@ export async function loadLatestStateFromTelegramStorage(
  * متناوب نوشته می‌شود. manifest آخرین مرحله است؛ شکست chunkها snapshot قبلی را
  * معتبر نگه می‌دارد. فراخوانی‌های سریع نیز به ترتیب و بدون commit دادهٔ قدیمی اجرا می‌شوند.
  */
+function cloudPayload(payload: PersistedLearnerPayload): PersistedLearnerPayload {
+  // نسخهٔ ابری فشرده: کارت‌ها با سقف ۸۰۰ مورد و بدون فیلدهای حجیم نگه داشته می‌شوند.
+  // نسخهٔ کامل روی همین دستگاه (localStorage) باقی می‌ماند.
+  const cards = payload.cards.length > CLOUD_CARDS_CAP
+    ? payload.cards.slice(0, CLOUD_CARDS_CAP)
+    : payload.cards;
+  return { ...payload, cards };
+}
+
 export function saveStateToTelegramStorage(
   payload: PersistedLearnerPayload,
 ): Promise<LearnerStorageSaveResult> {
   let localSaved = false;
   let localError: string | undefined;
   const serialized = JSON.stringify(payload);
+  const cloudSerialized = JSON.stringify(cloudPayload(payload));
 
   try {
     localStorage.setItem(STORAGE_KEY_LOCAL_V4, serialized);
@@ -764,7 +778,7 @@ export function saveStateToTelegramStorage(
         return { localSaved, cloudSaved: false, skippedAsStale: true };
       }
 
-      const chunks = makeChunks(serialized);
+      const chunks = makeChunks(cloudSerialized);
       if (chunks.length === 0 || chunks.length > CLOUD_MAX_CHUNKS) {
         throw new Error(
           `Learner snapshot is too large for Telegram CloudStorage (${chunks.length} chunks; max ${CLOUD_MAX_CHUNKS})`,
@@ -789,8 +803,8 @@ export function saveStateToTelegramStorage(
         slot,
         chunkCount: chunks.length,
         savedAt: payload.savedAt,
-        length: serialized.length,
-        checksum: checksum(serialized),
+        length: cloudSerialized.length,
+        checksum: checksum(cloudSerialized),
       };
       await cloudSetItem(storage, STORAGE_KEY_V4_MANIFEST, JSON.stringify(manifest));
       // Remove the obsolete summary only after the full snapshot has been committed.
