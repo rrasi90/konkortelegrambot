@@ -16,11 +16,49 @@ pub struct AppConfig {
     pub admin_api_token: Option<String>,
 }
 
+/// Only plain environment names are accepted. Altare sets `ALTARE_ENV` to a
+/// base64 blob of the whole environment; treating that as the environment name
+/// both broke production gates and could leak secrets through logs.
+fn sanitize_app_env(raw: &str) -> Option<String> {
+    match raw.trim().to_lowercase().as_str() {
+        "production" | "prod" => Some("production".to_string()),
+        "staging" | "stage" => Some("staging".to_string()),
+        "development" | "dev" | "local" => Some("development".to_string()),
+        _ => None,
+    }
+}
+
 impl AppConfig {
     pub fn from_env() -> Result<Self, String> {
-        let app_env = env::var("APP_ENV")
-            .or_else(|_| env::var("ALTARE_ENV"))
-            .unwrap_or_else(|_| "development".to_string());
+        let public_base_url = env::var("PUBLIC_BASE_URL")
+            .or_else(|_| env::var("ALTARE_URL"))
+            .ok()
+            .map(|v| v.trim().trim_end_matches('/').to_string())
+            .filter(|v| !v.is_empty());
+
+        let explicit_env = env::var("APP_ENV")
+            .ok()
+            .and_then(|raw| sanitize_app_env(&raw))
+            .or_else(|| {
+                env::var("ALTARE_ENV")
+                    .ok()
+                    .and_then(|raw| sanitize_app_env(&raw))
+            });
+        let app_env = explicit_env.unwrap_or_else(|| {
+            let looks_public = public_base_url
+                .as_deref()
+                .map(|url| {
+                    url.starts_with("https://")
+                        && !url.contains("localhost")
+                        && !url.contains("127.0.0.1")
+                })
+                .unwrap_or(false);
+            if looks_public {
+                "production".to_string()
+            } else {
+                "development".to_string()
+            }
+        });
 
         let port: u16 = env::var("PORT")
             .ok()
@@ -44,12 +82,6 @@ impl AppConfig {
         let telegram_webhook_secret = env::var("TELEGRAM_WEBHOOK_SECRET")
             .ok()
             .map(|v| v.trim().to_string())
-            .filter(|v| !v.is_empty());
-
-        let public_base_url = env::var("PUBLIC_BASE_URL")
-            .or_else(|_| env::var("ALTARE_URL"))
-            .ok()
-            .map(|v| v.trim().trim_end_matches('/').to_string())
             .filter(|v| !v.is_empty());
 
         let session_secret = env::var("SESSION_SECRET")

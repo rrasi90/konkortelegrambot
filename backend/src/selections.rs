@@ -53,6 +53,15 @@ fn normalize_profile_exam_level(value: &Value) -> Option<String> {
     }
 }
 
+/// Doctorate degrees are selected by their official catalog major id instead
+/// of a master's sub-group (they have different exam booklets).
+fn normalize_selection_unit(raw: &str) -> String {
+    match raw.trim() {
+        "phd_all" => "phd_management_all".to_string(),
+        other => other.to_string(),
+    }
+}
+
 fn sub_group_allowed(group: &str) -> bool {
     matches!(
         group,
@@ -65,6 +74,10 @@ fn sub_group_allowed(group: &str) -> bool {
             | "stpolicy"
             | "financial"
             | "amad"
+            | "phd_management_all"
+            | "phd_business"
+            | "phd_financial"
+            | "phd_tourism_management"
     )
 }
 
@@ -86,6 +99,9 @@ fn sub_group_tracks(group: &str) -> Vec<String> {
         "business" => &["common", "business", "strategy"],
         "industrial" => &["common", "industrial"],
         "technology" => &["common", "technology"],
+        "phd_business" => &["common", "business", "strategy"],
+        "phd_financial" => &["common", "financial"],
+        "phd_tourism_management" => &["common", "tourism"],
         _ => &["common"],
     };
     tracks.iter().map(|t| (*t).to_string()).collect()
@@ -286,15 +302,17 @@ pub async fn save_exam_selection(
         return Err(AppError::BadRequest("سال کنکور نامعتبر است (1390–1420)".into()));
     }
 
-    let raw_sub_group = payload
+    let raw_sub_group_input = payload
         .sub_group_id
         .as_ref()
         .and_then(Value::as_str)
         .map(str::trim)
         .unwrap_or_default();
-    if raw_sub_group.is_empty() || raw_sub_group.chars().count() > 64 {
+    if raw_sub_group_input.is_empty() || raw_sub_group_input.chars().count() > 64 {
         return Err(AppError::BadRequest("شناسه زیرگروه نامعتبر است".into()));
     }
+    let raw_sub_group_owned = normalize_selection_unit(raw_sub_group_input);
+    let raw_sub_group = raw_sub_group_owned.as_str();
     if !sub_group_allowed(raw_sub_group) {
         return Err(AppError::BadRequest(
             "زیرگروه انتخابی در کاتالوگ رسمی آزمون وجود ندارد".into(),
@@ -476,6 +494,7 @@ pub async fn save_course_selections(
         .filter(|s| !s.is_empty())
         .map(str::to_string);
     let sub_group_id = requested_sub_group
+        .map(|raw| normalize_selection_unit(&raw))
         .or_else(|| current.as_ref().map(|s| s.sub_group_id.clone()))
         .ok_or_else(|| AppError::Conflict("اول زیرگروه آزمون را انتخاب کن".into()))?;
     if !sub_group_allowed(&sub_group_id) {

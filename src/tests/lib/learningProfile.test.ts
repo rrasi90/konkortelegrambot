@@ -37,8 +37,8 @@ describe('syncCourseSelection — نرمال‌سازی زیرگروه', () => {
     });
   });
 
-  it('شناسهٔ قدیمی/کاتالوگی را به null تبدیل می‌کند تا سرور از پروفایل فعال استفاده کند', async () => {
-    const spy = vi
+  it('برای دکتری شناسهٔ رسمی رشته را می‌فرستد و phd_all را به phd_management_all نگاشت می‌کند', async () => {
+    const first = vi
       .spyOn(serverGrading, 'authedFetch')
       .mockResolvedValueOnce(jsonResponse({ ok: true, active: ['management_theories'] }));
 
@@ -48,8 +48,43 @@ describe('syncCourseSelection — نرمال‌سازی زیرگروه', () => {
     });
 
     expect(ok).toBe(true);
-    expect(sentBody(spy)).toEqual({
+    expect(sentBody(first)).toEqual({
       courseIds: ['management_theories'],
+      examLevel: 'doctorate',
+      subGroupId: 'phd_management_all',
+    });
+
+    vi.restoreAllMocks();
+    const second = vi
+      .spyOn(serverGrading, 'authedFetch')
+      .mockResolvedValueOnce(jsonResponse({ ok: true, active: ['tourism_policy'] }));
+
+    const okTourism = await syncCourseSelection(['tourism_policy'], {
+      examLevel: 'doctorate',
+      subGroupId: 'phd_tourism_management',
+    });
+
+    expect(okTourism).toBe(true);
+    expect(sentBody(second)).toEqual({
+      courseIds: ['tourism_policy'],
+      examLevel: 'doctorate',
+      subGroupId: 'phd_tourism_management',
+    });
+  });
+
+  it('شناسهٔ نامعتبر را به null تبدیل می‌کند تا سرور از پروفایل فعال استفاده کند', async () => {
+    const spy = vi
+      .spyOn(serverGrading, 'authedFetch')
+      .mockResolvedValueOnce(jsonResponse({ ok: true, active: [] }));
+
+    const ok = await syncCourseSelection(['marketing'], {
+      examLevel: 'doctorate',
+      subGroupId: 'not-a-real-major',
+    });
+
+    expect(ok).toBe(true);
+    expect(sentBody(spy)).toEqual({
+      courseIds: ['marketing'],
       examLevel: 'doctorate',
       subGroupId: null,
     });

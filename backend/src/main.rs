@@ -254,6 +254,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
                 arshad_corrupt_skipped = summary.arshad_corrupt_skipped,
                 phd = summary.phd_imported,
                 phd_corrupt_skipped = summary.phd_corrupt_skipped,
+                flashcards = summary.flashcards_imported,
+                flashcards_skipped = summary.flashcards_skipped,
                 "bootstrap content import completed"
             ),
             Ok(_) => tracing::info!("content already imported; skipping bootstrap import"),

@@ -259,9 +259,6 @@ export default function App() {
   const [customSessionQueue, setCustomSessionQueue] = useState<ReviewCard[] | null>(
     null
   );
-  const [selectedLessonNodeId, setSelectedLessonNodeId] = useState<string | null>(
-    'mb.structure'
-  );
   const [selectedSubjectId, setSelectedSubjectId] = useState<KonkorCourseSectionId | null>(null);
 
   // بازیابی async از CloudStorage؛ تا پایان این مرحله autosave و تعامل آموزشی مسدود است.
@@ -877,6 +874,24 @@ export default function App() {
     }
   };
 
+  // بازکردن درسنامه از روی گراف/کتابخانه: اگر درسنامهٔ تعاملی هست، جلسهٔ درسنامه؛
+  // وگرنه تمرین همان مبحث و در نهایت کتابخانهٔ صوتی.
+  const handleOpenLessonNode = (nodeId: string) => {
+    if (!nodes.some((node) => node.id === nodeId)) return;
+    if (lessons[nodeId]) {
+      handleStartPracticeNode(nodeId, 'remedial');
+      return;
+    }
+    const hasQuestions = questions.some(
+      (q) => q.nodeId === nodeId && !q.isQuarantinedProof
+    );
+    if (hasQuestions) {
+      handleStartPracticeNode(nodeId, 'practice');
+      return;
+    }
+    setActiveTab('audio');
+  };
+
   // شروع جلسه از فهرست سؤالی که آزمون‌ساز یا پاسخ‌برگ انتخاب کرده است.
   const handleStartCustomQuestions = (selectedQuestions: QuestionItem[]) => {
     const now = new Date();
@@ -935,8 +950,7 @@ export default function App() {
     } else if (cmd.type === 'zero_reset') {
       handleResetToZeroState();
     } else if (cmd.type === 'lesson') {
-      setSelectedLessonNodeId(cmd.nodeId);
-      setActiveTab('audio');
+      handleOpenLessonNode(cmd.nodeId);
     } else if (cmd.type === 'practice') {
       handleStartPracticeNode(cmd.nodeId, 'practice');
     } else if (cmd.type === 'proof') {
@@ -1059,10 +1073,7 @@ export default function App() {
       entries={mistakeEntries}
       nodes={nodes}
       onStartMistakeSession={handleStartMistakeSession}
-      onOpenLessonNode={(nodeId) => {
-        setSelectedLessonNodeId(nodeId);
-        setActiveTab('audio');
-      }}
+      onOpenLessonNode={handleOpenLessonNode}
       onToggleResolved={(questionId, resolved) => {
         setMistakeEntries((prev) =>
           markMistakeResolved(prev, questionId, resolved)
@@ -1221,7 +1232,7 @@ export default function App() {
         } ${
           isTmaMobileFrame
             ? 'max-w-[440px] my-4 border-4 border-[var(--border-strong)] rounded-[24px] bg-[var(--ink)] px-3.5 py-4'
-            : 'max-w-[960px] px-3 sm:px-6 py-3 sm:py-5'
+            : 'max-w-[1240px] px-3 sm:px-6 lg:px-8 py-3 sm:py-5'
         }`}
       >
         {/* نوار بالای اختصاصی در حالت پیش‌نمایش قاب موبایل مینی‌اپ تلگرام */}
@@ -1350,10 +1361,7 @@ export default function App() {
               }))
             }
             onStartPracticeNode={handleStartPracticeNode}
-            onOpenLessonNode={(nodeId) => {
-              setSelectedLessonNodeId(nodeId);
-              setActiveTab('audio');
-            }}
+            onOpenLessonNode={handleOpenLessonNode}
             onNavigateTab={(t) => {
               setHomeSection('today');
               setActiveTab(t === 'lessons' || t === 'subject_hub' ? 'audio' : t);
@@ -1481,10 +1489,7 @@ export default function App() {
                 setActiveTab('home');
               }
             }}
-            onOpenLessonNode={(nodeId) => {
-              setSelectedLessonNodeId(nodeId);
-              setActiveTab('audio');
-            }}
+            onOpenLessonNode={handleOpenLessonNode}
             onOpenMistakeNotebook={() => setActiveTab('notebook')}
             onRestartMistakes={handleStartMistakeSession}
             onRecordMistakeReason={handleRecordMistakeReason}
@@ -1668,10 +1673,7 @@ export default function App() {
                 setActiveTab('study');
               }
             }}
-            onOpenLessonNode={(nodeId) => {
-              setSelectedLessonNodeId(nodeId);
-              setActiveTab('audio');
-            }}
+            onOpenLessonNode={handleOpenLessonNode}
               />
             )}
           </div>
@@ -1688,10 +1690,7 @@ export default function App() {
             <ReviewBookView
               selectedSubjectIds={activeSubjectIds}
               isDark={isDark}
-              onOpenLessonNode={(nodeId) => {
-                setSelectedLessonNodeId(nodeId);
-                setActiveTab('audio');
-              }}
+              onOpenLessonNode={handleOpenLessonNode}
               onExit={() => setActiveTab('home')}
             />
           </Suspense>
@@ -1972,8 +1971,7 @@ export default function App() {
             } else if (action.type === 'zero_reset') {
               handleResetToZeroState();
             } else if (action.type === 'lesson' && action.nodeId) {
-              setSelectedLessonNodeId(action.nodeId);
-              setActiveTab('audio');
+              handleOpenLessonNode(action.nodeId);
             } else if (action.type === 'practice' && action.nodeId) {
               handleStartPracticeNode(action.nodeId, 'practice');
             } else if (action.type === 'proof' && action.nodeId) {
@@ -2016,12 +2014,6 @@ export default function App() {
             setOnboarding(r);
             if (r.selectedSubjectIds && r.selectedSubjectIds.length > 0) {
               setActiveSubjectIds(r.selectedSubjectIds);
-              if (r.level !== 'bachelor') {
-                void syncCourseSelection(r.selectedSubjectIds, {
-                  examLevel: r.level === 'phd' ? 'doctorate' : 'master',
-                  subGroupId: r.track ?? (r.level === 'phd' ? 'phd_all' : null),
-                });
-              }
             }
             try {
               window.localStorage.setItem('ael.onboarding', JSON.stringify(r));
@@ -2054,8 +2046,21 @@ export default function App() {
                 selectedMajorBranch: r.track as typeof prev.selectedMajorBranch,
                 selectedMajorBranches: (r.tracks ?? []) as typeof prev.selectedMajorBranches,
               }));
-              // سطح انتخاب‌شده را به پروفایل سرور هم بفرست؛ خطای شبکه onboarding را نمی‌شکند.
-              void syncExamProfile({ level: r.level, track: r.track, examDate: r.examDate });
+              // اول سطح/رشته به پروفایل سرور می‌رود، بعد درس‌ها؛ وگرنه سرور
+              // انتخاب درس را به‌خاطر نداشتن زیرگروه فعال رد می‌کند (۴۰۹).
+              void (async () => {
+                await syncExamProfile({
+                  level: r.level === 'phd' ? 'phd' : 'arshad',
+                  track: r.track,
+                  examDate: r.examDate,
+                });
+                if (r.selectedSubjectIds && r.selectedSubjectIds.length > 0) {
+                  await syncCourseSelection(r.selectedSubjectIds, {
+                    examLevel: r.level === 'phd' ? 'doctorate' : 'master',
+                    subGroupId: r.track ?? (r.level === 'phd' ? 'phd_all' : null),
+                  });
+                }
+              })();
             }
           }}
         />
