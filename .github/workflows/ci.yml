@@ -35,6 +35,7 @@ jobs:
       - run: npm test
       - run: npm run test:db
       - run: npm run build
+      - run: npm run build:miniapp
       - run: npm run audit:client-bundle
       - run: npm run ael:pdf:check  # AEL-313: no PDF may enter commits
       - run: npx tsx scripts/qa/engine-parity-harness.mts
@@ -48,6 +49,21 @@ jobs:
       - run: npm run check:preflight
       - run: npm run build:worker
       - run: npm run audit:miniapp
+      - name: Exam content pipeline (tourism 2170 → registry → manifest → load → export → restore → validate)
+        run: |
+          npm run import:exam-phd-tourism-2170
+          npm run build:canonical-registry
+          npm run audit:canonical-registry
+          npm run exam:content:manifest
+          npm run exam:content:reload
+          npm run exam:content:export
+          npm run exam:content:restore
+          npm run exam:content:validate
+      - name: Ensure deterministic tourism/registry/map outputs are current
+        run: |
+          node content/exam-map/scripts/build-manifests.mjs
+          node content/exam-map/scripts/validate.mjs
+          git diff --exit-code -- src/data/phdTourism2170Docx.ts content/questions/bank-official_traced_phd.json content/exam-import-staging/phd-tourism-2170-20261220 apps/worker/src/data/canonical-question-registry.json content/exam-key-evidence/canonical-registry-debt-baseline.json content/exam-map docs/exam-map/lesson-coverage.md docs/exam-map/exam-ranges.md data/manifests/exam-content-manifest.json data/manifests/pdf-candidates.json
       # Offline bundle archived in archive/removed-2026-12/offline/ (see docs/architecture/MINIAPP_ARCHITECTURE_DECISIONS_FA.md).
       # Online bundle security gates remain active via audit:client-bundle and audit:miniapp.
       - name: Validate Wrangler bundle without deploying

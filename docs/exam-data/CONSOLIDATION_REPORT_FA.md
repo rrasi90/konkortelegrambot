@@ -218,3 +218,65 @@ node scripts/ingestion/update-manifest-status.mjs
 - شاخهٔ نهایی: `data/consolidate-exam-content`.
 - کامیت جدید ساخته نشد؛ همهٔ تغییرات در working tree همین شاخه هستند. دلیل، وجود تغییرات قبلی کاربر در working tree و نبود درخواست صریح برای commit بود.
 - درخواست ادغام ساخته نشد و هیچ merge یا release انجام نشد. بدون اجازهٔ کاربر هیچ ادغامی انجام نمی‌شود.
+
+## ۱۷. به‌روزرسانی مأموریت اصلاح شاخه — ۲۰ دسامبر ۲۰۲۶
+
+این بخش اعداد قدیمی بالا را برای وضعیت فعلی شاخه به‌روز می‌کند. همهٔ اعداد از خروجی تولیدی همان روز استخراج شده‌اند.
+
+### ۱۷٫۱ وضعیت Git و پایهٔ کار
+- شاخه: `data/consolidate-exam-content`؛ `origin/main` زمان همگام‌سازی `1d512ff1` بود و با merge معمولی (کامیت `58945ce0`) وارد شاخه شد. تعارض‌ها با حفظ رفتار main در OnboardingModal و تست‌هایش و بازتولید کامل miniapp حل شدند.
+- فایل‌های untracked کاربر (`uploads/`) حذف یا بازنویسی نشدند. هیچ force-push، reset --hard یا clean انجام نشد و هیچ merge به main رخ نداد.
+
+### ۱۷٫۲ دکتری گردشگری ۲۱۷۰ (از ده Word مالک)
+- هر ده فایل Word با SHA-256 ثبت‌شده در `docx-manifest.json` خوانده و هویت سال/کد کنترل از سربرگ Word با manifest تطبیق داده شد؛ ۰ اختلاف هویت و ۰ قرنطینه.
+- ۷۶۰ سؤال اعلامی، ۷۶۰ سؤال Parse‌شده، ۷۶۰ پذیرفته‌شده، ۰ ردشده، ۰ ناقص، ۰ unmapped؛ ۰ duplicate candidate بین سال‌ها.
+- سه بخش صریح Word: روش تحقیق و آمار ۲۸۰، اصول و مبانی خط‌مشی‌گذاری در گردشگری ۲۴۵، برنامه‌ریزی، توسعه و مدیریت گردشگری ۲۳۵. هیچ سؤالی به math_stats یا درس دیگری نسبت داده نشد.
+- کلید پاسخ: در هیچ Word جدول کلید نیست و شاهد منتشرشده‌ای برای ۲۱۷۰ در `phd-answer-key-sources.json` وجود ندارد؛ ۷۶۰ سؤال با `answer_state=missing`، `registry_status=partial`، `ambiguityReason=missing_answer_key` و بدون کلید/توضیح ثبت شدند. `rights_status=owner_attested_permission` مطابق قرارداد موجود بانک رسمی مالک است و `review_status=not_reviewed` است.
+
+| سال | کد کنترل | اعلامی | Parse‌شده | پذیرفته | ردشده | دارای کلید تأییدشده | کلید مفقود | تعارض | جای‌گذاری |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ۱۳۹۶ | 134F | ۸۰ | ۸۰ | ۸۰ | ۰ | ۰ | ۸۰ | ۰ | ۸۰ |
+| ۱۳۹۷ | 134E | ۸۰ | ۸۰ | ۸۰ | ۰ | ۰ | ۸۰ | ۰ | ۸۰ |
+| ۱۳۹۸ | 533A | ۸۰ | ۸۰ | ۸۰ | ۰ | ۰ | ۸۰ | ۰ | ۸۰ |
+| ۱۳۹۹ | 133E | ۸۰ | ۸۰ | ۸۰ | ۰ | ۰ | ۸۰ | ۰ | ۸۰ |
+| ۱۴۰۰ | 333A | ۸۰ | ۸۰ | ۸۰ | ۰ | ۰ | ۸۰ | ۰ | ۸۰ |
+| ۱۴۰۱ | 133F | ۸۰ | ۸۰ | ۸۰ | ۰ | ۰ | ۸۰ | ۰ | ۸۰ |
+| ۱۴۰۲ | 333F | ۷۰ | ۷۰ | ۷۰ | ۰ | ۰ | ۷۰ | ۰ | ۷۰ |
+| ۱۴۰۳ | 623C | ۷۰ | ۷۰ | ۷۰ | ۰ | ۰ | ۷۰ | ۰ | ۷۰ |
+| ۱۴۰۴ | 823A | ۷۰ | ۷۰ | ۷۰ | ۰ | ۰ | ۷۰ | ۰ | ۷۰ |
+| ۱۴۰۵ | 623A | ۷۰ | ۷۰ | ۷۰ | ۰ | ۰ | ۷۰ | ۰ | ۷۰ |
+| **جمع** | — | **۷۶۰** | **۷۶۰** | **۷۶۰** | **۰** | **۰** | **۷۶۰** | **۰** | **۷۶۰** |
+
+### ۱۷٫۳ کیفیت دیتاست و رجیستری
+- رجیستری canonical: ۷٬۴۵۶ رکورد (verified ۵٬۷۶۱ · partial ۸۱۰ · authored ۳۷۷ · blocked ۵۰۸)؛ سطح: master ۴٬۴۸۰ · doctorate ۲٬۵۹۹ · unknown ۳۷۷. بدهی ثبت‌شده ratchet برابر ۱٬۳۱۸ (۵۵۸ قبلی + ۷۶۰ گردشگری بدون کلید).
+- خروجی Load در PGlite: canonical_questions ۷٬۴۰۱ · question_appearances ۷٬۰۷۹ · answer_keys ۶٬۵۴۵ · explanations ۶٬۶۳۵ · source_evidence ۷٬۴۰۱ · logical_sources ۳٬۸۱۷ · source_assets ۳٬۶۸۶ · question_topics ۸٬۴۴۴ · flashcards ۷۵ · topics ۲۰۷ · data_quality_issues ۱٬۸۵۸.
+- جای‌گذاری: ۷٬۰۷۹ رکورد (single_lesson ۵٬۹۵۴ · multi_lesson_range ۱٬۰۶۰ · no_collection ۴۹ · no_booklet_evidence ۱۶)؛ ۷٬۰۳۰ متصل به مجموعه و ۷٬۰۱۴ متصل به درس. جای‌گذاری ۲۱۷۰: ۷۶۰ رکورد، همه single_lesson روی سه مؤلفهٔ رسمی.
+- گزارش manifest منابع: ۳۸۵۶ فایل (۱۸۵٬۴۷۱٬۷۰۹ بایت) · ۳٬۸۱۷ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
+- تکراری/ایتام: ۰ orphan در appearanceها؛ stale آرشیوشده در اجرای idempotent جاری ۰؛ duplicate candidate گردشگری ۰. داده‌های قدیمی `question_appearances.question_id` حفظ می‌شوند و reconciliation فقط ردیف‌های canonical را مدیریت می‌کند.
+
+### ۱۷٫۴ پایپ‌لاین، هویت appearance، Load/Export/Restore
+- شناسهٔ appearance از ترکیب شناسهٔ canonical، سال، کد مجموعه، کد کنترل، شمارهٔ سؤال و ویرایش ساخته می‌شود (`appearanceIdFor`) و با index یکتای `uq_question_appearances_canonical_identity` هماهنگ است.
+- تابع `upsertRows` اکنون attempted/inserted/updated/unchanged/rejected برمی‌گرداند؛ اجرای دوم load دادهٔ تکراری نساخت. حذف ردیف stale به‌صورت تراکنشی و با آرشیو در جدول جدید `exam_content_stale_archive` انجام می‌شود.
+- پرچم `--reset` در `NODE_ENV=production` یا وجود URL دیتابیس راه دور یا مسیر غیرمحلی fail-closed رد می‌شود (تست خودکار دارد).
+- هر Load یک `run_id` یکتا با timestamp واقعی و رویدادهای append-only دارد؛ `docxDocuments` از manifest واقعی (۷۹) می‌آید.
+- خروجی Export قطعی: ۵۳٬۷۴۴ رکورد، JSONL خام ۷۷٬۴۴۹٬۰۳۲ بایت، فشرده ۷٬۹۶۴٬۶۰۱ بایت؛ fingerprint `c9d2655690fdc00d6df0653c0a00890f60f84cd02505f759d8c01c86761b52eb`. Restore روی دیتابیس خالی همین fingerprint و شمارش‌ها را داد؛ ۱۶/۱۶ بررسی اعتبارسنجی سبز.
+- سنجه‌های benchmark روی PGlite 0.5.15 (PostgreSQL 18.6 wasm، محلی): export ۲۲۶۸ms، load ۶۳۰۷ms، restore ۶۸۵۷ms، lookup ۰٫۳۰۳ms، bundle بیست‌سؤالی ۱٫۶۴۹ms، search full-text ۳۹۴٫۵۲۲ms، فیلتر ساختاریافته ۳۳٫۷۰۸ms. این اعداد benchmark روی PostgreSQL/Supabase واقعی نیستند.
+
+### ۱۷٫۵ دیتابیس و API
+- مهاجرت قبلی ۰۰۳۶ بازنویسی نشد؛ مهاجرت جدید `0037_exam_content_security_reconciliation.sql` اضافه شد: جدول آرشیو stale، بازتعریف `search_exam_questions` با appearance هم‌فیلتر با فیلترها، حذف ستون `explanation_text` از خروجی RPC، اعمال allowlist انتشار، RLS روی همهٔ جدول‌های canonical/پاسخ/شاهد بدون policy عمومی، و لغو execute از anon/authenticated.
+- اجرای migration فقط روی PGlite محلی تست شد (فرش، replay، rollback، restore). **روی Supabase واقعی اجرا نشد چون credential معتبر در محیط نبود.**
+- API عمومی `/api/exam-content/*`: allowlist `visibility_status=operational` + `rights_status in (owner_attested_permission, original_ael)` + `verification_status in (verified, provisional)`؛ پاسخ صحیح، توضیح، `source_reference`، evidence و provenance از projection عمومی حذف‌اند. `/api/exam-content/coverage` عمومی حذف و به مسیر مدیریتی منتقل شد.
+- مسیرهای مدیریتی جدید `/api/exam-content/admin/questions/:id`، `.../appearances` و `/api/exam-content/admin/coverage` پشت `ADMIN_API_TOKEN` یا نشست ادمین با مجوز `registry:read` هستند. `getQuestionAdmin` فقط در این مسیرها answer_keys/explanations/source_evidence را می‌خواند.
+- محدودیت‌ها: سقف limit=۱۰۰، offset حداکثر ۱۰۰٬۰۰۰، طول query حداکثر ۲۰۰، اعتبارسنجی سال/مقطع/شناسه، `returned`/`hasMore`/`nextOffset` دقیق، timeout پنج‌ثانیه و پیام خطای sanitized بدون افشای بدنهٔ upstream یا کلید سرویس.
+- تست‌های امنیتی worker (۱۱ تست) و تست‌های پایپ‌لاین (۷ تست) شامل عدم نشت کلید، ۴۰۳ بدون احراز هویت، ۴۰۰ ورودی نامعتبر، دسترسی ادمین، فیلتر appearance و RLS اضافه شدند.
+
+### ۱۷٫۶ رابط کاربری
+- صفحهٔ کتابخانهٔ مطالعه (`ExamMapLessonsView`) در حالت پیش‌فرض `static` از کاتالوگ و سؤال‌های تولیدشدهٔ همان رجیستری canonical می‌خواند و اکنون ۷۶۰ سؤال ۲۱۷۰ و سه مؤلفه/بستهٔ رسمی را نشان می‌دهد.
+- با `VITE_EXAM_CONTENT_API=api` صفحه فقط از API عمومی می‌خواند: حالت‌های loading، error با دکمهٔ retry، withheld و خطای عدم اتصال نمایش داده می‌شوند و **هیچ fallback خاموشی به بانک دیگر وجود ندارد**. کلاینت هر فیلد پاسخ/توضیح/evidence را در پاسخ API مسدود می‌کند.
+- سؤال‌های ۲۱۷۰ با سال، شمارهٔ دفترچه و یادآوری صریح «کلید رسمی پاسخ در منابع موجود نیست» نمایش داده می‌شوند و گزینه‌ها غیرفعال‌اند؛ تصحیح پاسخ همچنان فقط از server grading موجود است. تست `studyLibrary.test.tsx` از انتظار «بدون سؤال» به بررسی محتوای واقعی، سال/شماره، کلید مفقود و عدم fallback تغییر کرد.
+
+### ۱۷٫۷ وضعیت CI، مستندات و کارهای باز
+- گردش‌کار `exam-map-validation.yml` گسترش یافت (npm ci، بازتولید ۲۱۷۰ و رجیستری، manifest قطعی دوبار، diff خروجی‌های تولیدی، generator/validator نقشه). `ci.yml` نیز build miniapp و اجرای کامل چرخهٔ tourism→registry→manifest→load→export→restore→validate و diff خروجی‌های قطعی را روی PR اجرا می‌کند.
+- مقدار `generatedAt` manifest منابع قطعی شد (بدون timestamp زمان اجرا) و دو اجرای پیاپی هش یکسان دادند.
+- کارهای باز جدید: U-24 کلید/پاسخ‌نامهٔ رسمی ۲۱۷۰، U-25 بازبینی حقوق/علمی ۲۱۷۰، U-26 اجرای ۰۰۳۶/۰۰۳۷ روی Supabase واقعی (اجرا نشده)، U-27 فعال‌سازی پیش‌فرض UI روی API پس از آماده‌شدن Supabase، U-28 ادامهٔ ممیزی امنیتی خارج از این صفحه. جزئیات در `docs/exam-map/unresolved-items.md`.
+- در این مرحله هیچ production deploy یا merge به main انجام نشد.

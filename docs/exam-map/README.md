@@ -31,10 +31,11 @@
 - ارشد مدیریت ۱۱۴۲: ۱۵ ویرایش Word مالک از ۱۳۹۱ تا ۱۴۰۵ با ۲۴۰ بازهٔ درس و ۴٬۴۸۰ سؤال canonical.
 - دکتری مدیریت ۲۱۶۲: ۹ ویرایش Word مالک با بازهٔ درس (۱۳۹۷ تا ۱۴۰۴) و ۱٬۲۴۰ سؤال canonical.
 - دکتری تاریخی ۲۱۶۹: ۷ ویرایش Word مالک از ۱۳۹۶ تا ۱۴۰۲ با ۲۸ بازهٔ درس و ۵۵۰ سؤال canonical.
-- دکتری گردشگری ۲۱۷۰: ۱۰ ویرایش Word مالک از ۱۳۹۶ تا ۱۴۰۵ با ۳۰ بازهٔ درس؛ متن سؤال هنوز در رجیستری canonical نیست.
+- دکتری گردشگری ۲۱۷۰: ۱۰ ویرایش Word مالک از ۱۳۹۶ تا ۱۴۰۵ با ۳۰ بازهٔ درس و **۷۶۰ سؤال canonical** (۷۶۰ appearance، سه مؤلفهٔ صریح Word: ۲۸۰/۲۴۵/۲۳۵). کلید رسمی در منابع موجود نیست؛ همه با `answer_state=missing` ثبت شدند.
 - دکتری تاریخی ۲۱۰۷: یک ویرایش Word مالک از ۱۳۹۵ با ۳ بازهٔ درس؛ متن سؤال هنوز در رجیستری canonical نیست.
 - علوم پزشکی ارشد و دکتری: ساختار رسمی جزئی در نقشه هست؛ فایل آزمونی در مخزن نیست.
-- جمع فایل‌های منبع شناسایی‌شده: ۱۳۶ فایل در قالب‌های Word، PDF، متن، JSON و Markdown؛ ۱۰۶ فایل متصل به ویرایش و ۳۰ فایل با دلیل ثبت‌شده بدون هویت کامل.
+- جمع فایل‌های منبع در خروجی تولیدی `exam-editions.json`: ۱۲۲ فایل (۹۲ متصل به ویرایش و ۳۰ فایل بدون هویت کامل)؛ ۱۴ PDF آرشیوشده جداگانه در manifest منابع ثبت‌اند.
+- جمع رجیستری canonical: ۷٬۴۵۶ رکورد (verified ۵٬۷۶۱ · partial ۸۱۰ · authored ۳۷۷ · blocked ۵۰۸)؛ جای‌گذاری: ۷٬۰۷۹ رکورد (۵٬۹۵۴ یک‌درسی، ۱٬۰۶۰ چنددرسی، ۱۶ بدون شاهد دفترچه، ۴۹ بدون مجموعه).
 
 ## قوانین
 1. عنوان مشترک دو ماده به معنی یکسان بودن دامنه امتحانی یا منبع نیست.
@@ -53,3 +54,18 @@ node content/exam-map/scripts/validate.mjs
 ```
 
 خروجی‌های تولیدی در `content/exam-map/taxonomy/` و دو گزارش `docs/exam-map/lesson-coverage.md` و `docs/exam-map/exam-ranges.md` هستند. گردش‌کار اعتبارسنجی همین دو دستور را اجرا می‌کند و کهنگی خروجی‌ها را می‌گیرد.
+
+## بازتولید محتوای ۲۱۷۰ و پایپ‌لاین
+```bash
+npm run import:exam-phd-tourism-2170
+npm run build:canonical-registry
+npm run audit:canonical-registry
+npm run exam:content:manifest
+npm run exam:content:reload
+npm run exam:content:export
+npm run exam:content:restore
+npm run exam:content:validate
+```
+- سؤال‌های ۲۱۷۰ از ده Word مالک با `tools/exam-import/parse-phd-tourism-2170.py` خوانده می‌شوند؛ گزارش سال‌به‌سال در `content/exam-import-staging/phd-tourism-2170-20261220/import-report.json` است.
+- مهاجرت‌های جدید `0036` و `0037` روی PostgreSQL تعبیه‌شدهٔ PGlite تست شده‌اند؛ اجرای روی Supabase واقعی انجام نشده است.
+- مسیر API عمومی `/api/exam-content/*` فقط محتوای allowlist را برمی‌گرداند و پاسخ/توضیح/evidence را افشا نمی‌کند؛ مسیرهای مدیریتی پشت احراز هویت/RBAC موجودند. رابط مطالعه با `VITE_EXAM_CONTENT_API=api` به همین API وصل می‌شود و پیش‌فرض `static` از کاتالوگ تولیدی همان رجیستری استفاده می‌کند.

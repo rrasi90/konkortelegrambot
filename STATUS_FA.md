@@ -33,7 +33,7 @@
 
 مهاجرت‌ها از `0001_init.sql` تا `0032_exam_selection_bachelor.sql` ادامه دارند.
 
-### به‌روزرسانی ۱۴ نوامبر ۲۰۲۶ (بعدازظهر) — «هیچ فصل بدون سؤال»
+### به‌روزرسانی ۱۴ نوامبر ۲۰۲۶ (بعدازظهر): «هیچ فصل بدون سؤال»
 
 - **۲۳۱ تست تألیفی فصل** در [src/data/chapterAuthoredQuestions.ts](src/data/chapterAuthoredQuestions.ts) اضافه شد؛ ۷۷ فصل از فصل‌های کلیدی ۱۴ کتاب که سؤال وابسته نداشتند، هرکدام ۳ تست چهارگزینه‌ای هم‌سطح آزمون گرفتند. کلید و تشریح فقط در رجیستری سرور (`apps/worker/src/data/client-bank-keys.server.ts` — مجموع ۴۷۰ کلید) است و `audit:miniapp` بدون افشای کلید می‌گذرد.
 - پوشش سؤال فصل‌ها با [scripts/content/audit-chapter-questions.mts](scripts/content/audit-chapter-questions.mts) ممیزی شد: ۱۰/۱۰ فصل برای همهٔ کتاب‌ها، صفر فصل خالی ([docs/content-coverage/chapter-question-audit.txt](docs/content-coverage/chapter-question-audit.txt)). تست پوشش جدید: [src/tests/content/chapterQuestionCoverage.test.ts](src/tests/content/chapterQuestionCoverage.test.ts).
@@ -55,7 +55,7 @@
 ### به‌روزرسانی ۲ دسامبر ۲۰۲۶ — دور اصلاح موتور صلاحیت (AER-09)
 
 - کوییز شبانه به موتور مرکزی وصل شد؛ ارزیابی صلاحیت پیش از انتخاب سؤال و پیش از صدور بلیت اجرا می‌شود و `meta.eligibility` همراه پاسخ برمی‌گردد. برای هیچ سؤال حذف‌شده بلیتی صادر نمی‌شود.
-- `factsFromQuestion` کامل شد: نسخه سؤال (`itemVersion`)، چرخه عمر، وضعیت کلید، وضعیت بازبینی، حقوق، قرنطینه و تعارض منتقل می‌شوند و `factsRevision` در کلید کش می‌آید.
+- قابلیت `factsFromQuestion` کامل شد: نسخه سؤال (`itemVersion`)، چرخه عمر، وضعیت کلید، وضعیت بازبینی، حقوق، قرنطینه و تعارض منتقل می‌شوند و `factsRevision` در کلید کش می‌آید.
 - نگاشت وضعیت کلید از شواهد مخزن ساخته شد: ۴۸۲ کلید مفقود از ratchet بدهی و ۶۵ تعارض داوری‌شده. وجود `correctOption` دیگر هرگز «کلید تأییدشده» تفسیر نمی‌شود.
 - شبیه‌ساز آزمون مرز سال گرفت: سؤال رسمی سال دیگر یا بی‌سال وارد جلسه نمی‌شود، سال بیرون از بازهٔ ۱۳۹۰ تا ۱۴۲۰ خطای ورودی است.
 - گیت `/api/practice/attempts` برای شناسه‌ای که رکورد کاتالوگ دارد از موتور می‌گذرد و برای سؤال ردشده بلیت صادر نمی‌کند. شناسهٔ بانک کلاینت که رکورد کاتالوگ ندارد، همچنان بدون فراداده است (فاصلهٔ `AER-04`).
@@ -124,3 +124,16 @@
 - ۱۶ کلید پاسخ OCR کامل (middle_json)؛ ۱۵ دفترچه در صف OCR (قابل ازسرگیری: `npm run ael:pdf:ocr`).
 - **وضعیت حقوق:** همهٔ موارد `pending_review` و متن کامل فقط محلی است. تصمیم مالک برای انتشار یک اقدام انسانی است.
 - **ادغام:** به شاخهٔ اصلی با کامیت `08a1293` انجام شد. گزارش کامل: `docs/archive/ael-implementation/AEL_313_REPAIR_AND_MERGE_REPORT.md`
+
+---
+
+# به‌روزرسانی شاخهٔ `data/consolidate-exam-content` (۲۰ دسامبر ۲۰۲۶)
+
+- پایهٔ `origin/main` (`1d512ff1`) با merge معمولی وارد شاخه شد؛ شاخه بدون تعارض حل‌نشده است. هیچ merge به main و هیچ deploy production انجام نشد.
+- ده Word دکتری گردشگری ۲۱۷۰ واقعاً Parse شد: ۷۶۰ اعلامی = ۷۶۰ Parse‌شده = ۷۶۰ پذیرفته‌شده؛ ۰ ردشده؛ ۰ کلید رسمی. سه مؤلفهٔ رسمی: ۲۸۰ روش تحقیق و آمار، ۲۴۵ خط‌مشی‌گذاری، ۲۳۵ برنامه‌ریزی/توسعه/مدیریت گردشگری.
+- رجیستری canonical: ۷٬۴۵۶ (verified ۵٬۷۶۱ · partial ۸۱۰ · authored ۳۷۷ · blocked ۵۰۸). ۲۱۷۰: ۷۶۰ رکورد `partial` با `missing_answer_key`، ۷۶۰ placement یک‌درسی، ۰ کلید، ۰ توضیح.
+- پایپ‌لاین روی PGlite محلی: Load→Export→Restore با fingerprint یکسان (`c9d26556...`)، ۵۳٬۷۴۴ رکورد، ۱۶/۱۶ بررسی سبز؛ `upsertRows` شمارش دقیق، stale archive، run id یکتا و reset guard دارد. مهاجرت جدید `0037` اضافه شد؛ اجرای روی Supabase واقعی انجام نشد (credential نبود).
+- مسیر API محتوا: allowlist صریح انتشار، حذف answer_keys/explanations/evidence از مسیر عمومی، مسیر admin با auth/RBAC موجود، اعتبارسنجی ورودی و RPC اصلاح‌شده با appearance هم‌فیلتر و بدون `explanation_text`. تست‌های امنیتی منفی/مثبت اضافه شدند.
+- رابط کتابخانه: پیش‌فرض `static` از کاتالوگ تولیدی همان رجیستری (۷۶۰ سؤال ۲۱۷۰ با سال/شماره و برچسب «کلید رسمی موجود نیست» و گزینه‌های غیرفعال)؛ پرچم `VITE_EXAM_CONTENT_API=api` مسیر API امن با loading/error/retry/withheld و بدون fallback خاموش.
+- کارهای باز: کلید/پاسخ‌نامهٔ رسمی ۲۱۷۰ (U-24)، بازبینی علمی/حقوقی ۲۱۷۰ (U-25)، اجرای ۰۰۳۶/۰۰۳۷ روی Supabase واقعی (U-26)، فعال‌سازی پیش‌فرض API در UI (U-27).
+- گزارش کامل با جدول سال‌به‌سال: [docs/exam-data/CONSOLIDATION_REPORT_FA.md](docs/exam-data/CONSOLIDATION_REPORT_FA.md) بخش ۱۷.
