@@ -5,22 +5,20 @@
   "summary": {
     "editions": 43,
     "rangedEditions": 41,
-    "editionsWithQuestions": 30,
+    "editionsWithQuestions": 40,
     "totalBooklets": 45,
     "totalRanges": 350,
-    "sourceFiles": 136,
-    "attachedSourceFiles": 106,
+    "sourceFiles": 122,
+    "attachedSourceFiles": 92,
     "unresolvedSourceFiles": 30,
     "sourceFilesByFormat": {
       "docx": 79,
-      "pdf": 14,
       "txt": 10,
       "json": 2,
       "md": 31
     },
     "sourceFilesByRole": {
       "staging_ocr_extract": 22,
-      "question_booklet_pdf": 14,
       "owner_word_booklet": 57,
       "extracted_text": 10,
       "processed_extraction": 2,
@@ -28,7 +26,7 @@
       "answer_key_markdown": 16,
       "exam_paper_markdown": 11
     },
-    "canonicalQuestionsLinkedToEdition": 6270,
+    "canonicalQuestionsLinkedToEdition": 7030,
     "scopes": 9,
     "scopesWithSourceEditions": 5,
     "scopesWithoutExamSourceFile": 4
@@ -127,7 +125,7 @@
       "lessonCount": 6,
       "editionCount": 10,
       "rangedEditionCount": 10,
-      "questionCount": 0,
+      "questionCount": 760,
       "sourceCoverage": "has_source_editions"
     },
     {
@@ -2465,10 +2463,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 80,
+        "byPlacementStatus": {
+          "single_lesson": 80
+        },
+        "linkedToRange": 80,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -2554,10 +2554,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 80,
+        "byPlacementStatus": {
+          "single_lesson": 80
+        },
+        "linkedToRange": 80,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -2643,10 +2645,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 80,
+        "byPlacementStatus": {
+          "single_lesson": 80
+        },
+        "linkedToRange": 80,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -2732,10 +2736,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 80,
+        "byPlacementStatus": {
+          "single_lesson": 80
+        },
+        "linkedToRange": 80,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -2821,10 +2827,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 80,
+        "byPlacementStatus": {
+          "single_lesson": 80
+        },
+        "linkedToRange": 80,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -2910,10 +2918,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 80,
+        "byPlacementStatus": {
+          "single_lesson": 80
+        },
+        "linkedToRange": 80,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -2999,10 +3009,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 70,
+        "byPlacementStatus": {
+          "single_lesson": 70
+        },
+        "linkedToRange": 70,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -3088,10 +3100,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 70,
+        "byPlacementStatus": {
+          "single_lesson": 70
+        },
+        "linkedToRange": 70,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -3177,10 +3191,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 70,
+        "byPlacementStatus": {
+          "single_lesson": 70
+        },
+        "linkedToRange": 70,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -3266,10 +3282,12 @@
         "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 70,
+        "byPlacementStatus": {
+          "single_lesson": 70
+        },
+        "linkedToRange": 70,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {
@@ -3550,7 +3568,6 @@
         }
       ],
       "sourceFiles": [
-        "konkor/master/ارشد مدیریت/pdf/IT114291.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
         "pdf/جواب 1391.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1391.md"
@@ -3843,7 +3860,6 @@
         }
       ],
       "sourceFiles": [
-        "konkor/master/ارشد مدیریت/pdf/IT114292.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
         "pdf/جواب 1392.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1392.md"
@@ -4172,7 +4188,6 @@
         }
       ],
       "sourceFiles": [
-        "konkor/master/ارشد مدیریت/pdf/IT114293.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
         "pdf/جواب 1393.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1393.md"
@@ -4519,7 +4534,6 @@
         }
       ],
       "sourceFiles": [
-        "konkor/master/ارشد مدیریت/pdf/IT114294.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1394.docx",
         "pdf/جواب 1394.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1394.md"
@@ -4866,7 +4880,6 @@
         }
       ],
       "sourceFiles": [
-        "konkor/master/ارشد مدیریت/pdf/IT114295.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1395.docx",
         "pdf/جواب 1395.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1395.md"
@@ -5213,7 +5226,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1396.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT114296.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1396.docx",
         "pdf/جواب 1396.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1396.md"
@@ -5542,7 +5554,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1397.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT114297.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1397.docx",
         "pdf/جواب 1397.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1397.md"
@@ -5871,7 +5882,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1398.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT114298.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1398.docx",
         "pdf/جواب 1398.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1398.md"
@@ -6200,7 +6210,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1399.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT114299.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
         "pdf/جواب 1399.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1399.md"
@@ -6529,7 +6538,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1400.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT11421400.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
         "pdf/جواب 1400.md",
         "pdf/دفترچه_سؤالات_کنکور_ارشد_مدیریت_1400.md"
@@ -6859,7 +6867,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1401.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT11421401.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1401.docx",
         "pdf/جواب1401.md",
         "pdf/دانلود سؤالات کنکور کارشناسی ارشد مدیریت سال ۱۴۰۱.md"
@@ -7189,7 +7196,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1402.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT11421402.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1402.docx",
         "pdf/arshd modiriat-1402.md",
         "pdf/جواب 1402.md"
@@ -7518,7 +7524,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1403.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT11421403.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
         "pdf/Arshad_modiriat_1403[cafetadris.com].md",
         "pdf/جواب 1403.md"
@@ -7847,7 +7852,6 @@
       ],
       "sourceFiles": [
         "docs/exam-ocr/1142/1142-1404.docx",
-        "konkor/master/ارشد مدیریت/pdf/IT11421404.pdf",
         "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
         "pdf/جواب 1404.md"
       ],
@@ -8584,230 +8588,6 @@
       },
       "identityStatus": "identity_conflict",
       "editionId": "edition.doctorate.2162.1405",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT11421400.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "f27435e089a07b441abfed593d3db54cba96847bc061dc21bd183b59f3aed7b0",
-      "sizeBytes": 6584282,
-      "identity": {
-        "level": "master",
-        "year": 1400,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1400",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT11421401.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "84d0693e6aa4119abd9aa7c32c1a674caff0ed55fa7c9472333eeceb1c1e0a47",
-      "sizeBytes": 8494430,
-      "identity": {
-        "level": "master",
-        "year": 1401,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1401",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT11421402.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "c9a53f7934dd95802e39b7f9f627eeb1288b88cbbaec919ff228161f145e7097",
-      "sizeBytes": 2691053,
-      "identity": {
-        "level": "master",
-        "year": 1402,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1402",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT11421403.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "81f509c45967aad0ab862275d8ee8f69404d92f1efd30e798f8e718fbd1abf66",
-      "sizeBytes": 5045772,
-      "identity": {
-        "level": "master",
-        "year": 1403,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1403",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT11421404.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "89fcac6bf70dd28b35c154a750e497492234f76faf75089afc947cbcebc6cf7c",
-      "sizeBytes": 2674506,
-      "identity": {
-        "level": "master",
-        "year": 1404,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1404",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114291.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "89a32b0f0843398fa29f147519f221f4a30794df7559ef586de529de8d585a00",
-      "sizeBytes": 1876080,
-      "identity": {
-        "level": "master",
-        "year": 1391,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1391",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114292.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "b5564455e5fec4b4fc3e71bef0ade266784b0dab724ee53f35914ec75cc77086",
-      "sizeBytes": 897031,
-      "identity": {
-        "level": "master",
-        "year": 1392,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1392",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114293.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "c37666bacdaa2a14847dc6878d4b9cd815ee3074d25c70deeb2709eec7a987b0",
-      "sizeBytes": 5101934,
-      "identity": {
-        "level": "master",
-        "year": 1393,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1393",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114294.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "0bfece0c44626264b17d6dd6f717d00697440267e96ad38730f64d50eea4772f",
-      "sizeBytes": 3429524,
-      "identity": {
-        "level": "master",
-        "year": 1394,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1394",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114295.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "4ef6d961fbea9b4a1f0d0dfcee0ccb92339e0d5afb8796f80c47bd9eaf279e69",
-      "sizeBytes": 3851408,
-      "identity": {
-        "level": "master",
-        "year": 1395,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1395",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114296.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "55384562f56dc9f42b58b5b6c5102b3add9026de382601ccd84f69bba27169a4",
-      "sizeBytes": 6852124,
-      "identity": {
-        "level": "master",
-        "year": 1396,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1396",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114297.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "0ca47cd8aad22947e9c02463ef07d78a3fce423e3ea06c98b195d9f79082bf6a",
-      "sizeBytes": 3443420,
-      "identity": {
-        "level": "master",
-        "year": 1397,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1397",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114298.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "46d288c79b8927f6c5ff2521c4d12031f2bcaf83bd0e30c7b2aec78e067735a1",
-      "sizeBytes": 3346470,
-      "identity": {
-        "level": "master",
-        "year": 1398,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1398",
-      "unresolvedReason": null
-    },
-    {
-      "path": "konkor/master/ارشد مدیریت/pdf/IT114299.pdf",
-      "format": "pdf",
-      "role": "question_booklet_pdf",
-      "sha256": "8b6ee476472956d9457a68f96666d9317ded39d35d5f8ab61d23443fd961f2a0",
-      "sizeBytes": 5188699,
-      "identity": {
-        "level": "master",
-        "year": 1399,
-        "setCode": "1142",
-        "controls": []
-      },
-      "identityStatus": "filename_derived",
-      "editionId": "edition.master.1142.1399",
       "unresolvedReason": null
     },
     {

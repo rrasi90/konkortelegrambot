@@ -321,7 +321,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1396`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۸۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `134F`
@@ -336,7 +336,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1397`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۸۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `134E`
@@ -351,7 +351,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1398`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۸۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `533A`
@@ -366,7 +366,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1399`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۸۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `133E`
@@ -381,7 +381,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1400`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۸۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `333A`
@@ -396,7 +396,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1401`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۸۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `133F`
@@ -411,7 +411,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1402`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۷۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `333F`
@@ -426,7 +426,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1403`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۷۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۳ — کد کنترل `623C`
@@ -441,7 +441,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1404`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۷۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۳ — کد کنترل `823A`
@@ -456,7 +456,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2170.1405`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2170`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۷۰
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۲ — کد کنترل `623A`
