@@ -131,8 +131,8 @@ pub async fn submit_practice_answer(
 ) -> Result<Json<Value>, AppError> {
     let session = extract_session_from_headers(&headers, &state.config.session_secret).ok();
 
-    if !(1..=4).contains(&payload.selected_option) {
-        return Err(AppError::BadRequest("گزینه انتخاب‌شده باید بین ۱ تا ۴ باشد".into()));
+    if !(0..=3).contains(&payload.selected_option) {
+        return Err(AppError::BadRequest("گزینه انتخاب‌شده باید بین ۰ تا ۳ باشد".into()));
     }
 
     let key = sqlx::query_as::<_, QuestionKeyRow>(

@@ -5,6 +5,7 @@ mod database;
 mod exams;
 mod flashcards;
 mod fsrs;
+mod importer;
 mod questions;
 mod reports;
 mod telegram;
@@ -93,7 +94,7 @@ async fn shutdown_signal() {
 }
 
 #[tokio::main]
-async fn main() -> Result<(), Box<dyn std::error::Error>> {
+async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     dotenvy::dotenv().ok();
 
     tracing_subscriber::fmt()
@@ -105,6 +106,26 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     let cfg = AppConfig::from_env().map_err(|e| format!("configuration error: {e}"))?;
     let pool = database::connect_and_migrate(&cfg.database_url, cfg.max_db_connections).await?;
+
+    let repo_root = PathBuf::from(std::env::var("REPO_ROOT").unwrap_or_else(|_| ".".to_string()));
+    match importer::import_if_needed(&pool, &repo_root).await {
+        Ok(summary) if !summary.skipped => tracing::info!(
+            levels = summary.levels,
+            subjects = summary.subjects,
+            majors = summary.majors,
+            major_subjects = summary.major_subjects,
+            arshad = summary.arshad_imported,
+            arshad_corrupt_skipped = summary.arshad_corrupt_skipped,
+            phd = summary.phd_imported,
+            phd_corrupt_skipped = summary.phd_corrupt_skipped,
+            "bootstrap content import completed"
+        ),
+        Ok(_) => tracing::info!("content already imported; skipping bootstrap import"),
+        Err(err) => {
+            tracing::error!(error = %err, "bootstrap content import failed");
+        }
+    }
+
     let http = reqwest::Client::builder()
         .timeout(Duration::from_secs(10))
         .build()?;

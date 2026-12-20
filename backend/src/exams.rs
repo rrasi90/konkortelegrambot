@@ -150,6 +150,10 @@ pub async fn submit_exam(
             continue;
         }
         let sel = selected.unwrap();
+        if !(0..=3).contains(&sel) {
+            wrong += 1;
+            continue;
+        }
         let row: Option<(Option<i32>, Value)> = sqlx::query_as(
             "SELECT correct_option, accepted_correct_options FROM questions WHERE id = $1",
         )
