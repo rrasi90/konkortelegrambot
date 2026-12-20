@@ -140,7 +140,7 @@ pub async fn list_catalog(
         Query(ListMajorsQuery { level_id: None }),
     )
     .await?
-    .into_inner();
+    .0;
     let majors = majors_value.get("majors").cloned().unwrap_or_else(|| json!([]));
 
     Ok(Json(json!({
