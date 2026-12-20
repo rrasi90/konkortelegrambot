@@ -125,8 +125,17 @@ function normalizeParam(value, colInfo) {
   return value;
 }
 
+/**
+ * @param {any} db
+ * @param {string} table
+ * @param {Record<string, unknown>[]} rows
+ * @param {{ columnTypes?: Map<string, Map<string, string>> | null, conflictCols?: string[] | null }} [options]
+ */
 export async function upsertRows(db, table, rows, { columnTypes = null, conflictCols = null } = {}) {
-  if (!rows || rows.length === 0) return 0;
+  const attempted = rows?.length ?? 0;
+  if (!rows || rows.length === 0) {
+    return { table, attempted: 0, inserted: 0, updated: 0, unchanged: 0, rejected: 0 };
+  }
   const cols = [];
   const seen = new Set();
   for (const row of rows) for (const k of Object.keys(row)) if (!seen.has(k)) { seen.add(k); cols.push(k); }
@@ -134,29 +143,102 @@ export async function upsertRows(db, table, rows, { columnTypes = null, conflict
   const info = columnTypes?.get(table);
   const maxRows = Math.max(1, Math.floor(25000 / (cols.length + 1)));
   let inserted = 0;
+  let updated = 0;
+  let rejected = 0;
   for (let offset = 0; offset < rows.length; offset += maxRows) {
     const batch = rows.slice(offset, offset + maxRows);
     const params = [];
     const placeholders = [];
     for (const row of batch) {
+      if (!row || typeof row !== 'object') {
+        rejected += 1;
+        continue;
+      }
       const ph = cols.map((col) => {
         params.push(normalizeParam(row[col], info?.get(col)));
         return `$${params.length}`;
       });
       placeholders.push(`(${ph.join(', ')})`);
     }
+    if (placeholders.length === 0) continue;
     const colSql = cols.map((c) => `"${c}"`).join(', ');
     const updateCols = cols.filter((c) => !pk.includes(c));
     const conflictSql = updateCols.length
-      ? `do update set ${updateCols.map((c) => `"${c}" = excluded."${c}"`).join(', ')}`
+      ? `do update set ${updateCols.map((c) => `"${c}" = excluded."${c}"`).join(', ')} ` +
+        `where (${cols.map((c) => `"${table}"."${c}"`).join(', ')}) is distinct from ` +
+        `(${cols.map((c) => `excluded."${c}"`).join(', ')})`
       : 'do nothing';
-    await db.query(
-      `insert into "${table}" (${colSql}) values ${placeholders.join(', ')} on conflict (${pk.map((c) => `"${c}"`).join(', ')}) ${conflictSql}`,
+    const result = await db.query(
+      `insert into "${table}" (${colSql}) values ${placeholders.join(', ')} ` +
+        `on conflict (${pk.map((c) => `"${c}"`).join(', ')}) ${conflictSql} ` +
+        'returning (xmax = 0) as inserted',
       params,
     );
-    inserted += batch.length;
+    for (const row of result.rows ?? []) {
+      if (row.inserted) inserted += 1;
+      else updated += 1;
+    }
   }
-  return inserted;
+  return {
+    table,
+    attempted,
+    inserted,
+    updated,
+    unchanged: attempted - inserted - updated - rejected,
+    rejected,
+  };
+}
+
+/**
+ * حذف تراکنشی ردیف‌های stale پایپ‌لاین با آرشیو قابل‌بازیابی.
+ * برای question_appearances فقط ردیف‌های مدل canonical (canonical_question_id not null)
+ * مدیریت می‌شوند تا ردیف‌های قدیمی question_id دست‌نخورده بمانند.
+ */
+/**
+ * @param {any} db
+ * @param {string} table
+ * @param {Record<string, unknown>[]} incomingRows
+ * @param {string} runId
+ * @param {{ columnTypes?: Map<string, Map<string, string>> | null, conflictCols?: string[] | null, scopeWhere?: string | null }} [options]
+ */
+export async function archiveStaleRows(db, table, incomingRows, runId, { columnTypes = null, conflictCols = null, scopeWhere = null } = {}) {
+  const pk = conflictCols ?? PK_COLUMNS[table] ?? ['id'];
+  const rowKeyOf = (row) => JSON.stringify(pk.map((c) => row[c] ?? null));
+  const incomingKeys = new Set((incomingRows ?? []).map(rowKeyOf));
+  const selectCols = pk.map((c) => `"${c}"`).join(', ');
+  const scope = scopeWhere ? ` where ${scopeWhere}` : '';
+  const { rows: existing } = await db.query(
+    `select ${selectCols}, to_jsonb(t) as __row from "${table}" t${scope}`,
+  );
+  const stale = existing.filter((row) => !incomingKeys.has(rowKeyOf(row)));
+  if (stale.length === 0) return 0;
+  const maxRows = 500;
+  for (let offset = 0; offset < stale.length; offset += maxRows) {
+    const batch = stale.slice(offset, offset + maxRows);
+    const params = [];
+    const tuples = batch.map((row) => {
+      const ph = pk.map((c) => {
+        params.push(row[c]);
+        return `$${params.length}`;
+      });
+      return `(${ph.join(', ')})`;
+    });
+    await db.query(
+      `delete from "${table}" where (${selectCols}) in (${tuples.join(', ')})${scope.replace(' where ', ' and ')}`,
+      params,
+    );
+    const archiveRows = batch.map((row) => ({
+      run_id: runId,
+      table_name: table,
+      row_key: rowKeyOf(row),
+      row_data: row.__row,
+    }));
+    await upsertRows(db, 'exam_content_stale_archive', archiveRows, {
+      columnTypes,
+      conflictCols: ['run_id', 'table_name', 'row_key'],
+    });
+  }
+  return stale.length;
 }
 
 export async function tableCounts(db, tables = TABLE_ORDER) {

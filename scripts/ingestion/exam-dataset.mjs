@@ -7,7 +7,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
-  abs, contentFingerprint, deterministicUuid, MANIFEST_PATH, normalizeFaText, readJson,
+  abs, appearanceIdFor, contentFingerprint, deterministicUuid, MANIFEST_PATH, normalizeFaText, readJson,
   sortRows, toLatinDigits,
 } from './exam-consolidation-common.mjs';
 
@@ -663,7 +663,14 @@ export async function buildExamDataset() {
     }
     const entryStatus = rec.placementStatus === 'single_lesson' || rec.placementStatus === 'multi_lesson_range' ? 'verified' : 'pending_review';
     rows.question_appearances.push({
-      id: deterministicUuid(`appearance:${rec.questionId}`),
+      id: appearanceIdFor({
+        questionId: rec.questionId,
+        examYear: rec.examYear ?? null,
+        examSetCode: rec.examSetCode ?? null,
+        bookletControlCode: rec.bookletControlCode ?? null,
+        bookletQuestionNumber: rec.bookletQuestionNumber ?? null,
+        examEditionId: rec.examEditionId ?? null,
+      }),
       question_id: null,
       canonical_question_id: rec.questionId,
       event_version_id: null,
@@ -724,9 +731,15 @@ export async function buildExamDataset() {
     if (q.bookletCode && Number.isInteger(q.bookletQuestionNumber) && q.examYear) {
       const familyId = normalizeExamLevel(q.examLevel) === 'doctorate' ? 'family.phd-msrt' : q.examLevel === 'master' || String(q.examLevel).includes('ارشد') ? 'family.master-msrt' : null;
       const cycleId = familyId ? ensureCycle(familyId, q.examYear) : null;
-      const appKey = `appearance:${q.id}:${q.examYear}:${q.bookletCode}:${q.bookletQuestionNumber}`;
       rows.question_appearances.push({
-        id: deterministicUuid(appKey), question_id: null, canonical_question_id: q.id,
+        id: appearanceIdFor({
+          questionId: q.id,
+          examYear: q.examYear,
+          examSetCode: null,
+          bookletControlCode: q.bookletCode ?? null,
+          bookletQuestionNumber: q.bookletQuestionNumber,
+          examEditionId: null,
+        }), question_id: null, canonical_question_id: q.id,
         event_version_id: null, year_label: String(q.examYear), booklet_code: q.bookletCode ?? null,
         question_number: q.bookletQuestionNumber ?? null, section_label: q.courseId ?? null,
         source_id: null, source_version_id: null, entry_status: 'pending_review',
@@ -812,6 +825,7 @@ export async function buildExamDataset() {
 
   const counts = Object.fromEntries(Object.entries(rows).map(([k, v]) => [k, v.length]));
   counts.duplicateBankIds = duplicateBankIds.length;
+  counts.docxDocuments = (docxManifest.documents ?? []).length;
   counts.placementTotal = placementDoc.records?.length ?? 0;
   counts.unplacedQuestions = rows.canonical_questions.length - placedQuestionIds.size;
   return { rows, counts, manifestSummary: manifest.summary };

@@ -2,46 +2,90 @@
 /**
  * مرحلهٔ ۳ — بارگذاری idempotent مجموعه‌دادهٔ canonical در PostgreSQL (PGlite).
  * اجرا: node --import tsx scripts/ingestion/load-exam-content.mjs [--reset]
- * در حالت --reset فقط جدول‌های همین پایپ‌لاین خالی و سپس بارگذاری می‌شوند.
+ * --reset فقط روی دیتابیس محلی/آزمایشی مجاز است و در برابر محیط production
+ * یا URL دیتابیس راه دور fail-closed عمل می‌کند.
  */
+import { randomUUID } from 'node:crypto';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { performance } from 'node:perf_hooks';
 import { buildExamDataset } from './exam-dataset.mjs';
 import {
-  applyAllMigrations, getColumnTypes, openExamDb, PK_COLUMNS, TABLE_ORDER, tableCounts, upsertRows,
+  applyAllMigrations, archiveStaleRows, getColumnTypes, openExamDb, PK_COLUMNS, TABLE_ORDER,
+  tableCounts, upsertRows,
 } from './exam-db.mjs';
 import { abs, EXAM_DB_PATH, stableStringify } from './exam-consolidation-common.mjs';
 
+const RESET_SCOPE = {
+  question_appearances: 'canonical_question_id is not null',
+};
+
+function assertResetAllowed(dbPath) {
+  const nodeEnv = String(process.env.NODE_ENV ?? '').toLowerCase();
+  const remoteUrl = process.env.DATABASE_URL || process.env.SUPABASE_DB_URL || process.env.POSTGRES_URL || process.env.PGHOST;
+  const normalized = String(dbPath).replace(/\\/g, '/');
+  const localOnly =
+    normalized === EXAM_DB_PATH ||
+    normalized.startsWith('.ael-work/') ||
+    normalized.startsWith('tmp/') ||
+    normalized.includes('/tmp/') ||
+    normalized.startsWith('data/test-');
+  if (nodeEnv === 'production' || nodeEnv === 'prod' || remoteUrl || !localOnly) {
+    throw new Error(
+      'RESET_REFUSED: --reset فقط برای دیتابیس محلی/آزمایشی مجاز است ' +
+        `(NODE_ENV=${nodeEnv || 'unset'}, remoteUrl=${Boolean(remoteUrl)}, path=${normalized})`,
+    );
+  }
+}
+
 async function main() {
   const reset = process.argv.includes('--reset');
+  const dbPath = process.env.EXAM_DB_PATH || EXAM_DB_PATH;
+  if (reset) assertResetAllowed(dbPath);
   const t0 = performance.now();
+  const wallStart = Date.now();
   const dataset = await buildExamDataset();
   const tBuild = performance.now();
 
-  const db = await openExamDb(EXAM_DB_PATH);
+  const db = await openExamDb(dbPath);
   try {
     const migrations = await applyAllMigrations(db);
-    const columnTypes = await getColumnTypes(db, [...TABLE_ORDER, 'exam_ingestion_runs', 'exam_ingestion_events']);
+    const columnTypes = await getColumnTypes(db, [
+      ...TABLE_ORDER, 'exam_ingestion_runs', 'exam_ingestion_events', 'exam_content_stale_archive',
+    ]);
     const counts = {};
+    const upsertStats = {};
+    const staleArchived = {};
+    const runId = `run.${new Date(wallStart).toISOString().replace(/[:.]/g, '-')}.${randomUUID().slice(0, 8)}`;
+
     await db.transaction(async (tx) => {
       if (reset) {
         await tx.exec(`truncate table ${TABLE_ORDER.slice().reverse().map((t) => `"${t}"`).join(', ')} cascade`);
       }
+      await upsertRows(tx, 'exam_ingestion_runs', [{
+        id: runId, pipeline_version: 'exam-content-pipeline@1.2.0', mode: reset ? 'reset_load' : 'load',
+        status: 'running', started_at: new Date(wallStart).toISOString(), finished_at: null,
+        input_counts: {}, output_counts: {}, errors: [],
+      }], { columnTypes, conflictCols: ['id'] });
+
       for (const table of TABLE_ORDER) {
         const rows = table === 'exam_families' ? dedupeBy(mergeExamFamilies(dataset.rows.exam_families), 'code') : dataset.rows[table] ?? [];
-        counts[table] = await upsertRows(tx, table, rows, { columnTypes, conflictCols: PK_COLUMNS[table] });
+        staleArchived[table] = await archiveStaleRows(tx, table, rows, runId, {
+          columnTypes, conflictCols: PK_COLUMNS[table], scopeWhere: RESET_SCOPE[table] ?? null,
+        });
+        upsertStats[table] = await upsertRows(tx, table, rows, { columnTypes, conflictCols: PK_COLUMNS[table] });
+        counts[table] = await tableCounts(tx, [table]).then((c) => c[table]);
       }
-      const runId = 'run.exam-content-snapshot';
+
       await upsertRows(tx, 'exam_ingestion_runs', [{
-        id: runId, pipeline_version: 'exam-content-pipeline@1.0.0', mode: reset ? 'reset_load' : 'load',
-        status: 'completed', started_at: new Date(t0).toISOString(), finished_at: new Date().toISOString(),
+        id: runId, pipeline_version: 'exam-content-pipeline@1.2.0', mode: reset ? 'reset_load' : 'load',
+        status: 'completed', started_at: new Date(wallStart).toISOString(), finished_at: new Date().toISOString(),
         input_counts: {
           manifestFiles: dataset.manifestSummary?.totalFiles ?? null,
           questionBanks: dataset.counts.canonical_questions,
           placements: dataset.counts.placementTotal,
-          docxDocuments: 79,
+          docxDocuments: dataset.counts.docxDocuments ?? null,
         },
-        output_counts: counts,
+        output_counts: { ...counts, staleArchived },
         errors: [],
       }], { columnTypes, conflictCols: ['id'] });
       const events = [
@@ -50,8 +94,9 @@ async function main() {
         ['topics', `Topics: ${dataset.counts.topics} / QuestionTopics: ${dataset.counts.question_topics}`],
         ['flashcards', `Flashcards: ${dataset.counts.flashcards} / FlashcardTopics: ${dataset.counts.flashcard_topics}`],
         ['quality', `DataQualityIssues: ${dataset.counts.data_quality_issues}`],
+        ['stale', `Stale rows archived: ${Object.values(staleArchived).reduce((a, b) => a + b, 0)}`],
       ].map(([stage, message], index) => ({
-        id: `evt.exam-content-snapshot.${String(index + 1).padStart(2, '0')}`,
+        id: `${runId}.evt.${String(index + 1).padStart(2, '0')}`,
         run_id: runId, stage, level: 'info', message, details: {},
       }));
       await upsertRows(tx, 'exam_ingestion_events', events, { columnTypes, conflictCols: ['id'] });
@@ -63,9 +108,10 @@ async function main() {
       .map(([k, v]) => [k, { expected: v, actual: dbCounts[k] }]));
     const tDone = performance.now();
     const report = {
-      schemaVersion: '1.0.0',
+      schemaVersion: '1.2.0',
       generatedAt: new Date().toISOString(),
-      database: EXAM_DB_PATH,
+      runId,
+      database: dbPath,
       migrationsApplied: migrations.applied,
       migrationsTotal: migrations.total,
       timingsMs: {
@@ -79,18 +125,26 @@ async function main() {
         bankQuestions: dataset.counts.canonical_questions,
         placementRecords: dataset.counts.placementTotal,
         flashcardsSource: dataset.counts.flashcards,
+        docxDocuments: dataset.counts.docxDocuments ?? null,
       },
       loadedCounts: dbCounts,
       datasetCounts: dataset.counts,
-      reconciliation: { ok: Object.keys(mismatches).length === 0, mismatches },
+      upsertStats,
+      staleArchived,
+      reconciliation: {
+        ok: Object.keys(mismatches).length === 0,
+        mismatches,
+        staleRowsArchived: Object.values(staleArchived).reduce((a, b) => a + b, 0),
+      },
       notes: {
         duplicateBankIds: dataset.counts.duplicateBankIds ?? 0,
         unplacedQuestions: dataset.counts.unplacedQuestions ?? 0,
+        reset,
       },
     };
     await mkdir(abs('data/manifests'), { recursive: true });
     await writeFile(abs('data/manifests/ingest-report.json'), `${JSON.stringify(report, null, 2)}\n`, 'utf8');
-    console.log(stableStringify({ timingsMs: report.timingsMs, reconciliation: report.reconciliation, loadedCounts: report.loadedCounts }));
+    console.log(stableStringify({ runId, timingsMs: report.timingsMs, reconciliation: report.reconciliation, loadedCounts: report.loadedCounts }));
     if (!report.reconciliation.ok) process.exitCode = 1;
   } finally {
     await db.close();
@@ -110,6 +164,6 @@ function dedupeBy(rows, key) {
 }
 
 main().catch((error) => {
-  console.error(error);
+  console.error(String(error?.message ?? error));
   process.exit(1);
 });

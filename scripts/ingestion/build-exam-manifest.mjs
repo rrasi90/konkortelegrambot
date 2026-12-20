@@ -12,7 +12,13 @@ import {
 } from './exam-consolidation-common.mjs';
 
 const ROOTS = ['content', 'konkor', 'pdf', 'docs/exam-ocr', 'data'];
-const EXCLUDE_DIRS = ['node_modules', '.git', 'dist', 'dist-miniapp', '.ael-work', 'uploads', 'manifests', 'exports', 'source-archive'];
+// نام پوشه‌ها به‌تنهایی امن نیست (مثلاً content/sources/manifests/ یک منبع معتبر
+// است). فقط مسیرهای نسبی دقیقِ خروجی‌های تولیدی/موقت حذف می‌شوند.
+const EXCLUDE_PATH_PREFIXES = [
+  'node_modules', '.git', 'dist', 'dist-miniapp', '.ael-work', 'uploads',
+  'data/manifests', 'data/exports', 'data/source-archive',
+];
+const ALWAYS_EXCLUDED_DIR_NAMES = ['node_modules', '.git'];
 const EXTRA_FILES = [
   'apps/worker/src/data/canonical-question-registry.json',
   'src/data/flashcards.ts',
@@ -81,9 +87,26 @@ function logicalSourceFor(filePath, ctx) {
   const ext = extOf(filePath);
   const norm = filePath.replace(/\\/g, '/');
 
-  // ۰) ارشد مدیریت ۱۱۴۲ (Word، PDF، MD، پاسخ‌نامه) — پیش از نگاشت عمومی نسخه‌ها
-  // دفترچه و پاسخ‌نامه دو Logical Source جدا هستند و همهٔ قالب‌های یک سال با هم گروه می‌شوند.
-  if (norm.startsWith('konkor/master/ارشد مدیریت/') || norm.startsWith('pdf/')) {
+  // ۰) نگاشت دقیق از exam-editions بر هر heuristic مسیر مقدم است.
+  const mapped = ctx.editionSourceMap.get(norm);
+  if (mapped) {
+    return {
+      id: mapped.logicalSourceId,
+      kind: mapped.kind,
+      examLevel: mapped.examLevel,
+      examYear: mapped.examYear,
+      officialCode: mapped.officialCode,
+      collectionId: mapped.collectionId,
+      editionId: mapped.editionId,
+      titleFa: mapped.titleFa,
+      confidence: 0.95,
+      evidence: ['content/exam-map/taxonomy/exam-editions.json'],
+    };
+  }
+
+  // ۱) ارشد مدیریت ۱۱۴۲ — فقط مسیرهای واقعاً ۱۱۴۲ یا PDFهایی با کد IT1142.
+  // قاعدهٔ عمومی pdf/ حذف شد تا فایل دکتری/سایر مجموعه‌ها اشتباه ۱۱۴۲ نشوند.
+  if (norm.startsWith('konkor/master/ارشد مدیریت/') || (norm.startsWith('pdf/') && /IT1142/i.test(base))) {
     const year = yearFromName(base) ?? yearFromName(filePath);
     const isAnswer = /جواب|answer|پاسخ/i.test(base);
     const kind = isAnswer ? 'answer_key' : 'booklet';
@@ -112,23 +135,6 @@ function logicalSourceFor(filePath, ctx) {
       titleFa: base,
       confidence: 0.6,
       evidence: ['filename_without_year', norm],
-    };
-  }
-
-  // ۱) نگاشت مستقیم از exam-editions
-  const mapped = ctx.editionSourceMap.get(norm);
-  if (mapped) {
-    return {
-      id: mapped.logicalSourceId,
-      kind: mapped.kind,
-      examLevel: mapped.examLevel,
-      examYear: mapped.examYear,
-      officialCode: mapped.officialCode,
-      collectionId: mapped.collectionId,
-      editionId: mapped.editionId,
-      titleFa: mapped.titleFa,
-      confidence: 0.95,
-      evidence: ['content/exam-map/taxonomy/exam-editions.json'],
     };
   }
 
@@ -312,7 +318,10 @@ async function main() {
 
   const allRel = new Set();
   for (const rootRel of ROOTS) {
-    const files = await collectFiles(rootRel, { excludeDirs: EXCLUDE_DIRS });
+    const files = await collectFiles(rootRel, {
+      excludeDirs: ALWAYS_EXCLUDED_DIR_NAMES,
+      excludePaths: EXCLUDE_PATH_PREFIXES,
+    });
     for (const f of files) allRel.add(f);
   }
   for (const f of EXTRA_FILES) {
@@ -587,12 +596,16 @@ async function main() {
   const missingList = sortRows([...expectedMissing, ...lsList.filter((l) => l.status === 'missing_all_formats')], 'id');
   const manifest = {
     schemaVersion: '1.0.0',
-    generatedAt: new Date().toISOString(),
+    // timestamp قطعی: ورودی ثابت باید خروجی بایت‌به‌بایت ثابت بسازد.
+    generatedAt: process.env.SOURCE_DATE_EPOCH
+      ? new Date(Number(process.env.SOURCE_DATE_EPOCH) * 1000).toISOString()
+      : '2000-01-01T00:00:00.000Z',
     generator: 'scripts/ingestion/build-exam-manifest.mjs',
     policy: {
       note: 'manifest تولیدی و قابل‌بازتولید است؛ مرجع نهایی داده PostgreSQL و خروجی تبادلی .jsonl.zst است.',
       outOfScopeRoots: OUT_OF_SCOPE_ROOTS,
-      excludedDirectories: EXCLUDE_DIRS,
+      excludedPathPrefixes: EXCLUDE_PATH_PREFIXES,
+      excludedDirNames: ALWAYS_EXCLUDED_DIR_NAMES,
       deletionRule: 'هیچ فایلی بدون پشتیبان، اثبات Logical Source جایگزین و گزارش تطبیق حذف نمی‌شود.',
     },
     summary: {

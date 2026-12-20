@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "format": "JSONL + Zstandard (jsonl.zst)",
   "encoding": "utf-8",
-  "generated_at": "2026-12-20T21:32:47.441Z",
+  "generated_at": "2026-12-20T23:19:05.741Z",
   "export_version": "exam-content-export@1.0.0",
   "generator": "scripts/ingestion/export-exam-content.mjs",
   "source_database": {
@@ -14,14 +14,14 @@
   "artifact": {
     "path": "data/exports/exam-content.jsonl.zst",
     "compression": "zstd",
-    "sha256_compressed": "b8d4998bc3f49d6b34107ba926c9058ff68492ae9997e0d29a7e3a4f5fe7c076",
-    "bytes_compressed": 7716915,
-    "sha256_uncompressed_jsonl": "aadfd4478c8c4abf65ec1ec1cd07ef6b9d07ee62aba1a114931119406e6e49ab",
-    "bytes_uncompressed_jsonl": 72371383
+    "sha256_compressed": "61112c38ca3540e9fb3d87bde8e88650dd281f0ac3d7c1b33db41a419cdbd551",
+    "bytes_compressed": 7964601,
+    "sha256_uncompressed_jsonl": "c9d2655690fdc00d6df0653c0a00890f60f84cd02505f759d8c01c86761b52eb",
+    "bytes_uncompressed_jsonl": 77449032
   },
-  "dataset_fingerprint": "aadfd4478c8c4abf65ec1ec1cd07ef6b9d07ee62aba1a114931119406e6e49ab",
+  "dataset_fingerprint": "c9d2655690fdc00d6df0653c0a00890f60f84cd02505f759d8c01c86761b52eb",
   "schema_version": "exam-content-1.0.0",
-  "total_records": 49935,
+  "total_records": 53744,
   "counts": {
     "exam_families": 6,
     "exam_cycles": 33,
@@ -33,19 +33,19 @@
     "exam_collection_combinations": 15,
     "exam_collection_combination_bundles": 23,
     "exam_coefficient_profiles": 10,
-    "logical_sources": 3813,
-    "source_assets": 3681,
+    "logical_sources": 3817,
+    "source_assets": 3686,
     "source_asset_aliases": 168,
-    "source_evidence": 6641,
+    "source_evidence": 7401,
     "topics": 207,
-    "canonical_questions": 6641,
-    "question_appearances": 6319,
+    "canonical_questions": 7401,
+    "question_appearances": 7079,
     "answer_keys": 6545,
     "explanations": 6635,
-    "question_topics": 7684,
+    "question_topics": 8444,
     "flashcards": 75,
     "flashcard_topics": 150,
-    "data_quality_issues": 1098
+    "data_quality_issues": 1858
   },
   "table_order": [
     "exam_families",
@@ -77,8 +77,8 @@
     "exam_ingestion_events"
   ],
   "exclusion_note": "جدول‌های اجرای ingest و ستون‌های timestamp برای قطعیت بایت‌به‌بایت حذف شده‌اند؛ manifest تاریخ تولید را نگه می‌دارد.",
-  "db_size_bytes": 141164667,
+  "db_size_bytes": 130982011,
   "timings_ms": {
-    "export": 4704
+    "export": 2476
   }
 }

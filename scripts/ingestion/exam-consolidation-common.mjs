@@ -120,9 +120,38 @@ export function isTextType(t) {
   return ['json', 'jsonl', 'md', 'txt', 'csv', 'html', 'yaml', 'yml', 'xml'].includes(t);
 }
 
-export async function collectFiles(rootRel, { excludeDirs = [], exts = null } = {}) {
+/**
+ * Unique, stable identity for one question appearance (one booklet/year slot).
+ * A canonical question can appear in several years/booklets; every appearance
+ * key includes the booklet identity so appearances are never collapsed.
+ * @param {{ questionId: string, examYear?: number | null, examSetCode?: string | null, bookletControlCode?: string | null, bookletQuestionNumber?: number | null, examEditionId?: string | null }} identity
+ * @returns {string}
+ */
+export function appearanceIdFor({
+  questionId, examYear = null, examSetCode = null, bookletControlCode = null,
+  bookletQuestionNumber = null, examEditionId = null,
+}) {
+  return deterministicUuid(
+    `appearance:${questionId}:${examYear ?? ''}:${examSetCode ?? ''}:` +
+      `${bookletControlCode ?? ''}:${bookletQuestionNumber ?? ''}:${examEditionId ?? ''}`,
+  );
+}
+
+/**
+ * فقط مسیر نسبی کاملِ خروجی‌های تولیدی حذف می‌شود؛ نام پوشه به‌تنهایی هرگز.
+ * بنابراین content/sources/manifests/ یک منبع معتبر است و حذف نمی‌شود.
+ */
+export function isExcludedRepoPath(repoRel, excludePaths = []) {
+  const normalized = String(repoRel).replace(/\\/g, '/').replace(/^\.\//, '');
+  return excludePaths
+    .map((p) => String(p).replace(/\\/g, '/').replace(/\/$/, ''))
+    .some((prefix) => normalized === prefix || normalized.startsWith(`${prefix}/`));
+}
+
+export async function collectFiles(rootRel, { excludeDirs = [], excludePaths = [], exts = null } = {}) {
   const base = abs(rootRel);
   const out = [];
+  const isExcludedPath = (repoRel) => isExcludedRepoPath(repoRel, excludePaths);
   try {
     await stat(base);
   } catch {
@@ -138,12 +167,14 @@ export async function collectFiles(rootRel, { excludeDirs = [], exts = null } = 
     entries.sort((a, b) => a.name.localeCompare(b.name, 'en'));
     for (const e of entries) {
       const full = path.join(dir, e.name);
+      const repoRel = rel(full).replace(/\\/g, '/');
       if (e.isDirectory()) {
-        if (excludeDirs.includes(e.name)) continue;
+        if (excludeDirs.includes(e.name) || isExcludedPath(repoRel)) continue;
         await walk(full);
       } else if (e.isFile()) {
+        if (isExcludedPath(repoRel)) continue;
         const ext = extOf(full);
-        if (!exts || exts.includes(ext)) out.push(rel(full));
+        if (!exts || exts.includes(ext)) out.push(repoRel);
       }
     }
   }
