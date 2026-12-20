@@ -1,0 +1,92 @@
+use std::env;
+
+#[derive(Clone, Debug)]
+pub struct AppConfig {
+    pub app_env: String,
+    pub port: u16,
+    pub database_url: String,
+    pub max_db_connections: u32,
+    pub telegram_bot_token: Option<String>,
+    pub telegram_webhook_secret: Option<String>,
+    pub public_base_url: Option<String>,
+    pub session_secret: String,
+    pub static_dir: String,
+    pub allow_demo_auth: bool,
+}
+
+impl AppConfig {
+    pub fn from_env() -> Result<Self, String> {
+        let app_env = env::var("APP_ENV")
+            .or_else(|_| env::var("ALTARE_ENV"))
+            .unwrap_or_else(|_| "development".to_string());
+
+        let port: u16 = env::var("PORT")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .unwrap_or(8080);
+
+        let database_url = env::var("DATABASE_URL")
+            .map_err(|_| "DATABASE_URL is required".to_string())?;
+
+        let max_db_connections: u32 = env::var("DB_MAX_CONNECTIONS")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .unwrap_or(6)
+            .clamp(2, 20);
+
+        let telegram_bot_token = env::var("TELEGRAM_BOT_TOKEN")
+            .ok()
+            .map(|v| v.trim().to_string())
+            .filter(|v| !v.is_empty());
+
+        let telegram_webhook_secret = env::var("TELEGRAM_WEBHOOK_SECRET")
+            .ok()
+            .map(|v| v.trim().to_string())
+            .filter(|v| !v.is_empty());
+
+        let public_base_url = env::var("PUBLIC_BASE_URL")
+            .or_else(|_| env::var("ALTARE_URL"))
+            .ok()
+            .map(|v| v.trim().trim_end_matches('/').to_string())
+            .filter(|v| !v.is_empty());
+
+        let session_secret = env::var("SESSION_SECRET")
+            .ok()
+            .map(|v| v.trim().to_string())
+            .filter(|v| !v.is_empty())
+            .unwrap_or_else(|| {
+                if app_env == "production" {
+                    // Fallback derived safely only if missing isn't allowed; log warning at boot
+                    String::new()
+                } else {
+                    "dev-only-session-secret-change-in-production".to_string()
+                }
+            });
+
+        if app_env == "production" && session_secret.is_empty() {
+            return Err("SESSION_SECRET is required in production".to_string());
+        }
+
+        let static_dir = env::var("STATIC_DIR")
+            .unwrap_or_else(|_| "apps/miniapp".to_string());
+
+        let allow_demo_auth = env::var("ALLOW_DEMO_AUTH")
+            .ok()
+            .map(|v| v == "1" || v.eq_ignore_ascii_case("true"))
+            .unwrap_or(false)
+            && app_env != "production";
+
+        Ok(Self {
+            app_env,
+            port,
+            database_url,
+            max_db_connections,
+            telegram_bot_token,
+            telegram_webhook_secret,
+            public_base_url,
+            session_secret,
+            static_dir,
+            allow_demo_auth,
+        })
+    }
+}

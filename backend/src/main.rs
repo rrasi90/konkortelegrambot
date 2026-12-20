@@ -1,0 +1,172 @@
+mod auth;
+mod common;
+mod config;
+mod database;
+mod exams;
+mod flashcards;
+mod fsrs;
+mod questions;
+mod reports;
+mod telegram;
+mod users;
+
+use axum::{
+    extract::State,
+    http::StatusCode,
+    response::IntoResponse,
+    routing::{get, post, put},
+    Json, Router,
+};
+use serde_json::json;
+use sqlx::PgPool;
+use std::{net::SocketAddr, path::PathBuf, sync::Arc, time::Duration};
+use tower_http::{
+    compression::CompressionLayer,
+    cors::CorsLayer,
+    services::{ServeDir, ServeFile},
+    trace::TraceLayer,
+};
+
+use config::AppConfig;
+
+#[derive(Clone)]
+pub struct AppState {
+    pub config: AppConfig,
+    pub pool: PgPool,
+    pub http: reqwest::Client,
+}
+
+async fn health(State(state): State<Arc<AppState>>) -> impl IntoResponse {
+    match sqlx::query("SELECT 1").execute(&state.pool).await {
+        Ok(_) => (
+            StatusCode::OK,
+            Json(json!({ "ok": true, "status": "healthy", "service": "konkor-backend" })),
+        ),
+        Err(err) => {
+            tracing::error!(error = %err, "health check failed");
+            (
+                StatusCode::SERVICE_UNAVAILABLE,
+                Json(json!({ "ok": false, "status": "unhealthy", "service": "konkor-backend" })),
+            )
+        }
+    }
+}
+
+async fn ready(State(state): State<Arc<AppState>>) -> impl IntoResponse {
+    let db_ok = sqlx::query("SELECT 1").execute(&state.pool).await.is_ok();
+    if db_ok {
+        (
+            StatusCode::OK,
+            Json(json!({ "ok": true, "status": "ready" })),
+        )
+    } else {
+        (
+            StatusCode::SERVICE_UNAVAILABLE,
+            Json(json!({ "ok": false, "status": "not_ready" })),
+        )
+    }
+}
+
+async fn shutdown_signal() {
+    let ctrl_c = async {
+        tokio::signal::ctrl_c()
+            .await
+            .expect("failed to install Ctrl+C handler");
+    };
+
+    #[cfg(unix)]
+    let terminate = async {
+        tokio::signal::unix::signal(tokio::signal::unix::SignalKind::terminate())
+            .expect("failed to install SIGTERM handler")
+            .recv()
+            .await;
+    };
+
+    #[cfg(not(unix))]
+    let terminate = std::future::pending::<()>();
+
+    tokio::select! {
+        _ = ctrl_c => {},
+        _ = terminate => {},
+    }
+    tracing::info!("shutdown signal received, draining connections");
+}
+
+#[tokio::main]
+async fn main() -> Result<(), Box<dyn std::error::Error>> {
+    dotenvy::dotenv().ok();
+
+    tracing_subscriber::fmt()
+        .with_env_filter(
+            tracing_subscriber::EnvFilter::try_from_default_env()
+                .unwrap_or_else(|_| "konkor_backend=info,tower_http=info".into()),
+        )
+        .init();
+
+    let cfg = AppConfig::from_env().map_err(|e| format!("configuration error: {e}"))?;
+    let pool = database::connect_and_migrate(&cfg.database_url, cfg.max_db_connections).await?;
+    let http = reqwest::Client::builder()
+        .timeout(Duration::from_secs(10))
+        .build()?;
+
+    let static_dir = PathBuf::from(&cfg.static_dir);
+    let index_file = static_dir.join("index.html");
+    let has_static = index_file.exists();
+    if has_static {
+        tracing::info!(dir = %static_dir.display(), "serving Mini App static assets");
+    } else {
+        tracing::warn!(dir = %static_dir.display(), "static index.html not found; API-only mode");
+    }
+
+    let state = Arc::new(AppState {
+        config: cfg.clone(),
+        pool,
+        http,
+    });
+
+    let api = Router::new()
+        .route("/health", get(health))
+        .route("/ready", get(ready))
+        .route("/api/health", get(health))
+        .route("/api/telegram/webhook", post(telegram::handle_webhook))
+        .route("/api/auth/telegram", post(users::auth_telegram))
+        .route("/api/me", get(users::get_me))
+        .route("/api/me/profile", put(users::update_profile))
+        .route("/api/me/subjects", put(users::update_subjects))
+        .route("/api/subjects", get(questions::list_subjects))
+        .route("/api/questions", get(questions::list_questions))
+        .route("/api/questions/{id}", get(questions::get_question))
+        .route("/api/practice/answer", post(questions::submit_practice_answer))
+        .route("/api/exams", post(exams::create_exam))
+        .route("/api/exams/{id}", get(exams::get_exam))
+        .route("/api/exams/{id}/submit", post(exams::submit_exam))
+        .route("/api/flashcards", get(flashcards::list_flashcards))
+        .route("/api/flashcards/{id}/review", post(flashcards::review_flashcard))
+        .route("/api/reports", post(reports::create_report))
+        .with_state(state);
+
+    let app = if has_static {
+        let serve_dir = ServeDir::new(&static_dir).fallback(ServeFile::new(index_file));
+        api.fallback_service(serve_dir)
+    } else {
+        api
+    }
+    .layer(CompressionLayer::new())
+    .layer(TraceLayer::new_for_http())
+    .layer(CorsLayer::permissive());
+
+    let addr = SocketAddr::from(([0, 0, 0, 0], cfg.port));
+    tracing::info!(
+        port = cfg.port,
+        env = %cfg.app_env,
+        telegram_configured = cfg.telegram_bot_token.is_some(),
+        "konkor-backend listening"
+    );
+
+    let listener = tokio::net::TcpListener::bind(addr).await?;
+    axum::serve(listener, app)
+        .with_graceful_shutdown(shutdown_signal())
+        .await?;
+
+    Ok(())
+}
