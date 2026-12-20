@@ -141,6 +141,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         .route("/api/me/profile", put(users::update_profile))
         .route("/api/me/subjects", put(users::update_subjects))
         .route("/api/subjects", get(questions::list_subjects))
+        .route("/api/majors", get(questions::list_majors))
+        .route("/api/catalog", get(questions::list_catalog))
         .route("/api/questions", get(questions::list_questions))
         .route("/api/questions/{id}", get(questions::get_question))
         .route("/api/practice/answer", post(questions::submit_practice_answer))

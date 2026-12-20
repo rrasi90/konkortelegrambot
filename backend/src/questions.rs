@@ -31,6 +31,126 @@ pub async fn list_subjects(State(state): State<Arc<AppState>>) -> Result<Json<Va
     Ok(Json(json!({ "ok": true, "subjects": subjects })))
 }
 
+#[derive(Debug, Serialize, sqlx::FromRow)]
+pub struct MajorRow {
+    pub id: String,
+    pub level_id: String,
+    pub family: String,
+    pub title_fa: String,
+    pub hint_fa: String,
+    pub exam_code: Option<String>,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct ListMajorsQuery {
+    pub level_id: Option<String>,
+}
+
+/// رشته‌های فعال را با درس‌هایشان برمی‌گرداند؛ منبع سرور برای انتخاب رشته در مینی‌اپ.
+pub async fn list_majors(
+    State(state): State<Arc<AppState>>,
+    Query(q): Query<ListMajorsQuery>,
+) -> Result<Json<Value>, AppError> {
+    let rows = sqlx::query_as::<_, MajorRow>(
+        r#"
+        SELECT id, level_id, family, title_fa, hint_fa, exam_code
+        FROM majors
+        WHERE active = TRUE
+          AND ($1::text IS NULL OR level_id = $1)
+        ORDER BY level_id, title_fa, id
+        "#,
+    )
+    .bind(q.level_id)
+    .fetch_all(&state.pool)
+    .await?;
+
+    let mut majors = Vec::with_capacity(rows.len());
+    for row in rows {
+        let subject_rows = sqlx::query_scalar::<_, String>(
+            "SELECT subject_id FROM major_subjects WHERE major_id = $1 ORDER BY sort_order, subject_id",
+        )
+        .bind(&row.id)
+        .fetch_all(&state.pool)
+        .await?;
+        majors.push(json!({
+            "id": row.id,
+            "level_id": row.level_id,
+            "levelId": row.level_id,
+            "family": row.family,
+            "title_fa": row.title_fa,
+            "titleFa": row.title_fa,
+            "hint_fa": row.hint_fa,
+            "hintFa": row.hint_fa,
+            "exam_code": row.exam_code,
+            "examCode": row.exam_code,
+            "subject_ids": subject_rows,
+            "subjectIds": subject_rows,
+        }));
+    }
+
+    Ok(Json(json!({ "ok": true, "majors": majors })))
+}
+
+#[derive(Debug, Serialize, sqlx::FromRow)]
+pub struct LevelRow {
+    pub id: String,
+    pub title_fa: String,
+    pub sort_order: i32,
+}
+
+/// کاتالوگ کامل (سطوح، درس‌ها، رشته‌ها و نگاشت) به‌همراه تعداد سؤال عمومی هر درس،
+/// تا مینی‌اپ بتواند درس‌های بدون بانک سؤال را صادقانه از درس‌های پوشش‌دار جدا کند.
+pub async fn list_catalog(
+    State(state): State<Arc<AppState>>,
+) -> Result<Json<Value>, AppError> {
+    let levels = sqlx::query_as::<_, LevelRow>(
+        "SELECT id, title_fa, sort_order FROM exam_levels WHERE active = TRUE ORDER BY sort_order, id",
+    )
+    .fetch_all(&state.pool)
+    .await?;
+
+    let subject_rows = sqlx::query_as::<_, SubjectRow>(
+        "SELECT id, title_fa, short_title_fa, hue FROM subjects WHERE active = TRUE ORDER BY id",
+    )
+    .fetch_all(&state.pool)
+    .await?;
+
+    let mut subjects = Vec::with_capacity(subject_rows.len());
+    for row in subject_rows {
+        let question_count: i64 = sqlx::query_scalar(
+            "SELECT COUNT(*) FROM questions WHERE subject_id = $1 AND visible_public = TRUE AND quarantined = FALSE",
+        )
+        .bind(&row.id)
+        .fetch_one(&state.pool)
+        .await?;
+        subjects.push(json!({
+            "id": row.id,
+            "title_fa": row.title_fa,
+            "titleFa": row.title_fa,
+            "short_title_fa": row.short_title_fa,
+            "shortTitleFa": row.short_title_fa,
+            "hue": row.hue,
+            "question_count": question_count,
+            "questionCount": question_count,
+        }));
+    }
+
+    let majors_value = list_majors(
+        State(state.clone()),
+        Query(ListMajorsQuery { level_id: None }),
+    )
+    .await?
+    .into_inner();
+    let majors = majors_value.get("majors").cloned().unwrap_or_else(|| json!([]));
+
+    Ok(Json(json!({
+        "ok": true,
+        "levels": levels,
+        "subjects": subjects,
+        "majors": majors,
+    })))
+}
+
 #[derive(Debug, Deserialize)]
 pub struct ListQuestionsQuery {
     pub level_id: Option<String>,
