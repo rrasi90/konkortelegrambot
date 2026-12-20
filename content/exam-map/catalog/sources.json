@@ -2,12 +2,84 @@
   "version": "exam-map-v1",
   "evidence": [
     {
+      "id": "ev.master1142-1406-table",
+      "titleFa": "جدول مجموعه‌های امتحانی کارشناسی ارشد ناپیوستهٔ ۱۴۰۶، مجموعه مدیریت ۱۱۴۲، صفحات ۱۵ و ۱۶",
+      "issuer": "سازمان سنجش آموزش کشور",
+      "url": "https://www.ekhtebar.ir/wp-content/uploads/2026/06/جدول-مجموعه_های-امتحانی-کارشناسی-ارشد-ناپیوسته-سال-1406.pdf",
+      "status": "official_verified",
+      "retrievalStatus": "retrieved_pdf_mirror_and_visually_checked",
+      "locator": "صفحات چاپی ۱۵ و ۱۶؛ ۱۷ ماده، ۲۳ ردیف رشته/گرایش و کدهای ضریب ۱ تا ۱۰",
+      "note": "نسخه آینه‌ای PDF با محتوای دفترچه سنجش؛ صفحات ۱۵ و ۱۶ بصری بررسی شدند. کد ضریب ۹ به دلیل ابهام یک خانه با وضعیت نیازمند بازبینی و مقادیر null باقی مانده است."
+    },
+    {
+      "id": "ev.master1142-repo-baseline",
+      "titleFa": "خط پایهٔ ساختار مجموعهٔ مدیریت ارشد کد ۱۱۴۲ در مخزن (مواد و بازهٔ سؤال دفترچه‌ها)",
+      "issuer": "دادهٔ داخلی مخزن از دفترچه‌های رسمی ارشد مدیریت",
+      "url": "src/data/yearlyKonkorExams.ts",
+      "status": "official_verified",
+      "note": "ضرایب در مخزن با پرچم coefficientsVerified=false ثبت شده‌اند؛ در نقشه calibration نشده و رسمی اعلام نمی‌شوند."
+    },
+    {
+      "id": "ev.moallem1404-booklet",
+      "titleFa": "دفترچهٔ ویژهٔ آزمون اختصاصی پذیرش دانشجو-معلم ۱۴۰۴ (هوش و استعداد معلمی ضریب ۳، تعلیم و تربیت اسلامی ضریب ۲)",
+      "issuer": "سازمان سنجش آموزش کشور",
+      "url": "https://dl.heyvagroup.com/admin/Files/upload/2018910053daftarche-sabtnam-farhangian-1404.pdf",
+      "status": "official_verified",
+      "note": "نسخهٔ آینه‌ای متن دفترچهٔ سنجش."
+    },
+    {
+      "id": "ev.phd1405-booklet-p24-25",
+      "titleFa": "دفترچه راهنمای آزمون دکتری ۱۴۰۵، صفحات چاپی ۲۴ و ۲۵ (مجموعهٔ مدیریت کد ۲۱۶۲، کدهای ترکیب ۱ تا ۷، بسته‌های درسی ۱ تا ۹)",
+      "issuer": "سازمان سنجش آموزش کشور",
+      "url": "https://zehnagahane.ir/wp-content/uploads/2025/11/دفترچه-دکتری-۱۴۰۵.pdf",
+      "status": "official_verified",
+      "note": "خط پایهٔ ریزداده در docs/phase-1/EXAM_COMBINATIONS_1405_BASELINE.csv"
+    },
+    {
+      "id": "ev.phd1406-collections-table",
+      "titleFa": "دفترچه مجموعه‌های امتحانی آزمون ورودی دکتری تخصصی ۱۴۰۶؛ مدیریت ۲۱۶۲ و گردشگری ۲۱۷۰",
+      "issuer": "سازمان سنجش آموزش کشور",
+      "url": "https://www.ekhtebar.ir/wp-content/uploads/2026/03/regphd1406.pdf",
+      "status": "official_verified",
+      "retrievalStatus": "retrieved_pdf_mirror_and_visually_checked",
+      "locator": "صفحات چاپی ۹ و ۱۰؛ مدیریت ۲۱۶۲ و گردشگری مستقل ۲۱۷۰",
+      "note": "نسخه آینه‌ای PDF با محتوای دفترچه سنجش؛ جدول‌های مرتبط به‌صورت بصری بررسی شدند."
+    },
+    {
       "id": "ev.sanjesh-asnad-archive",
       "titleFa": "آرشیو دفترچه‌های آزمون‌های سازمان سنجش آموزش کشور",
       "issuer": "سازمان سنجش آموزش کشور",
       "url": "https://asnad.sanjesh.org/",
       "retrievalStatus": "not_found_in_this_run",
       "note": "در این اجرا با خطای ۴۰۳ باز نشد؛ وجود آرشیو رسمی از صفحهٔ نتایج جست‌وجو تأیید شد ولی متن دفترچه مستقیم بازیابی نشد."
+    },
+    {
+      "id": "ev.sanjesh-phd1406-note",
+      "titleFa": "دفترچه مجموعه‌های امتحانی دکتری نیمه‌متمرکز ۱۴۰۶",
+      "issuer": "سازمان سنجش آموزش کشور",
+      "url": "https://www.ekhtebar.ir/wp-content/uploads/2026/03/regphd1406.pdf",
+      "status": "official_verified",
+      "note": "برای داده‌های ۱۴۰۶ از دفترچه همان سال استفاده شده است؛ داده ۱۴۰۵ نسخه تاریخی مستقل باقی می‌ماند.",
+      "retrievalStatus": "retrieved_pdf_mirror_and_visually_checked",
+      "locator": "صفحه چاپی ۹ برای ۲۱۶۲ و صفحه چاپی ۱۰ برای ۲۱۷۰"
+    },
+    {
+      "id": "ev.sanjeshp-master1405",
+      "titleFa": "اطلاعیه شماره ۱ مرکز سنجش آموزش پزشکی درباره رشته‌ها، دروس امتحانی و ضرایب ارشد ۱۴۰۵",
+      "issuer": "مرکز سنجش آموزش پزشکی، وزارت بهداشت",
+      "url": "https://irantahsil.org/wp-content/uploads/2024/02/اطلاعیه-شماره-1.pdf",
+      "status": "official_verified",
+      "note": "فایل آینه‌ای اطلاعیه رسمی با سربرگ مرکز سنجش و ارجاع به mbs.behdasht.gov.ir؛ این نقشه فقط ۹ ردیف منتخب را پوشش می‌دهد.",
+      "retrievalStatus": "retrieved_pdf_mirror_and_visually_checked",
+      "locator": "ردیف‌های ۶، ۲۰، ۲۵، ۳۵، ۳۷، ۴۰، ۴۴، ۴۷ و ۴۸؛ صفحات چاپی ۱ تا ۹"
+    },
+    {
+      "id": "ev.sanjeshp-phd1405",
+      "titleFa": "آزمون دکتری تخصصی و پژوهشی (Ph.D) علوم پزشکی ۱۴۰۵ (گزارش ۶۵ رشته و مجموعه رشته؛ زبان انگلیسی عمومی و تخصصی ضریب ۳)",
+      "issuer": "مرکز سنجش آموزش پزشکی",
+      "url": "https://www.mehrnews.com/news/7015234/",
+      "status": "secondary_only",
+      "note": "عدد ۶۵ و ضریب زبان ۳ از گزارش خبرگزاری از اطلاعیهٔ رسمی است؛ PDF مستقیم در این اجرا بازیابی نشد."
     },
     {
       "id": "ev.sarasi1404-booklet",
@@ -24,54 +96,6 @@
       "url": "https://www.mehrnews.com/news/6412396/",
       "status": "secondary_only",
       "note": "بازنشر خبرگزاری از اطلاعیهٔ رسمی؛ متن مستقیم اطلاعیه در این اجرا بازیابی نشد."
-    },
-    {
-      "id": "ev.moallem1404-booklet",
-      "titleFa": "دفترچهٔ ویژهٔ آزمون اختصاصی پذیرش دانشجو-معلم ۱۴۰۴ (هوش و استعداد معلمی ضریب ۳، تعلیم و تربیت اسلامی ضریب ۲)",
-      "issuer": "سازمان سنجش آموزش کشور",
-      "url": "https://dl.heyvagroup.com/admin/Files/upload/2018910053daftarche-sabtnam-farhangian-1404.pdf",
-      "status": "official_verified",
-      "note": "نسخهٔ آینه‌ای متن دفترچهٔ سنجش."
-    },
-    {
-      "id": "ev.master1142-repo-baseline",
-      "titleFa": "خط پایهٔ ساختار مجموعهٔ مدیریت ارشد کد ۱۱۴۲ در مخزن (مواد و بازهٔ سؤال دفترچه‌ها)",
-      "issuer": "دادهٔ داخلی مخزن از دفترچه‌های رسمی ارشد مدیریت",
-      "url": "src/data/yearlyKonkorExams.ts",
-      "status": "official_verified",
-      "note": "ضرایب در مخزن با پرچم coefficientsVerified=false ثبت شده‌اند؛ در نقشه calibration نشده و رسمی اعلام نمی‌شوند."
-    },
-    {
-      "id": "ev.phd1405-booklet-p24-25",
-      "titleFa": "دفترچه راهنمای آزمون دکتری ۱۴۰۵، صفحات چاپی ۲۴ و ۲۵ (مجموعهٔ مدیریت کد ۲۱۶۲، کدهای ترکیب ۱ تا ۷، بسته‌های درسی ۱ تا ۹)",
-      "issuer": "سازمان سنجش آموزش کشور",
-      "url": "https://zehnagahane.ir/wp-content/uploads/2025/11/دفترچه-دکتری-۱۴۰۵.pdf",
-      "status": "official_verified",
-      "note": "خط پایهٔ ریزداده در docs/phase-1/EXAM_COMBINATIONS_1405_BASELINE.csv"
-    },
-    {
-      "id": "ev.sanjesh-phd1406-note",
-      "titleFa": "اطلاعیهٔ سازمان سنجش دربارهٔ مواد، ضرایب و وزن‌های پذیرش دکتری ۱۴۰۶ (زبان ضریب ۱، تخصصی ضریب ۵؛ حذف استعداد تحصیلی)",
-      "issuer": "سازمان سنجش آموزش کشور",
-      "url": "https://www.sanjesh.org/_sanjesh/documents/1406/regphd1406.pdf",
-      "status": "official_verified",
-      "note": "در زمان ممیزی مخزن پیوست رسمی با خطای ۴۰۳ در دسترس نبود؛ جدول ۱۴۰۵ خط پایه است نه معادل ۱۴۰۶."
-    },
-    {
-      "id": "ev.sanjeshp-master1405",
-      "titleFa": "دفترچه/اطلاعیه رشته‌ها و مواد امتحانی آزمون کارشناسی ارشد وزارت بهداشت سال ۱۴۰۵ (مرکز سنجش آموزش پزشکی)",
-      "issuer": "مرکز سنجش آموزش پزشکی",
-      "url": "https://sanjeshp.ir",
-      "status": "secondary_only",
-      "note": "وجود و ساختار خانواده از گزارش‌های منتشرشده دربارهٔ اطلاعیهٔ رسمی استخراج شد؛ متن PDF در این اجرا بازیابی نشد و فهرست کامل رشته‌ها ساخته نمی‌شود."
-    },
-    {
-      "id": "ev.sanjeshp-phd1405",
-      "titleFa": "آزمون دکتری تخصصی و پژوهشی (Ph.D) علوم پزشکی ۱۴۰۵ (گزارش ۶۵ رشته و مجموعه رشته؛ زبان انگلیسی عمومی و تخصصی ضریب ۳)",
-      "issuer": "مرکز سنجش آموزش پزشکی",
-      "url": "https://www.mehrnews.com/news/7015234/",
-      "status": "secondary_only",
-      "note": "عدد ۶۵ و ضریب زبان ۳ از گزارش خبرگزاری از اطلاعیهٔ رسمی است؛ PDF مستقیم در این اجرا بازیابی نشد."
     }
   ]
 }

@@ -6,34 +6,1385 @@
   "officialCode": "1142",
   "titleFa": "مجموعهٔ امتحانی مدیریت (کارشناسی ارشد)",
   "status": "official_verified",
-  "evidenceIds": ["ev.master1142-repo-baseline"],
+  "evidenceIds": [
+    "ev.master1142-repo-baseline"
+  ],
   "subjects": [
-    { "id": "subject.master1142.english", "n": 1, "titleFa": "زبان عمومی و تخصصی (انگلیسی)", "questionCount": 25 },
-    { "id": "subject.master1142.islamic", "n": 2, "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام", "questionCount": 15 },
-    { "id": "subject.master1142.math_stats", "n": 3, "titleFa": "ریاضی و آمار", "questionCount": 20 },
-    { "id": "subject.master1142.management_theories", "n": 4, "titleFa": "تئوری‌های مدیریت", "questionCount": 25 },
-    { "id": "subject.master1142.economics", "n": 5, "titleFa": "اقتصاد خرد و کلان", "questionCount": 20 },
-    { "id": "subject.master1142.public_finance", "n": 6, "titleFa": "مالیه عمومی و بودجه", "questionCount": 15 },
-    { "id": "subject.master1142.human_resources", "n": 7, "titleFa": "مدیریت منابع انسانی", "questionCount": 15 },
-    { "id": "subject.master1142.operations_research", "n": 8, "titleFa": "تحقیق در عملیات", "questionCount": 15 },
-    { "id": "subject.master1142.financial_management", "n": 9, "titleFa": "مدیریت مالی", "questionCount": 15 },
-    { "id": "subject.master1142.production", "n": 10, "titleFa": "مدیریت تولید", "questionCount": 15 },
-    { "id": "subject.master1142.marketing", "n": 11, "titleFa": "بازاریابی", "questionCount": 15 },
-    { "id": "subject.master1142.investment_risk", "n": 12, "titleFa": "مدیریت سرمایه‌گذاری و ریسک", "questionCount": 15 },
-    { "id": "subject.master1142.entrepreneurship", "n": 13, "titleFa": "مبانی کارآفرینی", "questionCount": 15 },
-    { "id": "subject.master1142.accounting", "n": 14, "titleFa": "حسابداری مالی و صنعتی", "questionCount": 15 },
-    { "id": "subject.master1142.transportation", "n": 15, "titleFa": "دانش حمل‌ونقل", "questionCount": 15 },
-    { "id": "subject.master1142.business_transportation", "n": 16, "titleFa": "دانش مدیریت بازرگانی و حمل‌ونقل", "questionCount": 30 }
+    {
+      "id": "subject.master1142.english",
+      "n": 1,
+      "titleFa": "زبان عمومی و تخصصی (انگلیسی)",
+      "questionCount": 25
+    },
+    {
+      "id": "subject.master1142.islamic",
+      "n": 2,
+      "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.math_stats",
+      "n": 3,
+      "titleFa": "ریاضی و آمار",
+      "questionCount": 20
+    },
+    {
+      "id": "subject.master1142.management_theories",
+      "n": 4,
+      "titleFa": "تئوری‌های مدیریت",
+      "questionCount": 25
+    },
+    {
+      "id": "subject.master1142.economics",
+      "n": 5,
+      "titleFa": "اقتصاد خرد و کلان",
+      "questionCount": 20
+    },
+    {
+      "id": "subject.master1142.public_finance",
+      "n": 6,
+      "titleFa": "مالیه عمومی و بودجه",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.human_resources",
+      "n": 7,
+      "titleFa": "مدیریت منابع انسانی",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.operations_research",
+      "n": 8,
+      "titleFa": "تحقیق در عملیات",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.financial_management",
+      "n": 9,
+      "titleFa": "مدیریت مالی",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.production",
+      "n": 10,
+      "titleFa": "مدیریت تولید",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.marketing",
+      "n": 11,
+      "titleFa": "بازاریابی",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.investment_risk",
+      "n": 12,
+      "titleFa": "مدیریت سرمایه‌گذاری و ریسک",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.entrepreneurship",
+      "n": 13,
+      "titleFa": "مبانی کارآفرینی",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.accounting",
+      "n": 14,
+      "titleFa": "حسابداری مالی و صنعتی",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.transportation",
+      "n": 15,
+      "titleFa": "دانش حمل‌ونقل",
+      "questionCount": 15
+    },
+    {
+      "id": "subject.master1142.business_transportation",
+      "n": 16,
+      "titleFa": "دانش مدیریت بازرگانی و حمل‌ونقل",
+      "questionCount": 30
+    },
+    {
+      "id": "subject.master1142.markets_institutions",
+      "n": 17,
+      "titleFa": "بازارها و نهادهای مالی"
+    }
   ],
   "coefficientWarning": "ضرایب سه‌ردیف (بازرگانی/صنعتی/فناوری) در مخزن با coefficientsVerified=false ثبت شده‌اند و با ماتریس دفترچهٔ ۱۴۰۵ تطبیق داده نشده‌اند؛ در این نقشه رسمی اعلام نمی‌شوند و مقدارشان null می‌ماند تا استخراج دفترچهٔ همان سال انجام شود.",
   "questionBank": {
     "source": "apps/worker/src/data/canonical-question-registry.json",
     "totalMasterRecords": 4480,
     "yearsWithBooklets": "۱۳۹۱ تا ۱۴۰۵ (به‌جز دفترچه‌های جداگانهٔ هر سال در مانیفست)",
-    "manifest": "question-manifest.json"
+    "manifest": "question-manifest.json",
+    "registrySelector": {
+      "examLevel": "master",
+      "questionIdPrefix": "q.k",
+      "evidenceId": "ev.master1142-repo-baseline",
+      "rationale": "همه رکوردهای فعلی سطح master با پیشوند q.k و منبع دفترچه‌های مدیریت در رجیستری canonical ثبت شده‌اند؛ اعتبارسنج هر رکورد master خارج از این قاعده را خطا می‌گیرد."
+    },
+    "mappingStatus": "explicit_registry_prefix_mapping"
   },
   "unresolved": [
-    "فهرست کامل رشته‌ها و گرایش‌های تحت پوشش مجموعهٔ ۱۱۴۲ و کدهای ضریب رسمی هر سال در این اجرا از دفترچهٔ همان سال استخراج نشد.",
-    "تعداد کل مجموعه‌های امتحانی ارشد وزارت علوم و فهرست کدهایشان در این اجرا شمارش رسمی نشد؛ فقط مجموعهٔ مدیریت پوشش داده شد."
-  ]
+    "فهرست کامل مجموعه‌های دیگر ارشد وزارت علوم هنوز استخراج نشده است.",
+    "کد ضریب ۹ برای چرخه ۱۴۰۶ نیازمند بازخوانی یک خانه است و مقادیر آن null باقی مانده‌اند.",
+    "تفکیک examSetCode برای تمام رکوردهای تاریخی master در رجیستری canonical هنوز وجود ندارد؛ selector q.k یک نگاشت موقت مبتنی بر داده فعلی مجموعه مدیریت است."
+  ],
+  "cycleData1406": {
+    "cycleId": "cycle.master-msrt.1406",
+    "yearFa": "۱۴۰۶",
+    "status": "official_verified",
+    "sourceId": "ev.master1142-1406-table",
+    "examSubjectCount": 17,
+    "examFieldCount": 23,
+    "coefficientCodeCount": 10,
+    "subjects": [
+      {
+        "subjectId": "subject.master1142.english",
+        "officialNo": 1,
+        "titleFa": "زبان عمومی و تخصصی (انگلیسی)",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.islamic",
+        "officialNo": 2,
+        "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.math_stats",
+        "officialNo": 3,
+        "titleFa": "ریاضی و آمار",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.management_theories",
+        "officialNo": 4,
+        "titleFa": "تئوری‌های مدیریت",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.economics",
+        "officialNo": 5,
+        "titleFa": "اقتصاد خرد و کلان",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.public_finance",
+        "officialNo": 6,
+        "titleFa": "مالیه عمومی و بودجه",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.human_resources",
+        "officialNo": 7,
+        "titleFa": "مدیریت منابع انسانی",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.operations_research",
+        "officialNo": 8,
+        "titleFa": "تحقیق در عملیات",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.financial_management",
+        "officialNo": 9,
+        "titleFa": "مدیریت مالی",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.production",
+        "officialNo": 10,
+        "titleFa": "مدیریت تولید",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.marketing",
+        "officialNo": 11,
+        "titleFa": "بازاریابی",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.investment_risk",
+        "officialNo": 12,
+        "titleFa": "مدیریت سرمایه‌گذاری و ریسک",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.entrepreneurship",
+        "officialNo": 13,
+        "titleFa": "مبانی کارآفرینی",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.accounting",
+        "officialNo": 14,
+        "titleFa": "حسابداری مالی و صنعتی",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.transportation",
+        "officialNo": 15,
+        "titleFa": "دانش حمل‌ونقل",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.business_transportation",
+        "officialNo": 16,
+        "titleFa": "دانش مدیریت بازرگانی و حمل‌ونقل",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "subjectId": "subject.master1142.markets_institutions",
+        "officialNo": 17,
+        "titleFa": "بازارها و نهادهای مالی",
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      }
+    ],
+    "examFields": [
+      {
+        "id": "examField.master1142.1406.1",
+        "officialFieldNo": 1,
+        "titleFa": "مدیریت بازرگانی",
+        "coefficientCode": "1",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.1.1",
+            "officialNo": 1,
+            "titleFa": "بازاریابی",
+            "coefficientCode": "1",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.1.2",
+            "officialNo": 2,
+            "titleFa": "بازرگانی بین‌المللی",
+            "coefficientCode": "1",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.1.3",
+            "officialNo": 3,
+            "titleFa": "تجارت الکترونیکی",
+            "coefficientCode": "1",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.1.4",
+            "officialNo": 4,
+            "titleFa": "مدیریت استراتژیک",
+            "coefficientCode": "1",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.1.5",
+            "officialNo": 5,
+            "titleFa": "بازرگانی داخلی",
+            "coefficientCode": "1",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.1.6",
+            "officialNo": 6,
+            "titleFa": "کارآفرینی",
+            "coefficientCode": "1",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.1.7",
+            "officialNo": 7,
+            "titleFa": "بازرگانی دریایی",
+            "coefficientCode": "10",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.2",
+        "officialFieldNo": 2,
+        "titleFa": "مدیریت دولتی",
+        "coefficientCode": "2",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.2.1",
+            "officialNo": 1,
+            "titleFa": "توسعه منابع انسانی",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.2.2",
+            "officialNo": 2,
+            "titleFa": "طراحی سازمان‌های دولتی",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.2.3",
+            "officialNo": 3,
+            "titleFa": "بودجه و مالیه عمومی",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.2.4",
+            "officialNo": 4,
+            "titleFa": "خط‌مشی‌گذاری عمومی",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.2.5",
+            "officialNo": 5,
+            "titleFa": "مدیریت تطبیقی و توسعه",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.2.6",
+            "officialNo": 6,
+            "titleFa": "مدیریت تحول",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.2.7",
+            "officialNo": 7,
+            "titleFa": "مدیریت رفتار سازمانی",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.2.8",
+            "officialNo": 8,
+            "titleFa": "مدیریت منابع انسانی",
+            "coefficientCode": "2",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.3",
+        "officialFieldNo": 3,
+        "titleFa": "مدیریت بحران",
+        "coefficientCode": "2",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.4",
+        "officialFieldNo": 4,
+        "titleFa": "مدیریت اماکن متبرکه مذهبی",
+        "coefficientCode": "2",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.5",
+        "officialFieldNo": 5,
+        "titleFa": "سیاست‌گذاری علم و فناوری",
+        "coefficientCode": "2",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.6",
+        "officialFieldNo": 6,
+        "titleFa": "مدیریت نظارت و بازرسی",
+        "coefficientCode": "2",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.7",
+        "officialFieldNo": 7,
+        "titleFa": "مدیریت",
+        "coefficientCode": "2",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.8",
+        "officialFieldNo": 8,
+        "titleFa": "مدیریت فرهنگی (برنامه‌ریزی فرهنگی)",
+        "coefficientCode": "2",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.9",
+        "officialFieldNo": 9,
+        "titleFa": "مدیریت صنعتی",
+        "coefficientCode": "3",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.9.1",
+            "officialNo": 1,
+            "titleFa": "تحقیق در عملیات",
+            "coefficientCode": "3",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.9.2",
+            "officialNo": 2,
+            "titleFa": "تولید و عملیات",
+            "coefficientCode": "3",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.9.3",
+            "officialNo": 3,
+            "titleFa": "مدیریت عملکرد",
+            "coefficientCode": "3",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.9.4",
+            "officialNo": 4,
+            "titleFa": "مدیریت زنجیره تأمین",
+            "coefficientCode": "3",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.9.5",
+            "officialNo": 5,
+            "titleFa": "مدیریت کیفیت و بهره‌وری",
+            "coefficientCode": "3",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.9.6",
+            "officialNo": 6,
+            "titleFa": "مدیریت پروژه",
+            "coefficientCode": "3",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.10",
+        "officialFieldNo": 10,
+        "titleFa": "مدیریت انرژی",
+        "coefficientCode": "3",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.11",
+        "officialFieldNo": 11,
+        "titleFa": "مدیریت فناوری اطلاعات",
+        "coefficientCode": "4",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.11.1",
+            "officialNo": 1,
+            "titleFa": "کسب‌وکار الکترونیک",
+            "coefficientCode": "4",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.11.2",
+            "officialNo": 2,
+            "titleFa": "مدیریت منابع اطلاعاتی",
+            "coefficientCode": "4",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.11.3",
+            "officialNo": 3,
+            "titleFa": "سیستم‌های اطلاعاتی پیشرفته",
+            "coefficientCode": "4",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.11.4",
+            "officialNo": 4,
+            "titleFa": "مدیریت دانش",
+            "coefficientCode": "4",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.11.5",
+            "officialNo": 5,
+            "titleFa": "هوشمندی کسب‌وکار",
+            "coefficientCode": "4",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.12",
+        "officialFieldNo": 12,
+        "titleFa": "مدیریت دانش",
+        "coefficientCode": "4",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.13",
+        "officialFieldNo": 13,
+        "titleFa": "مدیریت فناوری",
+        "coefficientCode": "5",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.13.1",
+            "officialNo": 1,
+            "titleFa": "نوآوری",
+            "coefficientCode": "5",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.13.2",
+            "officialNo": 2,
+            "titleFa": "همکاری‌ها و انتقال فناوری",
+            "coefficientCode": "5",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.13.3",
+            "officialNo": 3,
+            "titleFa": "کسب‌وکارهای فناورانه",
+            "coefficientCode": "5",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.14",
+        "officialFieldNo": 14,
+        "titleFa": "آینده‌پژوهی",
+        "coefficientCode": "5",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.15",
+        "officialFieldNo": 15,
+        "titleFa": "حکمرانی علم، فناوری و نوآوری",
+        "coefficientCode": "5",
+        "specializationMappingStatus": "needs_visual_verification_for_subrows",
+        "unresolvedSpecializations": [
+          "دفاعی",
+          "انقلاب اسلامی"
+        ],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.16",
+        "officialFieldNo": 16,
+        "titleFa": "مدیریت مالی",
+        "coefficientCode": "6",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.17",
+        "officialFieldNo": 17,
+        "titleFa": "مالی",
+        "coefficientCode": "6",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.17.1",
+            "officialNo": 1,
+            "titleFa": "مهندسی مالی و مدیریت ریسک",
+            "coefficientCode": "6",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.17.2",
+            "officialNo": 2,
+            "titleFa": "بانکداری",
+            "coefficientCode": "6",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.17.3",
+            "officialNo": 3,
+            "titleFa": "بیمه",
+            "coefficientCode": "6",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.17.4",
+            "officialNo": 4,
+            "titleFa": "تأمین مالی و سرمایه‌گذاری در نفت و گاز",
+            "coefficientCode": "6",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.17.5",
+            "officialNo": 5,
+            "titleFa": "حقوق مالی",
+            "coefficientCode": "6",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.17.6",
+            "officialNo": 6,
+            "titleFa": "فناوری مالی",
+            "coefficientCode": "6",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.18",
+        "officialFieldNo": 18,
+        "titleFa": "کارآفرینی",
+        "coefficientCode": "7",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.18.1",
+            "officialNo": 1,
+            "titleFa": "کسب‌وکار جدید",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.18.2",
+            "officialNo": 2,
+            "titleFa": "گردشگری",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.18.3",
+            "officialNo": 3,
+            "titleFa": "فناوری",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.18.4",
+            "officialNo": 4,
+            "titleFa": "سازمانی",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.18.5",
+            "officialNo": 5,
+            "titleFa": "بین‌الملل",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.18.6",
+            "officialNo": 6,
+            "titleFa": "توسعه",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.18.7",
+            "officialNo": 7,
+            "titleFa": "کسب‌وکار الکترونیکی",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.19",
+        "officialFieldNo": 19,
+        "titleFa": "مربیگری کسب‌وکار",
+        "coefficientCode": "7",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.20",
+        "officialFieldNo": 20,
+        "titleFa": "طراحی کسب‌وکار",
+        "coefficientCode": "7",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.21",
+        "officialFieldNo": 21,
+        "titleFa": "سیاست‌گذاری توسعه کارآفرینی",
+        "coefficientCode": "7",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.21.1",
+            "officialNo": 1,
+            "titleFa": "سیاست‌گذاری بخش عمومی",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.21.2",
+            "officialNo": 2,
+            "titleFa": "سیاست‌گذاری صنعتی",
+            "coefficientCode": "7",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.22",
+        "officialFieldNo": 22,
+        "titleFa": "مدیریت منابع انسانی",
+        "coefficientCode": "8",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.22.1",
+            "officialNo": 1,
+            "titleFa": "مدیریت منابع انسانی اسلامی",
+            "coefficientCode": "8",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.22.2",
+            "officialNo": 2,
+            "titleFa": "مدیریت عملکرد و بهره‌وری منابع انسانی",
+            "coefficientCode": "8",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.22.3",
+            "officialNo": 3,
+            "titleFa": "مدیریت استراتژیک منابع انسانی",
+            "coefficientCode": "8",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.22.4",
+            "officialNo": 4,
+            "titleFa": "سرمایه‌های انسانی دفاعی",
+            "coefficientCode": "8",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          },
+          {
+            "id": "specialization.master1142.22.5",
+            "officialNo": 5,
+            "titleFa": "مدیریت منابع انسانی بین‌الملل",
+            "coefficientCode": "8",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "examField.master1142.1406.23",
+        "officialFieldNo": 23,
+        "titleFa": "مدیریت حمل‌ونقل دریایی",
+        "coefficientCode": "9",
+        "specializationMappingStatus": "official_verified",
+        "unresolvedSpecializations": [],
+        "specializations": [
+          {
+            "id": "specialization.master1142.23.1",
+            "officialNo": 1,
+            "titleFa": "بین‌قاره‌ای",
+            "coefficientCode": "9",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.master1142-1406-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      }
+    ],
+    "coefficientProfiles": [
+      {
+        "id": "coefficientProfile.master1142.1406.1",
+        "officialCode": "1",
+        "coefficientBySubjectNo": {
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 2,
+          "6": 0,
+          "7": 0,
+          "8": 2,
+          "9": 0,
+          "10": 0,
+          "11": 4,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.2",
+        "officialCode": "2",
+        "coefficientBySubjectNo": {
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 2,
+          "6": 3,
+          "7": 3,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.3",
+        "officialCode": "3",
+        "coefficientBySubjectNo": {
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 3,
+          "5": 3,
+          "6": 2,
+          "7": 0,
+          "8": 0,
+          "9": 3,
+          "10": 0,
+          "11": 3,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.4",
+        "officialCode": "4",
+        "coefficientBySubjectNo": {
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 2,
+          "6": 2,
+          "7": 0,
+          "8": 0,
+          "9": 2,
+          "10": 0,
+          "11": 2,
+          "12": 0,
+          "13": 0,
+          "14": 2,
+          "15": 2,
+          "16": 0,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.5",
+        "officialCode": "5",
+        "coefficientBySubjectNo": {
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 2,
+          "6": 2,
+          "7": 0,
+          "8": 0,
+          "9": 2,
+          "10": 0,
+          "11": 2,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 2,
+          "16": 0,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.6",
+        "officialCode": "6",
+        "coefficientBySubjectNo": {
+          "1": 2,
+          "2": 2,
+          "3": 3,
+          "4": 0,
+          "5": 3,
+          "6": 0,
+          "7": 0,
+          "8": 5,
+          "9": 0,
+          "10": 0,
+          "11": 5,
+          "12": 0,
+          "13": 4,
+          "14": 0,
+          "15": 0,
+          "16": 3,
+          "17": 3
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.7",
+        "officialCode": "7",
+        "coefficientBySubjectNo": {
+          "1": 3,
+          "2": 2,
+          "3": 3,
+          "4": 2,
+          "5": 3,
+          "6": 2,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 2,
+          "12": 0,
+          "13": 3,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.8",
+        "officialCode": "8",
+        "coefficientBySubjectNo": {
+          "1": 3,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 2,
+          "6": 0,
+          "7": 3,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 2,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 0,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.10",
+        "officialCode": "10",
+        "coefficientBySubjectNo": {
+          "1": 4,
+          "2": 2,
+          "3": 4,
+          "4": 2,
+          "5": 4,
+          "6": 2,
+          "7": 0,
+          "8": 0,
+          "9": 0,
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "13": 0,
+          "14": 0,
+          "15": 0,
+          "16": 2,
+          "17": 0
+        },
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      },
+      {
+        "id": "coefficientProfile.master1142.1406.9",
+        "officialCode": "9",
+        "coefficientBySubjectNo": {
+          "1": null,
+          "2": null,
+          "3": null,
+          "4": null,
+          "5": null,
+          "6": null,
+          "7": null,
+          "8": null,
+          "9": null,
+          "10": null,
+          "11": null,
+          "12": null,
+          "13": null,
+          "14": null,
+          "15": null,
+          "16": null,
+          "17": null
+        },
+        "status": "needs_visual_verification",
+        "note": "یک خانه در ردیف کد ضریب ۹ مبهم است؛ هیچ ضریبی حدس زده نشده.",
+        "evidenceIds": [
+          "ev.master1142-1406-table"
+        ]
+      }
+    ],
+    "notes": [
+      "کد ضریب ۱۰ فقط برای گرایش بازرگانی دریایی در ردیف مدیریت بازرگانی است.",
+      "دو زیرعنوان دفاعی و انقلاب اسلامی در ناحیه ردیف حکمرانی علم/فناوری نیازمند بازخوانی جایگاه دقیق‌اند.",
+      "کد ضریب ۹ تا بازبینی بصری مجدد نباید برای محاسبه استفاده شود."
+    ]
+  }
 }

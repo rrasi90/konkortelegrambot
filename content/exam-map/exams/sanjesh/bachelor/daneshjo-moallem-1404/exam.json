@@ -1,0 +1,37 @@
+{
+  "id": "exam.sanjesh.daneshjo-moallem.1404",
+  "familyId": "family.daneshjo-moallem",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.bachelor",
+  "cycleFa": "۱۴۰۴",
+  "status": "official_verified",
+  "evidenceIds": [
+    "ev.moallem1404-booklet"
+  ],
+  "components": [
+    {
+      "id": "subject.moallem1404.aptitude",
+      "officialNo": 1,
+      "titleFa": "هوش و استعداد معلمی",
+      "coefficient": 3,
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.moallem1404-booklet"
+      ]
+    },
+    {
+      "id": "subject.moallem1404.islamic_education",
+      "officialNo": 2,
+      "titleFa": "تعلیم و تربیت اسلامی",
+      "coefficient": 2,
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.moallem1404-booklet"
+      ]
+    }
+  ],
+  "note": "مواد اختصاصی این آزمون در پوشه جدا نگهداری می‌شوند و با مواد پنج گروه آزمایشی سراسری ادغام نمی‌شوند.",
+  "unresolved": [
+    "مواد و ضرایب چرخه ۱۴۰۶ تا انتشار دفترچه همان سال وارد نمی‌شوند."
+  ]
+}

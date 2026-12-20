@@ -6,50 +6,748 @@
   "officialCode": "2162",
   "titleFa": "مجموعهٔ امتحانی مدیریت (دکتری تخصصی)",
   "status": "official_verified",
-  "evidenceIds": ["ev.phd1405-booklet-p24-25", "ev.sanjesh-phd1406-note"],
+  "evidenceIds": [
+    "ev.phd1405-booklet-p24-25",
+    "ev.sanjesh-phd1406-note"
+  ],
   "baselineCycle": "۱۴۰۵",
   "combinations1405": [
-    { "code": "1", "titles": ["مدیریت بازرگانی", "مدیریت راهبردی"], "verification": "needs_check" },
-    { "code": "2", "titles": ["مدیریت دولتی", "مدیریت و برنامه‌ریزی فرهنگی", "مطالعات مدیریت اسلامی"], "verification": "needs_check" },
-    { "code": "3", "titles": ["مدیریت صنعتی"], "verification": "official_verified" },
-    { "code": "4", "titles": ["مدیریت آماد و پشتیبانی"], "verification": "official_verified", "note": "دانشگاه‌های نظامی و انتظامی؛ پیش‌فرض داوطلب عمومی نشود." },
-    { "code": "5", "titles": ["مدیریت رسانه", "مدیریت فناوری اطلاعات", "مدیریت بحران"], "verification": "needs_check" },
-    { "code": "6", "titles": ["کارآفرینی", "مدیریت فناوری", "آینده‌پژوهی", "سیاست‌گذاری علم و فناوری", "مطالعات نوآوری و توسعه فناوری‌های راهبردی"], "verification": "official_verified" },
-    { "code": "7", "titles": ["مالی (مهندسی مالی، بانکداری، بیمه، حقوق مالی، مالی بین‌المللی)"], "verification": "official_verified" }
+    {
+      "code": "1",
+      "titles": [
+        "مدیریت بازرگانی",
+        "مدیریت راهبردی"
+      ],
+      "verification": "needs_check"
+    },
+    {
+      "code": "2",
+      "titles": [
+        "مدیریت دولتی",
+        "مدیریت و برنامه‌ریزی فرهنگی",
+        "مطالعات مدیریت اسلامی"
+      ],
+      "verification": "needs_check"
+    },
+    {
+      "code": "3",
+      "titles": [
+        "مدیریت صنعتی"
+      ],
+      "verification": "official_verified"
+    },
+    {
+      "code": "4",
+      "titles": [
+        "مدیریت آماد و پشتیبانی"
+      ],
+      "verification": "official_verified",
+      "note": "دانشگاه‌های نظامی و انتظامی؛ پیش‌فرض داوطلب عمومی نشود."
+    },
+    {
+      "code": "5",
+      "titles": [
+        "مدیریت رسانه",
+        "مدیریت فناوری اطلاعات",
+        "مدیریت بحران"
+      ],
+      "verification": "needs_check"
+    },
+    {
+      "code": "6",
+      "titles": [
+        "کارآفرینی",
+        "مدیریت فناوری",
+        "آینده‌پژوهی",
+        "سیاست‌گذاری علم و فناوری",
+        "مطالعات نوآوری و توسعه فناوری‌های راهبردی"
+      ],
+      "verification": "official_verified"
+    },
+    {
+      "code": "7",
+      "titles": [
+        "مالی (مهندسی مالی، بانکداری، بیمه، حقوق مالی، مالی بین‌المللی)"
+      ],
+      "verification": "official_verified"
+    }
   ],
   "courseBundles1405": {
-    "1": ["زبان انگلیسی"],
-    "2": ["مجموعه دروس کارشناسی"],
-    "3": ["بازاریابی و مدیریت بازار پیشرفته", "مدیریت استراتژیک پیشرفته"],
-    "4": ["نظریه‌ها و مبانی مدیریت دولتی", "نظریه‌ها و مبانی خط‌مشی‌گذاری دولتی"],
-    "5": ["تحقیق در عملیات پیشرفته", "مدیریت تولید و عملیات پیشرفته"],
-    "6": ["سیستم‌های اطلاعات مدیریت پیشرفته", "مدیریت دانش"],
-    "7": ["نظریه‌های کارآفرینی", "تئوری‌های نوآوری", "مدیریت استراتژیک پیشرفته"],
-    "8": ["ریسک و مدیریت سرمایه‌گذاری", "بازارها و نهادهای مالی"],
-    "9": ["مدیریت ارتباط و رفتار سازمانی", "مدیریت استراتژیک"]
+    "1": [
+      "زبان انگلیسی"
+    ],
+    "2": [
+      "مجموعه دروس کارشناسی"
+    ],
+    "3": [
+      "بازاریابی و مدیریت بازار پیشرفته",
+      "مدیریت استراتژیک پیشرفته"
+    ],
+    "4": [
+      "نظریه‌ها و مبانی مدیریت دولتی",
+      "نظریه‌ها و مبانی خط‌مشی‌گذاری دولتی"
+    ],
+    "5": [
+      "تحقیق در عملیات پیشرفته",
+      "مدیریت تولید و عملیات پیشرفته"
+    ],
+    "6": [
+      "سیستم‌های اطلاعات مدیریت پیشرفته",
+      "مدیریت دانش"
+    ],
+    "7": [
+      "نظریه‌های کارآفرینی",
+      "تئوری‌های نوآوری",
+      "مدیریت استراتژیک پیشرفته"
+    ],
+    "8": [
+      "ریسک و مدیریت سرمایه‌گذاری",
+      "بازارها و نهادهای مالی"
+    ],
+    "9": [
+      "مدیریت ارتباط و رفتار سازمانی",
+      "مدیریت استراتژیک"
+    ]
   },
   "subjects": [
-    { "id": "subject.phd2162.english", "titleFa": "زبان انگلیسی", "coefficient1406": 1 },
-    { "id": "subject.phd2162.specialized", "titleFa": "مجموعه دروس تخصصی در سطوح کارشناسی، کارشناسی ارشد و دکتری", "coefficient1406": 5 }
+    {
+      "id": "subject.phd2162.english",
+      "titleFa": "زبان انگلیسی",
+      "coefficient1406": 1
+    },
+    {
+      "id": "subject.phd2162.specialized",
+      "titleFa": "مجموعه دروس تخصصی در سطوح کارشناسی، کارشناسی ارشد و دکتری",
+      "coefficient1406": 5
+    }
   ],
   "admissionWeights1406": {
-    "educationalResearch": { "focusedExam": 50, "records": 20, "interviewOrPractical": 30 },
-    "researchBased": { "focusedExam": 30, "records": 20, "interviewOrPractical": 30, "proposal": 20 },
+    "educationalResearch": {
+      "focusedExam": 50,
+      "records": 20,
+      "interviewOrPractical": 30
+    },
+    "researchBased": {
+      "focusedExam": 30,
+      "records": 20,
+      "interviewOrPractical": 30,
+      "proposal": 20
+    },
     "status": "official_verified",
     "note": "وزن‌های پذیرش‌اند، نه ضریب مادهٔ امتحانی؛ با ضریب ۱ و ۵ اشتباه نشوند."
   },
   "identityWarning": "کد ۲۱۶۲ کد مجموعه است. کدهای ۲۱۶۳، ۲۱۶۴ و ۲۱۶۵ زیرمجموعه‌اند نه کد مجموعه؛ مدل قدیمی ۲۱۶۲ تا ۲۱۶۵ در مخزن اصلاح شده و نباید برای تعیین ترکیب ۱۴۰۶ بدون راستی‌آزمایی استفاده شود.",
   "changes": [
-    { "cycle": "۱۴۰۳", "changeType": "subject-removal", "note": "استعداد تحصیلی از آزمون دکتری حذف شد (طبق خط پایهٔ مخزن).", "status": "supported_inference" },
-    { "cycle": "۱۴۰۶", "changeType": "coefficients", "note": "چارچوب اعلامی سنجش: زبان ضریب ۱، دروس تخصصی ضریب ۵؛ جدول تفصیلی ۱۴۰۶ بازیابی نشد و جدول ۱۴۰۵ خط پایه می‌ماند.", "evidenceIds": ["ev.sanjesh-phd1406-note"] }
+    {
+      "cycle": "۱۴۰۳",
+      "changeType": "subject-removal",
+      "note": "استعداد تحصیلی از آزمون دکتری حذف شد (طبق خط پایهٔ مخزن).",
+      "status": "supported_inference"
+    },
+    {
+      "cycle": "۱۴۰۶",
+      "changeType": "coefficients",
+      "note": "چارچوب اعلامی سنجش: زبان ضریب ۱، دروس تخصصی ضریب ۵؛ جدول تفصیلی ۱۴۰۶ بازیابی نشد و جدول ۱۴۰۵ خط پایه می‌ماند.",
+      "evidenceIds": [
+        "ev.sanjesh-phd1406-note"
+      ]
+    }
   ],
   "questionBank": {
     "source": "apps/worker/src/data/canonical-question-registry.json",
     "records2162": 921,
-    "manifest": "question-manifest.json"
+    "manifest": "question-manifest.json",
+    "registrySelector": {
+      "examLevel": "doctorate",
+      "examSetCode": "2162",
+      "evidenceId": "ev.phd1405-booklet-p24-25",
+      "rationale": "مانیفست تاریخچه با examSetCode=2162 از رجیستری canonical فیلتر می‌شود؛ داده جدید دکتری ۱۴۰۶ در رجیستری سؤال فعلی هنوز جداگانه اضافه نشده است."
+    }
   },
   "unresolved": [
-    "ردیف‌های ترکیب ۱، ۲ و ۵ نیازمند بازخوانی بصری و تطبیق با اصلاحیه‌اند.",
-    "فهرست کامل مجموعه‌های دکتری وزارت علوم در این اجرا شمارش رسمی نشد."
-  ]
+    "جدول کامل ساختار ۱۴۰۶ برای مدیریت و ترکیب‌های ۱ تا ۷ وارد شده است؛ تمام مجموعه‌های دکتری وزارت علوم هنوز پوشش داده نشده‌اند.",
+    "تطبیق نسخه‌به‌نسخهٔ مواد و کد ترکیب در چرخه‌های تاریخی ۱۳۹۷ تا ۱۴۰۵ تکمیل نشده است.",
+    "هویت و وضعیت جاری مجموعهٔ تاریخی ۲۱۶۹ باید با دفترچهٔ سال‌های انتقالی مستند شود."
+  ],
+  "cycleData1406": {
+    "cycleId": "cycle.phd-msrt.1406",
+    "yearFa": "۱۴۰۶",
+    "officialCode": "2162",
+    "status": "official_verified",
+    "sourceId": "ev.phd1406-collections-table",
+    "examSubjectCoefficients": [
+      {
+        "subjectRefId": "subject.phd2162.english",
+        "officialNo": 1,
+        "titleFa": "زبان انگلیسی",
+        "coefficient": 1
+      },
+      {
+        "subjectRefId": "subject.phd2162.specialized",
+        "officialNo": 2,
+        "titleFa": "دروس تخصصی",
+        "coefficient": 5
+      }
+    ],
+    "courseBundles": [
+      {
+        "id": "courseBundle.phd2162.1406.1",
+        "officialNo": 1,
+        "titleFa": "زبان انگلیسی",
+        "components": [
+          "زبان انگلیسی"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.2",
+        "officialNo": 2,
+        "titleFa": "مجموعه دروس کارشناسی",
+        "components": [
+          "آمار و کاربرد آن در مدیریت",
+          "مبانی سازمان و مدیریت",
+          "اصول و مبانی مدیریت از دیدگاه اسلام"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.3",
+        "officialNo": 3,
+        "titleFa": "بازاریابی و مدیریت بازار پیشرفته و مدیریت استراتژیک پیشرفته",
+        "components": [
+          "بازاریابی و مدیریت بازار پیشرفته",
+          "مدیریت استراتژیک پیشرفته"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.4",
+        "officialNo": 4,
+        "titleFa": "نظریه‌ها و مبانی مدیریت دولتی و خط‌مشی‌گذاری دولتی",
+        "components": [
+          "نظریه‌ها و مبانی مدیریت دولتی",
+          "نظریه‌ها و مبانی خط‌مشی‌گذاری دولتی"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.5",
+        "officialNo": 5,
+        "titleFa": "تحقیق در عملیات پیشرفته و مدیریت تولید و عملیات پیشرفته",
+        "components": [
+          "تحقیق در عملیات پیشرفته",
+          "مدیریت تولید و عملیات پیشرفته"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.6",
+        "officialNo": 6,
+        "titleFa": "سیستم‌های اطلاعات مدیریت پیشرفته",
+        "components": [
+          "سیستم‌های اطلاعات مدیریت پیشرفته"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.7",
+        "officialNo": 7,
+        "titleFa": "نظریه‌های کارآفرینی، نظریه‌های نوآوری و مدیریت استراتژیک پیشرفته",
+        "components": [
+          "نظریه‌های کارآفرینی",
+          "تئوری‌های نوآوری",
+          "مدیریت استراتژیک پیشرفته"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.8",
+        "officialNo": 8,
+        "titleFa": "ریسک و مدیریت سرمایه‌گذاری و بازارها و نهادهای مالی",
+        "components": [
+          "ریسک و مدیریت سرمایه‌گذاری",
+          "بازارها و نهادهای مالی"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "courseBundle.phd2162.1406.9",
+        "officialNo": 9,
+        "titleFa": "مدیریت ارتباط و رفتار سازمانی و مدیریت استراتژیک",
+        "components": [
+          "مدیریت ارتباط و رفتار سازمانی",
+          "مدیریت استراتژیک"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      }
+    ],
+    "combinations": [
+      {
+        "id": "combination.phd2162.1406.1",
+        "officialCode": "1",
+        "courseBundleIds": [
+          "courseBundle.phd2162.1406.1",
+          "courseBundle.phd2162.1406.2",
+          "courseBundle.phd2162.1406.3"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "combination.phd2162.1406.2",
+        "officialCode": "2",
+        "courseBundleIds": [
+          "courseBundle.phd2162.1406.1",
+          "courseBundle.phd2162.1406.2",
+          "courseBundle.phd2162.1406.6"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "combination.phd2162.1406.3",
+        "officialCode": "3",
+        "courseBundleIds": [
+          "courseBundle.phd2162.1406.1",
+          "courseBundle.phd2162.1406.2",
+          "courseBundle.phd2162.1406.5"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "combination.phd2162.1406.4",
+        "officialCode": "4",
+        "courseBundleIds": [
+          "courseBundle.phd2162.1406.1",
+          "courseBundle.phd2162.1406.2",
+          "courseBundle.phd2162.1406.9"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "combination.phd2162.1406.5",
+        "officialCode": "5",
+        "courseBundleIds": [
+          "courseBundle.phd2162.1406.1",
+          "courseBundle.phd2162.1406.2",
+          "courseBundle.phd2162.1406.4"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "combination.phd2162.1406.6",
+        "officialCode": "6",
+        "courseBundleIds": [
+          "courseBundle.phd2162.1406.1",
+          "courseBundle.phd2162.1406.2",
+          "courseBundle.phd2162.1406.7"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "combination.phd2162.1406.7",
+        "officialCode": "7",
+        "courseBundleIds": [
+          "courseBundle.phd2162.1406.1",
+          "courseBundle.phd2162.1406.2",
+          "courseBundle.phd2162.1406.8"
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      }
+    ],
+    "examFields": [
+      {
+        "id": "examField.phd2162.1406.1",
+        "officialFieldNo": 1,
+        "titleFa": "مدیریت بازرگانی",
+        "combinationCode": "1",
+        "combinationId": "combination.phd2162.1406.1",
+        "specializations": [
+          {
+            "id": "specialization.phd2162.1406.1.1",
+            "officialNo": 1,
+            "titleFa": "رفتار سازمانی و مدیریت منابع انسانی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.1.2",
+            "officialNo": 2,
+            "titleFa": "مدیریت بازاریابی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.1.3",
+            "officialNo": 3,
+            "titleFa": "مدیریت سیاست‌گذاری بازرگانی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.2",
+        "officialFieldNo": 2,
+        "titleFa": "مدیریت راهبردی",
+        "combinationCode": "1",
+        "combinationId": "combination.phd2162.1406.1",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.3",
+        "officialFieldNo": 3,
+        "titleFa": "مدیریت دولتی",
+        "combinationCode": "2",
+        "combinationId": "combination.phd2162.1406.2",
+        "specializations": [
+          {
+            "id": "specialization.phd2162.1406.3.1",
+            "officialNo": 1,
+            "titleFa": "تصمیم‌گیری و خط‌مشی‌گذاری عمومی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.3.2",
+            "officialNo": 2,
+            "titleFa": "رفتار سازمانی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.3.3",
+            "officialNo": 3,
+            "titleFa": "مدیریت تطبیقی و توسعه",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.3.4",
+            "officialNo": 4,
+            "titleFa": "مدیریت منابع انسانی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.4",
+        "officialFieldNo": 4,
+        "titleFa": "مدیریت و برنامه‌ریزی فرهنگی",
+        "combinationCode": "2",
+        "combinationId": "combination.phd2162.1406.2",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.5",
+        "officialFieldNo": 5,
+        "titleFa": "مطالعات مدیریت اسلامی",
+        "combinationCode": "2",
+        "combinationId": "combination.phd2162.1406.2",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.6",
+        "officialFieldNo": 6,
+        "titleFa": "مدیریت استاندارد و کیفیت دفاعی",
+        "combinationCode": "2",
+        "combinationId": "combination.phd2162.1406.2",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.7",
+        "officialFieldNo": 7,
+        "titleFa": "مدیریت صنعتی",
+        "combinationCode": "3",
+        "combinationId": "combination.phd2162.1406.3",
+        "specializations": [
+          {
+            "id": "specialization.phd2162.1406.7.1",
+            "officialNo": 1,
+            "titleFa": "استراتژی صنعتی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.7.2",
+            "officialNo": 2,
+            "titleFa": "تحقیق در عملیات",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.7.3",
+            "officialNo": 3,
+            "titleFa": "تولید و عملیات",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.7.4",
+            "officialNo": 4,
+            "titleFa": "مالی",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.7.5",
+            "officialNo": 5,
+            "titleFa": "مدیریت سیستم‌ها",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.8",
+        "officialFieldNo": 8,
+        "titleFa": "مدیریت آماد و پشتیبانی",
+        "combinationCode": "3",
+        "combinationId": "combination.phd2162.1406.3",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.9",
+        "officialFieldNo": 9,
+        "titleFa": "مدیریت رسانه",
+        "combinationCode": "4",
+        "combinationId": "combination.phd2162.1406.4",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.10",
+        "officialFieldNo": 10,
+        "titleFa": "مدیریت فناوری اطلاعات",
+        "combinationCode": "5",
+        "combinationId": "combination.phd2162.1406.5",
+        "specializations": [
+          {
+            "id": "specialization.phd2162.1406.10.1",
+            "officialNo": 1,
+            "titleFa": "هوشمندی کسب‌وکار",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          },
+          {
+            "id": "specialization.phd2162.1406.10.2",
+            "officialNo": 2,
+            "titleFa": "مدیریت خدمات و توسعه فناوری اطلاعات",
+            "status": "official_verified",
+            "evidenceIds": [
+              "ev.phd1406-collections-table"
+            ]
+          }
+        ],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.11",
+        "officialFieldNo": 11,
+        "titleFa": "آینده‌پژوهی",
+        "combinationCode": "6",
+        "combinationId": "combination.phd2162.1406.6",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.12",
+        "officialFieldNo": 12,
+        "titleFa": "حکمرانی علم، فناوری و نوآوری",
+        "combinationCode": "6",
+        "combinationId": "combination.phd2162.1406.6",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.13",
+        "officialFieldNo": 13,
+        "titleFa": "سیاست‌گذاری علم و فناوری",
+        "combinationCode": "6",
+        "combinationId": "combination.phd2162.1406.6",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.14",
+        "officialFieldNo": 14,
+        "titleFa": "کارآفرینی",
+        "combinationCode": "6",
+        "combinationId": "combination.phd2162.1406.6",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.15",
+        "officialFieldNo": 15,
+        "titleFa": "مدیریت فناوری",
+        "combinationCode": "6",
+        "combinationId": "combination.phd2162.1406.6",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.16",
+        "officialFieldNo": 16,
+        "titleFa": "مطالعات راهبردی نوآوری و توسعه فناوری‌های راهبردی",
+        "combinationCode": "6",
+        "combinationId": "combination.phd2162.1406.6",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.17",
+        "officialFieldNo": 17,
+        "titleFa": "بیمه",
+        "combinationCode": "7",
+        "combinationId": "combination.phd2162.1406.7",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      },
+      {
+        "id": "examField.phd2162.1406.18",
+        "officialFieldNo": 18,
+        "titleFa": "مالی",
+        "combinationCode": "7",
+        "combinationId": "combination.phd2162.1406.7",
+        "specializations": [],
+        "status": "official_verified",
+        "evidenceIds": [
+          "ev.phd1406-collections-table"
+        ]
+      }
+    ]
+  }
 }

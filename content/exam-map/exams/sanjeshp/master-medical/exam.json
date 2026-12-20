@@ -4,11 +4,587 @@
   "levelId": "level.master",
   "titleFa": "آزمون کارشناسی ارشد علوم پزشکی (وزارت بهداشت)",
   "cycleFa": "۱۴۰۵",
-  "status": "secondary_only",
-  "evidenceIds": ["ev.sanjeshp-master1405"],
-  "note": "خانوادهٔ مستقل از ارشد وزارت علوم است و با آن ادغام نمی‌شود. در این اجرا متن PDF دفترچهٔ مرکز سنجش آموزش پزشکی بازیابی نشد؛ بنابراین فهرست رشته‌ها، مواد و ضرایب ساخته نمی‌شود و همهٔ موارد unresolved می‌مانند.",
+  "status": "official_verified",
+  "evidenceIds": [
+    "ev.sanjeshp-master1405"
+  ],
+  "note": "خانواده مستقل از ارشد وزارت علوم است. متن اطلاعیه شماره ۱ مرکز سنجش آموزش پزشکی ۱۴۰۵ از نسخه آینه‌ای با سربرگ رسمی بازیابی و جداول بصری بررسی شد. این فایل فقط ۹ ردیف منتخب مرتبط با مدیریت، سلامت، آموزش و گردشگری را پوشش می‌دهد؛ نه کل دفترچه.",
   "unresolved": [
-    "فهرست رسمی رشته‌ها/مجموعه‌های امتحانی و مواد و ضرایب ارشد علوم پزشکی ۱۴۰۵ باید از دفترچهٔ sanjeshp.ir استخراج شود.",
-    "تعداد سؤال و زمان هر دفترچه و قاعدهٔ نمره‌دهی این خانواده در این اجرا تأیید نشد."
+    "فهرست کامل همه رشته‌ها/مجموعه‌های امتحانی ارشد علوم پزشکی ۱۴۰۵ هنوز استخراج نشده است؛ ۹ ردیف این فایل پوشش جزئی هستند.",
+    "تعداد سؤال، زمان دفترچه و قاعده نمره‌دهی همه رشته‌ها جداگانه استخراج نشده است.",
+    "نسخه‌های تاریخی و تغییرات سالانهٔ مجموعه‌های علوم پزشکی هنوز بررسی نشده‌اند."
+  ],
+  "coverageStatus": "partial",
+  "cycleId": "cycle.master-medical.1405",
+  "examFields": [
+    {
+      "id": "examField.master-medical.1405.6",
+      "officialRowNumber": 6,
+      "titleFa": "اقتصاد بهداشت",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.6.1",
+          "officialNo": 1,
+          "titleFa": "اقتصاد خرد",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.6.2",
+          "officialNo": 2,
+          "titleFa": "اقتصاد کلان",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.6.3",
+          "officialNo": 3,
+          "titleFa": "اقتصاد سلامت",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.6.4",
+          "officialNo": 4,
+          "titleFa": "سازمان و مدیریت خدمات بهداشتی درمانی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.6.5",
+          "officialNo": 5,
+          "titleFa": "ریاضی و آمار حیاتی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.6.6",
+          "officialNo": 6,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.20",
+      "officialRowNumber": 20,
+      "titleFa": "فناوری دور از سلامت",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.20.1",
+          "officialNo": 1,
+          "titleFa": "ریاضیات و آمار زیستی",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.20.2",
+          "officialNo": 2,
+          "titleFa": "اصول مدیریت و اقتصاد سلامت",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.20.3",
+          "officialNo": 3,
+          "titleFa": "انفورماتیک سلامت",
+          "coefficient": 4,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.20.4",
+          "officialNo": 4,
+          "titleFa": "ساختمان داده",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.20.5",
+          "officialNo": 5,
+          "titleFa": "شبکه‌های کامپیوتری",
+          "coefficient": 4,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.20.6",
+          "officialNo": 6,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.25",
+      "officialRowNumber": 25,
+      "titleFa": "سلامت و رفاه اجتماعی",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.25.1",
+          "officialNo": 1,
+          "titleFa": "نظریه‌های جامعه‌شناسی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.25.2",
+          "officialNo": 2,
+          "titleFa": "آمار و روش تحقیق",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.25.3",
+          "officialNo": 3,
+          "titleFa": "سازمان و مدیریت",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.25.4",
+          "officialNo": 4,
+          "titleFa": "اقتصاد خرد و کلان",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.25.5",
+          "officialNo": 5,
+          "titleFa": "رفاه و تأمین اجتماعی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.25.6",
+          "officialNo": 6,
+          "titleFa": "روان‌شناسی اجتماعی",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.25.7",
+          "officialNo": 7,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.35",
+      "officialRowNumber": 35,
+      "titleFa": "گردشگری سلامت",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.35.1",
+          "officialNo": 1,
+          "titleFa": "نظام سلامت و سازمان بهداشت و درمان",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.35.2",
+          "officialNo": 2,
+          "titleFa": "اصول و مبانی مدیریت",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.35.3",
+          "officialNo": 3,
+          "titleFa": "اقتصاد و بازاریابی گردشگری سلامت",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.35.4",
+          "officialNo": 4,
+          "titleFa": "اصول و مبانی گردشگری سلامت",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.35.5",
+          "officialNo": 5,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.37",
+      "officialRowNumber": 37,
+      "titleFa": "مدیریت خدمات بهداشتی درمانی",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.37.1",
+          "officialNo": 1,
+          "titleFa": "کلیات بهداشت",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.37.2",
+          "officialNo": 2,
+          "titleFa": "اصول و مبانی سازمان و مدیریت",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.37.3",
+          "officialNo": 3,
+          "titleFa": "سازمان و مدیریت بهداشت و درمان",
+          "coefficient": 4,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.37.4",
+          "officialNo": 4,
+          "titleFa": "مدیریت مالی و اقتصاد بهداشت",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.37.5",
+          "officialNo": 5,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.40",
+      "officialRowNumber": 40,
+      "titleFa": "مدیریت توانبخشی",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.40.1",
+          "officialNo": 1,
+          "titleFa": "اصول توانبخشی",
+          "coefficient": 5,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.40.2",
+          "officialNo": 2,
+          "titleFa": "مدیریت",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.40.3",
+          "officialNo": 3,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.44",
+      "officialRowNumber": 44,
+      "titleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.44.1",
+          "officialNo": 1,
+          "titleFa": "بهداشت حرفه‌ای",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.44.2",
+          "officialNo": 2,
+          "titleFa": "بهداشت محیط",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.44.3",
+          "officialNo": 3,
+          "titleFa": "اصول ایمنی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.44.4",
+          "officialNo": 4,
+          "titleFa": "اصول و مبانی مدیریت",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.44.5",
+          "officialNo": 5,
+          "titleFa": "کلیات بهداشت عمومی",
+          "coefficient": 1,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.44.6",
+          "officialNo": 6,
+          "titleFa": "آمار و اپیدمیولوژی",
+          "coefficient": 1,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.44.7",
+          "officialNo": 7,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.47",
+      "officialRowNumber": 47,
+      "titleFa": "آموزش پزشکی",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.47.1",
+          "officialNo": 1,
+          "titleFa": "مبانی آموزش پزشکی",
+          "coefficient": 6,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.47.2",
+          "officialNo": 2,
+          "titleFa": "مدیریت آموزشی و روش تحقیق",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.47.3",
+          "officialNo": 3,
+          "titleFa": "مبانی تکنولوژی آموزشی",
+          "coefficient": 2,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.47.4",
+          "officialNo": 4,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    },
+    {
+      "id": "examField.master-medical.1405.48",
+      "officialRowNumber": 48,
+      "titleFa": "یادگیری الکترونیکی در علوم پزشکی",
+      "subjects": [
+        {
+          "id": "subject.master-medical.1405.48.1",
+          "officialNo": 1,
+          "titleFa": "مبانی آموزش پزشکی",
+          "coefficient": 6,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.48.2",
+          "officialNo": 2,
+          "titleFa": "مدیریت آموزشی و روش تحقیق",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.48.3",
+          "officialNo": 3,
+          "titleFa": "مبانی تکنولوژی آموزشی",
+          "coefficient": 4,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        },
+        {
+          "id": "subject.master-medical.1405.48.4",
+          "officialNo": 4,
+          "titleFa": "زبان عمومی",
+          "coefficient": 3,
+          "status": "official_verified",
+          "evidenceIds": [
+            "ev.sanjeshp-master1405"
+          ]
+        }
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
+    }
   ]
 }

@@ -1,0 +1,32 @@
+name: Exam map validation
+
+on:
+  push:
+    paths:
+      - "content/exam-map/**"
+      - "apps/worker/src/data/canonical-question-registry.json"
+      - "src/data/flashcards.ts"
+      - "src/data/flashcards-expansion.ts"
+      - ".github/workflows/exam-map-validation.yml"
+  pull_request:
+    paths:
+      - "content/exam-map/**"
+      - "apps/worker/src/data/canonical-question-registry.json"
+      - "src/data/flashcards.ts"
+      - "src/data/flashcards-expansion.ts"
+      - ".github/workflows/exam-map-validation.yml"
+
+jobs:
+  validate-exam-map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild deterministic manifests
+        run: node content/exam-map/scripts/build-manifests.mjs
+      - name: Validate exam map and content references
+        run: node content/exam-map/scripts/validate.mjs
+      - name: Ensure committed manifests are current
+        run: git diff --exit-code -- content/exam-map
