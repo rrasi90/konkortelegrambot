@@ -16,14 +16,21 @@ async fn run_import(pool: &PgPool) -> Result<(), Box<dyn std::error::Error + Sen
 
     let arshad_path = root.join("content/questions/bank-official_traced_arshad.json");
     let arshad_stats = if arshad_path.exists() {
-        importer::import_question_bank(pool, &arshad_path, "master", "bank-arshad-v1").await?
+        importer::import_question_bank(pool, &arshad_path, "master", "bank-arshad-v2").await?
     } else {
         (0, 0)
     };
 
     let phd_path = root.join("content/questions/bank-official_traced_phd.json");
     let phd_stats = if phd_path.exists() {
-        importer::import_question_bank(pool, &phd_path, "doctorate", "bank-phd-v1").await?
+        importer::import_question_bank(pool, &phd_path, "doctorate", "bank-phd-v2").await?
+    } else {
+        (0, 0)
+    };
+
+    let flashcards_path = root.join("content/flashcards-bank.json");
+    let flashcard_stats = if flashcards_path.exists() {
+        importer::import_flashcards(pool, &flashcards_path, "flashcards-v1").await?
     } else {
         (0, 0)
     };
@@ -52,7 +59,8 @@ async fn run_import(pool: &PgPool) -> Result<(), Box<dyn std::error::Error + Sen
                 "majorSubjects": major_subjects
             },
             "arshad": { "imported": arshad_stats.0, "corruptExplanationsSkipped": arshad_stats.1 },
-            "phd": { "imported": phd_stats.0, "corruptExplanationsSkipped": phd_stats.1 }
+            "phd": { "imported": phd_stats.0, "corruptExplanationsSkipped": phd_stats.1 },
+            "flashcards": { "imported": flashcard_stats.0, "skipped": flashcard_stats.1 }
         }))?
     );
     Ok(())

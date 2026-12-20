@@ -24,8 +24,17 @@ pub struct ImportSummary {
     pub arshad_corrupt_skipped: usize,
     pub phd_imported: usize,
     pub phd_corrupt_skipped: usize,
+    pub flashcards_imported: usize,
+    pub flashcards_skipped: usize,
     pub skipped: bool,
 }
+
+/// Expected content version keys. Bump a key whenever its import mapping
+/// changes so existing deployments re-run the idempotent import once.
+const CATALOG_VERSION_KEY: &str = "catalog-v1";
+const ARSHAD_VERSION_KEY: &str = "bank-arshad-v2";
+const PHD_VERSION_KEY: &str = "bank-phd-v2";
+const FLASHCARDS_VERSION_KEY: &str = "flashcards-v1";
 
 fn normalize_persian(input: &str) -> String {
     input
@@ -93,12 +102,42 @@ fn map_exam_level(raw: Option<&str>, default_level: &str) -> String {
     }
 }
 
+/// Maps raw `courseSectionId` values from the question banks to canonical
+/// catalog subject IDs. Mirrors `SUBJECT_TO_SECTIONS` in
+/// `src/lib/subjectFilter.ts` so the server filters match the client.
+///
+/// Unknown/ambiguous sections return `None` instead of inventing a subject;
+/// `phd_specialized` is mixed management content and must not be relabeled as
+/// `research_methodology`.
+pub fn map_subject_id(raw: &str) -> Option<&'static str> {
+    match raw {
+        "english" => Some("english"),
+        "islamic" => Some("islamic"),
+        "math_stats" => Some("math_stats"),
+        "management_theories" | "human_resources" => Some("management_theories"),
+        "economics" => Some("economics"),
+        "or_production" | "operations_research" | "production" => Some("or_production"),
+        "marketing" => Some("marketing"),
+        "financial_management" | "investment_risk" | "accounting" | "public_finance" => {
+            Some("financial_management")
+        }
+        "research_methodology" => Some("research_methodology"),
+        "tourism_policy" => Some("tourism_policy"),
+        "tourism_planning_management" => Some("tourism_planning_management"),
+        _ => None,
+    }
+}
+
 fn infer_subject_id(item: &Value) -> Option<String> {
     if let Some(section) = str_field(item, &["courseSectionId", "course_section_id", "subjectId", "subject_id"]) {
-        return Some(section.to_string());
+        return map_subject_id(section).map(|s| s.to_string());
     }
     if let Some(course) = str_field(item, &["courseId", "course_id"]) {
-        return course.split('.').next().map(|s| s.to_string());
+        return course
+            .split('.')
+            .next()
+            .and_then(map_subject_id)
+            .map(|s| s.to_string());
     }
     None
 }
@@ -387,12 +426,130 @@ pub async fn import_question_bank(
     Ok((imported, corrupt_skipped))
 }
 
+/// Imports flashcards exported from the built-in study deck.
+/// Always stores cards as unverified and rejects image/corrupt cards so the
+/// server never exposes quarantined media as text cards.
+pub async fn import_flashcards(
+    pool: &PgPool,
+    path: &Path,
+    version_key: &str,
+) -> ImportResult<(usize, usize)> {
+    let raw_str = fs::read_to_string(path)?;
+    let raw: Value = serde_json::from_str(raw_str.trim_start_matches('\u{feff}'))?;
+    let items = array_field(&raw, &["cards", "flashcards"]);
+
+    let mut imported = 0usize;
+    let mut skipped = 0usize;
+
+    for item in &items {
+        let Some(id) = item.get("id").and_then(|v| v.as_str()) else {
+            skipped += 1;
+            continue;
+        };
+        let Some(front) = str_field(item, &["front"]) else {
+            skipped += 1;
+            continue;
+        };
+        let Some(back) = str_field(item, &["back"]) else {
+            skipped += 1;
+            continue;
+        };
+        let has_image = front.to_ascii_lowercase().contains("<img")
+            || back.to_ascii_lowercase().contains("<img")
+            || is_corrupt_explanation(front)
+            || is_corrupt_explanation(back);
+        if has_image {
+            skipped += 1;
+            continue;
+        }
+
+        let subject_id = str_field(item, &["subjectId", "subject_id"]);
+        let course_id = str_field(item, &["courseId", "course_id"]).unwrap_or("");
+        let chapter = str_field(item, &["chapter"]).unwrap_or("");
+        let topic = str_field(item, &["topic"]).unwrap_or("");
+        let card_type = str_field(item, &["cardType", "card_type"]).unwrap_or("term");
+        let layer = str_field(item, &["layer"]).unwrap_or("L1");
+        let difficulty = str_field(item, &["difficulty"]).unwrap_or("basic");
+        let source_text = str_field(item, &["sourceText", "source_text", "source"]).unwrap_or("");
+        let tags = match item.get("tags") {
+            Some(Value::Array(tags)) => Value::Array(tags.clone()),
+            _ => json!([]),
+        };
+
+        sqlx::query(
+            r#"
+            INSERT INTO flashcards (
+                id, subject_id, course_id, chapter, topic, card_type, layer, difficulty,
+                front, back, source_text, tags_json, verified, quarantined, active, updated_at
+            )
+            VALUES (
+                $1, (SELECT id FROM subjects WHERE id = $2), $3, $4, $5, $6, $7, $8,
+                $9, $10, $11, $12, FALSE, FALSE, TRUE, NOW()
+            )
+            ON CONFLICT (id) DO UPDATE SET
+                subject_id = EXCLUDED.subject_id,
+                course_id = EXCLUDED.course_id,
+                chapter = EXCLUDED.chapter,
+                topic = EXCLUDED.topic,
+                card_type = EXCLUDED.card_type,
+                layer = EXCLUDED.layer,
+                difficulty = EXCLUDED.difficulty,
+                front = EXCLUDED.front,
+                back = EXCLUDED.back,
+                source_text = EXCLUDED.source_text,
+                tags_json = EXCLUDED.tags_json,
+                verified = FALSE,
+                quarantined = FALSE,
+                active = TRUE,
+                updated_at = NOW()
+            "#,
+        )
+        .bind(id)
+        .bind(subject_id)
+        .bind(course_id)
+        .bind(chapter)
+        .bind(topic)
+        .bind(card_type)
+        .bind(layer)
+        .bind(difficulty)
+        .bind(front)
+        .bind(back)
+        .bind(source_text)
+        .bind(tags)
+        .execute(pool)
+        .await?;
+
+        imported += 1;
+    }
+
+    sqlx::query(
+        r#"
+        INSERT INTO content_versions (version_key, source_name, record_count, imported_at)
+        VALUES ($1, $2, $3, NOW())
+        ON CONFLICT (version_key) DO UPDATE SET
+            record_count = EXCLUDED.record_count,
+            imported_at = NOW()
+        "#,
+    )
+    .bind(version_key)
+    .bind(path.display().to_string())
+    .bind(imported as i32)
+    .execute(pool)
+    .await?;
+
+    Ok((imported, skipped))
+}
+
 /// Runs the full idempotent import when any expected version is missing.
 /// Used by `main` so Altare App Hosting does not need a one-off shell command.
 pub async fn import_if_needed(pool: &PgPool, root: &Path) -> ImportResult<ImportSummary> {
     let present: i64 = sqlx::query_scalar(
-        "SELECT COUNT(*) FROM content_versions WHERE version_key IN ('catalog-v1', 'bank-arshad-v1', 'bank-phd-v1')",
+        "SELECT COUNT(*) FROM content_versions WHERE version_key IN ($1, $2, $3, $4)",
     )
+    .bind(CATALOG_VERSION_KEY)
+    .bind(ARSHAD_VERSION_KEY)
+    .bind(PHD_VERSION_KEY)
+    .bind(FLASHCARDS_VERSION_KEY)
     .fetch_one(pool)
     .await?;
 
@@ -400,7 +557,7 @@ pub async fn import_if_needed(pool: &PgPool, root: &Path) -> ImportResult<Import
     // (مثل گردشگری دکتری) بدون ایمپورت مجدد بانک سؤال به دیتابیس اضافه شوند.
     let (levels, subjects, majors, major_subjects) = import_catalog(pool, root).await?;
 
-    if present >= 3 {
+    if present >= 4 {
         return Ok(ImportSummary {
             levels,
             subjects,
@@ -422,7 +579,7 @@ pub async fn import_if_needed(pool: &PgPool, root: &Path) -> ImportResult<Import
     let arshad_path = root.join("content/questions/bank-official_traced_arshad.json");
     if arshad_path.exists() {
         let (imported, skipped) =
-            import_question_bank(pool, &arshad_path, "master", "bank-arshad-v1").await?;
+            import_question_bank(pool, &arshad_path, "master", ARSHAD_VERSION_KEY).await?;
         summary.arshad_imported = imported;
         summary.arshad_corrupt_skipped = skipped;
     }
@@ -430,23 +587,72 @@ pub async fn import_if_needed(pool: &PgPool, root: &Path) -> ImportResult<Import
     let phd_path = root.join("content/questions/bank-official_traced_phd.json");
     if phd_path.exists() {
         let (imported, skipped) =
-            import_question_bank(pool, &phd_path, "doctorate", "bank-phd-v1").await?;
+            import_question_bank(pool, &phd_path, "doctorate", PHD_VERSION_KEY).await?;
         summary.phd_imported = imported;
         summary.phd_corrupt_skipped = skipped;
+    }
+
+    let flashcards_path = root.join("content/flashcards-bank.json");
+    if flashcards_path.exists() {
+        let (imported, skipped) =
+            import_flashcards(pool, &flashcards_path, FLASHCARDS_VERSION_KEY).await?;
+        summary.flashcards_imported = imported;
+        summary.flashcards_skipped = skipped;
     }
 
     sqlx::query(
         r#"
         INSERT INTO content_versions (version_key, source_name, record_count, imported_at)
-        VALUES ('catalog-v1', 'data/catalog', $1, NOW())
+        VALUES ($1, 'data/catalog', $2, NOW())
         ON CONFLICT (version_key) DO UPDATE SET
             record_count = EXCLUDED.record_count,
             imported_at = NOW()
         "#,
     )
+    .bind(CATALOG_VERSION_KEY)
     .bind((levels + subjects + majors) as i32)
     .execute(pool)
     .await?;
 
     Ok(summary)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn maps_known_section_aliases_to_catalog_subjects() {
+        assert_eq!(map_subject_id("operations_research"), Some("or_production"));
+        assert_eq!(map_subject_id("production"), Some("or_production"));
+        assert_eq!(map_subject_id("human_resources"), Some("management_theories"));
+        assert_eq!(map_subject_id("investment_risk"), Some("financial_management"));
+        assert_eq!(map_subject_id("accounting"), Some("financial_management"));
+        assert_eq!(map_subject_id("public_finance"), Some("financial_management"));
+        assert_eq!(map_subject_id("english"), Some("english"));
+        assert_eq!(map_subject_id("tourism_policy"), Some("tourism_policy"));
+    }
+
+    #[test]
+    fn leaves_ambiguous_sections_unmapped() {
+        assert_eq!(map_subject_id("phd_specialized"), None);
+        assert_eq!(map_subject_id("phd_aptitude"), None);
+        assert_eq!(map_subject_id("entrepreneurship"), None);
+        assert_eq!(map_subject_id("unknown_section"), None);
+    }
+
+    #[test]
+    fn infer_subject_prefers_section_and_falls_back_to_mapped_course() {
+        let with_section = json!({
+            "courseSectionId": "operations_research",
+            "courseId": "statistics.management"
+        });
+        assert_eq!(infer_subject_id(&with_section).as_deref(), Some("or_production"));
+
+        let course_only = json!({ "courseId": "english.language" });
+        assert_eq!(infer_subject_id(&course_only).as_deref(), Some("english"));
+
+        let unmapped = json!({ "courseSectionId": "phd_specialized" });
+        assert_eq!(infer_subject_id(&unmapped), None);
+    }
 }
