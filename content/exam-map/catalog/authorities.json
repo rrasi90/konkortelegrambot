@@ -1,0 +1,93 @@
+{
+  "version": "exam-map-v1",
+  "generatedFrom": "پژوهش نقشهٔ آزمون ملی (شاخه research/national-exam-knowledge-map)",
+  "authorities": [
+    {
+      "id": "authority.sanjesh",
+      "nameFa": "سازمان سنجش آموزش کشور",
+      "nameEn": "National Organization for Educational Testing (NOET)",
+      "parentFa": "وزارت علوم، تحقیقات و فناوری",
+      "status": "official_verified",
+      "evidenceIds": ["ev.sanjesh-asnad-archive", "ev.sanjesh-phd1406-note"]
+    },
+    {
+      "id": "authority.sanjeshp",
+      "nameFa": "مرکز سنجش آموزش پزشکی",
+      "nameEn": "Medical Education Testing Center",
+      "parentFa": "وزارت بهداشت، درمان و آموزش پزشکی",
+      "status": "official_verified",
+      "evidenceIds": ["ev.sanjeshp-master1405", "ev.sanjeshp-phd1405"]
+    }
+  ],
+  "degreeLevels": [
+    { "id": "level.bachelor", "nameFa": "کارشناسی", "order": 1 },
+    { "id": "level.master", "nameFa": "کارشناسی ارشد", "order": 2 },
+    { "id": "level.doctorate", "nameFa": "دکتری تخصصی", "order": 3 }
+  ],
+  "examFamilies": [
+    {
+      "id": "family.sarasi-bachelor",
+      "nameFa": "آزمون سراسری (ورودی کارشناسی)",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.bachelor",
+      "status": "official_verified",
+      "evidenceIds": ["ev.sarasi1404-booklet", "ev.sarasi1405-single-session"]
+    },
+    {
+      "id": "family.daneshjo-moallem",
+      "nameFa": "آزمون اختصاصی پذیرش دانشجو-معلم",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.bachelor",
+      "status": "official_verified",
+      "evidenceIds": ["ev.moallem1404-booklet"]
+    },
+    {
+      "id": "family.master-msrt",
+      "nameFa": "آزمون کارشناسی ارشد ناپیوسته (وزارت علوم)",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.master",
+      "status": "official_verified",
+      "evidenceIds": ["ev.master1142-repo-baseline"]
+    },
+    {
+      "id": "family.phd-msrt",
+      "nameFa": "آزمون ورودی دوره‌های دکتری تخصصی (وزارت علوم)",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.doctorate",
+      "status": "official_verified",
+      "evidenceIds": ["ev.phd1405-booklet-p24-25", "ev.sanjesh-phd1406-note"]
+    },
+    {
+      "id": "family.master-medical",
+      "nameFa": "آزمون کارشناسی ارشد علوم پزشکی (وزارت بهداشت)",
+      "authorityId": "authority.sanjeshp",
+      "levelId": "level.master",
+      "status": "secondary_only",
+      "evidenceIds": ["ev.sanjeshp-master1405"]
+    },
+    {
+      "id": "family.phd-medical",
+      "nameFa": "آزمون دکتری تخصصی و پژوهشی (Ph.D) علوم پزشکی",
+      "authorityId": "authority.sanjeshp",
+      "levelId": "level.doctorate",
+      "status": "secondary_only",
+      "evidenceIds": ["ev.sanjeshp-phd1405"]
+    }
+  ],
+  "programs": [
+    { "id": "program.master.management", "titleFa": "کارشناسی ارشد مدیریت", "levelId": "level.master" },
+    { "id": "program.doctorate.management", "titleFa": "دکتری مدیریت", "levelId": "level.doctorate" },
+    { "id": "program.bachelor.management", "titleFa": "کارشناسی مدیریت (حوزهٔ مرتبط؛ فهرست کامل رشته‌های کارشناسی استخراج نشده)", "levelId": "level.bachelor" }
+  ],
+  "cycles": [
+    { "id": "cycle.phd-msrt.1405-baseline", "familyId": "family.phd-msrt", "yearFa": "۱۴۰۵", "note": "خط پایهٔ دفترچهٔ ۱۴۰۵" },
+    { "id": "cycle.phd-msrt.1406-announcement", "familyId": "family.phd-msrt", "yearFa": "۱۴۰۶", "note": "چارچوب اعلامی سنجش؛ جدول تفصیلی بازیابی نشد" },
+    { "id": "cycle.sarasi.1404", "familyId": "family.sarasi-bachelor", "yearFa": "۱۴۰۴", "sessionCount": 2 },
+    { "id": "cycle.sarasi.1405", "familyId": "family.sarasi-bachelor", "yearFa": "۱۴۰۵", "sessionCount": 1, "status": "secondary_only" }
+  ],
+  "outOfScopeNotes": [
+    "پذیرش صرفاً بر اساس سوابق تحصیلی و سوابق تحصیلی داوطلب در مدل اصلی وارد نمی‌شود.",
+    "ظرفیت، کدرشته‌محل و نام دانشگاه‌ها در دامنه نیستند.",
+    "رابطهٔ علمی میان رشته‌ها به‌معنای مجازبودن داوطلب برای شرکت در آزمون نیست."
+  ]
+}

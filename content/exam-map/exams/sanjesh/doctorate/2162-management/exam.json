@@ -1,0 +1,55 @@
+{
+  "id": "collection.phd-msrt.2162",
+  "familyId": "family.phd-msrt",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.doctorate",
+  "officialCode": "2162",
+  "titleFa": "مجموعهٔ امتحانی مدیریت (دکتری تخصصی)",
+  "status": "official_verified",
+  "evidenceIds": ["ev.phd1405-booklet-p24-25", "ev.sanjesh-phd1406-note"],
+  "baselineCycle": "۱۴۰۵",
+  "combinations1405": [
+    { "code": "1", "titles": ["مدیریت بازرگانی", "مدیریت راهبردی"], "verification": "needs_check" },
+    { "code": "2", "titles": ["مدیریت دولتی", "مدیریت و برنامه‌ریزی فرهنگی", "مطالعات مدیریت اسلامی"], "verification": "needs_check" },
+    { "code": "3", "titles": ["مدیریت صنعتی"], "verification": "official_verified" },
+    { "code": "4", "titles": ["مدیریت آماد و پشتیبانی"], "verification": "official_verified", "note": "دانشگاه‌های نظامی و انتظامی؛ پیش‌فرض داوطلب عمومی نشود." },
+    { "code": "5", "titles": ["مدیریت رسانه", "مدیریت فناوری اطلاعات", "مدیریت بحران"], "verification": "needs_check" },
+    { "code": "6", "titles": ["کارآفرینی", "مدیریت فناوری", "آینده‌پژوهی", "سیاست‌گذاری علم و فناوری", "مطالعات نوآوری و توسعه فناوری‌های راهبردی"], "verification": "official_verified" },
+    { "code": "7", "titles": ["مالی (مهندسی مالی، بانکداری، بیمه، حقوق مالی، مالی بین‌المللی)"], "verification": "official_verified" }
+  ],
+  "courseBundles1405": {
+    "1": ["زبان انگلیسی"],
+    "2": ["مجموعه دروس کارشناسی"],
+    "3": ["بازاریابی و مدیریت بازار پیشرفته", "مدیریت استراتژیک پیشرفته"],
+    "4": ["نظریه‌ها و مبانی مدیریت دولتی", "نظریه‌ها و مبانی خط‌مشی‌گذاری دولتی"],
+    "5": ["تحقیق در عملیات پیشرفته", "مدیریت تولید و عملیات پیشرفته"],
+    "6": ["سیستم‌های اطلاعات مدیریت پیشرفته", "مدیریت دانش"],
+    "7": ["نظریه‌های کارآفرینی", "تئوری‌های نوآوری", "مدیریت استراتژیک پیشرفته"],
+    "8": ["ریسک و مدیریت سرمایه‌گذاری", "بازارها و نهادهای مالی"],
+    "9": ["مدیریت ارتباط و رفتار سازمانی", "مدیریت استراتژیک"]
+  },
+  "subjects": [
+    { "id": "subject.phd2162.english", "titleFa": "زبان انگلیسی", "coefficient1406": 1 },
+    { "id": "subject.phd2162.specialized", "titleFa": "مجموعه دروس تخصصی در سطوح کارشناسی، کارشناسی ارشد و دکتری", "coefficient1406": 5 }
+  ],
+  "admissionWeights1406": {
+    "educationalResearch": { "focusedExam": 50, "records": 20, "interviewOrPractical": 30 },
+    "researchBased": { "focusedExam": 30, "records": 20, "interviewOrPractical": 30, "proposal": 20 },
+    "status": "official_verified",
+    "note": "وزن‌های پذیرش‌اند، نه ضریب مادهٔ امتحانی؛ با ضریب ۱ و ۵ اشتباه نشوند."
+  },
+  "identityWarning": "کد ۲۱۶۲ کد مجموعه است. کدهای ۲۱۶۳، ۲۱۶۴ و ۲۱۶۵ زیرمجموعه‌اند نه کد مجموعه؛ مدل قدیمی ۲۱۶۲ تا ۲۱۶۵ در مخزن اصلاح شده و نباید برای تعیین ترکیب ۱۴۰۶ بدون راستی‌آزمایی استفاده شود.",
+  "changes": [
+    { "cycle": "۱۴۰۳", "changeType": "subject-removal", "note": "استعداد تحصیلی از آزمون دکتری حذف شد (طبق خط پایهٔ مخزن).", "status": "supported_inference" },
+    { "cycle": "۱۴۰۶", "changeType": "coefficients", "note": "چارچوب اعلامی سنجش: زبان ضریب ۱، دروس تخصصی ضریب ۵؛ جدول تفصیلی ۱۴۰۶ بازیابی نشد و جدول ۱۴۰۵ خط پایه می‌ماند.", "evidenceIds": ["ev.sanjesh-phd1406-note"] }
+  ],
+  "questionBank": {
+    "source": "apps/worker/src/data/canonical-question-registry.json",
+    "records2162": 921,
+    "manifest": "question-manifest.json"
+  },
+  "unresolved": [
+    "ردیف‌های ترکیب ۱، ۲ و ۵ نیازمند بازخوانی بصری و تطبیق با اصلاحیه‌اند.",
+    "فهرست کامل مجموعه‌های دکتری وزارت علوم در این اجرا شمارش رسمی نشد."
+  ]
+}

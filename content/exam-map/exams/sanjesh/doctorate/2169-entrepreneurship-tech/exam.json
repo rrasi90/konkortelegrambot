@@ -1,0 +1,20 @@
+{
+  "id": "collection.phd-msrt.2169",
+  "familyId": "family.phd-msrt",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.doctorate",
+  "officialCode": "2169",
+  "titleFa": "دکتری کارآفرینی، آینده‌پژوهی و مدیریت فناوری (دادهٔ بانک مخزن)",
+  "status": "supported_inference",
+  "evidenceIds": ["ev.phd1405-booklet-p24-25"],
+  "note": "رکوردهای این کد در بانک سؤال مخزن (۳۹۴ رکورد، سال‌های ۱۳۹۶ تا ۱۴۰۲) از دفترچه‌های Word رسمی مالک آمده‌اند؛ ساختار رسمی فعلی این کد در دفترچهٔ ۱۴۰۵ در این اجرا بازیابی نشد. از ۱۴۰۴ به بعد عناوین این حوزه زیر مجموعهٔ ۲۱۶۲ (ترکیب ۶) معرفی می‌شوند؛ این نگاشت نیازمند تأیید دفترچهٔ سال مربوط است و مجازبودن داوطلب تلقی نمی‌شود.",
+  "questionBank": {
+    "source": "apps/worker/src/data/canonical-question-registry.json",
+    "records2169": 394,
+    "manifest": "question-manifest.json"
+  },
+  "unresolved": [
+    "وضعیت رسمی کد ۲۱۶۹ در دفترچه‌های ۱۴۰۳ به بعد مستند نشده است.",
+    "یک رکورد با کد ۲۱۲۰ نیز در بانک هست که هویت مجموعه‌اش در این اجرا تعیین نشد."
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "collection.master.1142",
+  "familyId": "family.master-msrt",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.master",
+  "officialCode": "1142",
+  "titleFa": "مجموعهٔ امتحانی مدیریت (کارشناسی ارشد)",
+  "status": "official_verified",
+  "evidenceIds": ["ev.master1142-repo-baseline"],
+  "subjects": [
+    { "id": "subject.master1142.english", "n": 1, "titleFa": "زبان عمومی و تخصصی (انگلیسی)", "questionCount": 25 },
+    { "id": "subject.master1142.islamic", "n": 2, "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام", "questionCount": 15 },
+    { "id": "subject.master1142.math_stats", "n": 3, "titleFa": "ریاضی و آمار", "questionCount": 20 },
+    { "id": "subject.master1142.management_theories", "n": 4, "titleFa": "تئوری‌های مدیریت", "questionCount": 25 },
+    { "id": "subject.master1142.economics", "n": 5, "titleFa": "اقتصاد خرد و کلان", "questionCount": 20 },
+    { "id": "subject.master1142.public_finance", "n": 6, "titleFa": "مالیه عمومی و بودجه", "questionCount": 15 },
+    { "id": "subject.master1142.human_resources", "n": 7, "titleFa": "مدیریت منابع انسانی", "questionCount": 15 },
+    { "id": "subject.master1142.operations_research", "n": 8, "titleFa": "تحقیق در عملیات", "questionCount": 15 },
+    { "id": "subject.master1142.financial_management", "n": 9, "titleFa": "مدیریت مالی", "questionCount": 15 },
+    { "id": "subject.master1142.production", "n": 10, "titleFa": "مدیریت تولید", "questionCount": 15 },
+    { "id": "subject.master1142.marketing", "n": 11, "titleFa": "بازاریابی", "questionCount": 15 },
+    { "id": "subject.master1142.investment_risk", "n": 12, "titleFa": "مدیریت سرمایه‌گذاری و ریسک", "questionCount": 15 },
+    { "id": "subject.master1142.entrepreneurship", "n": 13, "titleFa": "مبانی کارآفرینی", "questionCount": 15 },
+    { "id": "subject.master1142.accounting", "n": 14, "titleFa": "حسابداری مالی و صنعتی", "questionCount": 15 },
+    { "id": "subject.master1142.transportation", "n": 15, "titleFa": "دانش حمل‌ونقل", "questionCount": 15 },
+    { "id": "subject.master1142.business_transportation", "n": 16, "titleFa": "دانش مدیریت بازرگانی و حمل‌ونقل", "questionCount": 30 }
+  ],
+  "coefficientWarning": "ضرایب سه‌ردیف (بازرگانی/صنعتی/فناوری) در مخزن با coefficientsVerified=false ثبت شده‌اند و با ماتریس دفترچهٔ ۱۴۰۵ تطبیق داده نشده‌اند؛ در این نقشه رسمی اعلام نمی‌شوند و مقدارشان null می‌ماند تا استخراج دفترچهٔ همان سال انجام شود.",
+  "questionBank": {
+    "source": "apps/worker/src/data/canonical-question-registry.json",
+    "totalMasterRecords": 4480,
+    "yearsWithBooklets": "۱۳۹۱ تا ۱۴۰۵ (به‌جز دفترچه‌های جداگانهٔ هر سال در مانیفست)",
+    "manifest": "question-manifest.json"
+  },
+  "unresolved": [
+    "فهرست کامل رشته‌ها و گرایش‌های تحت پوشش مجموعهٔ ۱۱۴۲ و کدهای ضریب رسمی هر سال در این اجرا از دفترچهٔ همان سال استخراج نشد.",
+    "تعداد کل مجموعه‌های امتحانی ارشد وزارت علوم و فهرست کدهایشان در این اجرا شمارش رسمی نشد؛ فقط مجموعهٔ مدیریت پوشش داده شد."
+  ]
+}

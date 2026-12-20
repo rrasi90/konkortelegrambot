@@ -1,0 +1,35 @@
+{
+  "id": "exam.sanjesh.sarasi.1404",
+  "familyId": "family.sarasi-bachelor",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.bachelor",
+  "cycleFa": "۱۴۰۴",
+  "sessionCount": 2,
+  "status": "official_verified",
+  "evidenceIds": ["ev.sarasi1404-booklet"],
+  "groups": [
+    { "id": "group.sarasi.math", "titleFa": "علوم ریاضی و فنی", "kind": "main", "subjects": [
+      {"titleFa": "ریاضیات", "coefficient": 12}, {"titleFa": "فیزیک", "coefficient": 9}, {"titleFa": "شیمی", "coefficient": 7} ] },
+    { "id": "group.sarasi.science", "titleFa": "علوم تجربی", "kind": "main", "subjects": [
+      {"titleFa": "زیست‌شناسی", "coefficient": 12}, {"titleFa": "شیمی", "coefficient": 9}, {"titleFa": "فیزیک", "coefficient": 7}, {"titleFa": "ریاضی", "coefficient": 7}, {"titleFa": "زمین‌شناسی", "coefficient": 1} ] },
+    { "id": "group.sarasi.humanities", "titleFa": "علوم انسانی", "kind": "main", "subjects": [
+      {"titleFa": "ریاضی", "coefficient": 6}, {"titleFa": "زبان و ادبیات فارسی (تخصصی)", "coefficient": 8}, {"titleFa": "زبان عربی (تخصصی)", "coefficient": 5}, {"titleFa": "علوم اجتماعی", "coefficient": 5}, {"titleFa": "تاریخ و جغرافیا", "coefficient": 5}, {"titleFa": "فلسفه و منطق", "coefficient": 5}, {"titleFa": "روان‌شناسی", "coefficient": 2}, {"titleFa": "اقتصاد", "coefficient": 2} ] },
+    { "id": "group.sarasi.art", "titleFa": "هنر", "kind": "floating", "subjects": [
+      {"titleFa": "درک عمومی هنر", "coefficient": 12}, {"titleFa": "درک عمومی ریاضی و فیزیک", "coefficient": 5}, {"titleFa": "خلاقیت تصویری و تجسمی", "coefficient": 3} ] },
+    { "id": "group.sarasi.languages", "titleFa": "زبان‌های خارجی", "kind": "floating", "subjects": [
+      {"titleFa": "زبان تخصصی", "coefficient": 1, "note": "انگلیسی/آلمانی/فرانسه/روسی/ایتالیایی؛ داوطلب یکی را انتخاب می‌کند"} ] }
+  ],
+  "rules": {
+    "negativeMarking": { "correct": 3, "wrong": -1, "status": "official_verified", "note": "فرمول نمرهٔ خام در دفترچهٔ ۱۴۰۴" },
+    "questionCountsAndTime": { "status": "secondary_only", "note": "از اطلاعیهٔ زمان‌بندی و گزارش‌های منتشرشده است، نه جدول دفترچهٔ ثبت‌نام؛ برای ۱۴۰۵ یافت نشد (not_found)." },
+    "outOfScope": "سوابق تحصیلی و پذیرش صرفاً بر اساس سوابق در این نقشه مدل نمی‌شوند."
+  },
+  "changes": [
+    { "cycle": "۱۴۰۵", "changeType": "session-count", "note": "یک نوبت در سال و اعتبار نتیجه فقط همان سال (secondary_only).", "evidenceIds": ["ev.sarasi1405-single-session"] },
+    { "cycle": "۱۴۰۲ تا ۱۴۰۴", "changeType": "structure", "note": "حذف دروس عمومی از دفترچه‌ها؛ دو نوبت در سال.", "status": "supported_inference" }
+  ],
+  "unresolved": [
+    "تعداد سؤال و زمان دفترچهٔ هنر (۱۴۰۴) در منابع بازیابی‌شده یافت نشد.",
+    "جدول کامل مواد/ضرایب ۱۴۰۵ مستقیماً از sanjesh.org بازیابی نشد."
+  ]
+}
