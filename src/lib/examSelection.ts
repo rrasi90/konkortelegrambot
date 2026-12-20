@@ -6,9 +6,10 @@
  * این ماژول همان انتخاب را به /api/exam-selection می‌فرستد. شکست شبکه تجربه را
  * نمی‌شکند: انتخاب محلی می‌ماند و همگام‌سازی دفعهٔ بعد تکرار می‌شود.
  */
-import { LATEST_EXAM_YEAR } from '@ael/contracts';
+import { LATEST_EXAM_YEAR, getSubGroup } from '@ael/contracts';
 import { authedFetch } from './serverGrading';
 import { gregorianToJalaliFromIso } from '../utils/jalali';
+import { resolveCatalogMajorId } from '../data/catalog';
 
 export type ExamLevelChoice = 'arshad' | 'phd';
 
@@ -37,6 +38,20 @@ export function levelToExamLevel(level: ExamLevelChoice): 'master' | 'doctorate'
   return level === 'phd' ? 'doctorate' : 'master';
 }
 
+/**
+ * شناسهٔ رسمی زیرگروه آزمون را از شناسهٔ گرایش محصول/کاتالوگ برمی‌گرداند.
+ *
+ * شناسه‌های قدیمی و کاتالوگی که زیرگروه رسمی نیستند (مثل `phd_all`،
+ * `phd_management_all`، `bachelor_general` و `bachelor_management_general`)
+ * ابتدا با نگاشت صریح کاتالوگ حل می‌شوند و چون در کاتالوگ رسمی زیرگروه‌ها
+ * وجود ندارند `null` برمی‌گردانند؛ این‌طور هرگز به‌عنوان `subGroupId` به
+ * `PUT /api/exam-selection` یا `PUT /api/course-selections` فرستاده نمی‌شوند.
+ */
+export function resolveExamSubGroupId(track: string | null | undefined): string | null {
+  if (!track) return null;
+  return getSubGroup(resolveCatalogMajorId(track))?.id ?? null;
+}
+
 export async function syncExamProfile(choice: ExamProfileChoice): Promise<boolean> {
   try {
     let existing: ExamSelectionSnapshot | null = null;
@@ -47,9 +62,12 @@ export async function syncExamProfile(choice: ExamProfileChoice): Promise<boolea
     }
     const examYear = examYearFromDate(choice.examDate) ?? existing?.examYear ?? LATEST_EXAM_YEAR;
     const subGroupId =
-      (choice.track && choice.track.length > 0 ? choice.track : null) ??
-      existing?.subGroupId ??
-      (choice.level === 'phd' ? 'phd_all' : 'business');
+      resolveExamSubGroupId(choice.track) ??
+      resolveExamSubGroupId(existing?.subGroupId) ??
+      (choice.level === 'phd' ? null : 'business');
+    // «دکتری همهٔ گرایش‌ها» زیرگروه رسمی ندارد؛ ذخیرهٔ شناسهٔ نامعتبر در پروفایل
+    // آزمون ممنوع است. انتخاب محلی می‌ماند و دامنهٔ سرور از Trackهای مطالعه ساخته می‌شود.
+    if (!subGroupId) return false;
     const write = await authedFetch('/api/exam-selection', {
       method: 'PUT',
       body: JSON.stringify({ examYear, subGroupId, examLevel: levelToExamLevel(choice.level) }),

@@ -65,3 +65,15 @@
 - **تاب‌آوری گرافیکی:**
   - کامپوننت `PlasmaFlowShader` سقف `devicePixelRatio` برابر `۱٫۵` دارد، در پس‌زمینه (`visibilitychange`) متوقف می‌شود، به `prefers-reduced-motion` احترام می‌گذارد و رویدادهای `webglcontextlost` و `webglcontextrestored` را مدیریت می‌کند.
   - در `src/index.css` قاعدهٔ `@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)))` پس‌زمینهٔ خوانای جایگزین (`var(--surface)`) برای مرورگرهای بدون پشتیبانی از `backdrop-filter` فراهم می‌کند.
+
+---
+
+## تصمیم ۷: مرز زیرگروه رسمی میان کلاینت و API انتخاب آزمون
+
+- **وضعیت:** پذیرفته‌شده و اجراشده
+- **زمینه:** `PUT /api/exam-selection` و `PUT /api/course-selections` در Worker فقط زیرگروه‌های رسمی برگرفته از `getSubGroups()` در `packages/contracts/src/exam-structure.ts` را می‌پذیرند. شناسه‌های محصول و کاتالوگ مانند `phd_all`، `phd_management_all`، `bachelor_general` و `bachelor_management_general` زیرگروه رسمی آزمون نیستند و ارسال آن‌ها به‌عنوان `subGroupId` به پاسخ ۴۰۰ می‌انجامید.
+- **تصمیم:** مرز اعتبارسنجی در کلاینت بدون جعل زیرگروه رسمی تثبیت شد:
+  - تابع `resolveExamSubGroupId()` در `src/lib/examSelection.ts` ابتدا نگاشت صریح کاتالوگ را اعمال می‌کند و سپس فقط اگر شناسه در `getSubGroup()` معتبر باشد آن را برمی‌گرداند، وگرنه `null`.
+  - در `syncExamProfile` اگر شناسهٔ انتخاب‌شده غیررسمی باشد و پروفایل معتبر قبلی وجود داشته باشد همان `subGroupId` معتبر حفظ و فقط `examLevel` و `examYear` به‌روزرسانی می‌شود؛ برای دکتری بدون پروفایل معتبر قبلی هیچ `PUT` نامعتبری ارسال نمی‌شود و `false` برمی‌گردد تا دامنهٔ سرور از Trackهای مطالعه ساخته شود. برای ارشد بدون گرایش معتبر، مانند قبل به پیش‌فرض `business` برمی‌گردد.
+  - در `syncCourseSelection` در `src/lib/learningProfile.ts` مقدار `subGroupId` با `resolveExamSubGroupId` نرمال می‌شود تا شناسهٔ غیررسمی به `null` تبدیل شود و سرور از پروفایل فعال معتبر استفاده کند. در پاسخ ناموفق سرور، انتخاب محلی پاک نمی‌شود.
+- **اثر:** دیگر هیچ درخواست نامعتبری با شناسهٔ قدیمی یا کاتالوگی به API فرستاده نمی‌شود، پروفایل‌های معتبر قبلی کاربران حفظ می‌شوند و نگاشت شناسه‌های قدیمی در لایهٔ محصول و کاتالوگ بدون تغییر باقی می‌ماند.

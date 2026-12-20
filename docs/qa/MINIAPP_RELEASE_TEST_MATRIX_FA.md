@@ -23,11 +23,13 @@
 | T-10 | رفتار صادقانهٔ بدون صوت (غیرفعال‌بودن کنترل‌ها و نبود موقعیت جعلی) | `src/tests/components/audioAndSettings.test.tsx` | موفق |
 | T-11 | فعال‌شدن پخش، تغییر سرعت، پرش ۱۵ ثانیه‌ای و ذخیرهٔ موقعیت با `hasAudio: true` و `streamUrl` | `src/tests/components/audioAndSettings.test.tsx` | موفق |
 | T-12 | ذخیرهٔ درس‌ها در حالت آفلاین (`CourseSelectionCard`) و گزارش مشکل کارت شخصی | `src/tests/components/audioAndSettings.test.tsx` | موفق |
-| T-13 | کل مجموعهٔ واحد و یکپارچهٔ پروژه (Vitest) | `npm test` (۱۳۷ فایل، ۱۳۰۳ موفق، ۱ صرف‌نظرشده) | موفق |
+| T-13 | کل مجموعهٔ واحد و یکپارچهٔ پروژه (Vitest) | `npm test` (۱۳۸ فایل، ۱۳۱۲ موفق، ۱ صرف‌نظرشده از ۱۳۱۳) | موفق |
 | T-14 | مهاجرت‌ها، سیاست‌های RLS و بازیابی پشتیبان پایگاه‌داده | `npm run test:db` (۳۵ مایگریشن، ۳۰ سیاست) | موفق |
 | T-15 | ممیزی امنیتی باندل آنلاین و مینی‌اپ (نبود کلید پاسخ) | `npm run audit:client-bundle` و `npm run audit:miniapp` | موفق |
 | T-16 | ممیزی بانک سؤال، رجیستری canonical و بسته‌های محتوا | `audit:exam-bank`، `audit:canonical-registry`، `validate:content` | موفق |
-| T-17 | بررسی هم‌راستایی فایل وضعیت شاخص‌ها | `npm run metrics:check` | ناموفق (انحراف مستند `METRICS_FA.md`) |
+| T-17 | بررسی هم‌راستایی فایل وضعیت شاخص‌ها | `npm run metrics:check` | موفق |
+| T-18 | مرز زیرگروه رسمی در `resolveExamSubGroupId` و `syncExamProfile` (زیرگروه رسمی، رد شناسهٔ قدیمی، عدم ارسال `PUT` نامعتبر و حفظ پروفایل قبلی) | `src/tests/lib/examSelection.test.ts` (۹ تست) | موفق |
+| T-19 | نرمال‌سازی زیرگروه در `syncCourseSelection` و حفظ انتخاب محلی هنگام خطای سرور | `src/tests/lib/learningProfile.test.ts` (۳ تست) | موفق |
 
 ---
 

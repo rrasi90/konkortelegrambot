@@ -12,6 +12,7 @@
  *   * حذف درس فقط غیرفعال‌کردن است؛ تاریخچه در سرور می‌ماند.
  */
 import { authedFetch } from './serverGrading';
+import { resolveExamSubGroupId } from './examSelection';
 
 const COURSE_ID_PATTERN = /^[A-Za-z0-9_-]{1,64}$/;
 const CACHE_KEY = 'ael.course-selections';
@@ -120,7 +121,9 @@ export async function syncCourseSelection(
       body: JSON.stringify({
         courseIds: active,
         examLevel: options.examLevel ?? null,
-        subGroupId: options.subGroupId ?? null,
+        // فقط زیرگروه رسمی فرستاده می‌شود؛ اگر شناسهٔ قدیمی/کاتالوگی باشد null
+        // می‌رود تا سرور از پروفایل فعالِ معتبر استفاده کند، نه اینکه ۴۰۰ بدهد.
+        subGroupId: resolveExamSubGroupId(options.subGroupId),
       }),
     });
     if (!response.ok) return false;
