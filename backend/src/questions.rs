@@ -296,11 +296,25 @@ async fn resolve_practice_key(
             } else {
                 "derived"
             };
+            // اگر توضیح یا دام در DB خالی بود، از رجیستری سرور تکمیل شود تا
+            // سؤال‌های دارای کلید بدون توضیح نمانند (بدون تغییر کلید رسمی).
+            let mut explanation = row.explanation;
+            let mut trap_note = row.trap_note;
+            if explanation.trim().is_empty() || trap_note.trim().is_empty() {
+                if let Some(key) = state.client_keys.get(question_id) {
+                    if explanation.trim().is_empty() {
+                        explanation = key.explanation.clone();
+                    }
+                    if trap_note.trim().is_empty() {
+                        trap_note = key.trap_note.clone();
+                    }
+                }
+            }
             return Ok(ResolvedKey {
                 correct_option: correct,
                 accepted,
-                explanation: row.explanation,
-                trap_note: row.trap_note,
+                explanation,
+                trap_note,
                 key_source,
                 in_db,
             });

@@ -600,6 +600,35 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
         </div>
       )}
 
+      {currentCard.cardType === 'remedial_lesson' && !lesson && (
+        <div className="glass p-5 sm:p-6 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[var(--border)]">
+            <span className={`text-xs font-bold px-3 py-1 rounded-full border ${badge.tone}`}>
+              {badge.title}
+            </span>
+            <span className="text-xs text-[var(--text-3)]">
+              منبع: {node.sourceBookCitation}
+            </span>
+          </div>
+          <p className="text-sm leading-7 text-[var(--text-2)]">
+            برای مبحث «{node.topic}» درسنامهٔ تعاملی ثبت نشده است. می‌توانید تست‌های همین مبحث را در
+            جلسهٔ تمرین بزنید.
+          </p>
+          <div className="flex flex-wrap justify-end gap-2">
+            <button
+              type="button"
+              onClick={() => {
+                onDismissNonQuestionCard(currentCard.id);
+                handleNextCard();
+              }}
+              className="min-h-[44px] px-5 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold shadow-md transition-transform hover:brightness-105 active:scale-[0.97] cursor-pointer"
+            >
+              ادامه ←
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* ب) کارت مقایسه دو مفهوم متشابه */}
       {currentCard.cardType === 'comparison_card' && compTable && (
         <div className="glass p-5 sm:p-6 space-y-5">
@@ -660,7 +689,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 onDismissNonQuestionCard(currentCard.id);
                 handleNextCard();
               }}
-              className="min-h-[42px] px-6 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold shadow-md transition-transform hover:brightness-105 active:scale-[0.97] cursor-pointer"
+              className="min-h-[44px] px-6 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold shadow-md transition-transform hover:brightness-105 active:scale-[0.97] cursor-pointer"
             >
               مطالعه شد — کارت بعدی ←
             </button>
@@ -683,7 +712,13 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               دام تستی در مبحث «{node.topic}»
             </h3>
             <p className="text-sm text-[var(--text)] leading-7">
-              <MathText text={activeReveal?.trapNote ?? ''} />
+              {activeReveal?.trapNote && activeReveal.trapNote.trim().length > 0 ? (
+                <MathText text={activeReveal.trapNote} />
+              ) : (
+                <span className="text-[var(--text-2)]">
+                  دام طراح برای این سؤال ثبت نشده است.
+                </span>
+              )}
             </p>
           </div>
 
@@ -694,7 +729,13 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               </div>
             )}
             <span className="font-bold text-[var(--text)]">پاسخ تشریحی تست مرجع: </span>
-            <MathText text={activeReveal?.explanation ?? ''} />
+            {activeReveal?.explanation && activeReveal.explanation.trim().length > 0 ? (
+              <MathText text={activeReveal.explanation} />
+            ) : (
+              <span className="text-[var(--text-3)]">
+                توضیح تشریحی برای این سؤال ثبت نشده است؛ کلید سرور نمایش داده می‌شود.
+              </span>
+            )}
           </div>
 
           <div className="flex justify-end">
@@ -704,7 +745,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 onDismissNonQuestionCard(currentCard.id);
                 handleNextCard();
               }}
-              className="min-h-[42px] px-6 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold shadow-md transition-transform hover:brightness-105 active:scale-[0.97] cursor-pointer"
+              className="min-h-[44px] px-6 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold shadow-md transition-transform hover:brightness-105 active:scale-[0.97] cursor-pointer"
             >
               متوجه شدم — گام بعدی ←
             </button>
@@ -873,7 +914,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                   setIsGrading(false);
                   handleAnswerSubmit(selectedOption);
                 }}
-                className="min-h-[40px] px-4 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold cursor-pointer active:scale-[0.97] transition-transform"
+                className="min-h-[44px] px-4 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold cursor-pointer active:scale-[0.97] transition-transform"
               >
                 تلاش دوباره
               </button>
@@ -1122,7 +1163,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
             <button
               type="button"
               onClick={handleNextCard}
-              className="min-h-[42px] px-6 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold flex items-center gap-2 transition-transform hover:brightness-105 active:scale-[0.97] shadow-md shrink-0 cursor-pointer"
+              className="min-h-[44px] px-6 rounded-full bg-[var(--brand)] text-[var(--brand-ink)] text-xs font-bold flex items-center gap-2 transition-transform hover:brightness-105 active:scale-[0.97] shadow-md shrink-0 cursor-pointer"
             >
               <span>سؤال بعدی</span>
               <ArrowLeft className="w-4 h-4" />
