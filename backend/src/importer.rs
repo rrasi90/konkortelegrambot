@@ -10,7 +10,137 @@
 
 use serde_json::{json, Value};
 use sqlx::PgPool;
-use std::{error::Error, fs, path::Path};
+use std::{collections::HashMap, error::Error, fs, path::Path};
+
+const UPSERT_BATCH_SIZE: usize = 250;
+
+async fn upsert_questions_batch(pool: &PgPool, batch: &mut Vec<Value>) -> ImportResult<()> {
+    if batch.is_empty() {
+        return Ok(());
+    }
+    let payload = Value::Array(std::mem::take(batch));
+    sqlx::query(
+        r#"
+        INSERT INTO questions (
+            id, level_id, subject_id, exam_year, exam_code, question_number,
+            stem, options_json, correct_option, accepted_correct_options,
+            explanation, trap_note, source_text, key_status, verified,
+            quarantined, visible_public, search_text_norm, content_version
+        )
+        SELECT
+            t.id,
+            (SELECT id FROM exam_levels WHERE id = t.level_id),
+            (SELECT id FROM subjects WHERE id = t.subject_id),
+            t.exam_year, t.exam_code, t.question_number,
+            t.stem, t.options_json, t.correct_option, t.accepted_correct_options,
+            t.explanation, t.trap_note, t.source_text, t.key_status, t.verified,
+            t.quarantined, t.visible_public, t.search_text_norm, t.content_version
+        FROM jsonb_to_recordset($1::jsonb) AS t(
+            id text,
+            level_id text,
+            subject_id text,
+            exam_year integer,
+            exam_code text,
+            question_number integer,
+            stem text,
+            options_json jsonb,
+            correct_option integer,
+            accepted_correct_options jsonb,
+            explanation text,
+            trap_note text,
+            source_text text,
+            key_status text,
+            verified boolean,
+            quarantined boolean,
+            visible_public boolean,
+            search_text_norm text,
+            content_version text
+        )
+        ON CONFLICT (id) DO UPDATE SET
+            level_id = EXCLUDED.level_id,
+            subject_id = EXCLUDED.subject_id,
+            exam_year = EXCLUDED.exam_year,
+            exam_code = EXCLUDED.exam_code,
+            question_number = EXCLUDED.question_number,
+            stem = EXCLUDED.stem,
+            options_json = EXCLUDED.options_json,
+            correct_option = COALESCE(EXCLUDED.correct_option, questions.correct_option),
+            accepted_correct_options = CASE
+                WHEN jsonb_array_length(EXCLUDED.accepted_correct_options) > 0
+                THEN EXCLUDED.accepted_correct_options
+                ELSE questions.accepted_correct_options
+            END,
+            explanation = CASE WHEN EXCLUDED.explanation <> '' THEN EXCLUDED.explanation ELSE questions.explanation END,
+            trap_note = CASE WHEN EXCLUDED.trap_note <> '' THEN EXCLUDED.trap_note ELSE questions.trap_note END,
+            source_text = CASE WHEN EXCLUDED.source_text <> '' THEN EXCLUDED.source_text ELSE questions.source_text END,
+            key_status = EXCLUDED.key_status,
+            verified = EXCLUDED.verified,
+            quarantined = EXCLUDED.quarantined,
+            visible_public = EXCLUDED.visible_public,
+            search_text_norm = EXCLUDED.search_text_norm,
+            content_version = EXCLUDED.content_version,
+            updated_at = NOW()
+        "#,
+    )
+    .bind(payload)
+    .execute(pool)
+    .await?;
+    Ok(())
+}
+
+async fn upsert_flashcards_batch(pool: &PgPool, batch: &mut Vec<Value>) -> ImportResult<()> {
+    if batch.is_empty() {
+        return Ok(());
+    }
+    let payload = Value::Array(std::mem::take(batch));
+    sqlx::query(
+        r#"
+        INSERT INTO flashcards (
+            id, subject_id, course_id, chapter, topic, card_type, layer, difficulty,
+            front, back, source_text, tags_json, verified, quarantined, active, updated_at
+        )
+        SELECT
+            t.id,
+            (SELECT id FROM subjects WHERE id = t.subject_id),
+            t.course_id, t.chapter, t.topic, t.card_type, t.layer, t.difficulty,
+            t.front, t.back, t.source_text, t.tags_json, FALSE, FALSE, TRUE, NOW()
+        FROM jsonb_to_recordset($1::jsonb) AS t(
+            id text,
+            subject_id text,
+            course_id text,
+            chapter text,
+            topic text,
+            card_type text,
+            layer text,
+            difficulty text,
+            front text,
+            back text,
+            source_text text,
+            tags_json jsonb
+        )
+        ON CONFLICT (id) DO UPDATE SET
+            subject_id = EXCLUDED.subject_id,
+            course_id = EXCLUDED.course_id,
+            chapter = EXCLUDED.chapter,
+            topic = EXCLUDED.topic,
+            card_type = EXCLUDED.card_type,
+            layer = EXCLUDED.layer,
+            difficulty = EXCLUDED.difficulty,
+            front = EXCLUDED.front,
+            back = EXCLUDED.back,
+            source_text = EXCLUDED.source_text,
+            tags_json = EXCLUDED.tags_json,
+            verified = FALSE,
+            quarantined = FALSE,
+            active = TRUE,
+            updated_at = NOW()
+        "#,
+    )
+    .bind(payload)
+    .execute(pool)
+    .await?;
+    Ok(())
+}
 
 pub type ImportResult<T> = Result<T, Box<dyn Error + Send + Sync>>;
 
@@ -297,6 +427,8 @@ pub async fn import_question_bank(
 
     let mut imported = 0usize;
     let mut corrupt_skipped = 0usize;
+    let mut batch: Vec<Value> = Vec::new();
+    let mut batch_index: HashMap<String, usize> = HashMap::new();
 
     for item in &items {
         let Some(id) = item.get("id").and_then(|v| v.as_str()) else { continue };
@@ -340,73 +472,41 @@ pub async fn import_question_bank(
             .unwrap_or_else(|| json!([]));
         let search_norm = normalize_persian(&format!("{stem} {explanation}"));
 
-        sqlx::query(
-            r#"
-            INSERT INTO questions (
-                id, level_id, subject_id, exam_year, exam_code, question_number,
-                stem, options_json, correct_option, accepted_correct_options,
-                explanation, trap_note, source_text, key_status, verified,
-                quarantined, visible_public, search_text_norm, content_version
-            )
-            VALUES (
-                $1,
-                (SELECT id FROM exam_levels WHERE id = $2),
-                (SELECT id FROM subjects WHERE id = $3),
-                $4, $5, $6,
-                $7, $8, $9, $10,
-                $11, $12, $13, $14, $15,
-                $16, $17, $18, $19
-            )
-            ON CONFLICT (id) DO UPDATE SET
-                level_id = EXCLUDED.level_id,
-                subject_id = EXCLUDED.subject_id,
-                exam_year = EXCLUDED.exam_year,
-                exam_code = EXCLUDED.exam_code,
-                question_number = EXCLUDED.question_number,
-                stem = EXCLUDED.stem,
-                options_json = EXCLUDED.options_json,
-                correct_option = COALESCE(EXCLUDED.correct_option, questions.correct_option),
-                accepted_correct_options = CASE
-                    WHEN jsonb_array_length(EXCLUDED.accepted_correct_options) > 0
-                    THEN EXCLUDED.accepted_correct_options
-                    ELSE questions.accepted_correct_options
-                END,
-                explanation = CASE WHEN EXCLUDED.explanation <> '' THEN EXCLUDED.explanation ELSE questions.explanation END,
-                trap_note = CASE WHEN EXCLUDED.trap_note <> '' THEN EXCLUDED.trap_note ELSE questions.trap_note END,
-                source_text = CASE WHEN EXCLUDED.source_text <> '' THEN EXCLUDED.source_text ELSE questions.source_text END,
-                key_status = EXCLUDED.key_status,
-                verified = EXCLUDED.verified,
-                quarantined = EXCLUDED.quarantined,
-                visible_public = EXCLUDED.visible_public,
-                search_text_norm = EXCLUDED.search_text_norm,
-                content_version = EXCLUDED.content_version,
-                updated_at = NOW()
-            "#,
-        )
-        .bind(id)
-        .bind(&level_id)
-        .bind(subject_id.as_deref())
-        .bind(exam_year)
-        .bind(exam_code)
-        .bind(q_num)
-        .bind(stem)
-        .bind(options)
-        .bind(correct_option)
-        .bind(accepted)
-        .bind(explanation)
-        .bind(trap)
-        .bind(source)
-        .bind(key_status)
-        .bind(verified)
-        .bind(quarantined)
-        .bind(visible_public)
-        .bind(search_norm)
-        .bind(version_key)
-        .execute(pool)
-        .await?;
+        let record = json!({
+            "id": id,
+            "level_id": level_id,
+            "subject_id": subject_id,
+            "exam_year": exam_year,
+            "exam_code": exam_code,
+            "question_number": q_num,
+            "stem": stem,
+            "options_json": options,
+            "correct_option": correct_option,
+            "accepted_correct_options": accepted,
+            "explanation": explanation,
+            "trap_note": trap,
+            "source_text": source,
+            "key_status": key_status,
+            "verified": verified,
+            "quarantined": quarantined,
+            "visible_public": visible_public,
+            "search_text_norm": search_norm,
+            "content_version": version_key,
+        });
+        if let Some(&idx) = batch_index.get(id) {
+            batch[idx] = record;
+        } else {
+            batch_index.insert(id.to_string(), batch.len());
+            batch.push(record);
+        }
 
         imported += 1;
+        if batch.len() >= UPSERT_BATCH_SIZE {
+            upsert_questions_batch(pool, &mut batch).await?;
+            batch_index.clear();
+        }
     }
+    upsert_questions_batch(pool, &mut batch).await?;
 
     sqlx::query(
         r#"
@@ -440,6 +540,8 @@ pub async fn import_flashcards(
 
     let mut imported = 0usize;
     let mut skipped = 0usize;
+    let mut batch: Vec<Value> = Vec::new();
+    let mut batch_index: HashMap<String, usize> = HashMap::new();
 
     for item in &items {
         let Some(id) = item.get("id").and_then(|v| v.as_str()) else {
@@ -476,51 +578,34 @@ pub async fn import_flashcards(
             _ => json!([]),
         };
 
-        sqlx::query(
-            r#"
-            INSERT INTO flashcards (
-                id, subject_id, course_id, chapter, topic, card_type, layer, difficulty,
-                front, back, source_text, tags_json, verified, quarantined, active, updated_at
-            )
-            VALUES (
-                $1, (SELECT id FROM subjects WHERE id = $2), $3, $4, $5, $6, $7, $8,
-                $9, $10, $11, $12, FALSE, FALSE, TRUE, NOW()
-            )
-            ON CONFLICT (id) DO UPDATE SET
-                subject_id = EXCLUDED.subject_id,
-                course_id = EXCLUDED.course_id,
-                chapter = EXCLUDED.chapter,
-                topic = EXCLUDED.topic,
-                card_type = EXCLUDED.card_type,
-                layer = EXCLUDED.layer,
-                difficulty = EXCLUDED.difficulty,
-                front = EXCLUDED.front,
-                back = EXCLUDED.back,
-                source_text = EXCLUDED.source_text,
-                tags_json = EXCLUDED.tags_json,
-                verified = FALSE,
-                quarantined = FALSE,
-                active = TRUE,
-                updated_at = NOW()
-            "#,
-        )
-        .bind(id)
-        .bind(subject_id)
-        .bind(course_id)
-        .bind(chapter)
-        .bind(topic)
-        .bind(card_type)
-        .bind(layer)
-        .bind(difficulty)
-        .bind(front)
-        .bind(back)
-        .bind(source_text)
-        .bind(tags)
-        .execute(pool)
-        .await?;
+        let record = json!({
+            "id": id,
+            "subject_id": subject_id,
+            "course_id": course_id,
+            "chapter": chapter,
+            "topic": topic,
+            "card_type": card_type,
+            "layer": layer,
+            "difficulty": difficulty,
+            "front": front,
+            "back": back,
+            "source_text": source_text,
+            "tags_json": tags,
+        });
+        if let Some(&idx) = batch_index.get(id) {
+            batch[idx] = record;
+        } else {
+            batch_index.insert(id.to_string(), batch.len());
+            batch.push(record);
+        }
 
         imported += 1;
+        if batch.len() >= UPSERT_BATCH_SIZE {
+            upsert_flashcards_batch(pool, &mut batch).await?;
+            batch_index.clear();
+        }
     }
+    upsert_flashcards_batch(pool, &mut batch).await?;
 
     sqlx::query(
         r#"
