@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-20T21:32:32.314Z",
+  "ingestStatusCounts": {
+    "archived_duplicate": 14,
+    "ingested_verified": 59,
+    "not_ingested_auxiliary_content": 3690,
+    "excluded_generated_artifact": 2,
+    "ingested_unverified": 53,
+    "source_evidence_registered": 33
+  },
+  "validationStatusCounts": {
+    "validated_hash_and_backup": 14,
+    "validated": 20,
+    "out_of_exam_model_scope": 3690,
+    "not_applicable": 2,
+    "needs_human_review": 36,
+    "validated_source_manifest": 39,
+    "needs_review": 17,
+    "source_evidence": 33
+  },
+  "notes": {
+    "processedOrExplicitlyClassified": 3851,
+    "ingestedVerified": 59,
+    "archivedPdfs": 14,
+    "pendingOwnerAuxiliaryDecision": 3690
+  }
+}

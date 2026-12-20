@@ -96,6 +96,15 @@
       "url": "https://www.mehrnews.com/news/6412396/",
       "status": "secondary_only",
       "note": "بازنشر خبرگزاری از اطلاعیهٔ رسمی؛ متن مستقیم اطلاعیه در این اجرا بازیابی نشد."
+    },
+    {
+      "id": "ev.exam-section-ranges-docx",
+      "titleFa": "بازه‌های درس و هویت دفترچه‌های Word رسمی مالک در مخزن",
+      "issuer": "مالک محتوا (فایل‌های Word رسمی دفترچه‌های کنکور)",
+      "url": "content/exam-sources/exam-section-ranges.json",
+      "status": "official_verified",
+      "retrievalStatus": "retrieved_local_owner_documents",
+      "note": "هویت دفترچه، کد کنترل و بازهٔ سؤال هر بخش از جدول یا سربرگ خود فایل Word رسمی خوانده شده است؛ خروجی ابزار با hash سند قابل بازبینی است."
     }
   ]
 }

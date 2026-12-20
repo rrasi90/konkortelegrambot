@@ -85,9 +85,9 @@
     "source": "apps/worker/src/data/canonical-question-registry.json",
     "registrySelector": {
       "examLevel": "doctorate",
-      "examSetCode": "2170",
+      "questionIdPrefix": "q.phd2170",
       "evidenceId": "ev.phd1406-collections-table",
-      "rationale": "کد رسمی مجموعه مستقل گردشگری در دفترچه دکتری ۱۴۰۶؛ در رجیستری فعلی سؤال canonical برای این مجموعه ثبت نشده است."
+      "rationale": "کد رسمی مجموعه مستقل گردشگری در دفترچه دکتری ۱۴۰۶؛ در رجیستری فعلی سؤال canonical برای این مجموعه ثبت نشده است و پیشوند شناسه برای رکوردهای آینده هم همان قرارداد را نگه می‌دارد."
     },
     "manifest": "question-manifest.json"
   },

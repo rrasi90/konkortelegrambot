@@ -83,6 +83,67 @@
       "status",
       "evidenceIds"
     ],
+    "lesson": [
+      "id",
+      "kind",
+      "titleFa",
+      "aliases[]",
+      "topicGroupId",
+      "scopeId",
+      "collectionId|null",
+      "familyId",
+      "levelId",
+      "parentId|null",
+      "parentLessonId|null",
+      "componentLessonIds[]",
+      "status",
+      "evidenceIds"
+    ],
+    "examEdition": [
+      "id",
+      "authorityId",
+      "levelId",
+      "familyId",
+      "collectionId",
+      "officialCode",
+      "examYear",
+      "status",
+      "booklets[]",
+      "sourceFiles[]",
+      "questionCoverage"
+    ],
+    "lessonRange": [
+      "rangeId",
+      "sectionOrdinal",
+      "questionStart",
+      "questionEnd",
+      "rawTitle",
+      "lessonIds[]",
+      "primaryLessonId|null",
+      "placementStatus",
+      "rangeSource"
+    ],
+    "subjectGroup": [
+      "id",
+      "titleFa",
+      "lessonIds[]"
+    ],
+    "questionPlacement": [
+      "questionId",
+      "collectionId|null",
+      "collectionResolution",
+      "examEditionId|null",
+      "bookletId|null",
+      "rangeId|null",
+      "lessonIds[]",
+      "primaryLessonId|null",
+      "bundleLessonId|null",
+      "placementStatus",
+      "matchMethod",
+      "unmatchedParts[]",
+      "provenance",
+      "path"
+    ],
     "coefficientProfile": [
       "id",
       "collectionId",

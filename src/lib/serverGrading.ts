@@ -145,14 +145,27 @@ export async function isGradingAvailable(): Promise<boolean> {
   }
 }
 
+export interface PracticeGradingOptions {
+  /**
+   * فقط برای «مطالعهٔ مباحث پایهٔ کارشناسی ارشد» در پروفایل دکتری. سرور خودش
+   * بررسی می‌کند که سؤال در کاتالوگ پایهٔ ارشد ثبت شده باشد؛ این پرچم مرز آزمون
+   * رسمی را تغییر نمی‌دهد و تمرین عادی بدون آن همچنان سطح‌سخت‌گیر است.
+   */
+  studyFoundation?: boolean;
+}
+
 /** صدور بلیت برای فهرست شناسه‌های سؤال/درس → نگاشت questionId → attemptId */
 export async function issuePracticeAttempts(
   questionIds: string[],
+  options?: PracticeGradingOptions,
 ): Promise<Record<string, string>> {
   if (questionIds.length === 0) return {};
   const res = await authedFetch('/api/practice/attempts', {
     method: 'POST',
-    body: JSON.stringify({ questionIds: [...questionIds] }),
+    body: JSON.stringify({
+      questionIds: [...questionIds],
+      ...(options?.studyFoundation ? { studyFoundation: true } : {}),
+    }),
   });
   if (res.status === 401 || res.status === 403) throw new GradingUnavailableError('احراز هویت رد شد');
   if (!res.ok) throw new GradingUnavailableError(`خطای سرور ${res.status} در صدور بلیت`);
@@ -181,8 +194,9 @@ export async function submitPracticeAnswer(
 export async function gradeAnswerOnServer(
   questionId: string,
   selectedOption: number,
+  options?: PracticeGradingOptions,
 ): Promise<PracticeReveal> {
-  const attempts = await issuePracticeAttempts([questionId]);
+  const attempts = await issuePracticeAttempts([questionId], options);
   const attemptId = attempts[questionId];
   if (!attemptId) throw new GradingUnavailableError('بلیت برای این سؤال صادر نشد');
   return submitPracticeAnswer(attemptId, questionId, selectedOption);
@@ -191,12 +205,13 @@ export async function gradeAnswerOnServer(
 /** جریان بستهٔ نشست (تا ۵۰ آیتم در هر فراخوانی؛ خودش صفحه‌بندی می‌کند). */
 export async function gradeAnswersOnServerBatch(
   answers: Array<{ questionId: string; selectedOption: number }>,
+  options?: PracticeGradingOptions,
 ): Promise<Map<string, PracticeReveal>> {
   const results = new Map<string, PracticeReveal>();
   const ids = [...new Set(answers.map((a) => a.questionId))];
   for (let i = 0; i < ids.length; i += 50) {
     const slice = ids.slice(i, i + 50);
-    const attemptMap = await issuePracticeAttempts(slice);
+    const attemptMap = await issuePracticeAttempts(slice, options);
     for (const qid of slice) {
       const answer = answers.find((a) => a.questionId === qid);
       if (!answer || attemptMap[qid] === undefined) continue;

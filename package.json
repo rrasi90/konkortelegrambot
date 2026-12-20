@@ -77,7 +77,15 @@
     "audit:data:check": "node scripts/audit/reconcile.mjs --check",
     "audit:db": "node scripts/audit/db-inventory-live.mjs",
     "audit:completion-register": "node scripts/audit/build-completion-issue-register.mjs",
-    "audit:completion-register:check": "node scripts/audit/build-completion-issue-register.mjs --check"
+    "audit:completion-register:check": "node scripts/audit/build-completion-issue-register.mjs --check",
+    "exam:content:manifest": "node scripts/ingestion/build-exam-manifest.mjs",
+    "exam:content:cleanup-pdfs": "node scripts/ingestion/cleanup-duplicate-pdfs.mjs --apply",
+    "exam:content:load": "node --import tsx scripts/ingestion/load-exam-content.mjs",
+    "exam:content:reload": "node --import tsx scripts/ingestion/load-exam-content.mjs --reset",
+    "exam:content:export": "node scripts/ingestion/export-exam-content.mjs",
+    "exam:content:restore": "node --import tsx scripts/ingestion/restore-exam-content.mjs",
+    "exam:content:validate": "node --import tsx scripts/ingestion/validate-exam-consolidation.mjs",
+    "exam:content:manifest-status": "node scripts/ingestion/update-manifest-status.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

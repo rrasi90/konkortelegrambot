@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-20T21:05:16.089Z",
+  "mode": "apply",
+  "sourceManifest": "data/manifests/exam-content-manifest.json",
+  "backupDir": ".ael-work/exam-source-backup",
+  "uniquePdfDir": "data/source-archive/unique-pdfs",
+  "summary": {
+    "duplicatePdfsArchived": 14,
+    "uniquePdfsMoved": 0,
+    "bytesArchived": 59476733,
+    "bytesMoved": 0,
+    "verifiedHashMatches": 14,
+    "failed": 0
+  },
+  "actions": [
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT11421400.pdf",
+      "sha256": "f27435e089a07b441abfed593d3db54cba96847bc061dc21bd183b59f3aed7b0",
+      "size": 6584282,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1400.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT11421400.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT11421401.pdf",
+      "sha256": "84d0693e6aa4119abd9aa7c32c1a674caff0ed55fa7c9472333eeceb1c1e0a47",
+      "size": 8494430,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1401.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT11421401.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT11421402.pdf",
+      "sha256": "c9a53f7934dd95802e39b7f9f627eeb1288b88cbbaec919ff228161f145e7097",
+      "size": 2691053,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1402.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT11421402.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT11421403.pdf",
+      "sha256": "81f509c45967aad0ab862275d8ee8f69404d92f1efd30e798f8e718fbd1abf66",
+      "size": 5045772,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1403.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT11421403.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT11421404.pdf",
+      "sha256": "89fcac6bf70dd28b35c154a750e497492234f76faf75089afc947cbcebc6cf7c",
+      "size": 2674506,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1404.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT11421404.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114291.pdf",
+      "sha256": "89a32b0f0843398fa29f147519f221f4a30794df7559ef586de529de8d585a00",
+      "size": 1876080,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1391.unresolved",
+      "reason": "همین Logical Source در قالب‌های md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114291.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114292.pdf",
+      "sha256": "b5564455e5fec4b4fc3e71bef0ade266784b0dab724ee53f35914ec75cc77086",
+      "size": 897031,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1392.unresolved",
+      "reason": "همین Logical Source در قالب‌های md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114292.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114293.pdf",
+      "sha256": "c37666bacdaa2a14847dc6878d4b9cd815ee3074d25c70deeb2709eec7a987b0",
+      "size": 5101934,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1393.unresolved",
+      "reason": "همین Logical Source در قالب‌های md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114293.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114294.pdf",
+      "sha256": "0bfece0c44626264b17d6dd6f717d00697440267e96ad38730f64d50eea4772f",
+      "size": 3429524,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1394.unresolved",
+      "reason": "همین Logical Source در قالب‌های md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114294.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114295.pdf",
+      "sha256": "4ef6d961fbea9b4a1f0d0dfcee0ccb92339e0d5afb8796f80c47bd9eaf279e69",
+      "size": 3851408,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1395.unresolved",
+      "reason": "همین Logical Source در قالب‌های md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114295.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114296.pdf",
+      "sha256": "55384562f56dc9f42b58b5b6c5102b3add9026de382601ccd84f69bba27169a4",
+      "size": 6852124,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1396.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114296.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114297.pdf",
+      "sha256": "0ca47cd8aad22947e9c02463ef07d78a3fce423e3ea06c98b195d9f79082bf6a",
+      "size": 3443420,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1397.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114297.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114298.pdf",
+      "sha256": "46d288c79b8927f6c5ff2521c4d12031f2bcaf83bd0e30c7b2aec78e067735a1",
+      "size": 3346470,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1398.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114298.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    },
+    {
+      "path": "konkor/master/ارشد مدیریت/pdf/IT114299.pdf",
+      "sha256": "8b6ee476472956d9457a68f96666d9317ded39d35d5f8ab61d23443fd961f2a0",
+      "size": 5188699,
+      "disposition": "archive_duplicate",
+      "logicalSourceId": "ls.edition.master.1142.1399.unresolved",
+      "reason": "همین Logical Source در قالب‌های docx, md موجود است",
+      "backupPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114299.pdf",
+      "archivePath": null,
+      "status": "archived_and_removed"
+    }
+  ],
+  "failures": []
+}

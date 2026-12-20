@@ -1,0 +1,19 @@
+{
+  "examId": "collection.phd-msrt.2107",
+  "examTitleFa": "مجموعه مدیریت (کد تاریخی ۲۱۰۷، دکتری تخصصی)",
+  "sourceRegistry": "apps/worker/src/data/canonical-question-registry.json",
+  "sourcePlacement": "content/exam-map/taxonomy/question-placement.json",
+  "selector": {
+    "examLevel": "doctorate",
+    "questionIdPrefix": "q.phd2107",
+    "evidenceId": "ev.exam-section-ranges-docx",
+    "rationale": "در رجیستری فعلی شناسه‌ای با پیشوند q.phd2107 وجود ندارد. پیشوند همان قرارداد شناسهٔ مجموعه است تا افزودن سؤالات آینده بدون تغییر انتخابگر انجام شود."
+  },
+  "mappingStatus": "no_canonical_questions_yet",
+  "note": "شناسه‌های canonical فهرست می‌شوند؛ متن سؤال تکثیر نمی‌شود. نتیجه صفر به معنی نبود آزمون یا سؤال رسمی نیست.",
+  "total": 0,
+  "byYear": {},
+  "byLesson": {},
+  "byMultipleLessons": {},
+  "placementStatusCounts": {}
+}

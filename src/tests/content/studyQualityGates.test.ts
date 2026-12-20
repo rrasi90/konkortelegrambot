@@ -51,6 +51,48 @@ describe('فیلتر درس‌ها — fail-closed', () => {
       ),
     ).toBe(false);
   });
+
+  it('درس‌های گردشگری در فیلتر بخش و فلش‌کارت نگاشت می‌شوند و کارت مبهم fail-closed است', () => {
+    expect(getAllowedSectionIds(['tourism_policy'])?.has('phd_specialized')).toBe(true);
+    expect(getAllowedSectionIds(['tourism_planning_management'])?.has('phd_specialized')).toBe(true);
+    expect(isSectionAllowedBySubjects('phd_specialized', ['tourism_policy'])).toBe(true);
+
+    expect(isFlashcardCourseAllowedBySubjects('tourism_policy', ['tourism_policy'])).toBe(true);
+    expect(
+      isFlashcardCourseAllowedBySubjects(
+        'tourism_planning_management',
+        ['tourism_planning_management'],
+      ),
+    ).toBe(true);
+    expect(
+      isFlashcardCourseAllowedBySubjects('tourism_policy', ['tourism_planning_management']),
+    ).toBe(false);
+
+    expect(
+      isFlashcardAllowedBySubjects(
+        { courseId: 'tourism', courseTitle: 'گردشگری', tags: ['خط‌مشی گردشگری'] },
+        ['tourism_policy'],
+      ),
+    ).toBe(true);
+    expect(
+      isFlashcardAllowedBySubjects(
+        { courseId: 'tourism', courseTitle: 'گردشگری', tags: ['برنامه‌ریزی گردشگری'] },
+        ['tourism_planning_management'],
+      ),
+    ).toBe(true);
+    expect(
+      isFlashcardAllowedBySubjects(
+        { courseId: 'tourism', courseTitle: 'گردشگری', tags: ['برنامه‌ریزی گردشگری'] },
+        ['tourism_policy'],
+      ),
+    ).toBe(false);
+    expect(
+      isFlashcardAllowedBySubjects(
+        { courseId: 'tourism', courseTitle: 'گردشگری', tags: [] },
+        ['tourism_policy'],
+      ),
+    ).toBe(false);
+  });
 });
 
 describe('ارزیابی پاسخ تایپی — حذف False Positive مبتنی بر طول', () => {

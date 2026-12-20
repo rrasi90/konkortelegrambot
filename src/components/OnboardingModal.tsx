@@ -29,6 +29,10 @@ import { Switch } from './ui/switch';
 
 export type OnboardTrack =
   | 'phd_all'
+  | 'phd_management_all'
+  | 'phd_business'
+  | 'phd_financial'
+  | 'phd_tourism_management'
   | 'business'
   | 'industrial'
   | 'technology'
@@ -82,7 +86,9 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
 
   const tracks: OnboardTrack[] =
     level === 'phd'
-      ? ['phd_all']
+      ? selected.size > 0
+        ? [...selected]
+        : ['phd_all']
       : level === 'arshad'
         ? [...selected]
         : level === 'bachelor'
@@ -95,6 +101,20 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [level, tracks.join(',')],
   );
+
+  const phdChoices = useMemo(() => {
+    if (level !== 'phd') return [];
+    return availableMajors
+      .filter((major) => major.id === 'phd_management_all' || major.id === 'phd_tourism_management')
+      .map((major) => ({
+        trackId: (major.id === 'phd_management_all' ? 'phd_all' : major.id) as OnboardTrack,
+        title:
+          major.id === 'phd_management_all'
+            ? 'مجموعهٔ مدیریت، همهٔ گرایش‌ها (کد ۲۱۶۲)'
+            : `${major.titleFa} (کد ${toFaDigits(major.examCode ?? '')})`,
+        hint: major.hintFa,
+      }));
+  }, [availableMajors, level]);
 
   const applyJalali = () => {
     const jy = Number(jalaliYear);
@@ -186,6 +206,7 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
       onClick={() => {
         setLevel(l);
         if (l === 'arshad') setSelected(new Set(['business']));
+        if (l === 'phd') setSelected(new Set(['phd_all']));
         setStep(2);
       }}
       className="w-full min-h-[48px] rounded-2xl border border-slate-700 bg-slate-800/70 px-5 py-4 text-start text-slate-100 transition-colors cursor-pointer hover:border-[var(--brand-border)]"
@@ -238,7 +259,7 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
             {levelButton(
               'phd',
               'دکتری تخصصی مدیریت (کد ۲۱۶۲)',
-              'مبانی سازمان، تئوری‌ها، روش تحقیق، آمار، زبان — مسیر دکتری شامل پوشش کامل مباحث ارشد (پیش‌نیاز) هم می‌شود',
+              'مدیریت یا گردشگری را انتخاب کنید و مسیر دکتری مباحث پیش‌نیاز ارشد را هم پوشش می‌دهد',
             )}
             {levelButton(
               'bachelor',
@@ -336,11 +357,34 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
           <div className="space-y-3 p-5">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
               <GraduationCap className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
-              دکتری تخصصی مدیریت
+              دکتری تخصصی، مجموعهٔ آزمون هدف شما چیست؟
             </div>
-            <div className="rounded-2xl border border-[var(--brand-border)] bg-[var(--brand-soft)] px-4 py-4 text-sm leading-7 text-slate-100">
-              <div className="mb-1 font-bold">مجموعه مدیریت — همه گرایش‌ها (کد ۲۱۶۲)</div>
-              آزمون دکتری همهٔ گرایش‌ها زیر یک مجموعه برگزار می‌شود؛ در گام بعد می‌توانید درس‌هایی را که می‌خواهید روی آن‌ها تمرکز کنید انتخاب کنید.
+            <div className="grid grid-cols-1 gap-2">
+              {phdChoices.map((choice) => {
+                const active = selected.has(choice.trackId);
+                return (
+                  <button
+                    key={choice.trackId}
+                    type="button"
+                    onClick={() => setSelected(new Set([choice.trackId]))}
+                    className={`flex min-h-[48px] items-start gap-3 rounded-2xl border px-4 py-3 text-start transition-colors cursor-pointer ${
+                      active
+                        ? 'border-[var(--brand)] bg-[var(--brand-soft)] text-white'
+                        : 'border-slate-700 bg-slate-800/60 text-slate-200 hover:border-[var(--brand-border)]'
+                    }`}
+                  >
+                    {active ? (
+                      <CheckSquare className="mt-0.5 h-5 w-5 shrink-0 text-[var(--brand)]" aria-hidden="true" />
+                    ) : (
+                      <Square className="mt-0.5 h-5 w-5 shrink-0 text-slate-500" aria-hidden="true" />
+                    )}
+                    <div>
+                      <div className="text-sm font-bold">{choice.title}</div>
+                      <div className="mt-0.5 text-xs leading-6 text-slate-400">{choice.hint}</div>
+                    </div>
+                  </button>
+                );
+              })}
             </div>
             <div className="flex items-center justify-between gap-2 pt-1">
               <button

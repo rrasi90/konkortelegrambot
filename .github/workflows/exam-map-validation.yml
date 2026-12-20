@@ -4,16 +4,20 @@ on:
   push:
     paths:
       - "content/exam-map/**"
+      - "content/exam-sources/exam-section-ranges.json"
       - "apps/worker/src/data/canonical-question-registry.json"
       - "src/data/flashcards.ts"
       - "src/data/flashcards-expansion.ts"
+      - "docs/exam-map/**"
       - ".github/workflows/exam-map-validation.yml"
   pull_request:
     paths:
       - "content/exam-map/**"
+      - "content/exam-sources/exam-section-ranges.json"
       - "apps/worker/src/data/canonical-question-registry.json"
       - "src/data/flashcards.ts"
       - "src/data/flashcards-expansion.ts"
+      - "docs/exam-map/**"
       - ".github/workflows/exam-map-validation.yml"
 
 jobs:
@@ -23,10 +27,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
-      - name: Rebuild deterministic manifests
+          node-version: 24
+      - name: Rebuild deterministic lessons, placement and manifests
         run: node content/exam-map/scripts/build-manifests.mjs
-      - name: Validate exam map and content references
+      - name: Validate exam map, lessons, placement and content references
         run: node content/exam-map/scripts/validate.mjs
-      - name: Ensure committed manifests are current
-        run: git diff --exit-code -- content/exam-map
+      - name: Ensure committed map outputs are current
+        run: git diff --exit-code -- content/exam-map docs/exam-map/lesson-coverage.md docs/exam-map/exam-ranges.md

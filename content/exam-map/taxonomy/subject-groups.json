@@ -1,0 +1,465 @@
+{
+  "schemaVersion": "exam-map-subject-groups-v1",
+  "generatedAt": "2026-12-20",
+  "note": "گروه‌بندی موضوعی برای ناوبری و پیوند میان آزمون‌هاست، گروه رسمی سازمان سنجش نیست و در جای‌گذاری سؤال اثر ندارد.",
+  "summary": {
+    "groups": 22,
+    "lessonsInGroups": 136,
+    "relations": 30
+  },
+  "groups": [
+    {
+      "id": "topic.aptitude",
+      "titleFa": "استعداد تحصیلی و هوش",
+      "lessonIds": [
+        "lesson.daneshjo-moallem1404.s1",
+        "lesson.phd2162.legacy.aptitude",
+        "lesson.phd2162.legacy.aptitude.analytical",
+        "lesson.phd2162.legacy.aptitude.logical",
+        "lesson.phd2162.legacy.aptitude.quantitative",
+        "lesson.phd2162.legacy.aptitude.reading"
+      ]
+    },
+    {
+      "id": "topic.english",
+      "titleFa": "زبان انگلیسی",
+      "lessonIds": [
+        "lesson.master-medical1405.f20.s6",
+        "lesson.master-medical1405.f25.s7",
+        "lesson.master-medical1405.f35.s5",
+        "lesson.master-medical1405.f37.s5",
+        "lesson.master-medical1405.f40.s3",
+        "lesson.master-medical1405.f44.s7",
+        "lesson.master-medical1405.f47.s4",
+        "lesson.master-medical1405.f48.s4",
+        "lesson.master-medical1405.f6.s6",
+        "lesson.master1142.english",
+        "lesson.phd2162.b1.c1",
+        "lesson.phd2162.bundle.1",
+        "lesson.phd2170.b1.c1",
+        "lesson.phd2170.bundle.1",
+        "lesson.sarasi1404.languages.s1"
+      ]
+    },
+    {
+      "id": "topic.languages",
+      "titleFa": "زبان و ادبیات فارسی و عربی",
+      "lessonIds": [
+        "lesson.sarasi1404.humanities.s2",
+        "lesson.sarasi1404.humanities.s3"
+      ]
+    },
+    {
+      "id": "topic.islamic",
+      "titleFa": "مدیریت اسلامی و تعلیم و تربیت",
+      "lessonIds": [
+        "lesson.daneshjo-moallem1404.s2",
+        "lesson.master1142.islamic",
+        "lesson.phd2107.s3",
+        "lesson.phd2162.b2.c3",
+        "lesson.phd2169.booklet.2"
+      ]
+    },
+    {
+      "id": "topic.tourism",
+      "titleFa": "گردشگری",
+      "lessonIds": [
+        "lesson.master-medical1405.f35.s3",
+        "lesson.master-medical1405.f35.s4",
+        "lesson.phd2170.b2.c2",
+        "lesson.phd2170.b2.c3"
+      ]
+    },
+    {
+      "id": "topic.it_knowledge",
+      "titleFa": "فناوری اطلاعات و مدیریت دانش",
+      "lessonIds": [
+        "lesson.master-medical1405.f20.s3",
+        "lesson.master-medical1405.f20.s4",
+        "lesson.master-medical1405.f20.s5",
+        "lesson.master-medical1405.f47.s3",
+        "lesson.master-medical1405.f48.s3",
+        "lesson.phd2162.b6.c1",
+        "lesson.phd2162.b6.c2",
+        "lesson.phd2162.bundle.6"
+      ]
+    },
+    {
+      "id": "topic.math_stats_research",
+      "titleFa": "ریاضی، آمار و روش تحقیق",
+      "lessonIds": [
+        "lesson.master-medical1405.f20.s1",
+        "lesson.master-medical1405.f25.s2",
+        "lesson.master-medical1405.f44.s6",
+        "lesson.master-medical1405.f47.s2",
+        "lesson.master-medical1405.f48.s2",
+        "lesson.master-medical1405.f6.s5",
+        "lesson.master1142.math_stats",
+        "lesson.phd2107.s1",
+        "lesson.phd2162.b2.c1",
+        "lesson.phd2169.booklet.1",
+        "lesson.phd2170.b2.c1",
+        "lesson.sarasi1404.art.s2",
+        "lesson.sarasi1404.humanities.s1",
+        "lesson.sarasi1404.math.s1",
+        "lesson.sarasi1404.science.s4"
+      ]
+    },
+    {
+      "id": "topic.accounting",
+      "titleFa": "حسابداری",
+      "lessonIds": [
+        "lesson.master1142.accounting",
+        "lesson.master1142.legacy.governmental_accounting"
+      ]
+    },
+    {
+      "id": "topic.finance",
+      "titleFa": "مدیریت مالی، سرمایه‌گذاری و ریسک",
+      "lessonIds": [
+        "lesson.master-medical1405.f37.s4",
+        "lesson.master1142.financial_management",
+        "lesson.master1142.investment_risk",
+        "lesson.master1142.markets_institutions",
+        "lesson.master1142.public_finance",
+        "lesson.phd2162.b8.c1",
+        "lesson.phd2162.b8.c2",
+        "lesson.phd2162.bundle.8"
+      ]
+    },
+    {
+      "id": "topic.economics",
+      "titleFa": "اقتصاد",
+      "lessonIds": [
+        "lesson.master-medical1405.f20.s2",
+        "lesson.master-medical1405.f25.s4",
+        "lesson.master-medical1405.f6.s1",
+        "lesson.master-medical1405.f6.s2",
+        "lesson.master-medical1405.f6.s3",
+        "lesson.master1142.economics",
+        "lesson.sarasi1404.humanities.s8"
+      ]
+    },
+    {
+      "id": "topic.operations",
+      "titleFa": "تحقیق در عملیات و مدیریت تولید",
+      "lessonIds": [
+        "lesson.master1142.operations_research",
+        "lesson.master1142.production",
+        "lesson.phd2162.b5.c1",
+        "lesson.phd2162.b5.c2",
+        "lesson.phd2162.bundle.5"
+      ]
+    },
+    {
+      "id": "topic.marketing",
+      "titleFa": "بازاریابی",
+      "lessonIds": [
+        "lesson.master1142.marketing",
+        "lesson.phd2162.b3.c1"
+      ]
+    },
+    {
+      "id": "topic.entrepreneurship",
+      "titleFa": "کارآفرینی و نوآوری",
+      "lessonIds": [
+        "lesson.master1142.entrepreneurship",
+        "lesson.phd2162.b7.c1",
+        "lesson.phd2162.b7.c2",
+        "lesson.phd2169.booklet.3",
+        "lesson.phd2169.booklet.6"
+      ]
+    },
+    {
+      "id": "topic.hr",
+      "titleFa": "مدیریت منابع انسانی",
+      "lessonIds": [
+        "lesson.master1142.human_resources"
+      ]
+    },
+    {
+      "id": "topic.transport",
+      "titleFa": "حمل و نقل و بازرگانی",
+      "lessonIds": [
+        "lesson.master1142.business_transportation",
+        "lesson.master1142.transportation"
+      ]
+    },
+    {
+      "id": "topic.publishing",
+      "titleFa": "نشر",
+      "lessonIds": [
+        "lesson.master1142.legacy.publishing"
+      ]
+    },
+    {
+      "id": "topic.management",
+      "titleFa": "مبانی سازمان و مدیریت",
+      "lessonIds": [
+        "lesson.master-medical1405.f25.s3",
+        "lesson.master-medical1405.f35.s1",
+        "lesson.master-medical1405.f35.s2",
+        "lesson.master-medical1405.f37.s2",
+        "lesson.master-medical1405.f37.s3",
+        "lesson.master-medical1405.f40.s2",
+        "lesson.master-medical1405.f44.s4",
+        "lesson.master-medical1405.f6.s4",
+        "lesson.master1142.management_theories",
+        "lesson.phd2107.s2",
+        "lesson.phd2162.b2.c2",
+        "lesson.phd2162.b3.c2",
+        "lesson.phd2162.b4.c1",
+        "lesson.phd2162.b4.c2",
+        "lesson.phd2162.b7.c3",
+        "lesson.phd2162.b9.c1",
+        "lesson.phd2162.b9.c2",
+        "lesson.phd2162.bundle.4",
+        "lesson.phd2162.bundle.9",
+        "lesson.phd2169.booklet.4",
+        "lesson.phd2169.booklet.5"
+      ]
+    },
+    {
+      "id": "topic.health_medical",
+      "titleFa": "بهداشت، سلامت و آموزش پزشکی",
+      "lessonIds": [
+        "lesson.master-medical1405.f25.s5",
+        "lesson.master-medical1405.f37.s1",
+        "lesson.master-medical1405.f40.s1",
+        "lesson.master-medical1405.f44.s1",
+        "lesson.master-medical1405.f44.s2",
+        "lesson.master-medical1405.f44.s3",
+        "lesson.master-medical1405.f44.s5",
+        "lesson.master-medical1405.f47.s1",
+        "lesson.master-medical1405.f48.s1"
+      ]
+    },
+    {
+      "id": "topic.art",
+      "titleFa": "هنر",
+      "lessonIds": [
+        "lesson.sarasi1404.art.s1",
+        "lesson.sarasi1404.art.s3"
+      ]
+    },
+    {
+      "id": "topic.social_sciences",
+      "titleFa": "علوم اجتماعی و انسانی",
+      "lessonIds": [
+        "lesson.master-medical1405.f25.s1",
+        "lesson.master-medical1405.f25.s6",
+        "lesson.sarasi1404.humanities.s4",
+        "lesson.sarasi1404.humanities.s5",
+        "lesson.sarasi1404.humanities.s6",
+        "lesson.sarasi1404.humanities.s7"
+      ]
+    },
+    {
+      "id": "topic.basic_sciences",
+      "titleFa": "علوم پایه",
+      "lessonIds": [
+        "lesson.sarasi1404.math.s2",
+        "lesson.sarasi1404.math.s3",
+        "lesson.sarasi1404.science.s1",
+        "lesson.sarasi1404.science.s2",
+        "lesson.sarasi1404.science.s3",
+        "lesson.sarasi1404.science.s5"
+      ]
+    },
+    {
+      "id": "topic.mixed_bundles",
+      "titleFa": "بسته‌های چنددرسی",
+      "lessonIds": [
+        "lesson.phd2162.bundle.2",
+        "lesson.phd2162.bundle.3",
+        "lesson.phd2162.bundle.7",
+        "lesson.phd2170.bundle.2"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.1.lesson.phd2162.b1.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.1",
+      "toLessonId": "lesson.phd2162.b1.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.2.lesson.phd2162.b2.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.2",
+      "toLessonId": "lesson.phd2162.b2.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.2.lesson.phd2162.b2.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.2",
+      "toLessonId": "lesson.phd2162.b2.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.2.lesson.phd2162.b2.c3",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.2",
+      "toLessonId": "lesson.phd2162.b2.c3"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.3.lesson.phd2162.b3.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.3",
+      "toLessonId": "lesson.phd2162.b3.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.3.lesson.phd2162.b3.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.3",
+      "toLessonId": "lesson.phd2162.b3.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.4.lesson.phd2162.b4.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.4",
+      "toLessonId": "lesson.phd2162.b4.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.4.lesson.phd2162.b4.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.4",
+      "toLessonId": "lesson.phd2162.b4.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.5.lesson.phd2162.b5.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.5",
+      "toLessonId": "lesson.phd2162.b5.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.5.lesson.phd2162.b5.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.5",
+      "toLessonId": "lesson.phd2162.b5.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.6.lesson.phd2162.b6.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.6",
+      "toLessonId": "lesson.phd2162.b6.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.6.lesson.phd2162.b6.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.6",
+      "toLessonId": "lesson.phd2162.b6.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.7.lesson.phd2162.b7.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.7",
+      "toLessonId": "lesson.phd2162.b7.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.7.lesson.phd2162.b7.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.7",
+      "toLessonId": "lesson.phd2162.b7.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.7.lesson.phd2162.b7.c3",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.7",
+      "toLessonId": "lesson.phd2162.b7.c3"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.8.lesson.phd2162.b8.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.8",
+      "toLessonId": "lesson.phd2162.b8.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.8.lesson.phd2162.b8.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.8",
+      "toLessonId": "lesson.phd2162.b8.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.9.lesson.phd2162.b9.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.9",
+      "toLessonId": "lesson.phd2162.b9.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.bundle.9.lesson.phd2162.b9.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.bundle.9",
+      "toLessonId": "lesson.phd2162.b9.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.legacy.aptitude.lesson.phd2162.legacy.aptitude.reading",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.legacy.aptitude",
+      "toLessonId": "lesson.phd2162.legacy.aptitude.reading"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.legacy.aptitude.lesson.phd2162.legacy.aptitude.quantitative",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.legacy.aptitude",
+      "toLessonId": "lesson.phd2162.legacy.aptitude.quantitative"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.legacy.aptitude.lesson.phd2162.legacy.aptitude.analytical",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.legacy.aptitude",
+      "toLessonId": "lesson.phd2162.legacy.aptitude.analytical"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2162.legacy.aptitude.lesson.phd2162.legacy.aptitude.logical",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2162.legacy.aptitude",
+      "toLessonId": "lesson.phd2162.legacy.aptitude.logical"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2170.bundle.1.lesson.phd2170.b1.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2170.bundle.1",
+      "toLessonId": "lesson.phd2170.b1.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2170.bundle.2.lesson.phd2170.b2.c1",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2170.bundle.2",
+      "toLessonId": "lesson.phd2170.b2.c1"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2170.bundle.2.lesson.phd2170.b2.c2",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2170.bundle.2",
+      "toLessonId": "lesson.phd2170.b2.c2"
+    },
+    {
+      "id": "rel.bundle.lesson.phd2170.bundle.2.lesson.phd2170.b2.c3",
+      "type": "bundle_contains_component",
+      "fromLessonId": "lesson.phd2170.bundle.2",
+      "toLessonId": "lesson.phd2170.b2.c3"
+    },
+    {
+      "id": "rel.legacy.master1142.governmental_accounting",
+      "type": "legacy_parallel_to",
+      "fromLessonId": "lesson.master1142.legacy.governmental_accounting",
+      "toLessonId": "lesson.master1142.accounting",
+      "editorialNote": "درس قدیمی حسابداری دولتی با حسابداری مالی و صنعتی ادغام نمی‌شود؛ این رابطه فقط برای ناوبری است."
+    },
+    {
+      "id": "rel.historical.2107.lesson.phd2107.s2.lesson.phd2162.b2.c2",
+      "type": "historical_title_parallel",
+      "fromLessonId": "lesson.phd2107.s2",
+      "toLessonId": "lesson.phd2162.b2.c2",
+      "editorialNote": "عنوان دو درس یکسان است؛ این رابطه هم‌ارزی رسمی سرفصل یا مجازبودن داوطلب نیست."
+    },
+    {
+      "id": "rel.historical.2107.lesson.phd2107.s3.lesson.phd2162.b2.c3",
+      "type": "historical_title_parallel",
+      "fromLessonId": "lesson.phd2107.s3",
+      "toLessonId": "lesson.phd2162.b2.c3",
+      "editorialNote": "عنوان دو درس یکسان است؛ این رابطه هم‌ارزی رسمی سرفصل یا مجازبودن داوطلب نیست."
+    }
+  ]
+}

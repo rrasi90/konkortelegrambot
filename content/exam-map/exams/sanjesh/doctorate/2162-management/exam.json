@@ -155,13 +155,13 @@
   ],
   "questionBank": {
     "source": "apps/worker/src/data/canonical-question-registry.json",
-    "records2162": 921,
+    "records2162": 1240,
     "manifest": "question-manifest.json",
     "registrySelector": {
       "examLevel": "doctorate",
-      "examSetCode": "2162",
+      "questionIdPrefix": "q.phd2162",
       "evidenceId": "ev.phd1405-booklet-p24-25",
-      "rationale": "مانیفست تاریخچه با examSetCode=2162 از رجیستری canonical فیلتر می‌شود؛ داده جدید دکتری ۱۴۰۶ در رجیستری سؤال فعلی هنوز جداگانه اضافه نشده است."
+      "rationale": "شناسهٔ canonical همهٔ سؤال‌های این مجموعه با q.phd2162 شروع می‌شود؛ ۳۱۹ رکورد قدیمی examSetCode خالی دارند و با examSetCode فیلتر نمی‌شدند، اما هویت مجموعه‌شان از شناسه می‌آید."
     }
   },
   "unresolved": [

@@ -10,6 +10,7 @@
 | `docs/architecture/` | معماری هدف، مدل جامع آزمون و طراحی موتورها | [TARGET_ARCHITECTURE.md](architecture/TARGET_ARCHITECTURE.md) |
 | `docs/audit/` | خط مبنا، معماری، مدل داده، ماتریس قابلیت و گزارش دروازه‌ها | [GATE_0_REPORT.md](audit/GATE_0_REPORT.md) |
 | `docs/data/` | رجیستری ساختار رسمی آزمون و واژگان داده | [EXAM_STRUCTURE_REGISTRY.md](data/EXAM_STRUCTURE_REGISTRY.md) |
+| `docs/exam-map/` | نقشهٔ ملی آزمون، درس‌ها، نسخه‌ها، بازه‌های سؤال و پوشش | [README.md](exam-map/README.md) |
 | `docs/qa/` | ماتریس پوشش صلاحیت و شاهدهای کیفیت | [ELIGIBILITY_COVERAGE_MATRIX.md](qa/ELIGIBILITY_COVERAGE_MATRIX.md) |
 | `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) |
 | `docs/learning/` | راهبرد تجربهٔ یادگیری داستان‌محور و صوتی، استاندارد اسکیل‌های داستان‌نویسی، پادکست و پایلوت | [LEARNING_EXPERIENCE_STRATEGY.md](learning/LEARNING_EXPERIENCE_STRATEGY.md) |
@@ -23,6 +24,7 @@
 | `docs/ael-next/` | راهنماهای اجرایی مسیر یادگیری، منابع و پذیرش | [00_START_HERE_FA.md](ael-next/00_START_HERE_FA.md) |
 | `docs/content-coverage/` | پوشش کتاب‌ها، فصل‌ها و ثبت کدهای آزمون | [BOOKS-COVERAGE.md](content-coverage/BOOKS-COVERAGE.md) |
 | `docs/exam-ocr/` | خروجی OCR دفترچه‌ها برای خط استیجینگ آزمون | — |
+| `docs/exam-data/` | گزارش یکپارچه‌سازی فایل‌ها و داده‌های کنکور | [CONSOLIDATION_REPORT_FA.md](exam-data/CONSOLIDATION_REPORT_FA.md) |
 
 ## تجربه و طراحی یادگیری
 

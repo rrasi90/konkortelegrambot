@@ -1,0 +1,57 @@
+{
+  "id": "collection.phd-msrt.2107",
+  "familyId": "family.phd-msrt",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.doctorate",
+  "officialCode": "2107",
+  "titleFa": "مجموعه مدیریت (کد تاریخی ۲۱۰۷، دکتری تخصصی)",
+  "cycleFa": "۱۳۹۵",
+  "status": "historical_official",
+  "evidenceIds": [
+    "ev.exam-section-ranges-docx"
+  ],
+  "note": "کد ۲۱۰۷ در دفترچهٔ رسمی Word سال ۱۳۹۵ با عنوان «مجموعه مدیریت» و کد کنترل 104D آمده است. این کد تاریخی است و ساختار جاری آن با ۲۱۶۲ یکی گرفته نمی‌شود.",
+  "components": [
+    {
+      "id": "subject.phd2107.research_methods",
+      "officialNo": 1,
+      "titleFa": "روش تحقیق و آمار",
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "id": "subject.phd2107.organization_management",
+      "officialNo": 2,
+      "titleFa": "مبانی سازمان و مدیریت",
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "id": "subject.phd2107.islamic_management",
+      "officialNo": 3,
+      "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    }
+  ],
+  "questionBank": {
+    "source": "apps/worker/src/data/canonical-question-registry.json",
+    "manifest": "question-manifest.json",
+    "registrySelector": {
+      "examLevel": "doctorate",
+      "questionIdPrefix": "q.phd2107",
+      "evidenceId": "ev.exam-section-ranges-docx",
+      "rationale": "در رجیستری فعلی شناسه‌ای با پیشوند q.phd2107 وجود ندارد. پیشوند همان قرارداد شناسهٔ مجموعه است تا افزودن سؤالات آینده بدون تغییر انتخابگر انجام شود."
+    }
+  },
+  "unresolved": [
+    "متن ۷۵ سؤال دفترچهٔ ۲۱۰۷ و کلید آن در رجیستری canonical فعلی وارد نشده است.",
+    "وضعیت جاری کد ۲۱۰۷ و جایگزینی آن با ۲۱۶۲ از دفترچه‌های سال‌های بعد هنوز مستند نشده است."
+  ]
+}

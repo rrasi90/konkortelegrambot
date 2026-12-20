@@ -87,4 +87,28 @@ describe('آنبوردینگ سه‌مرحله‌ای داده‌محور', () =
     expect(result.reminder).toEqual({ enabled: true, timeLocal: '21:00' });
     expect((result.selectedSubjectIds ?? []).length).toBeGreaterThan(0);
   });
+
+  it('در دکتری تخصصی، گردشگری (کد ۲۱۷۰) را با درس‌های خودش انتخاب می‌کند', async () => {
+    const onComplete = vi.fn<(result: OnboardingResult) => void>();
+    const user = userEvent.setup();
+    render(<OnboardingModal onComplete={onComplete} />);
+
+    await user.click(screen.getByText('دکتری تخصصی مدیریت (کد ۲۱۶۲)').closest('button')!);
+    await user.click(screen.getByText(/دکتری مدیریت گردشگری/).closest('button')!);
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+
+    expect(screen.getByText('اصول و مبانی خط‌مشی‌گذاری در گردشگری')).toBeTruthy();
+    expect(screen.getByText('برنامه‌ریزی توسعه و مدیریت گردشگری')).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    await user.click(screen.getByRole('button', { name: /شروع کنیم/ }));
+
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    const result = onComplete.mock.calls[0][0];
+    expect(result.level).toBe('phd');
+    expect(result.track).toBe('phd_tourism_management');
+    expect(result.tracks).toEqual(['phd_tourism_management']);
+    expect(result.selectedSubjectIds).toEqual(
+      expect.arrayContaining(['tourism_policy', 'tourism_planning_management']),
+    );
+  });
 });

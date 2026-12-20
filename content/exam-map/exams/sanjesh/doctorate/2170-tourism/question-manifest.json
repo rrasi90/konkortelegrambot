@@ -2,14 +2,18 @@
   "examId": "collection.phd-msrt.2170",
   "examTitleFa": "مجموعه امتحانی گردشگری (دکتری تخصصی)",
   "sourceRegistry": "apps/worker/src/data/canonical-question-registry.json",
+  "sourcePlacement": "content/exam-map/taxonomy/question-placement.json",
   "selector": {
     "examLevel": "doctorate",
-    "examSetCode": "2170",
+    "questionIdPrefix": "q.phd2170",
     "evidenceId": "ev.phd1406-collections-table",
-    "rationale": "کد رسمی مجموعه مستقل گردشگری در دفترچه دکتری ۱۴۰۶؛ در رجیستری فعلی سؤال canonical برای این مجموعه ثبت نشده است."
+    "rationale": "کد رسمی مجموعه مستقل گردشگری در دفترچه دکتری ۱۴۰۶؛ در رجیستری فعلی سؤال canonical برای این مجموعه ثبت نشده است و پیشوند شناسه برای رکوردهای آینده هم همان قرارداد را نگه می‌دارد."
   },
   "mappingStatus": "no_canonical_questions_yet",
   "note": "شناسه‌های canonical فهرست می‌شوند؛ متن سؤال تکثیر نمی‌شود. نتیجه صفر به معنی نبود آزمون یا سؤال رسمی نیست.",
   "total": 0,
-  "byYear": {}
+  "byYear": {},
+  "byLesson": {},
+  "byMultipleLessons": {},
+  "placementStatusCounts": {}
 }

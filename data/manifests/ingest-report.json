@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-20T21:32:42.061Z",
+  "database": ".ael-work/exam-data/exam-content.pglite",
+  "migrationsApplied": 0,
+  "migrationsTotal": 36,
+  "timingsMs": {
+    "datasetBuild": 1180,
+    "databaseLoadAndCounts": 7927,
+    "total": 9106
+  },
+  "inputCounts": {
+    "manifestFiles": 3851,
+    "totalBytes": 180001811,
+    "bankQuestions": 6641,
+    "placementRecords": 6319,
+    "flashcardsSource": 75
+  },
+  "loadedCounts": {
+    "exam_families": 6,
+    "exam_cycles": 33,
+    "exam_collections": 9,
+    "exam_collection_cycles": 43,
+    "exam_collection_subjects": 68,
+    "exam_fields": 51,
+    "exam_collection_bundles": 20,
+    "exam_collection_combinations": 15,
+    "exam_collection_combination_bundles": 23,
+    "exam_coefficient_profiles": 10,
+    "logical_sources": 3813,
+    "source_assets": 3681,
+    "source_asset_aliases": 168,
+    "source_evidence": 6641,
+    "topics": 207,
+    "canonical_questions": 6641,
+    "question_appearances": 6319,
+    "answer_keys": 6545,
+    "explanations": 6635,
+    "question_topics": 7684,
+    "flashcards": 75,
+    "flashcard_topics": 150,
+    "data_quality_issues": 1098
+  },
+  "datasetCounts": {
+    "exam_families": 6,
+    "exam_cycles": 33,
+    "exam_collections": 9,
+    "exam_collection_cycles": 43,
+    "exam_collection_subjects": 68,
+    "exam_fields": 51,
+    "exam_collection_bundles": 20,
+    "exam_collection_combinations": 15,
+    "exam_collection_combination_bundles": 23,
+    "exam_coefficient_profiles": 10,
+    "logical_sources": 3813,
+    "source_assets": 3681,
+    "source_asset_aliases": 168,
+    "source_evidence": 6641,
+    "topics": 207,
+    "canonical_questions": 6641,
+    "question_appearances": 6319,
+    "answer_keys": 6545,
+    "explanations": 6635,
+    "question_topics": 7684,
+    "flashcards": 75,
+    "flashcard_topics": 150,
+    "data_quality_issues": 1098,
+    "duplicateBankIds": 0,
+    "placementTotal": 6319,
+    "unplacedQuestions": 322
+  },
+  "reconciliation": {
+    "ok": true,
+    "mismatches": {}
+  },
+  "notes": {
+    "duplicateBankIds": 0,
+    "unplacedQuestions": 322
+  }
+}

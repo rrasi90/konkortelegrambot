@@ -169,7 +169,8 @@ export const StudyPreferencesView: React.FC<StudyPreferencesViewProps> = ({
   const draftMajors = getMajorsByLevel(toCatalogLevelId(draftLevel));
   const secondary = settings.secondaryGoal;
   const primaryLabel = onboarding?.level === 'phd'
-    ? 'دکتری تخصصی'
+    ? (getMajorsByLevel('doctorate').find((m) => m.id === resolveCatalogMajorId(onboarding.track))?.titleFa
+      ?? 'دکتری تخصصی')
     : onboarding?.level === 'bachelor'
       ? (getMajorsByLevel('bachelor').find((m) => m.id === onboarding?.track)?.titleFa ?? 'کارشناسی (مسیر مطالعه)')
       : (ARSHAD_TRACKS.find((track) => track.id === onboarding?.track)?.title
@@ -228,7 +229,7 @@ export const StudyPreferencesView: React.FC<StudyPreferencesViewProps> = ({
         <div className="mt-3 rounded-[var(--card-radius-sm)] bg-[var(--paper)] px-3 py-2 text-xs leading-5 text-slate-600 dark:text-slate-300">
           هدف اصلی: {onboarding
             ? onboarding.level === 'phd'
-              ? 'دکتری تخصصی'
+              ? primaryLabel
               : onboarding.level === 'bachelor'
                 ? primaryLabel
                 : `ارشد · ${primaryLabel}`
