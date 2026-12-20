@@ -64,7 +64,15 @@ describe('catalog aliases & mapping layer', () => {
     const scopeId = resolveExamMapScopeId('phd_tourism_management', 'phd');
     expect(scopeId).toBe('collection.phd-msrt.2170');
     expect(getExamMapScope(scopeId)?.officialCode).toBe('2170');
-    expect(getScopeLessons(scopeId).length).toBeGreaterThan(0);
-    expect(getExamMapScope(scopeId)?.questionCount).toBe(0);
+    const scopeLessons = getScopeLessons(scopeId);
+    expect(scopeLessons.length).toBeGreaterThan(0);
+    expect(scopeLessons.filter((lesson) => lesson.kind === 'component').map((lesson) => lesson.titleFa)).toEqual(
+      expect.arrayContaining([
+        'روش تحقیق و آمار',
+        'اصول و مبانی خط‌مشی‌گذاری در گردشگری',
+        expect.stringContaining('برنامه‌ریزی'),
+      ]),
+    );
+    expect(getExamMapScope(scopeId)?.questionCount).toBe(760);
   });
 });

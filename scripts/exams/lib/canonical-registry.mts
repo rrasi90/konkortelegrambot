@@ -35,10 +35,16 @@ import {
 } from '../../../src/data/examQuestionQuarantine';
 import { EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../../src/data/examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../../src/data/phdExamArchiveDocx';
+import {
+  PHD_TOURISM_2170_BOOKLETS,
+  PHD_TOURISM_2170_DOCX_QUESTIONS,
+} from '../../../src/data/phdTourism2170Docx';
 import { INITIAL_QUESTION_BANK } from '../../../src/data/konkorData';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server';
 
 export const REGISTRY_ENTRY_DATE = '2026-12-02';
+/** تاریخ قطعی تولید رجیستری تا خروجی مولد بین اجراها یکسان بماند. */
+export const REGISTRY_GENERATED_AT = '2026-12-20';
 export const REGISTRY_OUTPUT_PATH = 'apps/worker/src/data/canonical-question-registry.json';
 export const REGISTRY_DEBT_BASELINE_PATH =
   'content/exam-key-evidence/canonical-registry-debt-baseline.json';
@@ -133,9 +139,11 @@ function masterBookletByYear(): Map<number, (typeof YEARLY_KONKOR_BOOKLETS)[numb
   return map;
 }
 
-function phdBookletByIdentity(): Map<string, (typeof YEARLY_PHD_BOOKLETS)[number]> {
-  const map = new Map<string, (typeof YEARLY_PHD_BOOKLETS)[number]>();
-  for (const booklet of YEARLY_PHD_BOOKLETS) {
+type PhdBookletIdentity = { examSetCode: string; year: number; bookletControlCode: string };
+
+function phdBookletByIdentity(): Map<string, PhdBookletIdentity> {
+  const map = new Map<string, PhdBookletIdentity>();
+  for (const booklet of [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS]) {
     const key = `${booklet.examSetCode}|${booklet.year}|${booklet.bookletControlCode}`;
     if (map.has(key)) throw new Error(`AER-04: مدخل تکراری رجیستر دکتری: ${key}`);
     map.set(key, booklet);
@@ -163,13 +171,13 @@ function loadBankRights(): Map<string, string> {
   return rights;
 }
 
-export function buildCanonicalRegistry(now: string = new Date().toISOString()): RegistryBuildResult {
+export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): RegistryBuildResult {
   const masterBooklets = masterBookletByYear();
   const phdBooklets = phdBookletByIdentity();
   const bankRights = loadBankRights();
 
   const docxIds = new Set(
-    [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS].map((q) => String(q.id)),
+    [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_TOURISM_2170_DOCX_QUESTIONS].map((q) => String(q.id)),
   );
   const yearlyById = new Map(YEARLY_KONKOR_QUESTIONS.map((q) => [String(q.id), q]));
   const quarantineById = new Map<string, (typeof EXAM_QUESTION_QUARANTINE)[number]>(
@@ -294,8 +302,29 @@ export function buildCanonicalRegistry(now: string = new Date().toISOString()): 
 
   // پرسش‌های DOCX دکتری بدون ردیف کلید نیز باید هویت canonical داشته باشند؛
   // فقدان کلید به معنی فقدان خودِ سؤال نیست و هرگز با گزینهٔ حدسی پر نمی‌شود.
-  const unkeyedPHDQuestions = [...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS]
+  // گردشگری ۲۱۷۰: هویت سند و بخش رسمی تأیید شده اما در هیچ منبع موجودی کلید
+  // پاسخ نیست؛ این رکوردها با وضعیت partial و دلیل missing_answer_key ثبت
+  // می‌شوند و هرگز کلید حدسی نمی‌گیرند.
+  const tourismIds = new Set(PHD_TOURISM_2170_DOCX_QUESTIONS.map((question) => String(question.id)));
+  const unkeyedTourismQuestions = [...PHD_TOURISM_2170_DOCX_QUESTIONS]
     .filter((question) => !keyIds.has(String(question.id)))
+    .sort((a, b) => compareIds(String(a.id), String(b.id)));
+  for (const question of unkeyedTourismQuestions) {
+    const id = String(question.id);
+    if (keyIds.has(id)) continue;
+    const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets, bankRights);
+    push({
+      ...sourceRecord,
+      status: 'partial',
+      usagePolicy: 'exam_scoped',
+      lifecycleStatus: 'published',
+      ambiguityReason: 'missing_answer_key',
+      blockReason: null,
+    });
+  }
+
+  const unkeyedPHDQuestions = [...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS]
+    .filter((question) => !keyIds.has(String(question.id)) && !tourismIds.has(String(question.id)))
     .sort((a, b) => compareIds(String(a.id), String(b.id)));
   for (const question of unkeyedPHDQuestions) {
     const id = String(question.id);
