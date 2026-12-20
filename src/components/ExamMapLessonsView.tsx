@@ -38,6 +38,11 @@ import {
   gradeAnswerOnServer,
   type PracticeReveal,
 } from '../lib/serverGrading';
+import {
+  fetchPublicExamQuestion,
+  getExamContentApiMode,
+  type PublicExamQuestion,
+} from '../lib/examContentApi';
 
 const LOCAL_QUESTION_BY_ID = new Map<string, YearlyKonkorQuestion>(
   YEARLY_KONKOR_QUESTIONS.map((question) => [question.id, question]),
@@ -65,6 +70,12 @@ interface QuestionAttemptState {
   error?: string;
 }
 
+interface ApiQuestionState {
+  status: 'loading' | 'ready' | 'withheld' | 'error';
+  question?: PublicExamQuestion | null;
+  error?: string;
+}
+
 interface LessonCardProps {
   lesson: ExamMapLesson;
   scopeId: string;
@@ -83,6 +94,9 @@ const LessonCard: React.FC<LessonCardProps> = ({
   const stats = getExamMapLessonStats(lesson.id);
   const [attempts, setAttempts] = useState<Record<string, QuestionAttemptState>>({});
   const [showAllQuestions, setShowAllQuestions] = useState(false);
+  const apiMode = getExamContentApiMode();
+  const [apiQuestions, setApiQuestions] = useState<Record<string, ApiQuestionState>>({});
+  const [apiRetryToken, setApiRetryToken] = useState(0);
 
   const localQuestions = useMemo(
     () =>
@@ -100,9 +114,46 @@ const LessonCard: React.FC<LessonCardProps> = ({
   );
 
   const visibleQuestions = showAllQuestions ? localQuestions : localQuestions.slice(0, 6);
+  const visibleQuestionIds = visibleQuestions.map((q) => q.id).join(',');
+
+  // مسیر مهاجرت مرحله‌ای: در حالت api فقط از API امن خوانده می‌شود؛ هیچ fallback
+  // خاموشی به بانک دیگر وجود ندارد و خطا صریح نمایش داده می‌شود.
+  useEffect(() => {
+    if (!expanded || apiMode !== 'api') return;
+    let cancelled = false;
+    const ids = visibleQuestionIds ? visibleQuestionIds.split(',') : [];
+    for (const id of ids) {
+      if (apiQuestions[id] && apiQuestions[id].status !== 'loading') continue;
+      setApiQuestions((prev) => (prev[id] ? prev : { ...prev, [id]: { status: 'loading' } }));
+      fetchPublicExamQuestion(id)
+        .then((response) => {
+          if (cancelled) return;
+          setApiQuestions((prev) => ({
+            ...prev,
+            [id]: response.question
+              ? { status: 'ready', question: response.question }
+              : { status: 'withheld', question: null },
+          }));
+        })
+        .catch((error: unknown) => {
+          if (cancelled) return;
+          setApiQuestions((prev) => ({
+            ...prev,
+            [id]: {
+              status: 'error',
+              error: error instanceof Error ? error.message : 'EXAM_CONTENT_API_UNREACHABLE',
+            },
+          }));
+        });
+    }
+    return () => {
+      cancelled = true;
+    };
+  }, [expanded, apiMode, visibleQuestionIds, apiRetryToken]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleSelectOption = (question: YearlyKonkorQuestion, optionIndex: number) => {
     const current = attempts[question.id];
+    if (question.answerKeyStatus === 'missing') return;
     if (current?.status === 'pending' || current?.status === 'graded') return;
     setAttempts((prev) => ({
       ...prev,
@@ -238,7 +289,7 @@ const LessonCard: React.FC<LessonCardProps> = ({
           {stats.questionCount === 0 && (
             <p className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-3 py-3 text-xs leading-6 text-amber-800 dark:text-amber-200">
               {lesson.scopeId === 'collection.phd-msrt.2170'
-                ? 'برای مجموعهٔ گردشگری (۲۱۷۰) هنوز سؤال canonical در مخزن ثبت نشده است. درس و جایگذاری آماده است، اما متن سؤالی جعل نمی‌شود.'
+                ? 'برای این مؤلفهٔ گردشگری (۲۱۷۰) سؤال canonical با شاهد بخش Word ثبت نشده است؛ هیچ سؤالی جعل نمی‌شود.'
                 : lesson.scopeId === 'collection.phd-msrt.2107'
                   ? 'برای مجموعهٔ تاریخی ۲۱۰۷ هنوز سؤال canonical با شاهد دفترچه ثبت نشده است؛ درس‌ها بدون سؤال نمایش داده می‌شوند.'
                   : 'برای این درس هنوز سؤال آزمونی در نقشهٔ ملی ثبت نشده است.'}
@@ -276,8 +327,43 @@ const LessonCard: React.FC<LessonCardProps> = ({
                   attempt?.selected !== undefined &&
                   accepted.includes(attempt.selected);
                 const isPending = attempt?.status === 'pending';
-                const shownOptions = question.options ?? [];
+                const keyless = question.answerKeyStatus === 'missing';
                 const placement = getExamMapPlacement(question.id);
+                const apiState = apiMode === 'api' ? apiQuestions[question.id] : undefined;
+                if (apiMode === 'api' && (!apiState || apiState.status === 'loading')) {
+                  return (
+                    <div key={question.id} className="flex items-center gap-2 rounded-xl border border-[var(--border)] bg-[var(--surface-2)]/60 p-3 text-xs text-[var(--text-3)]">
+                      <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />
+                      در حال دریافت سؤال از API امن محتوای آزمون…
+                    </div>
+                  );
+                }
+                if (apiMode === 'api' && apiState?.status === 'error') {
+                  return (
+                    <div key={question.id} className="rounded-xl border border-rose-500/40 bg-rose-500/10 p-3 text-xs leading-6 text-rose-700 dark:text-rose-300">
+                      دریافت سؤال {toFaDigits(index + 1)} از API ممکن نشد ({apiState.error}). دادهٔ جایگزین به‌صورت خودکار نمایش داده نمی‌شود.
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setApiQuestions((prev) => ({ ...prev, [question.id]: { status: 'loading' } }));
+                          setApiRetryToken((n) => n + 1);
+                        }}
+                        className="ms-2 rounded-lg border border-current px-2 py-0.5 text-[11px] font-bold"
+                      >
+                        تلاش دوباره
+                      </button>
+                    </div>
+                  );
+                }
+                if (apiMode === 'api' && apiState?.status === 'withheld') {
+                  return (
+                    <div key={question.id} className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-xs leading-6 text-amber-800 dark:text-amber-200">
+                      سؤال {toFaDigits(index + 1)} در API عمومی منتشر نشده است (حقوق/بازبینی یا کلید)؛ متن جایگزین نمایش داده نمی‌شود.
+                    </div>
+                  );
+                }
+                const shownText = apiMode === 'api' ? apiState?.question?.original_text ?? '' : question.text;
+                const shownOptions = apiMode === 'api' ? apiState?.question?.options ?? [] : question.options ?? [];
                 return (
                   <div
                     key={question.id}
@@ -304,8 +390,13 @@ const LessonCard: React.FC<LessonCardProps> = ({
                       )}
                     </div>
                     <div className="text-sm leading-7 text-[var(--text)]">
-                      <MathText text={question.text} />
+                      <MathText text={shownText} />
                     </div>
+                    {keyless && (
+                      <p className="mt-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-2.5 py-2 text-[11px] leading-5 text-amber-800 dark:text-amber-200">
+                        کلید رسمی پاسخ برای این دفترچه در منابع بررسی‌شده موجود نیست؛ پاسخ‌نامه حدس زده نمی‌شود و تمرین تعاملی غیرفعال است.
+                      </p>
+                    )}
                     <div className="mt-2 grid grid-cols-1 gap-2">
                       {shownOptions.map((option, optionIndex) => {
                         const isSelected = attempt?.selected === optionIndex;
@@ -317,7 +408,7 @@ const LessonCard: React.FC<LessonCardProps> = ({
                           <button
                             key={`${question.id}-${optionIndex}`}
                             type="button"
-                            disabled={isPending || attempt?.status === 'graded'}
+                            disabled={keyless || isPending || attempt?.status === 'graded'}
                             onClick={() => handleSelectOption(question, optionIndex)}
                             className={`flex w-full items-start justify-between gap-2 rounded-lg border px-3 py-2 text-start text-xs leading-6 transition-colors ${
                               isCorrectOption

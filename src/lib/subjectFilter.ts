@@ -18,8 +18,9 @@ const SUBJECT_TO_SECTIONS: Record<string, KonkorCourseSectionId[]> = {
   marketing: ['marketing'],
   financial_management: ['financial_management', 'investment_risk', 'accounting', 'public_finance'],
   research_methodology: ['phd_specialized'],
-  tourism_policy: ['phd_specialized'],
-  tourism_planning_management: ['phd_specialized'],
+  tourism_policy: ['phd_specialized', 'tourism_policy'],
+  tourism_planning_management: ['phd_specialized', 'tourism_planning_management'],
+  tourism_research_methods: ['tourism_research_methods'],
 };
 
 /**

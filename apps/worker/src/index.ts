@@ -731,21 +731,24 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       throw error;
     }
   };
+  const optionalNumberParam = (value: string | undefined): number | undefined =>
+    value === undefined || value === '' ? undefined : Number(value);
   app.get('/api/exam-content/exam-map', (c) => examContentRoute(c, (repo) => repo.getExamMap({
     level: c.req.query('level') || undefined,
-    year: c.req.query('year') ? Number(c.req.query('year')) : undefined,
+    year: optionalNumberParam(c.req.query('year')),
     collection: c.req.query('collection') || undefined,
     combination: c.req.query('combination') || undefined,
   })));
   app.get('/api/exam-content/questions', (c) => examContentRoute(c, (repo) => repo.searchQuestions({
     query: c.req.query('q') || undefined,
-    year: c.req.query('year') ? Number(c.req.query('year')) : undefined,
+    year: optionalNumberParam(c.req.query('year')),
     level: c.req.query('level') || undefined,
     collection: c.req.query('collection') || undefined,
     topic: c.req.query('topic') || undefined,
-    limit: c.req.query('limit') ? Number(c.req.query('limit')) : undefined,
-    offset: c.req.query('offset') ? Number(c.req.query('offset')) : undefined,
+    limit: optionalNumberParam(c.req.query('limit')),
+    offset: optionalNumberParam(c.req.query('offset')),
   })));
+  // عمومی: فقط سؤال publishable و projection امن؛ پاسخ/توضیح/evidence هرگز برنمی‌گردد.
   app.get('/api/exam-content/questions/:id', (c) => examContentRoute(c, async (repo) => {
     const detail = await repo.getQuestion(c.req.param('id'));
     if (!detail) return { question: null };
@@ -756,16 +759,34 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     parent: c.req.query('parent') || undefined,
     collection: c.req.query('collection') || undefined,
     kind: c.req.query('kind') || undefined,
-    limit: c.req.query('limit') ? Number(c.req.query('limit')) : undefined,
-    offset: c.req.query('offset') ? Number(c.req.query('offset')) : undefined,
+    limit: optionalNumberParam(c.req.query('limit')),
+    offset: optionalNumberParam(c.req.query('offset')),
   })));
   app.get('/api/exam-content/flashcards', (c) => examContentRoute(c, (repo) => repo.getFlashcards({
     topic: c.req.query('topic') || undefined,
     course: c.req.query('course') || undefined,
-    limit: c.req.query('limit') ? Number(c.req.query('limit')) : undefined,
-    offset: c.req.query('offset') ? Number(c.req.query('offset')) : undefined,
+    limit: optionalNumberParam(c.req.query('limit')),
+    offset: optionalNumberParam(c.req.query('offset')),
   })));
-  app.get('/api/exam-content/coverage', (c) => examContentRoute(c, (repo) => repo.getCoverage()));
+
+  // مدیریتی: از احراز هویت/RBAC موجود استفاده می‌کند (ADMIN_API_TOKEN یا نشست ادمین با registry:read).
+  const examContentAdminAuthorized = async (c: AppContext): Promise<boolean> => {
+    if (isAdminAuthorized(c)) return true;
+    const identity = await adminIdentify(c);
+    return Boolean(identity && hasPermission(identity.roles, 'registry:read'));
+  };
+  const examContentAdminRoute = async (c: Context, handler: (repo: ExamContentRepository) => Promise<unknown>): Promise<Response> => {
+    if (!(await examContentAdminAuthorized(c))) return c.json({ error: 'دسترسی مدیریت مجاز نیست' }, 403);
+    return examContentRoute(c, handler);
+  };
+  app.get('/api/exam-content/admin/questions/:id', (c) => examContentAdminRoute(c, async (repo) => {
+    const detail = await repo.getQuestionAdmin(c.req.param('id'));
+    if (!detail) return { question: null };
+    return detail;
+  }));
+  app.get('/api/exam-content/admin/questions/:id/appearances', (c) =>
+    examContentAdminRoute(c, (repo) => repo.getAppearancesAdmin(c.req.param('id'))));
+  app.get('/api/exam-content/admin/coverage', (c) => examContentAdminRoute(c, (repo) => repo.getCoverage()));
 
   /**
    * مأموریت v2 — Phase 1/3/7:
