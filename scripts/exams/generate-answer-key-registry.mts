@@ -215,6 +215,56 @@ async function main(): Promise<void> {
     }
   }
 
+  // همگام‌سازی توضیحات تشریحی از بانک‌های رسمی محتوا (content/questions/bank-official_traced_*.json).
+  // بدون این گام، apply-explanation-batches.mts فقط JSON بانک را به‌روز می‌کرد اما
+  // client-bank-keys.server.ts همچنان توضیح کوتاه/قدیمی src/data را برمی‌گرداند.
+  // کلید پاسخ (correctOption) در این مرحله هرگز تغییر نمی‌کند و متن‌های خراب (????) رد می‌شوند.
+  const officialBanks = [
+    'content/questions/bank-official_traced_arshad.json',
+    'content/questions/bank-official_traced_phd.json',
+  ];
+  let syncedExplanations = 0;
+  let skippedCorruptExplanations = 0;
+  let skippedKeyConflictExplanations = 0;
+  for (const rel of officialBanks) {
+    const abs = path.resolve(rel);
+    if (!fs.existsSync(abs)) continue;
+    const bankDoc = JSON.parse(fs.readFileSync(abs, 'utf8')) as {
+      questions?: Array<{
+        id: string;
+        correctOption?: number;
+        explanation?: string;
+        trapNote?: string;
+      }>;
+    };
+    for (const q of bankDoc.questions ?? []) {
+      const current = keys.get(q.id);
+      if (!current || current.bank === 'security-canary') continue;
+      if (typeof q.correctOption === 'number' && Number.isInteger(q.correctOption) && q.correctOption !== current.correctOption) {
+        skippedKeyConflictExplanations++;
+        continue;
+      }
+      const nextExp = typeof q.explanation === 'string' ? q.explanation.trim() : '';
+      if (!nextExp) continue;
+      if (/\?{4,}/.test(nextExp)) {
+        skippedCorruptExplanations++;
+        continue;
+      }
+      // فقط وقتی توضیح بانک با توضیح فعلی متفاوت است و حداقل یکی از شروط
+      // «طولانی‌تر بودن» یا «دارای ساختار هفت‌بخشی رسمی» را دارد، جایگزین می‌شود.
+      const isStructuredSevenPart = nextExp.includes('پاسخ:') && nextExp.includes('مفهوم:') && nextExp.includes('تحلیل گزینه‌ها:');
+      if (nextExp !== current.explanation.trim() && (isStructuredSevenPart || nextExp.length >= current.explanation.trim().length)) {
+        keys.set(q.id, {
+          ...current,
+          explanation: nextExp,
+          trapNote: typeof q.trapNote === 'string' && q.trapNote.trim().length > 0 ? q.trapNote.trim() : current.trapNote,
+        });
+        syncedExplanations++;
+      }
+    }
+  }
+  console.log(`official bank explanations synced: ${syncedExplanations} (corrupt skipped: ${skippedCorruptExplanations}, key conflict skipped: ${skippedKeyConflictExplanations})`);
+
   const orderOf = (id: string) => existingOrder.get(id) ?? Number.MAX_SAFE_INTEGER;
   const sorted = [...keys.values()].sort((a, b) => {
     const delta = orderOf(a.id) - orderOf(b.id);

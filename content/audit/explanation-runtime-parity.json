@@ -1,0 +1,213 @@
+{
+  "schema": "ael.explanation-runtime-parity.v1",
+  "generatedAt": "2026-12-20T00:46:32.458Z",
+  "totals": {
+    "bankArshad": 4731,
+    "bankPhd": 1893,
+    "bankTotal": 6624,
+    "serverKeys": 6681,
+    "exactMatch": 6574,
+    "bankOnly": 17,
+    "serverOnly": 72,
+    "keyConflicts": 0,
+    "corruptSkipped": 27,
+    "otherMismatches": 6
+  },
+  "keyConflicts": [],
+  "corruptSkipped": [
+    {
+      "id": "q.k1391.28",
+      "bankLen": 1714,
+      "serverLen": 115,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1394.135",
+      "bankLen": 1135,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1394.209",
+      "bankLen": 1581,
+      "serverLen": 90,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1394.262",
+      "bankLen": 1682,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1396.46",
+      "bankLen": 1144,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1396.47",
+      "bankLen": 1068,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1396.48",
+      "bankLen": 1102,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1397.56",
+      "bankLen": 1392,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1397.58",
+      "bankLen": 1379,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1397.59",
+      "bankLen": 1129,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1397.60",
+      "bankLen": 1367,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1397.62",
+      "bankLen": 1240,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1397.63",
+      "bankLen": 1267,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1397.64",
+      "bankLen": 1200,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1398.294",
+      "bankLen": 1067,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1399.273",
+      "bankLen": 1089,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1402.118",
+      "bankLen": 1509,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1404.65",
+      "bankLen": 1133,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1404.68",
+      "bankLen": 1174,
+      "serverLen": 89,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1405.61",
+      "bankLen": 1195,
+      "serverLen": 65,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1405.68",
+      "bankLen": 1116,
+      "serverLen": 65,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.k1405.80",
+      "bankLen": 1165,
+      "serverLen": 65,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.phd2162.1397.126D.1",
+      "bankLen": 1258,
+      "serverLen": 68,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.phd2162.1397.126D.10",
+      "bankLen": 1142,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.phd2162.1398.525B.35",
+      "bankLen": 1651,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.phd2162.1402.325A.40",
+      "bankLen": 1557,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    },
+    {
+      "id": "q.phd2162.1403.750C.14",
+      "bankLen": 1611,
+      "serverLen": 69,
+      "reason": "ocr_corruption_question_marks"
+    }
+  ],
+  "otherMismatches": [
+    {
+      "id": "q.k1400.288",
+      "bankLen": 0,
+      "serverLen": 176
+    },
+    {
+      "id": "q.phd2162.1404.950A.5",
+      "bankLen": 0,
+      "serverLen": 147
+    },
+    {
+      "id": "q.phd2162.1404.950A.6",
+      "bankLen": 0,
+      "serverLen": 147
+    },
+    {
+      "id": "q.phd2162.1404.950A.10",
+      "bankLen": 0,
+      "serverLen": 148
+    },
+    {
+      "id": "q.phd2162.1404.950A.17",
+      "bankLen": 0,
+      "serverLen": 148
+    },
+    {
+      "id": "q.phd2162.1404.950A.20",
+      "bankLen": 0,
+      "serverLen": 148
+    }
+  ]
+}

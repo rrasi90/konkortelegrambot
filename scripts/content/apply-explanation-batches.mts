@@ -99,6 +99,7 @@ interface BankRow {
 
 const args = process.argv.slice(2);
 const checkOnly = args.includes('--check');
+const strictVerified = args.includes('--strict-verified');
 const requestedBatches = args.filter((arg) => !arg.startsWith('--'));
 const onlyBatches = requestedBatches.length > 0 ? new Set(requestedBatches) : null;
 
@@ -161,6 +162,7 @@ function composeExplanation(row: DraftRow): string {
 }
 
 const errors: string[] = [];
+const unverifiedRows: string[] = [];
 const pending: { batchId: string; row: DraftRow; text: string }[] = [];
 /**
  * پوشه‌های batch ناتمام (فقط `bundle.json`/`manifest.json`، بدون draft یا با
@@ -268,6 +270,23 @@ for (const batchId of batchDirs) {
     if (parts.optionAnalysis.some((line) => line.trim().length < 12)) {
       errors.push(`${where}: یکی از تحلیل‌های گزینه کوتاه‌تر از ۱۲ نویسه است.`);
     }
+    const hasVerifier = typeof row.verifier === 'string' && row.verifier.trim().length > 0;
+    const hasSource =
+      (Array.isArray(row.sourceRefs) && row.sourceRefs.some((s) => String(s).trim().length > 0)) ||
+      (typeof parts.source === 'string' && parts.source.trim().length > 0);
+    if (row.verified !== true) {
+      unverifiedRows.push(`${where}: ${row.id} (verified=${String(row.verified)})`);
+      if (!checkOnly || strictVerified) {
+        errors.push(`${where}: ${row.id} تأیید مستقل نشده است (verified=${String(row.verified)}).`);
+        continue;
+      }
+    } else if (!hasVerifier) {
+      errors.push(`${where}: ${row.id} دارای verified=true است اما نام بررسی‌کننده (verifier) ندارد.`);
+      continue;
+    } else if (!hasSource) {
+      errors.push(`${where}: ${row.id} منبع (sourceRefs/parts.source) ندارد.`);
+      continue;
+    }
     pending.push({ batchId, row, text });
   }
 }
@@ -290,6 +309,11 @@ if (checkOnly) {
     process.exit(1);
   }
   console.log(`OK: ${pending.length} توضیح در ${batchDirs.length} batch با بانک می‌خواند.`);
+  if (unverifiedRows.length > 0) {
+    console.log(
+      `WARN: ${unverifiedRows.length} توضیح تأییدنشده (verified!==true) در batchهای تاریخی موجود است. با --strict-verified این مورد خطا محسوب می‌شود.`,
+    );
+  }
   if (skippedUnfinished.length > 0) {
     console.log(
       `SKIP: ${skippedUnfinished.length} پوشهٔ ناتمام بدون draft در --check رد شد: ${skippedUnfinished.join(', ')}`,
