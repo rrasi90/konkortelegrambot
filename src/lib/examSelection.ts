@@ -9,7 +9,7 @@
 import { LATEST_EXAM_YEAR, getSubGroup } from '@ael/contracts';
 import { authedFetch } from './serverGrading';
 import { gregorianToJalaliFromIso } from '../utils/jalali';
-import { resolveCatalogMajorId } from '../data/catalog';
+import { getMajorsByLevel, resolveCatalogMajorId } from '../data/catalog';
 
 export type ExamLevelChoice = 'arshad' | 'phd';
 
@@ -52,6 +52,27 @@ export function resolveExamSubGroupId(track: string | null | undefined): string 
   return getSubGroup(resolveCatalogMajorId(track))?.id ?? null;
 }
 
+/**
+ * شناسهٔ رسمی رشتهٔ دکتری از کاتالوگ (مثل `phd_tourism_management`).
+ * آزمون دکتری زیرگروه ارشد ندارد؛ هر رشتهٔ دکتری کاتالوگ یک واحد مستقل است.
+ */
+export function resolveDoctorateSelectionUnitId(track: string | null | undefined): string | null {
+  if (!track) return null;
+  const canonical = resolveCatalogMajorId(track);
+  return getMajorsByLevel('doctorate').some((major) => major.id === canonical) ? canonical : null;
+}
+
+/** واحد انتخاب آزمون/درس بر اساس مقطع: ارشد زیرگروه رسمی، دکتری رشتهٔ رسمی کاتالوگ. */
+export function resolveSelectionUnitIdForLevel(
+  examLevel: string | null | undefined,
+  track: string | null | undefined,
+): string | null {
+  if (examLevel === 'doctorate' || examLevel === 'phd') {
+    return resolveDoctorateSelectionUnitId(track);
+  }
+  return resolveExamSubGroupId(track);
+}
+
 export async function syncExamProfile(choice: ExamProfileChoice): Promise<boolean> {
   try {
     let existing: ExamSelectionSnapshot | null = null;
@@ -62,11 +83,9 @@ export async function syncExamProfile(choice: ExamProfileChoice): Promise<boolea
     }
     const examYear = examYearFromDate(choice.examDate) ?? existing?.examYear ?? LATEST_EXAM_YEAR;
     const subGroupId =
-      resolveExamSubGroupId(choice.track) ??
-      resolveExamSubGroupId(existing?.subGroupId) ??
-      (choice.level === 'phd' ? null : 'business');
-    // «دکتری همهٔ گرایش‌ها» زیرگروه رسمی ندارد؛ ذخیرهٔ شناسهٔ نامعتبر در پروفایل
-    // آزمون ممنوع است. انتخاب محلی می‌ماند و دامنهٔ سرور از Trackهای مطالعه ساخته می‌شود.
+      resolveSelectionUnitIdForLevel(choice.level, choice.track) ??
+      resolveSelectionUnitIdForLevel(choice.level, existing?.subGroupId) ??
+      (choice.level === 'phd' ? 'phd_management_all' : 'business');
     if (!subGroupId) return false;
     const write = await authedFetch('/api/exam-selection', {
       method: 'PUT',

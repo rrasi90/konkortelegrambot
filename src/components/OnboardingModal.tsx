@@ -82,7 +82,9 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
 
   const tracks: OnboardTrack[] =
     level === 'phd'
-      ? ['phd_all']
+      ? selected.size > 0
+        ? [...selected]
+        : ['phd_all']
       : level === 'arshad'
         ? [...selected]
         : level === 'bachelor'
@@ -185,7 +187,7 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
       type="button"
       onClick={() => {
         setLevel(l);
-        if (l === 'arshad') setSelected(new Set(['business']));
+        setSelected(l === 'arshad' ? new Set(['business']) : new Set());
         setStep(2);
       }}
       className="w-full min-h-[48px] rounded-2xl border border-slate-700 bg-slate-800/70 px-5 py-4 text-start text-slate-100 transition-colors cursor-pointer hover:border-[var(--brand-border)]"
@@ -336,11 +338,38 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
           <div className="space-y-3 p-5">
             <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
               <GraduationCap className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
-              دکتری تخصصی مدیریت
+              دکتری تخصصی، رشتهٔ هدف شما چیست؟
             </div>
-            <div className="rounded-2xl border border-[var(--brand-border)] bg-[var(--brand-soft)] px-4 py-4 text-sm leading-7 text-slate-100">
-              <div className="mb-1 font-bold">مجموعه مدیریت — همه گرایش‌ها (کد ۲۱۶۲)</div>
-              آزمون دکتری همهٔ گرایش‌ها زیر یک مجموعه برگزار می‌شود؛ در گام بعد می‌توانید درس‌هایی را که می‌خواهید روی آن‌ها تمرکز کنید انتخاب کنید.
+            <p className="text-xs leading-6 text-slate-400">
+              آزمون دکتری برای هر رشته دفترچه و مواد مستقل دارد. اگر انتخاب نکنید، مسیر پیش‌فرض «همهٔ گرایش‌های مدیریت» ثبت می‌شود.
+            </p>
+            <div className="grid grid-cols-1 gap-2">
+              {availableMajors.map((major) => {
+                const trackId = major.id as OnboardTrack;
+                const active = selected.has(trackId);
+                return (
+                  <button
+                    key={major.id}
+                    type="button"
+                    onClick={() => toggleTrack(trackId)}
+                    className={`flex min-h-[48px] items-start gap-3 rounded-2xl border px-4 py-3 text-start transition-colors cursor-pointer ${
+                      active
+                        ? 'border-[var(--brand)] bg-[var(--brand-soft)] text-white'
+                        : 'border-slate-700 bg-slate-800/60 text-slate-200 hover:border-[var(--brand-border)]'
+                    }`}
+                  >
+                    {active ? (
+                      <CheckSquare className="mt-0.5 h-5 w-5 shrink-0 text-[var(--brand)]" aria-hidden="true" />
+                    ) : (
+                      <Square className="mt-0.5 h-5 w-5 shrink-0 text-slate-500" aria-hidden="true" />
+                    )}
+                    <div>
+                      <div className="text-sm font-bold">{major.titleFa}</div>
+                      <div className="mt-0.5 text-xs text-slate-400">{major.hintFa}</div>
+                    </div>
+                  </button>
+                );
+              })}
             </div>
             <div className="flex items-center justify-between gap-2 pt-1">
               <button

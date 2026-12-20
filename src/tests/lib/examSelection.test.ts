@@ -2,6 +2,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   examYearFromDate,
   levelToExamLevel,
+  resolveDoctorateSelectionUnitId,
   resolveExamSubGroupId,
   syncExamProfile,
 } from '../../lib/examSelection';
@@ -57,6 +58,15 @@ describe('resolveExamSubGroupId — مرز زیرگروه رسمی', () => {
     expect(resolveExamSubGroupId(undefined)).toBeNull();
     expect(resolveExamSubGroupId('not-a-subgroup')).toBeNull();
   });
+
+  it('برای دکتری رشتهٔ رسمی کاتالوگ را می‌پذیرد و phd_all را به شناسهٔ رسمی نگاشت می‌کند', () => {
+    expect(resolveDoctorateSelectionUnitId('phd_tourism_management')).toBe('phd_tourism_management');
+    expect(resolveDoctorateSelectionUnitId('phd_all')).toBe('phd_management_all');
+    expect(resolveDoctorateSelectionUnitId('phd_management_all')).toBe('phd_management_all');
+    expect(resolveDoctorateSelectionUnitId('phd_business')).toBe('phd_business');
+    expect(resolveDoctorateSelectionUnitId('business')).toBeNull();
+    expect(resolveDoctorateSelectionUnitId('bachelor_general')).toBeNull();
+  });
 });
 
 describe('syncExamProfile — جلوگیری از ارسال شناسهٔ نامعتبر', () => {
@@ -81,10 +91,11 @@ describe('syncExamProfile — جلوگیری از ارسال شناسهٔ نام
     });
   });
 
-  it('برای دکتری با phd_all و نبود پروفایل قبلی، هیچ PUT نامعتبری نمی‌فرستد', async () => {
+  it('برای دکتری با phd_all شناسهٔ رسمی phd_management_all را می‌فرستد', async () => {
     const spy = vi
       .spyOn(serverGrading, 'authedFetch')
-      .mockResolvedValueOnce(jsonResponse({ selection: null }));
+      .mockResolvedValueOnce(jsonResponse({ selection: null }))
+      .mockResolvedValueOnce(jsonResponse({ ok: true }));
 
     const ok = await syncExamProfile({
       level: 'phd',
@@ -92,29 +103,32 @@ describe('syncExamProfile — جلوگیری از ارسال شناسهٔ نام
       examDate: '2027-06-01',
     });
 
-    expect(ok).toBe(false);
-    expect(spy).toHaveBeenCalledTimes(1);
-    expect(spy.mock.calls[0][0]).toBe('/api/exam-selection');
-    expect((spy.mock.calls[0][1] as RequestInit | undefined)?.method).toBe('GET');
+    expect(ok).toBe(true);
+    expect(spy).toHaveBeenCalledTimes(2);
+    expect(sentBody(spy, 1)).toEqual({
+      examYear: examYearFromDate('2027-06-01'),
+      subGroupId: 'phd_management_all',
+      examLevel: 'doctorate',
+    });
   });
 
-  it('برای دکتری با phd_all، پروفایل معتبر قبلی را حفظ می‌کند و فقط سطح را دکتری می‌کند', async () => {
+  it('برای دکتری گردشگری، شناسهٔ رسمی رشته را با سطح دکتری می‌فرستد', async () => {
     const spy = vi
       .spyOn(serverGrading, 'authedFetch')
-      .mockResolvedValueOnce(
-        jsonResponse({
-          selection: { examYear: 1406, subGroupId: 'business', examLevel: 'master' },
-        }),
-      )
+      .mockResolvedValueOnce(jsonResponse({ selection: null }))
       .mockResolvedValueOnce(jsonResponse({ ok: true }));
 
-    const ok = await syncExamProfile({ level: 'phd', track: 'phd_management_all' });
+    const ok = await syncExamProfile({
+      level: 'phd',
+      track: 'phd_tourism_management',
+      examDate: '2027-06-01',
+    });
 
     expect(ok).toBe(true);
     expect(spy).toHaveBeenCalledTimes(2);
     expect(sentBody(spy, 1)).toEqual({
-      examYear: 1406,
-      subGroupId: 'business',
+      examYear: examYearFromDate('2027-06-01'),
+      subGroupId: 'phd_tourism_management',
       examLevel: 'doctorate',
     });
   });

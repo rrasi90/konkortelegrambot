@@ -2012,12 +2012,6 @@ export default function App() {
             setOnboarding(r);
             if (r.selectedSubjectIds && r.selectedSubjectIds.length > 0) {
               setActiveSubjectIds(r.selectedSubjectIds);
-              if (r.level !== 'bachelor') {
-                void syncCourseSelection(r.selectedSubjectIds, {
-                  examLevel: r.level === 'phd' ? 'doctorate' : 'master',
-                  subGroupId: r.track ?? (r.level === 'phd' ? 'phd_all' : null),
-                });
-              }
             }
             try {
               window.localStorage.setItem('ael.onboarding', JSON.stringify(r));
@@ -2050,8 +2044,21 @@ export default function App() {
                 selectedMajorBranch: r.track as typeof prev.selectedMajorBranch,
                 selectedMajorBranches: (r.tracks ?? []) as typeof prev.selectedMajorBranches,
               }));
-              // سطح انتخاب‌شده را به پروفایل سرور هم بفرست؛ خطای شبکه onboarding را نمی‌شکند.
-              void syncExamProfile({ level: r.level, track: r.track, examDate: r.examDate });
+              // اول سطح/رشته به پروفایل سرور می‌رود، بعد درس‌ها؛ وگرنه سرور
+              // انتخاب درس را به‌خاطر نداشتن زیرگروه فعال رد می‌کند (۴۰۹).
+              void (async () => {
+                await syncExamProfile({
+                  level: r.level === 'phd' ? 'phd' : 'arshad',
+                  track: r.track,
+                  examDate: r.examDate,
+                });
+                if (r.selectedSubjectIds && r.selectedSubjectIds.length > 0) {
+                  await syncCourseSelection(r.selectedSubjectIds, {
+                    examLevel: r.level === 'phd' ? 'doctorate' : 'master',
+                    subGroupId: r.track ?? (r.level === 'phd' ? 'phd_all' : null),
+                  });
+                }
+              })();
             }
           }}
         />
