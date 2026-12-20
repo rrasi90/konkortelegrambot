@@ -7,6 +7,7 @@ mod exams;
 mod flashcards;
 mod fsrs;
 mod importer;
+mod practice_keys;
 mod questions;
 mod reminders;
 mod reports;
@@ -37,6 +38,7 @@ pub struct AppState {
     pub config: AppConfig,
     pub pool: PgPool,
     pub http: reqwest::Client,
+    pub(crate) client_keys: Arc<practice_keys::ClientKeyMap>,
 }
 
 async fn health(State(state): State<Arc<AppState>>) -> impl IntoResponse {
@@ -124,10 +126,13 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         tracing::warn!(dir = %static_dir.display(), "static index.html not found; API-only mode");
     }
 
+    let client_keys = Arc::new(practice_keys::load_client_bank_keys(&repo_root));
+
     let state = Arc::new(AppState {
         config: cfg.clone(),
         pool,
         http,
+        client_keys,
     });
 
     let api = Router::new()
@@ -145,6 +150,10 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         .route("/api/catalog", get(questions::list_catalog))
         .route("/api/questions", get(questions::list_questions))
         .route("/api/questions/{id}", get(questions::get_question))
+        .route(
+            "/api/practice/attempts",
+            post(questions::create_practice_attempts),
+        )
         .route("/api/practice/answer", post(questions::submit_practice_answer))
         .route("/api/exams", post(exams::create_exam))
         .route("/api/exams/{id}", get(exams::get_exam))
