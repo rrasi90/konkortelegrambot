@@ -251,7 +251,7 @@ node scripts/ingestion/update-manifest-status.mjs
 - رجیستری canonical: ۷٬۴۵۶ رکورد (verified ۵٬۷۶۱ · partial ۸۱۰ · authored ۳۷۷ · blocked ۵۰۸)؛ سطح: master ۴٬۴۸۰ · doctorate ۲٬۵۹۹ · unknown ۳۷۷. بدهی ثبت‌شده ratchet برابر ۱٬۳۱۸ (۵۵۸ قبلی + ۷۶۰ گردشگری بدون کلید).
 - خروجی Load در PGlite: canonical_questions ۷٬۴۰۱ · question_appearances ۷٬۰۷۹ · answer_keys ۶٬۵۴۵ · explanations ۶٬۶۳۵ · source_evidence ۷٬۴۰۱ · logical_sources ۳٬۸۰۷ · source_assets ۳٬۶۴۹ · source_asset_aliases ۱۷۱ · question_topics ۸٬۴۴۴ · flashcards ۷۵ · topics ۲۰۷ · data_quality_issues ۱٬۸۵۸.
 - جای‌گذاری: ۷٬۰۷۹ رکورد (single_lesson ۵٬۹۵۴ · multi_lesson_range ۱٬۰۶۰ · no_collection ۴۹ · no_booklet_evidence ۱۶)؛ ۷٬۰۳۰ متصل به مجموعه و ۷٬۰۱۴ متصل به درس. جای‌گذاری ۲۱۷۰: ۷۶۰ رکورد، همه single_lesson روی سه مؤلفهٔ رسمی.
-- گزارش manifest منابع: ۳۸۲۲ فایل tracked (۱۸۲٬۶۶۰٬۶۴۶ بایت) · ۳٬۸۰۷ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
+- گزارش manifest منابع: ۳۸۲۲ فایل tracked (۱۸۲٬۶۴۴٬۵۰۱ بایت) · ۳٬۸۰۷ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
 - خروجی `exam-editions.json` پس از محدودسازی به فایل‌های git-tracked: ۹۱ فایل منبع (۷۹ Word، ۱۰ متن، ۲ JSON؛ ۶۳ متصل به ویرایش و ۲۸ باز). آرشیو Markdown محلی `pdf/` (gitignored) دیگر وارد این خروجی و `exam-ranges.md`/`lesson-coverage.md` نمی‌شود؛ validator با `EXAM_MAP_VALIDATION_PASS entities=425 relationships=29 examFiles=9 flashcards=75` سبز است.
 - تکراری/ایتام: ۰ orphan در appearanceها؛ stale آرشیوشده در اجرای idempotent جاری ۰؛ duplicate candidate گردشگری ۰. داده‌های قدیمی `question_appearances.question_id` حفظ می‌شوند و reconciliation فقط ردیف‌های canonical را مدیریت می‌کند.
 
@@ -260,8 +260,8 @@ node scripts/ingestion/update-manifest-status.mjs
 - تابع `upsertRows` اکنون attempted/inserted/updated/unchanged/rejected برمی‌گرداند؛ اجرای دوم load دادهٔ تکراری نساخت. حذف ردیف stale به‌صورت تراکنشی و با آرشیو در جدول جدید `exam_content_stale_archive` انجام می‌شود.
 - پرچم `--reset` در `NODE_ENV=production` یا وجود URL دیتابیس راه دور یا مسیر غیرمحلی fail-closed رد می‌شود (تست خودکار دارد).
 - هر Load یک `run_id` یکتا با timestamp واقعی و رویدادهای append-only دارد؛ `docxDocuments` از manifest واقعی (۷۹) می‌آید.
-- خروجی Export قطعی: ۵۳٬۷۰۰ رکورد، JSONL خام ۷۷٬۴۱۴٬۰۴۰ بایت، فشرده ۷٬۹۶۳٬۷۴۰ بایت؛ fingerprint `665e82f3d5be6411bc4b29943cef8eda6a2b41a1125539cdb5318aeceaa2bd7f`. Restore روی دیتابیس خالی همین fingerprint و شمارش‌ها را داد؛ ۱۶/۱۶ بررسی اعتبارسنجی سبز.
-- سنجه‌های benchmark روی PGlite 0.5.15 (PostgreSQL 18.6 wasm، محلی): export ۲۰۹۱ms، load ۱۰۳۴۵ms، restore ۶۳۵۶ms، lookup ۰٫۲۸۷ms، bundle بیست‌سؤالی ۱٫۷۳۹ms، search full-text ۳۸۸٫۵۰۲ms، فیلتر ساختاریافته ۲۷٫۸۴۷ms. این اعداد benchmark روی PostgreSQL/Supabase واقعی نیستند.
+- خروجی Export قطعی: ۵۳٬۷۰۰ رکورد، JSONL خام ۷۷٬۴۱۲٬۷۶۳ بایت، فشرده ۷٬۹۶۲٬۸۵۱ بایت؛ fingerprint `92455adc53d3f2e86fc52ed390418004319f5c75c0cc79d0b55f198dcf95ae0f`. Restore روی دیتابیس خالی همین fingerprint و شمارش‌ها را داد؛ ۱۶/۱۶ بررسی اعتبارسنجی سبز.
+- سنجه‌های benchmark روی PGlite 0.5.15 (PostgreSQL 18.6 wasm، محلی): export ۲۰۱۵ms، load ۵۳۷۰ms، restore ۶۳۴۳ms، lookup ۰٫۱۹۹ms، bundle بیست‌سؤالی ۱٫۰۵۷ms، search full-text ۳۶۲٫۹۱۲ms، فیلتر ساختاریافته ۲۴٫۹۸۴ms. این اعداد benchmark روی PostgreSQL/Supabase واقعی نیستند.
 
 ### ۱۷٫۵ دیتابیس و API
 - مهاجرت قبلی ۰۰۳۶ بازنویسی نشد؛ مهاجرت جدید `0037_exam_content_security_reconciliation.sql` اضافه شد: جدول آرشیو stale، بازتعریف `search_exam_questions` با appearance هم‌فیلتر با فیلترها، حذف ستون `explanation_text` از خروجی RPC، اعمال allowlist انتشار، RLS روی همهٔ جدول‌های canonical/پاسخ/شاهد بدون policy عمومی، و لغو execute از anon/authenticated.

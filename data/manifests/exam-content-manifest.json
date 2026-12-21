@@ -32,7 +32,7 @@
   },
   "summary": {
     "totalFiles": 3822,
-    "totalBytes": 182660646,
+    "totalBytes": 182644501,
     "filesByFormat": {
       "pdf": 14,
       "json": 2982,
@@ -111063,9 +111063,9 @@
       "name": "build-knowledge-map.mjs",
       "extension": "mjs",
       "formatFamily": "other",
-      "size": 93319,
+      "size": 94020,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "51a186401688348ee1f4b923c893d857a7fc51ea3dcd14f7d9338cd662fe83b1",
+      "sha256": "f8445876d397c0c8ce131e38120df36ac96963321ec12d5100b2d2f3a4421f06",
       "trueType": "mjs",
       "readability": "binary_or_container",
       "extractionMethod": "binary_asset_hash_only",
@@ -111101,7 +111101,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "d66a340c8f297ad834f146e45f54b83f5ae539aa84c8d56fa64e6feeb92a32a0"
+      "correlationKey": "2debff296cab007b52cd92a1290b7a943289080c51a18e617a0c28c1302c06af"
     },
     {
       "path": "content/exam-map/scripts/build-manifests.mjs",
@@ -111335,9 +111335,9 @@
       "name": "exam-editions.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 384718,
+      "size": 367872,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "92387e9640f98b5d3f70fa8374faf862aae1fcff3f6eb226fb166123e07546bb",
+      "sha256": "e45500f3c0626744c5fc38308d1ce48235d87e9be0da15dbcfcd075571dfa2fc",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -111374,7 +111374,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "2e8efa4732eb840a07429c6eda6320e5910c4ce35043091b3b5b27a3f0a5730f"
+      "correlationKey": "5a1383c87f5ea7d2f7669e189b85fbb3b3622c5177ef719501caeb5b8ea142ed"
     },
     {
       "path": "content/exam-map/taxonomy/lessons.json",

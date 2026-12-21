@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "format": "JSONL + Zstandard (jsonl.zst)",
   "encoding": "utf-8",
-  "generated_at": "2026-12-20T23:59:19.574Z",
+  "generated_at": "2026-12-21T00:14:10.845Z",
   "export_version": "exam-content-export@1.0.0",
   "generator": "scripts/ingestion/export-exam-content.mjs",
   "source_database": {
@@ -14,12 +14,12 @@
   "artifact": {
     "path": "data/exports/exam-content.jsonl.zst",
     "compression": "zstd",
-    "sha256_compressed": "2c473a842388c887bab5004da041e6429815bf11007a01fbdca2067ef74d454f",
-    "bytes_compressed": 7963740,
-    "sha256_uncompressed_jsonl": "665e82f3d5be6411bc4b29943cef8eda6a2b41a1125539cdb5318aeceaa2bd7f",
-    "bytes_uncompressed_jsonl": 77414040
+    "sha256_compressed": "279f44bde20b3375ab7a75ab0d2bae5558340097a2d4402ece548fd57165ab76",
+    "bytes_compressed": 7962851,
+    "sha256_uncompressed_jsonl": "92455adc53d3f2e86fc52ed390418004319f5c75c0cc79d0b55f198dcf95ae0f",
+    "bytes_uncompressed_jsonl": 77412763
   },
-  "dataset_fingerprint": "665e82f3d5be6411bc4b29943cef8eda6a2b41a1125539cdb5318aeceaa2bd7f",
+  "dataset_fingerprint": "92455adc53d3f2e86fc52ed390418004319f5c75c0cc79d0b55f198dcf95ae0f",
   "schema_version": "exam-content-1.0.0",
   "total_records": 53700,
   "counts": {
@@ -77,8 +77,8 @@
     "exam_ingestion_events"
   ],
   "exclusion_note": "جدول‌های اجرای ingest و ستون‌های timestamp برای قطعیت بایت‌به‌بایت حذف شده‌اند؛ manifest تاریخ تولید را نگه می‌دارد.",
-  "db_size_bytes": 160129147,
+  "db_size_bytes": 90841211,
   "timings_ms": {
-    "export": 2612
+    "export": 2521
   }
 }
