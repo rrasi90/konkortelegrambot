@@ -920,5 +920,3 @@
 | `konkor/phd/PhD_Industrial_Management_1401_OCR.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>identity_missing_level_or_year</bdi> |
 | `konkor/phd/PhD_Management_1403_OCR.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>identity_missing_level_or_year</bdi> |
 | `konkor/phd/PhD_Management_1405_OCR_Editable.docx` | <bdi>owner_word_booklet</bdi> | <bdi>incomplete</bdi> | <bdi>collection_code_missing</bdi> |
-| `pdf/1142-مدیریت.md` | <bdi>pdf_text_markdown</bdi> | <bdi>identity_missing_year</bdi> | <bdi>identity_missing_year</bdi> |
-| `pdf/جواب 1390.md` | <bdi>answer_key_markdown</bdi> | <bdi>filename_derived</bdi> | <bdi>edition_not_present_in_source_ranges</bdi> |

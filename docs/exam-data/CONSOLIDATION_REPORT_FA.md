@@ -37,7 +37,7 @@
 - منابع منطقی سه‌قالبی: ۹.
 - منابع منطقی چندقالبی: ۲۴.
 
-قالب‌های موجود در هر Logical Source در فیلد `formats` و `presentFormats` ثبت شده‌اند. دفترچهٔ سؤال و پاسخ‌نامه دو Logical Source جدا هستند؛ مثلاً دفترچهٔ ارشد مدیریت ۱۱۴۲ در سال ۱۳۹۱ با قالب‌های `docx`، `md` و `pdf` گروه شده و پاسخ‌نامهٔ همان سال Logical Source جدای `answer_key` دارد.
+قالب‌های موجود در هر Logical Source در فیلد `formats` و `presentFormats` ثبت شده‌اند. دفترچهٔ سؤال و پاسخ‌نامه دو Logical Source جدا هستند؛ مثلاً دفترچهٔ ارشد مدیریت ۱۱۴۲ در سال ۱۳۹۱ اکنون فقط قالب `docx` دارد (PDF آرشیوشده و Markdown محلی `pdf/` وارد Logical Source نشده‌اند) و پاسخ‌نامهٔ همان سال Logical Source جدای `answer_key` دارد.
 
 ## ۴. منابع منطقی بدون هیچ فایل
 
@@ -252,6 +252,7 @@ node scripts/ingestion/update-manifest-status.mjs
 - خروجی Load در PGlite: canonical_questions ۷٬۴۰۱ · question_appearances ۷٬۰۷۹ · answer_keys ۶٬۵۴۵ · explanations ۶٬۶۳۵ · source_evidence ۷٬۴۰۱ · logical_sources ۳٬۸۰۷ · source_assets ۳٬۶۴۹ · source_asset_aliases ۱۷۱ · question_topics ۸٬۴۴۴ · flashcards ۷۵ · topics ۲۰۷ · data_quality_issues ۱٬۸۵۸.
 - جای‌گذاری: ۷٬۰۷۹ رکورد (single_lesson ۵٬۹۵۴ · multi_lesson_range ۱٬۰۶۰ · no_collection ۴۹ · no_booklet_evidence ۱۶)؛ ۷٬۰۳۰ متصل به مجموعه و ۷٬۰۱۴ متصل به درس. جای‌گذاری ۲۱۷۰: ۷۶۰ رکورد، همه single_lesson روی سه مؤلفهٔ رسمی.
 - گزارش manifest منابع: ۳۸۲۲ فایل tracked (۱۸۲٬۶۶۰٬۶۴۶ بایت) · ۳٬۸۰۷ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
+- خروجی `exam-editions.json` پس از محدودسازی به فایل‌های git-tracked: ۹۱ فایل منبع (۷۹ Word، ۱۰ متن، ۲ JSON؛ ۶۳ متصل به ویرایش و ۲۸ باز). آرشیو Markdown محلی `pdf/` (gitignored) دیگر وارد این خروجی و `exam-ranges.md`/`lesson-coverage.md` نمی‌شود؛ validator با `EXAM_MAP_VALIDATION_PASS entities=425 relationships=29 examFiles=9 flashcards=75` سبز است.
 - تکراری/ایتام: ۰ orphan در appearanceها؛ stale آرشیوشده در اجرای idempotent جاری ۰؛ duplicate candidate گردشگری ۰. داده‌های قدیمی `question_appearances.question_id` حفظ می‌شوند و reconciliation فقط ردیف‌های canonical را مدیریت می‌کند.
 
 ### ۱۷٫۴ پایپ‌لاین، هویت appearance، Load/Export/Restore
@@ -277,6 +278,6 @@ node scripts/ingestion/update-manifest-status.mjs
 
 ### ۱۷٫۷ وضعیت CI، مستندات و کارهای باز
 - گردش‌کار `exam-map-validation.yml` گسترش یافت (npm ci، بازتولید ۲۱۷۰ و رجیستری، manifest قطعی دوبار، diff خروجی‌های تولیدی، generator/validator نقشه). `ci.yml` نیز build miniapp و اجرای کامل چرخهٔ tourism→registry→manifest→load→export→restore→validate و diff خروجی‌های قطعی را روی PR اجرا می‌کند.
-- مقدار `generatedAt` manifest منابع قطعی شد (بدون timestamp زمان اجرا) و دو اجرای پیاپی هش یکسان دادند. manifest فقط فایل‌های git-tracked را می‌خواند، رکوردهای PDF آرشیوی را از گزارش commitشدهٔ `pdf-cleanup-report.json` می‌سازد، متن‌ها را پیش از هش به LF نرمال می‌کند و `mtime` قطعی دارد؛ بنابراین خروجی در CI لینوکسی و ویندوز یکسان است.
+- مقدار `generatedAt` manifest منابع قطعی شد (بدون timestamp زمان اجرا) و دو اجرای پیاپی هش یکسان دادند. manifest فقط فایل‌های git-tracked را می‌خواند، رکوردهای PDF آرشیوی را از گزارش commitشدهٔ `pdf-cleanup-report.json` می‌سازد، متن‌ها را پیش از هش به LF نرمال می‌کند و `mtime` قطعی دارد؛ بنابراین خروجی در CI لینوکسی و ویندوز یکسان است. ژنراتور نقشهٔ آزمون (`build-knowledge-map.mjs`) هم به فایل‌های git-tracked محدود شد تا خروجی commitشدهٔ `exam-editions.json` در CI بازتولیدپذیر باشد.
 - کارهای باز جدید: U-24 کلید/پاسخ‌نامهٔ رسمی ۲۱۷۰، U-25 بازبینی حقوق/علمی ۲۱۷۰، U-26 اجرای ۰۰۳۶/۰۰۳۷ روی Supabase واقعی (اجرا نشده)، U-27 فعال‌سازی پیش‌فرض UI روی API پس از آماده‌شدن Supabase، U-28 ادامهٔ ممیزی امنیتی خارج از این صفحه. جزئیات در `docs/exam-map/unresolved-items.md`.
 - در این مرحله هیچ production deploy یا merge به main انجام نشد.

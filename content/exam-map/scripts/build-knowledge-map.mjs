@@ -4,11 +4,27 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { extractDocxBodySections } from './docx-sections.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..', '..');
 const MAP_DIR = path.join(ROOT, 'content/exam-map');
 const GENERATED_AT = '2026-12-20';
+
+// Only git-tracked files are valid source records. Local gitignored files (for
+// example the root `pdf/` Markdown archive) must never change committed output.
+const getTrackedFiles = () =>
+  new Set(
+    execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z'], {
+      cwd: ROOT,
+      encoding: 'utf8',
+      maxBuffer: 64 * 1024 * 1024,
+    })
+      .split('\0')
+      .filter(Boolean)
+      .map((item) => item.replace(/\\/g, '/')),
+  );
+const TRACKED_FILES = getTrackedFiles();
 
 const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
 const readJson = (rel) => JSON.parse(read(rel));
@@ -1397,6 +1413,9 @@ if (fs.existsSync(pdfMdDir)) {
   }
 }
 sourceFiles.sort((a, b) => a.path.localeCompare(b.path));
+const trackedSourceFiles = sourceFiles.filter((file) => TRACKED_FILES.has(file.path));
+sourceFiles.length = 0;
+sourceFiles.push(...trackedSourceFiles);
 
 const editionGroups = new Map();
 for (const booklet of normalizedBooklets) {
