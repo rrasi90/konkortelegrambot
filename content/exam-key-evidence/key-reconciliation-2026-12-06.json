@@ -3,12 +3,13 @@
   "algorithmVersion": "key-reconciliation/1.0.0",
   "policy": "کلید فقط از جدول Word همان دفترچه یا شاهد رسمی موجود پذیرفته می‌شود. کلید ساخته‌شده با استدلال، derived است و official نامیده نمی‌شود.",
   "counts": {
-    "missing": 835,
+    "missing": 925,
     "disputed": 62,
     "resolvableFromDocx": 0,
     "orphanKeyEvidence": 74,
     "missingOutcomes": {
-      "source_has_no_key_table": 835
+      "source_has_no_key_table": 835,
+      "no_word_booklet": 90
     },
     "disputedOutcomes": {
       "docx_confirms_served": 49,
@@ -7527,6 +7528,816 @@
       "examId": "doctorate:1405:2170:623A",
       "questionNumber": 9,
       "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.1",
+      "examId": "",
+      "questionNumber": 1,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.10",
+      "examId": "",
+      "questionNumber": 10,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.11",
+      "examId": "",
+      "questionNumber": 11,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.12",
+      "examId": "",
+      "questionNumber": 12,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.13",
+      "examId": "",
+      "questionNumber": 13,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.14",
+      "examId": "",
+      "questionNumber": 14,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.15",
+      "examId": "",
+      "questionNumber": 15,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.16",
+      "examId": "",
+      "questionNumber": 16,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.17",
+      "examId": "",
+      "questionNumber": 17,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.18",
+      "examId": "",
+      "questionNumber": 18,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.19",
+      "examId": "",
+      "questionNumber": 19,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.2",
+      "examId": "",
+      "questionNumber": 2,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.20",
+      "examId": "",
+      "questionNumber": 20,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.21",
+      "examId": "",
+      "questionNumber": 21,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.22",
+      "examId": "",
+      "questionNumber": 22,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.23",
+      "examId": "",
+      "questionNumber": 23,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.24",
+      "examId": "",
+      "questionNumber": 24,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.25",
+      "examId": "",
+      "questionNumber": 25,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.26",
+      "examId": "",
+      "questionNumber": 26,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.27",
+      "examId": "",
+      "questionNumber": 27,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.28",
+      "examId": "",
+      "questionNumber": 28,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.29",
+      "examId": "",
+      "questionNumber": 29,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.3",
+      "examId": "",
+      "questionNumber": 3,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.30",
+      "examId": "",
+      "questionNumber": 30,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.4",
+      "examId": "",
+      "questionNumber": 4,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.5",
+      "examId": "",
+      "questionNumber": 5,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.6",
+      "examId": "",
+      "questionNumber": 6,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.7",
+      "examId": "",
+      "questionNumber": 7,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.8",
+      "examId": "",
+      "questionNumber": 8,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.9",
+      "examId": "",
+      "questionNumber": 9,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.1",
+      "examId": "",
+      "questionNumber": 1,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.10",
+      "examId": "",
+      "questionNumber": 10,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.11",
+      "examId": "",
+      "questionNumber": 11,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.12",
+      "examId": "",
+      "questionNumber": 12,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.13",
+      "examId": "",
+      "questionNumber": 13,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.14",
+      "examId": "",
+      "questionNumber": 14,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.15",
+      "examId": "",
+      "questionNumber": 15,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.16",
+      "examId": "",
+      "questionNumber": 16,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.17",
+      "examId": "",
+      "questionNumber": 17,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.18",
+      "examId": "",
+      "questionNumber": 18,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.19",
+      "examId": "",
+      "questionNumber": 19,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.2",
+      "examId": "",
+      "questionNumber": 2,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.20",
+      "examId": "",
+      "questionNumber": 20,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.21",
+      "examId": "",
+      "questionNumber": 21,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.22",
+      "examId": "",
+      "questionNumber": 22,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.23",
+      "examId": "",
+      "questionNumber": 23,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.24",
+      "examId": "",
+      "questionNumber": 24,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.25",
+      "examId": "",
+      "questionNumber": 25,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.26",
+      "examId": "",
+      "questionNumber": 26,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.27",
+      "examId": "",
+      "questionNumber": 27,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.28",
+      "examId": "",
+      "questionNumber": 28,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.29",
+      "examId": "",
+      "questionNumber": 29,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.3",
+      "examId": "",
+      "questionNumber": 3,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.30",
+      "examId": "",
+      "questionNumber": 30,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.4",
+      "examId": "",
+      "questionNumber": 4,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.5",
+      "examId": "",
+      "questionNumber": 5,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.6",
+      "examId": "",
+      "questionNumber": 6,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.7",
+      "examId": "",
+      "questionNumber": 7,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.8",
+      "examId": "",
+      "questionNumber": 8,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.9",
+      "examId": "",
+      "questionNumber": 9,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.1",
+      "examId": "",
+      "questionNumber": 1,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.10",
+      "examId": "",
+      "questionNumber": 10,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.11",
+      "examId": "",
+      "questionNumber": 11,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.12",
+      "examId": "",
+      "questionNumber": 12,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.13",
+      "examId": "",
+      "questionNumber": 13,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.14",
+      "examId": "",
+      "questionNumber": 14,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.15",
+      "examId": "",
+      "questionNumber": 15,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.16",
+      "examId": "",
+      "questionNumber": 16,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.17",
+      "examId": "",
+      "questionNumber": 17,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.18",
+      "examId": "",
+      "questionNumber": 18,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.19",
+      "examId": "",
+      "questionNumber": 19,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.2",
+      "examId": "",
+      "questionNumber": 2,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.20",
+      "examId": "",
+      "questionNumber": 20,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.21",
+      "examId": "",
+      "questionNumber": 21,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.22",
+      "examId": "",
+      "questionNumber": 22,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.23",
+      "examId": "",
+      "questionNumber": 23,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.24",
+      "examId": "",
+      "questionNumber": 24,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.25",
+      "examId": "",
+      "questionNumber": 25,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.26",
+      "examId": "",
+      "questionNumber": 26,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.27",
+      "examId": "",
+      "questionNumber": 27,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.28",
+      "examId": "",
+      "questionNumber": 28,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.29",
+      "examId": "",
+      "questionNumber": 29,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.3",
+      "examId": "",
+      "questionNumber": 3,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.30",
+      "examId": "",
+      "questionNumber": 30,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.4",
+      "examId": "",
+      "questionNumber": 4,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.5",
+      "examId": "",
+      "questionNumber": 5,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.6",
+      "examId": "",
+      "questionNumber": 6,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.7",
+      "examId": "",
+      "questionNumber": 7,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.8",
+      "examId": "",
+      "questionNumber": 8,
+      "outcome": "no_word_booklet",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phdeng.1401.151.9",
+      "examId": "",
+      "questionNumber": 9,
+      "outcome": "no_word_booklet",
       "wordOption": null,
       "sourcePath": null,
       "sourceSha256": null
