@@ -1,18 +1,18 @@
 {
   "schemaVersion": "1.2.0",
-  "generatedAt": "2026-12-20T23:18:50.377Z",
-  "runId": "run.2026-12-20T23-18-43-255Z.6d2d7b51",
+  "generatedAt": "2026-12-20T23:58:57.780Z",
+  "runId": "run.2026-12-20T23-58-46-618Z.30ffa313",
   "database": ".ael-work/exam-data/exam-content.pglite",
   "migrationsApplied": 0,
   "migrationsTotal": 37,
   "timingsMs": {
-    "datasetBuild": 815,
-    "databaseLoadAndCounts": 6307,
-    "total": 7122
+    "datasetBuild": 816,
+    "databaseLoadAndCounts": 10345,
+    "total": 11162
   },
   "inputCounts": {
-    "manifestFiles": 3856,
-    "totalBytes": 185471709,
+    "manifestFiles": 3822,
+    "totalBytes": 182660646,
     "bankQuestions": 7401,
     "placementRecords": 7079,
     "flashcardsSource": 75,
@@ -29,9 +29,9 @@
     "exam_collection_combinations": 15,
     "exam_collection_combination_bundles": 23,
     "exam_coefficient_profiles": 10,
-    "logical_sources": 3817,
-    "source_assets": 3686,
-    "source_asset_aliases": 168,
+    "logical_sources": 3807,
+    "source_assets": 3649,
+    "source_asset_aliases": 171,
     "source_evidence": 7401,
     "topics": 207,
     "canonical_questions": 7401,
@@ -54,9 +54,9 @@
     "exam_collection_combinations": 15,
     "exam_collection_combination_bundles": 23,
     "exam_coefficient_profiles": 10,
-    "logical_sources": 3817,
-    "source_assets": 3686,
-    "source_asset_aliases": 168,
+    "logical_sources": 3807,
+    "source_assets": 3649,
+    "source_asset_aliases": 171,
     "source_evidence": 7401,
     "topics": 207,
     "canonical_questions": 7401,
@@ -155,34 +155,34 @@
     },
     "logical_sources": {
       "table": "logical_sources",
-      "attempted": 3817,
-      "inserted": 1,
-      "updated": 0,
-      "unchanged": 3816,
+      "attempted": 3807,
+      "inserted": 0,
+      "updated": 10,
+      "unchanged": 3797,
       "rejected": 0
     },
     "source_assets": {
       "table": "source_assets",
-      "attempted": 3686,
-      "inserted": 15,
-      "updated": 12,
-      "unchanged": 3659,
+      "attempted": 3649,
+      "inserted": 759,
+      "updated": 2890,
+      "unchanged": 0,
       "rejected": 0
     },
     "source_asset_aliases": {
       "table": "source_asset_aliases",
-      "attempted": 168,
-      "inserted": 0,
+      "attempted": 171,
+      "inserted": 7,
       "updated": 0,
-      "unchanged": 168,
+      "unchanged": 164,
       "rejected": 0
     },
     "source_evidence": {
       "table": "source_evidence",
       "attempted": 7401,
       "inserted": 0,
-      "updated": 7401,
-      "unchanged": 0,
+      "updated": 4748,
+      "unchanged": 2653,
       "rejected": 0
     },
     "topics": {
@@ -205,8 +205,8 @@
       "table": "question_appearances",
       "attempted": 7079,
       "inserted": 0,
-      "updated": 7079,
-      "unchanged": 0,
+      "updated": 4480,
+      "unchanged": 2599,
       "rejected": 0
     },
     "answer_keys": {
@@ -269,8 +269,8 @@
     "exam_collection_combinations": 0,
     "exam_collection_combination_bundles": 0,
     "exam_coefficient_profiles": 0,
-    "logical_sources": 0,
-    "source_assets": 14,
+    "logical_sources": 10,
+    "source_assets": 796,
     "source_asset_aliases": 0,
     "source_evidence": 0,
     "topics": 0,
@@ -286,7 +286,7 @@
   "reconciliation": {
     "ok": true,
     "mismatches": {},
-    "staleRowsArchived": 14
+    "staleRowsArchived": 806
   },
   "notes": {
     "duplicateBankIds": 0,

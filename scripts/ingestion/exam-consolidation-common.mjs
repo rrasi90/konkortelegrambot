@@ -120,6 +120,21 @@ export function isTextType(t) {
   return ['json', 'jsonl', 'md', 'txt', 'csv', 'html', 'yaml', 'yml', 'xml'].includes(t);
 }
 
+/** پسوندهای متنی اضافی که در manifest هش می‌شوند (کد، SQL، لاگ و ...) */
+const TEXT_EXTENSIONS = new Set([
+  'json', 'jsonl', 'md', 'txt', 'csv', 'tsv', 'html', 'htm', 'yaml', 'yml', 'xml',
+  'js', 'mjs', 'cjs', 'ts', 'tsx', 'jsx', 'css', 'scss', 'sql', 'log', 'svg', 'sh', 'ps1', 'toml', 'ini', 'env',
+]);
+
+/** mtime قطعی تا خروجی manifest به ساعت/منطقهٔ زمانی/OS وابسته نباشد */
+export const DETERMINISTIC_MTIME = '2000-01-01T00:00:00.000Z';
+
+/** یکسان‌سازی CRLF/CR به LF برای محتوای متنی */
+export function normalizeEolBuffer(buf) {
+  if (!buf.includes(0x0d)) return buf;
+  return Buffer.from(buf.toString('utf8').replace(/\r\n/g, '\n').replace(/\r/g, '\n'), 'utf8');
+}
+
 /**
  * Unique, stable identity for one question appearance (one booklet/year slot).
  * A canonical question can appear in several years/booklets; every appearance
@@ -184,11 +199,19 @@ export async function collectFiles(rootRel, { excludeDirs = [], excludePaths = [
 
 export async function fileMeta(relPath) {
   const p = abs(relPath);
-  const st = await stat(p);
   const buf = await readFile(p);
   const ext = extOf(relPath);
   const trueType = trueTypeFromMagic(ext, buf);
+  const isTextLike = isTextType(trueType) || trueType === 'text' || TEXT_EXTENSIONS.has(ext);
+  const normalizedBuf = isTextLike ? normalizeEolBuffer(buf) : buf;
   let text = null;
-  if (isTextType(trueType)) text = buf.toString('utf8');
-  return { size: st.size, mtime: st.mtime.toISOString(), sha256: sha256Buffer(buf), ext, trueType, text };
+  if (isTextType(trueType)) text = normalizedBuf.toString('utf8');
+  return {
+    size: normalizedBuf.length,
+    mtime: DETERMINISTIC_MTIME,
+    sha256: sha256Buffer(normalizedBuf),
+    ext,
+    trueType,
+    text,
+  };
 }

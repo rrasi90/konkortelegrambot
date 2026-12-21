@@ -249,9 +249,9 @@ node scripts/ingestion/update-manifest-status.mjs
 
 ### ۱۷٫۳ کیفیت دیتاست و رجیستری
 - رجیستری canonical: ۷٬۴۵۶ رکورد (verified ۵٬۷۶۱ · partial ۸۱۰ · authored ۳۷۷ · blocked ۵۰۸)؛ سطح: master ۴٬۴۸۰ · doctorate ۲٬۵۹۹ · unknown ۳۷۷. بدهی ثبت‌شده ratchet برابر ۱٬۳۱۸ (۵۵۸ قبلی + ۷۶۰ گردشگری بدون کلید).
-- خروجی Load در PGlite: canonical_questions ۷٬۴۰۱ · question_appearances ۷٬۰۷۹ · answer_keys ۶٬۵۴۵ · explanations ۶٬۶۳۵ · source_evidence ۷٬۴۰۱ · logical_sources ۳٬۸۱۷ · source_assets ۳٬۶۸۶ · question_topics ۸٬۴۴۴ · flashcards ۷۵ · topics ۲۰۷ · data_quality_issues ۱٬۸۵۸.
+- خروجی Load در PGlite: canonical_questions ۷٬۴۰۱ · question_appearances ۷٬۰۷۹ · answer_keys ۶٬۵۴۵ · explanations ۶٬۶۳۵ · source_evidence ۷٬۴۰۱ · logical_sources ۳٬۸۰۷ · source_assets ۳٬۶۴۹ · source_asset_aliases ۱۷۱ · question_topics ۸٬۴۴۴ · flashcards ۷۵ · topics ۲۰۷ · data_quality_issues ۱٬۸۵۸.
 - جای‌گذاری: ۷٬۰۷۹ رکورد (single_lesson ۵٬۹۵۴ · multi_lesson_range ۱٬۰۶۰ · no_collection ۴۹ · no_booklet_evidence ۱۶)؛ ۷٬۰۳۰ متصل به مجموعه و ۷٬۰۱۴ متصل به درس. جای‌گذاری ۲۱۷۰: ۷۶۰ رکورد، همه single_lesson روی سه مؤلفهٔ رسمی.
-- گزارش manifest منابع: ۳۸۵۶ فایل (۱۸۵٬۴۷۱٬۷۰۹ بایت) · ۳٬۸۱۷ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
+- گزارش manifest منابع: ۳۸۲۲ فایل tracked (۱۸۲٬۶۶۰٬۶۴۶ بایت) · ۳٬۸۰۷ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
 - تکراری/ایتام: ۰ orphan در appearanceها؛ stale آرشیوشده در اجرای idempotent جاری ۰؛ duplicate candidate گردشگری ۰. داده‌های قدیمی `question_appearances.question_id` حفظ می‌شوند و reconciliation فقط ردیف‌های canonical را مدیریت می‌کند.
 
 ### ۱۷٫۴ پایپ‌لاین، هویت appearance، Load/Export/Restore
@@ -259,8 +259,8 @@ node scripts/ingestion/update-manifest-status.mjs
 - تابع `upsertRows` اکنون attempted/inserted/updated/unchanged/rejected برمی‌گرداند؛ اجرای دوم load دادهٔ تکراری نساخت. حذف ردیف stale به‌صورت تراکنشی و با آرشیو در جدول جدید `exam_content_stale_archive` انجام می‌شود.
 - پرچم `--reset` در `NODE_ENV=production` یا وجود URL دیتابیس راه دور یا مسیر غیرمحلی fail-closed رد می‌شود (تست خودکار دارد).
 - هر Load یک `run_id` یکتا با timestamp واقعی و رویدادهای append-only دارد؛ `docxDocuments` از manifest واقعی (۷۹) می‌آید.
-- خروجی Export قطعی: ۵۳٬۷۴۴ رکورد، JSONL خام ۷۷٬۴۴۹٬۰۳۲ بایت، فشرده ۷٬۹۶۴٬۶۰۱ بایت؛ fingerprint `c9d2655690fdc00d6df0653c0a00890f60f84cd02505f759d8c01c86761b52eb`. Restore روی دیتابیس خالی همین fingerprint و شمارش‌ها را داد؛ ۱۶/۱۶ بررسی اعتبارسنجی سبز.
-- سنجه‌های benchmark روی PGlite 0.5.15 (PostgreSQL 18.6 wasm، محلی): export ۲۲۶۸ms، load ۶۳۰۷ms، restore ۶۸۵۷ms، lookup ۰٫۳۰۳ms، bundle بیست‌سؤالی ۱٫۶۴۹ms، search full-text ۳۹۴٫۵۲۲ms، فیلتر ساختاریافته ۳۳٫۷۰۸ms. این اعداد benchmark روی PostgreSQL/Supabase واقعی نیستند.
+- خروجی Export قطعی: ۵۳٬۷۰۰ رکورد، JSONL خام ۷۷٬۴۱۴٬۰۴۰ بایت، فشرده ۷٬۹۶۳٬۷۴۰ بایت؛ fingerprint `665e82f3d5be6411bc4b29943cef8eda6a2b41a1125539cdb5318aeceaa2bd7f`. Restore روی دیتابیس خالی همین fingerprint و شمارش‌ها را داد؛ ۱۶/۱۶ بررسی اعتبارسنجی سبز.
+- سنجه‌های benchmark روی PGlite 0.5.15 (PostgreSQL 18.6 wasm، محلی): export ۲۰۹۱ms، load ۱۰۳۴۵ms، restore ۶۳۵۶ms، lookup ۰٫۲۸۷ms، bundle بیست‌سؤالی ۱٫۷۳۹ms، search full-text ۳۸۸٫۵۰۲ms، فیلتر ساختاریافته ۲۷٫۸۴۷ms. این اعداد benchmark روی PostgreSQL/Supabase واقعی نیستند.
 
 ### ۱۷٫۵ دیتابیس و API
 - مهاجرت قبلی ۰۰۳۶ بازنویسی نشد؛ مهاجرت جدید `0037_exam_content_security_reconciliation.sql` اضافه شد: جدول آرشیو stale، بازتعریف `search_exam_questions` با appearance هم‌فیلتر با فیلترها، حذف ستون `explanation_text` از خروجی RPC، اعمال allowlist انتشار، RLS روی همهٔ جدول‌های canonical/پاسخ/شاهد بدون policy عمومی، و لغو execute از anon/authenticated.
@@ -277,6 +277,6 @@ node scripts/ingestion/update-manifest-status.mjs
 
 ### ۱۷٫۷ وضعیت CI، مستندات و کارهای باز
 - گردش‌کار `exam-map-validation.yml` گسترش یافت (npm ci، بازتولید ۲۱۷۰ و رجیستری، manifest قطعی دوبار، diff خروجی‌های تولیدی، generator/validator نقشه). `ci.yml` نیز build miniapp و اجرای کامل چرخهٔ tourism→registry→manifest→load→export→restore→validate و diff خروجی‌های قطعی را روی PR اجرا می‌کند.
-- مقدار `generatedAt` manifest منابع قطعی شد (بدون timestamp زمان اجرا) و دو اجرای پیاپی هش یکسان دادند.
+- مقدار `generatedAt` manifest منابع قطعی شد (بدون timestamp زمان اجرا) و دو اجرای پیاپی هش یکسان دادند. manifest فقط فایل‌های git-tracked را می‌خواند، رکوردهای PDF آرشیوی را از گزارش commitشدهٔ `pdf-cleanup-report.json` می‌سازد، متن‌ها را پیش از هش به LF نرمال می‌کند و `mtime` قطعی دارد؛ بنابراین خروجی در CI لینوکسی و ویندوز یکسان است.
 - کارهای باز جدید: U-24 کلید/پاسخ‌نامهٔ رسمی ۲۱۷۰، U-25 بازبینی حقوق/علمی ۲۱۷۰، U-26 اجرای ۰۰۳۶/۰۰۳۷ روی Supabase واقعی (اجرا نشده)، U-27 فعال‌سازی پیش‌فرض UI روی API پس از آماده‌شدن Supabase، U-28 ادامهٔ ممیزی امنیتی خارج از این صفحه. جزئیات در `docs/exam-map/unresolved-items.md`.
 - در این مرحله هیچ production deploy یا merge به main انجام نشد.

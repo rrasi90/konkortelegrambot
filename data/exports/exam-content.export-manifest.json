@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "format": "JSONL + Zstandard (jsonl.zst)",
   "encoding": "utf-8",
-  "generated_at": "2026-12-20T23:19:05.741Z",
+  "generated_at": "2026-12-20T23:59:19.574Z",
   "export_version": "exam-content-export@1.0.0",
   "generator": "scripts/ingestion/export-exam-content.mjs",
   "source_database": {
@@ -14,14 +14,14 @@
   "artifact": {
     "path": "data/exports/exam-content.jsonl.zst",
     "compression": "zstd",
-    "sha256_compressed": "61112c38ca3540e9fb3d87bde8e88650dd281f0ac3d7c1b33db41a419cdbd551",
-    "bytes_compressed": 7964601,
-    "sha256_uncompressed_jsonl": "c9d2655690fdc00d6df0653c0a00890f60f84cd02505f759d8c01c86761b52eb",
-    "bytes_uncompressed_jsonl": 77449032
+    "sha256_compressed": "2c473a842388c887bab5004da041e6429815bf11007a01fbdca2067ef74d454f",
+    "bytes_compressed": 7963740,
+    "sha256_uncompressed_jsonl": "665e82f3d5be6411bc4b29943cef8eda6a2b41a1125539cdb5318aeceaa2bd7f",
+    "bytes_uncompressed_jsonl": 77414040
   },
-  "dataset_fingerprint": "c9d2655690fdc00d6df0653c0a00890f60f84cd02505f759d8c01c86761b52eb",
+  "dataset_fingerprint": "665e82f3d5be6411bc4b29943cef8eda6a2b41a1125539cdb5318aeceaa2bd7f",
   "schema_version": "exam-content-1.0.0",
-  "total_records": 53744,
+  "total_records": 53700,
   "counts": {
     "exam_families": 6,
     "exam_cycles": 33,
@@ -33,9 +33,9 @@
     "exam_collection_combinations": 15,
     "exam_collection_combination_bundles": 23,
     "exam_coefficient_profiles": 10,
-    "logical_sources": 3817,
-    "source_assets": 3686,
-    "source_asset_aliases": 168,
+    "logical_sources": 3807,
+    "source_assets": 3649,
+    "source_asset_aliases": 171,
     "source_evidence": 7401,
     "topics": 207,
     "canonical_questions": 7401,
@@ -77,8 +77,8 @@
     "exam_ingestion_events"
   ],
   "exclusion_note": "جدول‌های اجرای ingest و ستون‌های timestamp برای قطعیت بایت‌به‌بایت حذف شده‌اند؛ manifest تاریخ تولید را نگه می‌دارد.",
-  "db_size_bytes": 130982011,
+  "db_size_bytes": 160129147,
   "timings_ms": {
-    "export": 2476
+    "export": 2612
   }
 }

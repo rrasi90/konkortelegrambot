@@ -1,38 +1,38 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-20T23:19:26.673Z",
+  "generatedAt": "2026-12-20T23:59:39.670Z",
   "engine": "PostgreSQL 18.6 (PGlite 0.5.15) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
   "measuredOn": "PGlite embedded PostgreSQL (local), real repository data",
   "input": {
-    "totalFiles": 3856,
-    "totalBytes": 185471709,
+    "totalFiles": 3822,
+    "totalBytes": 182660646,
     "archiveBackupBytes": 59476733
   },
   "export": {
-    "totalRecords": 53744,
-    "rawJsonlBytes": 77449032,
-    "compressedZstdBytes": 7964601,
-    "exportMs": 2268,
-    "exportThroughputRecordsPerSec": 23697,
-    "loadMs": 6307,
-    "pipelineBuildMs": 815
+    "totalRecords": 53700,
+    "rawJsonlBytes": 77414040,
+    "compressedZstdBytes": 7963740,
+    "exportMs": 2091,
+    "exportThroughputRecordsPerSec": 25681,
+    "loadMs": 10345,
+    "pipelineBuildMs": 816
   },
-  "restoreMs": 6857,
+  "restoreMs": 6356,
   "database": {
-    "dbSizeBytes": 130990203,
-    "exportTablesTotalSizeBytes": 116178944,
-    "exportIndexesSizeBytes": 17899520
+    "dbSizeBytes": 160129147,
+    "exportTablesTotalSizeBytes": 144269312,
+    "exportIndexesSizeBytes": 19709952
   },
   "queries": {
-    "exactQuestionLookupMsMedian": 0.303,
-    "questionBundle20MsMedian": 1.649,
-    "fullTextSearchMsMedian": 394.522,
-    "structuredFilterMsMedian": 33.708
+    "exactQuestionLookupMsMedian": 0.287,
+    "questionBundle20MsMedian": 1.739,
+    "fullTextSearchMsMedian": 388.502,
+    "structuredFilterMsMedian": 27.847
   },
-  "backupRestoreMs": 6059,
+  "backupRestoreMs": 6422,
   "memory": {
-    "rssBytes": 2268958720,
-    "heapUsedBytes": 521335632,
-    "maxRssKb": 2550904
+    "rssBytes": 2344902656,
+    "heapUsedBytes": 519844432,
+    "maxRssKb": 2653308
   }
 }

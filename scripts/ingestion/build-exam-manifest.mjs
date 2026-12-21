@@ -4,12 +4,23 @@
  * اجرا: node scripts/ingestion/build-exam-manifest.mjs
  * داده‌ای حذف یا جابه‌جا نمی‌شود.
  */
+import { execFileSync } from 'node:child_process';
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
-  abs, collectFiles, contentFingerprint, detectLanguage, extOf, fileMeta, isTextType, readJson,
-  MANIFEST_PATH, ROOT, sha256Buffer, sortRows, stableStringify, toLatinDigits,
+  abs, collectFiles, contentFingerprint, DETERMINISTIC_MTIME, detectLanguage, extOf, fileMeta,
+  isTextType, readJson, MANIFEST_PATH, ROOT, sha256Buffer, sortRows, stableStringify, toLatinDigits,
 } from './exam-consolidation-common.mjs';
+
+/** فقط فایل‌های git-tracked منبع حقیقت manifest هستند؛ فایل‌های ignored/untracked نباید وارد شوند. */
+function getTrackedFiles() {
+  const out = execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z'], {
+    cwd: ROOT,
+    encoding: 'buffer',
+    maxBuffer: 64 * 1024 * 1024,
+  });
+  return new Set(out.toString('utf8').split('\0').filter(Boolean));
+}
 
 const ROOTS = ['content', 'konkor', 'pdf', 'docs/exam-ocr', 'data'];
 // نام پوشه‌ها به‌تنهایی امن نیست (مثلاً content/sources/manifests/ یک منبع معتبر
@@ -316,15 +327,17 @@ async function main() {
 
   const ctx = { editionSourceMap };
 
+  const tracked = getTrackedFiles();
   const allRel = new Set();
   for (const rootRel of ROOTS) {
     const files = await collectFiles(rootRel, {
       excludeDirs: ALWAYS_EXCLUDED_DIR_NAMES,
       excludePaths: EXCLUDE_PATH_PREFIXES,
     });
-    for (const f of files) allRel.add(f);
+    for (const f of files) if (tracked.has(f)) allRel.add(f);
   }
   for (const f of EXTRA_FILES) {
+    if (!tracked.has(f)) continue;
     try {
       const meta = await fileMeta(f);
       if (meta) allRel.add(f);
@@ -332,27 +345,25 @@ async function main() {
   }
 
   // PDFهای آرشیوشده‌ای که دیگر در مسیر مخزن نیستند از گزارش پاک‌سازی به manifest بازگردانده می‌شوند.
+  // رکوردها فقط از فیلدهای گزارش commitشده ساخته می‌شوند (بدون خواندن بکاپ gitignored محلی)
+  // تا manifest در CI و روی دستگاه‌های مختلف یکسان بماند.
   const archivedEntries = [];
   try {
     const cleanup = await readJson('data/manifests/pdf-cleanup-report.json');
+    const archivedMtime = cleanup.generatedAt ?? DETERMINISTIC_MTIME;
     for (const action of cleanup.actions ?? []) {
       if (!action.backupPath && !action.archivePath) continue;
+      if (!action.path || !action.sha256 || typeof action.size !== 'number') continue;
       const currentPath = action.archivePath ?? action.backupPath;
-      let meta;
-      try {
-        meta = await fileMeta(currentPath);
-      } catch {
-        continue;
-      }
       const source = logicalSourceFor(action.path, ctx);
       archivedEntries.push({
         path: action.path,
         name: path.basename(action.path),
         extension: 'pdf',
         formatFamily: 'pdf',
-        size: action.size ?? meta.size,
-        mtime: meta.mtime,
-        sha256: meta.sha256,
+        size: action.size,
+        mtime: archivedMtime,
+        sha256: action.sha256,
         trueType: 'pdf',
         readability: 'binary_pdf_requires_extractor',
         extractionMethod: 'pdf_text_or_ocr_pipeline',
@@ -374,10 +385,9 @@ async function main() {
         removedFromRepo: true,
         archivedPath: currentPath,
         currentPath,
-        duplicateOf: action.disposition === 'archive_duplicate' ? 'same_logical_source_non_pdf_representation' : null,
         pdfDisposition: action.disposition,
         pdfReason: action.reason,
-        correlationKey: contentFingerprint(`${action.path}:${meta.size}`, ['pdf'], null),
+        correlationKey: contentFingerprint(`${action.path}:${action.size}`, ['pdf'], null),
       });
     }
   } catch { /* گزارش پاک‌سازی هنوز ساخته نشده است */ }

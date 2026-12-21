@@ -36,6 +36,12 @@ jobs:
       - run: npm run test:db
       - run: npm run build
       - run: npm run build:miniapp
+      - name: TEMP upload miniapp bundle for Linux sync
+        uses: actions/upload-artifact@v4
+        with:
+          name: miniapp-linux-bundle
+          path: dist-miniapp
+          retention-days: 1
       - run: npm run audit:client-bundle
       - run: npm run ael:pdf:check  # AEL-313: no PDF may enter commits
       - run: npx tsx scripts/qa/engine-parity-harness.mts

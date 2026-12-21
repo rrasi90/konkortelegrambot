@@ -18,7 +18,7 @@
 - `EXAM_MAP_VALIDATION_PASS entities=425 relationships=29 examFiles=9 flashcards=75`
 - ۴۳ ویرایش، ۴۵ دفترچه، ۳۵۰ بازه، ۱۳۶ درس، ۲۲ گروه موضوعی و ۷٬۰۷۹ رکورد جای‌گذاری بدون خطا.
 - مولد با `build-manifests.mjs` و timestamp قطعی، هش پایدار تولید می‌کند؛ خروجی دو اجرای پیاپی یکسان است.
-- گزارش manifest منابع: ۳۸۵۶ فایل، ۳٬۸۱۷ Logical Source، ۰ فایل ناخوانا و ۰ منبع منطقی گمشده. پوشهٔ معتبر `content/sources/manifests/` دیگر به‌خاطر نام پوشه حذف نمی‌شود (حذف فقط با مسیر کامل `data/manifests`، `data/exports`، `data/source-archive`، `uploads`، `.ael-work` و خروجی‌های build).
+- گزارش manifest منابع: ۳۸۲۲ فایل tracked، ۳٬۸۰۷ Logical Source، ۰ فایل ناخوانا و ۰ منبع منطقی گمشده. پوشهٔ معتبر `content/sources/manifests/` دیگر به‌خاطر نام پوشه حذف نمی‌شود (حذف فقط با مسیر کامل `data/manifests`، `data/exports`، `data/source-archive`، `uploads`، `.ael-work` و خروجی‌های build).
 
 ## بدهی داده (خروجی واقعی)
 - ۳۰ فایل منبع هویت کامل ندارند و به ویرایش وصل نشده‌اند (از جمله کد ۲۱۶۴ و فایل‌های عمومی زبان).
