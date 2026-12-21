@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-06",
   "toolVersion": "docx-source-registry/1.0.0",
-  "rangeCount": 293,
+  "rangeCount": 311,
   "booklets": [
     {
       "examId": "doctorate:1395:2107:104D",
@@ -474,12 +474,75 @@
       "examSetCode": null,
       "bookletNumber": 2,
       "bookletControlCode": "801C",
-      "declaredQuestionCount": null,
-      "sections": [],
-      "sectionsSource": "none",
+      "declaredQuestionCount": 30,
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "sectionTitleRaw": "Grammar",
+          "courseSectionId": "grammar",
+          "courseSectionCandidates": [
+            "grammar"
+          ],
+          "questionStart": 1,
+          "questionEnd": 8,
+          "printedQuestionStart": 131,
+          "printedQuestionEnd": 138,
+          "declaredCount": 8,
+          "computedCount": 8,
+          "rawRowText": "PART A: Grammar (Questions 131–138)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 5,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 2,
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "courseSectionCandidates": [
+            "vocabulary"
+          ],
+          "questionStart": 9,
+          "questionEnd": 20,
+          "printedQuestionStart": 139,
+          "printedQuestionEnd": 150,
+          "declaredCount": 12,
+          "computedCount": 12,
+          "rawRowText": "PART B: Vocabulary (Questions 139–150)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 26,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 3,
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "courseSectionCandidates": [
+            "reading_comprehension"
+          ],
+          "questionStart": 21,
+          "questionEnd": 30,
+          "printedQuestionStart": 151,
+          "printedQuestionEnd": 160,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART C: Reading Comprehension (Questions 151–160)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 52,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        }
+      ],
+      "sectionsSource": "section_heading",
       "keyTable": {
         "answerKeyCount": 0,
-        "missingRuns": [],
+        "missingRuns": [
+          {
+            "start": 1,
+            "end": 30
+          }
+        ],
         "conflicts": [],
         "hasKeyTable": false
       },
@@ -817,6 +880,88 @@
       "sourceSha256": "158a982091ba93bb59a38af417a2eab08007f4ef7c1cc063d72d77c85d3e46cc"
     },
     {
+      "examId": "doctorate:1400:unknown:551C",
+      "examLevel": "doctorate",
+      "examYear": 1400,
+      "examSetCode": null,
+      "bookletNumber": 1,
+      "bookletControlCode": "551C",
+      "declaredQuestionCount": 30,
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "sectionTitleRaw": "Grammar",
+          "courseSectionId": "grammar",
+          "courseSectionCandidates": [
+            "grammar"
+          ],
+          "questionStart": 1,
+          "questionEnd": 8,
+          "printedQuestionStart": 131,
+          "printedQuestionEnd": 138,
+          "declaredCount": 8,
+          "computedCount": 8,
+          "rawRowText": "PART A: Grammar (Questions 131–138)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 1,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 2,
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "courseSectionCandidates": [
+            "vocabulary"
+          ],
+          "questionStart": 9,
+          "questionEnd": 20,
+          "printedQuestionStart": 139,
+          "printedQuestionEnd": 150,
+          "declaredCount": 12,
+          "computedCount": 12,
+          "rawRowText": "PART B: Vocabulary (Questions 139–150)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 19,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 3,
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "courseSectionCandidates": [
+            "reading_comprehension"
+          ],
+          "questionStart": 21,
+          "questionEnd": 30,
+          "printedQuestionStart": 151,
+          "printedQuestionEnd": 160,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART C: Reading Comprehension (Questions 151–160)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 45,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        }
+      ],
+      "sectionsSource": "section_heading",
+      "keyTable": {
+        "answerKeyCount": 0,
+        "missingRuns": [
+          {
+            "start": 1,
+            "end": 30
+          }
+        ],
+        "conflicts": [],
+        "hasKeyTable": false
+      },
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "sourceSha256": "43917b02fd5716c497cdde40f9238a9a6ac51552b7b89e5cf436c42f1641f38b"
+    },
+    {
       "examId": "doctorate:1401:2162:1250",
       "examLevel": "doctorate",
       "examYear": 1401,
@@ -958,18 +1103,81 @@
       "sourceSha256": "6f43b1fa761282d5fb6684f80239dc120ad13ab91512ffd2c1f6fd2617e59d5f"
     },
     {
-      "examId": "doctorate:1401:unknown:UNKNOWN",
+      "examId": "doctorate:1401:unknown:151",
       "examLevel": "doctorate",
       "examYear": 1401,
       "examSetCode": null,
       "bookletNumber": 1,
-      "bookletControlCode": "UNKNOWN",
-      "declaredQuestionCount": null,
-      "sections": [],
-      "sectionsSource": "none",
+      "bookletControlCode": "151",
+      "declaredQuestionCount": 30,
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "sectionTitleRaw": "Grammar",
+          "courseSectionId": "grammar",
+          "courseSectionCandidates": [
+            "grammar"
+          ],
+          "questionStart": 1,
+          "questionEnd": 10,
+          "printedQuestionStart": 131,
+          "printedQuestionEnd": 140,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART A: Grammar (Questions 131–140)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 1,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 2,
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "courseSectionCandidates": [
+            "vocabulary"
+          ],
+          "questionStart": 11,
+          "questionEnd": 20,
+          "printedQuestionStart": 141,
+          "printedQuestionEnd": 150,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART B: Vocabulary (Questions 141–150)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 23,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 3,
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "courseSectionCandidates": [
+            "reading_comprehension"
+          ],
+          "questionStart": 21,
+          "questionEnd": 30,
+          "printedQuestionStart": 151,
+          "printedQuestionEnd": 160,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART C: Reading Comprehension (Questions 151–160)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 45,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        }
+      ],
+      "sectionsSource": "section_heading",
       "keyTable": {
         "answerKeyCount": 0,
-        "missingRuns": [],
+        "missingRuns": [
+          {
+            "start": 1,
+            "end": 30
+          }
+        ],
         "conflicts": [],
         "hasKeyTable": false
       },
@@ -1473,8 +1681,58 @@
       "bookletNumber": 1,
       "bookletControlCode": "720C",
       "declaredQuestionCount": 40,
-      "sections": [],
-      "sectionsSource": "none",
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "sectionTitleRaw": "Structure",
+          "courseSectionId": null,
+          "courseSectionCandidates": [],
+          "questionStart": 1,
+          "questionEnd": 14,
+          "declaredCount": 14,
+          "computedCount": 14,
+          "rawRowText": "PART A: Structure (Questions 1–14)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 5,
+          "confidence": 0.9,
+          "validationStatus": "unmapped_title"
+        },
+        {
+          "sectionOrdinal": 2,
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "courseSectionCandidates": [
+            "vocabulary"
+          ],
+          "questionStart": 15,
+          "questionEnd": 30,
+          "declaredCount": 16,
+          "computedCount": 16,
+          "rawRowText": "PART B: Vocabulary (Questions 15–30)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 47,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 3,
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "courseSectionCandidates": [
+            "reading_comprehension"
+          ],
+          "questionStart": 31,
+          "questionEnd": 40,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART C: Reading Comprehension (Questions 31–40)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 81,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        }
+      ],
+      "sectionsSource": "section_heading",
       "keyTable": {
         "answerKeyCount": 0,
         "missingRuns": [
@@ -1916,8 +2174,58 @@
       "bookletNumber": 1,
       "bookletControlCode": "920A",
       "declaredQuestionCount": 40,
-      "sections": [],
-      "sectionsSource": "none",
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "sectionTitleRaw": "Structure",
+          "courseSectionId": null,
+          "courseSectionCandidates": [],
+          "questionStart": 1,
+          "questionEnd": 14,
+          "declaredCount": 14,
+          "computedCount": 14,
+          "rawRowText": "PART A: Structure (Questions 1–14)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 5,
+          "confidence": 0.9,
+          "validationStatus": "unmapped_title"
+        },
+        {
+          "sectionOrdinal": 2,
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "courseSectionCandidates": [
+            "vocabulary"
+          ],
+          "questionStart": 15,
+          "questionEnd": 30,
+          "declaredCount": 16,
+          "computedCount": 16,
+          "rawRowText": "PART B: Vocabulary (Questions 15–30)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 38,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 3,
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "courseSectionCandidates": [
+            "reading_comprehension"
+          ],
+          "questionStart": 31,
+          "questionEnd": 40,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART C: Reading Comprehension (Questions 31–40)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 72,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        }
+      ],
+      "sectionsSource": "section_heading",
       "keyTable": {
         "answerKeyCount": 0,
         "missingRuns": [
@@ -2081,8 +2389,58 @@
       "bookletNumber": 1,
       "bookletControlCode": "720A",
       "declaredQuestionCount": 40,
-      "sections": [],
-      "sectionsSource": "none",
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "sectionTitleRaw": "Structure",
+          "courseSectionId": null,
+          "courseSectionCandidates": [],
+          "questionStart": 1,
+          "questionEnd": 14,
+          "declaredCount": 14,
+          "computedCount": 14,
+          "rawRowText": "PART A: Structure (Questions 1–14)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 5,
+          "confidence": 0.9,
+          "validationStatus": "unmapped_title"
+        },
+        {
+          "sectionOrdinal": 2,
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "courseSectionCandidates": [
+            "vocabulary"
+          ],
+          "questionStart": 15,
+          "questionEnd": 30,
+          "declaredCount": 16,
+          "computedCount": 16,
+          "rawRowText": "PART B: Vocabulary (Questions 15–30)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 41,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        },
+        {
+          "sectionOrdinal": 3,
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "courseSectionCandidates": [
+            "reading_comprehension"
+          ],
+          "questionStart": 31,
+          "questionEnd": 40,
+          "declaredCount": 10,
+          "computedCount": 10,
+          "rawRowText": "PART C: Reading Comprehension (Questions 31–40)",
+          "evidenceKind": "section_heading",
+          "sourceBlockIndex": 75,
+          "confidence": 0.9,
+          "validationStatus": "valid"
+        }
+      ],
+      "sectionsSource": "section_heading",
       "keyTable": {
         "answerKeyCount": 0,
         "missingRuns": [
@@ -2134,25 +2492,6 @@
       },
       "sourcePath": "konkor/phd/Management_PhD_1404.docx",
       "sourceSha256": "0f79b1a035af7a97485e73e8388f2611d9f993cd3d411813de28eb7c33b73552"
-    },
-    {
-      "examId": "doctorate:unknown:unknown:551C",
-      "examLevel": "doctorate",
-      "examYear": 0,
-      "examSetCode": null,
-      "bookletNumber": 1,
-      "bookletControlCode": "551C",
-      "declaredQuestionCount": null,
-      "sections": [],
-      "sectionsSource": "none",
-      "keyTable": {
-        "answerKeyCount": 0,
-        "missingRuns": [],
-        "conflicts": [],
-        "hasKeyTable": false
-      },
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
-      "sourceSha256": "43917b02fd5716c497cdde40f9238a9a6ac51552b7b89e5cf436c42f1641f38b"
     },
     {
       "examId": "doctorate:unknown:unknown:UNKNOWN",
@@ -7312,40 +7651,22 @@
       "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
     },
     {
-      "examId": "doctorate:1398:unknown:801C",
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
-    },
-    {
-      "examId": "doctorate:unknown:unknown:551C",
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
-    },
-    {
-      "examId": "doctorate:1401:unknown:UNKNOWN",
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
-    },
-    {
       "examId": "doctorate:1403:unknown:720C",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+      "kind": "unmapped_title",
+      "detail": "Structure"
     },
     {
       "examId": "doctorate:1404:unknown:920A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+      "kind": "unmapped_title",
+      "detail": "Structure"
     },
     {
       "examId": "doctorate:1405:unknown:720A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+      "kind": "unmapped_title",
+      "detail": "Structure"
     },
     {
       "examId": "doctorate:unknown:unknown:UNKNOWN",

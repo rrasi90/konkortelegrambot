@@ -3,13 +3,13 @@
   "toolVersion": "docx-source-registry/1.0.0",
   "sources": 79,
   "byStatus": {
-    "canonical": 39,
+    "canonical": 45,
     "variant": 4,
     "duplicate": 0,
-    "incomplete": 7,
-    "identityConflict": 29,
+    "incomplete": 3,
+    "identityConflict": 27,
     "booklets": 83,
-    "ranges": 293,
+    "ranges": 311,
     "keyedBooklets": 30
   },
   "identity": [
@@ -17,6 +17,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1396.docx",
       "level": "master",
       "year": 1396,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -31,6 +32,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1397.docx",
       "level": "master",
       "year": 1397,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -45,6 +47,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1398.docx",
       "level": "master",
       "year": 1398,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -59,6 +62,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1399.docx",
       "level": "master",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -73,6 +77,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1400.docx",
       "level": "master",
       "year": 1400,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -87,6 +92,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1401.docx",
       "level": "master",
       "year": 1401,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -101,6 +107,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1402.docx",
       "level": "master",
       "year": 1402,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -115,6 +122,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1403.docx",
       "level": "master",
       "year": 1403,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "142A"
@@ -131,6 +139,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1404.docx",
       "level": "master",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -145,6 +154,7 @@
       "sourcePath": "docs/exam-ocr/1142/1142-1405.docx",
       "level": "master",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "UNKNOWN"
@@ -160,6 +170,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1396.docx",
       "level": "doctorate",
       "year": 1396,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -176,6 +187,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1397.docx",
       "level": "doctorate",
       "year": 1397,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -190,6 +202,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1398.docx",
       "level": "doctorate",
       "year": 1398,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -205,6 +218,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1399.docx",
       "level": "doctorate",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -219,6 +233,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1400.docx",
       "level": "doctorate",
       "year": 1400,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -235,6 +250,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1401.docx",
       "level": "doctorate",
       "year": 1401,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "1250"
@@ -251,6 +267,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1402.docx",
       "level": "doctorate",
       "year": 1402,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -266,6 +283,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1403.docx",
       "level": "doctorate",
       "year": 1403,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -282,6 +300,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1404-variant2.docx",
       "level": "doctorate",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -299,6 +318,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1404.docx",
       "level": "doctorate",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -315,6 +335,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1405-variant2.docx",
       "level": "doctorate",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -330,6 +351,7 @@
       "sourcePath": "docs/exam-ocr/2162/2162-1405.docx",
       "level": "doctorate",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "UNKNOWN"
@@ -345,6 +367,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1391.docx",
       "level": "master",
       "year": 1391,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "103D"
@@ -360,6 +383,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1392.docx",
       "level": "master",
       "year": 1392,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "103A"
@@ -375,6 +399,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1393.docx",
       "level": "master",
       "year": 1393,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "103A"
@@ -390,6 +415,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1394.docx",
       "level": "master",
       "year": 1394,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "103C"
@@ -405,6 +431,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1395.docx",
       "level": "master",
       "year": 1395,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "107A"
@@ -420,6 +447,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1396.docx",
       "level": "master",
       "year": 1396,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "106C"
@@ -435,6 +463,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1397.docx",
       "level": "master",
       "year": 1397,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "116A"
@@ -450,6 +479,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1398.docx",
       "level": "master",
       "year": 1398,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "716C"
@@ -465,6 +495,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
       "level": "master",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "316A"
@@ -480,6 +511,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
       "level": "master",
       "year": 1400,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "716C"
@@ -495,6 +527,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1401.docx",
       "level": "master",
       "year": 1401,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "517A"
@@ -510,6 +543,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1402.docx",
       "level": "master",
       "year": 1402,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "818C"
@@ -525,6 +559,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1403.docx",
       "level": "master",
       "year": 1403,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "141C"
@@ -541,6 +576,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
       "level": "master",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "519C"
@@ -556,6 +592,7 @@
       "sourcePath": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1405_319A.docx",
       "level": "master",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": "1142",
       "controls": [
         "319A"
@@ -571,6 +608,7 @@
       "sourcePath": "konkor/phd/English_PhD_1403.docx",
       "level": "doctorate",
       "year": null,
+      "yearEvidence": null,
       "setCode": null,
       "controls": [
         "UNKNOWN"
@@ -585,6 +623,7 @@
       "sourcePath": "konkor/phd/English_PhD_1404_Full_Text.docx",
       "level": "doctorate",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "920A"
@@ -600,6 +639,7 @@
       "sourcePath": "konkor/phd/English_PhD_1405_OCR_Editable.docx",
       "level": "doctorate",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "720A"
@@ -615,6 +655,7 @@
       "sourcePath": "konkor/phd/Management_PhD_1404.docx",
       "level": "doctorate",
       "year": null,
+      "yearEvidence": null,
       "setCode": "2162",
       "controls": [
         "820"
@@ -630,6 +671,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1396_134F.docx",
       "level": "doctorate",
       "year": 1396,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "134F"
@@ -645,6 +687,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1397_134E.docx",
       "level": "doctorate",
       "year": 1397,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "134E"
@@ -661,6 +704,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1398_533A.docx",
       "level": "doctorate",
       "year": 1398,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "533A"
@@ -677,6 +721,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1399_133E.docx",
       "level": "doctorate",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "133E"
@@ -693,6 +738,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1400_333A.docx",
       "level": "doctorate",
       "year": 1400,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "333A"
@@ -709,6 +755,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1401_133F.docx",
       "level": "doctorate",
       "year": 1401,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "133F"
@@ -725,6 +772,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1402_333F.docx",
       "level": "doctorate",
       "year": 1402,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "333F"
@@ -741,6 +789,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1403_623C.docx",
       "level": "doctorate",
       "year": 1403,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "623C"
@@ -757,6 +806,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1404_823A.docx",
       "level": "doctorate",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "823A"
@@ -773,6 +823,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Gardeshgari_2170_1405_623A.docx",
       "level": "doctorate",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": "2170",
       "controls": [
         "623A"
@@ -788,6 +839,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_2169_1396.docx",
       "level": "doctorate",
       "year": 1396,
+      "yearEvidence": "header_text",
       "setCode": "2169",
       "controls": [
         "133F"
@@ -803,6 +855,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1397.docx",
       "level": "doctorate",
       "year": 1397,
+      "yearEvidence": "header_text",
       "setCode": "2169",
       "controls": [
         "133E"
@@ -818,6 +871,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1398.docx",
       "level": "doctorate",
       "year": 1398,
+      "yearEvidence": "header_text",
       "setCode": "2169",
       "controls": [
         "532A"
@@ -833,6 +887,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1399.docx",
       "level": "doctorate",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": "2169",
       "controls": [
         "132E"
@@ -848,6 +903,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1400.docx",
       "level": "doctorate",
       "year": 1400,
+      "yearEvidence": "header_text",
       "setCode": "2169",
       "controls": [
         "332A"
@@ -863,6 +919,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1401.docx",
       "level": "doctorate",
       "year": 1401,
+      "yearEvidence": "header_text",
       "setCode": "2169",
       "controls": [
         "132F"
@@ -878,6 +935,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Karafarini_Ayandepajoohi_Modiriyat_Tech_2169_1402.docx",
       "level": "doctorate",
       "year": 1402,
+      "yearEvidence": "header_text",
       "setCode": "2169",
       "controls": [
         "332F"
@@ -893,6 +951,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx",
       "level": "doctorate",
       "year": 1395,
+      "yearEvidence": "header_text",
       "setCode": "2107",
       "controls": [
         "104D"
@@ -908,6 +967,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1403.docx",
       "level": "doctorate",
       "year": 1403,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "620C",
@@ -928,6 +988,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2162_1404.docx",
       "level": "doctorate",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "820A",
@@ -948,6 +1009,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1397_D.docx",
       "level": "doctorate",
       "year": 1397,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "126D"
@@ -963,6 +1025,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1398_B.docx",
       "level": "doctorate",
       "year": 1398,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "525B"
@@ -978,6 +1041,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1399_D.docx",
       "level": "doctorate",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "125D"
@@ -993,6 +1057,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1400_B.docx",
       "level": "doctorate",
       "year": 1400,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "325B"
@@ -1008,6 +1073,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1401_D.docx",
       "level": "doctorate",
       "year": 1401,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "125D"
@@ -1024,6 +1090,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1402_A.docx",
       "level": "doctorate",
       "year": 1402,
+      "yearEvidence": "header_text",
       "setCode": "2162",
       "controls": [
         "325A"
@@ -1039,6 +1106,7 @@
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
       "level": "doctorate",
       "year": 1398,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "801C"
@@ -1047,36 +1115,39 @@
       "evidence": [
         "آزمون ورودی دوره دکتری (نیمه متمرکز) - سال 1398 زبان انگلیسی - عمومی (گروه علوم انسانی - کدرشته 2110)"
       ],
-      "status": "incomplete"
+      "status": "canonical"
     },
     {
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
       "level": "doctorate",
-      "year": null,
+      "year": 1400,
+      "yearEvidence": "filename_derived",
       "setCode": null,
       "controls": [
         "551C"
       ],
-      "confidence": 0.5,
+      "confidence": 0.75,
       "evidence": [],
-      "status": "identity_conflict"
+      "status": "canonical"
     },
     {
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
       "level": "doctorate",
       "year": 1401,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
-        "UNKNOWN"
+        "151"
       ],
-      "confidence": 0.5,
+      "confidence": 0.75,
       "evidence": [],
-      "status": "identity_conflict"
+      "status": "canonical"
     },
     {
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
       "level": "doctorate",
       "year": 1403,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "720C"
@@ -1085,12 +1156,13 @@
       "evidence": [
         "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1403 زبان انگلیسی - عمومی"
       ],
-      "status": "incomplete"
+      "status": "canonical"
     },
     {
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx",
       "level": "doctorate",
       "year": 1404,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "920A"
@@ -1099,12 +1171,13 @@
       "evidence": [
         "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1404 زبان انگلیسی - عمومی"
       ],
-      "status": "incomplete"
+      "status": "canonical"
     },
     {
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx",
       "level": "doctorate",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "720A"
@@ -1113,12 +1186,13 @@
       "evidence": [
         "آزمون ورودی دوره های دکتری (نیمه متمرکز) - سال 1405 زبان انگلیسی - عمومی"
       ],
-      "status": "incomplete"
+      "status": "canonical"
     },
     {
       "sourcePath": "konkor/phd/PhD_1402_English_File_1.docx",
       "level": "doctorate",
       "year": null,
+      "yearEvidence": null,
       "setCode": null,
       "controls": [
         "UNKNOWN"
@@ -1134,6 +1208,7 @@
       "sourcePath": "konkor/phd/PhD_General_English_1399_OCR.docx",
       "level": "doctorate",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "UNKNOWN"
@@ -1149,6 +1224,7 @@
       "sourcePath": "konkor/phd/PhD_Industrial_Management_1399_OCR.docx",
       "level": "doctorate",
       "year": 1399,
+      "yearEvidence": "header_text",
       "setCode": "2164",
       "controls": [
         "UNKNOWN"
@@ -1164,6 +1240,7 @@
       "sourcePath": "konkor/phd/PhD_Industrial_Management_1401_OCR.docx",
       "level": "doctorate",
       "year": null,
+      "yearEvidence": null,
       "setCode": null,
       "controls": [
         "UNKNOWN"
@@ -1179,6 +1256,7 @@
       "sourcePath": "konkor/phd/PhD_Management_1403_OCR.docx",
       "level": "doctorate",
       "year": null,
+      "yearEvidence": null,
       "setCode": "2162",
       "controls": [
         "620"
@@ -1194,6 +1272,7 @@
       "sourcePath": "konkor/phd/PhD_Management_1405_OCR_Editable.docx",
       "level": "doctorate",
       "year": 1405,
+      "yearEvidence": "header_text",
       "setCode": null,
       "controls": [
         "620A"
@@ -1636,40 +1715,22 @@
       "detail": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing"
     },
     {
-      "examId": "doctorate:1398:unknown:801C",
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
-    },
-    {
-      "examId": "doctorate:unknown:unknown:551C",
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
-    },
-    {
-      "examId": "doctorate:1401:unknown:UNKNOWN",
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
-    },
-    {
       "examId": "doctorate:1403:unknown:720C",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+      "kind": "unmapped_title",
+      "detail": "Structure"
     },
     {
       "examId": "doctorate:1404:unknown:920A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+      "kind": "unmapped_title",
+      "detail": "Structure"
     },
     {
       "examId": "doctorate:1405:unknown:720A",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx",
-      "kind": "missing_ranges",
-      "detail": "هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد"
+      "kind": "unmapped_title",
+      "detail": "Structure"
     },
     {
       "examId": "doctorate:unknown:unknown:UNKNOWN",
@@ -1846,9 +1907,14 @@
       "examId": "doctorate:1398:unknown:801C",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
       "controlCode": "801C",
-      "declared": null,
+      "declared": 30,
       "keys": 0,
-      "missingRuns": [],
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 30
+        }
+      ],
       "hasKeyTable": false
     },
     {
@@ -1962,6 +2028,20 @@
       "hasKeyTable": false
     },
     {
+      "examId": "doctorate:1400:unknown:551C",
+      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "controlCode": "551C",
+      "declared": 30,
+      "keys": 0,
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 30
+        }
+      ],
+      "hasKeyTable": false
+    },
+    {
       "examId": "doctorate:1401:2162:1250",
       "sourcePath": "docs/exam-ocr/2162/2162-1401.docx",
       "controlCode": "1250",
@@ -2003,12 +2083,17 @@
       "hasKeyTable": false
     },
     {
-      "examId": "doctorate:1401:unknown:UNKNOWN",
+      "examId": "doctorate:1401:unknown:151",
       "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
-      "controlCode": "UNKNOWN",
-      "declared": null,
+      "controlCode": "151",
+      "declared": 30,
       "keys": 0,
-      "missingRuns": [],
+      "missingRuns": [
+        {
+          "start": 1,
+          "end": 30
+        }
+      ],
       "hasKeyTable": false
     },
     {
@@ -2313,15 +2398,6 @@
       "examId": "doctorate:unknown:2162:820",
       "sourcePath": "konkor/phd/Management_PhD_1404.docx",
       "controlCode": "820",
-      "declared": null,
-      "keys": 0,
-      "missingRuns": [],
-      "hasKeyTable": false
-    },
-    {
-      "examId": "doctorate:unknown:unknown:551C",
-      "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
-      "controlCode": "551C",
       "declared": null,
       "keys": 0,
       "missingRuns": [],

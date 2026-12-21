@@ -30,6 +30,7 @@ import {
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../src/data/phdExamArchiveDocx';
 import { PHD_TOURISM_2170_DOCX_QUESTIONS } from '../../src/data/phdTourism2170Docx';
 import { PHD_2107_DOCX_QUESTIONS } from '../../src/data/phd2107Docx';
+import { PHD_ENGLISH_DOCX_QUESTIONS } from '../../src/data/phdEnglishDocx';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import {
   REGISTRY_DEBT_BASELINE_PATH,
@@ -86,6 +87,7 @@ const phdArchiveIds = new Set(
     ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
     ...PHD_TOURISM_2170_DOCX_QUESTIONS,
     ...PHD_2107_DOCX_QUESTIONS,
+    ...PHD_ENGLISH_DOCX_QUESTIONS,
   ].map((question) => String(question.id)),
 );
 const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
@@ -103,10 +105,13 @@ const docxIds = new Set(
     ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
     ...PHD_TOURISM_2170_DOCX_QUESTIONS,
     ...PHD_2107_DOCX_QUESTIONS,
+    ...PHD_ENGLISH_DOCX_QUESTIONS,
   ].map((q) => String(q.id)),
 );
 const unkeyedDocxIds = new Set(
-  [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS].map((q) => String(q.id)),
+  [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS, ...PHD_ENGLISH_DOCX_QUESTIONS].map(
+    (q) => String(q.id),
+  ),
 );
 for (const question of YEARLY_KONKOR_QUESTIONS) {
   const id = String(question.id);
@@ -180,6 +185,10 @@ for (const record of registry.records) {
   }
   const phdDate = /^q\.phd\d+\.(\d{4})\./.exec(record.questionId);
   if (phdDate && Number(phdDate[1]) !== record.examYear) {
+    violation(`identity:id_year_mismatch:${record.questionId}`);
+  }
+  const phdEnglishDate = /^q\.phdeng\.(\d{4})\./.exec(record.questionId);
+  if (phdEnglishDate && Number(phdEnglishDate[1]) !== record.examYear) {
     violation(`identity:id_year_mismatch:${record.questionId}`);
   }
   if (record.examYear < registry.policy.yearMin || record.examYear > registry.policy.yearMax) {

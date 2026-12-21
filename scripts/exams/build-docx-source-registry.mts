@@ -34,6 +34,9 @@ export interface SectionRange {
   courseSectionCandidates: string[];
   questionStart: number;
   questionEnd: number;
+  /** شمارهٔ چاپی سربرگ بخش (مثل «Questions 131–138») وقتی بازهٔ درس به شمارهٔ محلی ۱..N نرمال شده است. */
+  printedQuestionStart?: number;
+  printedQuestionEnd?: number;
   declaredCount: number | null;
   computedCount: number;
   rawRowText: string;
@@ -70,6 +73,7 @@ export interface DocumentRecord {
   tableCount: number;
   examLevel: ExamLevel | null;
   examYear: number | null;
+  examYearEvidence: 'header_text' | 'filename_derived' | null;
   examSetCode: string | null;
   bookletControlCodes: string[];
   identityEvidence: string[];
@@ -97,6 +101,13 @@ const COURSE_RULES: { id: string; ruleId: string; test: RegExp }[] = [
   { id: 'production', ruleId: 'title.production', test: /تولید|عملیات/ },
   { id: 'management_theories', ruleId: 'title.management_theories', test: /تئوری|نظریه|مبانی\s*سازمان|مدیریت\s*استراتژیک|مدیریت\s*دولتی|رفتار\s*سازمانی/ },
   { id: 'economics', ruleId: 'title.economics', test: /اقتصاد/ },
+  { id: 'grammar', ruleId: 'title.grammar', test: /^grammar\b/i },
+  { id: 'vocabulary', ruleId: 'title.vocabulary', test: /^vocabulary\b/i },
+  {
+    id: 'reading_comprehension',
+    ruleId: 'title.reading_comprehension',
+    test: /^reading\s+comprehension\b/i,
+  },
 ];
 
 /**
@@ -171,18 +182,26 @@ function scheduleRows(block: DocxBlock): {
 }
 
 const CONTROL_CODE_CELL_RE = /^[A-Za-z]?\d{2,4}[A-Za-z]?$/;
+// کد کدرشته/مجموعه هرگز کد کنترل دفترچه نیست (۲۱۱۰ = گروه علوم انسانی در سربرگ زبان عمومی).
+const REJECTED_CONTROL_TOKENS = new Set(['2110', '2107', '2162', '2169', '2170']);
 
 /**
  * جدول هویت دفترچه: در فایل‌های Word تازه، شمارهٔ دفترچه و کد کنترل و تعداد سؤال در
  * «جدول هویت» بالای سند است، نه در پاراگراف. خواندن فقط از پاراگراف، کد کنترل را
  * UNKNOWN می‌گذاشت و سند را بی‌دلیل identity_conflict می‌کرد.
+ *
+ * در دفترچه‌های زبان عمومی ۱۴۰۰ و ۱۴۰۱ کل هویت در یک سلول متنی است: «کد دفترچه 551C»
+ * و «کد ۱۵۱». کد ۱۵۱ فقط وقتی کد کنترل است که برچسب کد داشته باشد، چهاررقمی خالص نباشد
+ * و در فهرست کدهای کدرشته رد شده نباشد؛ «کدرشته ۲۱۱۰» بدون فاصله با این الگو تطبیق نمی‌خورد.
  */
 function identityTableFacts(blocks: DocxBlock[]): {
   controls: Map<number, string>;
   declared: Map<number, number>;
+  printedStarts: Map<number, number>;
 } {
   const controls = new Map<number, string>();
   const declared = new Map<number, number>();
+  const printedStarts = new Map<number, number>();
   for (const block of blocks) {
     if (block.kind !== 'table') continue;
     let controlCol = -1;
@@ -199,15 +218,35 @@ function identityTableFacts(blocks: DocxBlock[]): {
       }
       // «کد دفترچه 551C» داخل سلول متنی (دفترچه‌های زبان ۱۴۰۰ و ۱۴۰۱ که جدول هویت ندارند)
       for (const cell of cells) {
-        const inline = cell.match(/کد\s*(?:کنترل|دفترچه)\s*[:：]?\s*([A-Za-z]?\d{2,4}[A-Za-z]?)/);
+        const inline =
+          cell.match(/کد\s*(?:کنترل|دفترچه)\s*[:：]?\s*([A-Za-z]?\d{2,4}[A-Za-z]?)/) ??
+          cell.match(/(?:^|[\s(])کد\s+([A-Za-z]?\d{2,4}[A-Za-z]?)(?=[\s)]|$)/);
         if (!inline) continue;
+        const candidate = inline[1].toUpperCase();
+        if (REJECTED_CONTROL_TOKENS.has(candidate) || /^\d{4}$/.test(candidate)) continue;
         const bookletMatch = cell.match(/دفترچه\s*شماره\s*[\(]?\s*(\d+)/);
         const number = bookletMatch ? Number(bookletMatch[1]) : 1;
-        if (!controls.has(number)) controls.set(number, inline[1].toUpperCase());
+        if (!controls.has(number)) controls.set(number, candidate);
+      }
+      const rangeMatch = cells
+        .map((cell) => cell.match(/سؤالات?\s*(\d{2,4})\s*تا\s*(\d{2,4})(?:\s*\(?([^)]*?)\)?)?/))
+        .find((match): match is RegExpMatchArray => match !== null);
+      if (rangeMatch) {
+        const number = controlCol >= 0 && bookletCol >= 0
+          ? Number((cells[bookletCol] ?? '').match(/(\d+)/)?.[1] ?? controls.size + 1)
+          : 1;
+        const from = Number(rangeMatch[1]);
+        const to = Number(rangeMatch[2]);
+        if (to >= from) {
+          if (!printedStarts.has(number)) printedStarts.set(number, from);
+          const explicit = rangeMatch[3]?.match(/(\d+)\s*سؤال/);
+          const count = explicit ? Number(explicit[1]) : to - from + 1;
+          if (!declared.has(number)) declared.set(number, count);
+        }
       }
       if (controlCol < 0) continue;
       const control = (cells[controlCol] ?? '').toUpperCase();
-      if (!CONTROL_CODE_CELL_RE.test(control)) continue;
+      if (!CONTROL_CODE_CELL_RE.test(control) || REJECTED_CONTROL_TOKENS.has(control)) continue;
       const bookletMatch = bookletCol >= 0 ? (cells[bookletCol] ?? '').match(/(\d+)/) : null;
       const number = bookletMatch ? Number(bookletMatch[1]) : controls.size + 1;
       if (!controls.has(number)) controls.set(number, control);
@@ -217,13 +256,15 @@ function identityTableFacts(blocks: DocxBlock[]): {
       }
     }
   }
-  return { controls, declared };
+  return { controls, declared, printedStarts };
 }
 
 const KEY_HEADER_RE = /^کلید\s*(اولیه)?\s*(سؤالات|پاسخ)/;
 const KEY_GROUP_RE = /کلید\s*دفترچه/;
 const BOOKLET_MENTION_RE = /دفترچه\s*شماره\s*(\d+)/;
 const SECTION_RANGE_RE = /بخش\s+\S+.*?\(?سؤالات?\s*(\d+)\s*تا\s*(\d+)\)?/;
+// سربرگ بخش دفترچه‌های زبان عمومی: «PART A: Grammar (Questions 131–138)»
+const PART_RANGE_RE = /^PART\s+([A-Z])\s*[:：]\s*(.+?)\s*\(Questions\s+(\d+)\s*[–-]\s*(\d+)\)$/;
 
 const sha256 = (buffer: Buffer): string => createHash('sha256').update(buffer).digest('hex');
 
@@ -275,7 +316,9 @@ function parseDocument(sourcePath: string): ParsedDocument {
       ? 'doctorate'
       : null;
   const yearMatch = identityText.match(/سال\s*(\d{4})/);
-  const examYear = yearMatch ? Number(yearMatch[1]) : null;
+  let examYear: number | null = yearMatch ? Number(yearMatch[1]) : null;
+  let examYearEvidence: DocumentRecord['examYearEvidence'] = yearMatch ? 'header_text' : null;
+  const isGeneralEnglishDoc = /زبان\s*انگلیسی\s*[-–—]?\s*عمومی/.test(identityText);
   const setMatch = headerFlat.match(/کد\s*(?:مجموعه\s*امتحانی\s*)?[\(]?(\d{3,4})[\)]?/);
   const examSetCode = setMatch ? setMatch[1] : null;
 
@@ -304,6 +347,23 @@ function parseDocument(sourcePath: string): ParsedDocument {
   if (bookletMap.size === 0) {
     // هیچ کد کنترلی خوانده نشد؛ هویت ناقص است و حدس زده نمی‌شود.
     bookletMap.set(1, 'UNKNOWN');
+  }
+
+  // استثنای صریح و مستند: دفترچه‌های زبان عمومی ۱۴۰۰ سال را در سربرگ ندارند. سال فقط
+  // وقتی از نام فایل گرفته می‌شود که فایل زبان عمومی باشد و کد کنترل نام فایل دقیقاً با
+  // کد کنترل سربرگ یکی باشد؛ در غیر این صورت سال null می‌ماند و سند identity_conflict است.
+  if (examYear === null && isGeneralEnglishDoc) {
+    const filenameMatch = path.basename(sourcePath).match(/Omoumi_(\d{4})_([A-Za-z0-9]+)\.docx$/);
+    const controls = [...bookletMap.values()];
+    if (
+      filenameMatch &&
+      controls.length === 1 &&
+      controls[0] !== 'UNKNOWN' &&
+      filenameMatch[2].toUpperCase() === controls[0]
+    ) {
+      examYear = Number(filenameMatch[1]);
+      examYearEvidence = 'filename_derived';
+    }
   }
 
   const issues: string[] = [];
@@ -382,6 +442,39 @@ function parseDocument(sourcePath: string): ParsedDocument {
         text.match(/تعداد\s*(?:کل\s*)?سؤالات?\s*[:：]?\s*(\d{2,3})/) ?? text.match(/[-–—]\s*(\d{2,3})\s*سؤال/);
       if (countMatch && currentBooklet) {
         declaredByBooklet.set(currentBooklet, Number(countMatch[1]));
+      }
+      const partHeading = text.match(PART_RANGE_RE);
+      if (partHeading && currentBooklet) {
+        const printedFrom = Number(partHeading[3]);
+        const printedTo = Number(partHeading[4]);
+        // فقط وقتی دفترچه بازهٔ چاپی مستقل (مثل ۱۳۱ تا ۱۶۰) اعلام کرده است، شمارهٔ درس
+        // به محلی ۱..N نرمال می‌شود؛ وگرنه شمارهٔ سربرگ همان شمارهٔ درس است.
+        const declaredPrintedStart = tableFacts.printedStarts.get(currentBooklet);
+        const from = declaredPrintedStart !== undefined ? printedFrom - declaredPrintedStart + 1 : printedFrom;
+        const to = declaredPrintedStart !== undefined ? printedTo - declaredPrintedStart + 1 : printedTo;
+        if (to >= from) {
+          const title = partHeading[2].trim();
+          const mapped = mapSectionTitle(title);
+          pushRange(headingRangesByBooklet, currentBooklet, {
+            sectionOrdinal: (headingRangesByBooklet.get(currentBooklet)?.length ?? 0) + 1,
+            sectionTitleRaw: title,
+            courseSectionId: mapped.courseId,
+            courseSectionCandidates: mapped.candidates,
+            questionStart: from,
+            questionEnd: to,
+            ...(declaredPrintedStart !== undefined
+              ? { printedQuestionStart: printedFrom, printedQuestionEnd: printedTo }
+              : {}),
+            declaredCount: to - from + 1,
+            computedCount: to - from + 1,
+            rawRowText: text.slice(0, 300),
+            evidenceKind: 'section_heading',
+            sourceBlockIndex: blockIndex,
+            confidence: 0.9,
+            validationStatus: mapped.candidates.length > 1 ? 'multi_subject_range' : mapped.courseId ? 'valid' : 'unmapped_title',
+          });
+        }
+        return;
       }
       const heading = text.match(SECTION_RANGE_RE);
       if (heading && currentBooklet) {
@@ -564,6 +657,7 @@ function parseDocument(sourcePath: string): ParsedDocument {
     tableCount: tables.length,
     examLevel,
     examYear,
+    examYearEvidence,
     examSetCode,
     bookletControlCodes: [...bookletMap.values()].sort(),
     identityEvidence,
@@ -700,7 +794,7 @@ function main(): void {
     generatedAt: GENERATED_AT,
     toolVersion: TOOL_VERSION,
     policy:
-      'هویت و بازه‌ها فقط از متن و جدول داخل فایل Word خوانده می‌شود؛ نام فایل شاهد هویت نیست. هیچ PDF یا OCR در این مسیر استفاده نشده است.',
+      'هویت و بازه‌ها فقط از متن و جدول داخل فایل Word خوانده می‌شود؛ نام فایل شاهد هویت نیست. استثنای صریح: سال دفترچه‌های زبان عمومی ۱۴۰۰ در سربرگ نیست و فقط وقتی از نام فایل خوانده می‌شود (examYearEvidence = filename_derived) که کد کنترل نام فایل دقیقاً با کد کنترل سربرگ یکی باشد. هیچ PDF یا OCR در این مسیر استفاده نشده است.',
     sourceCount: parsed.length,
     documents: parsed.map(({ record }) => record),
     duplicates,
@@ -733,6 +827,7 @@ function main(): void {
       sourcePath: record.sourcePath,
       level: record.examLevel,
       year: record.examYear,
+      yearEvidence: record.examYearEvidence,
       setCode: record.examSetCode,
       controls: record.bookletControlCodes,
       confidence: record.identityConfidence,
@@ -792,7 +887,7 @@ function main(): void {
     '',
     `**تاریخ:** ${GENERATED_AT} · **ابزار:** \`scripts/exams/build-docx-source-registry.mts\` · **داده:** \`content/exam-sources/docx-manifest.json\``,
     '',
-    'همهٔ اعداد این گزارش از فایل‌های tracked مشتق شده‌اند. هیچ PDF باز نشده و هیچ OCR جدیدی اجرا نشده است. هویت از سربرگ داخل سند خوانده می‌شود، نه از نام فایل.',
+    'همهٔ اعداد این گزارش از فایل‌های tracked مشتق شده‌اند. هیچ PDF باز نشده و هیچ OCR جدیدی اجرا نشده است. هویت از سربرگ داخل سند خوانده می‌شود، نه از نام فایل؛ تنها استثنای مستند، سال دفترچه‌های زبان عمومی ۱۴۰۰ است که در سربرگ نیست و با هم‌خوانی کد کنترل از نام فایل گرفته می‌شود (`examYearEvidence = filename_derived`).',
     '',
     '## ۱. خلاصه',
     '',

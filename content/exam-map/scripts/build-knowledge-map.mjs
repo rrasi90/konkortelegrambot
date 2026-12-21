@@ -40,6 +40,7 @@ const EXAM_KEYS = {
   'sanjesh/bachelor/daneshjo-moallem-1404': 'daneshjo-moallem1404',
   'sanjesh/master/1142-management': 'master1142',
   'sanjesh/doctorate/2107-management-legacy': 'phd2107',
+  'sanjesh/doctorate/english-general': 'phdEnglish',
   'sanjesh/doctorate/2162-management': 'phd2162',
   'sanjesh/doctorate/2169-entrepreneurship-tech': 'phd2169',
   'sanjesh/doctorate/2170-tourism': 'phd2170',
@@ -93,6 +94,11 @@ const SECTION_ID_MAP = {
   },
   'collection.phd-msrt.2162': {
     english: 'lesson.phd2162.b1.c1',
+  },
+  'collection.phd-msrt.english-general': {
+    grammar: 'lesson.phdEnglish.s1',
+    vocabulary: 'lesson.phdEnglish.s2',
+    reading_comprehension: 'lesson.phdEnglish.s3',
   },
 };
 
@@ -183,6 +189,41 @@ const examDocs = examFiles().map((file) => {
   };
 });
 
+const collectionMetaById = new Map(
+  examDocs
+    .filter((doc) => String(doc.data.id).startsWith('collection.'))
+    .map((doc) => [
+      doc.data.id,
+      {
+        scopeId: doc.data.id,
+        authorityId: doc.data.authorityId ?? null,
+        familyId: doc.data.familyId ?? doc.data.id,
+        levelId: doc.data.levelId ?? null,
+        titleFa: doc.data.titleFa ?? doc.data.id,
+        officialCode: doc.data.officialCode ?? null,
+        bookletControlCodes: doc.data.bookletControlCodes ?? [],
+      },
+    ])
+);
+
+// Collections that declare booklet control codes but have no official set code
+// (for example the independent general-English doctorate booklets) are resolved
+// only from an explicit exam-map declaration, never by guessing a set code.
+const COLLECTION_BY_LEVEL_CONTROL = new Map();
+for (const doc of examDocs) {
+  if (!String(doc.data.id).startsWith('collection.')) continue;
+  const level = String(doc.data.levelId ?? '').replace(/^level\./, '');
+  if (!level) continue;
+  for (const control of doc.data.bookletControlCodes ?? []) {
+    const key = `${level}|${control}`;
+    const existing = COLLECTION_BY_LEVEL_CONTROL.get(key);
+    if (existing && existing !== doc.data.id) {
+      throw new Error(`booklet control code ${control} is declared by both ${existing} and ${doc.data.id}`);
+    }
+    COLLECTION_BY_LEVEL_CONTROL.set(key, doc.data.id);
+  }
+}
+
 const ranges = readJson('content/exam-sources/exam-section-ranges.json');
 const booklets = ranges.booklets || [];
 
@@ -241,6 +282,8 @@ for (const doc of examDocs) {
         id: `lesson.${key}.s${index + 1}`,
         kind: 'subject',
         titleFa: component.titleFa,
+        aliases: component.aliases ?? [],
+        topicGroupId: component.topicGroupId,
         sourceEntityId: component.id,
         parentId: exam.id,
         officialMeta: {
@@ -542,8 +585,10 @@ const TOPIC_RULES = [
 const TOPIC_TITLE_BY_ID = new Map(TOPIC_RULES.map((rule) => [rule.id, rule.titleFa]));
 const lessonDraftById = new Map(lessons.map((lesson) => [lesson.id, lesson]));
 for (const lesson of lessons) {
-  let groupId = null;
+  let groupId =
+    lesson.topicGroupId && TOPIC_TITLE_BY_ID.has(lesson.topicGroupId) ? lesson.topicGroupId : null;
   if (lesson.kind === 'bundle' && (lesson.componentLessonIds || []).length > 0) {
+    groupId = null;
     const childGroups = new Set(
       lesson.componentLessonIds.map((id) => lessonDraftById.get(id)?.topicGroupId).filter(Boolean)
     );
@@ -992,22 +1037,6 @@ function matchSection(section, collectionId) {
   };
 }
 
-const collectionMetaById = new Map(
-  examDocs
-    .filter((doc) => String(doc.data.id).startsWith('collection.'))
-    .map((doc) => [
-      doc.data.id,
-      {
-        scopeId: doc.data.id,
-        authorityId: doc.data.authorityId ?? null,
-        familyId: doc.data.familyId ?? doc.data.id,
-        levelId: doc.data.levelId ?? null,
-        titleFa: doc.data.titleFa ?? doc.data.id,
-        officialCode: doc.data.officialCode ?? null,
-      },
-    ])
-);
-
 const provenanceOf = (record) => ({
   registrySourceKind: record.source?.kind ?? null,
   registrySourceGrade: record.source?.grade ?? null,
@@ -1037,6 +1066,15 @@ for (const record of records) {
     questionNumber = Number(idMatch[4]);
     identitySource = 'question_id_pattern';
   }
+  const phdEngMatch = String(record.questionId).match(/^q\.phdeng\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/);
+  if (phdEngMatch) {
+    level = 'doctorate';
+    setCode = null;
+    year = Number(phdEngMatch[1]);
+    control = phdEngMatch[2];
+    questionNumber = Number(phdEngMatch[3]);
+    identitySource = 'question_id_pattern';
+  }
 
   if (!setCode && control && control !== 'UNKNOWN' && year !== null) {
     const loose = bookletByLooseKey.get(`${level}|${year}|${control}`) || [];
@@ -1061,6 +1099,7 @@ for (const record of records) {
   let collectionId = null;
   let collectionResolution = 'unresolved';
   let collectionReason = null;
+  let editionCode = setCode;
   if (setCode) {
     collectionId = COLLECTION_BY_LEVEL_SET.get(`${level}|${setCode}`) ?? null;
     if (collectionId) {
@@ -1074,9 +1113,10 @@ for (const record of records) {
       collectionReason = setCode === '2120' ? 'unknown_set_code_2120' : `unknown_set_code_${setCode}`;
     }
   } else {
-    // A collection whose exam-map selector owns this exact questionId prefix and
-    // is the only collection for that level: the collection is known, but the
-    // booklet identity is still missing, so no lesson is guessed.
+    // A collection whose exam-map selector owns this exact questionId prefix or
+    // whose exam-map explicitly declares this booklet control code: the collection
+    // is known without inventing a set code, and the edition uses the collection's
+    // internal officialCode.
     const prefixCollections = examDocs
       .filter(
         (doc) =>
@@ -1088,13 +1128,22 @@ for (const record of records) {
           doc.data.levelId === `level.${level}` &&
           String(record.questionId).startsWith(doc.data.questionBank.registrySelector.questionIdPrefix)
       );
-    const sameLevelCollections = examDocs.filter(
-      (doc) => String(doc.data.id).startsWith('collection.') && doc.data.levelId === `level.${level}`
-    );
-    if (prefixCollections.length === 1 && sameLevelCollections.length === 1) {
+    const prefixCollectionIds = new Set(prefixCollections.map((doc) => doc.data.id));
+    const controlCollection =
+      control && control !== 'UNKNOWN'
+        ? COLLECTION_BY_LEVEL_CONTROL.get(`${level}|${control}`) ?? null
+        : null;
+    if (
+      controlCollection &&
+      (prefixCollections.length === 0 || prefixCollectionIds.has(controlCollection))
+    ) {
+      collectionId = controlCollection;
+      editionCode = collectionMetaById.get(collectionId)?.officialCode ?? null;
+      collectionResolution = 'booklet_control_code';
+    } else if (prefixCollections.length === 1) {
       const matched = prefixCollections[0];
-      setCode = String(matched.data.officialCode);
       collectionId = matched.data.id;
+      editionCode = String(matched.data.officialCode);
       collectionResolution = 'collection_selector_prefix';
       identitySource = 'collection_selector_prefix';
     } else {
@@ -1135,7 +1184,7 @@ for (const record of records) {
   }
 
   const meta = collectionMetaById.get(collectionId) ?? {};
-  const examEditionId = setCode && year !== null ? `edition.${level}.${setCode}.${year}` : null;
+  const examEditionId = editionCode && year !== null ? `edition.${level}.${editionCode}.${year}` : null;
   const unresolvedLesson = (placementStatus, extra = {}) => ({
     ...base,
     provenance,
@@ -1187,7 +1236,7 @@ for (const record of records) {
   }
 
   const booklet = picked.booklet;
-  const bookletId = `booklet.${level}.${setCode}.${year}.${booklet.bookletNumber}.${control}`;
+  const bookletId = `booklet.${level}.${editionCode}.${year}.${booklet.bookletNumber}.${control}`;
   const sections = booklet.sections || [];
   if (sections.length === 0) {
     placementRecords.push(
@@ -1332,8 +1381,25 @@ for (const doc of docxManifest.documents || []) {
   const level = doc.examLevel || null;
   const setCode = doc.examSetCode ? String(doc.examSetCode) : null;
   const year = doc.examYear || null;
-  const collectionId = level && setCode && year ? COLLECTION_BY_LEVEL_SET.get(`${level}|${setCode}`) ?? null : null;
-  const editionId = collectionId && year ? `edition.${level}.${setCode}.${year}` : null;
+  let collectionId =
+    level && setCode && year ? COLLECTION_BY_LEVEL_SET.get(`${level}|${setCode}`) ?? null : null;
+  let editionCode = setCode;
+  if (!collectionId && level && year && !setCode) {
+    const controls = (doc.bookletControlCodes || []).filter((code) => code && code !== 'UNKNOWN');
+    const matched = [
+      ...new Set(
+        controls
+          .map((code) => COLLECTION_BY_LEVEL_CONTROL.get(`${level}|${code}`) ?? null)
+          .filter(Boolean)
+      ),
+    ];
+    if (matched.length === 1) {
+      collectionId = matched[0];
+      editionCode = collectionMetaById.get(collectionId)?.officialCode ?? null;
+    }
+  }
+  const editionId =
+    collectionId && year && editionCode ? `edition.${level}.${editionCode}.${year}` : null;
   let unresolvedReason = null;
   if (!editionId) {
     if (!level || !year) unresolvedReason = 'identity_missing_level_or_year';
@@ -1428,19 +1494,31 @@ const trackedSourceFiles = sourceFiles.filter((file) => TRACKED_FILES.has(file.p
 sourceFiles.length = 0;
 sourceFiles.push(...trackedSourceFiles);
 
+const resolveBookletCollection = (booklet) => {
+  if (!booklet.examLevel || !booklet.examYear) return null;
+  if (booklet.set) {
+    const collectionId = COLLECTION_BY_LEVEL_SET.get(`${booklet.examLevel}|${booklet.set}`) ?? null;
+    return collectionId ? { collectionId, editionCode: booklet.set } : null;
+  }
+  if (!booklet.control || booklet.control === 'UNKNOWN') return null;
+  const collectionId = COLLECTION_BY_LEVEL_CONTROL.get(`${booklet.examLevel}|${booklet.control}`) ?? null;
+  if (!collectionId) return null;
+  const editionCode = collectionMetaById.get(collectionId)?.officialCode ?? null;
+  return editionCode ? { collectionId, editionCode } : null;
+};
+
 const editionGroups = new Map();
 for (const booklet of normalizedBooklets) {
-  if (!booklet.examYear || !booklet.set) continue;
-  const collectionId = COLLECTION_BY_LEVEL_SET.get(`${booklet.examLevel}|${booklet.set}`);
-  if (!collectionId) continue;
-  const editionId = `edition.${booklet.examLevel}.${booklet.set}.${booklet.examYear}`;
+  const resolved = resolveBookletCollection(booklet);
+  if (!resolved) continue;
+  const editionId = `edition.${booklet.examLevel}.${resolved.editionCode}.${booklet.examYear}`;
   if (!editionGroups.has(editionId)) {
     editionGroups.set(editionId, {
       editionId,
       level: booklet.examLevel,
-      setCode: booklet.set,
+      setCode: resolved.editionCode,
       year: booklet.examYear,
-      collectionId,
+      collectionId: resolved.collectionId,
       booklets: [],
     });
   }
@@ -1926,6 +2004,7 @@ const SHORT_SCOPE_TITLES = {
   'collection.phd-msrt.2170': 'دکتری گردشگری (۲۱۷۰)',
   'collection.phd-msrt.2169': 'دکتری کارآفرینی و فناوری (۲۱۶۹)',
   'collection.phd-msrt.2107': 'دکتری مدیریت تاریخی (۲۱۰۷)',
+  'collection.phd-msrt.english-general': 'دکتری زبان عمومی (۱۳۹۸ تا ۱۴۰۱)',
   'family.master-medical': 'کارشناسی ارشد علوم پزشکی',
   'family.phd-medical': 'دکتری علوم پزشکی',
   'exam.sanjesh.sarasi.1404': 'کارشناسی سراسری ۱۴۰۴',
@@ -1938,6 +2017,7 @@ const SCOPE_DISPLAY_ORDER = [
   'collection.phd-msrt.2170',
   'collection.phd-msrt.2169',
   'collection.phd-msrt.2107',
+  'collection.phd-msrt.english-general',
   'family.master-medical',
   'family.phd-medical',
   'exam.sanjesh.sarasi.1404',

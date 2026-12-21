@@ -1,8 +1,8 @@
 {
   "schema": "canonical-question-registry-debt-baseline-v1",
-  "generatedAt": "2026-12-21T00:41:29.309Z",
+  "generatedAt": "2026-12-21T02:44:43.757Z",
   "counts": {
-    "partial": 885,
+    "partial": 975,
     "blocked": 508,
     "unknown": 0
   },
@@ -6884,6 +6884,456 @@
     },
     {
       "questionId": "q.phd2170.1405.623A.9",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.1",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.10",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.11",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.12",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.13",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.14",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.15",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.16",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.17",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.18",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.19",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.2",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.20",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.21",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.22",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.23",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.24",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.25",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.26",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.27",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.28",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.29",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.3",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.30",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.4",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.5",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.6",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.7",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.8",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1398.801C.9",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.1",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.10",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.11",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.12",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.13",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.14",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.15",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.16",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.17",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.18",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.19",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.2",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.20",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.21",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.22",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.23",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.24",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.25",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.26",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.27",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.28",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.29",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.3",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.30",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.4",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.5",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.6",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.7",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.8",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1400.551C.9",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.1",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.10",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.11",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.12",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.13",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.14",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.15",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.16",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.17",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.18",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.19",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.2",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.20",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.21",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.22",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.23",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.24",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.25",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.26",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.27",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.28",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.29",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.3",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.30",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.4",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.5",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.6",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.7",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.8",
+      "status": "partial",
+      "reason": "missing_answer_key"
+    },
+    {
+      "questionId": "q.phdeng.1401.151.9",
       "status": "partial",
       "reason": "missing_answer_key"
     },

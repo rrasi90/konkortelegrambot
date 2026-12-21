@@ -16,6 +16,7 @@ import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from './yearlyKonkorE
 import { YEARLY_PHD_BOOKLETS } from './phdKonkorBooklets';
 import { PHD_TOURISM_2170_BOOKLETS } from './phdTourism2170Docx';
 import { PHD_2107_BOOKLETS } from './phd2107Docx';
+import { PHD_ENGLISH_BOOKLETS } from './phdEnglishDocx';
 import { INITIAL_QUESTION_BANK, mergeQuestionsUnique } from './konkorData';
 
 export type ExamLevel = 'ارشد' | 'دکتری';
@@ -127,16 +128,22 @@ export function getDoctorateCoverage(): CoverageReport {
   // مخرج فقط مدخل‌های رسمی دفترچه است؛ سؤال‌های تألییدی/منتخب بدون شمارهٔ دفترچه در این کسر نمی‌آیند.
   const bookletQuestions = doctorateQuestions.filter((q) => typeof q.bookletQuestionNumber === 'number');
 
-  const allPhdBooklets = [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS, ...PHD_2107_BOOKLETS];
+  const allPhdBooklets = [
+    ...YEARLY_PHD_BOOKLETS,
+    ...PHD_TOURISM_2170_BOOKLETS,
+    ...PHD_2107_BOOKLETS,
+    ...PHD_ENGLISH_BOOKLETS,
+  ];
   const byYearMap = new Map<number, { declared: number; available: number; declaredVerified: boolean }>();
   const registeredSetsByYear = new Map<number, Set<string>>();
   for (const booklet of allPhdBooklets) {
     const row = byYearMap.get(booklet.year) ?? { declared: 0, available: 0, declaredVerified: true };
-    row.declared += booklet.totalQuestionsInBooklet;
+    row.declared += booklet.totalQuestionsInBooklet ?? 0;
     row.declaredVerified = row.declaredVerified && booklet.declaredVerified === true;
     byYearMap.set(booklet.year, row);
     const sets = registeredSetsByYear.get(booklet.year) ?? new Set<string>();
-    sets.add(String(booklet.examSetCode));
+    // دفترچه‌های زبان عمومی دکتری examSetCode ندارند؛ با برچسب داخلی ENG ثبت می‌شوند.
+    sets.add(booklet.examSetCode == null ? 'ENG' : String(booklet.examSetCode));
     registeredSetsByYear.set(booklet.year, sets);
   }
   const byYear: CoverageYearRow[] = [...byYearMap.entries()]
@@ -146,7 +153,17 @@ export function getDoctorateCoverage(): CoverageReport {
       const registeredSets = registeredSetsByYear.get(year) ?? new Set<string>();
       const available = bookletQuestions.filter((q) => {
         const n = q.bookletQuestionNumber ?? 0;
-        const setMatch = /^q\.phd(\d{4})\./.exec(String(q.id));
+        const id = String(q.id);
+        const englishMatch = /^q\.phdeng\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/.exec(id);
+        if (englishMatch) {
+          return (
+            q.examYear === year &&
+            n >= 1 &&
+            n <= row.declared &&
+            registeredSets.has('ENG')
+          );
+        }
+        const setMatch = /^q\.phd(\d{4})\./.exec(id);
         const setCode = setMatch?.[1] ?? null;
         return (
           q.examYear === year &&
@@ -188,7 +205,7 @@ export function getDoctorateCoverage(): CoverageReport {
     byYear,
     hasBooklets: allPhdBooklets.length > 0,
     note:
-      'مخرج دکتری فقط دفترچه‌های ثبت‌شدهٔ رجیستر است (۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲، چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴، گردشگری ۲۱۷۰ سال‌های ۱۳۹۶ تا ۱۴۰۵ و کارنامهٔ تاریخی ۲۱۰۷ سال ۱۳۹۵) ' +
+      'مخرج دکتری فقط دفترچه‌های ثبت‌شدهٔ رجیستر است (۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲، چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴، گردشگری ۲۱۷۰ سال‌های ۱۳۹۶ تا ۱۴۰۵، کارنامهٔ تاریخی ۲۱۰۷ سال ۱۳۹۵ و زبان عمومی دکتری ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱) ' +
       'و شامل هستهٔ ۲۱۶۲ سال‌های ۱۳۹۶ تا ۱۴۰۲، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳ و ۲۱۱۵ نیست؛ ' +
       `بنابراین درصد (${percentOf(bookletAttached, declared)}٪) پوششِ همین موجودی جزئی است، نه پوشش کامل ده‌سالهٔ دکتری (سند پوشش §۸). ` +
       `عدد available کل سؤال‌های دکتری بانک (شامل ۱۴۰۵ و تألییدی‌ها) است و در این کسر نیست.`,

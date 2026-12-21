@@ -24,6 +24,7 @@ import { EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../data/examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../data/phdExamArchiveDocx';
 import { PHD_TOURISM_2170_DOCX_QUESTIONS } from '../../data/phdTourism2170Docx';
 import { PHD_2107_DOCX_QUESTIONS } from '../../data/phd2107Docx';
+import { PHD_ENGLISH_DOCX_QUESTIONS } from '../../data/phdEnglishDocx';
 import { buildCanonicalRegistry, registryEssence } from '../../../scripts/exams/lib/canonical-registry.mts';
 import debtBaseline from '../../../content/exam-key-evidence/canonical-registry-debt-baseline.json';
 
@@ -32,10 +33,17 @@ const recordsById = new Map(registry.records.map((record) => [record.questionId,
 const keyRows = CLIENT_BANK_ANSWER_KEYS.filter((key) => !key.id.startsWith('sec.'));
 const keyIds = new Set(keyRows.map((key) => key.id));
 const phdArchiveIds = new Set(
-  [...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS].map((question) => String(question.id)),
+  [
+    ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+    ...PHD_2107_DOCX_QUESTIONS,
+    ...PHD_ENGLISH_DOCX_QUESTIONS,
+  ].map((question) => String(question.id)),
 );
 const unkeyedDocxIds = new Set(
-  [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS].map((question) => String(question.id)),
+  [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS, ...PHD_ENGLISH_DOCX_QUESTIONS].map(
+    (question) => String(question.id),
+  ),
 );
 const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
 const docxIds = new Set(
@@ -44,6 +52,7 @@ const docxIds = new Set(
     ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
     ...PHD_TOURISM_2170_DOCX_QUESTIONS,
     ...PHD_2107_DOCX_QUESTIONS,
+    ...PHD_ENGLISH_DOCX_QUESTIONS,
   ].map((question) => String(question.id)),
 );
 const policy = { yearMin: CANONICAL_REGISTRY_YEAR_MIN, yearMax: CANONICAL_REGISTRY_YEAR_MAX };
@@ -129,15 +138,16 @@ describe('canonical registry file', () => {
   it('شمارش وضعیت‌ها با snapshot محتوا می‌خواند', () => {
     expect(registry.counts.byStatus).toEqual({
       verified: 5761,
-      // ۵۰ رکورد partial پیشین + ۷۶۰ سؤال گردشگری ۲۱۷۰ + ۷۵ سؤال مدیریت ۲۱۰۷ بدون کلید رسمی.
-      partial: 885,
+      // ۵۰ رکورد partial پیشین + ۷۶۰ سؤال گردشگری ۲۱۷۰ + ۷۵ سؤال مدیریت ۲۱۰۷ + ۹۰ سؤال
+      // زبان انگلیسی عمومی (۱۳۹۸، ۱۴۰۰ و ۱۴۰۱) بدون کلید رسمی.
+      partial: 975,
       authored: 377,
       // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
       // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند.
       blocked: 508,
       unknown: 0,
     });
-    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 2674, unknown: 377 });
+    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 2764, unknown: 377 });
   });
 
   it('هر رکورد نسخهٔ یکتا و معتبر دارد', () => {
@@ -243,9 +253,9 @@ describe('debt ratchet', () => {
       .map((entry) => entry.questionId)
       .sort();
     expect(currentDebt).toEqual(baselineIds);
-    // ۸۸۵ partial (۵۰ پیشین + ۷۶۰ گردشگری ۲۱۷۰ + ۷۵ مدیریت ۲۱۰۷) + ۵۰۸ blocked؛
+    // ۹۷۵ partial (۵۰ پیشین + ۷۶۰ گردشگری ۲۱۷۰ + ۷۵ مدیریت ۲۱۰۷ + ۹۰ زبان عمومی) + ۵۰۸ blocked؛
     // ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
-    expect(currentDebt).toHaveLength(1393);
+    expect(currentDebt).toHaveLength(1483);
   });
 });
 

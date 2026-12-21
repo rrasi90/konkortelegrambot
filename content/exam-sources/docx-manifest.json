@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-06",
   "toolVersion": "docx-source-registry/1.0.0",
-  "policy": "هویت و بازه‌ها فقط از متن و جدول داخل فایل Word خوانده می‌شود؛ نام فایل شاهد هویت نیست. هیچ PDF یا OCR در این مسیر استفاده نشده است.",
+  "policy": "هویت و بازه‌ها فقط از متن و جدول داخل فایل Word خوانده می‌شود؛ نام فایل شاهد هویت نیست. استثنای صریح: سال دفترچه‌های زبان عمومی ۱۴۰۰ در سربرگ نیست و فقط وقتی از نام فایل خوانده می‌شود (examYearEvidence = filename_derived) که کد کنترل نام فایل دقیقاً با کد کنترل سربرگ یکی باشد. هیچ PDF یا OCR در این مسیر استفاده نشده است.",
   "sourceCount": 79,
   "documents": [
     {
@@ -13,6 +13,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1396,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -52,6 +53,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1397,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -91,6 +93,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1398,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -130,6 +133,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -169,6 +173,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1400,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -208,6 +213,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1401,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -247,6 +253,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1402,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -286,6 +293,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1403,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "142A"
@@ -327,6 +335,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -366,6 +375,7 @@
       "tableCount": 0,
       "examLevel": "master",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -406,6 +416,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1396,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -447,6 +458,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1397,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -486,6 +498,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1398,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -526,6 +539,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -565,6 +579,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1400,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -606,6 +621,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1401,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "1250"
@@ -647,6 +663,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1402,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -687,6 +704,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1403,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -728,6 +746,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -770,6 +789,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -811,6 +831,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -851,6 +872,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -891,6 +913,7 @@
       "tableCount": 5,
       "examLevel": "master",
       "examYear": 1391,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "103D"
@@ -1177,6 +1200,7 @@
       "tableCount": 5,
       "examLevel": "master",
       "examYear": 1392,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "103A"
@@ -1463,6 +1487,7 @@
       "tableCount": 4,
       "examLevel": "master",
       "examYear": 1393,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "103A"
@@ -1783,6 +1808,7 @@
       "tableCount": 4,
       "examLevel": "master",
       "examYear": 1394,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "103C"
@@ -2120,6 +2146,7 @@
       "tableCount": 6,
       "examLevel": "master",
       "examYear": 1395,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "107A"
@@ -2457,6 +2484,7 @@
       "tableCount": 4,
       "examLevel": "master",
       "examYear": 1396,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "106C"
@@ -2794,6 +2822,7 @@
       "tableCount": 5,
       "examLevel": "master",
       "examYear": 1397,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "116A"
@@ -3116,6 +3145,7 @@
       "tableCount": 7,
       "examLevel": "master",
       "examYear": 1398,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "716C"
@@ -3438,6 +3468,7 @@
       "tableCount": 6,
       "examLevel": "master",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "316A"
@@ -3760,6 +3791,7 @@
       "tableCount": 5,
       "examLevel": "master",
       "examYear": 1400,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "716C"
@@ -4082,6 +4114,7 @@
       "tableCount": 5,
       "examLevel": "master",
       "examYear": 1401,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "517A"
@@ -4404,6 +4437,7 @@
       "tableCount": 7,
       "examLevel": "master",
       "examYear": 1402,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "818C"
@@ -4726,6 +4760,7 @@
       "tableCount": 5,
       "examLevel": "master",
       "examYear": 1403,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "141C"
@@ -5049,6 +5084,7 @@
       "tableCount": 6,
       "examLevel": "master",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "519C"
@@ -5371,6 +5407,7 @@
       "tableCount": 3,
       "examLevel": "master",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": "1142",
       "bookletControlCodes": [
         "319A"
@@ -5689,6 +5726,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": null,
+      "examYearEvidence": null,
       "examSetCode": null,
       "bookletControlCodes": [
         "UNKNOWN"
@@ -5728,6 +5766,7 @@
       "tableCount": 2,
       "examLevel": "doctorate",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "920A"
@@ -5791,6 +5830,7 @@
       "tableCount": 42,
       "examLevel": "doctorate",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "720A"
@@ -5854,6 +5894,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": null,
+      "examYearEvidence": null,
       "examSetCode": "2162",
       "bookletControlCodes": [
         "820"
@@ -5894,6 +5935,7 @@
       "tableCount": 59,
       "examLevel": "doctorate",
       "examYear": 1396,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "134F"
@@ -5957,6 +5999,7 @@
       "tableCount": 60,
       "examLevel": "doctorate",
       "examYear": 1397,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "134E"
@@ -6021,6 +6064,7 @@
       "tableCount": 78,
       "examLevel": "doctorate",
       "examYear": 1398,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "533A"
@@ -6085,6 +6129,7 @@
       "tableCount": 73,
       "examLevel": "doctorate",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "133E"
@@ -6149,6 +6194,7 @@
       "tableCount": 72,
       "examLevel": "doctorate",
       "examYear": 1400,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "333A"
@@ -6213,6 +6259,7 @@
       "tableCount": 80,
       "examLevel": "doctorate",
       "examYear": 1401,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "133F"
@@ -6277,6 +6324,7 @@
       "tableCount": 67,
       "examLevel": "doctorate",
       "examYear": 1402,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "333F"
@@ -6341,6 +6389,7 @@
       "tableCount": 70,
       "examLevel": "doctorate",
       "examYear": 1403,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "623C"
@@ -6405,6 +6454,7 @@
       "tableCount": 70,
       "examLevel": "doctorate",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "823A"
@@ -6469,6 +6519,7 @@
       "tableCount": 60,
       "examLevel": "doctorate",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": "2170",
       "bookletControlCodes": [
         "623A"
@@ -6532,6 +6583,7 @@
       "tableCount": 1,
       "examLevel": "doctorate",
       "examYear": 1396,
+      "examYearEvidence": "header_text",
       "examSetCode": "2169",
       "bookletControlCodes": [
         "133F"
@@ -6598,6 +6650,7 @@
       "tableCount": 2,
       "examLevel": "doctorate",
       "examYear": 1397,
+      "examYearEvidence": "header_text",
       "examSetCode": "2169",
       "bookletControlCodes": [
         "133E"
@@ -6659,6 +6712,7 @@
       "tableCount": 2,
       "examLevel": "doctorate",
       "examYear": 1398,
+      "examYearEvidence": "header_text",
       "examSetCode": "2169",
       "bookletControlCodes": [
         "532A"
@@ -6720,6 +6774,7 @@
       "tableCount": 2,
       "examLevel": "doctorate",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": "2169",
       "bookletControlCodes": [
         "132E"
@@ -6786,6 +6841,7 @@
       "tableCount": 6,
       "examLevel": "doctorate",
       "examYear": 1400,
+      "examYearEvidence": "header_text",
       "examSetCode": "2169",
       "bookletControlCodes": [
         "332A"
@@ -6847,6 +6903,7 @@
       "tableCount": 4,
       "examLevel": "doctorate",
       "examYear": 1401,
+      "examYearEvidence": "header_text",
       "examSetCode": "2169",
       "bookletControlCodes": [
         "132F"
@@ -6908,6 +6965,7 @@
       "tableCount": 4,
       "examLevel": "doctorate",
       "examYear": 1402,
+      "examYearEvidence": "header_text",
       "examSetCode": "2169",
       "bookletControlCodes": [
         "332F"
@@ -6969,6 +7027,7 @@
       "tableCount": 79,
       "examLevel": "doctorate",
       "examYear": 1395,
+      "examYearEvidence": "header_text",
       "examSetCode": "2107",
       "bookletControlCodes": [
         "104D"
@@ -7066,6 +7125,7 @@
       "tableCount": 7,
       "examLevel": "doctorate",
       "examYear": 1403,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "620C",
@@ -7375,6 +7435,7 @@
       "tableCount": 4,
       "examLevel": "doctorate",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "820A",
@@ -7694,6 +7755,7 @@
       "tableCount": 2,
       "examLevel": "doctorate",
       "examYear": 1397,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "126D"
@@ -7755,6 +7817,7 @@
       "tableCount": 2,
       "examLevel": "doctorate",
       "examYear": 1398,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "525B"
@@ -7816,6 +7879,7 @@
       "tableCount": 3,
       "examLevel": "doctorate",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "125D"
@@ -7882,6 +7946,7 @@
       "tableCount": 6,
       "examLevel": "doctorate",
       "examYear": 1400,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "325B"
@@ -7943,6 +8008,7 @@
       "tableCount": 4,
       "examLevel": "doctorate",
       "examYear": 1401,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "125D"
@@ -8005,6 +8071,7 @@
       "tableCount": 4,
       "examLevel": "doctorate",
       "examYear": 1402,
+      "examYearEvidence": "header_text",
       "examSetCode": "2162",
       "bookletControlCodes": [
         "325A"
@@ -8066,6 +8133,7 @@
       "tableCount": 24,
       "examLevel": "doctorate",
       "examYear": 1398,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "801C"
@@ -8075,7 +8143,7 @@
       ],
       "identityConfidence": 0.75,
       "sourceTier": "owner_word",
-      "documentStatus": "incomplete",
+      "documentStatus": "canonical",
       "booklets": [
         {
           "examId": "doctorate:1398:unknown:801C",
@@ -8084,12 +8152,75 @@
           "examSetCode": null,
           "bookletNumber": 2,
           "bookletControlCode": "801C",
-          "declaredQuestionCount": null,
-          "sections": [],
-          "sectionsSource": "none",
+          "declaredQuestionCount": 30,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "Grammar",
+              "courseSectionId": "grammar",
+              "courseSectionCandidates": [
+                "grammar"
+              ],
+              "questionStart": 1,
+              "questionEnd": 8,
+              "printedQuestionStart": 131,
+              "printedQuestionEnd": 138,
+              "declaredCount": 8,
+              "computedCount": 8,
+              "rawRowText": "PART A: Grammar (Questions 131–138)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 5,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "Vocabulary",
+              "courseSectionId": "vocabulary",
+              "courseSectionCandidates": [
+                "vocabulary"
+              ],
+              "questionStart": 9,
+              "questionEnd": 20,
+              "printedQuestionStart": 139,
+              "printedQuestionEnd": 150,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "PART B: Vocabulary (Questions 139–150)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 26,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "Reading Comprehension",
+              "courseSectionId": "reading_comprehension",
+              "courseSectionCandidates": [
+                "reading_comprehension"
+              ],
+              "questionStart": 21,
+              "questionEnd": 30,
+              "printedQuestionStart": 151,
+              "printedQuestionEnd": 160,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART C: Reading Comprehension (Questions 151–160)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 52,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            }
+          ],
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
-            "missingRuns": [],
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 30
+              }
+            ],
             "conflicts": [],
             "hasKeyTable": false
           }
@@ -8104,29 +8235,93 @@
       "paragraphCount": 59,
       "tableCount": 28,
       "examLevel": "doctorate",
-      "examYear": null,
+      "examYear": 1400,
+      "examYearEvidence": "filename_derived",
       "examSetCode": null,
       "bookletControlCodes": [
         "551C"
       ],
       "identityEvidence": [],
-      "identityConfidence": 0.5,
+      "identityConfidence": 0.75,
       "sourceTier": "owner_word",
-      "documentStatus": "identity_conflict",
+      "documentStatus": "canonical",
       "booklets": [
         {
-          "examId": "doctorate:unknown:unknown:551C",
+          "examId": "doctorate:1400:unknown:551C",
           "examLevel": "doctorate",
-          "examYear": 0,
+          "examYear": 1400,
           "examSetCode": null,
           "bookletNumber": 1,
           "bookletControlCode": "551C",
-          "declaredQuestionCount": null,
-          "sections": [],
-          "sectionsSource": "none",
+          "declaredQuestionCount": 30,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "Grammar",
+              "courseSectionId": "grammar",
+              "courseSectionCandidates": [
+                "grammar"
+              ],
+              "questionStart": 1,
+              "questionEnd": 8,
+              "printedQuestionStart": 131,
+              "printedQuestionEnd": 138,
+              "declaredCount": 8,
+              "computedCount": 8,
+              "rawRowText": "PART A: Grammar (Questions 131–138)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 1,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "Vocabulary",
+              "courseSectionId": "vocabulary",
+              "courseSectionCandidates": [
+                "vocabulary"
+              ],
+              "questionStart": 9,
+              "questionEnd": 20,
+              "printedQuestionStart": 139,
+              "printedQuestionEnd": 150,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "PART B: Vocabulary (Questions 139–150)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 19,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "Reading Comprehension",
+              "courseSectionId": "reading_comprehension",
+              "courseSectionCandidates": [
+                "reading_comprehension"
+              ],
+              "questionStart": 21,
+              "questionEnd": 30,
+              "printedQuestionStart": 151,
+              "printedQuestionEnd": 160,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART C: Reading Comprehension (Questions 151–160)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 45,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            }
+          ],
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
-            "missingRuns": [],
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 30
+              }
+            ],
             "conflicts": [],
             "hasKeyTable": false
           }
@@ -8142,28 +8337,92 @@
       "tableCount": 27,
       "examLevel": "doctorate",
       "examYear": 1401,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
-        "UNKNOWN"
+        "151"
       ],
       "identityEvidence": [],
-      "identityConfidence": 0.5,
+      "identityConfidence": 0.75,
       "sourceTier": "owner_word",
-      "documentStatus": "identity_conflict",
+      "documentStatus": "canonical",
       "booklets": [
         {
-          "examId": "doctorate:1401:unknown:UNKNOWN",
+          "examId": "doctorate:1401:unknown:151",
           "examLevel": "doctorate",
           "examYear": 1401,
           "examSetCode": null,
           "bookletNumber": 1,
-          "bookletControlCode": "UNKNOWN",
-          "declaredQuestionCount": null,
-          "sections": [],
-          "sectionsSource": "none",
+          "bookletControlCode": "151",
+          "declaredQuestionCount": 30,
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "Grammar",
+              "courseSectionId": "grammar",
+              "courseSectionCandidates": [
+                "grammar"
+              ],
+              "questionStart": 1,
+              "questionEnd": 10,
+              "printedQuestionStart": 131,
+              "printedQuestionEnd": 140,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART A: Grammar (Questions 131–140)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 1,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "Vocabulary",
+              "courseSectionId": "vocabulary",
+              "courseSectionCandidates": [
+                "vocabulary"
+              ],
+              "questionStart": 11,
+              "questionEnd": 20,
+              "printedQuestionStart": 141,
+              "printedQuestionEnd": 150,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART B: Vocabulary (Questions 141–150)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 23,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "Reading Comprehension",
+              "courseSectionId": "reading_comprehension",
+              "courseSectionCandidates": [
+                "reading_comprehension"
+              ],
+              "questionStart": 21,
+              "questionEnd": 30,
+              "printedQuestionStart": 151,
+              "printedQuestionEnd": 160,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART C: Reading Comprehension (Questions 151–160)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 45,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            }
+          ],
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
-            "missingRuns": [],
+            "missingRuns": [
+              {
+                "start": 1,
+                "end": 30
+              }
+            ],
             "conflicts": [],
             "hasKeyTable": false
           }
@@ -8179,6 +8438,7 @@
       "tableCount": 35,
       "examLevel": "doctorate",
       "examYear": 1403,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "720C"
@@ -8188,7 +8448,7 @@
       ],
       "identityConfidence": 0.75,
       "sourceTier": "owner_word",
-      "documentStatus": "incomplete",
+      "documentStatus": "canonical",
       "booklets": [
         {
           "examId": "doctorate:1403:unknown:720C",
@@ -8198,8 +8458,58 @@
           "bookletNumber": 1,
           "bookletControlCode": "720C",
           "declaredQuestionCount": 40,
-          "sections": [],
-          "sectionsSource": "none",
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "Structure",
+              "courseSectionId": null,
+              "courseSectionCandidates": [],
+              "questionStart": 1,
+              "questionEnd": 14,
+              "declaredCount": 14,
+              "computedCount": 14,
+              "rawRowText": "PART A: Structure (Questions 1–14)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 5,
+              "confidence": 0.9,
+              "validationStatus": "unmapped_title"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "Vocabulary",
+              "courseSectionId": "vocabulary",
+              "courseSectionCandidates": [
+                "vocabulary"
+              ],
+              "questionStart": 15,
+              "questionEnd": 30,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "PART B: Vocabulary (Questions 15–30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 47,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "Reading Comprehension",
+              "courseSectionId": "reading_comprehension",
+              "courseSectionCandidates": [
+                "reading_comprehension"
+              ],
+              "questionStart": 31,
+              "questionEnd": 40,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART C: Reading Comprehension (Questions 31–40)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 81,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            }
+          ],
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -8223,6 +8533,7 @@
       "tableCount": 35,
       "examLevel": "doctorate",
       "examYear": 1404,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "920A"
@@ -8232,7 +8543,7 @@
       ],
       "identityConfidence": 0.75,
       "sourceTier": "owner_word",
-      "documentStatus": "incomplete",
+      "documentStatus": "canonical",
       "booklets": [
         {
           "examId": "doctorate:1404:unknown:920A",
@@ -8242,8 +8553,58 @@
           "bookletNumber": 1,
           "bookletControlCode": "920A",
           "declaredQuestionCount": 40,
-          "sections": [],
-          "sectionsSource": "none",
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "Structure",
+              "courseSectionId": null,
+              "courseSectionCandidates": [],
+              "questionStart": 1,
+              "questionEnd": 14,
+              "declaredCount": 14,
+              "computedCount": 14,
+              "rawRowText": "PART A: Structure (Questions 1–14)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 5,
+              "confidence": 0.9,
+              "validationStatus": "unmapped_title"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "Vocabulary",
+              "courseSectionId": "vocabulary",
+              "courseSectionCandidates": [
+                "vocabulary"
+              ],
+              "questionStart": 15,
+              "questionEnd": 30,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "PART B: Vocabulary (Questions 15–30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 38,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "Reading Comprehension",
+              "courseSectionId": "reading_comprehension",
+              "courseSectionCandidates": [
+                "reading_comprehension"
+              ],
+              "questionStart": 31,
+              "questionEnd": 40,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART C: Reading Comprehension (Questions 31–40)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 72,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            }
+          ],
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -8267,6 +8628,7 @@
       "tableCount": 38,
       "examLevel": "doctorate",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "720A"
@@ -8276,7 +8638,7 @@
       ],
       "identityConfidence": 0.75,
       "sourceTier": "owner_word",
-      "documentStatus": "incomplete",
+      "documentStatus": "canonical",
       "booklets": [
         {
           "examId": "doctorate:1405:unknown:720A",
@@ -8286,8 +8648,58 @@
           "bookletNumber": 1,
           "bookletControlCode": "720A",
           "declaredQuestionCount": 40,
-          "sections": [],
-          "sectionsSource": "none",
+          "sections": [
+            {
+              "sectionOrdinal": 1,
+              "sectionTitleRaw": "Structure",
+              "courseSectionId": null,
+              "courseSectionCandidates": [],
+              "questionStart": 1,
+              "questionEnd": 14,
+              "declaredCount": 14,
+              "computedCount": 14,
+              "rawRowText": "PART A: Structure (Questions 1–14)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 5,
+              "confidence": 0.9,
+              "validationStatus": "unmapped_title"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "Vocabulary",
+              "courseSectionId": "vocabulary",
+              "courseSectionCandidates": [
+                "vocabulary"
+              ],
+              "questionStart": 15,
+              "questionEnd": 30,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "PART B: Vocabulary (Questions 15–30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 41,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "Reading Comprehension",
+              "courseSectionId": "reading_comprehension",
+              "courseSectionCandidates": [
+                "reading_comprehension"
+              ],
+              "questionStart": 31,
+              "questionEnd": 40,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "PART C: Reading Comprehension (Questions 31–40)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 75,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            }
+          ],
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -8311,6 +8723,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": null,
+      "examYearEvidence": null,
       "examSetCode": null,
       "bookletControlCodes": [
         "UNKNOWN"
@@ -8351,6 +8764,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "UNKNOWN"
@@ -8391,6 +8805,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": 1399,
+      "examYearEvidence": "header_text",
       "examSetCode": "2164",
       "bookletControlCodes": [
         "UNKNOWN"
@@ -8431,6 +8846,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": null,
+      "examYearEvidence": null,
       "examSetCode": null,
       "bookletControlCodes": [
         "UNKNOWN"
@@ -8471,6 +8887,7 @@
       "tableCount": 0,
       "examLevel": "doctorate",
       "examYear": null,
+      "examYearEvidence": null,
       "examSetCode": "2162",
       "bookletControlCodes": [
         "620"
@@ -8511,6 +8928,7 @@
       "tableCount": 1,
       "examLevel": "doctorate",
       "examYear": 1405,
+      "examYearEvidence": "header_text",
       "examSetCode": null,
       "bookletControlCodes": [
         "620A"
@@ -8547,13 +8965,13 @@
   ],
   "duplicates": [],
   "counts": {
-    "canonical": 39,
+    "canonical": 45,
     "variant": 4,
     "duplicate": 0,
-    "incomplete": 7,
-    "identityConflict": 29,
+    "incomplete": 3,
+    "identityConflict": 27,
     "booklets": 83,
-    "ranges": 293,
+    "ranges": 311,
     "keyedBooklets": 30
   }
 }

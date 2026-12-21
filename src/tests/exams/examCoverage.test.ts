@@ -49,8 +49,8 @@ describe('پوشش واقعی بانک سؤال', () => {
     const doctorate = getDoctorateCoverage();
 
     expect(doctorate.hasBooklets).toBe(true);
-    expect(doctorate.bookletCount).toBe(30);
-    expect(doctorate.declared).toBe(2625);
+    expect(doctorate.bookletCount).toBe(33);
+    expect(doctorate.declared).toBe(2715);
     expect(doctorate.percent).toBeGreaterThanOrEqual(0);
     expect(doctorate.percent).toBeLessThanOrEqual(100);
     expect(doctorate.byYear.every((row) => row.percent >= 0 && row.percent <= 100)).toBe(true);

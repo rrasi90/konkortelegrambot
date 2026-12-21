@@ -3,14 +3,14 @@
   "generatedAt": "2026-12-20",
   "note": "کاتالوگ همهٔ دفترچه‌ها و فایل‌های منبع موجود است. هر ویرایش آزمون از سال، مقطع و کد مجموعه ساخته می‌شود؛ هر کتابچه بازهٔ رسمی درس‌ها را دارد. فایل‌های بدون هویت کامل در فهرست منبع با دلیل باز می‌مانند و حدس نمی‌شوند.",
   "summary": {
-    "editions": 43,
-    "rangedEditions": 41,
-    "editionsWithQuestions": 41,
-    "totalBooklets": 45,
-    "totalRanges": 350,
+    "editions": 46,
+    "rangedEditions": 44,
+    "editionsWithQuestions": 44,
+    "totalBooklets": 48,
+    "totalRanges": 359,
     "sourceFiles": 91,
-    "attachedSourceFiles": 63,
-    "unresolvedSourceFiles": 28,
+    "attachedSourceFiles": 66,
+    "unresolvedSourceFiles": 25,
     "sourceFilesByFormat": {
       "docx": 79,
       "txt": 10,
@@ -22,9 +22,9 @@
       "extracted_text": 10,
       "processed_extraction": 2
     },
-    "canonicalQuestionsLinkedToEdition": 7105,
-    "scopes": 9,
-    "scopesWithSourceEditions": 5,
+    "canonicalQuestionsLinkedToEdition": 7195,
+    "scopes": 10,
+    "scopesWithSourceEditions": 6,
     "scopesWithoutExamSourceFile": 4
   },
   "scopes": [
@@ -122,6 +122,22 @@
       "editionCount": 10,
       "rangedEditionCount": 10,
       "questionCount": 760,
+      "sourceCoverage": "has_source_editions"
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.doctorate",
+      "familyId": "family.phd-msrt",
+      "officialCode": "ENG",
+      "titleFa": "زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱)",
+      "kind": "collection",
+      "lessonCount": 3,
+      "editionCount": 3,
+      "rangedEditionCount": 3,
+      "questionCount": 90,
       "sourceCoverage": "has_source_editions"
     },
     {
@@ -3285,6 +3301,279 @@
           "single_lesson": 70
         },
         "linkedToRange": 70,
+        "coverageStatus": "ranges_and_questions"
+      }
+    },
+    {
+      "id": "edition.doctorate.ENG.1398",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.doctorate",
+      "familyId": "family.phd-msrt",
+      "collectionId": "collection.phd-msrt.english-general",
+      "scopeId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "examYear": 1398,
+      "titleFa": "زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱) — سال 1398",
+      "status": "ranged_from_owner_word",
+      "booklets": [
+        {
+          "bookletId": "booklet.doctorate.ENG.1398.2.801C",
+          "bookletNumber": 2,
+          "bookletControlCode": "801C",
+          "declaredQuestionCount": 30,
+          "rangeSource": "section_heading",
+          "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
+          "sourceSha256": "abb8f09e8a95071a10d5267ef6136d2564b7e9282b675f1fab22f31a77dc48c9",
+          "questionRangeCount": 3,
+          "ranges": [
+            {
+              "rangeId": "doctorate:1398:unknown:801C#1",
+              "sectionOrdinal": 1,
+              "questionStart": 1,
+              "questionEnd": 8,
+              "rawTitle": "Grammar",
+              "lessonIds": [
+                "lesson.phdEnglish.s1"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s1",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            },
+            {
+              "rangeId": "doctorate:1398:unknown:801C#2",
+              "sectionOrdinal": 2,
+              "questionStart": 9,
+              "questionEnd": 20,
+              "rawTitle": "Vocabulary",
+              "lessonIds": [
+                "lesson.phdEnglish.s2"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s2",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            },
+            {
+              "rangeId": "doctorate:1398:unknown:801C#3",
+              "sectionOrdinal": 3,
+              "questionStart": 21,
+              "questionEnd": 30,
+              "rawTitle": "Reading Comprehension",
+              "lessonIds": [
+                "lesson.phdEnglish.s3"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s3",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            }
+          ]
+        }
+      ],
+      "sourceFiles": [
+        "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+      ],
+      "questionCoverage": {
+        "total": 30,
+        "byPlacementStatus": {
+          "single_lesson": 30
+        },
+        "linkedToRange": 30,
+        "coverageStatus": "ranges_and_questions"
+      }
+    },
+    {
+      "id": "edition.doctorate.ENG.1400",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.doctorate",
+      "familyId": "family.phd-msrt",
+      "collectionId": "collection.phd-msrt.english-general",
+      "scopeId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "examYear": 1400,
+      "titleFa": "زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱) — سال 1400",
+      "status": "ranged_from_owner_word",
+      "booklets": [
+        {
+          "bookletId": "booklet.doctorate.ENG.1400.1.551C",
+          "bookletNumber": 1,
+          "bookletControlCode": "551C",
+          "declaredQuestionCount": 30,
+          "rangeSource": "section_heading",
+          "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+          "sourceSha256": "43917b02fd5716c497cdde40f9238a9a6ac51552b7b89e5cf436c42f1641f38b",
+          "questionRangeCount": 3,
+          "ranges": [
+            {
+              "rangeId": "doctorate:1400:unknown:551C#1",
+              "sectionOrdinal": 1,
+              "questionStart": 1,
+              "questionEnd": 8,
+              "rawTitle": "Grammar",
+              "lessonIds": [
+                "lesson.phdEnglish.s1"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s1",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            },
+            {
+              "rangeId": "doctorate:1400:unknown:551C#2",
+              "sectionOrdinal": 2,
+              "questionStart": 9,
+              "questionEnd": 20,
+              "rawTitle": "Vocabulary",
+              "lessonIds": [
+                "lesson.phdEnglish.s2"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s2",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            },
+            {
+              "rangeId": "doctorate:1400:unknown:551C#3",
+              "sectionOrdinal": 3,
+              "questionStart": 21,
+              "questionEnd": 30,
+              "rawTitle": "Reading Comprehension",
+              "lessonIds": [
+                "lesson.phdEnglish.s3"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s3",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            }
+          ]
+        }
+      ],
+      "sourceFiles": [
+        "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+      ],
+      "questionCoverage": {
+        "total": 30,
+        "byPlacementStatus": {
+          "single_lesson": 30
+        },
+        "linkedToRange": 30,
+        "coverageStatus": "ranges_and_questions"
+      }
+    },
+    {
+      "id": "edition.doctorate.ENG.1401",
+      "authorityId": "authority.sanjesh",
+      "levelId": "level.doctorate",
+      "familyId": "family.phd-msrt",
+      "collectionId": "collection.phd-msrt.english-general",
+      "scopeId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "examYear": 1401,
+      "titleFa": "زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱) — سال 1401",
+      "status": "ranged_from_owner_word",
+      "booklets": [
+        {
+          "bookletId": "booklet.doctorate.ENG.1401.1.151",
+          "bookletNumber": 1,
+          "bookletControlCode": "151",
+          "declaredQuestionCount": 30,
+          "rangeSource": "section_heading",
+          "sourcePath": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
+          "sourceSha256": "d61fa2494117ad3cda76b6dd4f5b0c6b76a686cd4db9d30966fa75fc2514fc8c",
+          "questionRangeCount": 3,
+          "ranges": [
+            {
+              "rangeId": "doctorate:1401:unknown:151#1",
+              "sectionOrdinal": 1,
+              "questionStart": 1,
+              "questionEnd": 10,
+              "rawTitle": "Grammar",
+              "lessonIds": [
+                "lesson.phdEnglish.s1"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s1",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            },
+            {
+              "rangeId": "doctorate:1401:unknown:151#2",
+              "sectionOrdinal": 2,
+              "questionStart": 11,
+              "questionEnd": 20,
+              "rawTitle": "Vocabulary",
+              "lessonIds": [
+                "lesson.phdEnglish.s2"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s2",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            },
+            {
+              "rangeId": "doctorate:1401:unknown:151#3",
+              "sectionOrdinal": 3,
+              "questionStart": 21,
+              "questionEnd": 30,
+              "rawTitle": "Reading Comprehension",
+              "lessonIds": [
+                "lesson.phdEnglish.s3"
+              ],
+              "primaryLessonId": "lesson.phdEnglish.s3",
+              "bundleLessonId": null,
+              "placementStatus": "single_lesson",
+              "matchMethod": "title_exact",
+              "unmatchedParts": [],
+              "evidenceKind": "section_heading",
+              "confidence": 0.9,
+              "rangeSource": "section_heading"
+            }
+          ]
+        }
+      ],
+      "sourceFiles": [
+        "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+      ],
+      "questionCoverage": {
+        "total": 30,
+        "byPlacementStatus": {
+          "single_lesson": 30
+        },
+        "linkedToRange": 30,
         "coverageStatus": "ranges_and_questions"
       }
     },
@@ -9579,9 +9868,9 @@
           "801C"
         ]
       },
-      "identityStatus": "incomplete",
-      "editionId": null,
-      "unresolvedReason": "collection_code_missing"
+      "identityStatus": "canonical",
+      "editionId": "edition.doctorate.ENG.1398",
+      "unresolvedReason": null
     },
     {
       "path": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
@@ -9591,15 +9880,15 @@
       "sizeBytes": 43516,
       "identity": {
         "level": "doctorate",
-        "year": null,
+        "year": 1400,
         "setCode": null,
         "controls": [
           "551C"
         ]
       },
-      "identityStatus": "identity_conflict",
-      "editionId": null,
-      "unresolvedReason": "identity_missing_level_or_year"
+      "identityStatus": "canonical",
+      "editionId": "edition.doctorate.ENG.1400",
+      "unresolvedReason": null
     },
     {
       "path": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
@@ -9612,12 +9901,12 @@
         "year": 1401,
         "setCode": null,
         "controls": [
-          "UNKNOWN"
+          "151"
         ]
       },
-      "identityStatus": "identity_conflict",
-      "editionId": null,
-      "unresolvedReason": "collection_code_missing"
+      "identityStatus": "canonical",
+      "editionId": "edition.doctorate.ENG.1401",
+      "unresolvedReason": null
     },
     {
       "path": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx",
@@ -9633,7 +9922,7 @@
           "720C"
         ]
       },
-      "identityStatus": "incomplete",
+      "identityStatus": "canonical",
       "editionId": null,
       "unresolvedReason": "collection_code_missing"
     },
@@ -9651,7 +9940,7 @@
           "920A"
         ]
       },
-      "identityStatus": "incomplete",
+      "identityStatus": "canonical",
       "editionId": null,
       "unresolvedReason": "collection_code_missing"
     },
@@ -9669,7 +9958,7 @@
           "720A"
         ]
       },
-      "identityStatus": "incomplete",
+      "identityStatus": "canonical",
       "editionId": null,
       "unresolvedReason": "collection_code_missing"
     },

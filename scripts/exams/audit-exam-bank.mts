@@ -17,6 +17,7 @@ import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from '../../src/data/
 import { YEARLY_PHD_BOOKLETS } from '../../src/data/phdKonkorBooklets';
 import { PHD_TOURISM_2170_BOOKLETS } from '../../src/data/phdTourism2170Docx';
 import { PHD_2107_BOOKLETS } from '../../src/data/phd2107Docx';
+import { PHD_ENGLISH_BOOKLETS } from '../../src/data/phdEnglishDocx';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import { getArshadCoverage, getDoctorateCoverage, isDoctorateQuestion } from '../../src/data/examCoverage';
 import { DOCTORATE_EXAM_YEAR_STRUCTURES } from '@ael/contracts';
@@ -55,6 +56,7 @@ const duplicateOptionReviewPaths = [
   join(evidenceDir, 'duplicate-option-source-review-2026-12-01.json'),
   join(evidenceDir, 'phd-tourism-2170-duplicate-options-review.json'),
   join(evidenceDir, 'phd-2107-duplicate-options-review.json'),
+  join(evidenceDir, 'phd-english-duplicate-options-review.json'),
 ];
 const duplicateOptionReview: DuplicateOptionSourceReview = {
   items: duplicateOptionReviewPaths
@@ -125,6 +127,10 @@ const phdBookletByIdentity = new Map(
     booklet,
   ]),
 );
+// دفترچه‌های زبان عمومی دکتری examSetCode ندارند؛ کلید هویت سال|کد کنترل است.
+const phdEnglishBookletByIdentity = new Map(
+  PHD_ENGLISH_BOOKLETS.map((booklet) => [`${booklet.year}|${booklet.bookletControlCode}`, booklet]),
+);
 const missingServerKeysByLevel = new Map<'ارشد' | 'دکتری', string[]>([
   ['ارشد', []],
   ['دکتری', []],
@@ -133,6 +139,21 @@ let crossBookletStemReuseCount = 0;
 
 /** هویت دفترچه از شناسهٔ منبع استخراج می‌شود، نه فقط از سال و مقطع. */
 const bookletScopeFor = (question: (typeof YEARLY_KONKOR_QUESTIONS)[number]): string => {
+  const phdEnglishMatch = /^q\.phdeng\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/.exec(question.id);
+  if (phdEnglishMatch) {
+    const [, yearText, controlCode, numberText] = phdEnglishMatch;
+    const year = Number(yearText);
+    const number = Number(numberText);
+    const key = `${year}|${controlCode}`;
+    const booklet = phdEnglishBookletByIdentity.get(key);
+    if (!booklet) violations.push(`شناسهٔ زبان عمومی دکتری به دفترچهٔ ثبت‌شده متصل نیست: ${question.id}`);
+    else {
+      if (year !== question.examYear) violations.push(`سال شناسه و دادهٔ زبان عمومی دکتری ناسازگار است: ${question.id} / examYear=${question.examYear}`);
+      if (number !== question.bookletQuestionNumber) violations.push(`شمارهٔ شناسه و دادهٔ زبان عمومی دکتری ناسازگار است: ${question.id} / bookletQuestionNumber=${question.bookletQuestionNumber}`);
+    }
+    return `phdeng|${year}|${controlCode}`;
+  }
+
   const phdMatch = /^q\.phd(\d+)\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/.exec(question.id);
   if (phdMatch) {
     const [, examSetCode, yearText, controlCode, numberText] = phdMatch;
@@ -234,7 +255,7 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
         JSON.stringify(duplicateGroups[0].indexes) === JSON.stringify([...sourceReview.duplicateOptions].sort((a, b) => a - b)) &&
         duplicateGroups[0].value === normalize(sourceReview.duplicateText);
       const matchesGroupedReview =
-        (question.id.startsWith('q.phd2170.') || question.id.startsWith('q.phd2107.')) &&
+        (question.id.startsWith('q.phd2170.') || question.id.startsWith('q.phd2107.') || question.id.startsWith('q.phdeng.')) &&
         sourceReview?.status === 'source_docx_duplicate_confirmed' &&
         Array.isArray(sourceReview.duplicateGroups) &&
         duplicateGroups.length === sourceReview.duplicateGroups.length &&
@@ -265,6 +286,13 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
         violations.push(`شمارهٔ بیرون از بازهٔ دفترچهٔ ${question.examYear}: ${question.id} (#${number})`);
       }
     } else {
+      const phdEnglish = /^q\.phdeng\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/.exec(question.id);
+      if (phdEnglish) {
+        const booklet = phdEnglishBookletByIdentity.get(`${Number(phdEnglish[1])}|${phdEnglish[2]}`);
+        if (booklet && (number < 1 || (booklet.totalQuestionsInBooklet ?? 0) > 0 && number > (booklet.totalQuestionsInBooklet ?? 0))) {
+          violations.push(`شمارهٔ بیرون از بازهٔ دفترچهٔ زبان عمومی دکتری ${booklet.year}/${booklet.bookletControlCode}: ${question.id} (#${number})`);
+        }
+      }
       const phd = /^q\.phd(\d+)\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/.exec(question.id);
       if (phd) {
         const booklet = phdBookletByIdentity.get(`${phd[1]}|${Number(phd[2])}|${phd[3]}`);
@@ -470,11 +498,16 @@ for (const level of ['ارشد', 'دکتری'] as const) {
 }
 
 const reviewedDuplicateIds = new Set(duplicateOptionReview.items.map((item) => item.id));
-// گردشگری ۲۱۷۰ و مدیریت ۲۱۰۷ کلید رسمی ندارند؛ بنابراین سیاست امتیازدهی گزینهٔ
-// تکراری برای آن‌ها فعلاً اعمال نمی‌شود و فقط شاهد تکرار در Word مالک ثبت است.
+// گردشگری ۲۱۷۰، مدیریت ۲۱۰۷ و زبان عمومی دکتری ۱۳۹۸–۱۴۰۱ کلید رسمی ندارند؛ بنابراین
+// سیاست امتیازدهی گزینهٔ تکراری برای آن‌ها فعلاً اعمال نمی‌شود و فقط شاهد تکرار در Word مالک ثبت است.
 const keylessDuplicateIds = new Set(
   duplicateOptionReview.items
-    .filter((item) => item.id.startsWith('q.phd2170.') || item.id.startsWith('q.phd2107.'))
+    .filter(
+      (item) =>
+        item.id.startsWith('q.phd2170.') ||
+        item.id.startsWith('q.phd2107.') ||
+        item.id.startsWith('q.phdeng.'),
+    )
     .map((item) => item.id),
 );
 const missingDuplicateReviewIds = [...reviewedDuplicateIds].filter(
@@ -489,7 +522,7 @@ const unresolvedSourceConfirmedOptionDefects = sourceConfirmedOptionDefects.filt
 const keylessDuplicateDefects = sourceConfirmedOptionDefects.filter((id) => keylessDuplicateIds.has(id));
 if (keylessDuplicateDefects.length > 0) {
   notices.push(
-    `${keylessDuplicateDefects.length} سؤال بی‌کلید ۲۱۷۰/۲۱۰۷ گزینهٔ هم‌متن در Word مالک دارند (حفظ‌شده بدون ویرایش)؛ چون کلید رسمی ندارند، سیاست امتیازدهی تا تأمین کلید اعمال نمی‌شود: ${keylessDuplicateDefects.join('، ')}`,
+    `${keylessDuplicateDefects.length} سؤال بی‌کلید ۲۱۷۰/۲۱۰۷/زبان عمومی دکتری گزینهٔ هم‌متن در Word مالک دارند (حفظ‌شده بدون ویرایش)؛ چون کلید رسمی ندارند، سیاست امتیازدهی تا تأمین کلید اعمال نمی‌شود: ${keylessDuplicateDefects.join('، ')}`,
   );
 }
 const resolvedDuplicateOptionCount = sourceConfirmedOptionDefects.length - unresolvedSourceConfirmedOptionDefects.length;

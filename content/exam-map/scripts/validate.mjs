@@ -122,6 +122,20 @@ for(const item of parsedExams){
   if(selector.questionIdPrefix)rows=rows.filter(r=>r.questionId.startsWith(selector.questionIdPrefix));
   if(!selector.examSetCode&&!selector.questionIdPrefix)errors.push(label+': non-restrictive question selector');
   if(selector.examSetCode&&selector.questionIdPrefix)errors.push(label+': selector must use only one of examSetCode or questionIdPrefix');
+  if(Array.isArray(exam.bookletControlCodes)){
+   if(exam.bookletControlCodes.length===0)errors.push(label+': empty bookletControlCodes');
+   if(new Set(exam.bookletControlCodes).size!==exam.bookletControlCodes.length)errors.push(label+': duplicate bookletControlCodes');
+   const controlSet=new Set(exam.bookletControlCodes);
+   for(const row of rows){
+    if(!controlSet.has(row.bookletControlCode))errors.push(label+': selected row '+row.questionId+' control code is not declared in bookletControlCodes');
+   }
+  }
+  if(selector.questionIdPrefix==='q.phdeng'){
+   if(!Array.isArray(exam.bookletControlCodes)||exam.bookletControlCodes.length===0)errors.push(label+': q.phdeng selector needs explicit bookletControlCodes');
+   for(const row of rows){
+    if(row.examSetCode!==null&&row.examSetCode!==undefined)errors.push(label+': q.phdeng row '+row.questionId+' must keep examSetCode null');
+   }
+  }
   const manifestPath=path.resolve(path.dirname(item.path),exam.questionBank.manifest||'question-manifest.json');
   if(!fs.existsSync(manifestPath))errors.push(label+': question manifest missing');
   else{
@@ -417,6 +431,12 @@ if(examEditions&&lessonsPayload&&placementPayload){
   if(edition.collectionId&&!String(edition.collectionId).startsWith('collection.'))errors.push(label+': edition must belong to a collection');
   if(edition.scopeId!==edition.collectionId)errors.push(label+': scopeId must equal collectionId');
   if(edition.id!==`edition.${String(edition.levelId).replace('level.','')}.${edition.officialCode}.${edition.examYear}`)errors.push(label+': id does not match level/code/year');
+  if(edition.collectionId==='collection.phd-msrt.english-general'){
+   if(edition.officialCode!=='ENG')errors.push(label+': general English edition must use internal code ENG');
+   for(const booklet of edition.booklets||[]){
+    if(!String(booklet.bookletId||'').includes('.ENG.'))errors.push(label+': booklet id must use internal code ENG');
+   }
+  }
   for(const sourcePath of edition.sourceFiles||[]){
    if(!sourceFilePaths.has(sourcePath))errors.push(label+': unknown source file '+sourcePath);
    const file=(examEditions.sourceFiles||[]).find(item=>item.path===sourcePath);
@@ -653,8 +673,12 @@ if(appCatalog&&lessonsPayload&&placementPayload){
  if(appCatalog.summary?.topics!==topics.length)errors.push('app-catalog: summary topics mismatch');
  const topicIds=new Set(topics.map(topic=>topic.id));
  if(!topicIds.has('topic.tourism'))errors.push('app-catalog: missing tourism topic');
- for(const scopeId of ['collection.phd-msrt.2162','collection.phd-msrt.2170']){
+ for(const scopeId of ['collection.phd-msrt.2162','collection.phd-msrt.2170','collection.phd-msrt.english-general']){
   if(!appScopeIds.includes(scopeId))errors.push('app-catalog: missing required doctorate scope '+scopeId);
+ }
+ if(appCatalog.foundations?.['collection.phd-msrt.english-general'])errors.push('app-catalog: general English scope must not use a master 1142 foundation');
+ for(const scopeId of ['collection.phd-msrt.2107','collection.phd-msrt.2162','collection.phd-msrt.2169','collection.phd-msrt.2170','collection.phd-msrt.english-general']){
+  if(!(appCatalog.scopes||[]).some(scope=>scope.id===scopeId))errors.push('app-catalog: missing scope '+scopeId);
  }
 }
 

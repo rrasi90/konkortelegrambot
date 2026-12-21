@@ -6,6 +6,7 @@ import { EXAM_ARCHIVE_DOCX_QUESTIONS } from './examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from './phdExamArchiveDocx';
 import { PHD_TOURISM_2170_DOCX_QUESTIONS } from './phdTourism2170Docx';
 import { PHD_2107_DOCX_QUESTIONS } from './phd2107Docx';
+import { PHD_ENGLISH_DOCX_QUESTIONS } from './phdEnglishDocx';
 import { EXAM_QUESTION_QUARANTINE_IDS } from './examQuestionQuarantine';
 
 export type KonkorCourseSectionId =
@@ -3786,6 +3787,7 @@ export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
   ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
   ...PHD_TOURISM_2170_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
   ...PHD_2107_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
+  ...PHD_ENGLISH_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
   ...YEARLY_KONKOR_BASE_ALL.filter((question) => !supersededByDocx(question) && !supersededByPhdDocx(question) && !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
 ];
 

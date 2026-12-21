@@ -4,7 +4,7 @@
 
 این گزارش همهٔ ویرایش‌های موجود در فایل‌های منبع را نشان می‌دهد. هر ردیف می‌گوید از کدام شمارهٔ سؤال تا کدام شماره برای چه درسی است. بازه‌های چنددرسی به همهٔ درس‌های کاندید وصل شده‌اند و درس اصلی جعلی ندارند.
 
-جمع ویرایش‌ها: ۴۳ · دفترچه‌ها: ۴۵ · بازه‌ها: ۳۵۰
+جمع ویرایش‌ها: ۴۶ · دفترچه‌ها: ۴۸ · بازه‌ها: ۳۵۹
 
 ## مجموعه مدیریت (کد تاریخی ۲۱۰۷، دکتری تخصصی)، سال ۱٬۳۹۵
 
@@ -467,6 +467,51 @@
 | ۲۶ | ۴۷ | اصول و مبانی خط مشی گذاری در گردشگری | اصول و مبانی خط‌مشی‌گذاری در گردشگری | <bdi>single_lesson</bdi> | <bdi>docx_body_heading</bdi> |
 | ۴۸ | ۷۰ | برنامه ریزی توسعه و مدیریت گردشگری | برنامه‌ریزی و توسعه و مدیریت گردشگری | <bdi>single_lesson</bdi> | <bdi>docx_body_heading</bdi> |
 
+## زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱)، سال ۱٬۳۹۸
+
+- شناسهٔ ویرایش: `edition.doctorate.ENG.1398`
+- خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.english-general`
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۳۰
+- تعداد دفترچه: ۱ · تعداد بازه: ۳
+
+### دفترچهٔ ۲ — کد کنترل `801C`
+
+| از سؤال | تا سؤال | عنوان رسمی بخش | درس(ها) | وضعیت نگاشت | روش استخراج |
+|---:|---:|---|---|---|---|
+| ۱ | ۸ | Grammar | گرامر | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+| ۹ | ۲۰ | Vocabulary | واژگان | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+| ۲۱ | ۳۰ | Reading Comprehension | درک مطلب | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+
+## زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱)، سال ۱٬۴۰۰
+
+- شناسهٔ ویرایش: `edition.doctorate.ENG.1400`
+- خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.english-general`
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۳۰
+- تعداد دفترچه: ۱ · تعداد بازه: ۳
+
+### دفترچهٔ ۱ — کد کنترل `551C`
+
+| از سؤال | تا سؤال | عنوان رسمی بخش | درس(ها) | وضعیت نگاشت | روش استخراج |
+|---:|---:|---|---|---|---|
+| ۱ | ۸ | Grammar | گرامر | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+| ۹ | ۲۰ | Vocabulary | واژگان | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+| ۲۱ | ۳۰ | Reading Comprehension | درک مطلب | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+
+## زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱)، سال ۱٬۴۰۱
+
+- شناسهٔ ویرایش: `edition.doctorate.ENG.1401`
+- خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.english-general`
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۳۰
+- تعداد دفترچه: ۱ · تعداد بازه: ۳
+
+### دفترچهٔ ۱ — کد کنترل `151`
+
+| از سؤال | تا سؤال | عنوان رسمی بخش | درس(ها) | وضعیت نگاشت | روش استخراج |
+|---:|---:|---|---|---|---|
+| ۱ | ۱۰ | Grammar | گرامر | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+| ۱۱ | ۲۰ | Vocabulary | واژگان | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+| ۲۱ | ۳۰ | Reading Comprehension | درک مطلب | <bdi>single_lesson</bdi> | <bdi>section_heading</bdi> |
+
 ## مجموعهٔ امتحانی مدیریت (کارشناسی ارشد)، سال ۱٬۳۹۱
 
 - شناسهٔ ویرایش: `edition.master.1142.1391`
@@ -908,12 +953,9 @@
 | `konkor/phd/extracted/PhD_Management_1405_OCR_Editable.txt` | <bdi>extracted_text</bdi> | <bdi>derived_no_independent_identity</bdi> | <bdi>derived_from_source_file_not_independent_identity</bdi> |
 | `konkor/phd/extracted/phd-english-import.json` | <bdi>processed_extraction</bdi> | <bdi>derived_no_independent_identity</bdi> | <bdi>derived_from_source_file_not_independent_identity</bdi> |
 | `konkor/phd/Management_PhD_1404.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>identity_missing_level_or_year</bdi> |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx` | <bdi>owner_word_booklet</bdi> | <bdi>incomplete</bdi> | <bdi>collection_code_missing</bdi> |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>identity_missing_level_or_year</bdi> |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>collection_code_missing</bdi> |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx` | <bdi>owner_word_booklet</bdi> | <bdi>incomplete</bdi> | <bdi>collection_code_missing</bdi> |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx` | <bdi>owner_word_booklet</bdi> | <bdi>incomplete</bdi> | <bdi>collection_code_missing</bdi> |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx` | <bdi>owner_word_booklet</bdi> | <bdi>incomplete</bdi> | <bdi>collection_code_missing</bdi> |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx` | <bdi>owner_word_booklet</bdi> | <bdi>canonical</bdi> | <bdi>collection_code_missing</bdi> |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx` | <bdi>owner_word_booklet</bdi> | <bdi>canonical</bdi> | <bdi>collection_code_missing</bdi> |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx` | <bdi>owner_word_booklet</bdi> | <bdi>canonical</bdi> | <bdi>collection_code_missing</bdi> |
 | `konkor/phd/PhD_1402_English_File_1.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>identity_missing_level_or_year</bdi> |
 | `konkor/phd/PhD_General_English_1399_OCR.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>collection_code_missing</bdi> |
 | `konkor/phd/PhD_Industrial_Management_1399_OCR.docx` | <bdi>owner_word_booklet</bdi> | <bdi>identity_conflict</bdi> | <bdi>collection_not_in_map:2164</bdi> |

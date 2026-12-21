@@ -1,0 +1,76 @@
+{
+  "id": "collection.phd-msrt.english-general",
+  "familyId": "family.phd-msrt",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.doctorate",
+  "officialCode": "ENG",
+  "titleFa": "زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱)",
+  "cycleFa": "۱۳۹۸ تا ۱۴۰۱",
+  "status": "historical_official",
+  "evidenceIds": [
+    "ev.exam-section-ranges-docx"
+  ],
+  "note": "این مجموعه برای سه دفترچهٔ مستقل زبان عمومی دکتری با کدهای کنترل 801C، 551C و 151 تعریف شده است. کد مجموعهٔ رسمی این دفترچه‌ها در سربرگ نیامده و کد مجموعهٔ ۲۱۶۲ برای آن‌ها جعل نمی‌شود؛ بنابراین examSetCode تهی می‌ماند و شناسهٔ داخلی ENG فقط برای ویرایش‌ها و شناسهٔ دفترچه به کار می‌رود. سال ۱۴۰۰ فقط از نام فایل استخراج شده و شاهد آن filename_derived ثبت شده است.",
+  "bookletControlCodes": [
+    "801C",
+    "551C",
+    "151"
+  ],
+  "components": [
+    {
+      "id": "subject.phdEnglish.grammar",
+      "officialNo": 1,
+      "titleFa": "گرامر",
+      "aliases": [
+        "Grammar"
+      ],
+      "topicGroupId": "topic.english",
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "id": "subject.phdEnglish.vocabulary",
+      "officialNo": 2,
+      "titleFa": "واژگان",
+      "aliases": [
+        "Vocabulary"
+      ],
+      "topicGroupId": "topic.english",
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "id": "subject.phdEnglish.reading_comprehension",
+      "officialNo": 3,
+      "titleFa": "درک مطلب",
+      "aliases": [
+        "Reading Comprehension"
+      ],
+      "topicGroupId": "topic.english",
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    }
+  ],
+  "questionBank": {
+    "source": "apps/worker/src/data/canonical-question-registry.json",
+    "manifest": "question-manifest.json",
+    "registrySelector": {
+      "examLevel": "doctorate",
+      "questionIdPrefix": "q.phdeng",
+      "evidenceId": "ev.exam-section-ranges-docx",
+      "rationale": "شناسه‌های ۹۰ سؤال واردشده با پیشوند q.phdeng در رجیستری canonical هستند و examSetCode آن‌ها تهی است؛ همین پیشوند مجموعه را بدون جعل کد مجموعه مشخص می‌کند."
+    }
+  },
+  "unresolved": [
+    "متن ۹۰ سؤال سه دفترچهٔ زبان عمومی وارد رجیستری canonical شده است؛ کلید رسمی پاسخ در منابع بررسی‌شده در دسترس نیست و همه با answer_state=missing ثبت شده‌اند.",
+    "بازبینی حقوقی و علمی سؤال‌های زبان عمومی انجام نشده است (review_status=not_reviewed).",
+    "کد مجموعهٔ رسمی این دفترچه‌ها در سربرگ نیامده است؛ شناسهٔ داخلی ENG جایگزین کد رسمی نیست و examSetCode تهی می‌ماند.",
+    "سال ۱۴۰۰ فقط از نام فایل استخراج شده است و شاهد مستقل دیگری در متن سربرگ برای آن ثبت نشده است."
+  ]
+}

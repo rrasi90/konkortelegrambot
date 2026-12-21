@@ -43,6 +43,10 @@ import {
   PHD_2107_BOOKLETS,
   PHD_2107_DOCX_QUESTIONS,
 } from '../../../src/data/phd2107Docx';
+import {
+  PHD_ENGLISH_BOOKLETS,
+  PHD_ENGLISH_DOCX_QUESTIONS,
+} from '../../../src/data/phdEnglishDocx';
 import { INITIAL_QUESTION_BANK } from '../../../src/data/konkorData';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server';
 
@@ -87,6 +91,7 @@ interface ResolvedIdentity {
 
 const MASTER_ID = /^q\.k(\d{4})\.(\d+)$/;
 const PHD_ID = /^q\.phd([0-9]+)\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/;
+const PHD_ENGLISH_ID = /^q\.phdeng\.(\d{4})\.([A-Za-z0-9]+)\.(\d+)$/;
 const PHD_LEGACY_ID = /^q\.phd(\d{4})\.(\d+)$/;
 
 const PERSIAN_DIGITS = '۰۱۲۳۴۵۶۷۸۹';
@@ -155,6 +160,24 @@ function phdBookletByIdentity(): Map<string, PhdBookletIdentity> {
   return map;
 }
 
+type PhdEnglishBookletIdentity = {
+  examSetCode: null;
+  year: number;
+  bookletNumber: string;
+  bookletControlCode: string;
+};
+
+/** دفترچه‌های زبان عمومی دکتری examSetCode ندارند؛ کلید هویت سال|کنترل است. */
+function phdEnglishBookletByIdentity(): Map<string, PhdEnglishBookletIdentity> {
+  const map = new Map<string, PhdEnglishBookletIdentity>();
+  for (const booklet of PHD_ENGLISH_BOOKLETS) {
+    const key = `${booklet.year}|${booklet.bookletControlCode}`;
+    if (map.has(key)) throw new Error(`AER-04: مدخل تکراری رجیستر زبان عمومی دکتری: ${key}`);
+    map.set(key, booklet);
+  }
+  return map;
+}
+
 /**
  * نگاشت حقوق از بانک سؤال. رجیستری از دادهٔ کلاینت ساخته می‌شود و فیلد حقوق را
  * ندارد؛ بدون این نگاشت، تأیید مالک به رکوردهای سرو‌شده نمی‌رسد.
@@ -178,6 +201,7 @@ function loadBankRights(): Map<string, string> {
 export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): RegistryBuildResult {
   const masterBooklets = masterBookletByYear();
   const phdBooklets = phdBookletByIdentity();
+  const phdEnglishBooklets = phdEnglishBookletByIdentity();
   const bankRights = loadBankRights();
 
   const docxIds = new Set(
@@ -186,6 +210,7 @@ export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): Reg
       ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
       ...PHD_TOURISM_2170_DOCX_QUESTIONS,
       ...PHD_2107_DOCX_QUESTIONS,
+      ...PHD_ENGLISH_DOCX_QUESTIONS,
     ].map((q) => String(q.id)),
   );
   const yearlyById = new Map(YEARLY_KONKOR_QUESTIONS.map((q) => [String(q.id), q]));
@@ -244,7 +269,18 @@ export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): Reg
     const yearly = yearlyById.get(id);
 
     if (yearly) {
-      push(buildExamRecord(yearly, id, key.bank, docxIds, masterBooklets, phdBooklets, bankRights));
+      push(
+        buildExamRecord(
+          yearly,
+          id,
+          key.bank,
+          docxIds,
+          masterBooklets,
+          phdBooklets,
+          phdEnglishBooklets,
+          bankRights,
+        ),
+      );
       continue;
     }
 
@@ -311,19 +347,34 @@ export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): Reg
 
   // پرسش‌های DOCX دکتری بدون ردیف کلید نیز باید هویت canonical داشته باشند؛
   // فقدان کلید به معنی فقدان خودِ سؤال نیست و هرگز با گزینهٔ حدسی پر نمی‌شود.
-  // گردشگری ۲۱۷۰ و مدیریت ۲۱۰۷: هویت سند و بخش رسمی تأیید شده اما در هیچ
-  // منبع موجودی کلید پاسخ نیست؛ این رکوردها با وضعیت partial و دلیل
-  // missing_answer_key ثبت می‌شوند و هرگز کلید حدسی نمی‌گیرند.
+  // گردشگری ۲۱۷۰، مدیریت ۲۱۰۷ و زبان عمومی دکتری ۱۳۹۸–۱۴۰۱: هویت سند و بخش رسمی
+  // تأیید شده اما در هیچ منبع موجودی کلید پاسخ نیست؛ این رکوردها با وضعیت partial و
+  // دلیل missing_answer_key ثبت می‌شوند و هرگز کلید حدسی نمی‌گیرند.
   const unkeyedDocxIds = new Set(
-    [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS].map((question) => String(question.id)),
+    [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS, ...PHD_ENGLISH_DOCX_QUESTIONS].map(
+      (question) => String(question.id),
+    ),
   );
-  const unkeyedDocxQuestions = [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS]
+  const unkeyedDocxQuestions = [
+    ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+    ...PHD_2107_DOCX_QUESTIONS,
+    ...PHD_ENGLISH_DOCX_QUESTIONS,
+  ]
     .filter((question) => !keyIds.has(String(question.id)))
     .sort((a, b) => compareIds(String(a.id), String(b.id)));
   for (const question of unkeyedDocxQuestions) {
     const id = String(question.id);
     if (keyIds.has(id)) continue;
-    const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets, bankRights);
+    const sourceRecord = buildExamRecord(
+      question,
+      id,
+      null,
+      docxIds,
+      masterBooklets,
+      phdBooklets,
+      phdEnglishBooklets,
+      bankRights,
+    );
     push({
       ...sourceRecord,
       status: 'partial',
@@ -343,7 +394,16 @@ export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): Reg
     if (!quarantined) {
       throw new Error(`AER-04: سؤال دکتری بدون کلید خارج از فهرست قرنطینه است: ${id}`);
     }
-    const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets, bankRights);
+    const sourceRecord = buildExamRecord(
+      question,
+      id,
+      null,
+      docxIds,
+      masterBooklets,
+      phdBooklets,
+      phdEnglishBooklets,
+      bankRights,
+    );
     // هویت/منبع رسمی را حفظ می‌کنیم، اما به‌دلیل نبود کلید پاسخ، سؤال blocked می‌ماند.
     push({
       ...sourceRecord,
@@ -376,7 +436,8 @@ function buildExamRecord(
   bank: string | null,
   docxIds: ReadonlySet<string>,
   masterBooklets: ReadonlyMap<number, { bookletCode: string }>,
-  phdBooklets: ReadonlyMap<string, { examSetCode: string; bookletControlCode: string; year: number }>,
+  phdBooklets: ReadonlyMap<string, { examSetCode: string | null; bookletControlCode: string; year: number }>,
+  phdEnglishBooklets: ReadonlyMap<string, { examSetCode: null; bookletControlCode: string; year: number }>,
   bankRights: ReadonlyMap<string, string>,
 ): Omit<CanonicalQuestionRecord, 'recordVersion' | 'enteredAt' | 'entryMethod'> {
   const level = question.examLevel === 'دکتری' ? 'doctorate' : question.examLevel === 'ارشد' ? 'master' : null;
@@ -386,7 +447,15 @@ function buildExamRecord(
       ? question.sourceReference.trim()
       : null;
   const isDocx = docxIds.has(id);
-  const identity = resolveIdentity(id, question, level, year, masterBooklets, phdBooklets);
+  const identity = resolveIdentity(
+    id,
+    question,
+    level,
+    year,
+    masterBooklets,
+    phdBooklets,
+    phdEnglishBooklets,
+  );
 
   const verified = identity.resolved && isDocx;
   const ambiguity = verified
@@ -432,7 +501,8 @@ function resolveIdentity(
   level: 'master' | 'doctorate' | null,
   year: number | null,
   masterBooklets: ReadonlyMap<number, { bookletCode: string }>,
-  phdBooklets: ReadonlyMap<string, { examSetCode: string; bookletControlCode: string; year: number }>,
+  phdBooklets: ReadonlyMap<string, { examSetCode: string | null; bookletControlCode: string; year: number }>,
+  phdEnglishBooklets: ReadonlyMap<string, { examSetCode: null; bookletControlCode: string; year: number }>,
 ): ResolvedIdentity {
   const questionNumber =
     typeof question.bookletQuestionNumber === 'number' ? question.bookletQuestionNumber : null;
@@ -477,6 +547,27 @@ function resolveIdentity(
       examSetCode: booklet.examSetCode,
       bookletControlCode: booklet.bookletControlCode,
       locator: `phd:${booklet.examSetCode}/${booklet.year}/${booklet.bookletControlCode}#${questionNumber ?? '?'}`,
+      resolved: true,
+      ambiguity: null,
+    };
+  }
+
+  const englishMatch = PHD_ENGLISH_ID.exec(id);
+  if (englishMatch) {
+    if (levelYearMismatch) return emptyIdentity('exam_identity_missing', questionNumber);
+    const idYear = Number(englishMatch[1]);
+    if (level !== 'doctorate' || idYear !== year) {
+      return emptyIdentity('id_year_mismatch', questionNumber);
+    }
+    const control = englishMatch[2]!;
+    const booklet = phdEnglishBooklets.get(`${year}|${control}`);
+    if (!booklet) return emptyIdentity('booklet_register_entry_missing', questionNumber);
+    return {
+      bookletCode: null,
+      bookletQuestionNumber: questionNumber,
+      examSetCode: null,
+      bookletControlCode: booklet.bookletControlCode,
+      locator: `phdeng:${year}/${booklet.bookletControlCode}#${questionNumber ?? '?'}`,
       resolved: true,
       ambiguity: null,
     };

@@ -49,6 +49,18 @@ const management2107ImportReport = JSON.parse(
     'utf8',
   ),
 ) as { keylessQuestions: { id: string }[] };
+const phdEnglishImportReport = JSON.parse(
+  readFileSync(
+    join(
+      process.cwd(),
+      'content',
+      'exam-import-staging',
+      'phd-english-1398-1401-20261221',
+      'import-report.json',
+    ),
+    'utf8',
+  ),
+) as { keylessQuestions: { id: string }[] };
 
 const serverKeys = new Map(CLIENT_BANK_ANSWER_KEYS.map((key) => [key.id, key.correctOption]));
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
@@ -65,6 +77,7 @@ const documentedKeyless = new Set(
     ...phdImportReport.keylessQuestions,
     ...tourismImportReport.keylessQuestions,
     ...management2107ImportReport.keylessQuestions,
+    ...phdEnglishImportReport.keylessQuestions,
   ].map((row) => row.id),
 );
 const normalize = (text: string) => text.replace(/[\u200c\s]+/g, ' ').trim();
@@ -100,7 +113,8 @@ describe('بانک سؤال آزمون‌ها', () => {
     for (const question of YEARLY_KONKOR_QUESTIONS) {
       if (typeof question.bookletQuestionNumber !== 'number') continue;
       const level = isDoctorateQuestion(question) ? 'دکتری' : 'ارشد';
-      const controlMatch = /^q\.phd\d{4}\.\d{4}\.([A-Za-z0-9]+)\.\d+$/.exec(String(question.id));
+      const controlMatch =
+        /^q\.phd(?:\d{4}\.\d{4}|eng\.\d{4})\.([A-Za-z0-9]+)\.\d+$/.exec(String(question.id));
       const bookletSegment = level === 'دکتری' ? (controlMatch?.[1] ?? 'core') : '';
       const tuple = `${question.examYear}|${level}|${bookletSegment}|${question.bookletQuestionNumber}`;
       if (seen.has(tuple)) problems.push(`تکرار ${tuple}`);

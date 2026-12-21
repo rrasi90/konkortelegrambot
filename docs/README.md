@@ -25,6 +25,7 @@
 | `docs/content-coverage/` | پوشش کتاب‌ها، فصل‌ها و ثبت کدهای آزمون | [BOOKS-COVERAGE.md](content-coverage/BOOKS-COVERAGE.md) |
 | `docs/exam-ocr/` | خروجی OCR دفترچه‌ها برای خط استیجینگ آزمون | — |
 | `docs/exam-data/` | گزارش یکپارچه‌سازی فایل‌ها و داده‌های کنکور | [CONSOLIDATION_REPORT_FA.md](exam-data/CONSOLIDATION_REPORT_FA.md) |
+| `docs/exams/` | موجودی منابع Word، بازه‌های سؤال و گزارش‌های داوری آزمون | [KONKOR_WORD_FILES_INVENTORY_FA.md](exams/KONKOR_WORD_FILES_INVENTORY_FA.md) |
 
 ## تجربه و طراحی یادگیری
 

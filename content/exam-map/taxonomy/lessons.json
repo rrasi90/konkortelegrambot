@@ -10,9 +10,9 @@
     "content/exam-map/taxonomy/coverage-gaps.json"
   ],
   "summary": {
-    "total": 136,
+    "total": 139,
     "byKind": {
-      "subject": 89,
+      "subject": 92,
       "legacy": 2,
       "component": 27,
       "bundle": 12,
@@ -21,7 +21,7 @@
     "byStatus": {
       "official_verified": 120,
       "legacy_booklet_section": 2,
-      "historical_official": 3,
+      "historical_official": 6,
       "historical_booklet_section": 5,
       "booklet_derived": 6
     },
@@ -45,6 +45,11 @@
         "lessonCount": 6,
         "examKey": "phd2170",
         "officialCode": "2170"
+      },
+      "collection.phd-msrt.english-general": {
+        "lessonCount": 3,
+        "examKey": "phdEnglish",
+        "officialCode": "ENG"
       },
       "collection.master.1142": {
         "lessonCount": 19,
@@ -248,6 +253,20 @@
       "lessonCount": 6
     },
     {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "titleFa": "زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱)",
+      "cycleFa": "۱۳۹۸ تا ۱۴۰۱",
+      "lessonCount": 3
+    },
+    {
       "scopeId": "collection.master.1142",
       "collectionId": "collection.master.1142",
       "familyId": "family.master-msrt",
@@ -304,6 +323,10 @@
       "id": "lesson.daneshjo-moallem1404.s1",
       "kind": "subject",
       "titleFa": "هوش و استعداد معلمی",
+      "aliases": [
+        "هوش و استعداد معلمی"
+      ],
+      "topicGroupId": "topic.aptitude",
       "sourceEntityId": "subject.moallem1404.aptitude",
       "parentId": "exam.sanjesh.daneshjo-moallem.1404",
       "officialMeta": {
@@ -313,11 +336,7 @@
       "status": "official_verified",
       "evidenceIds": [
         "ev.moallem1404-booklet"
-      ],
-      "aliases": [
-        "هوش و استعداد معلمی"
-      ],
-      "topicGroupId": "topic.aptitude"
+      ]
     },
     {
       "scopeId": "exam.sanjesh.daneshjo-moallem.1404",
@@ -332,6 +351,10 @@
       "id": "lesson.daneshjo-moallem1404.s2",
       "kind": "subject",
       "titleFa": "تعلیم و تربیت اسلامی",
+      "aliases": [
+        "تعلیم و تربیت اسلامی"
+      ],
+      "topicGroupId": "topic.islamic",
       "sourceEntityId": "subject.moallem1404.islamic_education",
       "parentId": "exam.sanjesh.daneshjo-moallem.1404",
       "officialMeta": {
@@ -341,11 +364,7 @@
       "status": "official_verified",
       "evidenceIds": [
         "ev.moallem1404-booklet"
-      ],
-      "aliases": [
-        "تعلیم و تربیت اسلامی"
-      ],
-      "topicGroupId": "topic.islamic"
+      ]
     },
     {
       "scopeId": "family.master-medical",
@@ -2307,6 +2326,10 @@
       "id": "lesson.phd2107.s1",
       "kind": "subject",
       "titleFa": "روش تحقیق و آمار",
+      "aliases": [
+        "روش تحقیق و آمار"
+      ],
+      "topicGroupId": "topic.math_stats_research",
       "sourceEntityId": "subject.phd2107.research_methods",
       "parentId": "collection.phd-msrt.2107",
       "officialMeta": {
@@ -2316,11 +2339,7 @@
       "status": "historical_official",
       "evidenceIds": [
         "ev.exam-section-ranges-docx"
-      ],
-      "aliases": [
-        "روش تحقیق و آمار"
-      ],
-      "topicGroupId": "topic.math_stats_research"
+      ]
     },
     {
       "scopeId": "collection.phd-msrt.2107",
@@ -2335,6 +2354,10 @@
       "id": "lesson.phd2107.s2",
       "kind": "subject",
       "titleFa": "مبانی سازمان و مدیریت",
+      "aliases": [
+        "مبانی سازمان و مدیریت"
+      ],
+      "topicGroupId": "topic.management",
       "sourceEntityId": "subject.phd2107.organization_management",
       "parentId": "collection.phd-msrt.2107",
       "officialMeta": {
@@ -2344,11 +2367,7 @@
       "status": "historical_official",
       "evidenceIds": [
         "ev.exam-section-ranges-docx"
-      ],
-      "aliases": [
-        "مبانی سازمان و مدیریت"
-      ],
-      "topicGroupId": "topic.management"
+      ]
     },
     {
       "scopeId": "collection.phd-msrt.2107",
@@ -2363,6 +2382,10 @@
       "id": "lesson.phd2107.s3",
       "kind": "subject",
       "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "aliases": [
+        "اصول و مبانی مدیریت از دیدگاه اسلام"
+      ],
+      "topicGroupId": "topic.islamic",
       "sourceEntityId": "subject.phd2107.islamic_management",
       "parentId": "collection.phd-msrt.2107",
       "officialMeta": {
@@ -2372,11 +2395,7 @@
       "status": "historical_official",
       "evidenceIds": [
         "ev.exam-section-ranges-docx"
-      ],
-      "aliases": [
-        "اصول و مبانی مدیریت از دیدگاه اسلام"
-      ],
-      "topicGroupId": "topic.islamic"
+      ]
     },
     {
       "scopeId": "collection.phd-msrt.2162",
@@ -3694,6 +3713,93 @@
         "ev.phd1406-collections-table"
       ],
       "topicGroupId": "topic.mixed_bundles"
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "id": "lesson.phdEnglish.s1",
+      "kind": "subject",
+      "titleFa": "گرامر",
+      "aliases": [
+        "گرامر",
+        "Grammar"
+      ],
+      "topicGroupId": "topic.english",
+      "sourceEntityId": "subject.phdEnglish.grammar",
+      "parentId": "collection.phd-msrt.english-general",
+      "officialMeta": {
+        "officialNo": 1,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "id": "lesson.phdEnglish.s2",
+      "kind": "subject",
+      "titleFa": "واژگان",
+      "aliases": [
+        "واژگان",
+        "Vocabulary"
+      ],
+      "topicGroupId": "topic.english",
+      "sourceEntityId": "subject.phdEnglish.vocabulary",
+      "parentId": "collection.phd-msrt.english-general",
+      "officialMeta": {
+        "officialNo": 2,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "id": "lesson.phdEnglish.s3",
+      "kind": "subject",
+      "titleFa": "درک مطلب",
+      "aliases": [
+        "درک مطلب",
+        "Reading Comprehension"
+      ],
+      "topicGroupId": "topic.english",
+      "sourceEntityId": "subject.phdEnglish.reading_comprehension",
+      "parentId": "collection.phd-msrt.english-general",
+      "officialMeta": {
+        "officialNo": 3,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
     },
     {
       "scopeId": "exam.sanjesh.sarasi.1404",
