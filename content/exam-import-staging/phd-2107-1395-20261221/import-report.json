@@ -1,0 +1,512 @@
+{
+  "schemaVersion": "phd-2107-import-report-v1",
+  "generatedBy": "scripts/exams/import-phd-2107.mts",
+  "staging": "content/exam-import-staging/phd-2107-1395-20261221/staging.json",
+  "policy": "هویت از سربرگ Word و جدول manifest تطبیق داده می‌شود؛ اختلاف کل دفترچه را قرنطینه می‌کند. کلید پاسخ حدس زده نمی‌شود. بخش‌های صریح Word مبنای جای‌گذاری در سه درس تاریخی است.",
+  "totals": {
+    "documents": 1,
+    "declared": 75,
+    "parsed": 75,
+    "accepted": 75,
+    "rejected": 0,
+    "duplicate_candidates": 0,
+    "keyed": 0,
+    "keyless": 75,
+    "incomplete": 0,
+    "unmapped": 0
+  },
+  "byYear": [
+    {
+      "year": 1395,
+      "code": "2107",
+      "control": "104D",
+      "declared": 75,
+      "parsed": 75,
+      "accepted": 75,
+      "rejected": 0,
+      "duplicate_candidates": 0,
+      "keyed": 0,
+      "keyless": 75,
+      "incomplete": 0,
+      "unmapped": 0,
+      "rejectedByReason": {},
+      "answerKey": {
+        "state": "missing",
+        "reason": "no_key_table_in_docx_and_no_published_2107_evidence",
+        "count": 0
+      },
+      "sections": [
+        {
+          "title": "روش تحقیق و آمار",
+          "from": 1,
+          "to": 25,
+          "lessonId": "lesson.phd2107.s1"
+        },
+        {
+          "title": "مبانی سازمان و مدیریت",
+          "from": 26,
+          "to": 50,
+          "lessonId": "lesson.phd2107.s2"
+        },
+        {
+          "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+          "from": 51,
+          "to": 75,
+          "lessonId": "lesson.phd2107.s3"
+        }
+      ],
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx",
+      "sourceSha256": "d05954c26dba78318624496247121c4e66418fefdeaf8f7588a3f2459b973961",
+      "declaredVerified": true
+    }
+  ],
+  "keylessQuestions": [
+    {
+      "id": "q.phd2107.1395.104D.1",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.2",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.3",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.4",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.5",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.6",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.7",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.8",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.9",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.10",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.11",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.12",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.13",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.14",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.15",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.16",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.17",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.18",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.19",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.20",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.21",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.22",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.23",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.24",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.25",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.26",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.27",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.28",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.29",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.30",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.31",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.32",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.33",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.34",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.35",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.36",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.37",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.38",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.39",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.40",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.41",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.42",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.43",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.44",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.45",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.46",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.47",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.48",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.49",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.50",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.51",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.52",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.53",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.54",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.55",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.56",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.57",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.58",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.59",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.60",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.61",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.62",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.63",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.64",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.65",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.66",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.67",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.68",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.69",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.70",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.71",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.72",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.73",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.74",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    },
+    {
+      "id": "q.phd2107.1395.104D.75",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
+    }
+  ],
+  "exceptions": [],
+  "answerKeyPolicy": {
+    "state": "missing",
+    "reason": "the 2107 Word booklet contains no key table and no 2107 published key evidence exists in repo",
+    "conflicts": [],
+    "countByYear": {
+      "1395": {
+        "verified": 0,
+        "missing": 75,
+        "conflict": 0
+      }
+    }
+  },
+  "sourceFiles": [
+    {
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx",
+      "sha256": "d05954c26dba78318624496247121c4e66418fefdeaf8f7588a3f2459b973961",
+      "identity": {
+        "examLevel": "doctorate",
+        "examYear": 1395,
+        "examSetCode": "2107",
+        "bookletNumber": "1",
+        "bookletControlCode": "104D",
+        "declaredQuestionCount": 75,
+        "durationMinutes": 120,
+        "examDate": "1394/12/14",
+        "scheduleTable": [
+          [
+            "ردیف",
+            "عنوان دروس اختصاصی",
+            "تعداد سؤال",
+            "از شماره",
+            "تا شماره"
+          ],
+          [
+            "۱",
+            "روش تحقیق و آمار — مبانی سازمان و مدیریت — اصول و مبانی مدیریت از دیدگاه اسلام",
+            "۷۵",
+            "۱",
+            "۷۵"
+          ]
+        ]
+      },
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "labelRaw": "اول",
+          "sectionTitleRaw": "روش تحقیق و آمار",
+          "questionStart": 1,
+          "questionEnd": 25,
+          "sourceBlockIndex": 6
+        },
+        {
+          "sectionOrdinal": 2,
+          "labelRaw": "دوم",
+          "sectionTitleRaw": "مبانی سازمان و مدیریت",
+          "questionStart": 26,
+          "questionEnd": 50,
+          "sourceBlockIndex": 59
+        },
+        {
+          "sectionOrdinal": 3,
+          "labelRaw": "سوم",
+          "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+          "questionStart": 51,
+          "questionEnd": 75,
+          "sourceBlockIndex": 110
+        }
+      ],
+      "declaredRows": 1
+    }
+  ]
+}

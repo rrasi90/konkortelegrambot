@@ -15,6 +15,7 @@
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from './yearlyKonkorExams';
 import { YEARLY_PHD_BOOKLETS } from './phdKonkorBooklets';
 import { PHD_TOURISM_2170_BOOKLETS } from './phdTourism2170Docx';
+import { PHD_2107_BOOKLETS } from './phd2107Docx';
 import { INITIAL_QUESTION_BANK, mergeQuestionsUnique } from './konkorData';
 
 export type ExamLevel = 'ارشد' | 'دکتری';
@@ -111,8 +112,9 @@ export function getArshadCoverage(): CoverageReport {
 /**
  * پوشش آزمون دکتری.
  * از ۱۴۰۵/۰۹ رجیستر دفترچهٔ دکتری (`YEARLY_PHD_BOOKLETS`) موجود است ولی **موجودی
- * جزئی** است: ۲۱۶۹ (۱۳۹۶–۱۴۰۲) و چتری ۲۱۶۲ (۱۴۰۳–۱۴۰۴) ثبت شده‌اند؛ هستهٔ ۲۱۶۲
- * (۱۳۹۶–۱۴۰۲)، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳، ۲۱۱۵ و سال ۱۴۰۵ هنوز ثبت نشده‌اند.
+ * جزئی** است: ۲۱۶۹ (۱۳۹۶–۱۴۰۲)، چتری ۲۱۶۲ (۱۴۰۳–۱۴۰۴)، گردشگری ۲۱۷۰ (۱۳۹۶–۱۴۰۵) و
+ * کارنامهٔ تاریخی ۲۱۰۷ (۱۳۹۵) ثبت شده‌اند؛ هستهٔ ۲۱۶۲
+ * (۱۳۹۶–۱۴۰۲)، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳ و ۲۱۱۵ هنوز ثبت نشده‌اند.
  * مخرج فقط دفترچه‌های ثبت‌شده است و هرگز به‌عنوان پوشش کامل ده‌سالهٔ دکتری تفسیر
  * نمی‌شود (سند پوشش §۸). چند دفترچه در یک سال (چتری) جمع مخرج همان سال می‌شوند.
  */
@@ -125,7 +127,7 @@ export function getDoctorateCoverage(): CoverageReport {
   // مخرج فقط مدخل‌های رسمی دفترچه است؛ سؤال‌های تألییدی/منتخب بدون شمارهٔ دفترچه در این کسر نمی‌آیند.
   const bookletQuestions = doctorateQuestions.filter((q) => typeof q.bookletQuestionNumber === 'number');
 
-  const allPhdBooklets = [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS];
+  const allPhdBooklets = [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS, ...PHD_2107_BOOKLETS];
   const byYearMap = new Map<number, { declared: number; available: number; declaredVerified: boolean }>();
   const registeredSetsByYear = new Map<number, Set<string>>();
   for (const booklet of allPhdBooklets) {
@@ -186,7 +188,7 @@ export function getDoctorateCoverage(): CoverageReport {
     byYear,
     hasBooklets: allPhdBooklets.length > 0,
     note:
-      'مخرج دکتری فقط دفترچه‌های ثبت‌شدهٔ رجیستر است (۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲، چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴ و گردشگری ۲۱۷۰ سال‌های ۱۳۹۶ تا ۱۴۰۵) ' +
+      'مخرج دکتری فقط دفترچه‌های ثبت‌شدهٔ رجیستر است (۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲، چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴، گردشگری ۲۱۷۰ سال‌های ۱۳۹۶ تا ۱۴۰۵ و کارنامهٔ تاریخی ۲۱۰۷ سال ۱۳۹۵) ' +
       'و شامل هستهٔ ۲۱۶۲ سال‌های ۱۳۹۶ تا ۱۴۰۲، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳ و ۲۱۱۵ نیست؛ ' +
       `بنابراین درصد (${percentOf(bookletAttached, declared)}٪) پوششِ همین موجودی جزئی است، نه پوشش کامل ده‌سالهٔ دکتری (سند پوشش §۸). ` +
       `عدد available کل سؤال‌های دکتری بانک (شامل ۱۴۰۵ و تألییدی‌ها) است و در این کسر نیست.`,

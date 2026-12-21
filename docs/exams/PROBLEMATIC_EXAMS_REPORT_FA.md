@@ -8,8 +8,8 @@
 
 | وضعیت | دفترچه |
 |---|---:|
-| verified_exam | ۲۵ |
-| limited_exam | ۱۷ |
+| verified_exam | ۲۶ |
+| limited_exam | ۱۶ |
 | problematic_exam | ۴ |
 | blocked_exam | ۱ |
 | **جمع** | **۴۷** |
@@ -31,7 +31,6 @@
 
 | دفترچه | problemCount | کل سؤال |
 |---|---:|---:|
-| `doctorate:1395:2107:104D` | ۰ | ۷۵ |
 | `doctorate:1399:2162:125D` | ۲ | ۸۰ |
 | `doctorate:1401:2162:1250` | ۰ | — |
 | `master:1391:1142:103D` | ۸ | ۳۲۰ |

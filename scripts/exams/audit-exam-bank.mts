@@ -16,6 +16,7 @@ import { fileURLToPath } from 'node:url';
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from '../../src/data/yearlyKonkorExams';
 import { YEARLY_PHD_BOOKLETS } from '../../src/data/phdKonkorBooklets';
 import { PHD_TOURISM_2170_BOOKLETS } from '../../src/data/phdTourism2170Docx';
+import { PHD_2107_BOOKLETS } from '../../src/data/phd2107Docx';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import { getArshadCoverage, getDoctorateCoverage, isDoctorateQuestion } from '../../src/data/examCoverage';
 import { DOCTORATE_EXAM_YEAR_STRUCTURES } from '@ael/contracts';
@@ -53,6 +54,7 @@ interface DuplicateOptionSourceReview {
 const duplicateOptionReviewPaths = [
   join(evidenceDir, 'duplicate-option-source-review-2026-12-01.json'),
   join(evidenceDir, 'phd-tourism-2170-duplicate-options-review.json'),
+  join(evidenceDir, 'phd-2107-duplicate-options-review.json'),
 ];
 const duplicateOptionReview: DuplicateOptionSourceReview = {
   items: duplicateOptionReviewPaths
@@ -118,7 +120,7 @@ const stemScopes = new Map<string, Set<string>>();
 const numberSeen = new Set<string>();
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
 const phdBookletByIdentity = new Map(
-  [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS].map((booklet) => [
+  [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS, ...PHD_2107_BOOKLETS].map((booklet) => [
     `${booklet.examSetCode}|${booklet.year}|${booklet.bookletControlCode}`,
     booklet,
   ]),
@@ -231,8 +233,8 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
         duplicateGroups.length === 1 &&
         JSON.stringify(duplicateGroups[0].indexes) === JSON.stringify([...sourceReview.duplicateOptions].sort((a, b) => a - b)) &&
         duplicateGroups[0].value === normalize(sourceReview.duplicateText);
-      const matchesTourismReview =
-        question.id.startsWith('q.phd2170.') &&
+      const matchesGroupedReview =
+        (question.id.startsWith('q.phd2170.') || question.id.startsWith('q.phd2107.')) &&
         sourceReview?.status === 'source_docx_duplicate_confirmed' &&
         Array.isArray(sourceReview.duplicateGroups) &&
         duplicateGroups.length === sourceReview.duplicateGroups.length &&
@@ -243,7 +245,7 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
             group.value === normalize(expected.text)
           );
         });
-      const matchesSourceReview = matchesSingleReview || matchesTourismReview;
+      const matchesSourceReview = matchesSingleReview || matchesGroupedReview;
       if (matchesSourceReview) sourceConfirmedOptionDefects.push(question.id);
       else violations.push(`گزینهٔ تکراری بدون تطبیق کامل با گزارش منبع: ${question.id}`);
     }
@@ -468,24 +470,26 @@ for (const level of ['ارشد', 'دکتری'] as const) {
 }
 
 const reviewedDuplicateIds = new Set(duplicateOptionReview.items.map((item) => item.id));
-// گردشگری ۲۱۷۰ کلید رسمی ندارد؛ بنابراین سیاست امتیازدهی گزینهٔ تکراری برای آن
-// فعلاً اعمال نمی‌شود و فقط شاهد تکرار در Word مالک ثبت است.
-const tourismDuplicateIds = new Set(
-  duplicateOptionReview.items.filter((item) => item.id.startsWith('q.phd2170.')).map((item) => item.id),
+// گردشگری ۲۱۷۰ و مدیریت ۲۱۰۷ کلید رسمی ندارند؛ بنابراین سیاست امتیازدهی گزینهٔ
+// تکراری برای آن‌ها فعلاً اعمال نمی‌شود و فقط شاهد تکرار در Word مالک ثبت است.
+const keylessDuplicateIds = new Set(
+  duplicateOptionReview.items
+    .filter((item) => item.id.startsWith('q.phd2170.') || item.id.startsWith('q.phd2107.'))
+    .map((item) => item.id),
 );
 const missingDuplicateReviewIds = [...reviewedDuplicateIds].filter(
-  (id) => !sourceConfirmedOptionDefects.includes(id) && !tourismDuplicateIds.has(id),
+  (id) => !sourceConfirmedOptionDefects.includes(id) && !keylessDuplicateIds.has(id),
 );
 if (missingDuplicateReviewIds.length > 0) {
   violations.push(`گزارش تکرار گزینه با بانک هم‌خوان نیست یا سؤال پیدا نشد: ${missingDuplicateReviewIds.join('، ')}`);
 }
 const unresolvedSourceConfirmedOptionDefects = sourceConfirmedOptionDefects.filter(
-  (id) => !hasDocumentedDuplicateScoring(id) && !tourismDuplicateIds.has(id),
+  (id) => !hasDocumentedDuplicateScoring(id) && !keylessDuplicateIds.has(id),
 );
-const tourismDuplicateDefects = sourceConfirmedOptionDefects.filter((id) => tourismDuplicateIds.has(id));
-if (tourismDuplicateDefects.length > 0) {
+const keylessDuplicateDefects = sourceConfirmedOptionDefects.filter((id) => keylessDuplicateIds.has(id));
+if (keylessDuplicateDefects.length > 0) {
   notices.push(
-    `${tourismDuplicateDefects.length} سؤال ۲۱۷۰ گزینهٔ هم‌متن در Word مالک دارند (حفظ‌شده بدون ویرایش)؛ چون کلید رسمی ندارند، سیاست امتیازدهی تا تأمین کلید اعمال نمی‌شود: ${tourismDuplicateDefects.join('، ')}`,
+    `${keylessDuplicateDefects.length} سؤال بی‌کلید ۲۱۷۰/۲۱۰۷ گزینهٔ هم‌متن در Word مالک دارند (حفظ‌شده بدون ویرایش)؛ چون کلید رسمی ندارند، سیاست امتیازدهی تا تأمین کلید اعمال نمی‌شود: ${keylessDuplicateDefects.join('، ')}`,
   );
 }
 const resolvedDuplicateOptionCount = sourceConfirmedOptionDefects.length - unresolvedSourceConfirmedOptionDefects.length;

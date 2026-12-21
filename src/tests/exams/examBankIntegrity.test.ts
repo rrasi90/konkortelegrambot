@@ -13,6 +13,7 @@ import { join } from 'node:path';
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from '../../data/yearlyKonkorExams';
 import { EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../data/examArchiveDocx';
 import { PHD_TOURISM_2170_DOCX_QUESTIONS } from '../../data/phdTourism2170Docx';
+import { PHD_2107_DOCX_QUESTIONS } from '../../data/phd2107Docx';
 import { getArshadCoverage, isDoctorateQuestion } from '../../data/examCoverage';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server';
 
@@ -42,12 +43,19 @@ const tourismImportReport = JSON.parse(
     'utf8',
   ),
 ) as { keylessQuestions: { id: string }[] };
+const management2107ImportReport = JSON.parse(
+  readFileSync(
+    join(process.cwd(), 'content', 'exam-import-staging', 'phd-2107-1395-20261221', 'import-report.json'),
+    'utf8',
+  ),
+) as { keylessQuestions: { id: string }[] };
 
 const serverKeys = new Map(CLIENT_BANK_ANSWER_KEYS.map((key) => [key.id, key.correctOption]));
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
 const docxIds = new Set([
   ...EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => question.id),
   ...PHD_TOURISM_2170_DOCX_QUESTIONS.map((question) => String(question.id)),
+  ...PHD_2107_DOCX_QUESTIONS.map((question) => String(question.id)),
 ]);
 /** سؤال‌هایی که طبق سیاست ثبت‌شده عمداً بدون کلید سمت سرور مانده‌اند (NEEDS_SOURCE ارشد و دکتری). */
 const documentedKeyless = new Set(
@@ -56,6 +64,7 @@ const documentedKeyless = new Set(
     ...docxImportReport.keylessQuestions,
     ...phdImportReport.keylessQuestions,
     ...tourismImportReport.keylessQuestions,
+    ...management2107ImportReport.keylessQuestions,
   ].map((row) => row.id),
 );
 const normalize = (text: string) => text.replace(/[\u200c\s]+/g, ' ').trim();

@@ -5,7 +5,7 @@
   "summary": {
     "editions": 43,
     "rangedEditions": 41,
-    "editionsWithQuestions": 40,
+    "editionsWithQuestions": 41,
     "totalBooklets": 45,
     "totalRanges": 350,
     "sourceFiles": 91,
@@ -22,7 +22,7 @@
       "extracted_text": 10,
       "processed_extraction": 2
     },
-    "canonicalQuestionsLinkedToEdition": 7030,
+    "canonicalQuestionsLinkedToEdition": 7105,
     "scopes": 9,
     "scopesWithSourceEditions": 5,
     "scopesWithoutExamSourceFile": 4
@@ -73,7 +73,7 @@
       "lessonCount": 3,
       "editionCount": 1,
       "rangedEditionCount": 1,
-      "questionCount": 0,
+      "questionCount": 75,
       "sourceCoverage": "has_source_editions"
     },
     {
@@ -257,10 +257,12 @@
         "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx"
       ],
       "questionCoverage": {
-        "total": 0,
-        "byPlacementStatus": {},
-        "linkedToRange": 0,
-        "coverageStatus": "ranges_only_no_questions"
+        "total": 75,
+        "byPlacementStatus": {
+          "single_lesson": 75
+        },
+        "linkedToRange": 75,
+        "coverageStatus": "ranges_and_questions"
       }
     },
     {

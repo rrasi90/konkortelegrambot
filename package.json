@@ -51,6 +51,7 @@
     "import:exam-docx": "node --import tsx scripts/exams/import-exam-docx.mts",
     "import:exam-phd-docx": "node --import tsx scripts/exams/import-phd-docx.mts",
     "import:exam-phd-tourism-2170": "node --import tsx scripts/exams/import-phd-tourism-2170.mts",
+    "import:exam-phd-2107": "node --import tsx scripts/exams/import-phd-2107.mts",
     "ael:exam:analyze": "node scripts/exams/ael-exam-analyze.mjs --run-id structural-20261106f",
     "ael:exam:recovery": "python -I scripts/exams/ael-key-text-recovery.py",
     "ael:exam:merge-keys": "python -I scripts/exams/ael-key-merge-recovered.py",

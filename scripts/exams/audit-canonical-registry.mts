@@ -29,6 +29,7 @@ import {
 } from '../../src/data/examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../src/data/phdExamArchiveDocx';
 import { PHD_TOURISM_2170_DOCX_QUESTIONS } from '../../src/data/phdTourism2170Docx';
+import { PHD_2107_DOCX_QUESTIONS } from '../../src/data/phd2107Docx';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import {
   REGISTRY_DEBT_BASELINE_PATH,
@@ -81,7 +82,11 @@ const keyIds = new Set(keyRows.map((key) => key.id));
 // آرشیو دکتری بدون کلید هم عضو جهان شناسه‌های canonical است؛
  // اما نبود key row به‌هیچ‌وجه به معنی وجود یا تأیید پاسخ نیست.
 const phdArchiveIds = new Set(
-  [...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_TOURISM_2170_DOCX_QUESTIONS].map((question) => String(question.id)),
+  [
+    ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+    ...PHD_2107_DOCX_QUESTIONS,
+  ].map((question) => String(question.id)),
 );
 const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
 for (const id of registryUniverseIds) {
@@ -93,9 +98,16 @@ for (const id of recordsById.keys()) {
 
 // ۳) سؤال‌های سالانه باید exam_scoped و هم‌مقطع/هم‌سال با منبع باشند.
 const docxIds = new Set(
-  [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_TOURISM_2170_DOCX_QUESTIONS].map((q) => String(q.id)),
+  [
+    ...EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+    ...PHD_2107_DOCX_QUESTIONS,
+  ].map((q) => String(q.id)),
 );
-const tourismIds = new Set(PHD_TOURISM_2170_DOCX_QUESTIONS.map((q) => String(q.id)));
+const unkeyedDocxIds = new Set(
+  [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS].map((q) => String(q.id)),
+);
 for (const question of YEARLY_KONKOR_QUESTIONS) {
   const id = String(question.id);
   const record = recordsById.get(id);
@@ -114,7 +126,7 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
     docxIds.has(id) &&
     record.status !== 'verified' &&
     !(
-      tourismIds.has(id) &&
+      unkeyedDocxIds.has(id) &&
       record.status === 'partial' &&
       record.ambiguityReason === 'missing_answer_key'
     )

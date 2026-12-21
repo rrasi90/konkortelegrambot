@@ -32,10 +32,10 @@
 - دکتری مدیریت ۲۱۶۲: ۹ ویرایش Word مالک با بازهٔ درس (۱۳۹۷ تا ۱۴۰۴) و ۱٬۲۴۰ سؤال canonical.
 - دکتری تاریخی ۲۱۶۹: ۷ ویرایش Word مالک از ۱۳۹۶ تا ۱۴۰۲ با ۲۸ بازهٔ درس و ۵۵۰ سؤال canonical.
 - دکتری گردشگری ۲۱۷۰: ۱۰ ویرایش Word مالک از ۱۳۹۶ تا ۱۴۰۵ با ۳۰ بازهٔ درس و **۷۶۰ سؤال canonical** (۷۶۰ appearance، سه مؤلفهٔ صریح Word: ۲۸۰/۲۴۵/۲۳۵). کلید رسمی در منابع موجود نیست؛ همه با `answer_state=missing` ثبت شدند.
-- دکتری تاریخی ۲۱۰۷: یک ویرایش Word مالک از ۱۳۹۵ با ۳ بازهٔ درس؛ متن سؤال هنوز در رجیستری canonical نیست.
+- دکتری تاریخی ۲۱۰۷: یک ویرایش Word مالک از ۱۳۹۵ با ۳ بازهٔ درس و **۷۵ سؤال canonical** (۷۵ appearance، سه بخش صریح Word، هر بخش ۲۵ سؤال). کلید رسمی در منابع موجود نیست؛ همه با `answer_state=missing` ثبت شدند.
 - علوم پزشکی ارشد و دکتری: ساختار رسمی جزئی در نقشه هست؛ فایل آزمونی در مخزن نیست.
 - جمع فایل‌های منبع در خروجی تولیدی `exam-editions.json`: ۹۱ فایل git-tracked (۶۳ متصل به ویرایش و ۲۸ فایل بدون هویت کامل)؛ ۱۴ PDF آرشیوشده جداگانه در manifest منابع ثبت‌اند و آرشیو Markdown محلی `pdf/` (gitignored) در شمارش نمی‌آید.
-- جمع رجیستری canonical: ۷٬۴۵۶ رکورد (verified ۵٬۷۶۱ · partial ۸۱۰ · authored ۳۷۷ · blocked ۵۰۸)؛ جای‌گذاری: ۷٬۰۷۹ رکورد (۵٬۹۵۴ یک‌درسی، ۱٬۰۶۰ چنددرسی، ۱۶ بدون شاهد دفترچه، ۴۹ بدون مجموعه).
+- جمع رجیستری canonical: ۷٬۵۳۱ رکورد (verified ۵٬۷۶۱ · partial ۸۸۵ · authored ۳۷۷ · blocked ۵۰۸)؛ جای‌گذاری: ۷٬۱۵۴ رکورد (۶٬۰۲۹ یک‌درسی، ۱٬۰۶۰ چنددرسی، ۱۶ بدون شاهد دفترچه، ۴۹ بدون مجموعه).
 
 ## قوانین
 1. عنوان مشترک دو ماده به معنی یکسان بودن دامنه امتحانی یا منبع نیست.
@@ -55,9 +55,10 @@ node content/exam-map/scripts/validate.mjs
 
 خروجی‌های تولیدی در `content/exam-map/taxonomy/` و دو گزارش `docs/exam-map/lesson-coverage.md` و `docs/exam-map/exam-ranges.md` هستند. گردش‌کار اعتبارسنجی همین دو دستور را اجرا می‌کند و کهنگی خروجی‌ها را می‌گیرد.
 
-## بازتولید محتوای ۲۱۷۰ و پایپ‌لاین
+## بازتولید محتوای ۲۱۷۰ و ۲۱۰۷ و پایپ‌لاین
 ```bash
 npm run import:exam-phd-tourism-2170
+npm run import:exam-phd-2107
 npm run build:canonical-registry
 npm run audit:canonical-registry
 npm run exam:content:manifest
@@ -67,5 +68,6 @@ npm run exam:content:restore
 npm run exam:content:validate
 ```
 - سؤال‌های ۲۱۷۰ از ده Word مالک با `tools/exam-import/parse-phd-tourism-2170.py` خوانده می‌شوند؛ گزارش سال‌به‌سال در `content/exam-import-staging/phd-tourism-2170-20261220/import-report.json` است.
+- سؤال‌های ۲۱۰۷ از یک Word مالک با `tools/exam-import/parse-phd-2107-docx.py` خوانده می‌شوند؛ گزارش در `content/exam-import-staging/phd-2107-1395-20261221/import-report.json` است. هر ۷۵ سؤال بدون کلید و با `verificationStatus=transcribed_pending_key_review` ثبت شده‌اند.
 - مهاجرت‌های جدید `0036` و `0037` روی PostgreSQL تعبیه‌شدهٔ PGlite تست شده‌اند؛ اجرای روی Supabase واقعی انجام نشده است.
 - مسیر API عمومی `/api/exam-content/*` فقط محتوای allowlist را برمی‌گرداند و پاسخ/توضیح/evidence را افشا نمی‌کند؛ مسیرهای مدیریتی پشت احراز هویت/RBAC موجودند. رابط مطالعه با `VITE_EXAM_CONTENT_API=api` به همین API وصل می‌شود و پیش‌فرض `static` از کاتالوگ تولیدی همان رجیستری استفاده می‌کند.

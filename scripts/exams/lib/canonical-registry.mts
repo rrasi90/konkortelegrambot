@@ -39,6 +39,10 @@ import {
   PHD_TOURISM_2170_BOOKLETS,
   PHD_TOURISM_2170_DOCX_QUESTIONS,
 } from '../../../src/data/phdTourism2170Docx';
+import {
+  PHD_2107_BOOKLETS,
+  PHD_2107_DOCX_QUESTIONS,
+} from '../../../src/data/phd2107Docx';
 import { INITIAL_QUESTION_BANK } from '../../../src/data/konkorData';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../../apps/worker/src/data/client-bank-keys.server';
 
@@ -143,7 +147,7 @@ type PhdBookletIdentity = { examSetCode: string; year: number; bookletControlCod
 
 function phdBookletByIdentity(): Map<string, PhdBookletIdentity> {
   const map = new Map<string, PhdBookletIdentity>();
-  for (const booklet of [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS]) {
+  for (const booklet of [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS, ...PHD_2107_BOOKLETS]) {
     const key = `${booklet.examSetCode}|${booklet.year}|${booklet.bookletControlCode}`;
     if (map.has(key)) throw new Error(`AER-04: مدخل تکراری رجیستر دکتری: ${key}`);
     map.set(key, booklet);
@@ -177,7 +181,12 @@ export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): Reg
   const bankRights = loadBankRights();
 
   const docxIds = new Set(
-    [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_TOURISM_2170_DOCX_QUESTIONS].map((q) => String(q.id)),
+    [
+      ...EXAM_ARCHIVE_DOCX_QUESTIONS,
+      ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+      ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+      ...PHD_2107_DOCX_QUESTIONS,
+    ].map((q) => String(q.id)),
   );
   const yearlyById = new Map(YEARLY_KONKOR_QUESTIONS.map((q) => [String(q.id), q]));
   const quarantineById = new Map<string, (typeof EXAM_QUESTION_QUARANTINE)[number]>(
@@ -302,14 +311,16 @@ export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): Reg
 
   // پرسش‌های DOCX دکتری بدون ردیف کلید نیز باید هویت canonical داشته باشند؛
   // فقدان کلید به معنی فقدان خودِ سؤال نیست و هرگز با گزینهٔ حدسی پر نمی‌شود.
-  // گردشگری ۲۱۷۰: هویت سند و بخش رسمی تأیید شده اما در هیچ منبع موجودی کلید
-  // پاسخ نیست؛ این رکوردها با وضعیت partial و دلیل missing_answer_key ثبت
-  // می‌شوند و هرگز کلید حدسی نمی‌گیرند.
-  const tourismIds = new Set(PHD_TOURISM_2170_DOCX_QUESTIONS.map((question) => String(question.id)));
-  const unkeyedTourismQuestions = [...PHD_TOURISM_2170_DOCX_QUESTIONS]
+  // گردشگری ۲۱۷۰ و مدیریت ۲۱۰۷: هویت سند و بخش رسمی تأیید شده اما در هیچ
+  // منبع موجودی کلید پاسخ نیست؛ این رکوردها با وضعیت partial و دلیل
+  // missing_answer_key ثبت می‌شوند و هرگز کلید حدسی نمی‌گیرند.
+  const unkeyedDocxIds = new Set(
+    [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS].map((question) => String(question.id)),
+  );
+  const unkeyedDocxQuestions = [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS]
     .filter((question) => !keyIds.has(String(question.id)))
     .sort((a, b) => compareIds(String(a.id), String(b.id)));
-  for (const question of unkeyedTourismQuestions) {
+  for (const question of unkeyedDocxQuestions) {
     const id = String(question.id);
     if (keyIds.has(id)) continue;
     const sourceRecord = buildExamRecord(question, id, null, docxIds, masterBooklets, phdBooklets, bankRights);
@@ -324,7 +335,7 @@ export function buildCanonicalRegistry(now: string = REGISTRY_GENERATED_AT): Reg
   }
 
   const unkeyedPHDQuestions = [...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS]
-    .filter((question) => !keyIds.has(String(question.id)) && !tourismIds.has(String(question.id)))
+    .filter((question) => !keyIds.has(String(question.id)) && !unkeyedDocxIds.has(String(question.id)))
     .sort((a, b) => compareIds(String(a.id), String(b.id)));
   for (const question of unkeyedPHDQuestions) {
     const id = String(question.id);

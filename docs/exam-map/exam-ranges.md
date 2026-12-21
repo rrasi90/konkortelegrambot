@@ -10,7 +10,7 @@
 
 - شناسهٔ ویرایش: `edition.doctorate.2107.1395`
 - خانواده: `family.phd-msrt` · مجموعه: `collection.phd-msrt.2107`
-- وضعیت پوشش: `ranges_only_no_questions` · سؤال canonical: ۰
+- وضعیت پوشش: `ranges_and_questions` · سؤال canonical: ۷۵
 - تعداد دفترچه: ۱ · تعداد بازه: ۳
 
 ### دفترچهٔ ۱ — کد کنترل `104D`

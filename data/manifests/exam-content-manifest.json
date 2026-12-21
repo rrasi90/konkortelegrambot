@@ -31,11 +31,11 @@
     "deletionRule": "هیچ فایلی بدون پشتیبان، اثبات Logical Source جایگزین و گزارش تطبیق حذف نمی‌شود."
   },
   "summary": {
-    "totalFiles": 3822,
-    "totalBytes": 182644997,
+    "totalFiles": 3825,
+    "totalBytes": 183155360,
     "filesByFormat": {
       "pdf": 14,
-      "json": 2982,
+      "json": 2985,
       "md": 73,
       "csv": 5,
       "jsonl": 650,
@@ -48,7 +48,7 @@
     },
     "filesByTrueType": {
       "pdf": 14,
-      "json": 2982,
+      "json": 2985,
       "md": 73,
       "csv": 5,
       "jsonl": 650,
@@ -59,13 +59,13 @@
       "unknown": 1,
       "ts": 2
     },
-    "logicalSourceCount": 3807,
+    "logicalSourceCount": 3810,
     "logicalSourceStatusCounts": {
-      "present_single_format": 3797,
+      "present_single_format": 3800,
       "present_multiple_formats": 10
     },
     "logicalSourceFormatCountDistribution": {
-      "1": 3797,
+      "1": 3800,
       "2": 10
     },
     "missingLogicalSources": 0,
@@ -75,7 +75,7 @@
       "equivalent_representation": 20,
       "related_non_identical": 0,
       "uncertain_match": 0,
-      "unique": 3623
+      "unique": 3626
     },
     "pdfCount": 14,
     "pdfRemainingInRepo": 0,
@@ -44666,6 +44666,33 @@
       ]
     },
     {
+      "id": "ls.asset.74013225684e",
+      "kind": "other",
+      "examLevel": null,
+      "examYear": null,
+      "officialCode": null,
+      "collectionId": null,
+      "editionId": null,
+      "titleFa": "import-report.json",
+      "confidence": 0.5,
+      "formats": {
+        "json": [
+          "content/exam-import-staging/phd-2107-1395-20261221/import-report.json"
+        ]
+      },
+      "assetPaths": [
+        "content/exam-import-staging/phd-2107-1395-20261221/import-report.json"
+      ],
+      "status": "present_single_format",
+      "evidence": [
+        "content/exam-import-staging/phd-2107-1395-20261221/import-report.json",
+        "path_hash_fallback"
+      ],
+      "presentFormats": [
+        "json"
+      ]
+    },
+    {
       "id": "ls.asset.74133866cf1a",
       "kind": "other",
       "examLevel": null,
@@ -45361,6 +45388,33 @@
       "status": "present_single_format",
       "evidence": [
         "content/explanations/exp-2026-12-14-phd_specialized-23/bundle.json",
+        "path_hash_fallback"
+      ],
+      "presentFormats": [
+        "json"
+      ]
+    },
+    {
+      "id": "ls.asset.75e1b1e9ce0a",
+      "kind": "other",
+      "examLevel": null,
+      "examYear": null,
+      "officialCode": null,
+      "collectionId": null,
+      "editionId": null,
+      "titleFa": "staging.json",
+      "confidence": 0.5,
+      "formats": {
+        "json": [
+          "content/exam-import-staging/phd-2107-1395-20261221/staging.json"
+        ]
+      },
+      "assetPaths": [
+        "content/exam-import-staging/phd-2107-1395-20261221/staging.json"
+      ],
+      "status": "present_single_format",
+      "evidence": [
+        "content/exam-import-staging/phd-2107-1395-20261221/staging.json",
         "path_hash_fallback"
       ],
       "presentFormats": [
@@ -50306,6 +50360,33 @@
       ],
       "presentFormats": [
         "jsonl"
+      ]
+    },
+    {
+      "id": "ls.asset.839ce5b88078",
+      "kind": "other",
+      "examLevel": null,
+      "examYear": null,
+      "officialCode": null,
+      "collectionId": null,
+      "editionId": null,
+      "titleFa": "phd-2107-duplicate-options-review.json",
+      "confidence": 0.5,
+      "formats": {
+        "json": [
+          "content/exam-key-evidence/phd-2107-duplicate-options-review.json"
+        ]
+      },
+      "assetPaths": [
+        "content/exam-key-evidence/phd-2107-duplicate-options-review.json"
+      ],
+      "status": "present_single_format",
+      "evidence": [
+        "content/exam-key-evidence/phd-2107-duplicate-options-review.json",
+        "path_hash_fallback"
+      ],
+      "presentFormats": [
+        "json"
       ]
     },
     {
@@ -103706,15 +103787,15 @@
       "name": "canonical-question-registry.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 6967254,
+      "size": 7046709,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "37378f12176429904e04eaae3dd15df155e48beb41020bb3681185f5be5aacc5",
+      "sha256": "1d1e2949de0ced06494e3d32eb6cd8a7b60d2407c973b4d07ba96679d19838fe",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
       "language": "en",
       "counts": {
-        "records": 7456,
+        "records": 7531,
         "topLevelKeys": 5
       },
       "logicalSource": {
@@ -103745,7 +103826,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "c2fb0cbdda974f74156e411f4f31259b7274896817a4016c0dacd64de9a72701"
+      "correlationKey": "0e0bb225613bb209a85a8678a494da38ff769a98a583d28fc08da1c1dc0cc00f"
     },
     {
       "path": "content/anki-content-integration.json",
@@ -104982,15 +105063,15 @@
       "name": "agent-adjudications.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 5096516,
+      "size": 5147055,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "3e193c98058d19898328c13d1074248088ed35b0f4527e2920b317667354100a",
+      "sha256": "c153e46c5388bdf9333aaefda05130b0bfac7a19cd5b68fd832a522e14272a4a",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
       "language": "en",
       "counts": {
-        "records": 7079,
+        "records": 7154,
         "topLevelKeys": 7
       },
       "logicalSource": {
@@ -105023,7 +105104,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "7e16186b73cd7ef776090204af0845bc0815e8cddc53033bd6053a8d53e7bb42"
+      "correlationKey": "95951b6c04ddc02af37bc1bb7e1e0f855b324b68e7cefeafb1e696ca745a7f52"
     },
     {
       "path": "content/exam-coverage-gaps.json",
@@ -107383,6 +107464,101 @@
       "correlationKey": "8732f746302feeb4716db7b12cfb239334629b93eb0b8128094d70bec024fab7"
     },
     {
+      "path": "content/exam-import-staging/phd-2107-1395-20261221/import-report.json",
+      "name": "import-report.json",
+      "extension": "json",
+      "formatFamily": "structured",
+      "size": 16911,
+      "mtime": "2000-01-01T00:00:00.000Z",
+      "sha256": "db50c378d96d040200e76efcef4c06b8363752bd7108ca8703920c213cdce185",
+      "trueType": "json",
+      "readability": "readable_text",
+      "extractionMethod": "utf8_text_parser",
+      "language": "en",
+      "counts": {
+        "topLevelKeys": 10
+      },
+      "logicalSource": {
+        "id": "ls.asset.74013225684e",
+        "kind": "other",
+        "examLevel": null,
+        "examYear": null,
+        "officialCode": null,
+        "collectionId": null,
+        "editionId": null,
+        "titleFa": "import-report.json",
+        "confidence": 0.5,
+        "evidence": [
+          "path_hash_fallback",
+          "content/exam-import-staging/phd-2107-1395-20261221/import-report.json"
+        ]
+      },
+      "logicalSourceId": "ls.asset.74013225684e",
+      "rights": "unknown_pending_review",
+      "evidence": [
+        "path_hash_fallback",
+        "content/exam-import-staging/phd-2107-1395-20261221/import-report.json"
+      ],
+      "duplicateGroup": null,
+      "duplicateClass": "unique",
+      "duplicateOf": null,
+      "familyConfidence": 0.5,
+      "scope": "exam_content",
+      "excludedFromMigration": false,
+      "exclusionReason": null,
+      "ingestStatus": "not_ingested",
+      "validationStatus": "not_validated",
+      "correlationKey": "0b47a4b200f6cb5f4bafaaff23a4ba73e1ccf402e626aa02f6851e0717f42e60"
+    },
+    {
+      "path": "content/exam-import-staging/phd-2107-1395-20261221/staging.json",
+      "name": "staging.json",
+      "extension": "json",
+      "formatFamily": "structured",
+      "size": 51412,
+      "mtime": "2000-01-01T00:00:00.000Z",
+      "sha256": "030a4d1f9583ae8be9ddbede287281d6986059268c0397d2e23f3d35c5601052",
+      "trueType": "json",
+      "readability": "readable_text",
+      "extractionMethod": "utf8_text_parser",
+      "language": "mixed",
+      "counts": {
+        "documents": 1,
+        "topLevelKeys": 4
+      },
+      "logicalSource": {
+        "id": "ls.asset.75e1b1e9ce0a",
+        "kind": "other",
+        "examLevel": null,
+        "examYear": null,
+        "officialCode": null,
+        "collectionId": null,
+        "editionId": null,
+        "titleFa": "staging.json",
+        "confidence": 0.5,
+        "evidence": [
+          "path_hash_fallback",
+          "content/exam-import-staging/phd-2107-1395-20261221/staging.json"
+        ]
+      },
+      "logicalSourceId": "ls.asset.75e1b1e9ce0a",
+      "rights": "unknown_pending_review",
+      "evidence": [
+        "path_hash_fallback",
+        "content/exam-import-staging/phd-2107-1395-20261221/staging.json"
+      ],
+      "duplicateGroup": null,
+      "duplicateClass": "unique",
+      "duplicateOf": null,
+      "familyConfidence": 0.5,
+      "scope": "exam_content",
+      "excludedFromMigration": false,
+      "exclusionReason": null,
+      "ingestStatus": "not_ingested",
+      "validationStatus": "not_validated",
+      "correlationKey": "e903a89eebe0e446da013466647b4cc2d5bee4e8e00399e60fd63ee9867e590b"
+    },
+    {
       "path": "content/exam-import-staging/phd-docx-20261129/import-report.json",
       "name": "import-report.json",
       "extension": "json",
@@ -107907,9 +108083,9 @@
       "name": "canonical-registry-debt-baseline.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 172249,
+      "size": 181465,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "a3dfd991f72765a78999e8364417da2b01b786eea79073eafd1f7259301ecce9",
+      "sha256": "5d8ba00a0a292a25fb005caf70ee8b1c25cb65e3a29db35a61cec71d9cc183f8",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -107947,7 +108123,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "8510dfc1cb4a302d41b8c5ae4bfdda6948ea0b77075a258d8dba64b6ec8a34c8"
+      "correlationKey": "d38c27a3222dabc27326d91d663c868b44731ad6d7831090ebbacd8439ecdc8f"
     },
     {
       "path": "content/exam-key-evidence/derivation-audit.json",
@@ -109649,9 +109825,9 @@
       "name": "key-debt-baseline.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 25016,
+      "size": 27407,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "365361b0b4cf5f867e781ec633dee3e17a5b24acf4b3e65cd3d9f5086dffffa8",
+      "sha256": "079b8659d05e15841cbd164d5dcb049f662cf0b7e94d5c80959c4ded7505eddc",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -109689,16 +109865,16 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "3763f2d5e24d2c29e62bde5c7be9eced873a811bf316533d1ca20c3511dd58a1"
+      "correlationKey": "176b7f2262a6af7d1a44ec2e4ea9df3c3808d6e89c4879e6b4e4e2216b829674"
     },
     {
       "path": "content/exam-key-evidence/key-reconciliation-2026-12-06.json",
       "name": "key-reconciliation-2026-12-06.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 220547,
+      "size": 239579,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "b80f196f5908bb5f6f22e33fcaa338ad6798eb815ff6f934dc0252a30dca0a97",
+      "sha256": "ea2bf1395b9f6facb23fa044e58f8f12b9480bae3bfcb68590d13dc29931b180",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -109736,7 +109912,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "bc08c8cf883074c57da234f8eb227594ee967cd2470e0c93097698e178afbac9"
+      "correlationKey": "e770c090cee23302acf6345a1ba34ef1aac22e3479141d85f533764ee3c5f74c"
     },
     {
       "path": "content/exam-key-evidence/known-key-conflicts.json",
@@ -109925,6 +110101,53 @@
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
       "correlationKey": "f4e730dcbc5c3f9d8eeb95ed8fd866abb16ee72d1e4b3f0db4a8e46b8055e08f"
+    },
+    {
+      "path": "content/exam-key-evidence/phd-2107-duplicate-options-review.json",
+      "name": "phd-2107-duplicate-options-review.json",
+      "extension": "json",
+      "formatFamily": "structured",
+      "size": 295,
+      "mtime": "2000-01-01T00:00:00.000Z",
+      "sha256": "d448384b33e25c615341c4fe90ca7b8152f0d8a4a10427e770530d1d912ee943",
+      "trueType": "json",
+      "readability": "readable_text",
+      "extractionMethod": "utf8_text_parser",
+      "language": "mixed",
+      "counts": {
+        "topLevelKeys": 4
+      },
+      "logicalSource": {
+        "id": "ls.asset.839ce5b88078",
+        "kind": "other",
+        "examLevel": null,
+        "examYear": null,
+        "officialCode": null,
+        "collectionId": null,
+        "editionId": null,
+        "titleFa": "phd-2107-duplicate-options-review.json",
+        "confidence": 0.5,
+        "evidence": [
+          "path_hash_fallback",
+          "content/exam-key-evidence/phd-2107-duplicate-options-review.json"
+        ]
+      },
+      "logicalSourceId": "ls.asset.839ce5b88078",
+      "rights": "unknown_pending_review",
+      "evidence": [
+        "path_hash_fallback",
+        "content/exam-key-evidence/phd-2107-duplicate-options-review.json"
+      ],
+      "duplicateGroup": null,
+      "duplicateClass": "unique",
+      "duplicateOf": null,
+      "familyConfidence": 0.5,
+      "scope": "exam_content",
+      "excludedFromMigration": false,
+      "exclusionReason": null,
+      "ingestStatus": "not_ingested",
+      "validationStatus": "not_validated",
+      "correlationKey": "8f550834c45efd44d839730c8ea7c456df002c76d410b2e957133309f3263980"
     },
     {
       "path": "content/exam-key-evidence/phd-answer-key-sources.json",
@@ -110450,9 +110673,9 @@
       "name": "exam.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 2358,
+      "size": 2520,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "8c9a322ae61b836b9b56b729c519d5421953af864b22d340166f30fa262d723b",
+      "sha256": "11be3da6d1b65415f3d64cb914e98b77528cf29857119854159d8119149b27a0",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -110492,20 +110715,20 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "3d4c1c8bf2d5b90730bf04fe85754b8cb6844537c2dd61d7c15cfd14b9f62de1"
+      "correlationKey": "0ad0dd368d2da7a9c0b1946f5f36eb29436483a0fe2f5ab3252fc4eb943b7f46"
     },
     {
       "path": "content/exam-map/exams/sanjesh/doctorate/2107-management-legacy/question-manifest.json",
       "name": "question-manifest.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 1069,
+      "size": 6402,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "4c5c9b361e403cd15e8c40ed9b0d20bf6f78619a3c9516208baed1cfbeb4452b",
+      "sha256": "578102da28122a01b9e9c209eccf8a5fa6c57a19a6dcf7b298e164d9b4e05ab5",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
-      "language": "mixed",
+      "language": "en",
       "counts": {
         "topLevelKeys": 12
       },
@@ -110537,7 +110760,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "5314bfc3af741c90127e981f39d31a51c9c17506d7fda269f3ee8979d081f0ca"
+      "correlationKey": "59fc6f774eba58671d7f4914fabd09df47caf01b1885fce7d53720e0ac2ff5fb"
     },
     {
       "path": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
@@ -111243,9 +111466,9 @@
       "name": "app-catalog.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 1165820,
+      "size": 1175863,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "d360dba44286576da486edcd226ce7fe4233b9c86e419b5944f3626d89dee1e7",
+      "sha256": "575f688c03377c7edf0ea9efe968ef92fe751d8d893a352e536bb80a82ff5231",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -111281,16 +111504,16 @@
       "exclusionReason": "فایل تولیدی/خروجی است و منبع اصلی نیست",
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "8b9f2d5485fcc1d0af83a6cf9951ae729b78dc978744e75601913e11effe495d"
+      "correlationKey": "765ad4347e26d041e5f57ddd9efe2bcf6f2fa5127d933363babae6a66576e32f"
     },
     {
       "path": "content/exam-map/taxonomy/coverage-gaps.json",
       "name": "coverage-gaps.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 5126,
+      "size": 5452,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "79fd7f8300dea75583f6d1c7339141a5ad06b7bfd4da84e65725996e45c7fd77",
+      "sha256": "dc9c4f930830f57aece28eca14131a56cc2c097a0015d3225bbf078eb50cdf2c",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -111328,16 +111551,16 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "d8b6818e896df137bd0a0132155d47cf4d88a3026645c276ebc97ea9e964da6c"
+      "correlationKey": "75f669a511ad777ba2a4e4e059bbfc2201eec2f151b298e381af2d21ca55ffdf"
     },
     {
       "path": "content/exam-map/taxonomy/exam-editions.json",
       "name": "exam-editions.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 367872,
+      "size": 367910,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "27f91f2e07d40531cf58f201110fd4899d059a9b44a54c0473756552c89c757d",
+      "sha256": "083b49b2462e3733bd08aa1f2740d5785ac6454eb1dc00e2850e6044c578f4ae",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -111374,16 +111597,16 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "5a1383c87f5ea7d2f7669e189b85fbb3b3622c5177ef719501caeb5b8ea142ed"
+      "correlationKey": "24be33952e6a152a309df2fab57b443c8a0909a614397006c72955f7f8a8b243"
     },
     {
       "path": "content/exam-map/taxonomy/lessons.json",
       "name": "lessons.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 151724,
+      "size": 152050,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "0b0cc01fbd490576225c7d71ecd9972d25114214b3a269feef5e85e18bb1c466",
+      "sha256": "196f96db392e3c778eb84597d0d4d7d55fc9d7fd13fc58af1219c5393d8a7006",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -111419,22 +111642,22 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "7d96a310d21cc1e4e7dc298845079ae0ee8087efe377295a716410cdc0b4d2ad"
+      "correlationKey": "90eeb0d4f7b45fbf1c56a5c5817a65dbb6b908b1899b43cd78a20a623927cc9e"
     },
     {
       "path": "content/exam-map/taxonomy/question-placement.json",
       "name": "question-placement.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 10807227,
+      "size": 10926922,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "70915dc8cdf19bb192c43d3f0a40d9263ce6b9b8a97ae558938ca0cf8c062866",
+      "sha256": "bcb1b01e54943835c4b0a797ae6028a2fbc161af6414229c1aaab2c835e6b90e",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
       "language": "en",
       "counts": {
-        "records": 7079,
+        "records": 7154,
         "topLevelKeys": 6
       },
       "logicalSource": {
@@ -111465,7 +111688,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "03391b021c9393cfa4790d8554f89fe4551d08d284b1b6e205cfe791430a4b28"
+      "correlationKey": "bf0b97020d01bb93e832bfd3dd8a1c6e43b0160ac387c93d5dca6517f1588231"
     },
     {
       "path": "content/exam-map/taxonomy/subject-groups.json",
@@ -111519,9 +111742,9 @@
       "name": "exam-problem-ledger.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 55981,
+      "size": 55983,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "a67d5afed9450db5ace83d831372d23654c4f9c3615e31cbc95b1c531182be04",
+      "sha256": "65eb7d234e64783da43db87cb98e3fb08574d36770431d8522ef8502f4ef5cee",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -111559,7 +111782,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "de28bfe4a02341b9c3f169a7967403266a6d3c1446606920d3e01f9584288c1d"
+      "correlationKey": "41552673564e3081f3ed207a4e6fbbd1b5a2b7aa90c9971da9df21a60821815d"
     },
     {
       "path": "content/exam-quality/problematic-exams.json",
@@ -274135,15 +274358,15 @@
       "name": "question-index.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 4273213,
+      "size": 4314670,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "a5264912c194f00f7bfd44d7c07595e7accc8f8ce20115aad0cf48a92e33748f",
+      "sha256": "712df1fa0365133c5bacfcd3ae82f8d84ff0ec95e7cbf1896d7833040750d1c5",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
       "language": "en",
       "counts": {
-        "entries": 7445,
+        "entries": 7520,
         "topLevelKeys": 3
       },
       "logicalSource": {
@@ -276631,7 +276854,7 @@
       "formatFamily": "structured",
       "size": 15675989,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "4ba85085df0cc6b479282da5b55901cee4f43a91541d58a3d42cdd11d39c6a56",
+      "sha256": "cb2a5edf2d48345a828b4824a8cd14d4fa469ded2453ece4625185d50767a272",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -276668,22 +276891,22 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "8ea6479b592cabb23d1eac34a01e72d23f83c5a57ab718a0dc51a3de5d43964a"
+      "correlationKey": "07b065dbae2c3884c6c1d751eb5304356678e5875b1d283282b3a70e50281a93"
     },
     {
       "path": "content/questions/bank-official_traced_phd.json",
       "name": "bank-official_traced_phd.json",
       "extension": "json",
       "formatFamily": "structured",
-      "size": 7379482,
+      "size": 7483212,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "f53c4245f70342e7780d9f9948c5388af040cf09ddced26e7025d6c45c732d80",
+      "sha256": "b0cdbfa9454a2f5cc9f386fcf42a99a6f225ce70f5e8257e1fe7e7ccbd6151a3",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
       "language": "mixed",
       "counts": {
-        "questions": 2653,
+        "questions": 2728,
         "topLevelKeys": 7
       },
       "logicalSource": {
@@ -276714,7 +276937,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "60fd60055972aef1fc5572d702d64743ebd03e0e08edd9a756b981d48ad43919"
+      "correlationKey": "1d3bc62e3d93120896d0aa3976d918a7a2c3d30a8fcdae509666ebd2452781ee"
     },
     {
       "path": "content/questions/bank-quarantine.json",
@@ -276723,7 +276946,7 @@
       "formatFamily": "structured",
       "size": 35630,
       "mtime": "2000-01-01T00:00:00.000Z",
-      "sha256": "48ecc2595735cb05e4fbafe9e053a76a4abf9c7f7de92f8fb88693cb02576bb6",
+      "sha256": "3bc96cee5d50e7fdcdcd9d023e4938a5c98b72e2e2d4d7e70518acb1b2e4543c",
       "trueType": "json",
       "readability": "readable_text",
       "extractionMethod": "utf8_text_parser",
@@ -276760,7 +276983,7 @@
       "exclusionReason": null,
       "ingestStatus": "not_ingested",
       "validationStatus": "not_validated",
-      "correlationKey": "ccd861cf2abb1b4d18ee644dd524c6c8887f52a4ff56f8666329fba98dc18cb1"
+      "correlationKey": "73c52b64a8d168aa86cd2baf9ea16ab88c5dee220a417421f5eaf7ce554fedb7"
     },
     {
       "path": "content/registry/ael-p1-seed.json",

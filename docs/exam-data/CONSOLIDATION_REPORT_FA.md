@@ -248,10 +248,10 @@ node scripts/ingestion/update-manifest-status.mjs
 | **جمع** | — | **۷۶۰** | **۷۶۰** | **۷۶۰** | **۰** | **۰** | **۷۶۰** | **۰** | **۷۶۰** |
 
 ### ۱۷٫۳ کیفیت دیتاست و رجیستری
-- رجیستری canonical: ۷٬۴۵۶ رکورد (verified ۵٬۷۶۱ · partial ۸۱۰ · authored ۳۷۷ · blocked ۵۰۸)؛ سطح: master ۴٬۴۸۰ · doctorate ۲٬۵۹۹ · unknown ۳۷۷. بدهی ثبت‌شده ratchet برابر ۱٬۳۱۸ (۵۵۸ قبلی + ۷۶۰ گردشگری بدون کلید).
-- خروجی Load در PGlite: canonical_questions ۷٬۴۰۱ · question_appearances ۷٬۰۷۹ · answer_keys ۶٬۵۴۵ · explanations ۶٬۶۳۵ · source_evidence ۷٬۴۰۱ · logical_sources ۳٬۸۰۷ · source_assets ۳٬۶۴۹ · source_asset_aliases ۱۷۱ · question_topics ۸٬۴۴۴ · flashcards ۷۵ · topics ۲۰۷ · data_quality_issues ۱٬۸۵۸.
-- جای‌گذاری: ۷٬۰۷۹ رکورد (single_lesson ۵٬۹۵۴ · multi_lesson_range ۱٬۰۶۰ · no_collection ۴۹ · no_booklet_evidence ۱۶)؛ ۷٬۰۳۰ متصل به مجموعه و ۷٬۰۱۴ متصل به درس. جای‌گذاری ۲۱۷۰: ۷۶۰ رکورد، همه single_lesson روی سه مؤلفهٔ رسمی.
-- گزارش manifest منابع: ۳۸۲۲ فایل tracked (۱۸۲٬۶۴۴٬۹۹۷ بایت) · ۳٬۸۰۷ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
+- رجیستری canonical: ۷٬۵۳۱ رکورد (verified ۵٬۷۶۱ · partial ۸۸۵ · authored ۳۷۷ · blocked ۵۰۸)؛ سطح: master ۴٬۴۸۰ · doctorate ۲٬۶۷۴ · unknown ۳۷۷. بدهی ثبت‌شده ratchet برابر ۱٬۳۹۳ (۵۵۸ قبلی + ۷۶۰ گردشگری و ۷۵ مدیریت ۲۱۰۷ بدون کلید).
+- خروجی Load در PGlite: canonical_questions ۷٬۴۷۶ · question_appearances ۷٬۱۵۴ · answer_keys ۶٬۵۴۵ · explanations ۶٬۶۳۵ · source_evidence ۷٬۴۷۶ · logical_sources ۳٬۸۱۰ · source_assets ۳٬۶۵۲ · source_asset_aliases ۱۷۱ · question_topics ۸٬۵۱۹ · flashcards ۷۵ · topics ۲۰۷ · data_quality_issues ۱٬۹۳۳.
+- جای‌گذاری: ۷٬۱۵۴ رکورد (single_lesson ۶٬۰۲۹ · multi_lesson_range ۱٬۰۶۰ · no_collection ۴۹ · no_booklet_evidence ۱۶)؛ ۷٬۱۰۵ متصل به مجموعه و ۷٬۰۸۹ متصل به درس. جای‌گذاری ۲۱۷۰: ۷۶۰ رکورد و ۲۱۰۷: ۷۵ رکورد، همه single_lesson روی مؤلفه‌های رسمی.
+- گزارش manifest منابع: ۳۸۲۵ فایل tracked (۱۸۳٬۱۵۵٬۳۶۰ بایت) · ۳٬۸۱۰ Logical Source · ۰ منبع گمشده · ۱۴ PDF آرشیوشده · ۰ فایل ناخوانا. فایل‌های `content/sources/manifests/` در پیمایش باقی می‌مانند؛ حذف فقط با مسیر کامل خروجی‌های تولیدی است.
 - خروجی `exam-editions.json` پس از محدودسازی به فایل‌های git-tracked: ۹۱ فایل منبع (۷۹ Word، ۱۰ متن، ۲ JSON؛ ۶۳ متصل به ویرایش و ۲۸ باز). آرشیو Markdown محلی `pdf/` (gitignored) دیگر وارد این خروجی و `exam-ranges.md`/`lesson-coverage.md` نمی‌شود؛ validator با `EXAM_MAP_VALIDATION_PASS entities=425 relationships=29 examFiles=9 flashcards=75` سبز است.
 - تکراری/ایتام: ۰ orphan در appearanceها؛ stale آرشیوشده در اجرای idempotent جاری ۰؛ duplicate candidate گردشگری ۰. داده‌های قدیمی `question_appearances.question_id` حفظ می‌شوند و reconciliation فقط ردیف‌های canonical را مدیریت می‌کند.
 
@@ -260,8 +260,8 @@ node scripts/ingestion/update-manifest-status.mjs
 - تابع `upsertRows` اکنون attempted/inserted/updated/unchanged/rejected برمی‌گرداند؛ اجرای دوم load دادهٔ تکراری نساخت. حذف ردیف stale به‌صورت تراکنشی و با آرشیو در جدول جدید `exam_content_stale_archive` انجام می‌شود.
 - پرچم `--reset` در `NODE_ENV=production` یا وجود URL دیتابیس راه دور یا مسیر غیرمحلی fail-closed رد می‌شود (تست خودکار دارد).
 - هر Load یک `run_id` یکتا با timestamp واقعی و رویدادهای append-only دارد؛ `docxDocuments` از manifest واقعی (۷۹) می‌آید.
-- خروجی Export قطعی: ۵۳٬۷۰۰ رکورد، JSONL خام ۷۷٬۴۱۲٬۷۶۳ بایت، فشرده ۷٬۹۶۲٬۸۱۳ بایت؛ fingerprint `fcfe03677909c69b35e33b0859d44c66b10761e65cc59c58c574e66703c3baec`. Restore روی دیتابیس خالی همین fingerprint و شمارش‌ها را داد؛ ۱۶/۱۶ بررسی اعتبارسنجی سبز.
-- سنجه‌های benchmark روی PGlite 0.5.15 (PostgreSQL 18.6 wasm، محلی): export ۲۰۴۳ms، load ۵۳۵۹ms، restore ۶۰۸۳ms، lookup ۰٫۲۵۸ms، bundle بیست‌سؤالی ۱٫۶۶۷ms، search full-text ۳۶۵٫۱۲۴ms، فیلتر ساختاریافته ۲۶٫۱۰۷ms. این اعداد benchmark روی PostgreSQL/Supabase واقعی نیستند.
+- خروجی Export قطعی: ۵۴٬۰۸۱ رکورد، JSONL خام ۷۷٬۹۰۹٬۲۵۳ بایت، فشرده ۷٬۹۸۶٬۶۶۱ بایت؛ fingerprint `b1d924d4134edb890de5d211870e06a4ee7ed38f814580a59e04bdae58d3dad9`. Restore روی دیتابیس خالی همین fingerprint و شمارش‌ها را داد؛ ۱۶/۱۶ بررسی اعتبارسنجی سبز.
+- سنجه‌های benchmark روی PGlite 0.5.15 (PostgreSQL 18.6 wasm، محلی): export ۲۵۵۳ms، load ۶۴۷۴ms، restore ۷۴۴۶ms، lookup ۰٫۲۲۹ms، bundle بیست‌سؤالی ۱٫۸۰۸ms، search full-text ۳۹۴٫۱۲۹ms، فیلتر ساختاریافته ۲۵٫۱۳۹ms. این اعداد benchmark روی PostgreSQL/Supabase واقعی نیستند.
 
 ### ۱۷٫۵ دیتابیس و API
 - مهاجرت قبلی ۰۰۳۶ بازنویسی نشد؛ مهاجرت جدید `0037_exam_content_security_reconciliation.sql` اضافه شد: جدول آرشیو stale، بازتعریف `search_exam_questions` با appearance هم‌فیلتر با فیلترها، حذف ستون `explanation_text` از خروجی RPC، اعمال allowlist انتشار، RLS روی همهٔ جدول‌های canonical/پاسخ/شاهد بدون policy عمومی، و لغو execute از anon/authenticated.
@@ -272,12 +272,20 @@ node scripts/ingestion/update-manifest-status.mjs
 - تست‌های امنیتی worker (۱۱ تست) و تست‌های پایپ‌لاین (۷ تست) شامل عدم نشت کلید، ۴۰۳ بدون احراز هویت، ۴۰۰ ورودی نامعتبر، دسترسی ادمین، فیلتر appearance و RLS اضافه شدند.
 
 ### ۱۷٫۶ رابط کاربری
-- صفحهٔ کتابخانهٔ مطالعه (`ExamMapLessonsView`) در حالت پیش‌فرض `static` از کاتالوگ و سؤال‌های تولیدشدهٔ همان رجیستری canonical می‌خواند و اکنون ۷۶۰ سؤال ۲۱۷۰ و سه مؤلفه/بستهٔ رسمی را نشان می‌دهد.
+- صفحهٔ کتابخانهٔ مطالعه (`ExamMapLessonsView`) در حالت پیش‌فرض `static` از کاتالوگ و سؤال‌های تولیدشدهٔ همان رجیستری canonical می‌خواند و اکنون ۷۶۰ سؤال ۲۱۷۰ و ۷۵ سؤال ۲۱۰۷ و مؤلفه/بسته‌های رسمی آن‌ها را نشان می‌دهد.
 - با `VITE_EXAM_CONTENT_API=api` صفحه فقط از API عمومی می‌خواند: حالت‌های loading، error با دکمهٔ retry، withheld و خطای عدم اتصال نمایش داده می‌شوند و **هیچ fallback خاموشی به بانک دیگر وجود ندارد**. کلاینت هر فیلد پاسخ/توضیح/evidence را در پاسخ API مسدود می‌کند.
-- سؤال‌های ۲۱۷۰ با سال، شمارهٔ دفترچه و یادآوری صریح «کلید رسمی پاسخ در منابع موجود نیست» نمایش داده می‌شوند و گزینه‌ها غیرفعال‌اند؛ تصحیح پاسخ همچنان فقط از server grading موجود است. تست `studyLibrary.test.tsx` از انتظار «بدون سؤال» به بررسی محتوای واقعی، سال/شماره، کلید مفقود و عدم fallback تغییر کرد.
+- سؤال‌های ۲۱۷۰ و ۲۱۰۷ با سال، شمارهٔ دفترچه و یادآوری صریح «کلید رسمی پاسخ در منابع موجود نیست» نمایش داده می‌شوند و گزینه‌ها غیرفعال‌اند؛ تصحیح پاسخ همچنان فقط از server grading موجود است. تست `studyLibrary.test.tsx` از انتظار «بدون سؤال» به بررسی محتوای واقعی، سال/شماره، کلید مفقود و عدم fallback تغییر کرد.
 
 ### ۱۷٫۷ وضعیت CI، مستندات و کارهای باز
-- گردش‌کار `exam-map-validation.yml` گسترش یافت (npm ci، بازتولید ۲۱۷۰ و رجیستری، manifest قطعی دوبار، diff خروجی‌های تولیدی، generator/validator نقشه). `ci.yml` نیز build miniapp و اجرای کامل چرخهٔ tourism→registry→manifest→load→export→restore→validate و diff خروجی‌های قطعی را روی PR اجرا می‌کند.
+- گردش‌کار `exam-map-validation.yml` گسترش یافت (npm ci، بازتولید ۲۱۷۰ و ۲۱۰۷ و رجیستری، manifest قطعی دوبار، diff خروجی‌های تولیدی، generator/validator نقشه). `ci.yml` نیز build miniapp و اجرای کامل چرخهٔ import ۲۱۷۰ و ۲۱۰۷ → registry → manifest → load → export → restore → validate و diff خروجی‌های قطعی را روی PR اجرا می‌کند.
 - مقدار `generatedAt` manifest منابع قطعی شد (بدون timestamp زمان اجرا) و دو اجرای پیاپی هش یکسان دادند. manifest فقط فایل‌های git-tracked را می‌خواند، رکوردهای PDF آرشیوی را از گزارش commitشدهٔ `pdf-cleanup-report.json` می‌سازد، متن‌ها را پیش از هش به LF نرمال می‌کند و `mtime` قطعی دارد؛ بنابراین خروجی در CI لینوکسی و ویندوز یکسان است. ژنراتور نقشهٔ آزمون (`build-knowledge-map.mjs`) هم به فایل‌های git-tracked محدود شد تا خروجی commitشدهٔ `exam-editions.json` در CI بازتولیدپذیر باشد.
-- کارهای باز جدید: U-24 کلید/پاسخ‌نامهٔ رسمی ۲۱۷۰، U-25 بازبینی حقوق/علمی ۲۱۷۰، U-26 اجرای ۰۰۳۶/۰۰۳۷ روی Supabase واقعی (اجرا نشده)، U-27 فعال‌سازی پیش‌فرض UI روی API پس از آماده‌شدن Supabase، U-28 ادامهٔ ممیزی امنیتی خارج از این صفحه. جزئیات در `docs/exam-map/unresolved-items.md`.
+- کارهای باز جدید: U-24 کلید/پاسخ‌نامهٔ رسمی ۲۱۷۰، U-25 بازبینی حقوق/علمی ۲۱۷۰، U-26 اجرای ۰۰۳۶/۰۰۳۷ روی Supabase واقعی (اجرا نشده)، U-27 فعال‌سازی پیش‌فرض UI روی API پس از آماده‌شدن Supabase، U-28 ادامهٔ ممیزی امنیتی خارج از این صفحه، U-29 کلید پاسخ ۲۱۰۷، U-30 بازبینی حقوق/علمی ۲۱۰۷. جزئیات در `docs/exam-map/unresolved-items.md`.
 - در این مرحله هیچ production deploy یا merge به main انجام نشد.
+
+### ۱۷٫۸ دکتری مدیریت ۲۱۰۷ (از یک Word مالک، ۱۳۹۵)
+- فایل `konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx` با SHA-256 ثبت‌شده در manifest خوانده شد؛ هویت سال ۱۳۹۵، کد مجموعه ۲۱۰۷ و کد کنترل `104D` با سربرگ Word و manifest تطبیق داده شد.
+- ۷۵ سؤال اعلامی، ۷۵ Parse‌شده و ۷۵ پذیرفته‌شده (۰ ردشده، ۰ ناقص، ۰ unmapped، ۰ duplicate candidate) با شناسهٔ `q.phd2107.1395.104D.<n>` ثبت شدند.
+- سه بخش صریح Word: «روش تحقیق و آمار» ۱–۲۵، «مبانی سازمان و مدیریت» ۲۶–۵۰ و «اصول و مبانی مدیریت از دیدگاه اسلام» ۵۱–۷۵؛ هر سؤال به درس متناظر خودش وصل و در نقشه `single_lesson` شد.
+- هیچ جدول کلید و شاهد منتشرشده‌ای برای ۲۱۰۷ در مخزن نیست؛ همهٔ ۷۵ سؤال بدون `correctOption`/`explanation`، با `answer_state=missing`، `registry_status=partial`، `ambiguityReason=missing_answer_key`، `verificationStatus=transcribed_pending_key_review`، `reviewStatus=not_reviewed` و `copyrightStatus=owner_attested_permission` ثبت شدند.
+- اسکریپت بازتولید `npm run import:exam-phd-2107` است؛ parser آن `tools/exam-import/parse-phd-2107-docx.py` و گزارش‌ها در `content/exam-import-staging/phd-2107-1395-20261221/` و `content/exam-key-evidence/phd-2107-duplicate-options-review.json` هستند. تست‌های `phd2107Import.test.ts`، `examBankIntegrity.test.ts`، `canonicalRegistry.test.ts` و `exam-consolidation.test.ts` این قرارداد را قفل می‌کنند.
+- وضعیت تست‌های این مرحله: ۵۳ تست هدفمند سبز؛ pipeline ورود/خروج/بازیابی/اعتبارسنجی با reconciliation موفق گذشت؛ `audit:canonical-registry` و `audit:exam-bank` با baseline به‌روز PASS شدند. اجرای روی Supabase واقعی همچنان انجام نشده است.

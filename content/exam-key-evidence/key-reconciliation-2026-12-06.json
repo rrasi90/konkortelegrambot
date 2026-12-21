@@ -3,12 +3,12 @@
   "algorithmVersion": "key-reconciliation/1.0.0",
   "policy": "کلید فقط از جدول Word همان دفترچه یا شاهد رسمی موجود پذیرفته می‌شود. کلید ساخته‌شده با استدلال، derived است و official نامیده نمی‌شود.",
   "counts": {
-    "missing": 760,
+    "missing": 835,
     "disputed": 62,
     "resolvableFromDocx": 0,
     "orphanKeyEvidence": 74,
     "missingOutcomes": {
-      "source_has_no_key_table": 760
+      "source_has_no_key_table": 835
     },
     "disputedOutcomes": {
       "docx_confirms_served": 49,
@@ -16,6 +16,681 @@
     }
   },
   "missing": [
+    {
+      "questionId": "q.phd2107.1395.104D.1",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 1,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.10",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 10,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.11",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 11,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.12",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 12,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.13",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 13,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.14",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 14,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.15",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 15,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.16",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 16,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.17",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 17,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.18",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 18,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.19",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 19,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.2",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 2,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.20",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 20,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.21",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 21,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.22",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 22,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.23",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 23,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.24",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 24,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.25",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 25,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.26",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 26,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.27",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 27,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.28",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 28,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.29",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 29,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.3",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 3,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.30",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 30,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.31",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 31,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.32",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 32,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.33",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 33,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.34",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 34,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.35",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 35,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.36",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 36,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.37",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 37,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.38",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 38,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.39",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 39,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.4",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 4,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.40",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 40,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.41",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 41,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.42",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 42,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.43",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 43,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.44",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 44,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.45",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 45,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.46",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 46,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.47",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 47,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.48",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 48,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.49",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 49,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.5",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 5,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.50",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 50,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.51",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 51,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.52",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 52,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.53",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 53,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.54",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 54,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.55",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 55,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.56",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 56,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.57",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 57,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.58",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 58,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.59",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 59,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.6",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 6,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.60",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 60,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.61",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 61,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.62",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 62,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.63",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 63,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.64",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 64,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.65",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 65,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.66",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 66,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.67",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 67,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.68",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 68,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.69",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 69,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.7",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 7,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.70",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 70,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.71",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 71,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.72",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 72,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.73",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 73,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.74",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 74,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.75",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 75,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.8",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 8,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
+    {
+      "questionId": "q.phd2107.1395.104D.9",
+      "examId": "doctorate:1395:2107:104D",
+      "questionNumber": 9,
+      "outcome": "source_has_no_key_table",
+      "wordOption": null,
+      "sourcePath": null,
+      "sourceSha256": null
+    },
     {
       "questionId": "q.phd2170.1396.134F.1",
       "examId": "doctorate:1396:2170:134F",

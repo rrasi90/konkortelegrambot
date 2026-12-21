@@ -1,26 +1,26 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-21T00:19:02.878Z",
+  "generatedAt": "2026-12-21T00:54:48.772Z",
   "checks": [
     {
       "name": "export_deterministic_uncompressed",
       "ok": true,
       "detail": {
-        "fingerprint": "fcfe03677909c69b35e33b0859d44c66b10761e65cc59c58c574e66703c3baec"
+        "fingerprint": "b1d924d4134edb890de5d211870e06a4ee7ed38f814580a59e04bdae58d3dad9"
       }
     },
     {
       "name": "export_deterministic_compressed",
       "ok": true,
       "detail": {
-        "compressedSha": "9b6b08b32e7a5cfe7ea44d6b9c9d3be5f6031743714f51a036945f95eefa2322"
+        "compressedSha": "9a5f7e50d4f7cca2b4e7d59d62fcb790338aa54eec90c744128abd4c990e9ccf"
       }
     },
     {
       "name": "export_matches_manifest",
       "ok": true,
       "detail": {
-        "manifestFingerprint": "fcfe03677909c69b35e33b0859d44c66b10761e65cc59c58c574e66703c3baec"
+        "manifestFingerprint": "b1d924d4134edb890de5d211870e06a4ee7ed38f814580a59e04bdae58d3dad9"
       }
     },
     {
@@ -35,7 +35,7 @@
       "name": "restore_fingerprint_match",
       "ok": true,
       "detail": {
-        "fingerprint": "fcfe03677909c69b35e33b0859d44c66b10761e65cc59c58c574e66703c3baec"
+        "fingerprint": "b1d924d4134edb890de5d211870e06a4ee7ed38f814580a59e04bdae58d3dad9"
       }
     },
     {
@@ -56,14 +56,14 @@
       "name": "coverage_counts_present",
       "ok": true,
       "detail": {
-        "canonical_operational": 7384,
+        "canonical_operational": 7459,
         "canonical_quarantined": 17,
-        "appearances": 7079,
+        "appearances": 7154,
         "answer_keys": 6545,
         "explanations": 6635,
         "flashcards": 75,
         "missing_sources": 0,
-        "open_issues": 1858
+        "open_issues": 1933
       }
     },
     {
@@ -77,7 +77,7 @@
       "name": "backup_restore_works",
       "ok": true,
       "detail": {
-        "backupMs": 5022
+        "backupMs": 5878
       }
     },
     {
@@ -92,21 +92,21 @@
       "name": "exact_lookup_returns_row",
       "ok": true,
       "detail": {
-        "msMedian": 0.258
+        "msMedian": 0.229
       }
     },
     {
       "name": "twenty_question_bundle_returns_20",
       "ok": true,
       "detail": {
-        "msMedian": 1.667
+        "msMedian": 1.808
       }
     },
     {
       "name": "full_text_search_returns_rows",
       "ok": true,
       "detail": {
-        "msMedian": 365.124,
+        "msMedian": 394.129,
         "rows": 20
       }
     },
@@ -114,7 +114,7 @@
       "name": "structured_filter_returns_rows",
       "ok": true,
       "detail": {
-        "msMedian": 26.107,
+        "msMedian": 25.139,
         "rows": 20
       }
     },
@@ -124,40 +124,40 @@
       "detail": {
         "bench": {
           "schemaVersion": "1.0.0",
-          "generatedAt": "2026-12-21T00:19:02.774Z",
+          "generatedAt": "2026-12-21T00:54:48.666Z",
           "engine": "PostgreSQL 18.6 (PGlite 0.5.15) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
           "measuredOn": "PGlite embedded PostgreSQL (local), real repository data",
           "input": {
-            "totalFiles": 3822,
-            "totalBytes": 182644997,
+            "totalFiles": 3825,
+            "totalBytes": 183155360,
             "archiveBackupBytes": 59476733
           },
           "export": {
-            "totalRecords": 53700,
-            "rawJsonlBytes": 77412763,
-            "compressedZstdBytes": 7962813,
-            "exportMs": 2043,
-            "exportThroughputRecordsPerSec": 26285,
-            "loadMs": 5359,
-            "pipelineBuildMs": 760
+            "totalRecords": 54081,
+            "rawJsonlBytes": 77909253,
+            "compressedZstdBytes": 7986661,
+            "exportMs": 2553,
+            "exportThroughputRecordsPerSec": 21183,
+            "loadMs": 6474,
+            "pipelineBuildMs": 960
           },
-          "restoreMs": 6083,
+          "restoreMs": 7446,
           "database": {
-            "dbSizeBytes": 90849403,
-            "exportTablesTotalSizeBytes": 74964992,
-            "exportIndexesSizeBytes": 15949824
+            "dbSizeBytes": 91414651,
+            "exportTablesTotalSizeBytes": 75513856,
+            "exportIndexesSizeBytes": 16048128
           },
           "queries": {
-            "exactQuestionLookupMsMedian": 0.258,
-            "questionBundle20MsMedian": 1.667,
-            "fullTextSearchMsMedian": 365.124,
-            "structuredFilterMsMedian": 26.107
+            "exactQuestionLookupMsMedian": 0.229,
+            "questionBundle20MsMedian": 1.808,
+            "fullTextSearchMsMedian": 394.129,
+            "structuredFilterMsMedian": 25.139
           },
-          "backupRestoreMs": 5022,
+          "backupRestoreMs": 5878,
           "memory": {
-            "rssBytes": 2243661824,
-            "heapUsedBytes": 519574872,
-            "maxRssKb": 2550448
+            "rssBytes": 2181976064,
+            "heapUsedBytes": 521972120,
+            "maxRssKb": 2329836
           }
         }
       }

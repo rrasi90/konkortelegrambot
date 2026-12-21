@@ -62,6 +62,44 @@ describe('exam consolidation pipeline — health checks', () => {
     expect(existsSync('content/sources/manifests')).toBe(true);
   });
 
+  it('دیتاست canonical مدیریت ۲۱۰۷ را با appearanceهای یکتا و بدون کلید حدسی می‌سازد', async () => {
+    const dataset = await buildExamDataset();
+    const questions2107 = dataset.rows.canonical_questions.filter((q: { id: string }) =>
+      String(q.id).startsWith('q.phd2107.'),
+    );
+    expect(questions2107).toHaveLength(75);
+    expect(questions2107.every((q: { correct_option: unknown }) => q.correct_option == null)).toBe(true);
+    expect(questions2107.every((q: { answer_state: string }) => q.answer_state === 'missing')).toBe(true);
+    expect(
+      questions2107.every(
+        (q: { metadata?: { examYear?: number; courseSectionId?: string } }) =>
+          q.metadata?.examYear === 1395 &&
+          ['math_stats', 'management_theories', 'islamic'].includes(String(q.metadata?.courseSectionId)),
+      ),
+    ).toBe(true);
+    const appearances2107 = dataset.rows.question_appearances.filter((a: { canonical_question_id: string }) =>
+      String(a.canonical_question_id).startsWith('q.phd2107.'),
+    );
+    expect(appearances2107).toHaveLength(75);
+    expect(new Set(appearances2107.map((a: { id: string }) => a.id)).size).toBe(75);
+    expect(
+      appearances2107.every(
+        (a: { exam_set_code?: string; booklet_control_code?: string }) =>
+          a.exam_set_code === '2107' && a.booklet_control_code === '104D',
+      ),
+    ).toBe(true);
+    expect(
+      dataset.rows.answer_keys.some((k: { question_id: string }) =>
+        String(k.question_id).startsWith('q.phd2107.'),
+      ),
+    ).toBe(false);
+    expect(
+      dataset.rows.explanations.some((e: { question_id: string }) =>
+        String(e.question_id).startsWith('q.phd2107.'),
+      ),
+    ).toBe(false);
+  });
+
   it('upsert شمارش دقیق می‌دهد، stale را آرشیو می‌کند و legacy appearance را حفظ می‌کند', async () => {
     const db = await openExamDb(null);
     try {
@@ -236,6 +274,42 @@ describe('exam consolidation pipeline — health checks', () => {
       const sha = createHash('sha256').update(readFileSync(filePath)).digest('hex');
       expect(sha).toBe(source.sha256);
       expect(source.identity.examSetCode).toBe('2170');
+    }
+  });
+
+  it('report واردسازی مدیریت ۲۱۰۷ با فایل Word مالک و بخش‌های سه‌گانه reconcile است', () => {
+    const report = JSON.parse(
+      readFileSync('content/exam-import-staging/phd-2107-1395-20261221/import-report.json', 'utf8'),
+    );
+    expect(report.totals).toMatchObject({
+      documents: 1, declared: 75, parsed: 75, accepted: 75,
+      rejected: 0, keyless: 75, keyed: 0, incomplete: 0, unmapped: 0,
+      duplicate_candidates: 0,
+    });
+    const row = report.byYear.find((r: { year: number }) => r.year === 1395);
+    expect(row).toBeTruthy();
+    expect(row.control).toBe('104D');
+    expect(row.declared).toBe(75);
+    expect(row.parsed).toBe(75);
+    expect(row.accepted).toBe(75);
+    expect(row.keyed).toBe(0);
+    expect(row.keyless).toBe(75);
+    expect(row.answerKey).toMatchObject({ state: 'missing', count: 0 });
+    expect(row.sections).toEqual([
+      { title: 'روش تحقیق و آمار', from: 1, to: 25, lessonId: 'lesson.phd2107.s1' },
+      { title: 'مبانی سازمان و مدیریت', from: 26, to: 50, lessonId: 'lesson.phd2107.s2' },
+      { title: 'اصول و مبانی مدیریت از دیدگاه اسلام', from: 51, to: 75, lessonId: 'lesson.phd2107.s3' },
+    ]);
+    expect(report.keylessQuestions).toHaveLength(75);
+    expect(report.exceptions).toEqual([]);
+    for (const source of report.sourceFiles) {
+      const filePath = `konkor/phd/new/${source.sourceFile.split('/').pop()}`;
+      expect(existsSync(filePath), filePath).toBe(true);
+      const sha = createHash('sha256').update(readFileSync(filePath)).digest('hex');
+      expect(sha).toBe(source.sha256);
+      expect(source.identity.examSetCode).toBe('2107');
+      expect(source.identity.examYear).toBe(1395);
+      expect(source.identity.bookletControlCode).toBe('104D');
     }
   });
 });

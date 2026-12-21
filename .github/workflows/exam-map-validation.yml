@@ -13,6 +13,7 @@ on:
       - "src/data/flashcards-expansion.ts"
       - "src/data/phdExamArchiveDocx.ts"
       - "src/data/phdTourism2170Docx.ts"
+      - "src/data/phd2107Docx.ts"
       - "src/data/yearlyKonkorExams.ts"
       - "src/data/examMapCatalog.ts"
       - "scripts/exams/**"
@@ -36,6 +37,7 @@ on:
       - "src/data/flashcards-expansion.ts"
       - "src/data/phdExamArchiveDocx.ts"
       - "src/data/phdTourism2170Docx.ts"
+      - "src/data/phd2107Docx.ts"
       - "src/data/yearlyKonkorExams.ts"
       - "src/data/examMapCatalog.ts"
       - "scripts/exams/**"
@@ -60,6 +62,8 @@ jobs:
       - run: npm ci
       - name: Rebuild deterministic tourism 2170 content from owner Word files
         run: npm run import:exam-phd-tourism-2170
+      - name: Rebuild deterministic management 2107 content from owner Word file
+        run: npm run import:exam-phd-2107
       - name: Rebuild deterministic canonical registry
         run: npm run build:canonical-registry
       - name: Rebuild deterministic source manifest (twice for determinism)
@@ -68,14 +72,18 @@ jobs:
           sha256sum data/manifests/exam-content-manifest.json > /tmp/manifest-a.sha
           npm run exam:content:manifest
           sha256sum -c /tmp/manifest-a.sha
-      - name: Ensure committed tourism/registry/manifest outputs are current
+      - name: Ensure committed tourism/management/registry/manifest outputs are current
         run: >
           git diff --exit-code --
           src/data/phdTourism2170Docx.ts
+          src/data/phd2107Docx.ts
           content/questions/bank-official_traced_phd.json
           content/exam-import-staging/phd-tourism-2170-20261220
+          content/exam-import-staging/phd-2107-1395-20261221
+          content/exam-key-evidence/phd-2107-duplicate-options-review.json
           apps/worker/src/data/canonical-question-registry.json
           content/exam-key-evidence/canonical-registry-debt-baseline.json
+          content/exam-key-evidence/key-debt-baseline.json
           data/manifests/exam-content-manifest.json
           data/manifests/pdf-candidates.json
       - name: Rebuild deterministic lessons, placement and manifests
