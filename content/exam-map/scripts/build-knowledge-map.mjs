@@ -1307,14 +1307,25 @@ const placementPayload = {
 };
 
 // 2b) Master catalog of every available exam edition, booklet, range and source file.
-const sha256File = (rel) => {
+// Text sources are hashed and measured with normalized LF line endings so the
+// committed catalog is identical on Windows (CRLF checkout) and Linux CI (LF).
+const normalizeTextBuffer = (rel, buf) => {
+  if (!/\.(txt|json|md|csv)$/i.test(rel)) return buf;
+  if (!buf.includes(0x0d)) return buf;
+  return Buffer.from(buf.toString('utf8').replace(/\r\n/g, '\n').replace(/\r/g, '\n'), 'utf8');
+};
+const readSourceBuffer = (rel) => {
   const full = path.join(ROOT, rel);
   if (!fs.existsSync(full)) return null;
-  return crypto.createHash('sha256').update(fs.readFileSync(full)).digest('hex');
+  return normalizeTextBuffer(rel, fs.readFileSync(full));
+};
+const sha256File = (rel) => {
+  const buf = readSourceBuffer(rel);
+  return buf ? crypto.createHash('sha256').update(buf).digest('hex') : null;
 };
 const fileSize = (rel) => {
-  const full = path.join(ROOT, rel);
-  return fs.existsSync(full) ? fs.statSync(full).size : null;
+  const buf = readSourceBuffer(rel);
+  return buf ? buf.length : null;
 };
 const sourceFiles = [];
 for (const doc of docxManifest.documents || []) {
