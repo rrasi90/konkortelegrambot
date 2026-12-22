@@ -8,7 +8,10 @@
       "nameEn": "National Organization for Educational Testing (NOET)",
       "parentFa": "وزارت علوم، تحقیقات و فناوری",
       "status": "official_verified",
-      "evidenceIds": ["ev.sanjesh-asnad-archive", "ev.sanjesh-phd1406-note"]
+      "evidenceIds": [
+        "ev.sanjesh-asnad-archive",
+        "ev.sanjesh-phd1406-note"
+      ]
     },
     {
       "id": "authority.sanjeshp",
@@ -16,13 +19,28 @@
       "nameEn": "Medical Education Testing Center",
       "parentFa": "وزارت بهداشت، درمان و آموزش پزشکی",
       "status": "official_verified",
-      "evidenceIds": ["ev.sanjeshp-master1405", "ev.sanjeshp-phd1405"]
+      "evidenceIds": [
+        "ev.sanjeshp-master1405",
+        "ev.sanjeshp-phd1405"
+      ]
     }
   ],
   "degreeLevels": [
-    { "id": "level.bachelor", "nameFa": "کارشناسی", "order": 1 },
-    { "id": "level.master", "nameFa": "کارشناسی ارشد", "order": 2 },
-    { "id": "level.doctorate", "nameFa": "دکتری تخصصی", "order": 3 }
+    {
+      "id": "level.bachelor",
+      "nameFa": "کارشناسی",
+      "order": 1
+    },
+    {
+      "id": "level.master",
+      "nameFa": "کارشناسی ارشد",
+      "order": 2
+    },
+    {
+      "id": "level.doctorate",
+      "nameFa": "دکتری تخصصی",
+      "order": 3
+    }
   ],
   "examFamilies": [
     {
@@ -31,7 +49,10 @@
       "authorityId": "authority.sanjesh",
       "levelId": "level.bachelor",
       "status": "official_verified",
-      "evidenceIds": ["ev.sarasi1404-booklet", "ev.sarasi1405-single-session"]
+      "evidenceIds": [
+        "ev.sarasi1404-booklet",
+        "ev.sarasi1405-single-session"
+      ]
     },
     {
       "id": "family.daneshjo-moallem",
@@ -39,7 +60,9 @@
       "authorityId": "authority.sanjesh",
       "levelId": "level.bachelor",
       "status": "official_verified",
-      "evidenceIds": ["ev.moallem1404-booklet"]
+      "evidenceIds": [
+        "ev.moallem1404-booklet"
+      ]
     },
     {
       "id": "family.master-msrt",
@@ -47,7 +70,9 @@
       "authorityId": "authority.sanjesh",
       "levelId": "level.master",
       "status": "official_verified",
-      "evidenceIds": ["ev.master1142-repo-baseline"]
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ]
     },
     {
       "id": "family.phd-msrt",
@@ -55,15 +80,20 @@
       "authorityId": "authority.sanjesh",
       "levelId": "level.doctorate",
       "status": "official_verified",
-      "evidenceIds": ["ev.phd1405-booklet-p24-25", "ev.sanjesh-phd1406-note"]
+      "evidenceIds": [
+        "ev.phd1405-booklet-p24-25",
+        "ev.sanjesh-phd1406-note"
+      ]
     },
     {
       "id": "family.master-medical",
       "nameFa": "آزمون کارشناسی ارشد علوم پزشکی (وزارت بهداشت)",
       "authorityId": "authority.sanjeshp",
       "levelId": "level.master",
-      "status": "secondary_only",
-      "evidenceIds": ["ev.sanjeshp-master1405"]
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ]
     },
     {
       "id": "family.phd-medical",
@@ -71,19 +101,88 @@
       "authorityId": "authority.sanjeshp",
       "levelId": "level.doctorate",
       "status": "secondary_only",
-      "evidenceIds": ["ev.sanjeshp-phd1405"]
+      "evidenceIds": [
+        "ev.sanjeshp-phd1405"
+      ]
     }
   ],
   "programs": [
-    { "id": "program.master.management", "titleFa": "کارشناسی ارشد مدیریت", "levelId": "level.master" },
-    { "id": "program.doctorate.management", "titleFa": "دکتری مدیریت", "levelId": "level.doctorate" },
-    { "id": "program.bachelor.management", "titleFa": "کارشناسی مدیریت (حوزهٔ مرتبط؛ فهرست کامل رشته‌های کارشناسی استخراج نشده)", "levelId": "level.bachelor" }
+    {
+      "id": "program.master.management",
+      "titleFa": "کارشناسی ارشد مدیریت",
+      "levelId": "level.master"
+    },
+    {
+      "id": "program.doctorate.management",
+      "titleFa": "دکتری مدیریت",
+      "levelId": "level.doctorate"
+    },
+    {
+      "id": "program.bachelor.management",
+      "titleFa": "کارشناسی مدیریت (حوزهٔ مرتبط؛ فهرست کامل رشته‌های کارشناسی استخراج نشده)",
+      "levelId": "level.bachelor"
+    },
+    {
+      "id": "program.master.entrepreneurship",
+      "titleFa": "کارشناسی ارشد کارآفرینی (مجموعه مدیریت ۱۱۴۲)",
+      "levelId": "level.master"
+    },
+    {
+      "id": "program.doctorate.tourism",
+      "titleFa": "دکتری گردشگری (مجموعه مستقل ۲۱۷۰)",
+      "levelId": "level.doctorate"
+    }
   ],
   "cycles": [
-    { "id": "cycle.phd-msrt.1405-baseline", "familyId": "family.phd-msrt", "yearFa": "۱۴۰۵", "note": "خط پایهٔ دفترچهٔ ۱۴۰۵" },
-    { "id": "cycle.phd-msrt.1406-announcement", "familyId": "family.phd-msrt", "yearFa": "۱۴۰۶", "note": "چارچوب اعلامی سنجش؛ جدول تفصیلی بازیابی نشد" },
-    { "id": "cycle.sarasi.1404", "familyId": "family.sarasi-bachelor", "yearFa": "۱۴۰۴", "sessionCount": 2 },
-    { "id": "cycle.sarasi.1405", "familyId": "family.sarasi-bachelor", "yearFa": "۱۴۰۵", "sessionCount": 1, "status": "secondary_only" }
+    {
+      "id": "cycle.phd-msrt.1405-baseline",
+      "familyId": "family.phd-msrt",
+      "yearFa": "۱۴۰۵",
+      "note": "خط پایهٔ دفترچهٔ ۱۴۰۵"
+    },
+    {
+      "id": "cycle.phd-msrt.1406-announcement",
+      "familyId": "family.phd-msrt",
+      "yearFa": "۱۴۰۶",
+      "note": "چارچوب اعلامی سنجش؛ جدول تفصیلی بازیابی نشد"
+    },
+    {
+      "id": "cycle.sarasi.1404",
+      "familyId": "family.sarasi-bachelor",
+      "yearFa": "۱۴۰۴",
+      "sessionCount": 2
+    },
+    {
+      "id": "cycle.sarasi.1405",
+      "familyId": "family.sarasi-bachelor",
+      "yearFa": "۱۴۰۵",
+      "sessionCount": 1,
+      "status": "secondary_only"
+    },
+    {
+      "id": "cycle.master-msrt.1406",
+      "familyId": "family.master-msrt",
+      "yearFa": "۱۴۰۶",
+      "status": "official_verified"
+    },
+    {
+      "id": "cycle.phd-msrt.1406",
+      "familyId": "family.phd-msrt",
+      "yearFa": "۱۴۰۶",
+      "status": "official_verified"
+    },
+    {
+      "id": "cycle.master-medical.1405",
+      "familyId": "family.master-medical",
+      "yearFa": "۱۴۰۵",
+      "status": "official_verified"
+    },
+    {
+      "id": "cycle.daneshjo-moallem.1404",
+      "familyId": "family.daneshjo-moallem",
+      "yearFa": "۱۴۰۴",
+      "status": "official_verified"
+    }
   ],
   "outOfScopeNotes": [
     "پذیرش صرفاً بر اساس سوابق تحصیلی و سوابق تحصیلی داوطلب در مدل اصلی وارد نمی‌شود.",

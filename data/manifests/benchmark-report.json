@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-21T00:54:48.666Z",
+  "engine": "PostgreSQL 18.6 (PGlite 0.5.15) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+  "measuredOn": "PGlite embedded PostgreSQL (local), real repository data",
+  "input": {
+    "totalFiles": 3825,
+    "totalBytes": 183155360,
+    "archiveBackupBytes": 59476733
+  },
+  "export": {
+    "totalRecords": 54081,
+    "rawJsonlBytes": 77909253,
+    "compressedZstdBytes": 7986661,
+    "exportMs": 2553,
+    "exportThroughputRecordsPerSec": 21183,
+    "loadMs": 6474,
+    "pipelineBuildMs": 960
+  },
+  "restoreMs": 7446,
+  "database": {
+    "dbSizeBytes": 91414651,
+    "exportTablesTotalSizeBytes": 75513856,
+    "exportIndexesSizeBytes": 16048128
+  },
+  "queries": {
+    "exactQuestionLookupMsMedian": 0.229,
+    "questionBundle20MsMedian": 1.808,
+    "fullTextSearchMsMedian": 394.129,
+    "structuredFilterMsMedian": 25.139
+  },
+  "backupRestoreMs": 5878,
+  "memory": {
+    "rssBytes": 2181976064,
+    "heapUsedBytes": 521972120,
+    "maxRssKb": 2329836
+  }
+}

@@ -18,6 +18,9 @@ const SUBJECT_TO_SECTIONS: Record<string, KonkorCourseSectionId[]> = {
   marketing: ['marketing'],
   financial_management: ['financial_management', 'investment_risk', 'accounting', 'public_finance'],
   research_methodology: ['phd_specialized'],
+  tourism_policy: ['phd_specialized', 'tourism_policy'],
+  tourism_planning_management: ['phd_specialized', 'tourism_planning_management'],
+  tourism_research_methods: ['tourism_research_methods'],
 };
 
 /**
@@ -97,6 +100,14 @@ export function mapFlashcardCourseToSubjectId(courseId: string): string | null {
   if (id === 'ind' || id.includes('oper') || id.includes('prod')) return 'or_production';
   if (id === 'fin' || id.includes('finan') || id.includes('risk')) return 'financial_management';
   if (id === 'rm' || id.includes('research')) return 'research_methodology';
+  if (id === 'tourism_policy' || id === 'tourism-policy') return 'tourism_policy';
+  if (
+    id === 'tourism_planning_management' ||
+    id === 'tourism_planning' ||
+    id === 'tourism-planning'
+  ) {
+    return 'tourism_planning_management';
+  }
   if (id.includes('econ')) return 'economics';
   // `bus` به‌تنهایی مبهم است (بین اقتصاد، اسلام و زبان مشترک بوده) و بدون متادیتای
   // منبع نباید به یک درس خاص نگاشت شود.
@@ -107,9 +118,36 @@ export function resolveFlashcardSubjectId(card: {
   courseId: string;
   source?: string;
   courseTitle?: string;
+  tags?: string[];
 }): string | null {
   const direct = mapFlashcardCourseToSubjectId(card.courseId);
   if (direct) return direct;
+  const rawMeta = `${card.courseId} ${card.source ?? ''} ${card.courseTitle ?? ''} ${(card.tags ?? []).join(' ')}`.toLowerCase();
+  const meta = rawMeta.replace(/\u200c/g, ' ');
+  if (meta.includes('tourism') || meta.includes('گردشگری')) {
+    if (
+      meta.includes('tourism policy') ||
+      meta.includes('tourism_policy') ||
+      meta.includes('tourism-policy') ||
+      meta.includes('policy') ||
+      meta.includes('خط مشی') ||
+      meta.includes('خطمشی')
+    ) {
+      return 'tourism_policy';
+    }
+    if (
+      meta.includes('tourism planning') ||
+      meta.includes('tourism_planning') ||
+      meta.includes('tourism-planning') ||
+      meta.includes('planning') ||
+      meta.includes('برنامه ریزی') ||
+      meta.includes('برنامه‌ریزی')
+    ) {
+      return 'tourism_planning_management';
+    }
+    // «گردشگری» به‌تنهایی بین دو درس مشترک است؛ بدون قید درس، fail-closed می‌ماند.
+    return null;
+  }
   if (card.courseId.toLowerCase() === 'bus') {
     const src = (card.source ?? '').toLowerCase();
     // منبع کارت دقیق‌تر از عنوان مشترک درس است (برای جلوگیری از برچسب‌گذاری اشتباه
@@ -128,7 +166,7 @@ export function resolveFlashcardSubjectId(card: {
 }
 
 export function isFlashcardAllowedBySubjects(
-  card: { courseId: string; source?: string; courseTitle?: string },
+  card: { courseId: string; source?: string; courseTitle?: string; tags?: string[] },
   selectedSubjectIds: string[],
 ): boolean {
   if (!selectedSubjectIds || selectedSubjectIds.length === 0) return true;

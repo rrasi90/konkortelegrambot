@@ -2,20 +2,20 @@
 
 **تاریخ:** 2026-12-06 · **ابزار:** `scripts/exams/build-docx-source-registry.mts` · **داده:** `content/exam-sources/docx-manifest.json`
 
-همهٔ اعداد این گزارش از فایل‌های tracked مشتق شده‌اند. هیچ PDF باز نشده و هیچ OCR جدیدی اجرا نشده است. هویت از سربرگ داخل سند خوانده می‌شود، نه از نام فایل.
+همهٔ اعداد این گزارش از فایل‌های tracked مشتق شده‌اند. هیچ PDF باز نشده و هیچ OCR جدیدی اجرا نشده است. هویت از سربرگ داخل سند خوانده می‌شود، نه از نام فایل؛ تنها استثنای مستند، سال دفترچه‌های زبان عمومی ۱۴۰۰ است که در سربرگ نیست و با هم‌خوانی کد کنترل از نام فایل گرفته می‌شود (`examYearEvidence = filename_derived`).
 
 ## ۱. خلاصه
 
 | سنجه | تعداد |
 |---|---:|
 | فایل Word کشف‌شده | ۷۹ |
-| سند canonical | ۳۹ |
+| سند canonical | ۴۵ |
 | سند variant | ۴ |
 | سند تکراری با hash یکسان | ۰ |
-| سند ناقص (بدون بازه) | ۷ |
-| سند با هویت متناقض | ۲۹ |
+| سند ناقص (بدون بازه) | ۳ |
+| سند با هویت متناقض | ۲۷ |
 | دفترچهٔ استخراج‌شده | ۸۳ |
-| ردیف بازهٔ درس | ۲۹۳ |
+| ردیف بازهٔ درس | ۳۱۱ |
 | دفترچهٔ دارای جدول کلید | ۳۰ |
 
 ## ۲. فهرست اسناد
@@ -89,12 +89,12 @@
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1400_B.docx` | owner_word | doctorate | 1400 | 2162 | 325B | canonical | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1401_D.docx` | owner_word | doctorate | 1401 | 2162 | 125D | variant | 1 | ۱ | ۱ |
 | `konkor/phd/new/Azmoon_Doktori_Modiriyat_Bazargani_Rahbordi_2162_1402_A.docx` | owner_word | doctorate | 1402 | 2162 | 325A | canonical | 1 | ۱ | ۱ |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx` | owner_word | doctorate | 1398 | — | 801C | incomplete | 0.75 | ۱ | ۰ |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx` | owner_word | doctorate | — | — | 551C | identity_conflict | 0.5 | ۱ | ۰ |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx` | owner_word | doctorate | 1401 | — | UNKNOWN | identity_conflict | 0.5 | ۱ | ۰ |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx` | owner_word | doctorate | 1403 | — | 720C | incomplete | 0.75 | ۱ | ۰ |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx` | owner_word | doctorate | 1404 | — | 920A | incomplete | 0.75 | ۱ | ۰ |
-| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx` | owner_word | doctorate | 1405 | — | 720A | incomplete | 0.75 | ۱ | ۰ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx` | owner_word | doctorate | 1398 | — | 801C | canonical | 0.75 | ۱ | ۳ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx` | owner_word | doctorate | 1400 | — | 551C | canonical | 0.75 | ۱ | ۳ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx` | owner_word | doctorate | 1401 | — | 151 | canonical | 0.75 | ۱ | ۳ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1403_720C.docx` | owner_word | doctorate | 1403 | — | 720C | canonical | 0.75 | ۱ | ۳ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1404_920A.docx` | owner_word | doctorate | 1404 | — | 920A | canonical | 0.75 | ۱ | ۳ |
+| `konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1405_720A.docx` | owner_word | doctorate | 1405 | — | 720A | canonical | 0.75 | ۱ | ۳ |
 | `konkor/phd/PhD_1402_English_File_1.docx` | owner_word | doctorate | — | — | UNKNOWN | identity_conflict | 0.25 | ۱ | ۰ |
 | `konkor/phd/PhD_General_English_1399_OCR.docx` | owner_word | doctorate | 1399 | — | UNKNOWN | identity_conflict | 0.5 | ۱ | ۰ |
 | `konkor/phd/PhD_Industrial_Management_1399_OCR.docx` | owner_word | doctorate | 1399 | 2164 | UNKNOWN | identity_conflict | 0.75 | ۱ | ۰ |

@@ -17,15 +17,24 @@
 | `doctorate:1398:2162:525B` | 525B | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1398:2169:532A` | 532A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1398:2170:533A` | 533A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1398:unknown:801C` | 801C | section_heading | grammar | ۱ | ۸ | ۸ | ۸ | valid |
+| `doctorate:1398:unknown:801C` | 801C | section_heading | vocabulary | ۹ | ۲۰ | ۱۲ | ۱۲ | valid |
+| `doctorate:1398:unknown:801C` | 801C | section_heading | reading_comprehension | ۲۱ | ۳۰ | ۱۰ | ۱۰ | valid |
 | `doctorate:1399:2162:125D` | 125D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1399:2169:132E` | 132E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1399:2170:133E` | 133E | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
 | `doctorate:1400:2162:325B` | 325B | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1400:2169:332A` | 332A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1400:2170:333A` | 333A | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1400:unknown:551C` | 551C | section_heading | grammar | ۱ | ۸ | ۸ | ۸ | valid |
+| `doctorate:1400:unknown:551C` | 551C | section_heading | vocabulary | ۹ | ۲۰ | ۱۲ | ۱۲ | valid |
+| `doctorate:1400:unknown:551C` | 551C | section_heading | reading_comprehension | ۲۱ | ۳۰ | ۱۰ | ۱۰ | valid |
 | `doctorate:1401:2162:125D` | 125D | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1401:2169:132F` | 132F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | multi_subject_range |
 | `doctorate:1401:2170:133F` | 133F | schedule_table | — | ۱ | ۸۰ | ۸۰ | ۸۰ | unmapped_title |
+| `doctorate:1401:unknown:151` | 151 | section_heading | grammar | ۱ | ۱۰ | ۱۰ | ۱۰ | valid |
+| `doctorate:1401:unknown:151` | 151 | section_heading | vocabulary | ۱۱ | ۲۰ | ۱۰ | ۱۰ | valid |
+| `doctorate:1401:unknown:151` | 151 | section_heading | reading_comprehension | ۲۱ | ۳۰ | ۱۰ | ۱۰ | valid |
 | `doctorate:1402:2162:325A` | 325A | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | multi_subject_range |
 | `doctorate:1402:2169:332F` | 332F | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | multi_subject_range |
 | `doctorate:1402:2170:333F` | 333F | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
@@ -43,6 +52,9 @@
 | `doctorate:1403:2162:750C` | 750C | section_heading | — | ۱۴ | ۲۰ | ۷ | ۷ | unmapped_title |
 | `doctorate:1403:2162:750C` | 750C | section_heading | — | ۲۱ | ۲۵ | ۵ | ۵ | unmapped_title |
 | `doctorate:1403:2170:623C` | 623C | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
+| `doctorate:1403:unknown:720C` | 720C | section_heading | — | ۱ | ۱۴ | ۱۴ | ۱۴ | unmapped_title |
+| `doctorate:1403:unknown:720C` | 720C | section_heading | vocabulary | ۱۵ | ۳۰ | ۱۶ | ۱۶ | valid |
+| `doctorate:1403:unknown:720C` | 720C | section_heading | reading_comprehension | ۳۱ | ۴۰ | ۱۰ | ۱۰ | valid |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۱ | ۴۰ | ۴۰ | ۴۰ | multi_subject_range |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | — | ۴۱ | ۸۰ | ۴۰ | ۴۰ | multi_subject_range |
 | `doctorate:1404:2162:820A` | 820A | schedule_table | management_theories | ۸۱ | ۱۲۰ | ۴۰ | ۴۰ | valid |
@@ -58,8 +70,14 @@
 | `doctorate:1404:2162:950A` | 950A | section_heading | — | ۲۱ | ۲۵ | ۵ | ۵ | unmapped_title |
 | `doctorate:1404:2170:823A` | 823A | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
 | `doctorate:1404:unknown:920A` | 920A | schedule_table | english | ۱ | ۴۰ | ۴۰ | ۴۰ | valid |
+| `doctorate:1404:unknown:920A` | 920A | section_heading | — | ۱ | ۱۴ | ۱۴ | ۱۴ | unmapped_title |
+| `doctorate:1404:unknown:920A` | 920A | section_heading | vocabulary | ۱۵ | ۳۰ | ۱۶ | ۱۶ | valid |
+| `doctorate:1404:unknown:920A` | 920A | section_heading | reading_comprehension | ۳۱ | ۴۰ | ۱۰ | ۱۰ | valid |
 | `doctorate:1405:2170:623A` | 623A | schedule_table | — | ۱ | ۷۰ | ۷۰ | ۷۰ | unmapped_title |
 | `doctorate:1405:unknown:720A` | 720A | schedule_table | english | ۱ | ۴۰ | ۴۰ | ۴۰ | valid |
+| `doctorate:1405:unknown:720A` | 720A | section_heading | — | ۱ | ۱۴ | ۱۴ | ۱۴ | unmapped_title |
+| `doctorate:1405:unknown:720A` | 720A | section_heading | vocabulary | ۱۵ | ۳۰ | ۱۶ | ۱۶ | valid |
+| `doctorate:1405:unknown:720A` | 720A | section_heading | reading_comprehension | ۳۱ | ۴۰ | ۱۰ | ۱۰ | valid |
 | `master:1391:1142:103D` | 103D | schedule_table | english | ۱ | ۳۰ | ۳۰ | ۳۰ | valid |
 | `master:1391:1142:103D` | 103D | schedule_table | management_theories | ۳۱ | ۵۵ | ۲۵ | ۲۵ | valid |
 | `master:1391:1142:103D` | 103D | schedule_table | operations_research | ۵۶ | ۸۰ | ۲۵ | ۲۵ | valid |
@@ -375,12 +393,9 @@
 | `doctorate:1400:2162:325B` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
 | `doctorate:1401:2162:125D` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
 | `doctorate:1402:2162:325A` | multi_subject_range | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) → math_stats, management_theories, islamic, marketing |
-| `doctorate:1398:unknown:801C` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
-| `doctorate:unknown:unknown:551C` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
-| `doctorate:1401:unknown:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
-| `doctorate:1403:unknown:720C` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
-| `doctorate:1404:unknown:920A` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
-| `doctorate:1405:unknown:720A` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
+| `doctorate:1403:unknown:720C` | unmapped_title | Structure |
+| `doctorate:1404:unknown:920A` | unmapped_title | Structure |
+| `doctorate:1405:unknown:720A` | unmapped_title | Structure |
 | `doctorate:unknown:unknown:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
 | `doctorate:1399:unknown:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |
 | `doctorate:1399:2164:UNKNOWN` | missing_ranges | هیچ جدول یا سربرگ بازه‌ای برای این دفترچه پیدا نشد |

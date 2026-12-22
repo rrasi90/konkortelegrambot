@@ -3,39 +3,290 @@
   "generatedFrom": "پژوهش نقشهٔ آزمون ملی (شاخه research/national-exam-knowledge-map)",
   "idPolicy": "شناسهٔ پایدار نقطه‌ای با پیشوند نوع؛ عنوان فارسی شناسه نیست. کد رسمی فقط داخل namespace برگزارکننده/مقطع/سال معنا دارد.",
   "entities": {
-    "examAuthority": ["id", "nameFa", "nameEn", "parentFa", "status", "evidenceIds"],
-    "degreeLevel": ["id", "nameFa", "order"],
-    "examFamily": ["id", "nameFa", "authorityId", "levelId", "status", "evidenceIds"],
-    "examCycle": ["id", "familyId", "yearFa", "sessionCount", "status", "evidenceIds"],
-    "examCollection": ["id", "familyId", "cycleId", "officialCode", "titleFa", "status", "evidenceIds"],
-    "examField": ["id", "collectionId", "titleFa", "officialCode|null", "status", "evidenceIds"],
-    "academicField": ["id", "titleFa", "aliases[]"],
-    "academicProgram": ["id", "fieldId", "levelId", "titleFa", "aliases[]"],
-    "specialization": ["id", "programId", "titleFa"],
-    "examSubject": ["id", "collectionId", "titleFa", "canonicalConceptId|null", "status", "evidenceIds"],
-    "coefficientProfile": ["id", "collectionId", "cycleId", "code", "subjects[{subjectId, coefficient|null, questionCount|null, durationMinutes|null}]", "status", "evidenceIds"],
-    "examSection": ["id", "profileId", "titleFa", "fromQuestion|null", "toQuestion|null"],
-    "topic": ["id", "subjectId", "titleFa", "parentTopicId|null", "status"],
-    "question": ["id", "canonicalQuestionId", "topicId|null", "status"],
-    "questionAppearance": ["questionId", "cycleId", "bookletCode", "questionNumber"],
-    "flashcard": ["id", "topicId|null", "sharedAcrossPaths[]"],
-    "sourceDocument": ["id", "titleFa", "issuer", "url", "status", "retrievalStatus", "note"],
-    "typedRelationship": ["id", "type", "fromId", "toId", "status", "evidenceIds", "note"],
-    "changeLogEntry": ["id", "entityId", "changeType", "fromCycle", "toCycle", "note", "evidenceIds"]
+    "examAuthority": [
+      "id",
+      "nameFa",
+      "nameEn",
+      "parentFa",
+      "status",
+      "evidenceIds"
+    ],
+    "degreeLevel": [
+      "id",
+      "nameFa",
+      "order"
+    ],
+    "examFamily": [
+      "id",
+      "nameFa",
+      "authorityId",
+      "levelId",
+      "status",
+      "evidenceIds"
+    ],
+    "examCycle": [
+      "id",
+      "familyId",
+      "yearFa",
+      "sessionCount",
+      "status",
+      "evidenceIds"
+    ],
+    "examCollection": [
+      "id",
+      "familyId",
+      "cycleId",
+      "officialCode",
+      "titleFa",
+      "status",
+      "evidenceIds"
+    ],
+    "examField": [
+      "id",
+      "collectionId",
+      "cycleId",
+      "titleFa",
+      "officialCode|null",
+      "combinationCode|null",
+      "coefficientCode|null",
+      "specializations[]",
+      "status",
+      "evidenceIds"
+    ],
+    "academicField": [
+      "id",
+      "titleFa",
+      "aliases[]"
+    ],
+    "academicProgram": [
+      "id",
+      "fieldId|null",
+      "levelId",
+      "titleFa",
+      "aliases[]"
+    ],
+    "specialization": [
+      "id",
+      "programId",
+      "titleFa",
+      "officialFieldNo|null",
+      "cycleId",
+      "examCollectionId",
+      "status",
+      "evidenceIds"
+    ],
+    "examSubject": [
+      "id",
+      "collectionId",
+      "titleFa",
+      "canonicalConceptId|null",
+      "status",
+      "evidenceIds"
+    ],
+    "lesson": [
+      "id",
+      "kind",
+      "titleFa",
+      "aliases[]",
+      "topicGroupId",
+      "scopeId",
+      "collectionId|null",
+      "familyId",
+      "levelId",
+      "parentId|null",
+      "parentLessonId|null",
+      "componentLessonIds[]",
+      "status",
+      "evidenceIds"
+    ],
+    "examEdition": [
+      "id",
+      "authorityId",
+      "levelId",
+      "familyId",
+      "collectionId",
+      "officialCode",
+      "examYear",
+      "status",
+      "booklets[]",
+      "sourceFiles[]",
+      "questionCoverage"
+    ],
+    "lessonRange": [
+      "rangeId",
+      "sectionOrdinal",
+      "questionStart",
+      "questionEnd",
+      "rawTitle",
+      "lessonIds[]",
+      "primaryLessonId|null",
+      "placementStatus",
+      "rangeSource"
+    ],
+    "subjectGroup": [
+      "id",
+      "titleFa",
+      "lessonIds[]"
+    ],
+    "questionPlacement": [
+      "questionId",
+      "collectionId|null",
+      "collectionResolution",
+      "examEditionId|null",
+      "bookletId|null",
+      "rangeId|null",
+      "lessonIds[]",
+      "primaryLessonId|null",
+      "bundleLessonId|null",
+      "placementStatus",
+      "matchMethod",
+      "unmatchedParts[]",
+      "provenance",
+      "path"
+    ],
+    "coefficientProfile": [
+      "id",
+      "collectionId",
+      "cycleId",
+      "officialCode",
+      "coefficientBySubjectNo{subjectNo: coefficient|null}",
+      "status",
+      "evidenceIds"
+    ],
+    "examSection": [
+      "id",
+      "profileId",
+      "titleFa",
+      "fromQuestion|null",
+      "toQuestion|null"
+    ],
+    "topic": [
+      "id",
+      "subjectId",
+      "titleFa",
+      "parentTopicId|null",
+      "status"
+    ],
+    "question": [
+      "id",
+      "canonicalQuestionId",
+      "topicId|null",
+      "status"
+    ],
+    "questionAppearance": [
+      "questionId",
+      "cycleId",
+      "bookletCode",
+      "questionNumber"
+    ],
+    "flashcard": [
+      "id",
+      "topicId|null",
+      "sharedAcrossPaths[]"
+    ],
+    "sourceDocument": [
+      "id",
+      "titleFa",
+      "issuer",
+      "url",
+      "status",
+      "retrievalStatus",
+      "note"
+    ],
+    "typedRelationship": [
+      "id",
+      "type",
+      "fromId",
+      "toId",
+      "status",
+      "evidenceIds",
+      "note"
+    ],
+    "changeLogEntry": [
+      "id",
+      "entityId",
+      "changeType",
+      "fromCycle",
+      "toCycle",
+      "note",
+      "evidenceIds"
+    ],
+    "examCombination": [
+      "id",
+      "collectionId",
+      "cycleId",
+      "officialCode",
+      "courseBundleIds[]",
+      "status",
+      "evidenceIds"
+    ],
+    "examCourseBundle": [
+      "id",
+      "collectionId",
+      "cycleId",
+      "officialNo",
+      "titleFa",
+      "components[]",
+      "status",
+      "evidenceIds"
+    ]
   },
   "relationshipTypes": [
-    "organized_by", "belongs_to_level", "has_cycle", "contains_group", "contains_collection",
-    "contains_exam_field", "covers_program", "has_specialization", "uses_subject",
-    "has_coefficient_profile", "weights_subject", "has_syllabus", "contains_topic", "assesses",
-    "has_answer_key", "has_explanation", "represented_by_flashcard", "shares_subject_with",
-    "academically_related_to", "content_overlaps_with", "supersedes", "evidenced_by",
-    "continues_to"
+    "organized_by",
+    "belongs_to_level",
+    "has_cycle",
+    "contains_group",
+    "contains_collection",
+    "contains_exam_field",
+    "covers_program",
+    "has_specialization",
+    "uses_subject",
+    "has_coefficient_profile",
+    "weights_subject",
+    "has_syllabus",
+    "contains_topic",
+    "assesses",
+    "has_answer_key",
+    "has_explanation",
+    "represented_by_flashcard",
+    "shares_subject_with",
+    "academically_related_to",
+    "content_overlaps_with",
+    "supersedes",
+    "evidenced_by",
+    "continues_to",
+    "has_course_bundle",
+    "uses_course_bundle",
+    "related_exam_path"
   ],
   "statusVocabularies": {
-    "recordStatus": ["official", "supported_inference", "editorial_grouping", "historical", "unverified"],
-    "evidenceStatus": ["official_verified", "cross_verified", "supported_inference", "secondary_only", "conflicting_sources", "not_found", "pending_review"]
+    "recordStatus": [
+      "official",
+      "supported_inference",
+      "editorial_grouping",
+      "historical",
+      "unverified"
+    ],
+    "evidenceStatus": [
+      "official_verified",
+      "cross_verified",
+      "supported_inference",
+      "secondary_only",
+      "conflicting_sources",
+      "not_found",
+      "pending_review"
+    ]
   },
-  "versioningFields": ["validFromCycle", "validToCycle|null", "firstSeenCycle", "lastVerifiedCycle", "recordStatus", "changeType", "previousVersionId", "sourceIds"],
+  "versioningFields": [
+    "validFromCycle",
+    "validToCycle|null",
+    "firstSeenCycle",
+    "lastVerifiedCycle",
+    "recordStatus",
+    "changeType",
+    "previousVersionId",
+    "sourceIds"
+  ],
   "mappingToRepo": {
     "examAuthority/degreeLevel/examFamily": "content/exam-map/catalog/authorities.json (seed آزمایشی content/registry/ael-p1-seed.json جایگزین نمی‌شود؛ فقط مرجع خواندنی است)",
     "sourceDocument/evidence": "content/exam-map/catalog/sources.json",
@@ -43,5 +294,10 @@
     "question": "apps/worker/src/data/canonical-question-registry.json (۶۶۹۶ رکورد)؛ مانیفست به‌جای تکثیر",
     "flashcard": "src/data/flashcards.ts (شناسه‌های canonical؛ مانیفست در مسیر ارشد)",
     "dbTables": "جدول‌های exam_* در مهاجرت‌های ۰۰۱۹/۰۰۲۷/۰۰۲۸ (docs/data/EXAM_STRUCTURE_REGISTRY.md)؛ این نقشه جدول تازه نمی‌سازد"
-  }
+  },
+  "scopeRules": [
+    "مدل، خود آزمون و ساختار مواد امتحانی را توصیف می‌کند؛ صلاحیت داوطلب، مدارک قبلی، مسیرهای غیرکنکوری، ظرفیت و کدرشته‌محل خارج از دامنه‌اند.",
+    "رشته/گرایش آکادمیک، رشته امتحانی، مجموعه امتحانی، کد ترکیب و ماده امتحانی موجودیت‌های جدا هستند.",
+    "ارتباط محتوایی بین دو مسیر به معنی یکی بودن آزمون یا یکسان بودن مواد و ضرایب نیست."
+  ]
 }

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-21T00:54:48.772Z",
+  "checks": [
+    {
+      "name": "export_deterministic_uncompressed",
+      "ok": true,
+      "detail": {
+        "fingerprint": "b1d924d4134edb890de5d211870e06a4ee7ed38f814580a59e04bdae58d3dad9"
+      }
+    },
+    {
+      "name": "export_deterministic_compressed",
+      "ok": true,
+      "detail": {
+        "compressedSha": "9a5f7e50d4f7cca2b4e7d59d62fcb790338aa54eec90c744128abd4c990e9ccf"
+      }
+    },
+    {
+      "name": "export_matches_manifest",
+      "ok": true,
+      "detail": {
+        "manifestFingerprint": "b1d924d4134edb890de5d211870e06a4ee7ed38f814580a59e04bdae58d3dad9"
+      }
+    },
+    {
+      "name": "restore_counts_match_manifest",
+      "ok": true,
+      "detail": {
+        "ok": true,
+        "mismatches": {}
+      }
+    },
+    {
+      "name": "restore_fingerprint_match",
+      "ok": true,
+      "detail": {
+        "fingerprint": "b1d924d4134edb890de5d211870e06a4ee7ed38f814580a59e04bdae58d3dad9"
+      }
+    },
+    {
+      "name": "restore_logical_content_identical",
+      "ok": true,
+      "detail": {
+        "mismatchedTables": []
+      }
+    },
+    {
+      "name": "no_orphan_canonical_appearances",
+      "ok": true,
+      "detail": {
+        "count": 0
+      }
+    },
+    {
+      "name": "coverage_counts_present",
+      "ok": true,
+      "detail": {
+        "canonical_operational": 7459,
+        "canonical_quarantined": 17,
+        "appearances": 7154,
+        "answer_keys": 6545,
+        "explanations": 6635,
+        "flashcards": 75,
+        "missing_sources": 0,
+        "open_issues": 1933
+      }
+    },
+    {
+      "name": "backup_counts_match",
+      "ok": true,
+      "detail": {
+        "tables": 23
+      }
+    },
+    {
+      "name": "backup_restore_works",
+      "ok": true,
+      "detail": {
+        "backupMs": 5878
+      }
+    },
+    {
+      "name": "transaction_rollback_preserves_data",
+      "ok": true,
+      "detail": {
+        "beforeHash": "9b73f8c927c151b85a8d6ed9100a377cd00ee5bebd28a271d062752c6f8b080f",
+        "afterHash": "9b73f8c927c151b85a8d6ed9100a377cd00ee5bebd28a271d062752c6f8b080f"
+      }
+    },
+    {
+      "name": "exact_lookup_returns_row",
+      "ok": true,
+      "detail": {
+        "msMedian": 0.229
+      }
+    },
+    {
+      "name": "twenty_question_bundle_returns_20",
+      "ok": true,
+      "detail": {
+        "msMedian": 1.808
+      }
+    },
+    {
+      "name": "full_text_search_returns_rows",
+      "ok": true,
+      "detail": {
+        "msMedian": 394.129,
+        "rows": 20
+      }
+    },
+    {
+      "name": "structured_filter_returns_rows",
+      "ok": true,
+      "detail": {
+        "msMedian": 25.139,
+        "rows": 20
+      }
+    },
+    {
+      "name": "benchmark_report_written",
+      "ok": true,
+      "detail": {
+        "bench": {
+          "schemaVersion": "1.0.0",
+          "generatedAt": "2026-12-21T00:54:48.666Z",
+          "engine": "PostgreSQL 18.6 (PGlite 0.5.15) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+          "measuredOn": "PGlite embedded PostgreSQL (local), real repository data",
+          "input": {
+            "totalFiles": 3825,
+            "totalBytes": 183155360,
+            "archiveBackupBytes": 59476733
+          },
+          "export": {
+            "totalRecords": 54081,
+            "rawJsonlBytes": 77909253,
+            "compressedZstdBytes": 7986661,
+            "exportMs": 2553,
+            "exportThroughputRecordsPerSec": 21183,
+            "loadMs": 6474,
+            "pipelineBuildMs": 960
+          },
+          "restoreMs": 7446,
+          "database": {
+            "dbSizeBytes": 91414651,
+            "exportTablesTotalSizeBytes": 75513856,
+            "exportIndexesSizeBytes": 16048128
+          },
+          "queries": {
+            "exactQuestionLookupMsMedian": 0.229,
+            "questionBundle20MsMedian": 1.808,
+            "fullTextSearchMsMedian": 394.129,
+            "structuredFilterMsMedian": 25.139
+          },
+          "backupRestoreMs": 5878,
+          "memory": {
+            "rssBytes": 2181976064,
+            "heapUsedBytes": 521972120,
+            "maxRssKb": 2329836
+          }
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "failed": []
+}

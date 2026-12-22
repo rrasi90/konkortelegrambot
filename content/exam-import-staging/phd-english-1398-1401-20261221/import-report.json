@@ -1,0 +1,845 @@
+{
+  "schemaVersion": "phd-english-import-report-v1",
+  "generatedBy": "scripts/exams/import-phd-english.mts",
+  "staging": "content/exam-import-staging/phd-english-1398-1401-20261221/staging.json",
+  "policy": "هویت از سربرگ Word و جدول manifest تطبیق داده می‌شود؛ اختلاف کل دفترچه را قرنطینه می‌کند. examSetCode برای بخش زبان عمومی null است. سال ۱۴۰۰ فقط با هم‌خوانی کد کنترل از نام فایل (filename_derived) پذیرفته می‌شود. کلید پاسخ حدس زده نمی‌شود. شمارهٔ چاپی ۱۳۱..۱۶۰ حفظ و شمارهٔ محلی ۱..۳۰ برای شناسه و بازهٔ درس استفاده می‌شود.",
+  "totals": {
+    "documents": 3,
+    "declared": 90,
+    "parsed": 90,
+    "accepted": 90,
+    "rejected": 0,
+    "duplicate_candidates": 0,
+    "keyed": 0,
+    "keyless": 90,
+    "incomplete": 0,
+    "unmapped": 0
+  },
+  "byYear": [
+    {
+      "year": 1398,
+      "code": "ENG",
+      "control": "801C",
+      "yearEvidence": "header_text",
+      "declared": 30,
+      "printedRange": [
+        131,
+        160
+      ],
+      "parsed": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "duplicate_candidates": 0,
+      "keyed": 0,
+      "keyless": 30,
+      "incomplete": 0,
+      "unmapped": 0,
+      "rejectedByReason": {},
+      "answerKey": {
+        "state": "missing",
+        "reason": "no_key_table_in_docx_and_no_published_english_general_evidence",
+        "count": 0
+      },
+      "sections": [
+        {
+          "title": "گرامر",
+          "sectionId": "grammar",
+          "from": 1,
+          "to": 8,
+          "printedFrom": 131,
+          "printedTo": 138,
+          "lessonId": "lesson.phdEnglish.s1"
+        },
+        {
+          "title": "واژگان",
+          "sectionId": "vocabulary",
+          "from": 9,
+          "to": 20,
+          "printedFrom": 139,
+          "printedTo": 150,
+          "lessonId": "lesson.phdEnglish.s2"
+        },
+        {
+          "title": "درک مطلب",
+          "sectionId": "reading_comprehension",
+          "from": 21,
+          "to": 30,
+          "printedFrom": 151,
+          "printedTo": 160,
+          "lessonId": "lesson.phdEnglish.s3"
+        }
+      ],
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
+      "sourceSha256": "abb8f09e8a95071a10d5267ef6136d2564b7e9282b675f1fab22f31a77dc48c9",
+      "declaredVerified": true
+    },
+    {
+      "year": 1400,
+      "code": "ENG",
+      "control": "551C",
+      "yearEvidence": "filename_derived",
+      "declared": 30,
+      "printedRange": [
+        131,
+        160
+      ],
+      "parsed": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "duplicate_candidates": 0,
+      "keyed": 0,
+      "keyless": 30,
+      "incomplete": 0,
+      "unmapped": 0,
+      "rejectedByReason": {},
+      "answerKey": {
+        "state": "missing",
+        "reason": "no_key_table_in_docx_and_no_published_english_general_evidence",
+        "count": 0
+      },
+      "sections": [
+        {
+          "title": "گرامر",
+          "sectionId": "grammar",
+          "from": 1,
+          "to": 8,
+          "printedFrom": 131,
+          "printedTo": 138,
+          "lessonId": "lesson.phdEnglish.s1"
+        },
+        {
+          "title": "واژگان",
+          "sectionId": "vocabulary",
+          "from": 9,
+          "to": 20,
+          "printedFrom": 139,
+          "printedTo": 150,
+          "lessonId": "lesson.phdEnglish.s2"
+        },
+        {
+          "title": "درک مطلب",
+          "sectionId": "reading_comprehension",
+          "from": 21,
+          "to": 30,
+          "printedFrom": 151,
+          "printedTo": 160,
+          "lessonId": "lesson.phdEnglish.s3"
+        }
+      ],
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "sourceSha256": "43917b02fd5716c497cdde40f9238a9a6ac51552b7b89e5cf436c42f1641f38b",
+      "declaredVerified": true
+    },
+    {
+      "year": 1401,
+      "code": "ENG",
+      "control": "151",
+      "yearEvidence": "header_text",
+      "declared": 30,
+      "printedRange": [
+        131,
+        160
+      ],
+      "parsed": 30,
+      "accepted": 30,
+      "rejected": 0,
+      "duplicate_candidates": 0,
+      "keyed": 0,
+      "keyless": 30,
+      "incomplete": 0,
+      "unmapped": 0,
+      "rejectedByReason": {},
+      "answerKey": {
+        "state": "missing",
+        "reason": "no_key_table_in_docx_and_no_published_english_general_evidence",
+        "count": 0
+      },
+      "sections": [
+        {
+          "title": "گرامر",
+          "sectionId": "grammar",
+          "from": 1,
+          "to": 10,
+          "printedFrom": 131,
+          "printedTo": 140,
+          "lessonId": "lesson.phdEnglish.s1"
+        },
+        {
+          "title": "واژگان",
+          "sectionId": "vocabulary",
+          "from": 11,
+          "to": 20,
+          "printedFrom": 141,
+          "printedTo": 150,
+          "lessonId": "lesson.phdEnglish.s2"
+        },
+        {
+          "title": "درک مطلب",
+          "sectionId": "reading_comprehension",
+          "from": 21,
+          "to": 30,
+          "printedFrom": 151,
+          "printedTo": 160,
+          "lessonId": "lesson.phdEnglish.s3"
+        }
+      ],
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
+      "sourceSha256": "d61fa2494117ad3cda76b6dd4f5b0c6b76a686cd4db9d30966fa75fc2514fc8c",
+      "declaredVerified": true
+    }
+  ],
+  "keylessQuestions": [
+    {
+      "id": "q.phdeng.1398.801C.1",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.2",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.3",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.4",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.5",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.6",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.7",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.8",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.9",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.10",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.11",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.12",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.13",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.14",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.15",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.16",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.17",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.18",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.19",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.20",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.21",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.22",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.23",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.24",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.25",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.26",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.27",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.28",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.29",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1398.801C.30",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.1",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.2",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.3",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.4",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.5",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.6",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.7",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.8",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.9",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.10",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.11",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.12",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.13",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.14",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.15",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.16",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.17",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.18",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.19",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.20",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.21",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.22",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.23",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.24",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.25",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.26",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.27",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.28",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.29",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1400.551C.30",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.1",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.2",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.3",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.4",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.5",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.6",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.7",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.8",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.9",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.10",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.11",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.12",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.13",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.14",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.15",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.16",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.17",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.18",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.19",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.20",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.21",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.22",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.23",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.24",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.25",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.26",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.27",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.28",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.29",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    },
+    {
+      "id": "q.phdeng.1401.151.30",
+      "reason": "missing_answer_key",
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx"
+    }
+  ],
+  "exceptions": [],
+  "answerKeyPolicy": {
+    "state": "missing",
+    "reason": "the three general-English Word booklets contain no key table and no published evidence exists in repo",
+    "conflicts": [],
+    "countByYear": {
+      "1398": {
+        "verified": 0,
+        "missing": 30,
+        "conflict": 0
+      },
+      "1400": {
+        "verified": 0,
+        "missing": 30,
+        "conflict": 0
+      },
+      "1401": {
+        "verified": 0,
+        "missing": 30,
+        "conflict": 0
+      }
+    }
+  },
+  "sourceFiles": [
+    {
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1398_801C.docx",
+      "sha256": "abb8f09e8a95071a10d5267ef6136d2564b7e9282b675f1fab22f31a77dc48c9",
+      "identity": {
+        "examLevel": "doctorate",
+        "role": "english_general",
+        "examYear": 1398,
+        "yearEvidence": "header_text",
+        "yearEvidenceDetail": "سال 1398 در سربرگ سند",
+        "examSetCode": null,
+        "bookletNumber": "2",
+        "bookletControlCode": "801C",
+        "controlEvidence": "header_identity_table_control_column",
+        "declaredQuestionCount": 30,
+        "printedQuestionStart": 131,
+        "printedQuestionEnd": 160,
+        "durationMinutes": null,
+        "examDate": "1397/12/3"
+      },
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "labelRaw": "A",
+          "sectionTitleRaw": "Grammar",
+          "courseSectionId": "grammar",
+          "printedQuestionStart": 131,
+          "printedQuestionEnd": 138,
+          "questionStart": 1,
+          "questionEnd": 8,
+          "sourceBlockIndex": 5,
+          "rawHeading": "PART A: Grammar (Questions 131–138)"
+        },
+        {
+          "sectionOrdinal": 2,
+          "labelRaw": "B",
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "printedQuestionStart": 139,
+          "printedQuestionEnd": 150,
+          "questionStart": 9,
+          "questionEnd": 20,
+          "sourceBlockIndex": 26,
+          "rawHeading": "PART B: Vocabulary (Questions 139–150)"
+        },
+        {
+          "sectionOrdinal": 3,
+          "labelRaw": "C",
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "printedQuestionStart": 151,
+          "printedQuestionEnd": 160,
+          "questionStart": 21,
+          "questionEnd": 30,
+          "sourceBlockIndex": 52,
+          "rawHeading": "PART C: Reading Comprehension (Questions 151–160)"
+        }
+      ],
+      "declaredRows": 0
+    },
+    {
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx",
+      "sha256": "43917b02fd5716c497cdde40f9238a9a6ac51552b7b89e5cf436c42f1641f38b",
+      "identity": {
+        "examLevel": "doctorate",
+        "role": "english_general",
+        "examYear": 1400,
+        "yearEvidence": "filename_derived",
+        "yearEvidenceDetail": "نام فایل Azmoon_Doktori_Zaban_Omoumi_1400_551C.docx با کنترل 551C هم‌خوان با سربرگ؛ سال 1400 از نام فایل",
+        "examSetCode": null,
+        "bookletNumber": "1",
+        "bookletControlCode": "551C",
+        "controlEvidence": "header_inline_code_label",
+        "declaredQuestionCount": 30,
+        "printedQuestionStart": 131,
+        "printedQuestionEnd": 160,
+        "durationMinutes": null,
+        "examDate": null
+      },
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "labelRaw": "A",
+          "sectionTitleRaw": "Grammar",
+          "courseSectionId": "grammar",
+          "printedQuestionStart": 131,
+          "printedQuestionEnd": 138,
+          "questionStart": 1,
+          "questionEnd": 8,
+          "sourceBlockIndex": 1,
+          "rawHeading": "PART A: Grammar (Questions 131–138)"
+        },
+        {
+          "sectionOrdinal": 2,
+          "labelRaw": "B",
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "printedQuestionStart": 139,
+          "printedQuestionEnd": 150,
+          "questionStart": 9,
+          "questionEnd": 20,
+          "sourceBlockIndex": 19,
+          "rawHeading": "PART B: Vocabulary (Questions 139–150)"
+        },
+        {
+          "sectionOrdinal": 3,
+          "labelRaw": "C",
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "printedQuestionStart": 151,
+          "printedQuestionEnd": 160,
+          "questionStart": 21,
+          "questionEnd": 30,
+          "sourceBlockIndex": 45,
+          "rawHeading": "PART C: Reading Comprehension (Questions 151–160)"
+        }
+      ],
+      "declaredRows": 0
+    },
+    {
+      "sourceFile": "konkor/phd/new/Azmoon_Doktori_Zaban_Omoumi_1401_151.docx",
+      "sha256": "d61fa2494117ad3cda76b6dd4f5b0c6b76a686cd4db9d30966fa75fc2514fc8c",
+      "identity": {
+        "examLevel": "doctorate",
+        "role": "english_general",
+        "examYear": 1401,
+        "yearEvidence": "header_text",
+        "yearEvidenceDetail": "سال 1401 در سربرگ سند",
+        "examSetCode": null,
+        "bookletNumber": "1",
+        "bookletControlCode": "151",
+        "controlEvidence": "header_inline_bare_code_label",
+        "declaredQuestionCount": 30,
+        "printedQuestionStart": 131,
+        "printedQuestionEnd": 160,
+        "durationMinutes": null,
+        "examDate": null
+      },
+      "sections": [
+        {
+          "sectionOrdinal": 1,
+          "labelRaw": "A",
+          "sectionTitleRaw": "Grammar",
+          "courseSectionId": "grammar",
+          "printedQuestionStart": 131,
+          "printedQuestionEnd": 140,
+          "questionStart": 1,
+          "questionEnd": 10,
+          "sourceBlockIndex": 1,
+          "rawHeading": "PART A: Grammar (Questions 131–140)"
+        },
+        {
+          "sectionOrdinal": 2,
+          "labelRaw": "B",
+          "sectionTitleRaw": "Vocabulary",
+          "courseSectionId": "vocabulary",
+          "printedQuestionStart": 141,
+          "printedQuestionEnd": 150,
+          "questionStart": 11,
+          "questionEnd": 20,
+          "sourceBlockIndex": 23,
+          "rawHeading": "PART B: Vocabulary (Questions 141–150)"
+        },
+        {
+          "sectionOrdinal": 3,
+          "labelRaw": "C",
+          "sectionTitleRaw": "Reading Comprehension",
+          "courseSectionId": "reading_comprehension",
+          "printedQuestionStart": 151,
+          "printedQuestionEnd": 160,
+          "questionStart": 21,
+          "questionEnd": 30,
+          "sourceBlockIndex": 45,
+          "rawHeading": "PART C: Reading Comprehension (Questions 151–160)"
+        }
+      ],
+      "declaredRows": 0
+    }
+  ]
+}

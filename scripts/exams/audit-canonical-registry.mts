@@ -28,6 +28,9 @@ import {
   EXAM_ARCHIVE_DOCX_QUESTIONS,
 } from '../../src/data/examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../src/data/phdExamArchiveDocx';
+import { PHD_TOURISM_2170_DOCX_QUESTIONS } from '../../src/data/phdTourism2170Docx';
+import { PHD_2107_DOCX_QUESTIONS } from '../../src/data/phd2107Docx';
+import { PHD_ENGLISH_DOCX_QUESTIONS } from '../../src/data/phdEnglishDocx';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import {
   REGISTRY_DEBT_BASELINE_PATH,
@@ -79,7 +82,14 @@ const keyRows = CLIENT_BANK_ANSWER_KEYS.filter((key) => !key.id.startsWith('sec.
 const keyIds = new Set(keyRows.map((key) => key.id));
 // آرشیو دکتری بدون کلید هم عضو جهان شناسه‌های canonical است؛
  // اما نبود key row به‌هیچ‌وجه به معنی وجود یا تأیید پاسخ نیست.
-const phdArchiveIds = new Set(PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => String(question.id)));
+const phdArchiveIds = new Set(
+  [
+    ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+    ...PHD_2107_DOCX_QUESTIONS,
+    ...PHD_ENGLISH_DOCX_QUESTIONS,
+  ].map((question) => String(question.id)),
+);
 const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
 for (const id of registryUniverseIds) {
   if (!recordsById.has(id)) violation(`coverage:missing_record:${id}`);
@@ -90,7 +100,18 @@ for (const id of recordsById.keys()) {
 
 // ۳) سؤال‌های سالانه باید exam_scoped و هم‌مقطع/هم‌سال با منبع باشند.
 const docxIds = new Set(
-  [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS].map((q) => String(q.id)),
+  [
+    ...EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+    ...PHD_2107_DOCX_QUESTIONS,
+    ...PHD_ENGLISH_DOCX_QUESTIONS,
+  ].map((q) => String(q.id)),
+);
+const unkeyedDocxIds = new Set(
+  [...PHD_TOURISM_2170_DOCX_QUESTIONS, ...PHD_2107_DOCX_QUESTIONS, ...PHD_ENGLISH_DOCX_QUESTIONS].map(
+    (q) => String(q.id),
+  ),
 );
 for (const question of YEARLY_KONKOR_QUESTIONS) {
   const id = String(question.id);
@@ -106,7 +127,15 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
   const expectedLevel = question.examLevel === 'دکتری' ? 'doctorate' : 'master';
   if (record.examLevel !== expectedLevel) violation(`yearly:level_mismatch:${id}`);
   if (record.examYear !== question.examYear) violation(`yearly:year_mismatch:${id}`);
-  if (docxIds.has(id) && record.status !== 'verified') {
+  if (
+    docxIds.has(id) &&
+    record.status !== 'verified' &&
+    !(
+      unkeyedDocxIds.has(id) &&
+      record.status === 'partial' &&
+      record.ambiguityReason === 'missing_answer_key'
+    )
+  ) {
     violation(`yearly:docx_row_not_verified:${id}`);
   }
 }
@@ -156,6 +185,10 @@ for (const record of registry.records) {
   }
   const phdDate = /^q\.phd\d+\.(\d{4})\./.exec(record.questionId);
   if (phdDate && Number(phdDate[1]) !== record.examYear) {
+    violation(`identity:id_year_mismatch:${record.questionId}`);
+  }
+  const phdEnglishDate = /^q\.phdeng\.(\d{4})\./.exec(record.questionId);
+  if (phdEnglishDate && Number(phdEnglishDate[1]) !== record.examYear) {
     violation(`identity:id_year_mismatch:${record.questionId}`);
   }
   if (record.examYear < registry.policy.yearMin || record.examYear > registry.policy.yearMax) {

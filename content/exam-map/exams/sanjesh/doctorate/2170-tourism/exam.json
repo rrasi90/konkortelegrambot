@@ -1,0 +1,98 @@
+{
+  "id": "collection.phd-msrt.2170",
+  "familyId": "family.phd-msrt",
+  "authorityId": "authority.sanjesh",
+  "levelId": "level.doctorate",
+  "officialCode": "2170",
+  "titleFa": "مجموعه امتحانی گردشگری (دکتری تخصصی)",
+  "cycleId": "cycle.phd-msrt.1406",
+  "cycleFa": "۱۴۰۶",
+  "status": "official_verified",
+  "evidenceIds": [
+    "ev.phd1406-collections-table"
+  ],
+  "examSubjectCoefficients": [
+    {
+      "id": "subject.phd2170.english",
+      "officialNo": 1,
+      "titleFa": "زبان انگلیسی",
+      "coefficient": 1
+    },
+    {
+      "id": "subject.phd2170.specialized",
+      "officialNo": 2,
+      "titleFa": "دروس تخصصی گردشگری",
+      "coefficient": 5
+    }
+  ],
+  "courseBundles": [
+    {
+      "id": "courseBundle.phd2170.1406.1",
+      "officialNo": 1,
+      "titleFa": "زبان انگلیسی",
+      "components": [
+        "زبان انگلیسی"
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ]
+    },
+    {
+      "id": "courseBundle.phd2170.1406.2",
+      "officialNo": 2,
+      "titleFa": "دروس تخصصی گردشگری",
+      "components": [
+        "روش تحقیق و آمار",
+        "اصول و مبانی خط‌مشی‌گذاری در گردشگری",
+        "برنامه‌ریزی و توسعه و مدیریت گردشگری"
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "id": "combination.phd2170.1406.1",
+      "officialCode": "1",
+      "courseBundleIds": [
+        "courseBundle.phd2170.1406.1",
+        "courseBundle.phd2170.1406.2"
+      ],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ]
+    }
+  ],
+  "examFields": [
+    {
+      "id": "examField.phd2170.1406.1",
+      "officialFieldNo": 1,
+      "titleFa": "گردشگری",
+      "combinationCode": "1",
+      "combinationId": "combination.phd2170.1406.1",
+      "specializations": [],
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ]
+    }
+  ],
+  "questionBank": {
+    "source": "apps/worker/src/data/canonical-question-registry.json",
+    "registrySelector": {
+      "examLevel": "doctorate",
+      "questionIdPrefix": "q.phd2170",
+      "evidenceId": "ev.phd1406-collections-table",
+      "rationale": "کد رسمی مجموعه مستقل گردشگری در دفترچه دکتری ۱۴۰۶؛ در رجیستری فعلی سؤال canonical برای این مجموعه ثبت نشده است و پیشوند شناسه برای رکوردهای آینده هم همان قرارداد را نگه می‌دارد."
+    },
+    "manifest": "question-manifest.json"
+  },
+  "unresolved": [
+    "در رجیستری canonical فعلی رکوردی با examSetCode=2170 وجود ندارد؛ مانیفست صفر ساخته می‌شود و به معنی نبود آزمون یا سؤال رسمی نیست.",
+    "چرخه‌های تاریخی دکتری گردشگری و تغییر کد/مواد آن‌ها هنوز بررسی نشده‌اند."
+  ]
+}

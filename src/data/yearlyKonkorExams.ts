@@ -4,6 +4,9 @@ import { EXAM_ARCHIVE_PERSIAN_QUESTIONS } from './examArchivePersian';
 import { EXAM_ARCHIVE_DERIVED_QUESTIONS } from './examArchiveDerived';
 import { EXAM_ARCHIVE_DOCX_QUESTIONS } from './examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from './phdExamArchiveDocx';
+import { PHD_TOURISM_2170_DOCX_QUESTIONS } from './phdTourism2170Docx';
+import { PHD_2107_DOCX_QUESTIONS } from './phd2107Docx';
+import { PHD_ENGLISH_DOCX_QUESTIONS } from './phdEnglishDocx';
 import { EXAM_QUESTION_QUARANTINE_IDS } from './examQuestionQuarantine';
 
 export type KonkorCourseSectionId =
@@ -29,7 +32,11 @@ export type KonkorCourseSectionId =
   | 'governmental_accounting'
   /** بخش‌های مخصوص دفترچه‌های دکتری: استعداد تحصیلی و دروس تخصصی ترکیبی چتری (۲۱۶۲). */
   | 'phd_aptitude'
-  | 'phd_specialized';
+  | 'phd_specialized'
+  /** سه مؤلفهٔ صریح دفترچه‌های دکتری گردشگری (کد ۲۱۷۰). */
+  | 'tourism_research_methods'
+  | 'tourism_policy'
+  | 'tourism_planning_management';
 
 export interface BookletSubjectRange {
   sectionId: KonkorCourseSectionId;
@@ -74,6 +81,8 @@ export type YearlyKonkorQuestion = QuestionItem & {
   courseSectionTitle: string;
   designedFromTextbook: string;
   examLevel?: 'ارشد' | 'دکتری';
+  /** فقط برای سؤال‌هایی که کلید رسمی ندارند (مثلاً دفترچه‌های ۲۱۷۰) تنظیم می‌شود. */
+  answerKeyStatus?: 'missing';
 };
 
 export const KONKOR_COURSE_SECTIONS: {
@@ -3776,6 +3785,9 @@ export const YEARLY_KONKOR_BASE_QUESTIONS: YearlyKonkorQuestion[] = YEARLY_KONKO
 export const YEARLY_KONKOR_QUESTIONS: YearlyKonkorQuestion[] = [
   ...EXAM_ARCHIVE_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
   ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
+  ...PHD_TOURISM_2170_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
+  ...PHD_2107_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
+  ...PHD_ENGLISH_DOCX_QUESTIONS.filter((question) => !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
   ...YEARLY_KONKOR_BASE_ALL.filter((question) => !supersededByDocx(question) && !supersededByPhdDocx(question) && !EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id))),
 ];
 

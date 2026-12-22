@@ -1,0 +1,1428 @@
+{
+ "schemaVersion": "phd-2107-staging-v1",
+ "generator": "tools/exam-import/parse-phd-2107-docx.py",
+ "sourceCount": 1,
+ "documents": [
+  {
+   "schemaVersion": "phd-2107-staging-v1",
+   "parser": "tools/exam-import/parse-phd-2107-docx.py",
+   "sourceFile": "konkor/phd/new/Azmoon_Doktori_Modiriyat_2107_1395_104D.docx",
+   "sourceSha256": "d05954c26dba78318624496247121c4e66418fefdeaf8f7588a3f2459b973961",
+   "sizeBytes": 70310,
+   "identity": {
+    "examLevel": "doctorate",
+    "examYear": 1395,
+    "examSetCode": "2107",
+    "bookletNumber": "1",
+    "bookletControlCode": "104D",
+    "declaredQuestionCount": 75,
+    "durationMinutes": 120,
+    "examDate": "1394/12/14",
+    "scheduleTable": [
+     [
+      "ردیف",
+      "عنوان دروس اختصاصی",
+      "تعداد سؤال",
+      "از شماره",
+      "تا شماره"
+     ],
+     [
+      "۱",
+      "روش تحقیق و آمار — مبانی سازمان و مدیریت — اصول و مبانی مدیریت از دیدگاه اسلام",
+      "۷۵",
+      "۱",
+      "۷۵"
+     ]
+    ]
+   },
+   "sections": [
+    {
+     "sectionOrdinal": 1,
+     "labelRaw": "اول",
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "questionStart": 1,
+     "questionEnd": 25,
+     "sourceBlockIndex": 6
+    },
+    {
+     "sectionOrdinal": 2,
+     "labelRaw": "دوم",
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "questionStart": 26,
+     "questionEnd": 50,
+     "sourceBlockIndex": 59
+    },
+    {
+     "sectionOrdinal": 3,
+     "labelRaw": "سوم",
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "questionStart": 51,
+     "questionEnd": 75,
+     "sourceBlockIndex": 110
+    }
+   ],
+   "questionCount": 75,
+   "questions": [
+    {
+     "number": 1,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "پژوهشگر با انتخاب کدام مورد به طور ضمنی چارچوب نظری - فلسفی پژوهش، مهارت‌های پژوهشی مورد نیاز و سایر پیش‌فرض‌های پژوهش را آشکار می‌کند؟",
+     "options": [
+      "روش تحقیق",
+      "روش تحلیل",
+      "طرح تحقیق",
+      "مدل مفهومی"
+     ],
+     "sourceBlockIndex": 7,
+     "optionTableBlocks": [
+      8
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 2,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "در فرایند علمی پژوهش، تدوین گزاره‌های پژوهش بر مبنای نظریه‌ها با چه استدلالی انجام می‌پذیرد؟",
+     "options": [
+      "استقرایی",
+      "پردازش گزاره",
+      "قیاسی",
+      "مفهوم‌سازی"
+     ],
+     "sourceBlockIndex": 9,
+     "optionTableBlocks": [
+      10
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 3,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "محقق باید به هنگام شروع تحقیق از هرگونه پیش‌داوری بپرهیزد. این نکته اشاره به کدام یک از اصول تحقیق دارد؟",
+     "options": [
+      "دقت و اعتماد",
+      "روایی",
+      "صبر طلبی",
+      "قاعده تجاهل"
+     ],
+     "sourceBlockIndex": 11,
+     "optionTableBlocks": [
+      12
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 4,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "بهتر آن است که پژوهشگری بتواند با تبیین سه متغیر برای مدیر سازمان ۴۵ درصد افزایش در تعهد کارکنان را نشان دهد تا آنکه آن پژوهشگر با تبیین ده متغیر ۴۵ درصد افزایش در تعهد سازمانی را نشان دهد. این ویژگی پژوهش به کدام یک از موارد ذیل اشاره دارد؟",
+     "options": [
+      "آزمون‌پذیری",
+      "تکرارپذیری",
+      "هدفمندی",
+      "مانعیت و جامعیت"
+     ],
+     "sourceBlockIndex": 13,
+     "optionTableBlocks": [
+      14
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 5,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "با در نظر گرفتن معیار قدرت تبیین‌کنندگی مقیاس اندازه‌گیری، کدام گزینه صحیح است؟",
+     "options": [
+      "فاصله‌ای > نسبتی > اسمی > رتبه‌ای",
+      "نسبتی > فاصله‌ای > رتبه‌ای > اسمی",
+      "اسمی > رتبه‌ای > فاصله‌ای > نسبتی",
+      "رتبه‌ای > اسمی > نسبتی > فاصله‌ای"
+     ],
+     "sourceBlockIndex": 15,
+     "optionTableBlocks": [
+      16
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 6,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "در محاسبه پایایی به روش آزمون - بازآزمون کدام گزینه درست است؟",
+     "options": [
+      "بر روی هر مشارکت‌کننده دو آزمون اجرا می‌شود.",
+      "یک آزمون در دو فاصله زمانی اجرا می‌شود.",
+      "دو آزمون در دو فاصله زمانی اجرا می‌شود.",
+      "در دو گروه با انتخاب تصادفی دو آزمون اجرا می‌شود."
+     ],
+     "sourceBlockIndex": 17,
+     "optionTableBlocks": [
+      18
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 7,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "روایی محتوایی معین می‌کند که:",
+     "options": [
+      "سؤالات یک آزمون تا چه حد شبیه موضوعی هستند که برای سنجش آن تهیه شده‌اند.",
+      "سؤالات یک آزمون تا چه میزان متغیر مورد نظر پژوهشگر را اندازه‌گیری می‌کند.",
+      "سنجه مورد نظر افراد را بر اساس معیاری که انتظار پیش‌بینی آن‌ها می‌رود متمایز می‌سازد.",
+      "نتایج به دست آمده از یک سنجه تا چه میزان با نظریه‌هایی که آزمون بر اساس آن‌ها طراحی شده است، سازگاری دارد."
+     ],
+     "sourceBlockIndex": 19,
+     "optionTableBlocks": [
+      20
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 8,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "در یک تحقیق علمی کدام متغیر اصلی مورد توجه پژوهشگر است و هدف پژوهش تشریح آن است؟",
+     "options": [
+      "تعدیل‌گر",
+      "مداخله‌گر",
+      "مستقل",
+      "وابسته"
+     ],
+     "sourceBlockIndex": 21,
+     "optionTableBlocks": [
+      22
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 9,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "متغیری که جهت یا میزان رابطه میان متغیرهای مستقل و وابسته را تحت تأثیر قرار می‌دهد چه نام دارد؟",
+     "options": [
+      "کنترل",
+      "تعدیل‌گر",
+      "تصادفی",
+      "مداخله‌گر"
+     ],
+     "sourceBlockIndex": 23,
+     "optionTableBlocks": [
+      24
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 10,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "کدام روش نمونه‌گیری در زمره روش‌های غیراحتمالی قرار ندارد؟",
+     "options": [
+      "قضاوتی",
+      "گلوله برفی",
+      "در دسترس",
+      "خوشه‌ای"
+     ],
+     "sourceBlockIndex": 25,
+     "optionTableBlocks": [
+      26
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 11,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "کدام یک از نمودارهای ذیل برای نمایش متغیرهای کیفی کاربرد دارد؟",
+     "options": [
+      "پاره‌تو",
+      "جعبه‌ای",
+      "شاخه و برگ",
+      "هیستوگرام"
+     ],
+     "sourceBlockIndex": 27,
+     "optionTableBlocks": [
+      28
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 12,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "مد و میانه یک جامعه آماری به ترتیب ۱۰۰ و ۱۲۰ است. اگر جامعه از چولگی معقولی برخوردار باشد میانگین آن چقدر است؟",
+     "options": [
+      "۱۱۰",
+      "۱۲۰",
+      "۱۳۰",
+      "۲۲۰"
+     ],
+     "sourceBlockIndex": 29,
+     "optionTableBlocks": [
+      30
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 13,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "سیستم زیر را در نظر بگیرید. نهاده سیستم I و ستانده آن O می‌باشد. اعداد روی مسیرها احتمال فعال بودن مسیرها را نشان می‌دهد. با فرض مستقل بودن مسیرها احتمال تبدیل I به O چقدر است؟",
+     "options": [
+      "۰/۹۸۸",
+      "۰/۹۳۲۶",
+      "۰/۸۷۳۶",
+      "۰/۵۶"
+     ],
+     "sourceBlockIndex": 31,
+     "optionTableBlocks": [
+      32
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 14,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "دو درصد از تولیدات یک خط تولید معیوب‌اند. اگر دستگاه کنترل خط تولید به درستی ۹۰ درصد کالاهای واقعاً معیوب را معیوب و اشتباهاً یک درصد از کالاهای سالم را معیوب تشخیص دهد، احتمال آنکه یک کالا توسط دستگاه کنترل خط معیوب تشخیص داده شود کدام است؟",
+     "options": [
+      "۰/۱۱۶",
+      "۰/۰۰۹۸",
+      "۰/۰۲۷۸",
+      "۰/۱۹۶"
+     ],
+     "sourceBlockIndex": 33,
+     "optionTableBlocks": [
+      34
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 15,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "۹۰ درصد کارکنان یک شرکت باسوادند. اگر ۳ نفر از کارکنان این شرکت به تصادف انتخاب شوند احتمال آنکه حداقل یک نفر باسواد باشد کدام است؟",
+     "options": [
+      "۰/۹۷۲",
+      "۰/۹۸۰",
+      "۰/۹۸۳",
+      "۰/۹۹۹"
+     ],
+     "sourceBlockIndex": 35,
+     "optionTableBlocks": [
+      36
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 16,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "اگر X دارای توزیع نرمال با میانگین μ و واریانس σ² و در توزیع نرمال استاندارد P(Z > 1.96) = 0.025 باشد، آنگاه P(μ - 1.96σ < X < μ) برابر است با:",
+     "options": [
+      "۰/۹۵",
+      "۰/۴۵",
+      "۰/۴۷۵",
+      "۰/۹۷۵"
+     ],
+     "sourceBlockIndex": 37,
+     "optionTableBlocks": [
+      38
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 17,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "واریانس نمرات رضایت شغلی در جامعه ۲۲۵ است. در صورتی که بخواهیم انحراف معیار میانگین نمونه‌های تصادفی حداکثر ۳ باشد، حداقل حجم نمونه چقدر است؟",
+     "options": [
+      "۱۵",
+      "۲۵",
+      "۵۰",
+      "۷۵"
+     ],
+     "sourceBlockIndex": 39,
+     "optionTableBlocks": [
+      40
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 18,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "فرض کنید که بدانیم تعداد اقلام تولید شده در یک کارخانه در طول یک هفته متغیر تصادفی با میانگین ۵۰ و واریانس ۲۵ باشد. در این صورت احتمال این که تولید هفتگی بین ۴۰ و ۶۰ باشد چقدر است؟",
+     "options": [
+      "حداکثر ۷۵٪",
+      "حداقل ۷۵٪",
+      "حداکثر ۲۵٪",
+      "حداقل ۲۵٪"
+     ],
+     "sourceBlockIndex": 41,
+     "optionTableBlocks": [
+      42
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 19,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "از توزیع آماری زیر یک نمونه تصادفی ۲ تایی مستقل از همدیگر انتخاب شده است. احتمال اینکه میانگین نمونه صفر باشد چقدر است؟\nXi | -۲ | -۱ | ۱ | ۲\nf(x) | ۰/۳۰ | ۰/۲۰ | ۰/۴۰ | ۰/۱۰",
+     "options": [
+      "۰/۹۰",
+      "۰/۰۴",
+      "۰/۲۸",
+      "۰/۲۰"
+     ],
+     "sourceBlockIndex": 43,
+     "optionTableBlocks": [
+      45
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 20,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "کدام یک از فرضیات آماری زیر درست است؟",
+     "options": [
+      "H₀: μ = 10  و  H₁: μ > 10",
+      "H₀: μ > 10  و  H₁: μ ≤ 10",
+      "H₀: μ ≠ 10  و  H₁: μ < 10",
+      "H₀: μ ≤ 10  و  H₁: μ > 10"
+     ],
+     "sourceBlockIndex": 46,
+     "optionTableBlocks": [
+      47
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 21,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "در جدول روبه‌رو که در مورد خطای نوع اول (α) و دوم (β) است کدام گزینه درست است؟\nواقعیت \\ تصمیم | رد کردن H₀ | پذیرفتن H₀\nH₀ درست است | a | b\nH₀ نادرست است | c | d",
+     "options": [
+      "خطای نوع اول: a  ؛ خطای نوع دوم: d",
+      "خطای نوع اول: a  ؛ خطای نوع دوم: b",
+      "خطای نوع اول: b  ؛ خطای نوع دوم: c",
+      "خطای نوع اول: d  ؛ خطای نوع دوم: a"
+     ],
+     "sourceBlockIndex": 48,
+     "optionTableBlocks": [
+      50
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 22,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "اگر در توزیع فیشر F(α, V₁, V₂) = 0.4 باشد آنگاه مقدار ۲/۵ در این توزیع برابر است با:",
+     "options": [
+      "F(1-α, V₁, V₂)",
+      "F(1-α, V₂, V₁)",
+      "F(α, V₂, V₁)",
+      "F(α/2, V₁, V₂)"
+     ],
+     "sourceBlockIndex": 51,
+     "optionTableBlocks": [
+      52
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 23,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "انجام تحلیل واریانس یک‌عامله (One-way ANOVA) برای انجام کدام آزمون فرضی به کار می‌رود؟",
+     "options": [
+      "تساوی واریانس جوامع مستقل",
+      "تساوی میانگین جوامع مستقل",
+      "تساوی میانه جوامع مستقل",
+      "تساوی نسبت‌های جوامع مستقل"
+     ],
+     "sourceBlockIndex": 53,
+     "optionTableBlocks": [
+      54
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 24,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "اگر f(x, y) توزیع دو متغیره مربوط به X و Y باشد آنگاه در صورتی قطعاً X و Y مستقل‌اند که:",
+     "options": [
+      "E(XY) = E(X) · E(Y)",
+      "هر دو نرمال باشند.",
+      "ضریب همبستگی آن‌ها برابر صفر باشد.",
+      "f(x, y) = f(x) · f(y)"
+     ],
+     "sourceBlockIndex": 55,
+     "optionTableBlocks": [
+      56
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 25,
+     "sectionOrdinal": 1,
+     "sectionTitleRaw": "روش تحقیق و آمار",
+     "passage": null,
+     "stem": "اگر Sxy = SPxy = 10 و SSx = 10 و SSy = 20 و X̄ = 5 و Ȳ = 6 باشند آنگاه معادله خط رگرسیون برابر است با:",
+     "options": [
+      "y = x - 2",
+      "y = (1/2)x - 2",
+      "y = 2x - 1",
+      "y = 2x - 4"
+     ],
+     "sourceBlockIndex": 57,
+     "optionTableBlocks": [
+      58
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 26,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "در مدیریت علمی تیلور، سرزنش ناکارآمدی متوجه چه کسی است؟",
+     "options": [
+      "مدیر",
+      "کارکنان",
+      "وسایل و تجهیزات",
+      "ذینفعان"
+     ],
+     "sourceBlockIndex": 60,
+     "optionTableBlocks": [
+      61
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 27,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "کدام ویژگی در طرح‌های ساختاری بوروکراسی ماشینی، حرفه‌ای، بخشی و ادهوکراسی مشترک است؟",
+     "options": [
+      "تمرکز",
+      "رسمیت",
+      "تخصص‌گرایی",
+      "سلسله مراتب"
+     ],
+     "sourceBlockIndex": 62,
+     "optionTableBlocks": [
+      63
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 28,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "در کدام مرحله چرخه حیات سازمانی خلاقیت بالاست؟",
+     "options": [
+      "شکل‌گیری اولیه",
+      "کارآفرینی",
+      "پیچیده شدن ساختار",
+      "رسمیت و کنترل"
+     ],
+     "sourceBlockIndex": 64,
+     "optionTableBlocks": [
+      65
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 29,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "مأخذ نظری شکل‌گیری قانون تنوع لازم در نظریه‌های رابطه سازمان - محیط کدام نظریه است؟",
+     "options": [
+      "آشوب",
+      "پیچیدگی",
+      "نهادی",
+      "سیستم‌ها"
+     ],
+     "sourceBlockIndex": 66,
+     "optionTableBlocks": [
+      67
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 30,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "مدل ویژگی‌های شغل جلوه کدام یک از مکاتب طراحی شغل است؟",
+     "options": [
+      "مهندسی",
+      "شناختی",
+      "روان‌شناختی",
+      "مهندسی انسانی (ارگونومی)"
+     ],
+     "sourceBlockIndex": 68,
+     "optionTableBlocks": [
+      69
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 31,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "کدام مورد را آرمان نظریه عمومی سیستم‌ها می‌دانید؟",
+     "options": [
+      "ایجاد تفکر سیستمی",
+      "وحدت نظری در علوم",
+      "طبقه‌بندی سیستم‌ها",
+      "پیوند داده - فرایند - ستاده"
+     ],
+     "sourceBlockIndex": 70,
+     "optionTableBlocks": [
+      71
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 32,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "کدام دانشمند اصول‌گرایی در علم مدیریت را مورد نقد قرار داد؟",
+     "options": [
+      "هربرت سایمون",
+      "رابرت دال",
+      "جیمز مارچ",
+      "رالف دیویس"
+     ],
+     "sourceBlockIndex": 72,
+     "optionTableBlocks": [
+      73
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 33,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "زمانی که عملکرد کاری نسبتاً تکراری است، حیطه نظارت مدیران خیلی وسیع است و نیاز به پایش کلیه زیردستان از طریق مشاهده مستقیم می‌باشد، کدام استراتژی کنترل سازمانی اثربخشی بالایی دارد؟",
+     "options": [
+      "بوروکراتیک",
+      "فنی",
+      "فرهنگی",
+      "ساده"
+     ],
+     "sourceBlockIndex": 74,
+     "optionTableBlocks": [
+      75
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 34,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "در کدام سبک ایجاد گزینه‌ها افراد افکار خود را پرواز می‌دهند تا گزینه‌های متفاوتی برای حل مسئله بیابند؟",
+     "options": [
+      "جانبی",
+      "عمودی",
+      "خطی",
+      "غیرخطی"
+     ],
+     "sourceBlockIndex": 76,
+     "optionTableBlocks": [
+      77
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 35,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "سازمان‌هایی که خدمت به ارباب‌رجوع یا مشتریانی خاص در محیط بیرونی را مورد توجه قرار می‌دهند و نیازی به تغییرات سریع احساس نمی‌کنند دارای چه نوع فرهنگ سازمانی هستند؟",
+     "options": [
+      "بوروکراتیک",
+      "کارآفرینانه",
+      "قبیله‌ای",
+      "مأموریت"
+     ],
+     "sourceBlockIndex": 78,
+     "optionTableBlocks": [
+      79
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 36,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "رفتار فرانقشی، رفتار سازمانی مددکارانه، خودجوشی سازمانی و عملکرد زمینه‌ای از جمله مفاهیم مرتبط با کدام مفهوم مدیریت هستند؟",
+     "options": [
+      "تعهد عاطفی",
+      "رهبری کاریزماتیک",
+      "رفتار شهروندی سازمانی",
+      "هوش اجتماعی"
+     ],
+     "sourceBlockIndex": 80,
+     "optionTableBlocks": [
+      81
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 37,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "کدام مورد بیانگر جنبه‌های تصمیم‌گیری شهودی است؟",
+     "options": [
+      "تصمیمات عاری از اخلاقیات",
+      "تصمیمات عاری از ارزش‌ها",
+      "تصمیمات غیراحساسی",
+      "تصمیمات مبتنی بر تجربه"
+     ],
+     "sourceBlockIndex": 82,
+     "optionTableBlocks": [
+      83
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 38,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "در مدل چهار مرحله‌ای خلق دانش، مرحله‌ای که دانش نهفته افراد به یکدیگر منتقل می‌شود چه نام دارد؟",
+     "options": [
+      "جامعه‌پذیری",
+      "درونی شدن",
+      "ظهور خارجی دانش",
+      "ترکیب و ایجاد دانش برتر"
+     ],
+     "sourceBlockIndex": 84,
+     "optionTableBlocks": [
+      85
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 39,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "تحقیق و توسعه با کدام سبک شخصیتی متناسب است؟",
+     "options": [
+      "حسی - عاطفی",
+      "حسی - منطقی",
+      "شهودی - منطقی",
+      "شهودی - عاطفی"
+     ],
+     "sourceBlockIndex": 86,
+     "optionTableBlocks": [
+      87
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 40,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "در کدام نوع فرهنگ اخلاقی حاکم بر سازمان‌ها اعضای سازمان مراقب منافع خودشان هستند و اغلب به دنبال بهره‌مندی از دیگران می‌باشند؟",
+     "options": [
+      "ابزاری",
+      "مراقبتی",
+      "مستقل",
+      "کارایی‌مدار"
+     ],
+     "sourceBlockIndex": 88,
+     "optionTableBlocks": [
+      89
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 41,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "در کدام مکتب استراتژی فرض بر آن است که شکل‌گیری استراتژی مبتنی بر فرایند تعامل بین اعضای سازمان است؟",
+     "options": [
+      "یادگیری",
+      "فرهنگی",
+      "شناختی",
+      "محیطی"
+     ],
+     "sourceBlockIndex": 90,
+     "optionTableBlocks": [
+      91
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 42,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "گروهی بهتر از عهده مسائل پیچیده برمی‌آید که دارای ویژگی زیر باشد:",
+     "options": [
+      "متجانس",
+      "نامتجانس",
+      "هم‌نوا",
+      "همگرا"
+     ],
+     "sourceBlockIndex": 92,
+     "optionTableBlocks": [
+      93
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 43,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "سبک ارتباطی مدیرانی که مبلمان اتاق خود را به گونه‌ای می‌چینند که ارباب‌رجوع در کنارشان بنشیند چه نام دارد؟",
+     "options": [
+      "احساسی",
+      "ارقامی",
+      "پدیداری",
+      "شنیداری"
+     ],
+     "sourceBlockIndex": 94,
+     "optionTableBlocks": [
+      95
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 44,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "این نظر که تصمیم‌گیرندگان در دنیای واقعی به رضایت نسبی در انتخاب راهکارها بسنده می‌کنند کدام نظریه کلاسیک تصمیم‌گیری را زیر سؤال برده است؟",
+     "options": [
+      "اشراقی",
+      "اقتضایی",
+      "سیاسی",
+      "عقلایی"
+     ],
+     "sourceBlockIndex": 96,
+     "optionTableBlocks": [
+      97
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 45,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "چرا صاحبان قدرت در سازمان‌ها غالباً با تغییرات ساختاری مخالف هستند؟",
+     "options": [
+      "زیرا تغییر باعث نوآوری و بدعت می‌شود.",
+      "زیرا این تغییرات توزیع مجدد قدرت را به همراه دارد.",
+      "به دلیل محدودیت نگرش و سنتی بودن این گروه",
+      "به دلیل محدود شدن اختیارات مدیران عالی"
+     ],
+     "sourceBlockIndex": 98,
+     "optionTableBlocks": [
+      99
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 46,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "زمانی که کارکنان سازمان خود را با کل سازمان یکی می‌دانند کدام یک از ویژگی‌های فرهنگ سازمانی بروز پیدا می‌کند؟",
+     "options": [
+      "تحمل تعارض",
+      "هماهنگی",
+      "جهت‌دهی",
+      "هویت"
+     ],
+     "sourceBlockIndex": 100,
+     "optionTableBlocks": [
+      101
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 47,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "در کدام ویژگی نظریه آشوب تناسب واردها و صادره‌ها در سیستم به چالش کشیده شده است؟",
+     "options": [
+      "اثر پروانه‌ای",
+      "خودمانایی",
+      "سازگاری پویا",
+      "جاذبه‌های غریب"
+     ],
+     "sourceBlockIndex": 102,
+     "optionTableBlocks": [
+      103
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 48,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "کدام ویژگی خاص شغل بوده و انگیزاننده به شمار می‌آید؟",
+     "options": [
+      "ایمنی در کار",
+      "رشد و بهبود در کار",
+      "شرایط خوب کاری",
+      "روابط خوب کاری"
+     ],
+     "sourceBlockIndex": 104,
+     "optionTableBlocks": [
+      105
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 49,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "کدام گزینه بیانگر سرمایه اجتماعی است؟",
+     "options": [
+      "نتیجه نوع رهبری در سازمان‌ها است.",
+      "حاصل روابط مبتنی بر اعتماد در جامعه است.",
+      "نوعی ارتباطات غیررسمی در ساختارهای رسمی است.",
+      "حاصل تجارب موفق سازمان‌ها در رسیدن به اهداف است."
+     ],
+     "sourceBlockIndex": 106,
+     "optionTableBlocks": [
+      107
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 50,
+     "sectionOrdinal": 2,
+     "sectionTitleRaw": "مبانی سازمان و مدیریت",
+     "passage": null,
+     "stem": "بیان این جمله به وسیله ماکس وبر که می‌گوید «دنیای متخصصان دنیای بی‌روح و بی‌احساس با آدم‌هایی بدون قلب و عاطفه است» بیانگر انتقاد وی به حاکمیت کدام نوع عقلانیت در بوروکراسی است؟",
+     "options": [
+      "جوهری",
+      "هنجاری",
+      "ارزشی",
+      "ابزاری"
+     ],
+     "sourceBlockIndex": 108,
+     "optionTableBlocks": [
+      109
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 51,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "سازه‌های اصلی تعهد سازمانی در سازمان آخرت‌گرا که مستخرج از آیات و روایات است به ترتیب کدام‌اند؟",
+     "options": [
+      "تعهد به خداوند (میثاق الهی)، تعهد به عبد (بندگان)، تعهد به جامعه",
+      "تعهد به اهداف (میثاق آرمانی)، تعهد به خداوند (میثاق الهی)، تعهد به مخلوق",
+      "تعهد به خداوند (میثاق الهی)، تعهد به سازمان (میثاق سازمانی)، تعهد به مدیریت",
+      "تعهد به مخلوق (میثاق انسانی)، تعهد به خداوند (میثاق الهی)، تعهد به خویشتن"
+     ],
+     "sourceBlockIndex": 111,
+     "optionTableBlocks": [
+      112
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 52,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "در مدیریت اسلامی و سازمان‌های آخرت‌گرا، اقدامات مدیریت برای تأمین نیازهای کارکنان متناسب با سطوح نیازها به ترتیب کدام مؤلفه‌ها را دربر می‌گیرد؟",
+     "options": [
+      "نیازهای الهی، نیازهای مناسکی، نیازهای معنوی، نیازهای حقوقی",
+      "نیازهای الهی، نیازهای اخروی، نیازهای عقلانی، نیازهای طبیعی",
+      "نیازهای معرفتی، نیازهای طبیعی، نیازهای معنوی، نیازهای مدنی",
+      "نیازهای طبیعی، نیازهای مدنی، نیازهای عقلانی، نیازهای الهی"
+     ],
+     "sourceBlockIndex": 113,
+     "optionTableBlocks": [
+      114
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 53,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "در کدام مرحله انسان‌ها در سازمان توحیدی برای رسیدن به اوج سعادت به مضار و مفاسد سازمانی و انفرادی، خصلت‌های رذیله و رفتارهای نابهنجار در سازمان آگاهی یافته و آن‌ها را از خود دور می‌سازند؟",
+     "options": [
+      "مرحله تحلیه",
+      "مرحله تخلیه",
+      "مرحله تجلیه",
+      "مرحله فنا"
+     ],
+     "sourceBlockIndex": 115,
+     "optionTableBlocks": [
+      116
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 54,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "ارتباط «قدرت» با «هدف» در سازمان‌های آخرت‌گرا چه مسیری را طی می‌کند؟",
+     "options": [
+      "کسب قدرت با هدف انجام عمل صالح برای نیل به جلب رضایت خدا",
+      "کسب قدرت با هدف ارتقاء جامعه برای نیل به بهشت",
+      "کسب قدرت با هدف ایجاد عدالت برای دعوت به خداوند",
+      "کسب قدرت برای خدا با هدف ایجاد جامعه بی‌طبقه"
+     ],
+     "sourceBlockIndex": 117,
+     "optionTableBlocks": [
+      118
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 55,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "امام علی (ع) می‌فرماید: «هر که تو را در چیزی که طاقت آن نداشته باشی تکلیف نماید در حقیقت در نافرمانی خود فتوا داده است.» این سخن ناظر بر چه اصلی است؟",
+     "options": [
+      "اصل اعتدال‌گرایی در مسئولیت‌گرایی",
+      "اصل مطلق بودن مسئولیت در مدیریت",
+      "تکلیف‌خواهی به جای نتیجه‌خواهی در پاسخگویی",
+      "اصل مسئولیت و پاسخگویی مدیران به مردم"
+     ],
+     "sourceBlockIndex": 119,
+     "optionTableBlocks": [
+      120
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 56,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "ابوریحان بیرونی با طرح کدام اصل اذعان می‌کند که در مدیریت، نگرش اجتماعی بودن انسان و همیاری با دیگران اساس همگنی و بنیان جامعه است؟",
+     "options": [
+      "اصل اختلاف مقاصد",
+      "اصل توافق (اتفاق آراء)",
+      "اصل استئناس (تجانس)",
+      "اصل تضاد آراء"
+     ],
+     "sourceBlockIndex": 121,
+     "optionTableBlocks": [
+      122
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 57,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "یک مدیر مسلمان در انجام فعالیت‌های سازمانی اعاده حقوق کدام دسته از افراد را باید در اولویت قرار دهد؟",
+     "options": [
+      "حقوق عامه مردم، حقوق کارکنان، حقوق سازمان یا دولت",
+      "حقوق کلیه افراد ذی‌نفوذ و کلیه خواسته‌های افراد ذی‌نفع",
+      "حقوق کلیه افراد ذی‌نفع و کلیه خواسته‌های افراد ذی‌نفوذ",
+      "حقوق کلیه افراد مرتبط با سازمان و کلیه خواسته‌های کارکنان"
+     ],
+     "sourceBlockIndex": 123,
+     "optionTableBlocks": [
+      124
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 58,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "از پیامدهای ترویج مفهوم توحید و باور به آن در سازمان‌های اجتماعی کدام است؟",
+     "options": [
+      "اصلاح ساختار اجتماعی",
+      "نفی زبان سلطه و تحقیر در سازمان",
+      "اطاعت صادقانه از مدیران",
+      "بهبود مناسبات مدیریتی"
+     ],
+     "sourceBlockIndex": 125,
+     "optionTableBlocks": [
+      126
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 59,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "مدیران پرهیزکار دنیا و آخرت را چگونه در نظر می‌آورند؟",
+     "options": [
+      "با هم و در پی هم در رابطه‌ای مکمل",
+      "دنیا محل کسب تجربه است و آخرت محل زندگی",
+      "آخرت بر دنیا اولویت دارد پس دنیا چندان مهم نیست.",
+      "دنیا چون مار خوش‌خط و خال است باید مهار شود."
+     ],
+     "sourceBlockIndex": 127,
+     "optionTableBlocks": [
+      128
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 60,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "از جمله راهبردهای انعطاف‌پذیری در عین استحکام و استواری سازمان اسلامی کدام است؟",
+     "options": [
+      "آخرت‌گرایی و عدالت‌مداری",
+      "رعایت دقیق اصول مدیریت اسلامی",
+      "استفاده از ساختارهای انعطاف‌پذیر",
+      "اهتمام به بازآفرینی و بازپردازی قواعد بازی"
+     ],
+     "sourceBlockIndex": 129,
+     "optionTableBlocks": [
+      130
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 61,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "لازمه موفقیت مدیر مسلمان در شرایط دشوار روزگار عبارت است از:",
+     "options": [
+      "برنامه‌ریزی بهتر",
+      "توکل به خدا و تقاضای کمال انقطاع به سوی او",
+      "رعایت اخلاق و اصول مدیریت اسلامی",
+      "استفاده از روش‌های ائتلاف و یادگیری صحیح"
+     ],
+     "sourceBlockIndex": 131,
+     "optionTableBlocks": [
+      132
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 62,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "کدام گزاره برای اعمال مدیریت بر اساس بصیرت نیروها مطرح شده است؟",
+     "options": [
+      "دستور رسول خدا (ص) در خصوص منع حضور کفار در حرم الهی",
+      "رویکرد پیامبر اکرم (ص) نسبت به زینت دنیا",
+      "نهضت کربلا به عنوان یک حرکت خالص توحیدی",
+      "برخورد خداوند متعال با قارون و ثروت عظیمش"
+     ],
+     "sourceBlockIndex": 133,
+     "optionTableBlocks": [
+      134
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 63,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "احکامی که بر اساس مقتضیات روز از طریق مشورت میان فقها به دست می‌آید اشاره به کدام یک از منابع فقهی در مدیریت اسلامی دارد؟",
+     "options": [
+      "اجماع",
+      "سنت",
+      "عقل",
+      "کتاب"
+     ],
+     "sourceBlockIndex": 135,
+     "optionTableBlocks": [
+      136
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 64,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "کدام عبارت در خصوص مهارت‌های ارتباطات انسانی در مدیریت اسلامی صحیح است؟",
+     "options": [
+      "تقدم حس شنیداری بر حس دیداری",
+      "تقدم رفتارهای کلامی بر غیرکلامی در برقراری ارتباطات",
+      "مقصود از موعظه حسنه مناظره بر اساس حق‌طلبی است.",
+      "تقدم رفتارهای غیرکلامی بر کلامی در ارزیابی اطلاعات"
+     ],
+     "sourceBlockIndex": 137,
+     "optionTableBlocks": [
+      138
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 65,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "بر اساس آموزه‌های قرآنی کدام عنصر شخصیت انسانی نیرویی برای انتقاد از خویش به هنگام درنوردیدن مرزها و روی آوردن به ناراستی‌هاست؟",
+     "options": [
+      "نفس لوامه",
+      "فطرت",
+      "نفس اماره",
+      "نفس مطمئنه"
+     ],
+     "sourceBlockIndex": 139,
+     "optionTableBlocks": [
+      140
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 66,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "اینکه خداوند در پاداش با فضل خود و در کیفر با عدل خود رفتار می‌کند و تشویق ده برابر تنبیه است مبنای کدام اصل کنترل سازمانی در مدیریت اسلامی است؟",
+     "options": [
+      "اصل تساهل",
+      "اصل تضایف",
+      "اصل تطهیر خطاها از طریق نیکی‌ها",
+      "اصل انتفاع عامه در اعمال جرائم انضباطی"
+     ],
+     "sourceBlockIndex": 141,
+     "optionTableBlocks": [
+      142
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 67,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "در مدیریت اسلامی چه نوع اطلاعاتی نمی‌تواند مبنای تصمیم‌گیری مدیران قرار گیرد؟",
+     "options": [
+      "خبر یقینی",
+      "خبر متواتر",
+      "خبر واحد",
+      "خبر واثق"
+     ],
+     "sourceBlockIndex": 143,
+     "optionTableBlocks": [
+      144
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 68,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "در کدام سبک رهبری در مدیریت اسلامی نقش رهبر و پیرو دائماً تغییر می‌کند؟",
+     "options": [
+      "جهادی",
+      "ناصحانه",
+      "تعاون‌محور",
+      "مشفقانه"
+     ],
+     "sourceBlockIndex": 145,
+     "optionTableBlocks": [
+      146
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 69,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "کدام گزاره درباره ویژگی‌های اصل در مدیریت اسلامی درست است؟",
+     "options": [
+      "اصول اخلاقی همان اصول مدیریت در نظام اسلامی است.",
+      "در مدیریت اسلامی اصل باید مفهومی جزئی و خاص باشد.",
+      "منظور از اصول ایجابی، اصول اخلاقی در مدیریت اسلامی است.",
+      "رعایت اصول اخلاقی درون اصل ارزش‌مداری قرار دارد."
+     ],
+     "sourceBlockIndex": 147,
+     "optionTableBlocks": [
+      148
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 70,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "«نه خوش‌بین باش نه بدبین و نه همه چیز را خوب بدان و نه همه را بد» به کدام یک از ابعاد و جلوه‌های اعتدال اشاره دارد؟",
+     "options": [
+      "ارزش",
+      "نگرش",
+      "دانش",
+      "کنش"
+     ],
+     "sourceBlockIndex": 149,
+     "optionTableBlocks": [
+      150
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 71,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "جهت‌گیری اساسی سیاست خط‌مشی‌گذاری در مدیریت اسلامی در کدام راستا است؟",
+     "options": [
+      "تحقق کارایی",
+      "کسب رضایت خواص",
+      "کسب رضایت توده مردم",
+      "تحقق توسعه کشور"
+     ],
+     "sourceBlockIndex": 151,
+     "optionTableBlocks": [
+      152
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 72,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "در مدل ارزشی رفتار، منشأ بینش‌ها چیست؟",
+     "options": [
+      "باورها",
+      "تجارب",
+      "احساسات",
+      "نیازها"
+     ],
+     "sourceBlockIndex": 153,
+     "optionTableBlocks": [
+      154
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 73,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "در این کلام حضرت علی (ع): «ای مالک باید برای هر نوع کاری از کارهایت یک رئیس انتخاب کنی که کارهای مهم وی را مغلوب نسازد و کثرت کارها او را پریشان و خسته نکند» به کدام مورد اشاره شده است؟",
+     "options": [
+      "ایجاد و برقراری روابط",
+      "تعریف و واگذاری اختیارات",
+      "تقسیم کارها و انتصاب مسئول",
+      "شناسایی و دسته‌بندی کارها"
+     ],
+     "sourceBlockIndex": 155,
+     "optionTableBlocks": [
+      156
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 74,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "کدام مرحله کنترل نفس دلالت بر سرزنش و عقوبت از درون دارد؟",
+     "options": [
+      "معاقبه",
+      "مراقبه",
+      "محاسبه",
+      "مشارطه"
+     ],
+     "sourceBlockIndex": 157,
+     "optionTableBlocks": [
+      158
+     ],
+     "optionParagraphBlocks": []
+    },
+    {
+     "number": 75,
+     "sectionOrdinal": 3,
+     "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام",
+     "passage": null,
+     "stem": "ناامیدی از خلق و امیدوار بودن به خدا بیانگر کدام بُعد توکل در تصمیم‌گیری بر مبنای توکل است؟",
+     "options": [
+      "رفتاری",
+      "نگرشی",
+      "شناختی",
+      "عاطفی"
+     ],
+     "sourceBlockIndex": 159,
+     "optionTableBlocks": [
+      160
+     ],
+     "optionParagraphBlocks": []
+    }
+   ],
+   "rejected": [],
+   "declaredRows": 1,
+   "answerKey": {
+    "hasKeyTable": false,
+    "answerKeyCount": 0,
+    "source": "none_in_docx",
+    "keyLinesSample": []
+   },
+   "anomalies": []
+  }
+ ]
+}

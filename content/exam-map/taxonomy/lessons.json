@@ -1,0 +1,4386 @@
+{
+  "schemaVersion": "exam-map-lessons-v1",
+  "generatedAt": "2026-12-20",
+  "note": "هر درس با شناسهٔ پایدار و محدودهٔ آزمون/مجموعه تعریف شده است. عنوان مشترک دو آزمون به‌معنای یک درس مشترک نیست و هر درس فقط داخل مجموعهٔ خودش نگاشت می‌شود.",
+  "sources": [
+    "content/exam-map/exams/**/exam.json",
+    "content/exam-sources/exam-section-ranges.json",
+    "content/exam-map/catalog/authorities.json",
+    "content/exam-map/catalog/sources.json",
+    "content/exam-map/taxonomy/coverage-gaps.json"
+  ],
+  "summary": {
+    "total": 139,
+    "byKind": {
+      "subject": 92,
+      "legacy": 2,
+      "component": 27,
+      "bundle": 12,
+      "booklet_derived": 6
+    },
+    "byStatus": {
+      "official_verified": 120,
+      "legacy_booklet_section": 2,
+      "historical_official": 6,
+      "historical_booklet_section": 5,
+      "booklet_derived": 6
+    },
+    "byCollection": {
+      "collection.phd-msrt.2107": {
+        "lessonCount": 3,
+        "examKey": "phd2107",
+        "officialCode": "2107"
+      },
+      "collection.phd-msrt.2162": {
+        "lessonCount": 33,
+        "examKey": "phd2162",
+        "officialCode": "2162"
+      },
+      "collection.phd-msrt.2169": {
+        "lessonCount": 6,
+        "examKey": "phd2169",
+        "officialCode": "2169"
+      },
+      "collection.phd-msrt.2170": {
+        "lessonCount": 6,
+        "examKey": "phd2170",
+        "officialCode": "2170"
+      },
+      "collection.phd-msrt.english-general": {
+        "lessonCount": 3,
+        "examKey": "phdEnglish",
+        "officialCode": "ENG"
+      },
+      "collection.master.1142": {
+        "lessonCount": 19,
+        "examKey": "master1142",
+        "officialCode": "1142"
+      }
+    }
+  },
+  "familyCoverage": {
+    "family.sarasi-bachelor": {
+      "levelId": "level.bachelor",
+      "coverageStatus": "partial_official",
+      "coveredScopes": [
+        "exam.sanjesh.sarasi.1404"
+      ],
+      "coveredNote": "پنج گروه آزمایشی و مواد/ضرایب ۱۴۰۴ ثبت شده است؛ مواد اختصاصی دانشجو-معلم در خانوادهٔ جدا است.",
+      "unresolved": [
+        "تعداد سؤال و زمان دفترچهٔ هنر ۱۴۰۴ یافت نشد.",
+        "جدول مواد و ضرایب ۱۴۰۵ و ۱۴۰۶ مستقیماً از دفترچهٔ رسمی بازیابی نشد.",
+        "نگاشت رشته‌های کارشناسی به پنج گروه آزمایشی استخراج نشده است."
+      ],
+      "unresolvedItemIds": [
+        "U-09",
+        "U-10",
+        "U-17"
+      ]
+    },
+    "family.daneshjo-moallem": {
+      "levelId": "level.bachelor",
+      "coverageStatus": "partial_official",
+      "coveredScopes": [
+        "exam.sanjesh.daneshjo-moallem.1404"
+      ],
+      "coveredNote": "دو مادهٔ اختصاصی ۱۴۰۴ با ضرایب ۳ و ۲ ثبت شده است.",
+      "unresolved": [
+        "مواد و ضرایب چرخهٔ ۱۴۰۶ هنوز از دفترچهٔ همان سال استخراج نشده است."
+      ],
+      "unresolvedItemIds": []
+    },
+    "family.master-msrt": {
+      "levelId": "level.master",
+      "coverageStatus": "partial_collection_list",
+      "coveredScopes": [
+        "collection.master.1142"
+      ],
+      "coveredNote": "فقط مجموعهٔ مدیریت ۱۱۴۲ پوشش داده شده است؛ فهرست کل مجموعه‌های ارشد وزارت علوم در این نقشه نیست.",
+      "unresolved": [
+        "فهرست کامل کد و عنوان همهٔ مجموعه‌های امتحانی ارشد وزارت علوم استخراج نشده است.",
+        "ضرایب رسمی سالانهٔ ۱۱۴۲ پیش از ۱۴۰۶ تطبیق نشده است.",
+        "کد ضریب ۹ در جدول ۱۴۰۶ نیازمند بازبینی بصری است."
+      ],
+      "unresolvedItemIds": [
+        "U-01",
+        "U-04",
+        "U-05"
+      ]
+    },
+    "family.phd-msrt": {
+      "levelId": "level.doctorate",
+      "coverageStatus": "partial_collection_list",
+      "coveredScopes": [
+        "collection.phd-msrt.2107",
+        "collection.phd-msrt.2162",
+        "collection.phd-msrt.2169",
+        "collection.phd-msrt.2170"
+      ],
+      "coveredNote": "۲۱۶۲ و ۲۱۷۰ برای ۱۴۰۶ ثبت شده‌اند؛ ۲۱۷۰ (۷۶۰ سؤال) و ۲۱۰۷ (۷۵ سؤال) از Wordهای مالک وارد شده‌اند و ۲۱۶۹ و ۲۱۰۷ به‌عنوان کد تاریخی و دفترچه‌های ۱۳۹۶ تا ۱۴۰۵ کاتالوگ شده‌اند.",
+      "unresolved": [
+        "فهرست کامل مجموعه‌های دکتری وزارت علوم استخراج نشده است.",
+        "وضعیت جاری کد تاریخی ۲۱۶۹ و هویت یک رکورد کد ۲۱۲۰ تأیید نشده است.",
+        "کلید رسمی پاسخ ۷۶۰ سؤال ۲۱۷۰ و ۷۵ سؤال ۲۱۰۷ در منابع موجود نیست؛ همه با answer_state=missing ثبت شده‌اند.",
+        "سال‌های ۱۳۹۶ و ۱۴۰۵ مجموعهٔ ۲۱۶۲ فقط استخراج OCR بدون هویت تأییدشده دارند و در رجیستری canonical نیستند.",
+        "کد ۲۱۶۴ و بعضی فایل‌های عمومی زبان دکتری هویت کامل ندارند و در فهرست فایل‌های باز مانده‌اند."
+      ],
+      "unresolvedItemIds": [
+        "U-02",
+        "U-03",
+        "U-07",
+        "U-08",
+        "U-24",
+        "U-25",
+        "U-29",
+        "U-30"
+      ]
+    },
+    "family.master-medical": {
+      "levelId": "level.master",
+      "coverageStatus": "partial_selected_rows",
+      "coveredScopes": [
+        "family.master-medical"
+      ],
+      "coveredNote": "فقط ۹ ردیف منتخب (۶، ۲۰، ۲۵، ۳۵، ۳۷، ۴۰، ۴۴، ۴۷ و ۴۸) از اطلاعیهٔ ۱۴۰۵ ثبت شده است.",
+      "unresolved": [
+        "فهرست کامل رشته‌ها و مجموعه‌های ارشد علوم پزشکی ۱۴۰۵ استخراج نشده است.",
+        "تعداد سؤال، زمان و قاعدهٔ نمره‌دهی همهٔ ردیف‌ها استخراج نشده است."
+      ],
+      "unresolvedItemIds": [
+        "U-11",
+        "U-13"
+      ]
+    },
+    "family.phd-medical": {
+      "levelId": "level.doctorate",
+      "coverageStatus": "secondary_only",
+      "coveredScopes": [
+        "family.phd-medical"
+      ],
+      "coveredNote": "فقط دو واقعیت ثانویه ثبت شده است؛ فهرست رسمی رشته‌ها و مواد در دسترس نیست.",
+      "unresolved": [
+        "دفترچهٔ رسمی دکتری علوم پزشکی ۱۴۰۵ بازیابی نشد.",
+        "فهرست ۶۵ رشته‌مجموعه و ضرایب تخصصی تأیید نشد."
+      ],
+      "unresolvedItemIds": [
+        "U-12"
+      ]
+    }
+  },
+  "scopes": [
+    {
+      "scopeId": "exam.sanjesh.daneshjo-moallem.1404",
+      "collectionId": null,
+      "familyId": "family.daneshjo-moallem",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/daneshjo-moallem-1404",
+      "examKey": "daneshjo-moallem1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/daneshjo-moallem-1404/exam.json",
+      "examId": "exam.sanjesh.daneshjo-moallem.1404",
+      "officialCode": null,
+      "titleFa": "family.daneshjo-moallem",
+      "cycleFa": "۱۴۰۴",
+      "lessonCount": 2
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "titleFa": "family.sarasi-bachelor",
+      "cycleFa": "۱۴۰۴",
+      "lessonCount": 20
+    },
+    {
+      "scopeId": "collection.phd-msrt.2107",
+      "collectionId": "collection.phd-msrt.2107",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2107-management-legacy",
+      "examKey": "phd2107",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2107-management-legacy/exam.json",
+      "examId": "collection.phd-msrt.2107",
+      "officialCode": "2107",
+      "titleFa": "مجموعه مدیریت (کد تاریخی ۲۱۰۷، دکتری تخصصی)",
+      "cycleFa": "۱۳۹۵",
+      "lessonCount": 3
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "titleFa": "مجموعهٔ امتحانی مدیریت (دکتری تخصصی)",
+      "cycleFa": "۱۴۰۵",
+      "lessonCount": 33
+    },
+    {
+      "scopeId": "collection.phd-msrt.2169",
+      "collectionId": "collection.phd-msrt.2169",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2169-entrepreneurship-tech",
+      "examKey": "phd2169",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2169-entrepreneurship-tech/exam.json",
+      "examId": "collection.phd-msrt.2169",
+      "officialCode": "2169",
+      "titleFa": "دکتری کارآفرینی، آینده‌پژوهی و مدیریت فناوری (دادهٔ بانک مخزن)",
+      "cycleFa": null,
+      "lessonCount": 6
+    },
+    {
+      "scopeId": "collection.phd-msrt.2170",
+      "collectionId": "collection.phd-msrt.2170",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2170-tourism",
+      "examKey": "phd2170",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2170-tourism/exam.json",
+      "examId": "collection.phd-msrt.2170",
+      "officialCode": "2170",
+      "titleFa": "مجموعه امتحانی گردشگری (دکتری تخصصی)",
+      "cycleFa": "۱۴۰۶",
+      "lessonCount": 6
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "titleFa": "زبان انگلیسی عمومی دکتری (دفترچه‌های مستقل ۱۳۹۸، ۱۴۰۰ و ۱۴۰۱)",
+      "cycleFa": "۱۳۹۸ تا ۱۴۰۱",
+      "lessonCount": 3
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "titleFa": "مجموعهٔ امتحانی مدیریت (کارشناسی ارشد)",
+      "cycleFa": null,
+      "lessonCount": 19
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "titleFa": "آزمون کارشناسی ارشد علوم پزشکی (وزارت بهداشت)",
+      "cycleFa": "۱۴۰۵",
+      "lessonCount": 47
+    },
+    {
+      "scopeId": "family.phd-medical",
+      "collectionId": null,
+      "familyId": "family.phd-medical",
+      "levelId": "level.doctorate",
+      "relKey": "sanjeshp/phd-medical",
+      "examKey": "phd-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/phd-medical/exam.json",
+      "examId": "family.phd-medical",
+      "officialCode": null,
+      "titleFa": "آزمون دکتری تخصصی و پژوهشی (Ph.D) علوم پزشکی",
+      "cycleFa": "۱۴۰۵",
+      "lessonCount": 0
+    }
+  ],
+  "lessons": [
+    {
+      "scopeId": "exam.sanjesh.daneshjo-moallem.1404",
+      "collectionId": null,
+      "familyId": "family.daneshjo-moallem",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/daneshjo-moallem-1404",
+      "examKey": "daneshjo-moallem1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/daneshjo-moallem-1404/exam.json",
+      "examId": "exam.sanjesh.daneshjo-moallem.1404",
+      "officialCode": null,
+      "id": "lesson.daneshjo-moallem1404.s1",
+      "kind": "subject",
+      "titleFa": "هوش و استعداد معلمی",
+      "aliases": [
+        "هوش و استعداد معلمی"
+      ],
+      "topicGroupId": "topic.aptitude",
+      "sourceEntityId": "subject.moallem1404.aptitude",
+      "parentId": "exam.sanjesh.daneshjo-moallem.1404",
+      "officialMeta": {
+        "officialNo": 1,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.moallem1404-booklet"
+      ]
+    },
+    {
+      "scopeId": "exam.sanjesh.daneshjo-moallem.1404",
+      "collectionId": null,
+      "familyId": "family.daneshjo-moallem",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/daneshjo-moallem-1404",
+      "examKey": "daneshjo-moallem1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/daneshjo-moallem-1404/exam.json",
+      "examId": "exam.sanjesh.daneshjo-moallem.1404",
+      "officialCode": null,
+      "id": "lesson.daneshjo-moallem1404.s2",
+      "kind": "subject",
+      "titleFa": "تعلیم و تربیت اسلامی",
+      "aliases": [
+        "تعلیم و تربیت اسلامی"
+      ],
+      "topicGroupId": "topic.islamic",
+      "sourceEntityId": "subject.moallem1404.islamic_education",
+      "parentId": "exam.sanjesh.daneshjo-moallem.1404",
+      "officialMeta": {
+        "officialNo": 2,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.moallem1404-booklet"
+      ]
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f20.s1",
+      "kind": "subject",
+      "titleFa": "ریاضیات و آمار زیستی",
+      "sourceEntityId": "subject.master-medical.1405.20.1",
+      "parentId": "examField.master-medical.1405.20",
+      "officialMeta": {
+        "fieldTitleFa": "فناوری دور از سلامت",
+        "officialRowNumber": 20,
+        "officialNo": 1,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "ریاضیات و آمار زیستی"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f20.s2",
+      "kind": "subject",
+      "titleFa": "اصول مدیریت و اقتصاد سلامت",
+      "sourceEntityId": "subject.master-medical.1405.20.2",
+      "parentId": "examField.master-medical.1405.20",
+      "officialMeta": {
+        "fieldTitleFa": "فناوری دور از سلامت",
+        "officialRowNumber": 20,
+        "officialNo": 2,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اصول مدیریت و اقتصاد سلامت"
+      ],
+      "topicGroupId": "topic.economics"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f20.s3",
+      "kind": "subject",
+      "titleFa": "انفورماتیک سلامت",
+      "sourceEntityId": "subject.master-medical.1405.20.3",
+      "parentId": "examField.master-medical.1405.20",
+      "officialMeta": {
+        "fieldTitleFa": "فناوری دور از سلامت",
+        "officialRowNumber": 20,
+        "officialNo": 3,
+        "coefficient": 4
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "انفورماتیک سلامت"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f20.s4",
+      "kind": "subject",
+      "titleFa": "ساختمان داده",
+      "sourceEntityId": "subject.master-medical.1405.20.4",
+      "parentId": "examField.master-medical.1405.20",
+      "officialMeta": {
+        "fieldTitleFa": "فناوری دور از سلامت",
+        "officialRowNumber": 20,
+        "officialNo": 4,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "ساختمان داده"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f20.s5",
+      "kind": "subject",
+      "titleFa": "شبکه‌های کامپیوتری",
+      "sourceEntityId": "subject.master-medical.1405.20.5",
+      "parentId": "examField.master-medical.1405.20",
+      "officialMeta": {
+        "fieldTitleFa": "فناوری دور از سلامت",
+        "officialRowNumber": 20,
+        "officialNo": 5,
+        "coefficient": 4
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "شبکه های کامپیوتری"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f20.s6",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.20.6",
+      "parentId": "examField.master-medical.1405.20",
+      "officialMeta": {
+        "fieldTitleFa": "فناوری دور از سلامت",
+        "officialRowNumber": 20,
+        "officialNo": 6,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f25.s1",
+      "kind": "subject",
+      "titleFa": "نظریه‌های جامعه‌شناسی",
+      "sourceEntityId": "subject.master-medical.1405.25.1",
+      "parentId": "examField.master-medical.1405.25",
+      "officialMeta": {
+        "fieldTitleFa": "سلامت و رفاه اجتماعی",
+        "officialRowNumber": 25,
+        "officialNo": 1,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "نظریه های جامعه شناسی"
+      ],
+      "topicGroupId": "topic.social_sciences"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f25.s2",
+      "kind": "subject",
+      "titleFa": "آمار و روش تحقیق",
+      "sourceEntityId": "subject.master-medical.1405.25.2",
+      "parentId": "examField.master-medical.1405.25",
+      "officialMeta": {
+        "fieldTitleFa": "سلامت و رفاه اجتماعی",
+        "officialRowNumber": 25,
+        "officialNo": 2,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "آمار و روش تحقیق"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f25.s3",
+      "kind": "subject",
+      "titleFa": "سازمان و مدیریت",
+      "sourceEntityId": "subject.master-medical.1405.25.3",
+      "parentId": "examField.master-medical.1405.25",
+      "officialMeta": {
+        "fieldTitleFa": "سلامت و رفاه اجتماعی",
+        "officialRowNumber": 25,
+        "officialNo": 3,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "سازمان و مدیریت"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f25.s4",
+      "kind": "subject",
+      "titleFa": "اقتصاد خرد و کلان",
+      "sourceEntityId": "subject.master-medical.1405.25.4",
+      "parentId": "examField.master-medical.1405.25",
+      "officialMeta": {
+        "fieldTitleFa": "سلامت و رفاه اجتماعی",
+        "officialRowNumber": 25,
+        "officialNo": 4,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اقتصاد خرد و کلان"
+      ],
+      "topicGroupId": "topic.economics"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f25.s5",
+      "kind": "subject",
+      "titleFa": "رفاه و تأمین اجتماعی",
+      "sourceEntityId": "subject.master-medical.1405.25.5",
+      "parentId": "examField.master-medical.1405.25",
+      "officialMeta": {
+        "fieldTitleFa": "سلامت و رفاه اجتماعی",
+        "officialRowNumber": 25,
+        "officialNo": 5,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "رفاه و تأمین اجتماعی"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f25.s6",
+      "kind": "subject",
+      "titleFa": "روان‌شناسی اجتماعی",
+      "sourceEntityId": "subject.master-medical.1405.25.6",
+      "parentId": "examField.master-medical.1405.25",
+      "officialMeta": {
+        "fieldTitleFa": "سلامت و رفاه اجتماعی",
+        "officialRowNumber": 25,
+        "officialNo": 6,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "روان شناسی اجتماعی"
+      ],
+      "topicGroupId": "topic.social_sciences"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f25.s7",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.25.7",
+      "parentId": "examField.master-medical.1405.25",
+      "officialMeta": {
+        "fieldTitleFa": "سلامت و رفاه اجتماعی",
+        "officialRowNumber": 25,
+        "officialNo": 7,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f35.s1",
+      "kind": "subject",
+      "titleFa": "نظام سلامت و سازمان بهداشت و درمان",
+      "sourceEntityId": "subject.master-medical.1405.35.1",
+      "parentId": "examField.master-medical.1405.35",
+      "officialMeta": {
+        "fieldTitleFa": "گردشگری سلامت",
+        "officialRowNumber": 35,
+        "officialNo": 1,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "نظام سلامت و سازمان بهداشت و درمان"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f35.s2",
+      "kind": "subject",
+      "titleFa": "اصول و مبانی مدیریت",
+      "sourceEntityId": "subject.master-medical.1405.35.2",
+      "parentId": "examField.master-medical.1405.35",
+      "officialMeta": {
+        "fieldTitleFa": "گردشگری سلامت",
+        "officialRowNumber": 35,
+        "officialNo": 2,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اصول و مبانی مدیریت"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f35.s3",
+      "kind": "subject",
+      "titleFa": "اقتصاد و بازاریابی گردشگری سلامت",
+      "sourceEntityId": "subject.master-medical.1405.35.3",
+      "parentId": "examField.master-medical.1405.35",
+      "officialMeta": {
+        "fieldTitleFa": "گردشگری سلامت",
+        "officialRowNumber": 35,
+        "officialNo": 3,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اقتصاد و بازاریابی گردشگری سلامت"
+      ],
+      "topicGroupId": "topic.tourism"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f35.s4",
+      "kind": "subject",
+      "titleFa": "اصول و مبانی گردشگری سلامت",
+      "sourceEntityId": "subject.master-medical.1405.35.4",
+      "parentId": "examField.master-medical.1405.35",
+      "officialMeta": {
+        "fieldTitleFa": "گردشگری سلامت",
+        "officialRowNumber": 35,
+        "officialNo": 4,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اصول و مبانی گردشگری سلامت"
+      ],
+      "topicGroupId": "topic.tourism"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f35.s5",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.35.5",
+      "parentId": "examField.master-medical.1405.35",
+      "officialMeta": {
+        "fieldTitleFa": "گردشگری سلامت",
+        "officialRowNumber": 35,
+        "officialNo": 5,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f37.s1",
+      "kind": "subject",
+      "titleFa": "کلیات بهداشت",
+      "sourceEntityId": "subject.master-medical.1405.37.1",
+      "parentId": "examField.master-medical.1405.37",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت خدمات بهداشتی درمانی",
+        "officialRowNumber": 37,
+        "officialNo": 1,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "کلیات بهداشت"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f37.s2",
+      "kind": "subject",
+      "titleFa": "اصول و مبانی سازمان و مدیریت",
+      "sourceEntityId": "subject.master-medical.1405.37.2",
+      "parentId": "examField.master-medical.1405.37",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت خدمات بهداشتی درمانی",
+        "officialRowNumber": 37,
+        "officialNo": 2,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اصول و مبانی سازمان و مدیریت"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f37.s3",
+      "kind": "subject",
+      "titleFa": "سازمان و مدیریت بهداشت و درمان",
+      "sourceEntityId": "subject.master-medical.1405.37.3",
+      "parentId": "examField.master-medical.1405.37",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت خدمات بهداشتی درمانی",
+        "officialRowNumber": 37,
+        "officialNo": 3,
+        "coefficient": 4
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "سازمان و مدیریت بهداشت و درمان"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f37.s4",
+      "kind": "subject",
+      "titleFa": "مدیریت مالی و اقتصاد بهداشت",
+      "sourceEntityId": "subject.master-medical.1405.37.4",
+      "parentId": "examField.master-medical.1405.37",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت خدمات بهداشتی درمانی",
+        "officialRowNumber": 37,
+        "officialNo": 4,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مدیریت مالی و اقتصاد بهداشت"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f37.s5",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.37.5",
+      "parentId": "examField.master-medical.1405.37",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت خدمات بهداشتی درمانی",
+        "officialRowNumber": 37,
+        "officialNo": 5,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f40.s1",
+      "kind": "subject",
+      "titleFa": "اصول توانبخشی",
+      "sourceEntityId": "subject.master-medical.1405.40.1",
+      "parentId": "examField.master-medical.1405.40",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت توانبخشی",
+        "officialRowNumber": 40,
+        "officialNo": 1,
+        "coefficient": 5
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اصول توانبخشی"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f40.s2",
+      "kind": "subject",
+      "titleFa": "مدیریت",
+      "sourceEntityId": "subject.master-medical.1405.40.2",
+      "parentId": "examField.master-medical.1405.40",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت توانبخشی",
+        "officialRowNumber": 40,
+        "officialNo": 2,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مدیریت"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f40.s3",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.40.3",
+      "parentId": "examField.master-medical.1405.40",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت توانبخشی",
+        "officialRowNumber": 40,
+        "officialNo": 3,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f44.s1",
+      "kind": "subject",
+      "titleFa": "بهداشت حرفه‌ای",
+      "sourceEntityId": "subject.master-medical.1405.44.1",
+      "parentId": "examField.master-medical.1405.44",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+        "officialRowNumber": 44,
+        "officialNo": 1,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "بهداشت حرفه ای"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f44.s2",
+      "kind": "subject",
+      "titleFa": "بهداشت محیط",
+      "sourceEntityId": "subject.master-medical.1405.44.2",
+      "parentId": "examField.master-medical.1405.44",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+        "officialRowNumber": 44,
+        "officialNo": 2,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "بهداشت محیط"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f44.s3",
+      "kind": "subject",
+      "titleFa": "اصول ایمنی",
+      "sourceEntityId": "subject.master-medical.1405.44.3",
+      "parentId": "examField.master-medical.1405.44",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+        "officialRowNumber": 44,
+        "officialNo": 3,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اصول ایمنی"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f44.s4",
+      "kind": "subject",
+      "titleFa": "اصول و مبانی مدیریت",
+      "sourceEntityId": "subject.master-medical.1405.44.4",
+      "parentId": "examField.master-medical.1405.44",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+        "officialRowNumber": 44,
+        "officialNo": 4,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اصول و مبانی مدیریت"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f44.s5",
+      "kind": "subject",
+      "titleFa": "کلیات بهداشت عمومی",
+      "sourceEntityId": "subject.master-medical.1405.44.5",
+      "parentId": "examField.master-medical.1405.44",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+        "officialRowNumber": 44,
+        "officialNo": 5,
+        "coefficient": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "کلیات بهداشت عمومی"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f44.s6",
+      "kind": "subject",
+      "titleFa": "آمار و اپیدمیولوژی",
+      "sourceEntityId": "subject.master-medical.1405.44.6",
+      "parentId": "examField.master-medical.1405.44",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+        "officialRowNumber": 44,
+        "officialNo": 6,
+        "coefficient": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "آمار و اپیدمیولوژی"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f44.s7",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.44.7",
+      "parentId": "examField.master-medical.1405.44",
+      "officialMeta": {
+        "fieldTitleFa": "مدیریت سلامت، ایمنی و محیط زیست (HSE)",
+        "officialRowNumber": 44,
+        "officialNo": 7,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f47.s1",
+      "kind": "subject",
+      "titleFa": "مبانی آموزش پزشکی",
+      "sourceEntityId": "subject.master-medical.1405.47.1",
+      "parentId": "examField.master-medical.1405.47",
+      "officialMeta": {
+        "fieldTitleFa": "آموزش پزشکی",
+        "officialRowNumber": 47,
+        "officialNo": 1,
+        "coefficient": 6
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مبانی آموزش پزشکی"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f47.s2",
+      "kind": "subject",
+      "titleFa": "مدیریت آموزشی و روش تحقیق",
+      "sourceEntityId": "subject.master-medical.1405.47.2",
+      "parentId": "examField.master-medical.1405.47",
+      "officialMeta": {
+        "fieldTitleFa": "آموزش پزشکی",
+        "officialRowNumber": 47,
+        "officialNo": 2,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مدیریت آموزشی و روش تحقیق"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f47.s3",
+      "kind": "subject",
+      "titleFa": "مبانی تکنولوژی آموزشی",
+      "sourceEntityId": "subject.master-medical.1405.47.3",
+      "parentId": "examField.master-medical.1405.47",
+      "officialMeta": {
+        "fieldTitleFa": "آموزش پزشکی",
+        "officialRowNumber": 47,
+        "officialNo": 3,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مبانی تکنولوژی آموزشی"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f47.s4",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.47.4",
+      "parentId": "examField.master-medical.1405.47",
+      "officialMeta": {
+        "fieldTitleFa": "آموزش پزشکی",
+        "officialRowNumber": 47,
+        "officialNo": 4,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f48.s1",
+      "kind": "subject",
+      "titleFa": "مبانی آموزش پزشکی",
+      "sourceEntityId": "subject.master-medical.1405.48.1",
+      "parentId": "examField.master-medical.1405.48",
+      "officialMeta": {
+        "fieldTitleFa": "یادگیری الکترونیکی در علوم پزشکی",
+        "officialRowNumber": 48,
+        "officialNo": 1,
+        "coefficient": 6
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مبانی آموزش پزشکی"
+      ],
+      "topicGroupId": "topic.health_medical"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f48.s2",
+      "kind": "subject",
+      "titleFa": "مدیریت آموزشی و روش تحقیق",
+      "sourceEntityId": "subject.master-medical.1405.48.2",
+      "parentId": "examField.master-medical.1405.48",
+      "officialMeta": {
+        "fieldTitleFa": "یادگیری الکترونیکی در علوم پزشکی",
+        "officialRowNumber": 48,
+        "officialNo": 2,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مدیریت آموزشی و روش تحقیق"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f48.s3",
+      "kind": "subject",
+      "titleFa": "مبانی تکنولوژی آموزشی",
+      "sourceEntityId": "subject.master-medical.1405.48.3",
+      "parentId": "examField.master-medical.1405.48",
+      "officialMeta": {
+        "fieldTitleFa": "یادگیری الکترونیکی در علوم پزشکی",
+        "officialRowNumber": 48,
+        "officialNo": 3,
+        "coefficient": 4
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "مبانی تکنولوژی آموزشی"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f48.s4",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.48.4",
+      "parentId": "examField.master-medical.1405.48",
+      "officialMeta": {
+        "fieldTitleFa": "یادگیری الکترونیکی در علوم پزشکی",
+        "officialRowNumber": 48,
+        "officialNo": 4,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f6.s1",
+      "kind": "subject",
+      "titleFa": "اقتصاد خرد",
+      "sourceEntityId": "subject.master-medical.1405.6.1",
+      "parentId": "examField.master-medical.1405.6",
+      "officialMeta": {
+        "fieldTitleFa": "اقتصاد بهداشت",
+        "officialRowNumber": 6,
+        "officialNo": 1,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اقتصاد خرد"
+      ],
+      "topicGroupId": "topic.economics"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f6.s2",
+      "kind": "subject",
+      "titleFa": "اقتصاد کلان",
+      "sourceEntityId": "subject.master-medical.1405.6.2",
+      "parentId": "examField.master-medical.1405.6",
+      "officialMeta": {
+        "fieldTitleFa": "اقتصاد بهداشت",
+        "officialRowNumber": 6,
+        "officialNo": 2,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اقتصاد کلان"
+      ],
+      "topicGroupId": "topic.economics"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f6.s3",
+      "kind": "subject",
+      "titleFa": "اقتصاد سلامت",
+      "sourceEntityId": "subject.master-medical.1405.6.3",
+      "parentId": "examField.master-medical.1405.6",
+      "officialMeta": {
+        "fieldTitleFa": "اقتصاد بهداشت",
+        "officialRowNumber": 6,
+        "officialNo": 3,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "اقتصاد سلامت"
+      ],
+      "topicGroupId": "topic.economics"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f6.s4",
+      "kind": "subject",
+      "titleFa": "سازمان و مدیریت خدمات بهداشتی درمانی",
+      "sourceEntityId": "subject.master-medical.1405.6.4",
+      "parentId": "examField.master-medical.1405.6",
+      "officialMeta": {
+        "fieldTitleFa": "اقتصاد بهداشت",
+        "officialRowNumber": 6,
+        "officialNo": 4,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "سازمان و مدیریت خدمات بهداشتی درمانی"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f6.s5",
+      "kind": "subject",
+      "titleFa": "ریاضی و آمار حیاتی",
+      "sourceEntityId": "subject.master-medical.1405.6.5",
+      "parentId": "examField.master-medical.1405.6",
+      "officialMeta": {
+        "fieldTitleFa": "اقتصاد بهداشت",
+        "officialRowNumber": 6,
+        "officialNo": 5,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "ریاضی و آمار حیاتی"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "family.master-medical",
+      "collectionId": null,
+      "familyId": "family.master-medical",
+      "levelId": "level.master",
+      "relKey": "sanjeshp/master-medical",
+      "examKey": "master-medical1405",
+      "examFile": "content/exam-map/exams/sanjeshp/master-medical/exam.json",
+      "examId": "family.master-medical",
+      "officialCode": null,
+      "id": "lesson.master-medical1405.f6.s6",
+      "kind": "subject",
+      "titleFa": "زبان عمومی",
+      "sourceEntityId": "subject.master-medical.1405.6.6",
+      "parentId": "examField.master-medical.1405.6",
+      "officialMeta": {
+        "fieldTitleFa": "اقتصاد بهداشت",
+        "officialRowNumber": 6,
+        "officialNo": 6,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sanjeshp-master1405"
+      ],
+      "aliases": [
+        "زبان عمومی"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.accounting",
+      "kind": "subject",
+      "titleFa": "حسابداری مالی و صنعتی",
+      "aliases": [
+        "حسابداری مالی و صنعتی",
+        "حسابداری (حسابداری مالی و حسابداری صنعتی)"
+      ],
+      "sourceEntityId": "subject.master1142.accounting",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 14,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.accounting"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.business_transportation",
+      "kind": "subject",
+      "titleFa": "دانش مدیریت بازرگانی و حمل‌ونقل",
+      "aliases": [
+        "دانش مدیریت بازرگانی و حمل ونقل"
+      ],
+      "sourceEntityId": "subject.master1142.business_transportation",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 16,
+        "questionCount": 30
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.transport"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.economics",
+      "kind": "subject",
+      "titleFa": "اقتصاد خرد و کلان",
+      "aliases": [
+        "اقتصاد خرد و کلان"
+      ],
+      "sourceEntityId": "subject.master1142.economics",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 5,
+        "questionCount": 20
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.economics"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.english",
+      "kind": "subject",
+      "titleFa": "زبان عمومی و تخصصی (انگلیسی)",
+      "aliases": [
+        "زبان عمومی و تخصصی (انگلیسی)",
+        "زبان عمومی و تخصصی",
+        "زبان انگلیسی"
+      ],
+      "sourceEntityId": "subject.master1142.english",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 1,
+        "questionCount": 25
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.entrepreneurship",
+      "kind": "subject",
+      "titleFa": "مبانی کارآفرینی",
+      "aliases": [
+        "مبانی کارآفرینی"
+      ],
+      "sourceEntityId": "subject.master1142.entrepreneurship",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 13,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.entrepreneurship"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.financial_management",
+      "kind": "subject",
+      "titleFa": "مدیریت مالی",
+      "aliases": [
+        "مدیریت مالی"
+      ],
+      "sourceEntityId": "subject.master1142.financial_management",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 9,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.human_resources",
+      "kind": "subject",
+      "titleFa": "مدیریت منابع انسانی",
+      "aliases": [
+        "مدیریت منابع انسانی"
+      ],
+      "sourceEntityId": "subject.master1142.human_resources",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 7,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.hr"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.investment_risk",
+      "kind": "subject",
+      "titleFa": "مدیریت سرمایه‌گذاری و ریسک",
+      "aliases": [
+        "مدیریت سرمایه گذاری و ریسک"
+      ],
+      "sourceEntityId": "subject.master1142.investment_risk",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 12,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.islamic",
+      "kind": "subject",
+      "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "aliases": [
+        "اصول و مبانی مدیریت از دیدگاه اسلام"
+      ],
+      "sourceEntityId": "subject.master1142.islamic",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 2,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.islamic"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.legacy.governmental_accounting",
+      "kind": "legacy",
+      "titleFa": "حسابداری دولتی",
+      "aliases": [
+        "حسابداری دولتی"
+      ],
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "legacySectionKey": "governmental_accounting",
+        "note": "این درس فقط در دفترچه‌های قدیمی همین مجموعه دیده شده و با درس حسابداری فعلی ادغام نمی‌شود."
+      },
+      "status": "legacy_booklet_section",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline",
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.accounting"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.legacy.publishing",
+      "kind": "legacy",
+      "titleFa": "اصول و مبانی نشر",
+      "aliases": [
+        "اصول و مبانی نشر"
+      ],
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "legacySectionKey": "publishing",
+        "note": "این درس فقط در دفترچه‌های قدیمی همین مجموعه دیده شده و با درس حسابداری فعلی ادغام نمی‌شود."
+      },
+      "status": "legacy_booklet_section",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline",
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.publishing"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.management_theories",
+      "kind": "subject",
+      "titleFa": "تئوری‌های مدیریت",
+      "aliases": [
+        "تئوری های مدیریت"
+      ],
+      "sourceEntityId": "subject.master1142.management_theories",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 4,
+        "questionCount": 25
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.marketing",
+      "kind": "subject",
+      "titleFa": "بازاریابی",
+      "aliases": [
+        "بازاریابی"
+      ],
+      "sourceEntityId": "subject.master1142.marketing",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 11,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.marketing"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.markets_institutions",
+      "kind": "subject",
+      "titleFa": "بازارها و نهادهای مالی",
+      "aliases": [
+        "بازارها و نهادهای مالی"
+      ],
+      "sourceEntityId": "subject.master1142.markets_institutions",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 17,
+        "questionCount": null
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.math_stats",
+      "kind": "subject",
+      "titleFa": "ریاضی و آمار",
+      "aliases": [
+        "ریاضی و آمار"
+      ],
+      "sourceEntityId": "subject.master1142.math_stats",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 3,
+        "questionCount": 20
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.operations_research",
+      "kind": "subject",
+      "titleFa": "تحقیق در عملیات",
+      "aliases": [
+        "تحقیق در عملیات",
+        "تحقیق در عملیات (بازرگانی و صنعتی)"
+      ],
+      "sourceEntityId": "subject.master1142.operations_research",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 8,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.operations"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.production",
+      "kind": "subject",
+      "titleFa": "مدیریت تولید",
+      "aliases": [
+        "مدیریت تولید"
+      ],
+      "sourceEntityId": "subject.master1142.production",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 10,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.operations"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.public_finance",
+      "kind": "subject",
+      "titleFa": "مالیه عمومی و بودجه",
+      "aliases": [
+        "مالیه عمومی و بودجه"
+      ],
+      "sourceEntityId": "subject.master1142.public_finance",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 6,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "collection.master.1142",
+      "collectionId": "collection.master.1142",
+      "familyId": "family.master-msrt",
+      "levelId": "level.master",
+      "relKey": "sanjesh/master/1142-management",
+      "examKey": "master1142",
+      "examFile": "content/exam-map/exams/sanjesh/master/1142-management/exam.json",
+      "examId": "collection.master.1142",
+      "officialCode": "1142",
+      "id": "lesson.master1142.transportation",
+      "kind": "subject",
+      "titleFa": "دانش حمل‌ونقل",
+      "aliases": [
+        "دانش حمل ونقل",
+        "دانش حمل و نقل (دریایی، زمینی و هوایی)"
+      ],
+      "sourceEntityId": "subject.master1142.transportation",
+      "parentId": "collection.master.1142",
+      "officialMeta": {
+        "officialNo": 15,
+        "questionCount": 15
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.master1142-repo-baseline"
+      ],
+      "topicGroupId": "topic.transport"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2107",
+      "collectionId": "collection.phd-msrt.2107",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2107-management-legacy",
+      "examKey": "phd2107",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2107-management-legacy/exam.json",
+      "examId": "collection.phd-msrt.2107",
+      "officialCode": "2107",
+      "id": "lesson.phd2107.s1",
+      "kind": "subject",
+      "titleFa": "روش تحقیق و آمار",
+      "aliases": [
+        "روش تحقیق و آمار"
+      ],
+      "topicGroupId": "topic.math_stats_research",
+      "sourceEntityId": "subject.phd2107.research_methods",
+      "parentId": "collection.phd-msrt.2107",
+      "officialMeta": {
+        "officialNo": 1,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "collection.phd-msrt.2107",
+      "collectionId": "collection.phd-msrt.2107",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2107-management-legacy",
+      "examKey": "phd2107",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2107-management-legacy/exam.json",
+      "examId": "collection.phd-msrt.2107",
+      "officialCode": "2107",
+      "id": "lesson.phd2107.s2",
+      "kind": "subject",
+      "titleFa": "مبانی سازمان و مدیریت",
+      "aliases": [
+        "مبانی سازمان و مدیریت"
+      ],
+      "topicGroupId": "topic.management",
+      "sourceEntityId": "subject.phd2107.organization_management",
+      "parentId": "collection.phd-msrt.2107",
+      "officialMeta": {
+        "officialNo": 2,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "collection.phd-msrt.2107",
+      "collectionId": "collection.phd-msrt.2107",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2107-management-legacy",
+      "examKey": "phd2107",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2107-management-legacy/exam.json",
+      "examId": "collection.phd-msrt.2107",
+      "officialCode": "2107",
+      "id": "lesson.phd2107.s3",
+      "kind": "subject",
+      "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "aliases": [
+        "اصول و مبانی مدیریت از دیدگاه اسلام"
+      ],
+      "topicGroupId": "topic.islamic",
+      "sourceEntityId": "subject.phd2107.islamic_management",
+      "parentId": "collection.phd-msrt.2107",
+      "officialMeta": {
+        "officialNo": 3,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b1.c1",
+      "kind": "component",
+      "titleFa": "زبان انگلیسی",
+      "aliases": [
+        "زبان انگلیسی",
+        "زبان انگلیسی عمومی",
+        "زبان انگلیسی - عمومی",
+        "زبان عمومی و تخصصی"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.1",
+      "officialMeta": {
+        "bundleOfficialNo": "1",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b2.c1",
+      "kind": "component",
+      "titleFa": "آمار و کاربرد آن در مدیریت",
+      "aliases": [
+        "آمار و کاربرد آن در مدیریت"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.2",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b2.c2",
+      "kind": "component",
+      "titleFa": "مبانی سازمان و مدیریت",
+      "aliases": [
+        "مبانی سازمان و مدیریت"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.2",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b2.c3",
+      "kind": "component",
+      "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "aliases": [
+        "اصول و مبانی مدیریت از دیدگاه اسلام"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.2",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "componentIndex": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.islamic"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b3.c1",
+      "kind": "component",
+      "titleFa": "بازاریابی و مدیریت بازار پیشرفته",
+      "aliases": [
+        "بازاریابی و مدیریت بازار پیشرفته"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.3",
+      "officialMeta": {
+        "bundleOfficialNo": "3",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.marketing"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b3.c2",
+      "kind": "component",
+      "titleFa": "مدیریت استراتژیک پیشرفته",
+      "aliases": [
+        "مدیریت استراتژیک پیشرفته"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.3",
+      "officialMeta": {
+        "bundleOfficialNo": "3",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b4.c1",
+      "kind": "component",
+      "titleFa": "نظریه‌ها و مبانی مدیریت دولتی",
+      "aliases": [
+        "نظریه ها و مبانی مدیریت دولتی"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.4",
+      "officialMeta": {
+        "bundleOfficialNo": "4",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b4.c2",
+      "kind": "component",
+      "titleFa": "نظریه‌ها و مبانی خط‌مشی‌گذاری دولتی",
+      "aliases": [
+        "نظریه ها و مبانی خط مشی گذاری دولتی"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.4",
+      "officialMeta": {
+        "bundleOfficialNo": "4",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b5.c1",
+      "kind": "component",
+      "titleFa": "تحقیق در عملیات پیشرفته",
+      "aliases": [
+        "تحقیق در عملیات پیشرفته"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.5",
+      "officialMeta": {
+        "bundleOfficialNo": "5",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.operations"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b5.c2",
+      "kind": "component",
+      "titleFa": "مدیریت تولید و عملیات پیشرفته",
+      "aliases": [
+        "مدیریت تولید و عملیات پیشرفته"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.5",
+      "officialMeta": {
+        "bundleOfficialNo": "5",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.operations"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b6.c1",
+      "kind": "component",
+      "titleFa": "سیستم‌های اطلاعات مدیریت پیشرفته",
+      "aliases": [
+        "سیستم های اطلاعات مدیریت پیشرفته"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.6",
+      "officialMeta": {
+        "bundleOfficialNo": "6",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b6.c2",
+      "kind": "component",
+      "titleFa": "مدیریت دانش",
+      "aliases": [
+        "مدیریت دانش"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.6",
+      "officialMeta": {
+        "bundleOfficialNo": "6",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b7.c1",
+      "kind": "component",
+      "titleFa": "نظریه‌های کارآفرینی",
+      "aliases": [
+        "نظریه های کارآفرینی"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.7",
+      "officialMeta": {
+        "bundleOfficialNo": "7",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.entrepreneurship"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b7.c2",
+      "kind": "component",
+      "titleFa": "تئوری‌های نوآوری",
+      "aliases": [
+        "تئوری های نوآوری",
+        "توری های نوآوری"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.7",
+      "officialMeta": {
+        "bundleOfficialNo": "7",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.entrepreneurship"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b7.c3",
+      "kind": "component",
+      "titleFa": "مدیریت استراتژیک پیشرفته",
+      "aliases": [
+        "مدیریت استراتژیک پیشرفته"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.7",
+      "officialMeta": {
+        "bundleOfficialNo": "7",
+        "componentIndex": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b8.c1",
+      "kind": "component",
+      "titleFa": "ریسک و مدیریت سرمایه‌گذاری",
+      "aliases": [
+        "ریسک و مدیریت سرمایه گذاری"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.8",
+      "officialMeta": {
+        "bundleOfficialNo": "8",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b8.c2",
+      "kind": "component",
+      "titleFa": "بازارها و نهادهای مالی",
+      "aliases": [
+        "بازارها و نهادهای مالی"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.8",
+      "officialMeta": {
+        "bundleOfficialNo": "8",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b9.c1",
+      "kind": "component",
+      "titleFa": "مدیریت ارتباط و رفتار سازمانی",
+      "aliases": [
+        "مدیریت ارتباط و رفتار سازمانی"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.9",
+      "officialMeta": {
+        "bundleOfficialNo": "9",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.b9.c2",
+      "kind": "component",
+      "titleFa": "مدیریت استراتژیک",
+      "aliases": [
+        "مدیریت استراتژیک"
+      ],
+      "parentLessonId": "lesson.phd2162.bundle.9",
+      "officialMeta": {
+        "bundleOfficialNo": "9",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.1",
+      "kind": "bundle",
+      "titleFa": "زبان انگلیسی",
+      "aliases": [
+        "زبان انگلیسی"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b1.c1"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "1",
+        "components": [
+          "زبان انگلیسی"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.2",
+      "kind": "bundle",
+      "titleFa": "مجموعه دروس کارشناسی",
+      "aliases": [
+        "مجموعه دروس کارشناسی",
+        "آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام",
+        "آمار و کاربرد آن در مدیریت، مبانی سازمان و مدیریت، اصول و مبانی مدیریت از دیدگاه اسلام"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b2.c1",
+        "lesson.phd2162.b2.c2",
+        "lesson.phd2162.b2.c3"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "components": [
+          "آمار و کاربرد آن در مدیریت",
+          "مبانی سازمان و مدیریت",
+          "اصول و مبانی مدیریت از دیدگاه اسلام"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table",
+        "ev.phd1405-booklet-p24-25"
+      ],
+      "topicGroupId": "topic.mixed_bundles"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.3",
+      "kind": "bundle",
+      "titleFa": "بازاریابی و مدیریت بازار پیشرفته و مدیریت استراتژیک پیشرفته",
+      "aliases": [
+        "بازاریابی و مدیریت بازار پیشرفته و مدیریت استراتژیک پیشرفته",
+        "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
+        "بازاریابی و مدیریت بازار پیشرفته، مدیریت استراتژیک پیشرفته"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b3.c1",
+        "lesson.phd2162.b3.c2"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "3",
+        "components": [
+          "بازاریابی و مدیریت بازار پیشرفته",
+          "مدیریت استراتژیک پیشرفته"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.mixed_bundles"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.4",
+      "kind": "bundle",
+      "titleFa": "نظریه‌ها و مبانی مدیریت دولتی و خط‌مشی‌گذاری دولتی",
+      "aliases": [
+        "نظریه ها و مبانی مدیریت دولتی و خط مشی گذاری دولتی",
+        "نظریه ها و مبانی مدیریت دولتی - نظریه ها و مبانی خط مشی گذاری دولتی",
+        "نظریه ها و مبانی مدیریت دولتی، نظریه ها و مبانی خط مشی گذاری دولتی"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b4.c1",
+        "lesson.phd2162.b4.c2"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "4",
+        "components": [
+          "نظریه‌ها و مبانی مدیریت دولتی",
+          "نظریه‌ها و مبانی خط‌مشی‌گذاری دولتی"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.5",
+      "kind": "bundle",
+      "titleFa": "تحقیق در عملیات پیشرفته و مدیریت تولید و عملیات پیشرفته",
+      "aliases": [
+        "تحقیق در عملیات پیشرفته و مدیریت تولید و عملیات پیشرفته",
+        "تحقیق در عملیات پیشرفته - مدیریت تولید و عملیات پیشرفته",
+        "تحقیق در عملیات پیشرفته، مدیریت تولید و عملیات پیشرفته"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b5.c1",
+        "lesson.phd2162.b5.c2"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "5",
+        "components": [
+          "تحقیق در عملیات پیشرفته",
+          "مدیریت تولید و عملیات پیشرفته"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.operations"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.6",
+      "kind": "bundle",
+      "titleFa": "سیستم‌های اطلاعات مدیریت پیشرفته",
+      "aliases": [
+        "سیستم های اطلاعات مدیریت پیشرفته",
+        "سیستم های اطلاعات مدیریت پیشرفته - مدیریت دانش",
+        "سیستم های اطلاعات مدیریت پیشرفته، مدیریت دانش"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b6.c1",
+        "lesson.phd2162.b6.c2"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "6",
+        "components": [
+          "سیستم‌های اطلاعات مدیریت پیشرفته",
+          "مدیریت دانش"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.it_knowledge"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.7",
+      "kind": "bundle",
+      "titleFa": "نظریه‌های کارآفرینی، نظریه‌های نوآوری و مدیریت استراتژیک پیشرفته",
+      "aliases": [
+        "نظریه های کارآفرینی، نظریه های نوآوری و مدیریت استراتژیک پیشرفته",
+        "نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته",
+        "نظریه های کارآفرینی، تئوری های نوآوری، مدیریت استراتژیک پیشرفته"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b7.c1",
+        "lesson.phd2162.b7.c2",
+        "lesson.phd2162.b7.c3"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "7",
+        "components": [
+          "نظریه‌های کارآفرینی",
+          "تئوری‌های نوآوری",
+          "مدیریت استراتژیک پیشرفته"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.mixed_bundles"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.8",
+      "kind": "bundle",
+      "titleFa": "ریسک و مدیریت سرمایه‌گذاری و بازارها و نهادهای مالی",
+      "aliases": [
+        "ریسک و مدیریت سرمایه گذاری و بازارها و نهادهای مالی",
+        "ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی",
+        "ریسک و مدیریت سرمایه گذاری، بازارها و نهادهای مالی"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b8.c1",
+        "lesson.phd2162.b8.c2"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "8",
+        "components": [
+          "ریسک و مدیریت سرمایه‌گذاری",
+          "بازارها و نهادهای مالی"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.finance"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.bundle.9",
+      "kind": "bundle",
+      "titleFa": "مدیریت ارتباط و رفتار سازمانی و مدیریت استراتژیک",
+      "aliases": [
+        "مدیریت ارتباط و رفتار سازمانی و مدیریت استراتژیک",
+        "مدیریت ارتباط و رفتار سازمانی - مدیریت استراتژیک",
+        "مدیریت ارتباط و رفتار سازمانی، مدیریت استراتژیک"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.b9.c1",
+        "lesson.phd2162.b9.c2"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "bundleOfficialNo": "9",
+        "components": [
+          "مدیریت ارتباط و رفتار سازمانی",
+          "مدیریت استراتژیک"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.legacy.aptitude",
+      "kind": "bundle",
+      "titleFa": "استعداد تحصیلی (حذف‌شده از ۱۴۰۵)",
+      "aliases": [
+        "استعداد تحصیلی (حذف شده از ۱۴۰۵)",
+        "استعداد تحصیلی"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2162.legacy.aptitude.reading",
+        "lesson.phd2162.legacy.aptitude.quantitative",
+        "lesson.phd2162.legacy.aptitude.analytical",
+        "lesson.phd2162.legacy.aptitude.logical"
+      ],
+      "parentId": "collection.phd-msrt.2162",
+      "officialMeta": {
+        "note": "بخش‌های دفترچهٔ استعداد تحصیلی ۱۴۰۳ و ۱۴۰۴؛ از آزمون ۱۴۰۵ از مواد امتحانی حذف شده است."
+      },
+      "status": "historical_booklet_section",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx",
+        "ev.phd1405-booklet-p24-25"
+      ],
+      "topicGroupId": "topic.aptitude"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.legacy.aptitude.analytical",
+      "kind": "component",
+      "titleFa": "توانایی تحلیلی",
+      "aliases": [
+        "توانایی تحلیلی"
+      ],
+      "parentLessonId": "lesson.phd2162.legacy.aptitude",
+      "officialMeta": {
+        "note": "بخش رسمی دفترچهٔ استعداد تحصیلی ۱۴۰۳ و ۱۴۰۴؛ از آزمون ۱۴۰۵ از مواد امتحانی حذف شده است."
+      },
+      "status": "historical_booklet_section",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx",
+        "ev.phd1405-booklet-p24-25"
+      ],
+      "topicGroupId": "topic.aptitude"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.legacy.aptitude.logical",
+      "kind": "component",
+      "titleFa": "استعداد منطقی",
+      "aliases": [
+        "استعداد منطقی",
+        "الف: استعداد منطقی"
+      ],
+      "parentLessonId": "lesson.phd2162.legacy.aptitude",
+      "officialMeta": {
+        "note": "بخش رسمی دفترچهٔ استعداد تحصیلی ۱۴۰۳ و ۱۴۰۴؛ از آزمون ۱۴۰۵ از مواد امتحانی حذف شده است."
+      },
+      "status": "historical_booklet_section",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx",
+        "ev.phd1405-booklet-p24-25"
+      ],
+      "topicGroupId": "topic.aptitude"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.legacy.aptitude.quantitative",
+      "kind": "component",
+      "titleFa": "استعداد کمی و ریاضیاتی",
+      "aliases": [
+        "استعداد کمی و ریاضیاتی"
+      ],
+      "parentLessonId": "lesson.phd2162.legacy.aptitude",
+      "officialMeta": {
+        "note": "بخش رسمی دفترچهٔ استعداد تحصیلی ۱۴۰۳ و ۱۴۰۴؛ از آزمون ۱۴۰۵ از مواد امتحانی حذف شده است."
+      },
+      "status": "historical_booklet_section",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx",
+        "ev.phd1405-booklet-p24-25"
+      ],
+      "topicGroupId": "topic.aptitude"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2162",
+      "collectionId": "collection.phd-msrt.2162",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2162-management",
+      "examKey": "phd2162",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2162-management/exam.json",
+      "examId": "collection.phd-msrt.2162",
+      "officialCode": "2162",
+      "id": "lesson.phd2162.legacy.aptitude.reading",
+      "kind": "component",
+      "titleFa": "درک مطلب",
+      "aliases": [
+        "درک مطلب"
+      ],
+      "parentLessonId": "lesson.phd2162.legacy.aptitude",
+      "officialMeta": {
+        "note": "بخش رسمی دفترچهٔ استعداد تحصیلی ۱۴۰۳ و ۱۴۰۴؛ از آزمون ۱۴۰۵ از مواد امتحانی حذف شده است."
+      },
+      "status": "historical_booklet_section",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx",
+        "ev.phd1405-booklet-p24-25"
+      ],
+      "topicGroupId": "topic.aptitude"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2169",
+      "collectionId": "collection.phd-msrt.2169",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "examKey": "phd2169",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2169-entrepreneurship-tech/exam.json",
+      "examId": "collection.phd-msrt.2169",
+      "officialCode": "2169",
+      "id": "lesson.phd2169.booklet.1",
+      "kind": "booklet_derived",
+      "titleFa": "آمار و کاربرد آن در مدیریت",
+      "aliases": [
+        "آمار و کاربرد آن در مدیریت"
+      ],
+      "officialMeta": {
+        "derivedFromBookletSections": true,
+        "note": "عنوان درس از سربرگ‌های بخش دفترچه‌های Word رسمی همان سال‌ها استخراج شده و ساختار رسمی جاری مجموعه در دسترس نیست."
+      },
+      "status": "booklet_derived",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2169",
+      "collectionId": "collection.phd-msrt.2169",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "examKey": "phd2169",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2169-entrepreneurship-tech/exam.json",
+      "examId": "collection.phd-msrt.2169",
+      "officialCode": "2169",
+      "id": "lesson.phd2169.booklet.2",
+      "kind": "booklet_derived",
+      "titleFa": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "aliases": [
+        "اصول و مبانی مدیریت از دیدگاه اسلام"
+      ],
+      "officialMeta": {
+        "derivedFromBookletSections": true,
+        "note": "عنوان درس از سربرگ‌های بخش دفترچه‌های Word رسمی همان سال‌ها استخراج شده و ساختار رسمی جاری مجموعه در دسترس نیست."
+      },
+      "status": "booklet_derived",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.islamic"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2169",
+      "collectionId": "collection.phd-msrt.2169",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "examKey": "phd2169",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2169-entrepreneurship-tech/exam.json",
+      "examId": "collection.phd-msrt.2169",
+      "officialCode": "2169",
+      "id": "lesson.phd2169.booklet.3",
+      "kind": "booklet_derived",
+      "titleFa": "تئوری های نوآوری",
+      "aliases": [
+        "تئوری های نوآوری"
+      ],
+      "officialMeta": {
+        "derivedFromBookletSections": true,
+        "note": "عنوان درس از سربرگ‌های بخش دفترچه‌های Word رسمی همان سال‌ها استخراج شده و ساختار رسمی جاری مجموعه در دسترس نیست."
+      },
+      "status": "booklet_derived",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.entrepreneurship"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2169",
+      "collectionId": "collection.phd-msrt.2169",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "examKey": "phd2169",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2169-entrepreneurship-tech/exam.json",
+      "examId": "collection.phd-msrt.2169",
+      "officialCode": "2169",
+      "id": "lesson.phd2169.booklet.4",
+      "kind": "booklet_derived",
+      "titleFa": "مبانی سازمان و مدیریت",
+      "aliases": [
+        "مبانی سازمان و مدیریت"
+      ],
+      "officialMeta": {
+        "derivedFromBookletSections": true,
+        "note": "عنوان درس از سربرگ‌های بخش دفترچه‌های Word رسمی همان سال‌ها استخراج شده و ساختار رسمی جاری مجموعه در دسترس نیست."
+      },
+      "status": "booklet_derived",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2169",
+      "collectionId": "collection.phd-msrt.2169",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "examKey": "phd2169",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2169-entrepreneurship-tech/exam.json",
+      "examId": "collection.phd-msrt.2169",
+      "officialCode": "2169",
+      "id": "lesson.phd2169.booklet.5",
+      "kind": "booklet_derived",
+      "titleFa": "مدیریت استراتژیک پیشرفته",
+      "aliases": [
+        "مدیریت استراتژیک پیشرفته"
+      ],
+      "officialMeta": {
+        "derivedFromBookletSections": true,
+        "note": "عنوان درس از سربرگ‌های بخش دفترچه‌های Word رسمی همان سال‌ها استخراج شده و ساختار رسمی جاری مجموعه در دسترس نیست."
+      },
+      "status": "booklet_derived",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.management"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2169",
+      "collectionId": "collection.phd-msrt.2169",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "examKey": "phd2169",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2169-entrepreneurship-tech/exam.json",
+      "examId": "collection.phd-msrt.2169",
+      "officialCode": "2169",
+      "id": "lesson.phd2169.booklet.6",
+      "kind": "booklet_derived",
+      "titleFa": "نظریه های کارآفرینی",
+      "aliases": [
+        "نظریه های کارآفرینی"
+      ],
+      "officialMeta": {
+        "derivedFromBookletSections": true,
+        "note": "عنوان درس از سربرگ‌های بخش دفترچه‌های Word رسمی همان سال‌ها استخراج شده و ساختار رسمی جاری مجموعه در دسترس نیست."
+      },
+      "status": "booklet_derived",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ],
+      "topicGroupId": "topic.entrepreneurship"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2170",
+      "collectionId": "collection.phd-msrt.2170",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2170-tourism",
+      "examKey": "phd2170",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2170-tourism/exam.json",
+      "examId": "collection.phd-msrt.2170",
+      "officialCode": "2170",
+      "id": "lesson.phd2170.b1.c1",
+      "kind": "component",
+      "titleFa": "زبان انگلیسی",
+      "aliases": [
+        "زبان انگلیسی",
+        "زبان انگلیسی عمومی",
+        "زبان انگلیسی - عمومی",
+        "زبان عمومی و تخصصی"
+      ],
+      "parentLessonId": "lesson.phd2170.bundle.1",
+      "officialMeta": {
+        "bundleOfficialNo": "1",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2170",
+      "collectionId": "collection.phd-msrt.2170",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2170-tourism",
+      "examKey": "phd2170",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2170-tourism/exam.json",
+      "examId": "collection.phd-msrt.2170",
+      "officialCode": "2170",
+      "id": "lesson.phd2170.b2.c1",
+      "kind": "component",
+      "titleFa": "روش تحقیق و آمار",
+      "aliases": [
+        "روش تحقیق و آمار"
+      ],
+      "parentLessonId": "lesson.phd2170.bundle.2",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "componentIndex": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2170",
+      "collectionId": "collection.phd-msrt.2170",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2170-tourism",
+      "examKey": "phd2170",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2170-tourism/exam.json",
+      "examId": "collection.phd-msrt.2170",
+      "officialCode": "2170",
+      "id": "lesson.phd2170.b2.c2",
+      "kind": "component",
+      "titleFa": "اصول و مبانی خط‌مشی‌گذاری در گردشگری",
+      "aliases": [
+        "اصول و مبانی خط مشی گذاری در گردشگری"
+      ],
+      "parentLessonId": "lesson.phd2170.bundle.2",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "componentIndex": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.tourism"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2170",
+      "collectionId": "collection.phd-msrt.2170",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2170-tourism",
+      "examKey": "phd2170",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2170-tourism/exam.json",
+      "examId": "collection.phd-msrt.2170",
+      "officialCode": "2170",
+      "id": "lesson.phd2170.b2.c3",
+      "kind": "component",
+      "titleFa": "برنامه‌ریزی و توسعه و مدیریت گردشگری",
+      "aliases": [
+        "برنامه ریزی و توسعه و مدیریت گردشگری",
+        "برنامه ریزی توسعه و مدیریت گردشگری"
+      ],
+      "parentLessonId": "lesson.phd2170.bundle.2",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "componentIndex": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.tourism"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2170",
+      "collectionId": "collection.phd-msrt.2170",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2170-tourism",
+      "examKey": "phd2170",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2170-tourism/exam.json",
+      "examId": "collection.phd-msrt.2170",
+      "officialCode": "2170",
+      "id": "lesson.phd2170.bundle.1",
+      "kind": "bundle",
+      "titleFa": "زبان انگلیسی",
+      "aliases": [
+        "زبان انگلیسی"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2170.b1.c1"
+      ],
+      "parentId": "collection.phd-msrt.2170",
+      "officialMeta": {
+        "bundleOfficialNo": "1",
+        "components": [
+          "زبان انگلیسی"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "collection.phd-msrt.2170",
+      "collectionId": "collection.phd-msrt.2170",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/2170-tourism",
+      "examKey": "phd2170",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/2170-tourism/exam.json",
+      "examId": "collection.phd-msrt.2170",
+      "officialCode": "2170",
+      "id": "lesson.phd2170.bundle.2",
+      "kind": "bundle",
+      "titleFa": "دروس تخصصی گردشگری",
+      "aliases": [
+        "دروس تخصصی گردشگری",
+        "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی و توسعه و مدیریت گردشگری",
+        "روش تحقیق و آمار، اصول و مبانی خط مشی گذاری در گردشگری، برنامه ریزی و توسعه و مدیریت گردشگری"
+      ],
+      "componentLessonIds": [
+        "lesson.phd2170.b2.c1",
+        "lesson.phd2170.b2.c2",
+        "lesson.phd2170.b2.c3"
+      ],
+      "parentId": "collection.phd-msrt.2170",
+      "officialMeta": {
+        "bundleOfficialNo": "2",
+        "components": [
+          "روش تحقیق و آمار",
+          "اصول و مبانی خط‌مشی‌گذاری در گردشگری",
+          "برنامه‌ریزی و توسعه و مدیریت گردشگری"
+        ]
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.phd1406-collections-table"
+      ],
+      "topicGroupId": "topic.mixed_bundles"
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "id": "lesson.phdEnglish.s1",
+      "kind": "subject",
+      "titleFa": "گرامر",
+      "aliases": [
+        "گرامر",
+        "Grammar"
+      ],
+      "topicGroupId": "topic.english",
+      "sourceEntityId": "subject.phdEnglish.grammar",
+      "parentId": "collection.phd-msrt.english-general",
+      "officialMeta": {
+        "officialNo": 1,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "id": "lesson.phdEnglish.s2",
+      "kind": "subject",
+      "titleFa": "واژگان",
+      "aliases": [
+        "واژگان",
+        "Vocabulary"
+      ],
+      "topicGroupId": "topic.english",
+      "sourceEntityId": "subject.phdEnglish.vocabulary",
+      "parentId": "collection.phd-msrt.english-general",
+      "officialMeta": {
+        "officialNo": 2,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "collection.phd-msrt.english-general",
+      "collectionId": "collection.phd-msrt.english-general",
+      "familyId": "family.phd-msrt",
+      "levelId": "level.doctorate",
+      "relKey": "sanjesh/doctorate/english-general",
+      "examKey": "phdEnglish",
+      "examFile": "content/exam-map/exams/sanjesh/doctorate/english-general/exam.json",
+      "examId": "collection.phd-msrt.english-general",
+      "officialCode": "ENG",
+      "id": "lesson.phdEnglish.s3",
+      "kind": "subject",
+      "titleFa": "درک مطلب",
+      "aliases": [
+        "درک مطلب",
+        "Reading Comprehension"
+      ],
+      "topicGroupId": "topic.english",
+      "sourceEntityId": "subject.phdEnglish.reading_comprehension",
+      "parentId": "collection.phd-msrt.english-general",
+      "officialMeta": {
+        "officialNo": 3,
+        "coefficient": null
+      },
+      "status": "historical_official",
+      "evidenceIds": [
+        "ev.exam-section-ranges-docx"
+      ]
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.art.s1",
+      "kind": "subject",
+      "titleFa": "درک عمومی هنر",
+      "aliases": [
+        "درک عمومی هنر"
+      ],
+      "parentId": "group.sarasi.art",
+      "officialMeta": {
+        "groupTitleFa": "هنر",
+        "groupKind": "floating",
+        "officialNo": 1,
+        "coefficient": 12
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.art"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.art.s2",
+      "kind": "subject",
+      "titleFa": "درک عمومی ریاضی و فیزیک",
+      "aliases": [
+        "درک عمومی ریاضی و فیزیک"
+      ],
+      "parentId": "group.sarasi.art",
+      "officialMeta": {
+        "groupTitleFa": "هنر",
+        "groupKind": "floating",
+        "officialNo": 2,
+        "coefficient": 5
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.art.s3",
+      "kind": "subject",
+      "titleFa": "خلاقیت تصویری و تجسمی",
+      "aliases": [
+        "خلاقیت تصویری و تجسمی"
+      ],
+      "parentId": "group.sarasi.art",
+      "officialMeta": {
+        "groupTitleFa": "هنر",
+        "groupKind": "floating",
+        "officialNo": 3,
+        "coefficient": 3
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.art"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s1",
+      "kind": "subject",
+      "titleFa": "ریاضی",
+      "aliases": [
+        "ریاضی"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 1,
+        "coefficient": 6
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s2",
+      "kind": "subject",
+      "titleFa": "زبان و ادبیات فارسی (تخصصی)",
+      "aliases": [
+        "زبان و ادبیات فارسی (تخصصی)"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 2,
+        "coefficient": 8
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.languages"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s3",
+      "kind": "subject",
+      "titleFa": "زبان عربی (تخصصی)",
+      "aliases": [
+        "زبان عربی (تخصصی)"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 3,
+        "coefficient": 5
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.languages"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s4",
+      "kind": "subject",
+      "titleFa": "علوم اجتماعی",
+      "aliases": [
+        "علوم اجتماعی"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 4,
+        "coefficient": 5
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.social_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s5",
+      "kind": "subject",
+      "titleFa": "تاریخ و جغرافیا",
+      "aliases": [
+        "تاریخ و جغرافیا"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 5,
+        "coefficient": 5
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.social_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s6",
+      "kind": "subject",
+      "titleFa": "فلسفه و منطق",
+      "aliases": [
+        "فلسفه و منطق"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 6,
+        "coefficient": 5
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.social_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s7",
+      "kind": "subject",
+      "titleFa": "روان‌شناسی",
+      "aliases": [
+        "روان شناسی"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 7,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.social_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.humanities.s8",
+      "kind": "subject",
+      "titleFa": "اقتصاد",
+      "aliases": [
+        "اقتصاد"
+      ],
+      "parentId": "group.sarasi.humanities",
+      "officialMeta": {
+        "groupTitleFa": "علوم انسانی",
+        "groupKind": "main",
+        "officialNo": 8,
+        "coefficient": 2
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.economics"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.languages.s1",
+      "kind": "subject",
+      "titleFa": "زبان تخصصی",
+      "aliases": [
+        "زبان تخصصی",
+        "انگلیسی/آلمانی/فرانسه/روسی/ایتالیایی؛ داوطلب یکی را انتخاب می کند"
+      ],
+      "parentId": "group.sarasi.languages",
+      "officialMeta": {
+        "groupTitleFa": "زبان‌های خارجی",
+        "groupKind": "floating",
+        "officialNo": 1,
+        "coefficient": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.english"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.math.s1",
+      "kind": "subject",
+      "titleFa": "ریاضیات",
+      "aliases": [
+        "ریاضیات"
+      ],
+      "parentId": "group.sarasi.math",
+      "officialMeta": {
+        "groupTitleFa": "علوم ریاضی و فنی",
+        "groupKind": "main",
+        "officialNo": 1,
+        "coefficient": 12
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.math.s2",
+      "kind": "subject",
+      "titleFa": "فیزیک",
+      "aliases": [
+        "فیزیک"
+      ],
+      "parentId": "group.sarasi.math",
+      "officialMeta": {
+        "groupTitleFa": "علوم ریاضی و فنی",
+        "groupKind": "main",
+        "officialNo": 2,
+        "coefficient": 9
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.basic_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.math.s3",
+      "kind": "subject",
+      "titleFa": "شیمی",
+      "aliases": [
+        "شیمی"
+      ],
+      "parentId": "group.sarasi.math",
+      "officialMeta": {
+        "groupTitleFa": "علوم ریاضی و فنی",
+        "groupKind": "main",
+        "officialNo": 3,
+        "coefficient": 7
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.basic_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.science.s1",
+      "kind": "subject",
+      "titleFa": "زیست‌شناسی",
+      "aliases": [
+        "زیست شناسی"
+      ],
+      "parentId": "group.sarasi.science",
+      "officialMeta": {
+        "groupTitleFa": "علوم تجربی",
+        "groupKind": "main",
+        "officialNo": 1,
+        "coefficient": 12
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.basic_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.science.s2",
+      "kind": "subject",
+      "titleFa": "شیمی",
+      "aliases": [
+        "شیمی"
+      ],
+      "parentId": "group.sarasi.science",
+      "officialMeta": {
+        "groupTitleFa": "علوم تجربی",
+        "groupKind": "main",
+        "officialNo": 2,
+        "coefficient": 9
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.basic_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.science.s3",
+      "kind": "subject",
+      "titleFa": "فیزیک",
+      "aliases": [
+        "فیزیک"
+      ],
+      "parentId": "group.sarasi.science",
+      "officialMeta": {
+        "groupTitleFa": "علوم تجربی",
+        "groupKind": "main",
+        "officialNo": 3,
+        "coefficient": 7
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.basic_sciences"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.science.s4",
+      "kind": "subject",
+      "titleFa": "ریاضی",
+      "aliases": [
+        "ریاضی"
+      ],
+      "parentId": "group.sarasi.science",
+      "officialMeta": {
+        "groupTitleFa": "علوم تجربی",
+        "groupKind": "main",
+        "officialNo": 4,
+        "coefficient": 7
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.math_stats_research"
+    },
+    {
+      "scopeId": "exam.sanjesh.sarasi.1404",
+      "collectionId": null,
+      "familyId": "family.sarasi-bachelor",
+      "levelId": "level.bachelor",
+      "relKey": "sanjesh/bachelor/sarasi-1404",
+      "examKey": "sarasi1404",
+      "examFile": "content/exam-map/exams/sanjesh/bachelor/sarasi-1404/exam.json",
+      "examId": "exam.sanjesh.sarasi.1404",
+      "officialCode": null,
+      "id": "lesson.sarasi1404.science.s5",
+      "kind": "subject",
+      "titleFa": "زمین‌شناسی",
+      "aliases": [
+        "زمین شناسی"
+      ],
+      "parentId": "group.sarasi.science",
+      "officialMeta": {
+        "groupTitleFa": "علوم تجربی",
+        "groupKind": "main",
+        "officialNo": 5,
+        "coefficient": 1
+      },
+      "status": "official_verified",
+      "evidenceIds": [
+        "ev.sarasi1404-booklet"
+      ],
+      "topicGroupId": "topic.basic_sciences"
+    }
+  ]
+}

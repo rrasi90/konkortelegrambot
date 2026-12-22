@@ -6,12 +6,21 @@
   "officialCode": "2169",
   "titleFa": "دکتری کارآفرینی، آینده‌پژوهی و مدیریت فناوری (دادهٔ بانک مخزن)",
   "status": "supported_inference",
-  "evidenceIds": ["ev.phd1405-booklet-p24-25"],
+  "evidenceIds": [
+    "ev.phd1405-booklet-p24-25"
+  ],
   "note": "رکوردهای این کد در بانک سؤال مخزن (۳۹۴ رکورد، سال‌های ۱۳۹۶ تا ۱۴۰۲) از دفترچه‌های Word رسمی مالک آمده‌اند؛ ساختار رسمی فعلی این کد در دفترچهٔ ۱۴۰۵ در این اجرا بازیابی نشد. از ۱۴۰۴ به بعد عناوین این حوزه زیر مجموعهٔ ۲۱۶۲ (ترکیب ۶) معرفی می‌شوند؛ این نگاشت نیازمند تأیید دفترچهٔ سال مربوط است و مجازبودن داوطلب تلقی نمی‌شود.",
   "questionBank": {
     "source": "apps/worker/src/data/canonical-question-registry.json",
-    "records2169": 394,
-    "manifest": "question-manifest.json"
+    "records2169": 550,
+    "manifest": "question-manifest.json",
+    "registrySelector": {
+      "examLevel": "doctorate",
+      "questionIdPrefix": "q.phd2169",
+      "evidenceId": "ev.exam-section-ranges-docx",
+      "rationale": "شناسهٔ canonical همهٔ سؤال‌های تاریخی این کد با q.phd2169 شروع می‌شود؛ ۱۵۶ رکورد examSetCode خالی دارند و با فیلتر ستون از قلم می‌افتادند. این نگاشت هویت تاریخی را حفظ می‌کند و جاری‌بودن کد را ادعا نمی‌کند."
+    },
+    "mappingStatus": "historical_registry_mapping"
   },
   "unresolved": [
     "وضعیت رسمی کد ۲۱۶۹ در دفترچه‌های ۱۴۰۳ به بعد مستند نشده است.",

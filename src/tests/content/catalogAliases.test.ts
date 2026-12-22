@@ -7,6 +7,7 @@ import {
   isKnownCatalogMajorId,
   resolveCatalogMajorId,
 } from '../../data/catalog';
+import { getExamMapScope, getScopeLessons, resolveExamMapScopeId } from '../../data/examMapCatalog';
 
 describe('catalog aliases & mapping layer', () => {
   it('maps legacy profile IDs explicitly to canonical catalog IDs', () => {
@@ -51,5 +52,27 @@ describe('catalog aliases & mapping layer', () => {
     const ids = combined.map((s) => s.id);
     expect(ids.length).toBe(new Set(ids).size);
     expect(ids.length).toBeGreaterThanOrEqual(getSubjectsForMajor('phd_all').length);
+  });
+
+  it('دکتری گردشگری ۲۱۷۰ به درس‌های خودش و مجموعهٔ مستقل نقشهٔ آزمون وصل است', () => {
+    const subjectIds = getSubjectsForMajor('phd_tourism_management').map((s) => s.id);
+    expect(subjectIds).toEqual(
+      expect.arrayContaining(['tourism_policy', 'tourism_planning_management']),
+    );
+    expect(subjectIds).not.toContain('management_theories');
+
+    const scopeId = resolveExamMapScopeId('phd_tourism_management', 'phd');
+    expect(scopeId).toBe('collection.phd-msrt.2170');
+    expect(getExamMapScope(scopeId)?.officialCode).toBe('2170');
+    const scopeLessons = getScopeLessons(scopeId);
+    expect(scopeLessons.length).toBeGreaterThan(0);
+    expect(scopeLessons.filter((lesson) => lesson.kind === 'component').map((lesson) => lesson.titleFa)).toEqual(
+      expect.arrayContaining([
+        'روش تحقیق و آمار',
+        'اصول و مبانی خط‌مشی‌گذاری در گردشگری',
+        expect.stringContaining('برنامه‌ریزی'),
+      ]),
+    );
+    expect(getExamMapScope(scopeId)?.questionCount).toBe(760);
   });
 });

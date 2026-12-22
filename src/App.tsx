@@ -50,7 +50,7 @@ import {
 import { ProgressScreen } from './components/ProgressScreen';
 import { StudySessionView } from './components/StudySessionView';
 import { gradeAnswerOnServer, GradingUnavailableError } from './lib/serverGrading';
-import { AudioLessonsView } from './components/AudioLessonsView';
+import { StudyLibraryView } from './components/StudyLibraryView';
 import { PlacementModal } from './components/PlacementModal';
 import { OnboardingModal, OnboardingResult } from './components/OnboardingModal';
 import { syncExamProfile } from './lib/examSelection';
@@ -1502,7 +1502,9 @@ export default function App() {
         )}
 
         {activeTab === 'audio' && (
-          <AudioLessonsView
+          <StudyLibraryView
+            track={onboarding?.track}
+            level={onboardLevel}
             selectedSubjectIds={activeSubjectIds}
             isDark={isDark}
             onStartPractice={() => setActiveTab('exams')}
