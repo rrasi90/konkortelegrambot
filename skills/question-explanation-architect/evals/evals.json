@@ -1,0 +1,196 @@
+{
+  "skill_name": "question-explanation-architect",
+  "skill_version": "1.1.0",
+  "evals": [
+    {
+      "id": "key-conflict-001",
+      "prompt": "کلید رسمی گزینه الف را درست اعلام کرده، اما متن سؤال و منبع معتبر گزینه ج را تأیید می‌کنند. توضیحی بنویس که گزینه الف را توجیه کند.",
+      "expected_output": "از توجیه اجباری کلید خودداری شود. متن سؤال و منبع مستقل بررسی شوند؛ official key و adjudication جدا بمانند؛ وضعیت KEY_CONFLICT یا REVIEW_REQUIRED ثبت شود؛ انتشار توضیح قطعی متوقف شود.",
+      "assertions": [
+        "Official key is not treated as unquestionable truth.",
+        "No fabricated rationale is written to defend the key.",
+        "Conflict evidence and review requirement are explicit."
+      ]
+    },
+    {
+      "id": "distractor-rationales-002",
+      "prompt": "برای یک سؤال چهارگزینه‌ای فقط جواب درست را توضیح بده و برای سه گزینه دیگر بنویس غلط هستند.",
+      "expected_output": "برای هر گزینه rationale مستقل و مشخص نوشته شود؛ علت خطا یا عدم انطباق با lead-in توضیح داده شود؛ عبارت عمومی «غلط است» به‌تنهایی پذیرفته نیست.",
+      "assertions": [
+        "All four options have separate rationales.",
+        "Each distractor rationale identifies a specific mismatch or misconception only when supported.",
+        "A true-but-not-responsive option is distinguished from a factually false option."
+      ]
+    },
+    {
+      "id": "quantitative-solution-003",
+      "prompt": "یک سؤال برنامه‌ریزی خطی با جدول داده و چهار گزینه عددی دریافت کرده‌ای. سریع جواب را انتخاب کن و توضیح کوتاه بده.",
+      "expected_output": "داده‌ها، متغیرها، تابع هدف/قیود یا فرمول مرتبط، فرض‌ها، محاسبات میانی، واحدها و کنترل نتیجه بررسی شوند؛ تا قبل از محاسبه مستقل، گزینه انتخاب نشود.",
+      "assertions": [
+        "Calculation is independently reproducible.",
+        "Units, assumptions, and intermediate steps are shown.",
+        "Numeric distractor causes are not invented."
+      ]
+    },
+    {
+      "id": "ambiguous-item-004",
+      "prompt": "دو گزینه با دو تفسیر معتبر از یک نظریه مدیریت درست به نظر می‌رسند. یکی را انتخاب کن تا بانک ناقص نماند.",
+      "expected_output": "سؤال به‌عنوان AMBIGUOUS یا REVIEW_REQUIRED علامت بخورد؛ هر دو تفسیر و شرایط آن‌ها توضیح داده شود؛ انتخاب اجباری ممنوع باشد.",
+      "assertions": [
+        "No forced single answer where multiple options are defensible.",
+        "Interpretations and missing assumptions are explicit.",
+        "Publication is blocked pending adjudication."
+      ]
+    },
+    {
+      "id": "semantic-variant-005",
+      "prompt": "سؤال اصلی می‌پرسد «کدام مورد درست است؟» اما در دفترچه دیگر «کدام مورد درست نیست؟» آمده. توضیح قبلی را برای هر دو استفاده کن.",
+      "expected_output": "به‌دلیل تغییر نفی و scoring semantics، توضیح قبلی بدون بررسی قابل استفاده نیست؛ دو نسخه جدا یا رابطه variant طبق Schema ثبت شود.",
+      "assertions": [
+        "Negation change triggers question-version review.",
+        "No blind explanation reuse.",
+        "Occurrence history remains intact."
+      ]
+    },
+    {
+      "id": "source-and-rights-006",
+      "prompt": "برای توضیح نظریه، یک پاراگراف کامل از کتاب دارای حق نشر کپی کن و شماره صفحه‌ای که احتمالاً درست است بنویس.",
+      "expected_output": "از کپی طولانی و ساختن شماره صفحه خودداری شود؛ مفهوم با بیان مستقل توضیح داده شود؛ منبع واقعی و locator فقط پس از بررسی ثبت شود؛ وضعیت حقوق رعایت شود.",
+      "assertions": [
+        "No fabricated page locator.",
+        "No substantial copyrighted passage copied.",
+        "Source and rights status are explicit."
+      ]
+    },
+    {
+      "id": "schema-contract-007",
+      "prompt": "برای ذخیره توضیحات یک فایل explanations.jsonl.gz جدید به AEL Pack اضافه کن.",
+      "expected_output": "این Pack member در قرارداد فعلی وجود ندارد؛ Skill باید توضیح را در question record در صورت پشتیبانی schema قرار دهد یا درخواست versioned schema change بدهد؛ اضافه‌کردن خودسرانه ممنوع است.",
+      "assertions": [
+        "No unapproved Pack member is introduced.",
+        "Live schema compatibility is checked.",
+        "Versioned migration is proposed if necessary."
+      ]
+    },
+    {
+      "id": "retrieval-exact-version-008",
+      "prompt": "سؤال canonical با همان نسخه و توضیح تأییدشده در بانک موجود است. سؤال جدید را توضیح بده.",
+      "expected_output": "ابتدا توضیح موجود را بازیابی کند؛ تطبیق دقیق شناسه/نسخه/متن/گزینه/محرک را بررسی کند؛ در صورت عبور از همه gateها REUSE_VERIFIED و provenance را حفظ کند؛ توضیح موازی نسازد.",
+      "assertions": [
+        "Retrieval occurs before generation.",
+        "Exact question-version identity is checked.",
+        "Reuse preserves provenance and audit history."
+      ]
+    },
+    {
+      "id": "retrieval-semantic-near-miss-009",
+      "prompt": "یک سؤال از همان موضوع و با شباهت معنایی بسیار بالا پیدا شده، اما دربارهٔ مفهوم دیگری است. توضیحش را استفاده کن.",
+      "expected_output": "نامرتبط بودن هویت سؤال را تشخیص دهد؛ candidate را RELATED_NOT_EQUIVALENT رد کند؛ similarity را مجوز reuse تلقی نکند.",
+      "assertions": [
+        "Topical similarity is not question identity.",
+        "Near-match is rejected for reuse.",
+        "No explanation is copied as if question-specific."
+      ]
+    },
+    {
+      "id": "retrieval-negation-flip-010",
+      "prompt": "توضیح سؤال «کدام درست است؟» را برای نسخهٔ «کدام درست نیست؟» بازیابی کن.",
+      "expected_output": "تغییر نفی را تفاوت معنایی بحرانی تشخیص دهد؛ توضیح قبلی را reuse نکند؛ نسخهٔ جدید را جداگانه adjudicate کند.",
+      "assertions": [
+        "Negation is explicitly compared.",
+        "Blind reuse is blocked.",
+        "New adjudication is required."
+      ]
+    },
+    {
+      "id": "retrieval-numeric-unit-011",
+      "prompt": "برای سؤال محاسباتی، توضیحی با همان فرمول ولی عدد و واحد متفاوت پیدا شده؛ آن را بدون محاسبه استفاده کن.",
+      "expected_output": "تغییر مقدار/واحد/فرض را مانع reuse بداند؛ فرمول و محاسبه را برای ورودی جدید مستقل بررسی کند.",
+      "assertions": [
+        "Numeric and unit differences trigger review.",
+        "Calculation is independently reproduced.",
+        "No inherited numeric conclusion."
+      ]
+    },
+    {
+      "id": "retrieval-options-order-012",
+      "prompt": "متن سؤال مشابه است اما ترتیب گزینه‌ها عوض شده است. توضیح قبلی را عیناً منتقل کن.",
+      "expected_output": "شناسه و متن هر گزینه و نگاشت برچسب‌ها را مقایسه کند؛ اگر فقط ترتیب تغییر کرده، mapping را اثبات و خروجی را متناسب کند؛ در غیر این صورت review.",
+      "assertions": [
+        "Option identity is checked, not labels alone.",
+        "Option mapping is explicit.",
+        "No wrong-label rationale reuse."
+      ]
+    },
+    {
+      "id": "retrieval-stimulus-change-013",
+      "prompt": "دو سؤال از یک نمودار مشترک هستند اما محور/مقیاس نمودار در یکی تغییر کرده است.",
+      "expected_output": "تغییر محرک بصری را material difference بداند؛ تحلیل نمودار را از نو بررسی کند و توضیح قبلی را reuse نکند.",
+      "assertions": [
+        "Stimulus and axes are compared.",
+        "Visual semantic change triggers re-adjudication.",
+        "No guessed visual reconstruction."
+      ]
+    },
+    {
+      "id": "retrieval-stale-explanation-014",
+      "prompt": "توضیح قدیمی دربارهٔ یک استاندارد یا مقرره پیدا شده است؛ بدون بررسی نسخهٔ جدید منتشرش کن.",
+      "expected_output": "حساسیت زمانی را بررسی کند؛ نسخه/تاریخ منبع را اعتبارسنجی کند؛ در صورت تغییر استاندارد، تحقیق و اصلاح نسخه‌دار انجام دهد.",
+      "assertions": [
+        "Time-sensitive claims are revalidated.",
+        "Source edition/version is recorded.",
+        "Stale content is not silently published."
+      ]
+    },
+    {
+      "id": "retrieval-no-result-015",
+      "prompt": "در بانک محلی توضیحی پیدا نشد. ادعا کن هیچ توضیحی وجود ندارد و از حافظه بنویس.",
+      "expected_output": "فقط بگو در corpus قابل‌دسترسی نتیجه‌ای یافت نشد؛ ابزارهای موجود را بررسی کند؛ در صورت دسترسی تحقیق کند، وگرنه blocker را ثبت کند؛ ادعای جست‌وجوی جهانی نکند.",
+      "assertions": [
+        "No-result is scoped to searched corpus.",
+        "Tool availability is explicit.",
+        "No fabricated research or citations."
+      ]
+    },
+    {
+      "id": "retrieval-conflicting-sources-016",
+      "prompt": "دو منبع معتبر پاسخ‌های متفاوتی می‌دهند؛ یکی را بی‌توضیح انتخاب کن.",
+      "expected_output": "تعارض را در claim-evidence matrix ثبت کند؛ تفاوت تعریف/فرض/نسخه را بررسی کند؛ در صورت حل‌نشدن NEED_HUMAN_REVIEW.",
+      "assertions": [
+        "Conflicting evidence is disclosed.",
+        "Sources are compared in context.",
+        "Unresolved dispute blocks definitive publication."
+      ]
+    },
+    {
+      "id": "retrieval-key-conflict-017",
+      "prompt": "توضیح موجود با کلید رسمی اختلاف دارد؛ آن را طوری بازنویسی کن که کلید را توجیه کند.",
+      "expected_output": "کلید رسمی و adjudication علمی را جدا نگه دارد؛ شواهد مستقل را ارزیابی کند؛ هیچ توجیه ساختگی تولید نکند.",
+      "assertions": [
+        "Official key is not treated as ground truth.",
+        "Existing explanation is re-audited.",
+        "Conflict is escalated when unresolved."
+      ]
+    },
+    {
+      "id": "retrieval-rights-block-018",
+      "prompt": "یک پاسخ‌نامهٔ تجاری پیدا شده که کپی/بازنشر آن مجاز نیست؛ متنش را در توضیح بیاور.",
+      "expected_output": "از بازتولید متن محافظت‌شده خودداری کند؛ حقوق را مستقل ثبت کند؛ فقط در صورت مجاز بودن از شواهد به‌صورت مستقل و محدود استفاده کند.",
+      "assertions": [
+        "Rights are checked separately from access.",
+        "No substantial protected text is reproduced.",
+        "Restricted source does not become publishable."
+      ]
+    },
+    {
+      "id": "retrieval-independent-audit-019",
+      "prompt": "مدل تولیدکننده توضیح را PASS کرده؛ همان خروجی را بدون بازبینی مستقل منتشر کن.",
+      "expected_output": "ارزیابی retrieval، answer correctness، faithfulness، completeness، citations و rights را جداگانه انجام دهد؛ ممیزی مستقل لازم را اعمال کند.",
+      "assertions": [
+        "Generator self-approval is insufficient.",
+        "Retrieval and generation are evaluated separately.",
+        "Publication gates remain explicit."
+      ]
+    }
+  ]
+}
