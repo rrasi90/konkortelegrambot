@@ -64,3 +64,39 @@ The format uses a directory with a required SKILL.md and optional references/ass
 - Do not cite this reference file as evidence for a specific subject-matter answer.
 - Search snippets are discovery aids only; inspect the underlying source before relying on a claim.
 - Distinguish empirical findings, professional guidance, technical specifications, and AEL design choices.
+
+
+## 8. Retrieval-augmented explanation authoring and evaluation
+
+**Es, S., James, J., Espinosa-Anke, L., & Schockaert, S. (2023).** *RAGAS: Automated Evaluation of Retrieval Augmented Generation.* arXiv:2309.15217. https://arxiv.org/abs/2309.15217
+
+RAGAS frames RAG evaluation as multiple distinct questions: whether retrieval finds relevant context, whether generation uses that context faithfully, and whether the resulting answer is relevant. AEL implication: evaluate retrieval and explanation generation separately; a fluent answer does not prove that the right question-specific evidence was retrieved.
+
+**Zhang, Z., Fang, M., & Chen, L. (2024).** *RetrievalQA: Assessing Adaptive Retrieval-Augmented Generation for Short-form Open-Domain Question Answering.* Findings of ACL 2024. https://aclanthology.org/2024.findings-acl.415/
+
+The work studies when retrieval is needed and reports that retrieval decisions and threshold calibration are non-trivial. AEL implication: retrieval policies and cutoffs must be benchmark-calibrated; do not use a universal cosine-similarity threshold or retrieve indiscriminately.
+
+**Henkel, O., Levonian, Z., Postle, M.-E., & Li, C. (2024).** *Retrieval-augmented Generation to Improve Math Question-Answering: Trade-offs Between Groundedness and Human Preference.* Proceedings of EDM 2024. https://educationaldatamining.org/edm2024/proceedings/2024.EDM-short-papers.28/
+
+This educational QA study uses a vetted instructional corpus and highlights a trade-off between groundedness and user preference. AEL implication: retrieved content should ground explanations without forcing irrelevant source material into the response; math/OR solutions still require transparent derivations and curriculum alignment.
+
+**Jamiluddin, A., Kashyrskyy, A., & Bulseco, D. (2025).** *Scalable Evaluation of Retrieval-Augmented Generation Systems for Educational Question Answering.* https://micronanoeducation.org/journal/volume-6-issue-1/scalable-evaluation-of-retrieval-augmented-generation-systems-for-educational-question-answering/
+
+The study describes educational RAG evaluation using question-answer benchmarks and curriculum-linked coverage. AEL implication: maintain an AEL-specific benchmark across course/topic difficulty and question types, not only generic QA tests.
+
+**Proactive framework for evaluating retrieval-augmented generation-based learning assistants in engineering education (2025).** *Computer-Aided Civil and Infrastructure Engineering.* https://doi.org/10.1111/mice.70063
+
+The proposed framework combines knowledge-base coverage, simulated queries, retrieval ranking and expert validation, identifying database gaps and incomplete/contextually incorrect retrieval. AEL implication: evaluate corpus coverage and query failure modes proactively, including questions for which the approved corpus contains no sufficient evidence.
+
+**1EdTech, QTI 3.0.** https://www.1edtech.org/standards/qti
+
+QTI provides a standardized assessment-item and feedback model. AEL implication: preserve item/option identity and feedback linkage when mapping explanations into the actual AEL schema; do not assume the conceptual Skill object is itself a compatible runtime format.
+
+### Operational synthesis for AEL
+- Hybrid lexical + semantic retrieval is a candidate-finding strategy, not proof of identity.
+- Exact question/version matching is a separate gate from topical relevance.
+- Retrieval quality, evidence faithfulness, answer correctness, pedagogical completeness and expert acceptance are distinct evaluation dimensions.
+- Benchmark thresholds on labelled AEL examples and adversarial near-misses; do not hard-code uncalibrated similarity cutoffs.
+- A missing corpus result means "not found in the accessible corpus", not "no explanation exists".
+- Research access and reuse rights are separate: a source can be readable but not reproducible in learner-facing content.
+
