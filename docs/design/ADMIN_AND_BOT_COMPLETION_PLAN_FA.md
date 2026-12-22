@@ -138,7 +138,9 @@
 | `npm run build:miniapp` و `npm run sync:miniapp` | موفق | باندل هم‌گام شد و `audit:miniapp` تایید کرد کلید پاسخ در باندل نیست. |
 | `npm run metrics:check` | موفق | پس از افزودن تست جدید، `docs/status/METRICS_FA.md` بازتولید شد. |
 | `npm audit --omit=dev --audit-level=critical` | موفق | `package-lock.json` به `vite 8.4.5` و `hono 4.13.28` به‌روز شد و آسیب‌پذیری بحرانی صفر شد. |
-| `npm run check:production` | مسدود در مسیر قدیمی | این اسکریپت مخصوص Cloudflare Worker قدیمی است و به ورود `wrangler` نیاز دارد؛ مسیر زندهٔ Altare به آن وابسته نیست. `check:preflight --offline` باید سبز باشد. |
+| `npm run check:production` | مسدود در مسیر قدیمی | این اسکریپت مخصوص Cloudflare Worker قدیمی است و به ورود `wrangler` نیاز دارد؛ مسیر زندهٔ Altare به آن وابسته نیست. `check:preflight --offline` موفق بود. |
+| CI و استقرار | سبز و زنده | جریان‌های `CI` و `Rust Backend CI` روی کامیت `2be23831` موفق‌اند؛ Altare روی همین نسخه با `/health` سالم است و لاگ‌های اخیر خطا یا هشدار ندارند. |
+| گزارش‌های تازهٔ کاربران | بررسی شد | پس از پاک‌سازی، پایگاه دادهٔ زنده فقط همان گفتگوی حل‌شدهٔ مالک را دارد و گزارش محتوای باز یا پیام خطای جدیدی ثبت نشده است. |
 
 ### موارد باز نیازمند مالک
 
