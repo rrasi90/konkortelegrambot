@@ -2,13 +2,15 @@ import React, { useCallback, useEffect, useState } from 'react';
 import {
   BarChart3,
   CheckCircle2,
+  Clock,
   Flag,
   Inbox,
   MessageSquare,
   RefreshCw,
   Send,
   Settings,
-  ShieldAlert,
+  TrendingUp,
+  Users,
 } from 'lucide-react';
 import { authedFetch } from '../lib/serverGrading';
 import { toFaDigits } from '../utils/persianDigits';
@@ -30,6 +32,80 @@ interface AdminStats {
   contentReportsOpen: number;
   telegramMessagesTotal: number;
   telegramMessages7d: number;
+  totalStudyMinutes: number;
+  avgStudyMinutesAll: number;
+  avgStudyMinutesActive: number;
+  activeStudyUsers: number;
+  topUser: AdminStudyUser | null;
+}
+
+interface AdminStudyUser {
+  id: string;
+  telegramUserId: number;
+  username: string | null;
+  firstName: string | null;
+  lastName: string | null;
+  displayName: string;
+  studySeconds: number;
+  studyMinutes: number;
+  attempts: number;
+  answers: number;
+  reviews: number;
+  exams: number;
+  lastActiveAt: string | null;
+  createdAt: string;
+}
+
+interface AdminDailyPoint {
+  date: string;
+  signups: number;
+  answers: number;
+  reviews: number;
+  attempts: number;
+  exams: number;
+  telegramMessages: number;
+  activeUsers: number;
+}
+
+interface AdminCountItem {
+  key: string;
+  count: number;
+}
+
+interface AdminSubjectItem {
+  key: string;
+  title: string;
+  visible?: number;
+  total?: number;
+  count?: number;
+}
+
+interface AdminAnalytics {
+  study: {
+    totalUsers: number;
+    activeUsers: number;
+    totalSeconds: number;
+    totalMinutes: number;
+    avgMinutesAll: number;
+    avgMinutesActive: number;
+    topUser: AdminStudyUser | null;
+    users: AdminStudyUser[];
+  };
+  daily: AdminDailyPoint[];
+  reports: {
+    byStatus: AdminCountItem[];
+    byCategory: AdminCountItem[];
+  };
+  questions: {
+    byLevel: AdminSubjectItem[];
+    bySubject: AdminSubjectItem[];
+  };
+  flashcards: {
+    bySubject: AdminSubjectItem[];
+  };
+  usersByLevel: AdminSubjectItem[];
+  exams: { total: number; submitted: number; avgScorePercent: number };
+  telegram: { totalMessages: number; uniqueSenders: number; lastMessageAt: string | null };
 }
 
 interface AdminReport {
@@ -76,6 +152,8 @@ interface AdminSettings {
 
 const TAB_LABELS = {
   overview: 'نمای کلی',
+  analytics: 'آمار و نمودار',
+  users: 'کاربران',
   reports: 'گزارش‌ها',
   messages: 'پیام‌های تلگرام',
   settings: 'تنظیمات',
@@ -131,6 +209,113 @@ const formatDate = (value: string): string => {
   );
 };
 
+function formatDuration(totalSeconds: number): string {
+  const sec = Math.max(0, Math.round(totalSeconds));
+  if (sec < 60) return sec > 0 ? 'کمتر از ۱ دقیقه' : 'بدون فعالیت';
+  const totalMinutes = Math.round(sec / 60);
+  const hours = Math.floor(totalMinutes / 60);
+  const minutes = totalMinutes % 60;
+  if (hours === 0) return `${toFaDigits(minutes)} دقیقه`;
+  if (minutes === 0) return `${toFaDigits(hours)} ساعت`;
+  return `${toFaDigits(hours)} ساعت و ${toFaDigits(minutes)} دقیقه`;
+}
+
+function formatMinutes(minutes: number): string {
+  return formatDuration(Math.round(minutes * 60));
+}
+
+function shortDayLabel(value: string): string {
+  const date = new Date(`${value}T00:00:00`);
+  if (Number.isNaN(date.getTime())) return value;
+  return date.toLocaleDateString('fa-IR', { month: 'numeric', day: 'numeric' });
+}
+
+const MiniBarChart: React.FC<{
+  title: string;
+  points: { label: string; value: number }[];
+  unit?: string;
+}> = ({ title, points, unit }) => {
+  const max = Math.max(1, ...points.map((point) => point.value));
+  const total = points.reduce((sum, point) => sum + point.value, 0);
+  return (
+    <section className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+      <div className="flex items-center justify-between gap-2">
+        <div className="flex items-center gap-1.5 text-sm font-bold text-slate-700 dark:text-slate-200">
+          <BarChart3 className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" /> {title}
+        </div>
+        <span className="text-xs tabular-nums text-slate-500 dark:text-slate-400">
+          {toFaDigits(total)} {unit ?? ''}
+        </span>
+      </div>
+      <div
+        className="mt-3 flex h-32 items-end gap-1"
+        role="img"
+        aria-label={`${title}: مجموع ${toFaDigits(total)}`}
+      >
+        {points.map((point, index) => {
+          const height = point.value > 0 ? Math.max(8, Math.round((point.value / max) * 100)) : 2;
+          return (
+            <div
+              key={`${point.label}-${index}`}
+              className="flex min-w-0 flex-1 flex-col items-center gap-1"
+              title={`${point.label}: ${toFaDigits(point.value)}`}
+            >
+              <span className="text-[10px] tabular-nums text-slate-500 dark:text-slate-400">
+                {point.value > 0 ? toFaDigits(point.value) : ''}
+              </span>
+              <div className="flex h-20 w-full items-end justify-center">
+                <div
+                  className="w-full max-w-[18px] rounded-t-md bg-[var(--brand)]"
+                  style={{ height: `${height}%`, opacity: point.value > 0 ? 1 : 0.18 }}
+                />
+              </div>
+              <span className="w-full truncate text-center text-[10px] tabular-nums text-slate-400">
+                {index % 2 === 0 ? point.label : ''}
+              </span>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  );
+};
+
+const BreakdownList: React.FC<{
+  title: string;
+  items: { label: string; value: number; hint?: string }[];
+  emptyText?: string;
+}> = ({ title, items, emptyText = 'داده‌ای ثبت نشده است.' }) => {
+  const max = Math.max(1, ...items.map((item) => item.value));
+  return (
+    <section className="space-y-2 rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+      <div className="text-sm font-bold text-slate-700 dark:text-slate-200">{title}</div>
+      {items.length === 0 ? (
+        <p className="text-sm leading-6 text-slate-500 dark:text-slate-400">{emptyText}</p>
+      ) : (
+        <ul className="space-y-2">
+          {items.map((item, index) => (
+            <li key={`${item.label}-${index}`} className="space-y-1">
+              <div className="flex items-center justify-between gap-2 text-xs text-slate-700 dark:text-slate-200">
+                <span className="truncate">{item.label}</span>
+                <span className="shrink-0 tabular-nums text-slate-500 dark:text-slate-400">
+                  {toFaDigits(item.value)}
+                  {item.hint ? ` · ${item.hint}` : ''}
+                </span>
+              </div>
+              <div className="h-2 w-full overflow-hidden rounded-full bg-[var(--surface-2)]">
+                <div
+                  className="h-full rounded-full bg-[var(--brand)]"
+                  style={{ width: `${Math.max(item.value > 0 ? 4 : 0, Math.round((item.value / max) * 100))}%` }}
+                />
+              </div>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+};
+
 async function readErrorMessage(response: Response, fallback: string): Promise<string> {
   try {
     const data = (await response.json()) as {
@@ -156,6 +341,7 @@ export const AdminContentReportsView: React.FC = () => {
   const [notice, setNotice] = useState<{ ok: boolean; text: string } | null>(null);
 
   const [stats, setStats] = useState<AdminStats | null>(null);
+  const [analytics, setAnalytics] = useState<AdminAnalytics | null>(null);
   const [reports, setReports] = useState<AdminReport[] | null>(null);
   const [statusFilter, setStatusFilter] = useState<string>('all');
   const [telegramMessages, setTelegramMessages] = useState<TelegramInboundMessage[] | null>(null);
@@ -179,6 +365,13 @@ export const AdminContentReportsView: React.FC = () => {
     if (!response.ok) throw new Error(await readErrorMessage(response, 'آمار خوانده نشد'));
     const data = (await response.json()) as { stats: AdminStats };
     setStats(data.stats);
+  }, []);
+
+  const loadAnalytics = useCallback(async () => {
+    const response = await authedFetch('/api/admin/analytics', { method: 'GET' });
+    if (!response.ok) throw new Error(await readErrorMessage(response, 'آمار و نمودارها خوانده نشد'));
+    const data = (await response.json()) as { analytics: AdminAnalytics };
+    setAnalytics(data.analytics);
   }, []);
 
   const loadReports = useCallback(
@@ -235,6 +428,7 @@ export const AdminContentReportsView: React.FC = () => {
     setNotice(null);
     try {
       if (tab === 'overview') await loadStats();
+      else if (tab === 'analytics' || tab === 'users') await loadAnalytics();
       else if (tab === 'reports') await loadReports(statusFilter);
       else if (tab === 'messages') await loadTelegramMessages();
       else await loadSettings();
@@ -246,7 +440,7 @@ export const AdminContentReportsView: React.FC = () => {
     } finally {
       setBusy(false);
     }
-  }, [tab, statusFilter, loadStats, loadReports, loadTelegramMessages, loadSettings]);
+  }, [tab, statusFilter, loadStats, loadAnalytics, loadReports, loadTelegramMessages, loadSettings]);
 
   useEffect(() => {
     if (access !== 'allowed') return;
@@ -256,6 +450,7 @@ export const AdminContentReportsView: React.FC = () => {
     const run = async () => {
       try {
         if (tab === 'overview') await loadStats();
+        else if (tab === 'analytics' || tab === 'users') await loadAnalytics();
         else if (tab === 'reports') await loadReports(statusFilter);
         else if (tab === 'messages') await loadTelegramMessages();
         else await loadSettings();
@@ -274,7 +469,7 @@ export const AdminContentReportsView: React.FC = () => {
     return () => {
       cancelled = true;
     };
-  }, [access, tab, statusFilter, loadStats, loadReports, loadTelegramMessages, loadSettings]);
+  }, [access, tab, statusFilter, loadStats, loadAnalytics, loadReports, loadTelegramMessages, loadSettings]);
 
   const openThread = async (report: AdminReport) => {
     setSelected(report);
@@ -435,40 +630,10 @@ export const AdminContentReportsView: React.FC = () => {
     }
   };
 
-  if (access === 'checking') {
-    return (
-      <div className="panel space-y-3 p-4">
-        <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
-          <ShieldAlert className="h-4 w-4 text-slate-400" aria-hidden="true" /> بررسی دسترسی مدیریت…
-        </div>
-      </div>
-    );
-  }
-
-  if (access === 'denied') {
-    return (
-      <div className="panel space-y-2 p-4">
-        <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
-          <ShieldAlert className="h-4 w-4 text-slate-400" aria-hidden="true" /> پنل مدیریت
-        </div>
-        <p className="text-xs leading-6 text-slate-500 dark:text-slate-400">
-          این بخش فقط برای ادمین دارای مجوز باز است.
-        </p>
-      </div>
-    );
-  }
-
-  if (access === 'error') {
-    return (
-      <div className="panel space-y-2 p-4">
-        <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
-          <ShieldAlert className="h-4 w-4 text-rose-500" aria-hidden="true" /> پنل مدیریت
-        </div>
-        <p className="text-xs leading-6 text-rose-600 dark:text-rose-400">
-          دسترسی مدیریت بررسی نشد؛ اتصال را بررسی کن.
-        </p>
-      </div>
-    );
+  // پنل مدیریت فقط برای ادمین دارای مجوز رندر می‌شود. برای سایر کاربران
+  // هیچ نشانه یا کادری از این بخش نمایش داده نمی‌شود.
+  if (access !== 'allowed') {
+    return null;
   }
 
   return (
@@ -488,7 +653,7 @@ export const AdminContentReportsView: React.FC = () => {
         </button>
       </div>
 
-      <div role="tablist" aria-label="بخش‌های پنل مدیریت" className="grid grid-cols-2 gap-1.5 sm:grid-cols-4">
+      <div role="tablist" aria-label="بخش‌های پنل مدیریت" className="grid grid-cols-3 gap-1.5 sm:grid-cols-6">
         {(Object.keys(TAB_LABELS) as AdminTab[]).map((key) => {
           const active = tab === key;
           return (
@@ -535,30 +700,301 @@ export const AdminContentReportsView: React.FC = () => {
           {stats && (
             <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
               {[
-                { label: 'کاربران', value: stats.usersTotal, hint: `${toFaDigits(stats.users7d)} نفر در ۷ روز اخیر` },
-                { label: 'گزارش‌های باز', value: stats.threadsOpen + stats.contentReportsOpen, hint: `${toFaDigits(stats.threadsNew)} گزارش جدید` },
-                { label: 'کل گزارش‌ها', value: stats.threadsTotal + stats.contentReportsTotal, hint: `${toFaDigits(stats.contentReportsTotal)} از فرم گزارش محتوا` },
-                { label: 'پیام‌های تلگرام', value: stats.telegramMessagesTotal, hint: `${toFaDigits(stats.telegramMessages7d)} پیام در ۷ روز اخیر` },
-                { label: 'سؤال‌های قابل نمایش', value: stats.questionsVisible, hint: `از ${toFaDigits(stats.questionsTotal)} سؤال` },
-                { label: 'فلش‌کارت‌های فعال', value: stats.flashcardsActive, hint: 'دارای تأیید و بدون قرنطینه' },
-                { label: 'آزمون‌ها', value: stats.examsTotal, hint: `${toFaDigits(stats.answersTotal)} پاسخ ثبت‌شده` },
-                { label: 'مرورهای فلش‌کارت', value: stats.reviewsTotal, hint: 'همهٔ مرورهای ثبت‌شده' },
-                { label: 'کاربران ۳۰ روز اخیر', value: stats.users30d, hint: 'ثبت‌نام تازه' },
+                {
+                  label: 'میانگین کارکرد هر کاربر',
+                  value: formatMinutes(stats.avgStudyMinutesAll),
+                  hint: `میانگین کاربران فعال: ${formatMinutes(stats.avgStudyMinutesActive)}`,
+                },
+                {
+                  label: 'بیشترین ساعت مطالعه',
+                  value: stats.topUser ? stats.topUser.displayName : 'بدون فعالیت',
+                  hint: stats.topUser
+                    ? `${formatDuration(stats.topUser.studySeconds)}${stats.topUser.username ? ` · @${stats.topUser.username}` : ''}`
+                    : 'هنوز فعالیتی ثبت نشده است',
+                },
+                { label: 'کاربران', value: toFaDigits(stats.usersTotal), hint: `${toFaDigits(stats.users7d)} نفر در ۷ روز اخیر` },
+                { label: 'مجموع زمان مطالعه', value: formatMinutes(stats.totalStudyMinutes), hint: `${toFaDigits(stats.activeStudyUsers)} کاربر فعال` },
+                { label: 'گزارش‌های باز', value: toFaDigits(stats.threadsOpen + stats.contentReportsOpen), hint: `${toFaDigits(stats.threadsNew)} گزارش جدید` },
+                { label: 'کل گزارش‌ها', value: toFaDigits(stats.threadsTotal + stats.contentReportsTotal), hint: `${toFaDigits(stats.contentReportsTotal)} از فرم گزارش محتوا` },
+                { label: 'پیام‌های تلگرام', value: toFaDigits(stats.telegramMessagesTotal), hint: `${toFaDigits(stats.telegramMessages7d)} پیام در ۷ روز اخیر` },
+                { label: 'سؤال‌های قابل نمایش', value: toFaDigits(stats.questionsVisible), hint: `از ${toFaDigits(stats.questionsTotal)} سؤال` },
+                { label: 'فلش‌کارت‌های فعال', value: toFaDigits(stats.flashcardsActive), hint: 'دارای تأیید و بدون قرنطینه' },
+                { label: 'آزمون‌ها', value: toFaDigits(stats.examsTotal), hint: `${toFaDigits(stats.answersTotal)} پاسخ ثبت‌شده` },
+                { label: 'مرورهای فلش‌کارت', value: toFaDigits(stats.reviewsTotal), hint: 'همهٔ مرورهای ثبت‌شده' },
+                { label: 'کاربران ۳۰ روز اخیر', value: toFaDigits(stats.users30d), hint: 'ثبت‌نام تازه' },
               ].map((card) => (
                 <div
                   key={card.label}
                   className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3"
                 >
-                  <div className="flex items-center gap-1.5 text-[11px] font-bold text-slate-500 dark:text-slate-400">
+                  <div className="flex items-center gap-1.5 text-xs font-bold text-slate-500 dark:text-slate-400">
                     <BarChart3 className="h-3.5 w-3.5" aria-hidden="true" /> {card.label}
                   </div>
-                  <div className="mt-1 text-xl font-extrabold tabular-nums text-slate-900 dark:text-white">
-                    {toFaDigits(card.value)}
+                  <div className="mt-1 break-words text-lg font-extrabold tabular-nums text-slate-900 dark:text-white">
+                    {card.value}
                   </div>
-                  <div className="mt-0.5 text-[10px] leading-5 text-slate-400">{card.hint}</div>
+                  <div className="mt-0.5 text-xs leading-5 text-slate-400">{card.hint}</div>
                 </div>
               ))}
             </div>
+          )}
+        </div>
+      )}
+
+      {tab === 'analytics' && (
+        <div className="space-y-4">
+          {!analytics && !busy && (
+            <p className="text-sm leading-6 text-slate-500 dark:text-slate-400">آماری برای نمایش نیست.</p>
+          )}
+          {analytics && (
+            <>
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+                {[
+                  {
+                    label: 'میانگین کارکرد همه کاربران',
+                    value: formatMinutes(analytics.study.avgMinutesAll),
+                    hint: `${toFaDigits(analytics.study.totalUsers)} کاربر ثبت‌شده`,
+                  },
+                  {
+                    label: 'میانگین کاربران فعال',
+                    value: formatMinutes(analytics.study.avgMinutesActive),
+                    hint: `${toFaDigits(analytics.study.activeUsers)} کاربر فعال`,
+                  },
+                  {
+                    label: 'مجموع زمان مطالعه',
+                    value: formatMinutes(analytics.study.totalMinutes),
+                    hint: 'تخمین از رویدادهای ثبت‌شده',
+                  },
+                  {
+                    label: 'بیشترین ساعت مطالعه',
+                    value: analytics.study.topUser ? analytics.study.topUser.displayName : 'بدون فعالیت',
+                    hint: analytics.study.topUser
+                      ? formatDuration(analytics.study.topUser.studySeconds)
+                      : 'هنوز فعالیتی ثبت نشده است',
+                  },
+                ].map((card) => (
+                  <div
+                    key={card.label}
+                    className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3"
+                  >
+                    <div className="flex items-center gap-1.5 text-xs font-bold text-slate-500 dark:text-slate-400">
+                      <TrendingUp className="h-3.5 w-3.5" aria-hidden="true" /> {card.label}
+                    </div>
+                    <div className="mt-1 break-words text-base font-extrabold text-slate-900 dark:text-white">
+                      {card.value}
+                    </div>
+                    <div className="mt-0.5 text-xs leading-5 text-slate-400">{card.hint}</div>
+                  </div>
+                ))}
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                <MiniBarChart
+                  title="ثبت‌نام ۱۴ روز اخیر"
+                  unit="نفر"
+                  points={analytics.daily.map((day) => ({
+                    label: shortDayLabel(day.date),
+                    value: day.signups,
+                  }))}
+                />
+                <MiniBarChart
+                  title="کاربران فعال ۱۴ روز اخیر"
+                  unit="نفر"
+                  points={analytics.daily.map((day) => ({
+                    label: shortDayLabel(day.date),
+                    value: day.activeUsers,
+                  }))}
+                />
+                <MiniBarChart
+                  title="پاسخ‌های تمرین ۱۴ روز اخیر"
+                  unit="پاسخ"
+                  points={analytics.daily.map((day) => ({
+                    label: shortDayLabel(day.date),
+                    value: day.answers,
+                  }))}
+                />
+                <MiniBarChart
+                  title="مرور فلش‌کارت ۱۴ روز اخیر"
+                  unit="مرور"
+                  points={analytics.daily.map((day) => ({
+                    label: shortDayLabel(day.date),
+                    value: day.reviews,
+                  }))}
+                />
+                <MiniBarChart
+                  title="پیام‌های تلگرام ۱۴ روز اخیر"
+                  unit="پیام"
+                  points={analytics.daily.map((day) => ({
+                    label: shortDayLabel(day.date),
+                    value: day.telegramMessages,
+                  }))}
+                />
+                <MiniBarChart
+                  title="آزمون‌های ثبت‌شده ۱۴ روز اخیر"
+                  unit="آزمون"
+                  points={analytics.daily.map((day) => ({
+                    label: shortDayLabel(day.date),
+                    value: day.exams,
+                  }))}
+                />
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2">
+                <BreakdownList
+                  title="گزارش‌ها به تفکیک وضعیت"
+                  items={analytics.reports.byStatus.map((item) => ({
+                    label: STATUS_LABEL[item.key] ?? item.key,
+                    value: item.count,
+                  }))}
+                />
+                <BreakdownList
+                  title="گزارش‌ها به تفکیک دسته"
+                  items={analytics.reports.byCategory.map((item) => ({
+                    label: CATEGORY_LABEL[item.key] ?? item.key,
+                    value: item.count,
+                  }))}
+                />
+                <BreakdownList
+                  title="زمان مطالعه کاربران (دقیقه)"
+                  items={analytics.study.users.slice(0, 10).map((user) => ({
+                    label: user.displayName,
+                    value: Math.round(user.studyMinutes),
+                    hint: formatDuration(user.studySeconds),
+                  }))}
+                />
+                <BreakdownList
+                  title="کاربران به تفکیک مقطع"
+                  items={analytics.usersByLevel.map((item) => ({
+                    label: item.title,
+                    value: item.count ?? 0,
+                  }))}
+                />
+                <BreakdownList
+                  title="سؤال‌ها به تفکیک مقطع"
+                  items={analytics.questions.byLevel.map((item) => ({
+                    label: item.title,
+                    value: item.visible ?? 0,
+                    hint: `از ${toFaDigits(item.total ?? 0)}`,
+                  }))}
+                />
+                <BreakdownList
+                  title="سؤال‌ها به تفکیک درس"
+                  items={analytics.questions.bySubject.map((item) => ({
+                    label: item.title,
+                    value: item.visible ?? 0,
+                    hint: `از ${toFaDigits(item.total ?? 0)}`,
+                  }))}
+                />
+                <BreakdownList
+                  title="فلش‌کارت‌ها به تفکیک درس"
+                  items={analytics.flashcards.bySubject.map((item) => ({
+                    label: item.title,
+                    value: item.count ?? 0,
+                  }))}
+                />
+                <section className="space-y-3 rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+                  <div className="text-sm font-bold text-slate-700 dark:text-slate-200">خلاصهٔ آزمون و تلگرام</div>
+                  <div className="grid grid-cols-2 gap-2 text-sm">
+                    <div className="rounded-lg bg-[var(--surface-2)] p-2">
+                      <div className="text-xs text-slate-500 dark:text-slate-400">آزمون‌های ارسال‌شده</div>
+                      <div className="font-extrabold tabular-nums">{toFaDigits(analytics.exams.submitted)} از {toFaDigits(analytics.exams.total)}</div>
+                    </div>
+                    <div className="rounded-lg bg-[var(--surface-2)] p-2">
+                      <div className="text-xs text-slate-500 dark:text-slate-400">میانگین نمرهٔ آزمون</div>
+                      <div className="font-extrabold tabular-nums">{toFaDigits(Math.round(analytics.exams.avgScorePercent))}٪</div>
+                    </div>
+                    <div className="rounded-lg bg-[var(--surface-2)] p-2">
+                      <div className="text-xs text-slate-500 dark:text-slate-400">پیام‌های تلگرام</div>
+                      <div className="font-extrabold tabular-nums">{toFaDigits(analytics.telegram.totalMessages)}</div>
+                    </div>
+                    <div className="rounded-lg bg-[var(--surface-2)] p-2">
+                      <div className="text-xs text-slate-500 dark:text-slate-400">فرستنده‌های یکتا</div>
+                      <div className="font-extrabold tabular-nums">{toFaDigits(analytics.telegram.uniqueSenders)}</div>
+                    </div>
+                  </div>
+                  {analytics.telegram.lastMessageAt && (
+                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                      آخرین پیام: {formatDate(analytics.telegram.lastMessageAt)}
+                    </p>
+                  )}
+                </section>
+              </div>
+            </>
+          )}
+        </div>
+      )}
+
+      {tab === 'users' && (
+        <div className="space-y-3">
+          {!analytics && !busy && (
+            <p className="text-sm leading-6 text-slate-500 dark:text-slate-400">فهرست کاربران خوانده نشد.</p>
+          )}
+          {analytics && (
+            <>
+              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+                <div className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+                  <div className="text-xs font-bold text-slate-500 dark:text-slate-400">کاربران</div>
+                  <div className="mt-1 text-xl font-extrabold tabular-nums">{toFaDigits(analytics.study.totalUsers)}</div>
+                </div>
+                <div className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+                  <div className="text-xs font-bold text-slate-500 dark:text-slate-400">کاربران فعال</div>
+                  <div className="mt-1 text-xl font-extrabold tabular-nums">{toFaDigits(analytics.study.activeUsers)}</div>
+                </div>
+                <div className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+                  <div className="text-xs font-bold text-slate-500 dark:text-slate-400">میانگین کارکرد</div>
+                  <div className="mt-1 text-base font-extrabold">{formatMinutes(analytics.study.avgMinutesAll)}</div>
+                </div>
+                <div className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3">
+                  <div className="text-xs font-bold text-slate-500 dark:text-slate-400">بیشترین ساعت</div>
+                  <div className="mt-1 break-words text-base font-extrabold">
+                    {analytics.study.topUser ? analytics.study.topUser.displayName : 'بدون فعالیت'}
+                  </div>
+                </div>
+              </div>
+              <p className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                ساعت مطالعه تخمینی است و از فاصلهٔ رویدادهای ثبت‌شده (پاسخ تمرین، مرور فلش‌کارت و آزمون) محاسبه می‌شود. هر فاصله حداکثر ۱۵ دقیقه حساب می‌شود.
+              </p>
+              {analytics.study.users.length === 0 && (
+                <p className="text-sm leading-6 text-slate-500 dark:text-slate-400">هنوز کاربری ثبت نشده است.</p>
+              )}
+              <ul className="space-y-2">
+                {analytics.study.users.map((user, index) => (
+                  <li
+                    key={user.id}
+                    className="space-y-1.5 rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3"
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="flex flex-wrap items-center gap-1.5 text-sm font-bold text-slate-800 dark:text-slate-100">
+                        <Users className="h-4 w-4 text-slate-400" aria-hidden="true" />
+                        {user.displayName}
+                        {user.username && (
+                          <bdi dir="ltr" className="text-xs font-normal text-slate-400">@{user.username}</bdi>
+                        )}
+                        {index === 0 && user.studySeconds > 0 && (
+                          <span className="rounded-full bg-[var(--brand-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--brand)]">
+                            بیشترین ساعت
+                          </span>
+                        )}
+                      </span>
+                      <span className="flex items-center gap-1 text-sm font-extrabold tabular-nums text-[var(--brand)]">
+                        <Clock className="h-4 w-4" aria-hidden="true" /> {formatDuration(user.studySeconds)}
+                      </span>
+                    </div>
+                    <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs leading-6 text-slate-500 dark:text-slate-400">
+                      <span>
+                        شناسهٔ تلگرام: <bdi dir="ltr" className="tabular-nums">{user.telegramUserId}</bdi>
+                      </span>
+                      <span>تمرین: {toFaDigits(user.attempts)}</span>
+                      <span>پاسخ: {toFaDigits(user.answers)}</span>
+                      <span>مرور کارت: {toFaDigits(user.reviews)}</span>
+                      <span>آزمون: {toFaDigits(user.exams)}</span>
+                      <span>عضویت: {formatDate(user.createdAt)}</span>
+                      {user.lastActiveAt && <span>آخرین فعالیت: {formatDate(user.lastActiveAt)}</span>}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </>
           )}
         </div>
       )}

@@ -990,7 +990,7 @@ export default function App() {
     study: 'جلسهٔ مرور',
     exams: 'تست',
     map: 'پیشرفت',
-    audio: 'صوت',
+    audio: 'درس‌نامه',
     notebook: 'دفتر خطا',
     patches: 'مستندات فنی',
     flashcards: 'فلش‌کارت',
@@ -1741,13 +1741,13 @@ export default function App() {
         )}
       </main>
 
-      {/* نوار ناوبری پایین: کپسول شیشه‌ای مایع با چهار مقصد ثابت (امروز · تست · فلش‌کارت · صوت) */}
+      {/* نوار ناوبری پایین: کپسول شیشه‌ای مایع با چهار مقصد ثابت (امروز · تست · فلش‌کارت · درس‌نامه) */}
       {isDockVisible && (() => {
         const dockItems = [
           { id: 'home' as ActiveTab, label: 'امروز', icon: <Home aria-hidden="true" />, fx: 'glow' as const },
           { id: 'exams' as ActiveTab, label: 'تست', icon: <Target aria-hidden="true" />, fx: 'pop' as const },
           { id: 'flashcards' as ActiveTab, label: 'فلش‌کارت', icon: <Layers aria-hidden="true" />, fx: 'wave' as const },
-          { id: 'audio' as ActiveTab, label: 'صوت', icon: <Headphones aria-hidden="true" />, fx: 'drop' as const },
+          { id: 'audio' as ActiveTab, label: 'درس‌نامه', icon: <Headphones aria-hidden="true" />, fx: 'drop' as const },
         ];
         const activeIdx = Math.max(
           0,

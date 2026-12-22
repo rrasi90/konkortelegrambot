@@ -9,7 +9,9 @@
   <img src="https://img.shields.io/badge/Node.js-24%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 24+" />
   <img src="https://img.shields.io/badge/TypeScript-7.x-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Frontend-React%2019-61DAFB?logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Backend-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
+  <img src="https://img.shields.io/badge/Backend-Rust%20%2F%20Axum-E43717?logo=rust&logoColor=white" alt="Rust Axum" />
+  <img src="https://img.shields.io/badge/Database-PostgreSQL%2017-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL 17" />
+  <img src="https://img.shields.io/badge/Deploy-Altare-0F172A" alt="Altare" />
   <img src="https://img.shields.io/badge/Telegram-Mini%20App-26A5E4?logo=telegram&logoColor=white" alt="Telegram Mini App" />
 </p>
 
@@ -26,10 +28,12 @@
 
 **ربات کنکور** یک سامانهٔ آموزشی و تمرین تطبیقی برای داوطلبان آزمون‌های ورودی است. دامنهٔ محصول، کارشناسی، کارشناسی ارشد و دکتری را پوشش می‌دهد؛ اما فعال‌بودن هر مقطع، رشته یا قابلیت فقط زمانی قطعی است که داده، رابط، API و آزمون پذیرش متناظر آن در مخزن و محیط اجرا شواهد کافی داشته باشند. هدف آن فقط نمایش تست نیست؛ سامانه تلاش می‌کند بر اساس پاسخ‌های واقعی داوطلب، نقاط ضعف را پیدا کند، مرورها را اولویت‌بندی کند و مسیر یادگیری بعدی را پیشنهاد دهد.
 
-مخزن در وضعیت فعلی دو مسیر اصلی ارائه دارد:
+مسیر زندهٔ محصول در وضعیت فعلی:
 
-- **اپلیکیشن React/Vite** در ریشهٔ مخزن: رابط گسترده‌تر و مجموعه‌ای از داده‌ها، درسنامه‌ها، کتابخانه و شبیه‌سازهای سالانه که فعلاً مسیر توسعه و استفادهٔ محلی آن محسوب می‌شود.
-- **Telegram Mini App + Cloudflare Worker** در `apps/miniapp` و `apps/worker`: مسیر سبک‌تر و متصل به API سرور که برای استقرار عمومی طراحی شده و در گزارش فعال‌سازی ۳ نوامبر ۲۰۲۶، انتشار و سلامت زندهٔ آن ثبت شده است.
+- **بک‌اند Rust/Axum روی Altare**: کد در `backend/` است و با PostgreSQL 17 (`konkor-db`) روی نشانی `https://konkortelegrambot.go.altare.global` اجرا می‌شود. این سرویس هم API و هم فایل‌های ساخته‌شدهٔ Mini App را ارائه می‌دهد.
+- **رابط Mini App تلگرام**: رابط React در `src/` است، با `npm run build:miniapp` در `dist-miniapp/` ساخته می‌شود، با `npm run sync:miniapp` به `apps/miniapp/` هم‌گام می‌شود و بک‌اند Rust همان پوشه را سرو می‌کند.
+- **اپلیکیشن React/Vite محلی**: همان منبع `src/` با `npm run dev` روی پورت ۳۰۰۰ برای توسعه و استفادهٔ محلی اجرا می‌شود.
+- **مسیر قدیمی Cloudflare Worker**: کد در `apps/worker/` به‌عنوان مسیر قدیمی نگهداری می‌شود و مسیر استقرار زنده نیست.
 
 > **اصل مهم:** وجود یک قابلیت در اپ React به معنی در دسترس بودن همان قابلیت در Mini App نیست. هم‌ترازی کامل محتوا، رابط‌ها و موتورهای دو مسیر هنوز یک کار توسعه‌ای باز است؛ وضعیت واقعی در بخش‌های بعدی و گزارش‌های ممیزی توضیح داده شده است.
 
@@ -425,19 +429,21 @@
 
 ## 🧭 وضعیت فعلی و محدودیت‌ها
 
-این بخش آخرین شواهد تاریخ‌دار موجود در مخزن را کنار هم می‌گذارد: Runbook استقرار زنده مربوط به **۳ نوامبر ۲۰۲۶** و ممیزی داده و آمادگی انتشار مربوط به **۶ دسامبر ۲۰۲۶** است. این گزارش‌ها وضعیت محیط زنده را به‌صورت لحظه‌ای نمی‌خوانند؛ برای تصمیم انتشار، حساب‌های Cloudflare، Telegram و Supabase باید جداگانه بررسی شوند.
+آخرین به‌روزرسانی این بخش: **۲ دی ۱۴۰۵ (۲۲ دسامبر ۲۰۲۶)**. مرجع شواهد، مستندات ممیزی ۳۰ آذر ۱۴۰۵، بررسی همین مخزن و دادهٔ زندهٔ سرویس است.
 
-| بخش | وضعیت مستندشده | توضیح |
+| بخش | وضعیت | توضیح |
 |---|---|---|
-| Cloudflare Worker | منتشرشده و بررسی زنده‌شده | سلامت `/api/health`، سرو Mini App و مانور Rollback نسخه‌ای در گزارش فعال‌سازی ثبت شده است؛ این شواهد به‌تنهایی آمادگی کل محصول را اثبات نمی‌کنند. |
-| Mini App | روی Worker سرو می‌شود | فایل‌های `apps/miniapp` به‌عنوان Static Assets استفاده می‌شوند و `/api/*` به Worker می‌رود. |
-| ذخیره‌سازی پایدار | **مسدود / تکمیل‌نشده** | اتصال Production به Supabase و اجرای Migration شمارهٔ ۰۰۱۵ در Runbook انجام‌نشده ثبت شده است؛ Worker در وضعیت گزارش‌شده از MemoryStore استفاده می‌کند و دادهٔ کاربر پایداری Production ندارد. |
-| Telegram | **فعال‌سازی کامل تأیید نشده** | Secretهای Worker در فهرست Secrets گزارش شده‌اند، اما تنظیم دکمهٔ منو و اتصال نهایی تجربهٔ کاربر به دلیل در دسترس نبودن توکن در محیط اجرای محلی تکمیل نشده است. وضعیت زندهٔ Webhook باید جداگانه بررسی شود. |
-| صفحهٔ ورودی عمومی | آمادهٔ آزمون محلی | بیلد جداگانه به نشانی تأییدشدهٔ Worker پیوند می‌دهد. انتشار به تأیید Release Gate وابسته است. |
-| اپ React | مسیر محلی/Legacy | داده‌های آفلاین و کلیدها را در بیلد خصوصی نگه می‌دارد. از `npm run dev` یا `npm run build:legacy` استفاده کنید. |
-| یکپارچگی محتوا و Engine | در حال تکمیل | محتوای React و Worker هنوز کاملاً یک منبع حقیقت مشترک ندارند؛ Parity Harness فقط سناریوهای مشخص را مقایسه می‌کند. |
-| Rate Limit سراسری | مسدود در زیرساخت | محدودسازی فعلی per-isolate است؛ راهکار سراسری نیازمند Durable Objects و مجوز مناسب Cloudflare است. |
-| آمادگی عرضهٔ عمومی محصول | **NO-GO / DEFER** | Worker زنده است، اما پایلوت واقعی، بازبینی SME، Supabase پایدار، E2E میزبانی‌شدهٔ تلگرام، مانیتورینگ و بازبینی حریم خصوصی هنوز Gateهای باز هستند. |
+| بک‌اند زنده | فعال روی Altare | سرویس Rust/Axum در `backend/` روی `https://konkortelegrambot.go.altare.global` با PostgreSQL 17 اجرا می‌شود و `/health` و `/ready` دارد. |
+| Mini App | ساخته‌شده از `src/` | خروجی `npm run build:miniapp` پس از `npm run sync:miniapp` در `apps/miniapp/` قرار می‌گیرد و همان دامنه سرو می‌شود. |
+| ذخیره‌سازی | پایدار | داده روی PostgreSQL مدیریت‌شدهٔ Altare (`konkor-db`) با مهاجرت‌های `backend/migrations/0001` تا `0004` نگهداری می‌شود. ورود آزمایشی در Production خاموش است. |
+| ربات تلگرام | وب‌هوک فعال | مسیر `POST /api/telegram/webhook` پیام‌ها را آرشیو می‌کند و به `/start`، `/help`، `/reminder` و دکمهٔ شیشه‌ای یادآور پاسخ می‌دهد. اسکریپت polling قدیمی فقط ابزار توسعه است. |
+| پنل مدیریت | فقط مالک | همهٔ مسیرهای `/api/admin/*` و پنل داخل تنظیمات فقط برای حساب تلگرامی `@Rera101` با شناسهٔ <bdi dir="ltr">345648482</bdi> باز است. سایر کاربران هیچ کادری از پنل مدیریت نمی‌بینند و پاسخ `403` می‌گیرند. |
+| پنل مدیریت: آمار | کامل | میانگین زمان مطالعهٔ همهٔ کاربران، کاربر با بیشترین ساعت مطالعه، فهرست کاربران، نمودار ۱۴روزهٔ هر بخش و تفکیک گزارش‌ها، سؤال‌ها، فلش‌کارت‌ها، آزمون‌ها و تلگرام. |
+| اپ React محلی | مسیر توسعه | با `npm run dev` اجرا می‌شود و دادهٔ آفلاین و کلیدها را در بیلد محلی نگه می‌دارد. |
+| Cloudflare Worker | مسیر قدیمی | کد در `apps/worker/` باقی است، اما استقرار زنده روی Altare است. |
+| دادهٔ آزمایشی | پاک شد | حساب‌ها، گزارش‌ها و پیام‌های آزمایشی QA از پایگاه دادهٔ زنده حذف شدند. |
+| CI | هشدار باز | Job ممیزی وابستگی‌های Production به‌علت آسیب‌پذیری `vite` قرمز است؛ این مانع امنیتی باید جدا رفع شود. |
+| آمادگی عرضهٔ عمومی | محدود | پوشش محتوای بعضی درس‌ها و مقاطع ناقص است و کلید یا توضیح بخشی از سؤال‌ها تأیید نهایی نشده است. رابط این کمبود را صادقانه نمایش می‌دهد. |
 
 ### واقعیت پوشش محتوای آزمون
 
@@ -484,13 +490,15 @@ konkortelegrambot/
 │   ├── App.tsx
 │   └── index.css
 │
+├── backend/                     # بک‌اند زنده: Rust/Axum روی Altare PostgreSQL 17
+│   ├── src/                     # main, admin, auth, questions, exams, flashcards, importer, telegram, ...
+│   ├── migrations/              # مهاجرت‌های PostgreSQL (0001 تا 0004)
+│   └── Cargo.toml
+│
 ├── apps/
-│   ├── miniapp/                  # رابط مستقل Telegram Mini App
-│   │   ├── index.html
-│   │   ├── app.js
-│   │   └── styles.css
-│   │
-│   └── worker/                   # Backend مبتنی بر Hono و Cloudflare Workers
+│   ├── miniapp/                  # خروجی build:miniapp + sync:miniapp که بک‌اند Rust سرو می‌کند
+│   ├── api-rust/                 # اسکلت و schema نسخهٔ اولیهٔ API Rust
+│   └── worker/                   # مسیر قدیمی Hono و Cloudflare Workers
 │       ├── src/
 │       │   ├── index.ts          # API و Routeها
 │       │   ├── auth.ts           # احراز هویت
@@ -527,20 +535,20 @@ konkortelegrambot/
 
 ```mermaid
 flowchart TD
-    U["کاربر تلگرام یا مرورگر"] --> UI["Mini App — apps/miniapp"]
-    UI --> API["Cloudflare Worker — Hono"]
-    API --> AUTH["احراز هویت و کنترل دسترسی"]
-    API --> ENGINE["Learning Engine و Contracts"]
-    API --> STORE["Store Adapter"]
-    STORE --> MEM["MemoryStore — توسعه/دمو"]
-    STORE --> DB["Supabase — اتصال Production موردنیاز"]
+    U["کاربر تلگرام یا مرورگر"] --> UI["Mini App — apps/miniapp (ساخته‌شده از src/)"]
+    UI --> API["بک‌اند Rust/Axum — backend/ روی Altare"]
+    TG["Telegram Bot API — webhook"] --> API
+    API --> AUTH["احراز هویت تلگرام و نشست"]
+    API --> GRADE["تصحیح سمت سرور و FSRS"]
+    API --> ADMIN["پنل مدیریت — فقط Rera101"]
+    API --> DB["PostgreSQL 17 — konkor-db"]
     API --> RESULT["نتیجه و پاسخ API"]
     RESULT --> UI
 ```
 
-### نکتهٔ معماری دربارهٔ دو موتور
+### نکتهٔ معماری دربارهٔ موتورها
 
-در حال حاضر React از `src/engine/aelEngine.ts` استفاده می‌کند و Worker از پکیج `packages/learning-engine`. اسکریپت `scripts/qa/engine-parity-harness.mts` تعدادی سناریوی قطعی را بین این دو مسیر مقایسه می‌کند؛ این تست، به‌تنهایی اثبات‌کنندهٔ یکپارچگی کامل تمام مصرف‌کنندگان، داده‌ها یا وضعیت یادگیرنده نیست. یکپارچه‌سازی کامل موتور و محتوا از کارهای باز معماری است.
+در حال حاضر React از `src/engine/aelEngine.ts` استفاده می‌کند، بک‌اند Rust منطق تصحیح، FSRS و انتخاب‌ها را در `backend/src/` دارد و مسیر قدیمی Worker از پکیج `packages/learning-engine` استفاده می‌کند. اسکریپت `scripts/qa/engine-parity-harness.mts` تعدادی سناریوی قطعی را بین مسیرها مقایسه می‌کند؛ این تست به‌تنهایی اثبات‌کنندهٔ یکپارچگی کامل داده و وضعیت یادگیرنده نیست. یکپارچه‌سازی کامل موتور و محتوا از کارهای باز معماری است.
 
 ---
 
@@ -570,19 +578,22 @@ npm ci
 
 اگر از nvm استفاده نمی‌کنید، اطمینان حاصل کنید Node.js 24 یا نسخهٔ جدیدتر فعال است.
 
-### اجرای Mini App و API محلی
-
-مسیر پیشنهادی برای توسعهٔ مسیر Worker/Mini App:
+### ساخت و اجرای Mini App با بک‌اند Rust
 
 ```bash
-npm run dev:miniapp
+npm ci
+npm run build:miniapp
+npm run sync:miniapp
 ```
 
-سرور محلی روی پورت **۸۷۸۷** اجرا می‌شود:
+خروجی در `apps/miniapp/` قرار می‌گیرد و بک‌اند Rust همان پوشه را سرو می‌کند. برای اجرای محلی بک‌اند به PostgreSQL و متغیرهای محیطی نیاز است:
 
-`http://localhost:8787`
+```bash
+cd backend
+cargo run --bin konkor-backend
+```
 
-این محیط از Worker محلی و MemoryStore همراه بستهٔ دمو استفاده می‌کند. داده‌های آن Production نیستند و برای نگهداری پایدار اطلاعات کاربران طراحی نشده‌اند.
+فهرست کامل متغیرها و مراحل استقرار در [docs/deployment/altare-deployment.md](docs/deployment/altare-deployment.md) آمده است. مسیر قدیمی Worker با `npm run dev:miniapp` روی پورت **۸۷۸۷** فقط برای توسعهٔ همان مسیر است و دادهٔ آن پایدار نیست.
 
 ### اجرای اپ React
 
@@ -686,26 +697,44 @@ Content-Type: application/json
 - عدم نگهداری Secret در Git، Frontend یا Logهای عمومی.
 - استفاده از Idempotency برای جلوگیری از ثبت چندبارهٔ یک تلاش.
 
-### Secretها و متغیرهای محیطی Worker
+### متغیرهای محیطی بک‌اند Rust روی Altare
 
-مقادیر واقعی را فقط در Cloudflare Worker Secrets یا محل امن و متناسب با محیط اجرا تعریف کنید؛ آن‌ها را داخل مخزن Commit نکنید.
+مقادیر واقعی را فقط در بخش Secrets پنل Altare نگهداری کنید؛ آن‌ها را در مخزن یا لاگ قرار ندهید.
 
 | نام | کاربرد |
 |---|---|
-| `TELEGRAM_BOT_TOKEN` | اعتبارسنجی و ارتباط با Bot API |
-| `TELEGRAM_WEBHOOK_SECRET` | اعتبارسنجی درخواست‌های ورودی تلگرام |
-| `ADMIN_API_TOKEN` | حفاظت از مسیرهای مدیریتی |
-| `SESSION_SECRET` | امضای Session |
-| `SUPABASE_URL` | آدرس پروژهٔ Supabase |
-| `SUPABASE_SERVICE_ROLE_KEY` | دسترسی امن Worker به Supabase |
-| `ENVIRONMENT` | در Production باید `production` باشد |
-| `ALLOW_DEMO_AUTH` | ورود نمایشی؛ در Production باید غیرفعال باشد |
+| `DATABASE_URL` | اتصال PostgreSQL 17 با `sslmode=require` |
+| `TELEGRAM_BOT_TOKEN` | توکن ربات تلگرام؛ فقط در Secret سرور |
+| `TELEGRAM_WEBHOOK_SECRET` | اعتبارسنجی هدر `X-Telegram-Bot-Api-Secret-Token` |
+| `SESSION_SECRET` | امضای توکن نشست؛ در Production الزامی |
+| `PUBLIC_BASE_URL` | نشانی عمومی HTTPS اپ |
+| `STATIC_DIR` | پوشهٔ فایل‌های Mini App (پیش‌فرض `apps/miniapp`) |
+| `ADMIN_TELEGRAM_IDS` | شناسه‌های عددی ادمین‌های اضافه؛ `@Rera101` همیشه مجاز است |
+| `ADMIN_TELEGRAM_USERNAMES` | نام‌های کاربری ادمین‌های اضافه؛ پیش‌فرض `Rera101` |
+| `ADMIN_API_TOKEN` | توکن سرور برای هدر `x-admin-token` (اختیاری) |
+| `APP_ENV` | در Production برابر `production` |
 
-در Production، نبود پیکربندی پایدار و احراز هویت امن باید مانع فعال‌سازی واقعی محصول شود.
+دسترسی پنل مدیریت برای همهٔ کاربران به‌جز `@Rera101` بسته است. مسیر قدیمی Worker متغیرهای جداگانه‌ای دارد (`SUPABASE_URL`، `SUPABASE_SERVICE_ROLE_KEY`، `ENVIRONMENT`، `ALLOW_DEMO_AUTH`) که فقط برای توسعهٔ همان مسیر قدیمی استفاده می‌شوند.
 
 ---
 
-## ☁️ انتشار Cloudflare Worker
+## ☁️ استقرار روی Altare (مسیر زنده)
+
+نشانی زندهٔ فعلی: **https://konkortelegrambot.go.altare.global**
+
+راهنمای کامل در [docs/deployment/altare-deployment.md](docs/deployment/altare-deployment.md) است. خلاصهٔ مسیر:
+
+1. دستورهای `npm ci`، `npm run build:miniapp` و `npm run sync:miniapp` را اجرا کنید.
+2. اعتبارسنجی محلی: `npm run typecheck`، `npm test` و `npm run check:preflight`.
+3. تغییرات را در `main` ثبت کنید؛ Altare از شاخهٔ `main` بیلد می‌گیرد و باینری `konkor-backend` را اجرا می‌کند.
+4. مهاجرت‌های `backend/migrations/*.sql` در اتصال پایگاه داده به‌صورت خودکار اجرا می‌شوند.
+5. نشانی‌های `/health` و `/ready` را روی دامنهٔ زنده بررسی کنید.
+
+---
+
+## ☁️ مسیر قدیمی: انتشار Cloudflare Worker
+
+این بخش فقط برای مسیر قدیمی `apps/worker/` است و استقرار زنده نیست.
 
 نام Worker در `apps/worker/wrangler.jsonc`:
 
@@ -759,56 +788,54 @@ curl -i https://adaptive-exam-worker.ael-worker.workers.dev/api/health
 
 ## 🤖 تلگرام و Mini App
 
-مسیر Mini App از طریق فایل‌های `apps/miniapp` عرضه می‌شود و درخواست‌های API آن به Worker می‌رسند.
+فایل‌های `apps/miniapp` روی دامنهٔ Altare سرو می‌شوند و درخواست‌های API به همان بک‌اند Rust می‌رسند.
 
-آدرس وب‌هوک مورد انتظار در Worker:
+نشانی وب‌هوک:
 
-`https://adaptive-exam-worker.ael-worker.workers.dev/api/telegram/webhook`
+`https://konkortelegrambot.go.altare.global/api/telegram/webhook`
 
-قبل از فعال‌سازی Bot:
+ربات به این ورودی‌ها پاسخ می‌دهد:
 
-1. توکن واقعی Bot را از منبع امن دریافت کنید.
-2. Secretهای Worker را بررسی کنید.
-3. URL واقعی Mini App را روی دامنهٔ Worker تنظیم کنید.
-4. Webhook را با Secret Token ثبت کنید.
-5. خروجی `getWebhookInfo` را بررسی کنید.
-6. دریافت پیام و بازشدن Mini App را با حساب آزمایشی تست کنید.
-7. احراز هویت تلگرام و ثبت پاسخ را end-to-end آزمایش کنید.
+- `/start` و `/help`: پیام خوش‌آمد قابل‌تنظیم از پنل مدیریت و دکمهٔ ورود به Mini App.
+- `/reminder` و دکمهٔ شیشه‌ای «یادآور روزانه»: راهنمای تنظیم ساعت مطالعه.
+- همهٔ پیام‌های ورودی و دکمه‌ها برای پیگیری در بخش «پیام‌های تلگرام» پنل مدیریت آرشیو می‌شوند.
 
 ### هشدار دربارهٔ سرویس Polling قدیمی
 
-اسکریپت `npm run bot`، یعنی `scripts/qa/telegram-bot-service.mjs`، برای Long Polling است و هنگام شروع، Webhook را حذف می‌کند تا بتواند از `getUpdates` استفاده کند. آن را هم‌زمان با Webhook Production اجرا نکنید؛ ممکن است اتصال ورودی ربات را مختل کند. برای مسیر Worker، Webhook باید با روش امن و مستندشده مدیریت شود.
+اسکریپت `npm run bot`، یعنی `scripts/qa/telegram-bot-service.mjs`، برای Long Polling است و هنگام شروع Webhook را حذف می‌کند. آن را هم‌زمان با Webhook زنده اجرا نکنید. این اسکریپت فقط ابزار توسعه است و مسیر اصلی، Webhook بک‌اند Rust است.
 
 ---
 
 ## 🗃️ API
 
-Backend با **Hono** روی Cloudflare Workers پیاده‌سازی شده است. جزئیات قراردادها و پاسخ‌ها در [مرجع API](docs/api/api.md) نگهداری می‌شود.
+بک‌اند زنده با **Rust/Axum** در `backend/` پیاده‌سازی شده و روی Altare اجرا می‌شود. مسیرهای اصلی:
 
 | مسیر | کاربرد |
 |---|---|
-| `GET /api/health` | بررسی سلامت Worker |
-| `POST /api/auth/telegram` | ورود با Telegram Init Data |
-| `POST /api/auth/demo` | ورود نمایشی در محیط مجاز توسعه |
-| `GET /api/me` | اطلاعات کاربر جاری |
-| `GET /api/home` | داشبورد و خلاصهٔ وضعیت یادگیری |
-| `GET /api/tracks` و `PUT /api/tracks` | خواندن و تنظیم گرایش‌های فعال |
-| `GET /api/queue` | دریافت صف مطالعه و مرور |
-| `POST /api/answers` | ثبت پاسخ و دریافت گزارش تصحیح |
-| `GET /api/map` | نقشهٔ مسیر یادگیری |
-| `GET /api/night-quiz` | کوییز شبانه |
-| `GET /api/diagnostic` | آزمون تشخیصی |
-| `GET /api/exam-structure` | ساختار مدل‌شدهٔ آزمون بر اساس سطح و سال |
-| `POST /api/exam-simulation/start` | شروع جلسهٔ شبیه‌سازی |
-| `POST /api/exam-simulation/answer` | ثبت پاسخ جلسهٔ شبیه‌سازی |
+| `GET /health`، `GET /ready`، `GET /api/health` | سلامت و آمادگی سرویس |
+| `POST /api/telegram/webhook` | دریافت آپدیت تلگرام با بررسی Secret |
+| `POST /api/auth/telegram`، `POST /api/auth/demo` | ورود با Telegram Init Data؛ ورود آزمایشی فقط در توسعه |
+| `GET /api/me`، `PUT /api/me/profile`، `PUT /api/me/subjects` | پروفایل و درس‌های کاربر |
+| `GET/PUT /api/exam-selection`، `GET/PUT /api/course-selections` | انتخاب آزمون و درس |
+| `GET /api/audio/episodes`، `GET /api/exam-simulation`، `GET /api/exam-simulation/{id}` | محتوای کتابخانه و تاریخچهٔ آزمون |
+| `GET /api/subjects`، `/api/majors`، `/api/catalog`، `/api/questions`، `/api/questions/{id}` | کاتالوگ و سؤال بدون کلید |
+| `POST /api/practice/attempts`، `POST /api/practice/answer` | بلیت تلاش و تصحیح سمت سرور با افشای کلید فقط پس از پاسخ |
+| `POST /api/exams`، `GET /api/exams/{id}`، `POST /api/exams/{id}/submit` | ساخت، خواندن و ارسال آزمون |
+| `GET /api/flashcards`، `POST /api/flashcards/{id}/review` | فلش‌کارت و مرور FSRS |
+| `POST /api/reports`، `POST /api/feedback` | گزارش محتوا و پیام به ادمین |
+| `GET/PUT /api/reminders`، `POST /api/reminders/test` | یادآور روزانه |
+| `GET /api/admin/me`، `/api/admin/stats`، `/api/admin/analytics` | دسترسی، آمار کلی و نمودارهای مدیریت (فقط ادمین) |
+| `GET /api/admin/reports`، `/api/admin/reports/{id}/messages`، `POST .../reply`، `POST .../status` | مدیریت گزارش‌ها (فقط ادمین) |
+| `GET /api/admin/telegram-messages`، `GET/PUT /api/admin/settings` | آرشیو تلگرام و تنظیمات (فقط ادمین) |
+| `GET /api/admin/telegram/webhook-info`، `POST /api/admin/telegram/webhook/set` | وضعیت و تنظیم وب‌هوک (فقط ادمین) |
 
-به‌جز مسیرهای احراز هویت و Health، مسیرهای محافظت‌شده به هدر زیر نیاز دارند:
+به‌جز مسیرهای احراز هویت، وب‌هوک و Health، مسیرها به هدر زیر نیاز دارند:
 
 ```http
 Authorization: Bearer <session_token>
 ```
 
-اگر شبیه‌سازی رسمی یک سطح یا سال در Backend موجود نباشد، API باید آن را صریح اعلام کند؛ ساختار یا محتوای ساختگی نباید به‌عنوان آزمون رسمی نمایش داده شود.
+مسیرهای `/api/admin/*` علاوه بر نشست معتبر، فقط برای حساب تلگرامی `@Rera101` باز هستند و برای سایر کاربران `403` برمی‌گردانند. API نبود داده را صریح اعلام می‌کند و محتوای ساختگی جای خالی را پر نمی‌کند.
 
 ---
 
@@ -879,15 +906,15 @@ git push -u origin feat/short-description
 
 بر اساس گزارش‌های ممیزی موجود، اولویت‌های اصلی توسعه عبارت‌اند از:
 
-1. **تکمیل بانک سؤال رسمی:** افزایش پوشش سال‌به‌سال با ثبت شناسنامه، کلید، منبع و متادیتای معتبر.
-2. **پوشش واقعی دکتری مدیریت:** گردآوری و اعتبارسنجی دفترچه‌های رسمی؛ در وضعیت ممیزی‌شده، دفترچهٔ رسمی دکتری وجود ندارد.
-3. **یکپارچه‌سازی منبع محتوا:** حذف واگرایی داده‌های React و Worker و تعریف بسته‌های محتوایی مشترک.
-4. **یکپارچه‌سازی Engine:** کاهش منطق تکراری و گسترش تست‌های Parity از سناریوهای محدود به مسیرهای واقعی کاربر.
-5. **مهاجرت امن React:** حذف کلیدهای پاسخ از Bundle و انتقال مصرف‌کنندگان قدیمی به API سمت سرور.
-6. **فعال‌سازی Production پایدار:** اتصال Supabase، اجرای Migrationهای باقی‌مانده، بستن ورود نمایشی و تأیید پایداری داده.
-7. **تکمیل تلگرام:** تنظیم URL منو، بررسی Webhook و اجرای E2E با Bot واقعی.
-8. **Rate Limit سراسری و مانیتورینگ:** تکمیل زیرساخت توزیع‌شده، مجوزهای لازم و Alerting.
-9. **پایلوت یادگیری داستان‌محور:** ارزیابی محدود یک درس مفهومی با اسکیل‌های تخصصی داستان‌نویسی، پادکست، فلش‌کارت و آزمون؛ تنها پس از تعیین قراردادهای محتوا، کنترل حقوقی و معیارهای سنجش یادگیری.
+1. **بستن مانع امنیتی CI:** رفع آسیب‌پذیری `vite` و سبزکردن ممیزی وابستگی‌های Production.
+2. **تکمیل دادهٔ زنده:** پاک‌سازی هر دادهٔ آزمایشی باقی‌مانده، تأیید آمار پنل مدیریت روی کاربران واقعی و تست دستی ربات.
+3. **تکمیل پوشش محتوای درس‌های خالی:** درس‌های `tourism_policy`، `tourism_planning_management` و `research_methodology` در هر دو مقطع و `financial_management` و `economics` در دکتری به سؤال دارای منبع و کلید تأییدشده نیاز دارند.
+4. **تکمیل بانک سؤال رسمی:** افزایش پوشش سال‌به‌سال با ثبت شناسنامه، کلید، منبع و متادیتای معتبر، با تفکیک پاسخ رسمی از پاسخ مشتق‌شده.
+5. **بازبینی PRهای باز:** ادغام `#102` پس از rebase و اجرای مهاجرت روی PostgreSQL واقعی، تصمیم روی `#99` پس از precheck و بازبینی مستقل، و تبدیل پیشنهادهای `#95` به PRهای کوچک.
+6. **اتصال فلش‌کارت به سرور:** اتصال UI به API فلش‌کارت و نمایش صادقانهٔ پوشش ناقص هر درس.
+7. **کتابخانهٔ درس‌نامه و صوت واقعی:** بارگذاری فایل‌های صوتی واقعی پیش از هر ادعای «صوت»؛ تا آن زمان عنوان و شمارنده‌ها «متن» هستند.
+8. **یکپارچه‌سازی Engine:** کاهش منطق تکراری بین React، بک‌اند Rust و مسیر قدیمی Worker و گسترش تست‌های Parity.
+9. **پایلوت یادگیری داستان‌محور:** ارزیابی محدود یک درس مفهومی با اسکیل‌های تخصصی داستان‌نویسی، پادکست، فلش‌کارت و آزمون؛ تنها پس از تعیین قرارداد محتوا، کنترل حقوقی و سنجه‌های سنجش یادگیری.
 
 ---
 
@@ -895,6 +922,9 @@ git push -u origin feat/short-description
 
 | سند | توضیح |
 |---|---|
+| [ممیزی مینی‌اپ و پلن رفع ایرادها](docs/design/MINIAPP_AUDIT_AND_FIX_PLAN_FA.md) | فهرست ایرادهای UI، API، ربات و محتوا با وضعیت |
+| [استقرار بک‌اند Rust روی Altare](docs/deployment/altare-deployment.md) | متغیرهای محیطی، مراحل استقرار و پنل مدیریت |
+| [پلن دسترسی ادمین، آمار و صداقت داده](docs/design/ADMIN_AND_BOT_COMPLETION_PLAN_FA.md) | دسته‌بندی کارهای انجام‌شده و باز برای پنل ادمین، ربات و پاک‌سازی داده |
 | [راهبرد یادگیری داستان‌محور و صوتی](docs/learning/LEARNING_EXPERIENCE_STRATEGY.md) | طراحی پادکست داستانی، استفاده از Agent Skills گیت‌هاب، فلش‌کارت، نگاشت سؤال‌ها، کنترل کیفیت و طرح پایلوت؛ پیشنهاد است، نه قابلیت منتشرشده. |
 | [اسکیل تولید صوت فارسی چندگوینده](skills/persian-multivoice-audio-producer/SKILL.md) | تحقیق موتورهای TTS فارسی، انتخاب و ممیزی صدا، تلفظ، چندگویندگی، تولید قطعه‌ای، هم‌ترازی متن/صوت، کنترل کیفیت، حقوق و تحویل؛ دستورالعمل است، نه قابلیت Runtime فعال. |
 | [وضعیت سیستم و ممیزی داده](docs/audit/SYSTEM_STATE_FA.md) | خط مبنا، شواهد فنی، بدهی‌های باز و محدودیت شاخهٔ ممیزی ۶ دسامبر ۲۰۲۶ |

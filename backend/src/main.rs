@@ -187,6 +187,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         .route("/api/reminders/test", post(reminders::test_reminder))
         .route("/api/admin/me", get(admin::me))
         .route("/api/admin/stats", get(admin::stats))
+        .route("/api/admin/analytics", get(admin::analytics))
         .route("/api/admin/content-reports", get(admin::list_reports))
         .route("/api/admin/reports", get(admin::list_reports))
         .route(

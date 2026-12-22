@@ -5,6 +5,7 @@ use axum::{
 };
 use serde::Deserialize;
 use serde_json::{json, Value};
+use sqlx::postgres::PgRow;
 use sqlx::Row;
 use std::sync::Arc;
 use uuid::Uuid;
@@ -36,10 +37,12 @@ pub struct AdminActor {
 }
 
 /// Fail-closed admin gate:
-/// 1) optional `x-admin-token` matching `ADMIN_API_TOKEN` (min 16 chars), or
-/// 2) a valid session whose Telegram user id is listed in `ADMIN_TELEGRAM_IDS`.
-/// When neither is configured every admin route returns 403.
-pub fn require_admin(state: &AppState, headers: &HeaderMap) -> Result<AdminActor, AppError> {
+/// 1) optional `x-admin-token` matching `ADMIN_API_TOKEN` (server only), or
+/// 2) a valid Telegram session whose numeric id is in `ADMIN_TELEGRAM_IDS` or
+///    whose Telegram username is in `ADMIN_TELEGRAM_USERNAMES`.
+/// The owner account `@Rera101` (id 345648482) is always allowed. Every other
+/// account receives 403 from all `/api/admin/*` routes.
+pub async fn require_admin(state: &AppState, headers: &HeaderMap) -> Result<AdminActor, AppError> {
     if let Some(expected) = state.config.admin_api_token.as_deref() {
         if let Some(got) = headers
             .get("x-admin-token")
@@ -58,7 +61,27 @@ pub fn require_admin(state: &AppState, headers: &HeaderMap) -> Result<AdminActor
     }
 
     let session = extract_session_from_headers(headers, &state.config.session_secret)?;
-    if state.config.admin_telegram_ids.contains(&session.tgid) {
+    let mut allowed = state.config.admin_telegram_ids.contains(&session.tgid);
+    if !allowed {
+        let username: Option<String> =
+            sqlx::query_scalar::<_, Option<String>>("SELECT username FROM users WHERE id = $1")
+                .bind(session.uid)
+                .fetch_optional(&state.pool)
+                .await?
+                .flatten();
+        let normalized = username
+            .unwrap_or_default()
+            .trim()
+            .trim_start_matches('@')
+            .to_lowercase();
+        allowed = !normalized.is_empty()
+            && state
+                .config
+                .admin_telegram_usernames
+                .iter()
+                .any(|name| name == &normalized);
+    }
+    if allowed {
         Ok(AdminActor {
             label: format!("tg:{}", session.tgid),
             telegram_user_id: Some(session.tgid),
@@ -72,7 +95,7 @@ pub async fn me(
     State(state): State<Arc<AppState>>,
     headers: HeaderMap,
 ) -> Result<Json<Value>, AppError> {
-    let actor = require_admin(&state, &headers)?;
+    let actor = require_admin(&state, &headers).await?;
     Ok(Json(json!({
         "ok": true,
         "admin": true,
@@ -85,7 +108,7 @@ pub async fn stats(
     State(state): State<Arc<AppState>>,
     headers: HeaderMap,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
 
     let users_total: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM users")
         .fetch_one(&state.pool)
@@ -152,6 +175,23 @@ pub async fn stats(
     .fetch_one(&state.pool)
     .await?;
 
+    let study = study_summary(&state).await?;
+    let top_user = study_users(&state)
+        .await?
+        .into_iter()
+        .find(|user| user.get::<i64, _>("seconds") > 0)
+        .map(|row| study_user_json(&row));
+    let avg_all = if study.total_users > 0 {
+        round_minutes(study.total_seconds as f64 / study.total_users as f64)
+    } else {
+        0.0
+    };
+    let avg_active = if study.active_users > 0 {
+        round_minutes(study.total_seconds as f64 / study.active_users as f64)
+    } else {
+        0.0
+    };
+
     Ok(Json(json!({
         "ok": true,
         "stats": {
@@ -171,6 +211,437 @@ pub async fn stats(
             "contentReportsOpen": content_reports_open,
             "telegramMessagesTotal": telegram_messages_total,
             "telegramMessages7d": telegram_messages_7d,
+            "totalStudyMinutes": round_minutes(study.total_seconds as f64),
+            "avgStudyMinutesAll": avg_all,
+            "avgStudyMinutesActive": avg_active,
+            "activeStudyUsers": study.active_users,
+            "topUser": top_user,
+        }
+    })))
+}
+
+const STUDY_EVENTS_CTE: &str = r#"
+WITH events AS (
+    SELECT user_id, consumed_at AS ts FROM practice_attempts WHERE consumed_at IS NOT NULL
+    UNION ALL
+    SELECT user_id, answered_at AS ts FROM exam_answers
+    UNION ALL
+    SELECT user_id, reviewed_at AS ts FROM flashcard_reviews
+    UNION ALL
+    SELECT user_id, submitted_at AS ts FROM exams WHERE submitted_at IS NOT NULL
+    UNION ALL
+    SELECT user_id, created_at AS ts FROM exams
+),
+ordered AS (
+    SELECT user_id, ts,
+           LEAST(GREATEST(EXTRACT(EPOCH FROM (ts - LAG(ts) OVER (PARTITION BY user_id ORDER BY ts))), 0), 900) AS gap
+    FROM events
+),
+durations AS (
+    SELECT user_id, SUM(CASE WHEN gap IS NULL THEN 60 ELSE gap END) AS seconds
+    FROM ordered
+    GROUP BY user_id
+)
+"#;
+
+struct StudySummary {
+    total_users: i64,
+    active_users: i64,
+    total_seconds: i64,
+}
+
+fn round_minutes(seconds: f64) -> f64 {
+    ((seconds / 60.0) * 10.0).round() / 10.0
+}
+
+/// Estimated study time per user: every recorded activity event adds its gap to
+/// the previous event, capped at 15 minutes, and the first event adds one minute.
+async fn study_summary(state: &AppState) -> Result<StudySummary, AppError> {
+    let sql = format!(
+        r#"{STUDY_EVENTS_CTE}
+        SELECT
+            (SELECT COUNT(*) FROM users)::bigint AS total_users,
+            (SELECT COUNT(*) FROM users u JOIN durations d ON d.user_id = u.id WHERE d.seconds > 0)::bigint AS active_users,
+            COALESCE((SELECT SUM(d.seconds) FROM durations d JOIN users u ON u.id = d.user_id), 0)::bigint AS total_seconds
+        "#
+    );
+    let row = sqlx::query(&sql).fetch_one(&state.pool).await?;
+    Ok(StudySummary {
+        total_users: row.get("total_users"),
+        active_users: row.get("active_users"),
+        total_seconds: row.get("total_seconds"),
+    })
+}
+
+async fn study_users(state: &AppState) -> Result<Vec<PgRow>, AppError> {
+    let sql = format!(
+        r#"{STUDY_EVENTS_CTE}
+        SELECT u.id::text AS id,
+               u.telegram_user_id,
+               u.username,
+               u.first_name,
+               u.last_name,
+               u.created_at,
+               COALESCE(ROUND(d.seconds), 0)::bigint AS seconds,
+               gs.last_active,
+               (SELECT COUNT(*)::bigint FROM practice_attempts p WHERE p.user_id = u.id AND p.consumed_at IS NOT NULL) AS attempts,
+               (SELECT COUNT(*)::bigint FROM exam_answers a WHERE a.user_id = u.id) AS answers,
+               (SELECT COUNT(*)::bigint FROM flashcard_reviews r WHERE r.user_id = u.id) AS reviews,
+               (SELECT COUNT(*)::bigint FROM exams e WHERE e.user_id = u.id) AS exams
+        FROM users u
+        LEFT JOIN durations d ON d.user_id = u.id
+        LEFT JOIN (
+            SELECT user_id, MAX(ts) AS last_active FROM events GROUP BY user_id
+        ) gs ON gs.user_id = u.id
+        ORDER BY seconds DESC, u.created_at ASC
+        LIMIT 200
+        "#
+    );
+    Ok(sqlx::query(&sql).fetch_all(&state.pool).await?)
+}
+
+fn study_user_json(row: &PgRow) -> Value {
+    let username: Option<String> = row.get("username");
+    let first: Option<String> = row.get("first_name");
+    let last: Option<String> = row.get("last_name");
+    let telegram_user_id: i64 = row.get("telegram_user_id");
+    let full_name = format!(
+        "{} {}",
+        first.unwrap_or_default(),
+        last.unwrap_or_default()
+    )
+    .trim()
+    .to_string();
+    let display_name = if !full_name.is_empty() {
+        full_name
+    } else if let Some(name) = username.as_deref().filter(|name| !name.trim().is_empty()) {
+        format!("@{name}")
+    } else {
+        format!("کاربر {telegram_user_id}")
+    };
+    let seconds: i64 = row.get("seconds");
+    let last_active: Option<chrono::DateTime<chrono::Utc>> = row.get("last_active");
+    let created_at: chrono::DateTime<chrono::Utc> = row.get("created_at");
+    json!({
+        "id": row.get::<String, _>("id"),
+        "telegramUserId": telegram_user_id,
+        "username": username,
+        "firstName": row.get::<Option<String>, _>("first_name"),
+        "lastName": row.get::<Option<String>, _>("last_name"),
+        "displayName": display_name,
+        "studySeconds": seconds,
+        "studyMinutes": round_minutes(seconds as f64),
+        "attempts": row.get::<i64, _>("attempts"),
+        "answers": row.get::<i64, _>("answers"),
+        "reviews": row.get::<i64, _>("reviews"),
+        "exams": row.get::<i64, _>("exams"),
+        "lastActiveAt": last_active.map(|v| v.to_rfc3339()),
+        "createdAt": created_at.to_rfc3339(),
+    })
+}
+
+/// Admin analytics: averages, top study time, per-user rows, daily activity,
+/// and breakdowns for reports, questions, flashcards, exams and Telegram.
+pub async fn analytics(
+    State(state): State<Arc<AppState>>,
+    headers: HeaderMap,
+) -> Result<Json<Value>, AppError> {
+    require_admin(&state, &headers).await?;
+
+    let summary = study_summary(&state).await?;
+    let user_rows = study_users(&state).await?;
+    let users: Vec<Value> = user_rows
+        .iter()
+        .map(study_user_json)
+        .collect();
+    let top_user = user_rows
+        .iter()
+        .find(|row| row.get::<i64, _>("seconds") > 0)
+        .map(study_user_json);
+    let avg_all = if summary.total_users > 0 {
+        round_minutes(summary.total_seconds as f64 / summary.total_users as f64)
+    } else {
+        0.0
+    };
+    let avg_active = if summary.active_users > 0 {
+        round_minutes(summary.total_seconds as f64 / summary.active_users as f64)
+    } else {
+        0.0
+    };
+
+    let daily_rows = sqlx::query(
+        r#"
+        WITH days AS (
+            SELECT generate_series(
+                ((NOW() AT TIME ZONE 'Asia/Tehran')::date - INTERVAL '13 days')::date,
+                (NOW() AT TIME ZONE 'Asia/Tehran')::date,
+                INTERVAL '1 day'
+            )::date AS day
+        ),
+        signups AS (
+            SELECT (created_at AT TIME ZONE 'Asia/Tehran')::date AS day, COUNT(*) AS c FROM users GROUP BY 1
+        ),
+        answers AS (
+            SELECT (answered_at AT TIME ZONE 'Asia/Tehran')::date AS day, COUNT(*) AS c FROM exam_answers GROUP BY 1
+        ),
+        reviews AS (
+            SELECT (reviewed_at AT TIME ZONE 'Asia/Tehran')::date AS day, COUNT(*) AS c FROM flashcard_reviews GROUP BY 1
+        ),
+        attempts AS (
+            SELECT (consumed_at AT TIME ZONE 'Asia/Tehran')::date AS day, COUNT(*) AS c FROM practice_attempts WHERE consumed_at IS NOT NULL GROUP BY 1
+        ),
+        exams_done AS (
+            SELECT (submitted_at AT TIME ZONE 'Asia/Tehran')::date AS day, COUNT(*) AS c FROM exams WHERE submitted_at IS NOT NULL GROUP BY 1
+        ),
+        msgs AS (
+            SELECT (received_at AT TIME ZONE 'Asia/Tehran')::date AS day, COUNT(*) AS c FROM telegram_messages GROUP BY 1
+        ),
+        active AS (
+            SELECT day, COUNT(DISTINCT user_id) AS c FROM (
+                SELECT (answered_at AT TIME ZONE 'Asia/Tehran')::date AS day, user_id FROM exam_answers
+                UNION ALL SELECT (reviewed_at AT TIME ZONE 'Asia/Tehran')::date, user_id FROM flashcard_reviews
+                UNION ALL SELECT (consumed_at AT TIME ZONE 'Asia/Tehran')::date, user_id FROM practice_attempts WHERE consumed_at IS NOT NULL
+                UNION ALL SELECT (submitted_at AT TIME ZONE 'Asia/Tehran')::date, user_id FROM exams WHERE submitted_at IS NOT NULL
+            ) x GROUP BY day
+        )
+        SELECT to_char(d.day, 'YYYY-MM-DD') AS day,
+               COALESCE(s.c, 0)::bigint AS signups,
+               COALESCE(a.c, 0)::bigint AS answers,
+               COALESCE(r.c, 0)::bigint AS reviews,
+               COALESCE(p.c, 0)::bigint AS attempts,
+               COALESCE(e.c, 0)::bigint AS exams,
+               COALESCE(m.c, 0)::bigint AS messages,
+               COALESCE(ac.c, 0)::bigint AS active_users
+        FROM days d
+        LEFT JOIN signups s ON s.day = d.day
+        LEFT JOIN answers a ON a.day = d.day
+        LEFT JOIN reviews r ON r.day = d.day
+        LEFT JOIN attempts p ON p.day = d.day
+        LEFT JOIN exams_done e ON e.day = d.day
+        LEFT JOIN msgs m ON m.day = d.day
+        LEFT JOIN active ac ON ac.day = d.day
+        ORDER BY d.day ASC
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    let daily: Vec<Value> = daily_rows
+        .into_iter()
+        .map(|row| {
+            json!({
+                "date": row.get::<String, _>("day"),
+                "signups": row.get::<i64, _>("signups"),
+                "answers": row.get::<i64, _>("answers"),
+                "reviews": row.get::<i64, _>("reviews"),
+                "attempts": row.get::<i64, _>("attempts"),
+                "exams": row.get::<i64, _>("exams"),
+                "telegramMessages": row.get::<i64, _>("messages"),
+                "activeUsers": row.get::<i64, _>("active_users"),
+            })
+        })
+        .collect();
+
+    let report_status_rows = sqlx::query(
+        r#"
+        SELECT status AS key, COUNT(*)::bigint AS count FROM (
+            SELECT status FROM feedback_threads
+            UNION ALL
+            SELECT status FROM content_reports
+        ) r
+        GROUP BY status
+        ORDER BY count DESC
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    let reports_by_status: Vec<Value> = report_status_rows
+        .into_iter()
+        .map(|row| json!({ "key": row.get::<String, _>("key"), "count": row.get::<i64, _>("count") }))
+        .collect();
+
+    let report_category_rows = sqlx::query(
+        r#"
+        SELECT category AS key, COUNT(*)::bigint AS count FROM (
+            SELECT category FROM feedback_threads
+            UNION ALL
+            SELECT CASE WHEN target_type = 'question' THEN 'question_report' ELSE 'content_issue' END AS category FROM content_reports
+        ) c
+        GROUP BY category
+        ORDER BY count DESC
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    let reports_by_category: Vec<Value> = report_category_rows
+        .into_iter()
+        .map(|row| json!({ "key": row.get::<String, _>("key"), "count": row.get::<i64, _>("count") }))
+        .collect();
+
+    let question_level_rows = sqlx::query(
+        r#"
+        SELECT COALESCE(q.level_id, 'other') AS key,
+               COALESCE(l.title_fa, 'بدون مقطع') AS title,
+               COUNT(*) FILTER (WHERE q.visible_public AND NOT q.quarantined)::bigint AS visible,
+               COUNT(*)::bigint AS total
+        FROM questions q
+        LEFT JOIN exam_levels l ON l.id = q.level_id
+        GROUP BY q.level_id, l.title_fa
+        ORDER BY total DESC
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    let questions_by_level: Vec<Value> = question_level_rows
+        .into_iter()
+        .map(|row| {
+            json!({
+                "key": row.get::<String, _>("key"),
+                "title": row.get::<String, _>("title"),
+                "visible": row.get::<i64, _>("visible"),
+                "total": row.get::<i64, _>("total"),
+            })
+        })
+        .collect();
+
+    let question_subject_rows = sqlx::query(
+        r#"
+        SELECT COALESCE(q.subject_id, 'other') AS key,
+               COALESCE(s.title_fa, 'بدون درس') AS title,
+               COUNT(*) FILTER (WHERE q.visible_public AND NOT q.quarantined)::bigint AS visible,
+               COUNT(*)::bigint AS total
+        FROM questions q
+        LEFT JOIN subjects s ON s.id = q.subject_id
+        GROUP BY q.subject_id, s.title_fa
+        ORDER BY visible DESC, total DESC
+        LIMIT 15
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    let questions_by_subject: Vec<Value> = question_subject_rows
+        .into_iter()
+        .map(|row| {
+            json!({
+                "key": row.get::<String, _>("key"),
+                "title": row.get::<String, _>("title"),
+                "visible": row.get::<i64, _>("visible"),
+                "total": row.get::<i64, _>("total"),
+            })
+        })
+        .collect();
+
+    let flashcard_rows = sqlx::query(
+        r#"
+        SELECT COALESCE(f.subject_id, 'other') AS key,
+               COALESCE(s.title_fa, 'بدون درس') AS title,
+               COUNT(*)::bigint AS count
+        FROM flashcards f
+        LEFT JOIN subjects s ON s.id = f.subject_id
+        WHERE f.active = TRUE AND f.quarantined = FALSE
+        GROUP BY f.subject_id, s.title_fa
+        ORDER BY count DESC
+        LIMIT 15
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    let flashcards_by_subject: Vec<Value> = flashcard_rows
+        .into_iter()
+        .map(|row| {
+            json!({
+                "key": row.get::<String, _>("key"),
+                "title": row.get::<String, _>("title"),
+                "count": row.get::<i64, _>("count"),
+            })
+        })
+        .collect();
+
+    let users_level_rows = sqlx::query(
+        r#"
+        SELECT COALESCE(u.level_id, 'none') AS key,
+               COALESCE(l.title_fa, 'انتخاب نشده') AS title,
+               COUNT(*)::bigint AS count
+        FROM users u
+        LEFT JOIN exam_levels l ON l.id = u.level_id
+        GROUP BY u.level_id, l.title_fa
+        ORDER BY count DESC
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    let users_by_level: Vec<Value> = users_level_rows
+        .into_iter()
+        .map(|row| {
+            json!({
+                "key": row.get::<String, _>("key"),
+                "title": row.get::<String, _>("title"),
+                "count": row.get::<i64, _>("count"),
+            })
+        })
+        .collect();
+
+    let exam_row = sqlx::query(
+        r#"
+        SELECT COUNT(*)::bigint AS total,
+               COUNT(*) FILTER (WHERE status = 'submitted')::bigint AS submitted,
+               COALESCE(AVG(score_percent) FILTER (WHERE status = 'submitted'), 0)::float8 AS avg_score
+        FROM exams
+        "#,
+    )
+    .fetch_one(&state.pool)
+    .await?;
+    let exam_total: i64 = exam_row.get("total");
+    let exam_submitted: i64 = exam_row.get("submitted");
+    let exam_avg: f64 = exam_row.get("avg_score");
+
+    let telegram_row = sqlx::query(
+        r#"
+        SELECT COUNT(*)::bigint AS total,
+               COUNT(DISTINCT COALESCE(sender_telegram_id, chat_id))::bigint AS unique_senders,
+               MAX(received_at) AS last_at
+        FROM telegram_messages
+        "#,
+    )
+    .fetch_one(&state.pool)
+    .await?;
+    let tg_last: Option<chrono::DateTime<chrono::Utc>> = telegram_row.get("last_at");
+
+    Ok(Json(json!({
+        "ok": true,
+        "analytics": {
+            "study": {
+                "totalUsers": summary.total_users,
+                "activeUsers": summary.active_users,
+                "totalSeconds": summary.total_seconds,
+                "totalMinutes": round_minutes(summary.total_seconds as f64),
+                "avgMinutesAll": avg_all,
+                "avgMinutesActive": avg_active,
+                "topUser": top_user,
+                "users": users,
+            },
+            "daily": daily,
+            "reports": {
+                "byStatus": reports_by_status,
+                "byCategory": reports_by_category,
+            },
+            "questions": {
+                "byLevel": questions_by_level,
+                "bySubject": questions_by_subject,
+            },
+            "flashcards": {
+                "bySubject": flashcards_by_subject,
+            },
+            "usersByLevel": users_by_level,
+            "exams": {
+                "total": exam_total,
+                "submitted": exam_submitted,
+                "avgScorePercent": (exam_avg * 100.0).round() / 100.0,
+            },
+            "telegram": {
+                "totalMessages": telegram_row.get::<i64, _>("total"),
+                "uniqueSenders": telegram_row.get::<i64, _>("unique_senders"),
+                "lastMessageAt": tg_last.map(|v| v.to_rfc3339()),
+            },
         }
     })))
 }
@@ -186,7 +657,7 @@ pub async fn list_reports(
     headers: HeaderMap,
     Query(query): Query<ReportsQuery>,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
     let status = query
         .status
         .as_deref()
@@ -269,7 +740,7 @@ pub async fn list_report_messages(
     headers: HeaderMap,
     Path(id): Path<String>,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
     let thread_id = Uuid::parse_str(&id)
         .map_err(|_| AppError::NotFound("گفتگو پیدا نشد".into()))?;
 
@@ -323,7 +794,7 @@ pub async fn update_report_status(
     Path(id): Path<String>,
     Json(payload): Json<StatusRequest>,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
     let status = payload.status.trim();
     if !ALLOWED_STATUSES.contains(&status) {
         return Err(AppError::BadRequest("وضعیت گزارش نامعتبر است".into()));
@@ -371,7 +842,7 @@ pub async fn reply_to_report(
     Path(id): Path<String>,
     Json(payload): Json<ReplyRequest>,
 ) -> Result<Json<Value>, AppError> {
-    let actor = require_admin(&state, &headers)?;
+    let actor = require_admin(&state, &headers).await?;
     let text = payload
         .reply
         .or(payload.body)
@@ -482,7 +953,7 @@ pub async fn list_telegram_messages(
     headers: HeaderMap,
     Query(query): Query<LimitQuery>,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
     let limit = query.limit.unwrap_or(100).clamp(1, 500);
 
     let rows = sqlx::query(
@@ -556,7 +1027,7 @@ pub async fn get_settings(
     State(state): State<Arc<AppState>>,
     headers: HeaderMap,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
     let settings = load_settings(&state).await?;
     Ok(Json(json!({ "ok": true, "settings": settings })))
 }
@@ -576,7 +1047,7 @@ pub async fn update_settings(
     headers: HeaderMap,
     Json(payload): Json<UpdateSettingsRequest>,
 ) -> Result<Json<Value>, AppError> {
-    let actor = require_admin(&state, &headers)?;
+    let actor = require_admin(&state, &headers).await?;
     let mut tx = state.pool.begin().await?;
 
     if let Some(welcome) = payload.welcome_message {
@@ -655,7 +1126,7 @@ pub async fn telegram_webhook_info(
     State(state): State<Arc<AppState>>,
     headers: HeaderMap,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
     let token = state
         .config
         .telegram_bot_token
@@ -693,7 +1164,7 @@ pub async fn set_telegram_webhook(
     State(state): State<Arc<AppState>>,
     headers: HeaderMap,
 ) -> Result<Json<Value>, AppError> {
-    require_admin(&state, &headers)?;
+    require_admin(&state, &headers).await?;
     let token = state
         .config
         .telegram_bot_token

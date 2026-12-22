@@ -13,6 +13,7 @@ pub struct AppConfig {
     pub static_dir: String,
     pub allow_demo_auth: bool,
     pub admin_telegram_ids: Vec<i64>,
+    pub admin_telegram_usernames: Vec<String>,
     pub admin_api_token: Option<String>,
 }
 
@@ -110,12 +111,30 @@ impl AppConfig {
             .unwrap_or(false)
             && app_env != "production";
 
-        let admin_telegram_ids: Vec<i64> = env::var("ADMIN_TELEGRAM_IDS")
-            .unwrap_or_default()
-            .split(|c: char| c == ',' || c == ';' || c.is_whitespace())
-            .filter_map(|part| part.trim().parse::<i64>().ok())
-            .filter(|id| *id > 0)
-            .collect();
+        // The owner account (@Rera101) is always an admin, even when the
+        // environment variable is missing or overridden. Extra numeric ids can
+        // be listed in ADMIN_TELEGRAM_IDS.
+        let mut admin_telegram_ids: Vec<i64> = vec![345_648_482];
+        if let Ok(raw) = env::var("ADMIN_TELEGRAM_IDS") {
+            admin_telegram_ids.extend(
+                raw.split(|c: char| c == ',' || c == ';' || c.is_whitespace())
+                    .filter_map(|part| part.trim().parse::<i64>().ok())
+                    .filter(|id| *id > 0),
+            );
+        }
+        admin_telegram_ids.sort_unstable();
+        admin_telegram_ids.dedup();
+
+        let mut admin_telegram_usernames: Vec<String> = vec!["rera101".to_string()];
+        if let Ok(raw) = env::var("ADMIN_TELEGRAM_USERNAMES") {
+            admin_telegram_usernames.extend(
+                raw.split(|c: char| c == ',' || c == ';' || c.is_whitespace())
+                    .map(|part| part.trim().trim_start_matches('@').to_lowercase())
+                    .filter(|name| !name.is_empty()),
+            );
+        }
+        admin_telegram_usernames.sort();
+        admin_telegram_usernames.dedup();
 
         let admin_api_token = env::var("ADMIN_API_TOKEN")
             .ok()
@@ -134,6 +153,7 @@ impl AppConfig {
             static_dir,
             allow_demo_auth,
             admin_telegram_ids,
+            admin_telegram_usernames,
             admin_api_token,
         })
     }

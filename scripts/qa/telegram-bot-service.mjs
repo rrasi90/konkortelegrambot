@@ -29,6 +29,7 @@ async function startPolling() {
   await tg('setMyCommands', {
     commands: [
       { command: 'start', description: 'شروع / بازکردن سامانه' },
+      { command: 'help', description: 'راهنما و دکمه‌های ورود' },
       { command: 'reminder', description: 'یادآور روزانهٔ مرور' },
     ],
   });
@@ -49,25 +50,29 @@ async function startPolling() {
         for (const update of data.result) {
           offset = Math.max(offset, update.update_id + 1);
 
-          const msg = update.message || update.edited_message;
-          if (!msg || !msg.chat) continue;
-
-          // پاسخ به دکمهٔ «یادآور روزانه» در پیام خوش‌آمد
-          if (update.callback_query?.data === 'reminder_info') {
-            await tg('answerCallbackQuery', { callback_query_id: update.callback_query.id });
-            await tg('sendMessage', {
-              chat_id: update.callback_query.message?.chat?.id ?? chatId,
-              text:
-                '⏰ یادآور روزانه\n\n' +
-                'از داخل مینی‌اپ: تب «تنظیمات» → ساعت مطالعه روزانه را مشخص کنید و یک زمان ثابت برای مرور بگذارید.',
-              reply_markup: {
-                inline_keyboard: [
-                  [{ text: '⚙️ باز کردن تنظیمات', web_app: { url: APP_URL } }],
-                ],
-              },
-            });
+          // دکمه‌های شیشه‌ای (callback_query) فیلد message سطح بالا ندارند؛
+          // باید پیش از بررسی پیام متنی پردازش شوند.
+          if (update.callback_query) {
+            const callback = update.callback_query;
+            await tg('answerCallbackQuery', { callback_query_id: callback.id });
+            if (callback.data === 'reminder_info' && callback.message?.chat?.id) {
+              await tg('sendMessage', {
+                chat_id: callback.message.chat.id,
+                text:
+                  '⏰ یادآور روزانه\n\n' +
+                  'از داخل مینی‌اپ وارد تنظیمات شو، ساعت مطالعه روزانه را مشخص کن و یک زمان ثابت برای مرور بگذار.',
+                reply_markup: {
+                  inline_keyboard: [
+                    [{ text: '⚙️ باز کردن تنظیمات', web_app: { url: APP_URL } }],
+                  ],
+                },
+              });
+            }
             continue;
           }
+
+          const msg = update.message || update.edited_message;
+          if (!msg || !msg.chat) continue;
 
           const chatId = msg.chat.id;
           const userFirstName = msg.from?.first_name || 'داوطلب';

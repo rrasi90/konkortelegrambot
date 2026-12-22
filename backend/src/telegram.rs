@@ -14,6 +14,7 @@ use crate::{
 };
 
 const DEFAULT_WELCOME: &str = "به ربات آموزش کنکور مدیریت خوش آمدید. برای شروع مطالعه، تست‌زنی و مرور فلش‌کارت‌ها دکمهٔ زیر را بزنید.";
+const REMINDER_TEXT: &str = "⏰ یادآور روزانه\n\nبرای اینکه مرور امروز از یادت نرود، از داخل مینی‌اپ وارد تنظیمات شو، ساعت مطالعه روزانه را انتخاب کن و یک زمان ثابت برای یادآور بگذار. یک زمان ثابت مثل ۲۱:۰۰ عادت‌سازی را ساده‌تر می‌کند.";
 
 #[derive(Debug, Deserialize)]
 pub struct TelegramUpdate {
@@ -21,8 +22,22 @@ pub struct TelegramUpdate {
     pub message: Option<TelegramMessage>,
     #[serde(rename = "edited_message")]
     pub edited_message: Option<TelegramMessage>,
+    #[serde(rename = "callback_query")]
+    pub callback_query: Option<TelegramCallbackQuery>,
     #[serde(flatten)]
     pub raw: Value,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct TelegramCallbackQuery {
+    pub id: String,
+    pub data: Option<String>,
+    pub message: Option<TelegramCallbackMessage>,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct TelegramCallbackMessage {
+    pub chat: TelegramChat,
 }
 
 #[derive(Debug, Deserialize)]
@@ -84,6 +99,22 @@ pub async fn send_message(
     } else {
         tracing::warn!(error_type = "telegram_send_rejected", "Telegram rejected sendMessage");
         Err(())
+    }
+}
+
+async fn answer_callback_query(http: &reqwest::Client, token: &str, callback_id: &str) {
+    let endpoint = format!("https://api.telegram.org/bot{token}/answerCallbackQuery");
+    let result = http
+        .post(&endpoint)
+        .json(&json!({ "callback_query_id": callback_id }))
+        .send()
+        .await;
+    if let Err(err) = result {
+        tracing::warn!(
+            error_type = "telegram_answer_callback_failed",
+            timed_out = err.is_timeout(),
+            "failed to call Telegram answerCallbackQuery"
+        );
     }
 }
 
@@ -151,6 +182,66 @@ pub async fn handle_webhook(
         return Ok((StatusCode::OK, Json(json!({ "ok": true, "duplicate": true }))));
     }
 
+    // Inline keyboard buttons (callback_query) never include `message` at the
+    // top level; handle them before the message branch so the reminder button
+    // works in production webhook mode.
+    if let Some(callback) = update.callback_query {
+        if !edit {
+            let kind = "other";
+            if let Err(err) = sqlx::query(
+                r#"
+                INSERT INTO telegram_messages (
+                    update_id, message_id, chat_id, sender_telegram_id,
+                    sender_username, sender_name, kind, text, raw_update
+                )
+                VALUES ($1, NULL, $2, NULL, NULL, NULL, $3, $4, $5)
+                "#,
+            )
+            .bind(update.update_id)
+            .bind(callback.message.as_ref().map(|m| m.chat.id))
+            .bind(kind)
+            .bind(format!("callback:{}", callback.data.clone().unwrap_or_default()))
+            .bind(&update.raw)
+            .execute(&state.pool)
+            .await
+            {
+                tracing::warn!(error = %err, "failed to archive telegram callback");
+            }
+        }
+
+        if callback.data.as_deref() == Some("reminder_info") {
+            if let Some(chat_id) = callback.message.as_ref().map(|m| m.chat.id) {
+                let token_opt = state.config.telegram_bot_token.clone();
+                let base_url = state.config.public_base_url.clone();
+                let http = state.http.clone();
+                let callback_id = callback.id.clone();
+                tokio::spawn(async move {
+                    if let Some(token) = token_opt {
+                        answer_callback_query(&http, &token, &callback_id).await;
+                        let reply_markup = base_url.as_deref().map(|url| {
+                            json!({
+                                "inline_keyboard": [[{
+                                    "text": "باز کردن تنظیمات",
+                                    "web_app": { "url": url }
+                                }]]
+                            })
+                        });
+                        if send_message(&http, &token, chat_id, REMINDER_TEXT, reply_markup)
+                            .await
+                            .is_err()
+                        {
+                            tracing::warn!(
+                                error_type = "telegram_reminder_reply_failed",
+                                "failed to send reminder reply"
+                            );
+                        }
+                    }
+                });
+            }
+        }
+        return Ok((StatusCode::OK, Json(json!({ "ok": true }))));
+    }
+
     if let Some(msg) = incoming {
         let text = msg
             .text
@@ -200,12 +291,21 @@ pub async fn handle_webhook(
             tracing::warn!(error = %err, "failed to archive telegram message");
         }
 
-        if !edit && (text.starts_with("/start") || text.starts_with("/help")) {
+        let is_reminder = text.starts_with("/reminder");
+        if !edit
+            && (text.starts_with("/start")
+                || text.starts_with("/help")
+                || is_reminder)
+        {
             let token_opt = state.config.telegram_bot_token.clone();
             let base_url = state.config.public_base_url.clone();
             let http = state.http.clone();
             let chat_id = msg.chat.id;
-            let welcome = load_welcome_message(&state).await;
+            let reply_text = if is_reminder {
+                REMINDER_TEXT.to_string()
+            } else {
+                load_welcome_message(&state).await
+            };
 
             // Respond fast to Telegram; send reply message asynchronously.
             tokio::spawn(async move {
@@ -213,16 +313,16 @@ pub async fn handle_webhook(
                     let reply_markup = base_url.as_deref().map(|url| {
                         json!({
                             "inline_keyboard": [[{
-                                "text": "ورود به آموزش کنکور مدیریت",
+                                "text": if is_reminder { "باز کردن تنظیمات" } else { "ورود به آموزش کنکور مدیریت" },
                                 "web_app": { "url": url }
                             }]]
                         })
                     });
-                    if send_message(&http, &token, chat_id, &welcome, reply_markup)
+                    if send_message(&http, &token, chat_id, &reply_text, reply_markup)
                         .await
                         .is_err()
                     {
-                        tracing::warn!(error_type = "telegram_start_reply_failed", "failed to send /start reply");
+                        tracing::warn!(error_type = "telegram_start_reply_failed", "failed to send bot reply");
                     }
                 }
             });

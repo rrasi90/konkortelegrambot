@@ -140,7 +140,7 @@ describe('AudioLessonsView — پوشه‌های صوتی و پخش‌کننده
     render(<AudioLessonsView selectedSubjectIds={['marketing']} />);
     await user.click(screen.getByRole('button', { name: /بازاریابی/ }));
     await user.click(screen.getByRole('button', { name: /داستان STP و چرخهٔ عمر محصول/ }));
-    const reportBtn = screen.getByRole('button', { name: /اعلام مشکل در این آموزش صوتی/ });
+    const reportBtn = screen.getByRole('button', { name: /اعلام مشکل در این درس‌نامه/ });
     await user.click(reportBtn);
     const noteBox = screen.getByLabelText('متن مشکل');
     const submitBtn = screen.getByRole('button', { name: 'ارسال اعلام مشکل به ادمین' }) as HTMLButtonElement;

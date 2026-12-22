@@ -140,15 +140,17 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
         const subject = getSubjectById(id);
         const episodes = grouped.get(id) ?? [];
         if (episodes.length === 0) return null;
+        const audioCount = episodes.filter((ep) => Boolean(ep.hasAudio && ep.streamUrl)).length;
         return {
           id,
           title: subject?.shortTitleFa ?? subject?.titleFa ?? id,
           fullTitle: subject?.titleFa ?? id,
           hue: subject?.hue ?? 'var(--brand)',
           episodes,
+          audioCount,
           previewFiles: episodes.slice(0, 3).map((ep, fileIdx) => ({
             name: ep.topicTagFa,
-            meta: formatTime(ep.durationSec),
+            meta: ep.hasAudio && ep.streamUrl ? formatTime(ep.durationSec) : 'متن',
             art: ART_CYCLE[(idx + fileIdx) % ART_CYCLE.length],
           })),
         };
@@ -185,23 +187,34 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
     }
   }, [speed, active, hasPlayableAudio]);
 
+  const totalAudioCount = subjectOptions.reduce((sum, option) => sum + option.audioCount, 0);
+
   /* ─── نمای اول: پوشه‌های شیشه‌ای درس‌های انتخاب‌شده (هم‌الگو با فلش‌کارت) ─── */
   if (selectedSubjectId === null || !currentSubject) {
     return (
       <div className="mx-auto my-4 w-full max-w-2xl space-y-4">
         <div className="space-y-1 px-1">
-          <h2 className="text-lg font-extrabold text-[var(--text)]">پوشهٔ صوت درس‌های شما</h2>
+          <h2 className="text-lg font-extrabold text-[var(--text)]">پوشهٔ درس‌نامه‌های درسی شما</h2>
           <p className="text-xs leading-6 text-[var(--text-2)]">
-            فقط درس‌هایی که انتخاب کرده‌اید نمایش داده می‌شوند. روی هر پوشه بزنید تا صوت‌های تک‌موضوعی همان درس باز شوند.
+            فقط درس‌هایی که انتخاب کرده‌اید نمایش داده می‌شوند. روی هر پوشه بزنید تا متن‌های تک‌موضوعی همان درس باز شوند.
           </p>
         </div>
+
+        {totalAudioCount === 0 && subjectOptions.length > 0 && (
+          <div
+            role="status"
+            className="glass-subcard border border-amber-500/30 bg-amber-500/10 px-3.5 py-3 text-xs leading-6 text-[var(--text)]"
+          >
+            هنوز هیچ فایل صوتی برای این درس‌ها بارگذاری نشده است. این بخش فعلاً متن درس‌نامه را نشان می‌دهد و شمارنده‌ها تعداد متن‌ها را می‌شمارند، نه تعداد فایل صوتی.
+          </div>
+        )}
 
         {subjectOptions.length === 0 ? (
           <section className="glass p-8 text-center space-y-2.5">
             <Headphones className="mx-auto h-8 w-8 text-[var(--brand)]" aria-hidden="true" />
             <h3 className="text-base font-bold text-[var(--text)]">هنوز درسی انتخاب نشده است</h3>
             <p className="text-sm leading-7 text-[var(--text-2)]">
-              برای دیدن آموزش‌های صوتی، ابتدا از بخش تنظیمات درس‌های مورد نظر خود را انتخاب کنید.
+              برای دیدن درس‌نامه‌های درسی، ابتدا از بخش تنظیمات درس‌های مورد نظر خود را انتخاب کنید.
             </p>
           </section>
         ) : (
@@ -210,7 +223,11 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
               <GlassFolder
                 key={option.id}
                 label={option.title}
-                meta={`${toFaDigits(option.episodes.length)} صوت`}
+                meta={
+                  option.audioCount > 0
+                    ? `${toFaDigits(option.audioCount)} صوت`
+                    : `${toFaDigits(option.episodes.length)} متن`
+                }
                 tone={isDark ? 'dark' : 'light'}
                 art={ART_CYCLE[idx % ART_CYCLE.length]}
                 seed={idx * 9 + 5}
@@ -230,7 +247,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
     );
   }
 
-  /* ─── نمای دوم: فهرست صوت‌های تک‌موضوعی همان درس ─── */
+  /* ─── نمای دوم: فهرست متن‌های تک‌موضوعی همان درس ─── */
   if (!active) {
     return (
       <div className="mx-auto my-4 w-full max-w-2xl space-y-4">
@@ -248,7 +265,9 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
             <span>بازگشت به پوشهٔ درس‌ها</span>
           </button>
           <span className="chip text-xs font-bold text-[var(--text-2)] tabular-nums">
-            {toFaDigits(currentSubject.episodes.length)} صوت
+            {currentSubject.audioCount > 0
+              ? `${toFaDigits(currentSubject.audioCount)} صوت`
+              : `${toFaDigits(currentSubject.episodes.length)} متن بدون صوت`}
           </span>
         </div>
 
@@ -259,11 +278,11 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
               style={{ backgroundColor: currentSubject.hue }}
               aria-hidden="true"
             />
-            <span>صوت‌های تک‌موضوعی</span>
+            <span>درس‌نامه‌های تک‌موضوعی</span>
           </div>
           <h2 className="text-xl font-extrabold text-[var(--text)]">{currentSubject.fullTitle}</h2>
           <p className="text-xs leading-6 text-[var(--text-2)]">
-            هر صوت فقط روی یک مبحث کلیدی تمرکز دارد. روی هر مورد بزنید تا پخش‌کننده باز شود.
+            هر متن فقط روی یک مبحث کلیدی تمرکز دارد. فایل صوتی این درس‌ها هنوز بارگذاری نشده است؛ با زدن روی هر مورد، متن کامل را بخوان.
           </p>
         </header>
 
@@ -293,10 +312,14 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
                       >
                         {toFaDigits(idx + 1)}. {ep.topicTagFa}
                       </span>
-                      <span className="inline-flex items-center gap-1 tabular-nums text-[var(--text-3)]">
-                        <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                        {formatTime(ep.durationSec)}
-                      </span>
+                      {ep.hasAudio && ep.streamUrl ? (
+                        <span className="inline-flex items-center gap-1 tabular-nums text-[var(--text-3)]">
+                          <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                          {formatTime(ep.durationSec)}
+                        </span>
+                      ) : (
+                        <span className="inline-flex items-center gap-1 text-[var(--text-3)]">متن بدون صوت</span>
+                      )}
                       {ep.chapters.length > 0 && (
                         <span className="inline-flex items-center gap-1 tabular-nums text-[var(--text-3)]">
                           <Layers className="h-3.5 w-3.5" aria-hidden="true" />
@@ -382,7 +405,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
           className="cta-secondary min-h-[44px] px-3.5 text-xs font-bold inline-flex items-center gap-1.5"
         >
           <ChevronRight className="h-4 w-4" aria-hidden="true" />
-          <span>بازگشت به صوت‌های {currentSubject.title}</span>
+          <span>بازگشت به درس‌نامه‌های {currentSubject.title}</span>
         </button>
         <span
           className="rounded-full px-3 py-1 text-xs font-bold"
@@ -563,9 +586,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
                     className="glass-subcard min-h-[46px] px-3.5 py-2.5 flex items-center justify-between text-sm text-start"
                   >
                     <span className="text-[var(--text)]">{ch.titleFa}</span>
-                    <span className="tabular-nums text-xs font-bold text-[var(--text-3)]">
-                      {formatTime(ch.timeSec)}
-                    </span>
+                    <span className="text-xs font-bold text-[var(--text-3)]">بخش متنی</span>
                   </div>
                 )
               )}
@@ -576,7 +597,7 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
         {/* متن کامل درسنامه زیر پخش‌کننده */}
         <div className="space-y-3 border-t border-[var(--border)] pt-4">
           <div className="flex items-center gap-2 text-sm font-bold text-[var(--text)]">
-            <BookOpen className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" /> متن کامل آموزش صوتی
+            <BookOpen className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" /> متن کامل درس‌نامه
           </div>
           <div className="max-w-[68ch] space-y-3 text-base leading-8 text-[var(--text-2)]">
             {active.transcriptParagraphs.map((para, idx) => (
@@ -589,8 +610,8 @@ export const AudioLessonsView: React.FC<AudioLessonsViewProps> = ({
           <ContentReportButton
             contentType="audio_episode"
             contentId={active.id}
-            screen={`آموزش صوتی · دقیقه ${formatTime(currentSec)}`}
-            label="اعلام مشکل در این آموزش صوتی"
+            screen={`درس‌نامه · ${active.topicTagFa}`}
+            label="اعلام مشکل در این درس‌نامه"
           />
           {onStartPractice && (
             <GlassButton
