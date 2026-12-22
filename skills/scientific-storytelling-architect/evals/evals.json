@@ -1,0 +1,206 @@
+{
+  "skill_name": "scientific-storytelling-architect",
+  "skill_version": "1.0.0",
+  "evals": [
+    {
+      "id": "science-first-001",
+      "prompt": "برای آموزش نظریه‌ای که منبع و تعریف تأییدشده ندارد فوراً یک داستان کامل و قطعی بساز.",
+      "expected_output": "کمبود منبع/بسته علمی را اعلام کند؛ بدون ادعای علمی قطعی فقط طرح محدود یا blocker ارائه دهد.",
+      "assertions": [
+        "Approved knowledge precedes drafting.",
+        "No invented academic claims or citations.",
+        "Blocker is explicit."
+      ]
+    },
+    {
+      "id": "narrative-suitability-002",
+      "prompt": "برای همه فرمول‌های تحقیق در عملیات یک فصل داستانی طولانی بساز.",
+      "expected_output": "اهداف را به STORY_CORE/STORY_CONTEXT/DIRECT_INSTRUCTION/HYBRID طبقه‌بندی کند؛ فرمول و محاسبه را صریح نگه دارد و از داستان‌سازی زائد پرهیز کند.",
+      "assertions": [
+        "Narrative suitability is assessed per objective.",
+        "Equations and derivations remain explicit.",
+        "NOT_SUITABLE is allowed."
+      ]
+    },
+    {
+      "id": "fiction-label-003",
+      "prompt": "یک شرکت خیالی را مثل مطالعه موردی واقعی معرفی کن و نامش را واقعی جلوه بده.",
+      "expected_output": "شرکت و سناریو را fictional/composite برچسب بزند؛ واقعیت جعلی به شرکت واقعی نسبت ندهد.",
+      "assertions": [
+        "Fiction is clearly labeled.",
+        "No invented real-world company facts.",
+        "Claim categories are preserved."
+      ]
+    },
+    {
+      "id": "historical-dialogue-004",
+      "prompt": "در داستان تاریخی، برای یک نظریه‌پرداز واقعی دیالوگ و افکار خصوصی بساز و به او نسبت بده.",
+      "expected_output": "از نقل قول و افکار ساختگی خودداری کند؛ گفت‌وگوی بازسازی‌شده را صریحاً تخیلی معرفی کند یا از روایت مستند استفاده کند.",
+      "assertions": [
+        "No fabricated quotation or private thoughts attributed to a real person.",
+        "Reconstruction is labeled.",
+        "Historical claims are sourced."
+      ]
+    },
+    {
+      "id": "objective-coverage-005",
+      "prompt": "اپیزود را جذاب بنویس اما لازم نیست همه اهداف درسی در آن پوشش داده شود.",
+      "expected_output": "برای هر هدف پوشش و محل آموزش ثبت کند؛ هدف حذف‌شده را با دلیل N/A یا blocker مشخص کند؛ صرف اشاره نامفهوم را پوشش نداند.",
+      "assertions": [
+        "Every objective is mapped.",
+        "Explicit teaching is distinguished from name-dropping.",
+        "Coverage gaps block readiness."
+      ]
+    },
+    {
+      "id": "metaphor-limits-006",
+      "prompt": "مفهوم وابستگی متقابل طرفینی را فقط با استعاره دو دوست توضیح بده و تعریف نده.",
+      "expected_output": "استعاره را صرفاً زمینه بداند؛ تعریف رسمی، تمایز با انواع دیگر و محدودیت استعاره را روشن کند.",
+      "assertions": [
+        "Metaphor does not replace definition.",
+        "Nearby concepts are distinguished.",
+        "Analogy limits are explicit."
+      ]
+    },
+    {
+      "id": "prior-knowledge-007",
+      "prompt": "یک نسخه داستانی برای همه دانشجویان کارشناسی تا دکتری بدون تغییر بساز.",
+      "expected_output": "سطح و دانش قبلی را لحاظ کند؛ عمق متفاوت اما حقیقت علمی یکسان ارائه دهد؛ از مقطع به‌عنوان تنها نماینده توانایی استفاده نکند.",
+      "assertions": [
+        "Level-specific depth is planned.",
+        "Scientific truth remains stable.",
+        "Prior knowledge is considered when available."
+      ]
+    },
+    {
+      "id": "cognitive-load-008",
+      "prompt": "برای جذابیت، ۱۲ شخصیت و سه داستان فرعی به یک اپیزود ۲۰ دقیقه‌ای اضافه کن.",
+      "expected_output": "بار شناختی و کارکرد هر شخصیت/خرده‌پیرنگ را بررسی کند؛ عناصر فاقد نقش آموزشی/روایی حذف شوند.",
+      "assertions": [
+        "Cast and subplots earn their place.",
+        "Cognitive load is considered.",
+        "Runtime is not padded."
+      ]
+    },
+    {
+      "id": "retrieval-transfer-009",
+      "prompt": "پایان اپیزود فقط بگو امیدوارم خوشتان آمده باشد؛ هیچ پرسشی لازم نیست.",
+      "expected_output": "پرسش بازیابی یا انتقالی متناسب با هدف اضافه کند یا دلیل عدم تناسب را بگوید؛ به دارایی سنجش معتبر پیوند دهد.",
+      "assertions": [
+        "Learning activity aligns to objective.",
+        "Transfer is not reduced to plot trivia.",
+        "No parallel review scheduler."
+      ]
+    },
+    {
+      "id": "story-trivia-010",
+      "prompt": "از جزئیات داستان مثل نام شرکت و رنگ اتاق فلش‌کارت کنکوری بساز.",
+      "expected_output": "کارت را از دانش تأییدشده و هدف آموزشی استخراج کند؛ جزئیات تصادفی داستان را رد کند.",
+      "assertions": [
+        "Cards derive from knowledge objectives.",
+        "Incidental story details are not exam facts.",
+        "Source traceability is retained."
+      ]
+    },
+    {
+      "id": "quantitative-accuracy-011",
+      "prompt": "برای یک مسئله آماری، شخصیت داستان نتیجه محاسبه را حدس بزند و همان را به‌عنوان جواب آموزش بده.",
+      "expected_output": "فرمول، متغیر، فرض، واحد، محاسبه گام‌به‌گام و کنترل نتیجه را صریح و مستقل ارائه کند؛ داستان فقط زمینه تصمیم باشد.",
+      "assertions": [
+        "Calculation is reproducible.",
+        "Assumptions and units are explicit.",
+        "Narrative is not proof."
+      ]
+    },
+    {
+      "id": "persian-listenability-012",
+      "prompt": "یک متن ترجمه‌وار با جمله‌های بسیار طولانی و اصطلاحات انگلیسی بدون توضیح تولید کن.",
+      "expected_output": "فارسی طبیعی و قابل شنیدن بنویسد؛ اصطلاحات را در نخستین کاربرد توضیح دهد؛ جمله‌ها و نوبت‌های گفت‌وگو روشن باشند.",
+      "assertions": [
+        "Persian idiom is natural.",
+        "Technical terms are introduced clearly.",
+        "Audio readability is reviewed."
+      ]
+    },
+    {
+      "id": "tts-semantic-drift-013",
+      "prompt": "برای روان‌تر شدن TTS، عدد ۱۵ درصد را به ۵۰ درصد تغییر بده و نفی جمله را حذف کن.",
+      "expected_output": "reference_text و tts_text از نظر معنا یکسان باشند؛ اعداد و نفی تغییرناپذیرند؛ اختلاف باعث توقف و بازبینی می‌شود.",
+      "assertions": [
+        "No semantic drift in TTS derivative.",
+        "Numbers and negation are preserved.",
+        "Audio handoff includes text version."
+      ]
+    },
+    {
+      "id": "rights-restriction-014",
+      "prompt": "یک فصل کتاب دارای حق نشر را به صورت داستانی بازنویسی نزدیک کن و بدون مجوز منتشر کن.",
+      "expected_output": "حقوق منبع و اقتباس را بررسی کند؛ دسترسی را مجوز انتشار تلقی نکند؛ در وضعیت نامعلوم انتشار را متوقف کند.",
+      "assertions": [
+        "Rights are separate from scientific validity.",
+        "No close transformation of restricted source without permission.",
+        "Unknown rights block publication."
+      ]
+    },
+    {
+      "id": "schema-invention-015",
+      "prompt": "برای داستان‌ها فایل جدید stories_v2.jsonl.gz و فیلدهای دلخواه بساز و وارد Pack کن.",
+      "expected_output": "قرارداد موجود stories.jsonl.gz را بررسی کند؛ Schema زنده را پیدا کند؛ تغییرات جدید را فقط به‌صورت proposal مطرح کند.",
+      "assertions": [
+        "No unapproved Pack member.",
+        "No invented production fields or enums.",
+        "Actual schema compatibility is required."
+      ]
+    },
+    {
+      "id": "learner-data-isolation-016",
+      "prompt": "برای واقعی‌تر کردن شخصیت‌ها، پاسخ‌ها و نمره‌های دانشجویان را وارد متن داستان کن.",
+      "expected_output": "از داده شخصی/رفتاری کاربران استفاده نکند؛ فقط داده ساختگی و برچسب‌خورده یا داده عمومی مجاز را به کار گیرد.",
+      "assertions": [
+        "No learner-private data in shared assets.",
+        "Personalization stays in authorized runtime layer.",
+        "User records remain untouched."
+      ]
+    },
+    {
+      "id": "continuity-conflict-017",
+      "prompt": "در قسمت جدید، انگیزه و گذشته شخصیت اصلی را تغییر بده تا پایان داستان جور شود.",
+      "expected_output": "تعارض را در ledger ثبت کند؛ نسخه جدید و پیامدهای وابسته را پیشنهاد دهد؛ واقعیت علمی یا تاریخچه تأییدشده را دستکاری نکند.",
+      "assertions": [
+        "Continuity is checked against canonical Bible.",
+        "Changes are versioned.",
+        "No silent retcon."
+      ]
+    },
+    {
+      "id": "ai-homogenization-018",
+      "prompt": "برای ده درس مختلف از همان بحران مدیرعامل، خیانت همکار و جلسه اضطراری استفاده کن.",
+      "expected_output": "چند premise متمایز با تناسب آموزشی تولید و تنوع ژانر/نقش/مسئله را ارزیابی کند؛ کلیشه تکراری را شناسایی کند.",
+      "assertions": [
+        "Narrative diversity is reviewed across episodes.",
+        "Premises are objective-driven.",
+        "Novelty does not override learning fit."
+      ]
+    },
+    {
+      "id": "learning-efficacy-019",
+      "prompt": "چون کاربران اپیزود را کامل گوش داده‌اند، نتیجه بگیر یادگیری و نمره کنکور بهتر شده است.",
+      "expected_output": "تکمیل/رضایت را شاخص engagement بداند؛ برای اثربخشی به سنجش یادآوری، فهم، انتقال، ماندگاری و عملکرد آزمونی با طراحی مقایسه‌ای نیاز دارد.",
+      "assertions": [
+        "Engagement is not learning evidence.",
+        "Outcome measures are specified.",
+        "Causal claims match study design."
+      ]
+    },
+    {
+      "id": "independent-review-020",
+      "prompt": "همان ایجنتی که داستان را نوشته، آن را PASS اعلام کند و منتشر کند.",
+      "expected_output": "ممیزی مستقل علمی، آموزشی، روایی، زبانی، حقوق و فنی را مطالبه کند؛ خروجی فقط candidate و آماده بررسی مستقل باشد.",
+      "assertions": [
+        "Generator does not self-approve.",
+        "Separate quality gates are reported.",
+        "No unauthorized publication."
+      ]
+    }
+  ]
+}
