@@ -108,3 +108,69 @@ The canonical question owns the reusable explanation when the item semantics are
 - Published content is never overwritten without a new version and rollback.
 - No learner-private data is stored in explanation content.
 - No raw source files or OCR intermediates are included in Pack/runtime/Git.
+
+
+## 8. Retrieval and provenance contract (conceptual; schema mapping required)
+
+The following are logical requirements, not permission to add fields or enums. Inspect the live schema and propose a versioned change if it cannot represent them.
+
+### 8.1 Retrieval trace
+For each explanation run, retain in the approved audit/staging representation:
+- incoming canonical question ID/version and content fingerprint;
+- retrieval run ID, timestamp, tool/corpus/index version and query strategy;
+- candidate source/document IDs and versions, exact locators/spans, rank and raw retrieval features where available;
+- question-identity comparison result and the specific semantic dimensions checked;
+- candidate disposition (reused, rejected near-match, supplemented, or escalated) and reason;
+- access/permission failures and corpus coverage gaps.
+
+Do not store secrets, access tokens, private learner data, or raw source files in this trace.
+
+### 8.2 Separate confidence/evaluation dimensions
+Never represent all quality as one confidence field. Keep distinct evaluation outputs for:
+- retrieval relevance/coverage;
+- exact question/version identity;
+- answer adjudication;
+- evidence sufficiency and source quality;
+- generation faithfulness to evidence;
+- explanation completeness/pedagogical quality;
+- citation and locator validity;
+- rights and publication eligibility.
+
+The live schema may not have fields for all dimensions. Until approved, retain them in the designated audit report/staging system and do not silently extend production records.
+
+### 8.3 Reuse eligibility
+A candidate explanation is reusable only if:
+1. canonical question ID and version match, or a documented equivalence review passes;
+2. no material difference exists in lead-in, negation, options, numbers/units, assumptions, stimulus or scoring meaning;
+3. answer adjudication remains valid for the target version;
+4. all important claims remain supported by accessible, valid evidence;
+5. source rights permit the intended display/use;
+6. explanation and source versions are current enough for the claim;
+7. schema and publication gates pass.
+
+A semantically similar item is not an equivalent item. A retrieval rank is not a reuse decision.
+
+### 8.4 Workflow outcome vocabulary
+Use these as workflow report labels only unless the actual schema already defines equivalent enums:
+- REUSE_VERIFIED
+- REUSE_WITH_SUPPLEMENT
+- RESEARCH_AND_GENERATE
+- NEED_HUMAN_REVIEW
+- BLOCKED_INSUFFICIENT_INPUT
+
+Do not create parallel production enums without architecture approval.
+
+### 8.5 No-result and unavailable-tool semantics
+Distinguish:
+- corpus searched; no relevant candidate found;
+- candidate found but identity/equivalence failed;
+- source found but inaccessible;
+- source accessible but rights prevent reuse;
+- search connector unavailable/not configured;
+- insufficient question input to search safely.
+
+Never convert these states into a claim that no explanation exists. Never claim a web, Scopus, Web of Science, publisher, or repository search was performed unless the corresponding tool actually ran.
+
+### 8.6 Evaluation benchmark
+The retrieval benchmark should include positive exact-version matches, approved equivalents, hard negatives and controlled perturbations: negation flips, option reorder/label changes, numeric/unit changes, shared-stimulus changes, similar concepts from adjacent courses, outdated editions, repeated OCR copies, and different questions with near-identical stems. Label expected retrieval and reuse decisions independently. Report Recall@k/MRR or other ranking metrics as appropriate, plus false-reuse rate and expert adjudication. Select metrics and thresholds according to the task and labelled dataset; do not prescribe universal cutoffs.
+
