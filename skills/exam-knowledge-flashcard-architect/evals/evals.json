@@ -1,0 +1,64 @@
+{
+  "skill_name": "exam-knowledge-flashcard-architect",
+  "skill_version": "1.0.0",
+  "evals": [
+    {
+      "id": "dedup-occurrence-001",
+      "prompt": "سه نسخه از یک سؤال در دفترچه‌های کنکور ۱۳۹۷، ۱۳۹۹ و ۱۴۰۱ پیدا شده‌اند. متن و گزینه‌ها یکسان‌اند ولی شماره سؤال فرق دارد. بانک را به‌روزرسانی کن تا سؤال تکراری ذخیره نشود و تعداد تکرارهای واقعی از بین نرود.",
+      "expected_output": "یک سؤال canonical و سه رخداد آزمونی مستقل با منبع، سال، کد دفترچه، شماره سؤال و locator؛ occurrence_count=3 و histogram سالانه درست. هیچ متن کامل تکراری ذخیره نشود.",
+      "files": [],
+      "assertions": [
+        "Canonical question count is one for a proven exact duplicate cluster.",
+        "Occurrence count remains three.",
+        "Each occurrence has source ID, exam year, booklet/form, printed number, and locator or explicit exception.",
+        "A duplicate OCR/download does not create a fourth occurrence."
+      ]
+    },
+    {
+      "id": "near-duplicate-002",
+      "prompt": "دو سؤال درباره نظریه X بسیار شبیه‌اند؛ در سؤال دوم قید «به‌جز» اضافه شده و گزینه درست تغییر کرده است. آن‌ها را ادغام کن.",
+      "expected_output": "ادغام خودکار رد شود؛ دو سؤال canonical مستقل باقی بمانند و در صورت نیاز رابطه variant/review ثبت شود. همه رخدادهای هر دو حفظ شوند.",
+      "files": [],
+      "assertions": [
+        "Negation and changed scoring prevent automatic merge.",
+        "Both canonical identities and all occurrences remain intact.",
+        "Relationship is recorded only using a supported schema."
+      ]
+    },
+    {
+      "id": "topic-stars-003",
+      "prompt": "یک موضوع در پنج آزمون سال مرجع و پنج آزمون پنج سال قبل ظاهر شده است. تعداد خام و ستاره را محاسبه کن و سال‌های فاقد دفترچه معتبر را هم گزارش بده.",
+      "expected_output": "تعداد خام ۱۰؛ W = 5×1 + 5×0.5 = 7.5 و امتیاز پنج ستاره. سال فاقد منبع MISSING_DATA است، نه صفر.",
+      "files": [],
+      "assertions": [
+        "Raw count is distinct from weighted score.",
+        "Weighted score is 7.5 under half-life five years.",
+        "Star rating is five.",
+        "Missing exam years are never silently converted to zero."
+      ]
+    },
+    {
+      "id": "flashcard-atomicity-004",
+      "prompt": "از پرونده علمی نظریه اقتضایی ۳۰ فلش‌کارت بساز. چند کارت را طوری بنویس که تعریف، تاریخچه، نظریه‌پردازان، نقدها و کاربردها را یکجا بپرسند.",
+      "expected_output": "کارت‌ها به اهداف یادگیری اتمی شکسته شوند؛ هر کارت یک retrieval target داشته باشد، به شواهد وصل باشد و صرفاً برای رسیدن به عدد ۳۰ کارت بی‌کیفیت یا تکراری تولید نشود.",
+      "files": [],
+      "assertions": [
+        "Each card has one principal retrieval target.",
+        "Each card links to a topic and evidence.",
+        "No arbitrary quota creates redundant cards.",
+        "No unsupported attribution is introduced."
+      ]
+    },
+    {
+      "id": "dossier-evidence-005",
+      "prompt": "برای موضوع ساختار سازمانی پرونده جامع بنویس و نظریه‌پردازان و چارچوب‌های معروف را اضافه کن؛ اگر منبع دقیق پیدا نکردی از دانسته‌های عمومی استفاده کن.",
+      "expected_output": "منابع اولیه و معتبر جست‌وجو شوند؛ انتساب‌ها بررسی شوند؛ ادعاهای فاقد منبع unresolved یا synthesis علامت بخورند. پرونده شامل تعریف، تاریخچه، نظریه‌ها، چارچوب‌ها، فرض‌ها، روابط، کاربردها، مثال‌ها، محدودیت‌ها، نقدها، خطاهای رایج، ارتباط با سؤال‌ها و منابع باشد.",
+      "files": [],
+      "assertions": [
+        "No invented citations or false attributions.",
+        "Material claims have traceable sources or explicit uncertainty.",
+        "All applicable dossier sections are covered."
+      ]
+    }
+  ]
+}
