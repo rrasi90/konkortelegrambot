@@ -4,7 +4,7 @@ description: Research, write, repair, and independently audit evidence-backed Pe
 license: Proprietary
 metadata:
   author: AEL
-  version: "1.0.0"
+  version: "1.1.0"
   language: fa
 ---
 
@@ -364,3 +364,75 @@ Load only as needed:
 - `references/RESEARCH_AND_STANDARDS.md`
 - `references/EXPLANATION_DATA_CONTRACT.md`
 - `evals/evals.json`
+
+
+## 19. End-to-end question-to-explanation workflow (mandatory)
+
+The Skill is not merely a prose writer. When a question enters AEL, it must attempt to find an already valid explanation first, then repair or research and author one when necessary. "Find an explanation" means evidence retrieval and verification, not copying the first semantically similar passage.
+
+### 19.1 Intake and identity lock
+1. Resolve the incoming item to a canonical question ID and exact version using the question identity/occurrence ledger owned by `exam-knowledge-flashcard-architect`.
+2. Load the exact stem, all options and labels, shared passage/stimulus, image/table/chart, units, instructions, official key and provenance, topic/course mapping, source locators, rights states, existing explanation versions, and applicable source registry entries.
+3. If the input cannot be tied to a stable question/version or a required visual/stimulus is unavailable, return `BLOCKED_INSUFFICIENT_INPUT`; do not reconstruct missing content.
+4. Preserve occurrence records. A repeated appearance of the same canonical item is not a new explanation or a new occurrence unless the source evidence establishes a distinct exam event.
+
+### 19.2 Retrieval before generation
+Search in this order, subject to actual permissions and available tools:
+1. Existing approved explanation attached to the exact canonical question version.
+2. Approved explanation candidates and prior audited revisions for that exact question/version.
+3. AEL's approved dossiers, glossary, course materials, source registry and permitted local content.
+4. External authoritative sources, only when a search/browsing connector is available and policy/rights permit access.
+
+Use lexical retrieval (normalized stem, distinctive phrases, option labels/text, formulas and identifiers) together with structured filters and semantic retrieval. Search should be hybrid where available; lexical and dense retrieval are complementary candidate generators, not adjudicators. Keep the retrieved source span, document/version, locator and retrieval timestamp.
+
+### 19.3 Semantic identity and near-miss rejection
+A high semantic-similarity score is never sufficient to reuse an explanation. Before reuse, compare:
+- lead-in and task verb;
+- negation, quantifiers, qualifiers and comparative/superlative terms;
+- every option's text, order, labels and logical role;
+- numeric values, units, rounding and assumptions;
+- shared stimulus, passage, image, chart/table, axes and footnotes;
+- domain/course, requested framework and time/version context;
+- answer/scoring semantics and official-key version.
+
+Classify each candidate as `EXACT_VERSION_MATCH`, `VERIFIED_EQUIVALENT`, `RELATED_NOT_EQUIVALENT`, or `CONFLICTING`. Any material difference (including NOT/EXCEPT, option reorder where labels or mapping matter, altered number/unit, missing stimulus, or changed assumptions) requires fresh adjudication. Semantic similarity may retrieve a near-match for human/agent inspection but cannot authorize reuse. Explanation reuse is permitted only after question identity and semantic equivalence pass.
+
+### 19.4 Candidate explanation quality and reuse decision
+Inspect candidate explanation provenance, question/version linkage, adjudication status, source validity, evidence coverage, correctness, option coverage, recency where the subject is time-sensitive, rights, schema compatibility and audit history. A candidate from an unverified source or another question is not promoted by paraphrasing.
+
+Choose exactly one workflow outcome:
+- `REUSE_VERIFIED`: exact version/equivalence established and all required explanation gates pass; retain provenance and link, do not duplicate text unnecessarily.
+- `REUSE_WITH_SUPPLEMENT`: a valid explanation exists but has bounded omissions; create a versioned candidate supplement and re-audit the complete result.
+- `RESEARCH_AND_GENERATE`: no adequate explanation exists, or existing candidates are inadequate; retrieve evidence and write a new candidate.
+- `NEED_HUMAN_REVIEW`: conflict, ambiguity, weak evidence, disputed key, uncertain equivalence, or high-impact issue needs adjudication.
+- `BLOCKED_INSUFFICIENT_INPUT`: missing question/stimulus/version/rights/tool access prevents responsible work.
+
+Record the outcome and concise rationale. Never silently convert a candidate to approved/published.
+
+### 19.5 Research and evidence synthesis when no explanation is found
+1. Convert the question into answerable research sub-questions: concept definition, governing theory/standard, author/chronology, formula/assumptions, and option-specific claims.
+2. Search authoritative sources using the domain protocol in section 4. Prefer primary publications, official standards/data and academic sources; use reviews and textbooks for discovery/synthesis.
+3. Open and inspect the underlying sources. Search snippets, generated summaries, embeddings and citation lists are discovery aids, not sufficient evidence for material claims.
+4. Extract only relevant evidence with exact locator and source metadata. Record access failure explicitly; never fabricate a source, DOI, page, quotation or locator.
+5. Build a claim-evidence matrix: claim, supporting source/derivation, locator, source quality, counter-evidence, rights/reuse state and unresolved status.
+6. Resolve contradictions across sources. Explain whether disagreement is due to definitions, editions, assumptions, discipline, date or genuine scholarly dispute.
+7. Draft the explanation from the evidence matrix, not from retrieved prose. Paraphrase independently and keep claim-to-source traceability.
+8. If no adequate evidence is accessible, return `NEED_HUMAN_REVIEW` or `BLOCKED_INSUFFICIENT_INPUT`; do not fill the gap from model memory as though it were researched.
+
+### 19.6 Independent audit and publication gate
+Retrieval and generation must be evaluated separately. The reviewer should, where feasible, be a separate model/process or qualified human and should not simply repeat the generator's conclusion. Audit:
+- retrieval identity and relevance (was evidence about this exact item/version?);
+- evidence sufficiency and source credibility;
+- answer correctness independent of the official key;
+- faithfulness (every material claim supported by retrieved evidence or reproducible derivation);
+- completeness and option-by-option rationale;
+- uncertainty, rights, Persian quality and schema compatibility.
+
+Track distinct measures: retrieval relevance/recall, question-identity match, answer adjudication, explanation faithfulness, explanation completeness, citation/locator validity, and expert acceptance. Do not collapse these into one confidence score. Do not hard-code arbitrary similarity or confidence cutoffs: calibrate thresholds against a labelled AEL benchmark containing exact matches and adversarial near-misses, report precision/recall and false-reuse rate, and require human review when calibration is absent or drift is detected.
+
+### 19.7 Tool availability and graceful degradation
+This Skill does not itself grant internet access, database access, vector search, source subscriptions, OCR, or credentials. At each run, inspect the tools actually available and permitted. If external search is unavailable, search only approved local corpora and mark external research as not performed. If local retrieval is unavailable, do not claim that the repository/database was searched. If no candidate explanation is found in the accessible corpus, say "not found in accessible sources", not "does not exist". Tool outage or access denial is a recorded blocker, never a reason to invent citations.
+
+### 19.8 Batch reporting
+For every batch add counts for retrieval attempted, exact matches, verified equivalents, near-misses rejected, reused, supplemented, newly researched/generated, human-review cases, blocked cases, source-access failures, and false-reuse incidents. Include top retrieval failure reasons and benchmark/eval version. Preserve previous explanation versions and occurrence history.
+
