@@ -149,3 +149,32 @@
 - تصمیم دربارهٔ محتوای تأییدنشده و درس‌های بدون سؤال (`DATA-01`، `DATA-02`، `CAT-05`). محتوای ساختگی اضافه نمی‌شود.
 - تصمیم دربارهٔ PRهای باز `#102`، `#99` و `#95`؛ این PRها خوانده شدند ولی ادغام نشدند.
 - بازطراحی چهارمقصدی و بصری طبق `docs/design/MINIAPP_REDESIGN_PLAN_FA.md` تا تأیید مالک آغاز نمی‌شود.
+
+## ۱۲. دور تکمیلی: جداسازی داشبورد مدیریت، گردشگری ۲۱۷۰ و همگام‌سازی پایپ‌لاین (۲۳ دسامبر ۲۰۲۶)
+
+### الف) جداسازی داشبورد و دستور `admin`
+
+- کلاس `AdminContentReportsView` به `AdminDashboardView` تغییر نام داد و از تنظیمات حذف شد؛ اکنون یک نمای تمام‌صفحهٔ مستقل با دکمهٔ بازگشت و شش زبانه است و زبانهٔ گزارش‌ها «گزارش‌ها و اعتراضات» نام دارد.
+- در ربات Rust، دستور `admin` و `/admin` فقط برای مالک `@Rera101` (شناسهٔ `345648482`) یا ادمین‌های مجاز خلاصهٔ آماری و دکمهٔ وب‌اپ `{PUBLIC_BASE_URL}?startapp=admin` برمی‌گرداند؛ سایر کاربران پیام عدم دسترسی می‌گیرند. پارسر `telegramBridge` deep link `admin` را می‌شناسد و `App.tsx` در آن مسیر فقط داشبورد را رندر می‌کند.
+- اسکریپت Polling توسعه (`scripts/qa/telegram-bot-service.mjs`) نیز همان دستور را برای تست محلی پشتیبانی می‌کند.
+- تست‌های `adminAccess` به‌روز شدند: فقط داشبورد برای ادمین رندر می‌شود، پاسخ `403`/`onDenied` مسیر را می‌بندد و `startapp=admin` شناسایی می‌شود.
+
+### ب) گردشگری ۲۱۷۰
+
+- ۷۶۰ سؤال از ده دفترچهٔ Word رسمی گردشگری (۱۳۹۶ تا ۱۴۰۵) به `src/data/phdTourism2170Docx.ts` و `YEARLY_KONKOR_QUESTIONS` اضافه شد؛ همه بدون کلید و با `answerKeyStatus: 'missing'`.
+- نمای `TourismYearlyExamView` برای گرایش `phd_tourism_management` نمای مطالعهٔ جداگانه با فیلتر سال و بخش، انتخاب گزینه فقط با برچسب «انتخاب شما» و بدون تصحیح/درصد/نمره می‌سازد و کمبود کلید را صریح اعلام می‌کند.
+- نگاشت درس‌ها در `subjectFilter`، پوشش سالانه (`getDoctorateCoverage`: ۲۹ دفترچه و ۲٬۵۵۰ سؤال اعلامی) و برچسب/ضریب گرایش در موتور و داشبورد هم‌گام شد.
+- ابزار ورود `scripts/exams/import-phd-tourism-2170.mts`، پارسر Word، گزارش ورود و شواهد سه سؤال با گزینهٔ تکراری از شاخهٔ PR آورده شد؛ رجیستری canonical ۷۶۰ رکورد `partial` با دلیل `missing_answer_key` گرفت و baseline بدهی کلید و رجیستری به‌روز شد. هیچ کلید حدسی ساخته نشد و بانک سرور تغییر نکرد.
+
+### ج) پایپ‌لاین
+
+- مستند README بخش «پایپ‌لاین سیستم (محلی، CI و زنده)» گرفت و وضعیت CI، ربات، پنل، گردشگری، PRها و نقشهٔ راه به‌روز شد.
+- اسکریپت `check:preflight` علاوه بر Worker قدیمی، پیوستگی مهاجرت‌های `backend/migrations` و وجود نُه ورودی اجباری مسیر زندهٔ Altare را بررسی می‌کند.
+- جریان `Rust Backend CI` به `permissions: contents: read` و `concurrency` با لغو Runهای قدیمی مجهز شد؛ Workflowهای قدیمی شاخه‌محور در README مستند شدند.
+- خروجی‌های قطعی کارخانهٔ آزمون (`content/exam-*`، `docs/exams` و `docs/audit/ANSWER_KEY_AUDIT_FA.md`) و `docs/status/METRICS_FA.md` پس از افزودن گردشگری بازتولید شدند.
+
+### د) بررسی‌ها و موارد باز
+
+- بررسی‌شده: `npm run typecheck`، تست‌های هدفمند `adminAccess`، `tourismExam`، `phdTourism2170`، `examCoverage`، `canonicalRegistry`، `examBankIntegrity`، `preflight`، `npm run build:miniapp`، `npm run sync:miniapp`، `npm run audit:miniapp`، `npm run check:preflight`، `npm run metrics:check`، `npm run audit:canonical-registry`، `npm run audit:exam-bank` و `npm run validate:learning`.
+- کامپایل محلی Rust روی ویندوز همچنان به‌علت نبود `gcc.exe` ممکن نیست؛ `Rust Backend CI` و استقرار Altare مرجع تأیید هستند.
+- موارد باز مالک: چرخش رازها، تست دستی دستور `admin` و دکمه/دیپ‌لینک در تلگرام واقعی، تأمین کلید رسمی گردشگری ۲۱۷۰ و درس‌های بدون سؤال، تصمیم دربارهٔ PRهای `#102`، `#99`، `#95` و تأیید بازطراحی بصری.

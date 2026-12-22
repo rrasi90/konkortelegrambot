@@ -22,6 +22,7 @@ import { YEARLY_KONKOR_QUESTIONS } from '../../data/yearlyKonkorExams';
 import { EXAM_QUESTION_QUARANTINE, EXAM_QUESTION_QUARANTINE_IDS } from '../../data/examQuestionQuarantine';
 import { EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../data/examArchiveDocx';
 import { PHD_EXAM_ARCHIVE_DOCX_QUESTIONS } from '../../data/phdExamArchiveDocx';
+import { PHD_TOURISM_2170_DOCX_QUESTIONS } from '../../data/phdTourism2170Docx';
 import { buildCanonicalRegistry, registryEssence } from '../../../scripts/exams/lib/canonical-registry.mts';
 import debtBaseline from '../../../content/exam-key-evidence/canonical-registry-debt-baseline.json';
 
@@ -29,10 +30,19 @@ const registry = registryJson as unknown as CanonicalRegistryFile;
 const recordsById = new Map(registry.records.map((record) => [record.questionId, record]));
 const keyRows = CLIENT_BANK_ANSWER_KEYS.filter((key) => !key.id.startsWith('sec.'));
 const keyIds = new Set(keyRows.map((key) => key.id));
-const phdArchiveIds = new Set(PHD_EXAM_ARCHIVE_DOCX_QUESTIONS.map((question) => String(question.id)));
+const phdArchiveIds = new Set(
+  [...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_TOURISM_2170_DOCX_QUESTIONS].map((question) =>
+    String(question.id),
+  ),
+);
+const unkeyedDocxIds = new Set(PHD_TOURISM_2170_DOCX_QUESTIONS.map((question) => String(question.id)));
 const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
 const docxIds = new Set(
-  [...EXAM_ARCHIVE_DOCX_QUESTIONS, ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS].map((question) => String(question.id)),
+  [
+    ...EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_EXAM_ARCHIVE_DOCX_QUESTIONS,
+    ...PHD_TOURISM_2170_DOCX_QUESTIONS,
+  ].map((question) => String(question.id)),
 );
 const policy = { yearMin: CANONICAL_REGISTRY_YEAR_MIN, yearMax: CANONICAL_REGISTRY_YEAR_MAX };
 
@@ -117,14 +127,15 @@ describe('canonical registry file', () => {
   it('شمارش وضعیت‌ها با snapshot محتوا می‌خواند', () => {
     expect(registry.counts.byStatus).toEqual({
       verified: 5761,
-      partial: 50,
+      // ۵۰ رکورد partial پیشین + ۷۶۰ سؤال گردشگری ۲۱۷۰ بدون کلید رسمی.
+      partial: 810,
       authored: 377,
       // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
       // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند.
       blocked: 508,
       unknown: 0,
     });
-    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 1839, unknown: 377 });
+    expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 2599, unknown: 377 });
   });
 
   it('هر رکورد نسخهٔ یکتا و معتبر دارد', () => {
@@ -151,10 +162,15 @@ describe('exam rows follow their sources', () => {
     }
   });
 
-  it('هر سؤال DOCX سالانه verified است و بقیه partial با دلیل ابهام', () => {
+  it('سؤال بی‌کلید گردشگری partial با missing_answer_key است، DOCX کلیددار verified و بقیه partial با دلیل ابهام', () => {
     for (const question of YEARLY_KONKOR_QUESTIONS) {
       const record = recordsById.get(String(question.id))!;
-      if (docxIds.has(String(question.id))) {
+      if (unkeyedDocxIds.has(String(question.id))) {
+        expect(record.status, String(question.id)).toBe('partial');
+        expect(record.ambiguityReason, String(question.id)).toBe('missing_answer_key');
+        expect(record.source.kind).toBe('official_docx');
+        expect(record.source.grade).toBe('primary');
+      } else if (docxIds.has(String(question.id))) {
         expect(record.status, String(question.id)).toBe('verified');
         expect(record.source.kind).toBe('official_docx');
         expect(record.source.grade).toBe('primary');
@@ -225,9 +241,9 @@ describe('debt ratchet', () => {
       .map((entry) => entry.questionId)
       .sort();
     expect(currentDebt).toEqual(baselineIds);
-    // ۵۰ partial + ۴۹۱ blocked؛ ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده
-    // در رجیستری ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
-    expect(currentDebt).toHaveLength(558);
+    // ۸۱۰ partial (۵۰ پیشین + ۷۶۰ گردشگری ۲۱۷۰ بدون کلید) + ۵۰۸ blocked؛
+    // ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
+    expect(currentDebt).toHaveLength(1318);
   });
 });
 

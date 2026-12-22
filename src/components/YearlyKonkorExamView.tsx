@@ -14,6 +14,7 @@ import { MathText } from './MathText';
 import { ContentReportButton } from './ContentReportButton';
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
 import { queueMistakeReview } from '../utils/mistakeReview';
+import { TourismYearlyExamView } from './TourismYearlyExamView';
 import { MISTAKE_ERROR_LABELS, type MistakeErrorType } from '../utils/mistakeNotebook';
 import { toFaDigits } from '../utils/persianDigits';
 import { AnswerSheet } from './AnswerSheet';
@@ -387,6 +388,10 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
     const s = sec % 60;
     return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
   };
+
+  if (String(selectedBranch) === 'phd_tourism_management') {
+    return <TourismYearlyExamView selectedSubjectIds={selectedSubjectIds} initialYear={initialYear} />;
+  }
 
   if (selectedBranch === 'phd_all') {
     return (

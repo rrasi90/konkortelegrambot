@@ -15,6 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from '../../src/data/yearlyKonkorExams';
 import { YEARLY_PHD_BOOKLETS } from '../../src/data/phdKonkorBooklets';
+import { PHD_TOURISM_2170_BOOKLETS } from '../../src/data/phdTourism2170Docx';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import { getArshadCoverage, getDoctorateCoverage, isDoctorateQuestion } from '../../src/data/examCoverage';
 import { DOCTORATE_EXAM_YEAR_STRUCTURES } from '@ael/contracts';
@@ -39,8 +40,9 @@ interface ConflictFile {
 interface DuplicateOptionSourceReview {
   items: {
     id: string;
-    duplicateOptions: number[];
-    duplicateText: string;
+    duplicateOptions?: number[];
+    duplicateText?: string;
+    duplicateGroups?: { indexes: number[]; text: string }[];
     status: string;
     scoringPolicy?: string;
     acceptedEquivalentOptionNumbers?: number[];
@@ -48,10 +50,17 @@ interface DuplicateOptionSourceReview {
   }[];
 }
 
-const duplicateOptionReviewPath = join(evidenceDir, 'duplicate-option-source-review-2026-12-01.json');
-const duplicateOptionReview = existsSync(duplicateOptionReviewPath)
-  ? (JSON.parse(readFileSync(duplicateOptionReviewPath, 'utf8')) as DuplicateOptionSourceReview)
-  : { items: [] };
+const duplicateOptionReviewPaths = [
+  join(evidenceDir, 'duplicate-option-source-review-2026-12-01.json'),
+  join(evidenceDir, 'phd-tourism-2170-duplicate-options-review.json'),
+];
+const duplicateOptionReview: DuplicateOptionSourceReview = {
+  items: duplicateOptionReviewPaths.flatMap((path) =>
+    existsSync(path)
+      ? (JSON.parse(readFileSync(path, 'utf8')) as DuplicateOptionSourceReview).items
+      : [],
+  ),
+};
 const duplicateOptionReviewById = new Map(duplicateOptionReview.items.map((item) => [item.id, item]));
 const sourceConfirmedOptionDefects: string[] = [];
 const hasDocumentedDuplicateScoring = (id: string): boolean => {
@@ -111,7 +120,7 @@ const stemScopes = new Map<string, Set<string>>();
 const numberSeen = new Set<string>();
 const bookletByYear = new Map(YEARLY_KONKOR_BOOKLETS.map((booklet) => [booklet.year, booklet]));
 const phdBookletByIdentity = new Map(
-  YEARLY_PHD_BOOKLETS.map((booklet) => [
+  [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS].map((booklet) => [
     `${booklet.examSetCode}|${booklet.year}|${booklet.bookletControlCode}`,
     booklet,
   ]),
@@ -217,11 +226,30 @@ for (const question of YEARLY_KONKOR_QUESTIONS) {
       .map(([value, indexes]) => ({ value, indexes: indexes.sort((a, b) => a - b) }));
     if (duplicateGroups.length > 0) {
       const sourceReview = duplicateOptionReviewById.get(question.id);
-      const matchesSourceReview =
-        sourceReview?.status === 'source_docx_duplicate_confirmed' &&
-        duplicateGroups.length === 1 &&
-        JSON.stringify(duplicateGroups[0].indexes) === JSON.stringify([...sourceReview.duplicateOptions].sort((a, b) => a - b)) &&
-        duplicateGroups[0].value === normalize(sourceReview.duplicateText);
+      let matchesSourceReview = false;
+      if (sourceReview?.status === 'source_docx_duplicate_confirmed') {
+        if (Array.isArray(sourceReview.duplicateGroups) && sourceReview.duplicateGroups.length > 0) {
+          matchesSourceReview =
+            duplicateGroups.length === sourceReview.duplicateGroups.length &&
+            duplicateGroups.every((group, index) => {
+              const expected = sourceReview.duplicateGroups![index]!;
+              return (
+                JSON.stringify(group.indexes) ===
+                  JSON.stringify([...expected.indexes].sort((a, b) => a - b)) &&
+                normalize(group.value) === normalize(expected.text)
+              );
+            });
+        } else if (
+          Array.isArray(sourceReview.duplicateOptions) &&
+          typeof sourceReview.duplicateText === 'string'
+        ) {
+          matchesSourceReview =
+            duplicateGroups.length === 1 &&
+            JSON.stringify(duplicateGroups[0].indexes) ===
+              JSON.stringify([...sourceReview.duplicateOptions].sort((a, b) => a - b)) &&
+            duplicateGroups[0].value === normalize(sourceReview.duplicateText);
+        }
+      }
       if (matchesSourceReview) sourceConfirmedOptionDefects.push(question.id);
       else violations.push(`گزینهٔ تکراری بدون تطبیق کامل با گزارش منبع: ${question.id}`);
     }
@@ -446,11 +474,28 @@ for (const level of ['ارشد', 'دکتری'] as const) {
 }
 
 const reviewedDuplicateIds = new Set(duplicateOptionReview.items.map((item) => item.id));
-const missingDuplicateReviewIds = [...reviewedDuplicateIds].filter((id) => !sourceConfirmedOptionDefects.includes(id));
+// گردشگری ۲۱۷۰ کلید رسمی ندارد؛ تکرار گزینه در Word مالک حفظ می‌شود و سیاست
+// امتیازدهی تا تأمین کلید اعمال نمی‌شود.
+const keylessDuplicateIds = new Set(
+  duplicateOptionReview.items
+    .filter((item) => item.id.startsWith('q.phd2170.'))
+    .map((item) => item.id),
+);
+const missingDuplicateReviewIds = [...reviewedDuplicateIds].filter(
+  (id) => !sourceConfirmedOptionDefects.includes(id) && !keylessDuplicateIds.has(id),
+);
 if (missingDuplicateReviewIds.length > 0) {
   violations.push(`گزارش تکرار گزینه با بانک هم‌خوان نیست یا سؤال پیدا نشد: ${missingDuplicateReviewIds.join('، ')}`);
 }
-const unresolvedSourceConfirmedOptionDefects = sourceConfirmedOptionDefects.filter((id) => !hasDocumentedDuplicateScoring(id));
+const unresolvedSourceConfirmedOptionDefects = sourceConfirmedOptionDefects.filter(
+  (id) => !hasDocumentedDuplicateScoring(id) && !keylessDuplicateIds.has(id),
+);
+const keylessDuplicateDefects = sourceConfirmedOptionDefects.filter((id) => keylessDuplicateIds.has(id));
+if (keylessDuplicateDefects.length > 0) {
+  notices.push(
+    `${keylessDuplicateDefects.length} سؤال بی‌کلید گردشگری ۲۱۷۰ گزینهٔ هم‌متن در Word مالک دارند (حفظ‌شده بدون ویرایش)؛ سیاست امتیازدهی تا تأمین کلید اعمال نمی‌شود: ${keylessDuplicateDefects.join('، ')}`,
+  );
+}
 const resolvedDuplicateOptionCount = sourceConfirmedOptionDefects.length - unresolvedSourceConfirmedOptionDefects.length;
 if (resolvedDuplicateOptionCount > 0) {
   notices.push(`${resolvedDuplicateOptionCount} سؤال دارای گزینه‌های تکراریِ مستند، کلید رسمی/معتبر و سیاست امتیازدهی صریح هستند؛ تا مشاهده PDF اصلی، همان سیاست ثبت‌شده اعمال می‌شود.`);

@@ -1,5 +1,6 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import {
+  ArrowRight,
   BarChart3,
   CheckCircle2,
   Clock,
@@ -154,7 +155,7 @@ const TAB_LABELS = {
   overview: 'نمای کلی',
   analytics: 'آمار و نمودار',
   users: 'کاربران',
-  reports: 'گزارش‌ها',
+  reports: 'گزارش‌ها و اعتراضات',
   messages: 'پیام‌های تلگرام',
   settings: 'تنظیمات',
 } as const;
@@ -333,8 +334,20 @@ async function readErrorMessage(response: Response, fallback: string): Promise<s
   return fallback;
 }
 
-/** پنل مدیریت: نمای کلی، گزارش‌ها، پیام‌های تلگرام و تنظیمات؛ فقط برای ادمین دارای مجوز. */
-export const AdminContentReportsView: React.FC = () => {
+export interface AdminDashboardViewProps {
+  /** بازگشت به برنامهٔ عادی؛ در مسیر جدای مدیریت از ربات نمایش داده می‌شود. */
+  onExit?: () => void;
+  /** وقتی کاربر مالک نیست یا دسترسی رد شد، برنامه به نمای عادی برمی‌گردد. */
+  onDenied?: () => void;
+}
+
+/**
+ * داشبورد جدای مدیریت: نمای کلی، آمار و نمودار، کاربران، گزارش‌ها و اعتراضات،
+ * پیام‌های تلگرام و تنظیمات؛ فقط پس از تأیید `/api/admin/me` برای مالک رندر می‌شود.
+ */
+export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, onDenied }) => {
+  const onDeniedRef = useRef(onDenied);
+  onDeniedRef.current = onDenied;
   const [access, setAccess] = useState<'checking' | 'denied' | 'allowed' | 'error'>('checking');
   const [tab, setTab] = useState<AdminTab>('overview');
   const [busy, setBusy] = useState(false);
@@ -407,15 +420,20 @@ export const AdminContentReportsView: React.FC = () => {
         if (cancelled) return;
         if (response.status === 403) {
           setAccess('denied');
+          onDeniedRef.current?.();
           return;
         }
         if (!response.ok) {
           setAccess('error');
+          onDeniedRef.current?.();
           return;
         }
         setAccess('allowed');
       } catch {
-        if (!cancelled) setAccess('error');
+        if (!cancelled) {
+          setAccess('error');
+          onDeniedRef.current?.();
+        }
       }
     })();
     return () => {
@@ -637,21 +655,40 @@ export const AdminContentReportsView: React.FC = () => {
   }
 
   return (
-    <div className="panel space-y-4 p-4">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white">
-          <Flag className="h-4 w-4 text-rose-600" aria-hidden="true" /> پنل مدیریت
-        </div>
-        <button
-          type="button"
-          onClick={() => void refreshActive()}
-          disabled={busy}
-          className="flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[var(--card-outline)] px-3 text-xs font-bold text-slate-700 disabled:opacity-50 dark:text-slate-200 cursor-pointer"
-        >
-          <RefreshCw className={`h-3.5 w-3.5 ${busy ? 'animate-spin' : ''}`} aria-hidden="true" />
-          {busy ? 'در حال به‌روزرسانی…' : 'به‌روزرسانی'}
-        </button>
-      </div>
+    <main dir="rtl" className="min-h-dvh bg-[var(--paper)] px-3 py-4 text-[var(--text)] sm:px-5">
+      <div className="mx-auto max-w-5xl" data-testid="admin-dashboard">
+        <div className="panel space-y-4 p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="space-y-1">
+              <div className="flex items-center gap-2 text-base font-extrabold text-slate-900 dark:text-white">
+                <Flag className="h-4 w-4 text-rose-600" aria-hidden="true" /> داشبورد مدیریت
+              </div>
+              <p className="text-xs leading-5 text-slate-500 dark:text-slate-400">
+                آمار کاربران، نمودارهای هر بخش و رسیدگی به گزارش‌ها و اعتراض‌ها؛ فقط برای مالک.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              {onExit && (
+                <button
+                  type="button"
+                  onClick={onExit}
+                  className="flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[var(--card-outline)] px-3 text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer"
+                >
+                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  بازگشت به برنامه
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => void refreshActive()}
+                disabled={busy}
+                className="flex min-h-[44px] items-center gap-1.5 rounded-xl border border-[var(--card-outline)] px-3 text-xs font-bold text-slate-700 disabled:opacity-50 dark:text-slate-200 cursor-pointer"
+              >
+                <RefreshCw className={`h-3.5 w-3.5 ${busy ? 'animate-spin' : ''}`} aria-hidden="true" />
+                {busy ? 'در حال به‌روزرسانی…' : 'به‌روزرسانی'}
+              </button>
+            </div>
+          </div>
 
       <div role="tablist" aria-label="بخش‌های پنل مدیریت" className="grid grid-cols-3 gap-1.5 sm:grid-cols-6">
         {(Object.keys(TAB_LABELS) as AdminTab[]).map((key) => {
@@ -1349,6 +1386,8 @@ export const AdminContentReportsView: React.FC = () => {
           </div>
         </div>
       )}
-    </div>
+        </div>
+      </div>
+    </main>
   );
 };

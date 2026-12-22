@@ -14,6 +14,7 @@
 
 import { YEARLY_KONKOR_BOOKLETS, YEARLY_KONKOR_QUESTIONS } from './yearlyKonkorExams';
 import { YEARLY_PHD_BOOKLETS } from './phdKonkorBooklets';
+import { PHD_TOURISM_2170_BOOKLETS } from './phdTourism2170Docx';
 import { INITIAL_QUESTION_BANK, mergeQuestionsUnique } from './konkorData';
 
 export type ExamLevel = 'ارشد' | 'دکتری';
@@ -110,8 +111,9 @@ export function getArshadCoverage(): CoverageReport {
 /**
  * پوشش آزمون دکتری.
  * از ۱۴۰۵/۰۹ رجیستر دفترچهٔ دکتری (`YEARLY_PHD_BOOKLETS`) موجود است ولی **موجودی
- * جزئی** است: ۲۱۶۹ (۱۳۹۶–۱۴۰۲) و چتری ۲۱۶۲ (۱۴۰۳–۱۴۰۴) ثبت شده‌اند؛ هستهٔ ۲۱۶۲
- * (۱۳۹۶–۱۴۰۲)، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳، ۲۱۱۵ و سال ۱۴۰۵ هنوز ثبت نشده‌اند.
+ * جزئی** است: ۲۱۶۹ (۱۳۹۶–۱۴۰۲)، چتری ۲۱۶۲ (۱۴۰۳–۱۴۰۴) و گردشگری ۲۱۷۰ (۱۳۹۶–۱۴۰۵)
+ * ثبت شده‌اند؛ هستهٔ ۲۱۶۲ (۱۳۹۶–۱۴۰۲)، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳، ۲۱۱۵ و
+ * سال ۱۴۰۵ مدیریت هنوز ثبت نشده‌اند.
  * مخرج فقط دفترچه‌های ثبت‌شده است و هرگز به‌عنوان پوشش کامل ده‌سالهٔ دکتری تفسیر
  * نمی‌شود (سند پوشش §۸). چند دفترچه در یک سال (چتری) جمع مخرج همان سال می‌شوند.
  */
@@ -124,20 +126,34 @@ export function getDoctorateCoverage(): CoverageReport {
   // مخرج فقط مدخل‌های رسمی دفترچه است؛ سؤال‌های تألییدی/منتخب بدون شمارهٔ دفترچه در این کسر نمی‌آیند.
   const bookletQuestions = doctorateQuestions.filter((q) => typeof q.bookletQuestionNumber === 'number');
 
+  const allPhdBooklets = [...YEARLY_PHD_BOOKLETS, ...PHD_TOURISM_2170_BOOKLETS];
   const byYearMap = new Map<number, { declared: number; available: number; declaredVerified: boolean }>();
-  for (const booklet of YEARLY_PHD_BOOKLETS) {
+  const registeredSetsByYear = new Map<number, Set<string>>();
+  for (const booklet of allPhdBooklets) {
     const row = byYearMap.get(booklet.year) ?? { declared: 0, available: 0, declaredVerified: true };
     row.declared += booklet.totalQuestionsInBooklet;
     row.declaredVerified = row.declaredVerified && booklet.declaredVerified === true;
     byYearMap.set(booklet.year, row);
+    const sets = registeredSetsByYear.get(booklet.year) ?? new Set<string>();
+    sets.add(String(booklet.examSetCode));
+    registeredSetsByYear.set(booklet.year, sets);
   }
   const byYear: CoverageYearRow[] = [...byYearMap.entries()]
     .map(([year, row]) => {
-      // صورت کسر هر سال: فقط سؤال‌های شماره‌دارِ داخل بازهٔ دفترچه‌های ثبت‌شدهٔ همان سال؛
-      // سؤال‌های تألییدی/منتخب با شمارهٔ بیرون از دفترچه (مثل نمونه‌های ۲۰۱+) این‌جا شمرده نمی‌شوند.
+      // صورت کسر هر سال: فقط سؤال‌های شماره‌دارِ متعلق به دفترچه‌های ثبت‌شدهٔ همان سال؛
+      // سؤال‌های تألییدی/منتخب یا مجموعه‌های ثبت‌نشده (مثل ۱۴۰۵ بیرون از ۲۱۷۰) این‌جا شمرده نمی‌شوند.
+      const registeredSets = registeredSetsByYear.get(year) ?? new Set<string>();
       const available = bookletQuestions.filter((q) => {
         const n = q.bookletQuestionNumber ?? 0;
-        return q.examYear === year && n >= 1 && n <= row.declared;
+        const setMatch = /^q\.phd(\d{4})\./.exec(String(q.id));
+        const setCode = setMatch?.[1] ?? null;
+        return (
+          q.examYear === year &&
+          n >= 1 &&
+          n <= row.declared &&
+          setCode !== null &&
+          registeredSets.has(setCode)
+        );
       }).length;
       return {
         year,
@@ -167,12 +183,12 @@ export function getDoctorateCoverage(): CoverageReport {
     verifiedDeclared,
     verifiedAvailable,
     percentVsVerified: percentOf(verifiedAvailable, verifiedDeclared),
-    bookletCount: YEARLY_PHD_BOOKLETS.length,
+    bookletCount: allPhdBooklets.length,
     byYear,
-    hasBooklets: YEARLY_PHD_BOOKLETS.length > 0,
+    hasBooklets: allPhdBooklets.length > 0,
     note:
-      'مخرج دکتری فقط دفترچه‌های ثبت‌شدهٔ رجیستر است (۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲ و چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴) ' +
-      'و شامل هستهٔ ۲۱۶۲ سال‌های ۱۳۹۶ تا ۱۴۰۲، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳، ۲۱۱۵ و سال ۱۴۰۵ نیست؛ ' +
+      'مخرج دکتری فقط دفترچه‌های ثبت‌شدهٔ رجیستر است (۲۱۶۹ سال‌های ۱۳۹۶ تا ۱۴۰۲، چتری ۲۱۶۲ سال‌های ۱۴۰۳ و ۱۴۰۴ و گردشگری ۲۱۷۰ سال‌های ۱۳۹۶ تا ۱۴۰۵) ' +
+      'و شامل هستهٔ ۲۱۶۲ سال‌های ۱۳۹۶ تا ۱۴۰۲، کدهای ۲۱۶۳ تا ۲۱۶۸ و ۲۱۷۱، ۲۱۴۳ و ۲۱۱۵ و سال ۱۴۰۵ مدیریت نیست؛ ' +
       `بنابراین درصد (${percentOf(bookletAttached, declared)}٪) پوششِ همین موجودی جزئی است، نه پوشش کامل ده‌سالهٔ دکتری (سند پوشش §۸). ` +
       `عدد available کل سؤال‌های دکتری بانک (شامل ۱۴۰۵ و تألییدی‌ها) است و در این کسر نیست.`,
   };

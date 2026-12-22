@@ -15,6 +15,77 @@ use crate::{
 
 const DEFAULT_WELCOME: &str = "به ربات آموزش کنکور مدیریت خوش آمدید. برای شروع مطالعه، تست‌زنی و مرور فلش‌کارت‌ها دکمهٔ زیر را بزنید.";
 const REMINDER_TEXT: &str = "⏰ یادآور روزانه\n\nبرای اینکه مرور امروز از یادت نرود، از داخل مینی‌اپ وارد تنظیمات شو، ساعت مطالعه روزانه را انتخاب کن و یک زمان ثابت برای یادآور بگذار. یک زمان ثابت مثل ۲۱:۰۰ عادت‌سازی را ساده‌تر می‌کند.";
+const ADMIN_DENIED_TEXT: &str = "این بخش فقط برای مدیر سامانه است.";
+
+fn fa_digits(value: i64) -> String {
+    value
+        .to_string()
+        .chars()
+        .map(|c| match c {
+            '0' => '۰',
+            '1' => '۱',
+            '2' => '۲',
+            '3' => '۳',
+            '4' => '۴',
+            '5' => '۵',
+            '6' => '۶',
+            '7' => '۷',
+            '8' => '۸',
+            '9' => '۹',
+            other => other,
+        })
+        .collect()
+}
+
+fn is_admin_sender(
+    state: &AppState,
+    sender_id: Option<i64>,
+    username: Option<&str>,
+) -> bool {
+    if let Some(id) = sender_id {
+        if state.config.admin_telegram_ids.contains(&id) {
+            return true;
+        }
+    }
+    if let Some(name) = username {
+        let normalized = name.trim().trim_start_matches('@').to_lowercase();
+        if !normalized.is_empty()
+            && state
+                .config
+                .admin_telegram_usernames
+                .iter()
+                .any(|admin| admin.eq_ignore_ascii_case(&normalized))
+        {
+            return true;
+        }
+    }
+    false
+}
+
+async fn load_admin_bot_summary(state: &AppState) -> Option<String> {
+    let users: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM users")
+        .fetch_one(&state.pool)
+        .await
+        .ok()?;
+    let open_threads: i64 = sqlx::query_scalar(
+        "SELECT COUNT(*) FROM feedback_threads WHERE status NOT IN ('resolved','closed','rejected')",
+    )
+    .fetch_one(&state.pool)
+    .await
+    .unwrap_or(0);
+    let open_reports: i64 = sqlx::query_scalar(
+        "SELECT COUNT(*) FROM content_reports WHERE status NOT IN ('resolved','closed','rejected')",
+    )
+    .fetch_one(&state.pool)
+    .await
+    .unwrap_or(0);
+    Some(format!(
+        "📊 داشبورد مدیریت\n\nکاربران: {}\nگفتگوهای باز: {}\nگزارش‌های باز: {}\n\nبرای دیدن آمار، نمودارها و رسیدگی به گزارش‌ها و اعتراض‌ها دکمهٔ زیر را بزنید.",
+        fa_digits(users),
+        fa_digits(open_threads),
+        fa_digits(open_reports)
+    ))
+}
 
 #[derive(Debug, Deserialize)]
 pub struct TelegramUpdate {
@@ -280,7 +351,7 @@ pub async fn handle_webhook(
         .bind(msg.message_id)
         .bind(msg.chat.id)
         .bind(sender_id)
-        .bind(sender_username)
+        .bind(sender_username.clone())
         .bind(sender_name)
         .bind(kind)
         .bind(&text)
@@ -292,6 +363,62 @@ pub async fn handle_webhook(
         }
 
         let is_reminder = text.starts_with("/reminder");
+        let normalized_text = text.trim().to_lowercase();
+        let is_admin_command = normalized_text == "admin"
+            || normalized_text == "/admin"
+            || normalized_text.starts_with("/admin ")
+            || normalized_text.starts_with("/admin@");
+        if !edit && is_admin_command {
+            let sender_is_admin =
+                is_admin_sender(&state, sender_id, sender_username.as_deref());
+            let token_opt = state.config.telegram_bot_token.clone();
+            let base_url = state.config.public_base_url.clone();
+            let http = state.http.clone();
+            let chat_id = msg.chat.id;
+            let summary = if sender_is_admin {
+                load_admin_bot_summary(&state).await
+            } else {
+                None
+            };
+            tokio::spawn(async move {
+                if let Some(token) = token_opt {
+                    if sender_is_admin {
+                        let reply_text = summary.unwrap_or_else(|| {
+                            "📊 داشبورد مدیریت\n\nبرای دیدن آمار و گزارش‌ها دکمهٔ زیر را بزنید."
+                                .to_string()
+                        });
+                        let reply_markup = base_url.as_deref().map(|url| {
+                            json!({
+                                "inline_keyboard": [[{
+                                    "text": "باز کردن داشبورد مدیریت",
+                                    "web_app": {
+                                        "url": format!("{}?startapp=admin", url.trim_end_matches('/'))
+                                    }
+                                }]]
+                            })
+                        });
+                        if send_message(&http, &token, chat_id, &reply_text, reply_markup)
+                            .await
+                            .is_err()
+                        {
+                            tracing::warn!(
+                                error_type = "telegram_admin_reply_failed",
+                                "failed to send admin dashboard reply"
+                            );
+                        }
+                    } else if send_message(&http, &token, chat_id, ADMIN_DENIED_TEXT, None)
+                        .await
+                        .is_err()
+                    {
+                        tracing::warn!(
+                            error_type = "telegram_admin_denied_failed",
+                            "failed to send admin denial reply"
+                        );
+                    }
+                }
+            });
+            return Ok((StatusCode::OK, Json(json!({ "ok": true }))));
+        }
         if !edit
             && (text.starts_with("/start")
                 || text.starts_with("/help")

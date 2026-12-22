@@ -58,6 +58,7 @@ import { authedFetch } from './lib/serverGrading';
 import { getSubjectById } from './data/catalog';
 import { selectAdaptiveQueue, type AdaptiveCandidate } from '@ael/engine';
 import { StudyPreferencesView } from './components/StudyPreferencesView';
+import { AdminDashboardView } from './components/AdminDashboardView';
 import { CourseSelectionCard } from './components/CourseSelectionCard';
 import {
   readCourseSelectionCache,
@@ -213,6 +214,13 @@ export default function App() {
     return saved ? saved === 'dark' : true;
   });
   const [isSettingsOpen, setIsSettingsOpen] = useState<boolean>(false);
+  const [isAdminRoute, setIsAdminRoute] = useState<boolean>(() => {
+    try {
+      return parseTelegramStartParam().type === 'admin';
+    } catch {
+      return false;
+    }
+  });
   const settingsDialogRef = useRef<HTMLDialogElement>(null);
   const [practiceSeg, setPracticeSeg] = useState<'exams' | 'notebook' | 'builder'>('exams');
   // تغییر ظرفیت روزانه باید همین صفحه را دوباره بسازد، وگرنه عدد قدیمی می‌ماند.
@@ -943,6 +951,10 @@ export default function App() {
   // ۴. پردازش Deep-Link تلگرام (?startapp=...) هنگام ورود از دکمه‌های شیشه‌ای ربات
   useEffect(() => {
     const cmd = parseTelegramStartParam();
+    if (cmd.type === 'admin') {
+      setIsAdminRoute(true);
+      return;
+    }
     if (cmd.type === 'night_quiz') {
       handleStartNightQuiz();
     } else if (cmd.type === 'placement') {
@@ -1097,6 +1109,18 @@ export default function App() {
   const isDevToolsEnabled =
     typeof window !== 'undefined' &&
     (import.meta.env.DEV || new URLSearchParams(window.location.search).get('dev') === '1');
+
+  // مسیر جدای مدیریت: فقط از دستور admin ربات یا ?startapp=admin باز می‌شود.
+  // بررسی هویت در خود داشبورد با /api/admin/me انجام می‌شود و برای غیرمالک
+  // بلافاصله به برنامهٔ عادی برمی‌گردد.
+  if (isAdminRoute) {
+    return (
+      <AdminDashboardView
+        onExit={() => setIsAdminRoute(false)}
+        onDenied={() => setIsAdminRoute(false)}
+      />
+    );
+  }
 
   return (
     <div className="min-h-screen flex flex-col ambient-bento-bg text-[var(--text)] transition-colors">

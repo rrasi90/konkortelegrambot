@@ -57,6 +57,35 @@ if (await exists(migrationsDir)) {
   errors.push('supabase/migrations directory is missing.');
 }
 
+// --- Altare live path (Rust backend + local content inputs) ---------------
+const backendMigrationsDir = join(root, 'backend', 'migrations');
+let backendMigrationInfo = { ok: false, errors: ['backend migrations directory missing'], latest: null, count: 0 };
+if (await exists(backendMigrationsDir)) {
+  const files = await readdir(backendMigrationsDir);
+  const sql = files.filter((f) => f.endsWith('.sql'));
+  backendMigrationInfo = checkMigrations(sql);
+  for (const e of backendMigrationInfo.errors) errors.push(`Altare backend migration error: ${e}`);
+  if (backendMigrationInfo.count === 0) errors.push('No Altare backend SQL migrations found.');
+} else {
+  errors.push('backend/migrations directory is missing (required by the live Altare path).');
+}
+const altareRequiredFiles = [
+  'backend/Cargo.toml',
+  'backend/src/main.rs',
+  'data/catalog/levels.json',
+  'data/catalog/subjects.json',
+  'data/catalog/majors.json',
+  'data/catalog/mappings.json',
+  'content/questions/bank-official_traced_arshad.json',
+  'content/questions/bank-official_traced_phd.json',
+  'content/flashcards-bank.json',
+];
+for (const relativePath of altareRequiredFiles) {
+  if (!(await exists(join(root, relativePath)))) {
+    errors.push(`Altare live path input is missing: ${relativePath}`);
+  }
+}
+
 // --- Mini-app asset set ----------------------------------------------------
 const miniAppIndexPath = join(root, 'apps', 'miniapp', 'index.html');
 if (!(await exists(miniAppIndexPath))) {
@@ -155,6 +184,14 @@ const summary = {
   environmentProduction: /"ENVIRONMENT"\s*:\s*"production"/.test(config),
   rateLimitBinding: /"ratelimits"\s*:/.test(config),
   migrations: { count: migrationInfo.count, latest: migrationInfo.latest, ok: migrationInfo.ok },
+  altareBackend: {
+    migrations: {
+      count: backendMigrationInfo.count,
+      latest: backendMigrationInfo.latest,
+      ok: backendMigrationInfo.ok,
+    },
+    requiredFiles: altareRequiredFiles.length,
+  },
   requiredSecrets: REQUIRED_SECRETS,
   secretsFoundCount: secretNames.length,
   missingSecrets: missingSecrets(secretNames),
@@ -167,7 +204,10 @@ if (jsonOut) {
   console.log(JSON.stringify(summary, null, 2));
 } else {
   console.log(`Production preflight for ${workerName}`);
-  console.log(`Migrations: ${migrationInfo.count} applied, latest ${migrationInfo.latest ?? 'none'}`);
+  console.log(`Legacy Worker migrations: ${migrationInfo.count} applied, latest ${migrationInfo.latest ?? 'none'}`);
+  console.log(
+    `Altare live path: backend migrations ${backendMigrationInfo.count}, latest ${backendMigrationInfo.latest ?? 'none'}; ${altareRequiredFiles.length} required inputs checked`,
+  );
   if (!offline) console.log(`Secrets found: ${secretNames.length ? secretNames.join(', ') : 'none'}`);
   for (const warning of warnings) console.log(`WARN: ${warning}`);
   for (const error of errors) console.log(`ERROR: ${error}`);

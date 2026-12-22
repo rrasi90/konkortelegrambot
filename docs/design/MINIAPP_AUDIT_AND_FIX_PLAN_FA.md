@@ -95,7 +95,7 @@
 | KEY-02 | متوسط | تست زندهٔ `/api/practice/answer` | پاسخ زنده شامل `explanation` بود؛ باید برای سؤال‌های بدون توضیح در DB نیز متن جانشین صادقانه یا پیام نبود توضیح نمایش داده شود، نه متن خالی. | ۴ |
 | DATA-01 | بالا | `npm run audit:data:check` | ۵۶۰ ردیف بدون map، ۱۷ بدهی کلید باز، ۷۴ کلید بدون سؤال و ۷۲ ردیف `pending_review` وجود دارد. | ۴ |
 | DATA-02 | بالا | `npm run audit:readiness:check` | تصمیم انتشار `blocked` است و گیت‌های G3، G5، G6 و G7/G8 خطا دارند؛ باید دلایل هر گیت در گزارش نهایی شفاف بماند. | ۴ |
-| CAT-05 | بالا | تست زندهٔ `/api/questions` | پس از نگاشت `subject_id` در `cc118884`، `or_production` در ارشد و دکتری و `financial_management` در ارشد سؤال دارند؛ اما `tourism_policy`، `tourism_planning_management` و `research_methodology` در هر دو مقطع و `financial_management` و `economics` در دکتری همچنان صفر سؤال دارند. نیازمند تأمین محتوای دارای منبع و کلید تأییدشده است و محتوای ساختگی یا تأییدنشده جایگزین نمی‌شود. | ۴ |
+| CAT-05 | بالا | تست زندهٔ `/api/questions` | پس از نگاشت `subject_id` در `cc118884`، `or_production` در ارشد و دکتری و `financial_management` در ارشد سؤال دارند. در ۲۳ دسامبر ۲۰۲۶، ۷۶۰ سؤال دکتری گردشگری ۲۱۷۰ از ده دفترچهٔ Word رسمی بدون کلید رسمی به نمای مطالعهٔ جداگانه اضافه شد و در رجیستری canonical با وضعیت `partial` و دلیل `missing_answer_key` ثبت شد؛ تصحیح خودکار و درصد ندارد. `tourism_policy`، `tourism_planning_management` و `research_methodology` در هر دو مقطع و `financial_management` و `economics` در دکتری همچنان به سؤال دارای منبع و کلید تأییدشده نیاز دارند و محتوای ساختگی یا تأییدنشده جایگزین نمی‌شود. | ۴ |
 
 ### و) کیفیت کد و قابلیت‌های نیمه‌کاره
 

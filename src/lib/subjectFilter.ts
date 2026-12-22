@@ -11,13 +11,15 @@ import { getSubjectById } from '../data/catalog';
 const SUBJECT_TO_SECTIONS: Record<string, KonkorCourseSectionId[]> = {
   english: ['english'],
   islamic: ['islamic'],
-  math_stats: ['math_stats'],
+  math_stats: ['math_stats', 'tourism_research_methods'],
   management_theories: ['management_theories', 'human_resources'],
   economics: ['economics'],
   or_production: ['operations_research', 'production'],
   marketing: ['marketing'],
   financial_management: ['financial_management', 'investment_risk', 'accounting', 'public_finance'],
-  research_methodology: ['phd_specialized'],
+  research_methodology: ['phd_specialized', 'tourism_research_methods'],
+  tourism_policy: ['tourism_policy'],
+  tourism_planning_management: ['tourism_planning_management'],
 };
 
 /**
@@ -97,6 +99,14 @@ export function mapFlashcardCourseToSubjectId(courseId: string): string | null {
   if (id === 'ind' || id.includes('oper') || id.includes('prod')) return 'or_production';
   if (id === 'fin' || id.includes('finan') || id.includes('risk')) return 'financial_management';
   if (id === 'rm' || id.includes('research')) return 'research_methodology';
+  if (id === 'tourism_policy' || id === 'tourism-policy') return 'tourism_policy';
+  if (
+    id === 'tourism_planning_management' ||
+    id === 'tourism_planning' ||
+    id === 'tourism-planning'
+  ) {
+    return 'tourism_planning_management';
+  }
   if (id.includes('econ')) return 'economics';
   // `bus` به‌تنهایی مبهم است (بین اقتصاد، اسلام و زبان مشترک بوده) و بدون متادیتای
   // منبع نباید به یک درس خاص نگاشت شود.

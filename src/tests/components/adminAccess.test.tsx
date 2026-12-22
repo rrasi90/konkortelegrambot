@@ -2,8 +2,9 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { AdminContentReportsView } from '../../components/AdminContentReportsView';
+import { AdminDashboardView } from '../../components/AdminDashboardView';
 import * as serverGrading from '../../lib/serverGrading';
+import { parseTelegramStartParam } from '../../utils/telegramBridge';
 
 const jsonResponse = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), {
@@ -92,16 +93,24 @@ afterEach(() => {
   vi.restoreAllMocks();
 });
 
-describe('AdminContentReportsView — دسترسی فقط برای ادمین', () => {
-  it('برای کاربر عادی هیچ کادری از پنل مدیریت رندر نمی‌کند', async () => {
+describe('AdminDashboardView — دسترسی فقط برای ادمین', () => {
+  it('برای کاربر عادی هیچ کادری از داشبورد مدیریت رندر نمی‌کند و به برنامه برمی‌گردد', async () => {
+    const onDenied = vi.fn();
     vi.spyOn(serverGrading, 'authedFetch').mockResolvedValue(
       jsonResponse({ ok: false, error: { message: 'forbidden' } }, 403),
     );
-    const { container } = render(<AdminContentReportsView />);
+    const { container } = render(<AdminDashboardView onDenied={onDenied} />);
     await waitFor(() =>
       expect(serverGrading.authedFetch).toHaveBeenCalledWith('/api/admin/me', { method: 'GET' }),
     );
     expect(container.textContent).toBe('');
+    expect(onDenied).toHaveBeenCalled();
+  });
+
+  it('لینک startapp=admin را به مسیر داشبورد مدیریت می‌شناسد', () => {
+    window.history.replaceState({}, '', '/?startapp=admin');
+    expect(parseTelegramStartParam()).toEqual({ type: 'admin' });
+    window.history.replaceState({}, '', '/');
   });
 
   it('برای ادمین میانگین کارکرد و کاربر با بیشترین ساعت را نشان می‌دهد', async () => {
@@ -119,7 +128,7 @@ describe('AdminContentReportsView — دسترسی فقط برای ادمین', 
       return jsonResponse({ ok: false }, 404);
     });
 
-    render(<AdminContentReportsView />);
+    render(<AdminDashboardView />);
     expect(await screen.findByText('میانگین کارکرد هر کاربر')).toBeTruthy();
     expect(screen.getByText('بیشترین ساعت مطالعه')).toBeTruthy();
     expect(screen.getByText('Reza')).toBeTruthy();
@@ -143,7 +152,7 @@ describe('AdminContentReportsView — دسترسی فقط برای ادمین', 
       return jsonResponse({ ok: false }, 404);
     });
 
-    render(<AdminContentReportsView />);
+    render(<AdminDashboardView />);
     await screen.findByText('میانگین کارکرد هر کاربر');
     await user.click(screen.getByRole('tab', { name: 'آمار و نمودار' }));
     expect(await screen.findByText('ثبت‌نام ۱۴ روز اخیر')).toBeTruthy();

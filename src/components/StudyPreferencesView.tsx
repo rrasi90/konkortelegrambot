@@ -11,7 +11,6 @@ import {
   type StudySettings,
 } from '../utils/studySettings';
 import { loadReminderRemote, saveReminderRemote, sendAdminMessage, sendTestReminder } from '../lib/feedbackApi';
-import { AdminContentReportsView } from './AdminContentReportsView';
 import { getMajorsByLevel, resolveCatalogMajorId, type CatalogLevelId } from '../data/catalog';
 import { toFaDigits } from '../utils/persianDigits';
 import { RangeSlider } from './ui/range-slider';
@@ -538,8 +537,6 @@ export const StudyPreferencesView: React.FC<StudyPreferencesViewProps> = ({
           </div>
         )}
       </div>
-
-      <AdminContentReportsView />
 
       {onDeleteAccount && (
         <div className="panel p-4 space-y-3 border border-rose-500/30">

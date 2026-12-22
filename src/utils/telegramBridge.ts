@@ -274,9 +274,11 @@ export function setTelegramClosingConfirmation(enabled: boolean) {
  * - startapp=lesson_sm.rbv -> باز کردن مستقیم درسنامه RBV برای امتیازدهی ۱ تا ۵
  * - startapp=practice_stats.anova -> شروع مستقیم تست تحلیل واریانس
  * - startapp=zero_reset -> ریست کامل به وضعیت کاربر صفر
+ * - startapp=admin -> داشبورد جدای مدیریت (فقط برای مالک)
  */
 export type DeepLinkCommand =
   | { type: 'none' }
+  | { type: 'admin' }
   | { type: 'night_quiz' }
   | { type: 'placement' }
   | { type: 'zero_reset' }
@@ -299,6 +301,7 @@ export function parseTelegramStartParam(): DeepLinkCommand {
       '';
 
     if (!raw) return { type: 'none' };
+    if (raw === 'admin') return { type: 'admin' };
     if (raw === 'night_quiz') return { type: 'night_quiz' };
     if (raw === 'placement') return { type: 'placement' };
     if (raw === 'zero_reset') return { type: 'zero_reset' };

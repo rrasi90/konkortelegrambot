@@ -104,6 +104,10 @@ const BRANCH_LABELS: Record<MajorExamBranch, string> = {
   amad: 'آماد و پشتیبانی',
 };
 
+const getBranchLabel = (branch: string): string =>
+  BRANCH_LABELS[branch as MajorExamBranch] ??
+  (branch === 'phd_tourism_management' ? 'دکتری مدیریت گردشگری' : 'دکتری تخصصی مدیریت');
+
 const CATEGORY_LABELS: Record<StudyCourseCategory, string> = {
   all: 'ترکیبی همه دروس',
   conceptual: 'دروس مفهومی و تئوری',
@@ -256,7 +260,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <div className="min-w-0">
                   <span className="block text-xs text-slate-500 dark:text-slate-400">هدف شما</span>
                   <strong className="block truncate text-sm text-slate-900 dark:text-white">
-                    {BRANCH_LABELS[activeBranch]}
+                    {getBranchLabel(String(activeBranch))}
                   </strong>
                 </div>
               </div>
@@ -422,7 +426,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               label: 'تنظیمات',
               short: 'تنظیمات',
               icon: SlidersHorizontal,
-              badge: BRANCH_LABELS[activeBranch].replace('مدیریت ', ''),
+              badge: getBranchLabel(String(activeBranch)).replace('مدیریت ', ''),
             },
           ].filter((tab) => !(hideTodayTab && tab.id === 'today')).map((tab) => {
             const Icon = tab.icon;

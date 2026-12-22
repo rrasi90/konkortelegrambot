@@ -1332,7 +1332,7 @@ export function getNodeEffectiveBranchCoefficient(
   node: KnowledgeNode,
   branch: MajorExamBranch = 'business'
 ): number {
-  if (branch === 'phd_all') {
+  if (branch === 'phd_all' || String(branch) === 'phd_tourism_management') {
     return node.examCoefficient;
   }
   /**

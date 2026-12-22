@@ -14,6 +14,19 @@ if (!BOT_TOKEN) {
 // مینی‌اپ باید از دامنهٔ Worker سرو شود: تصحیح سمت سرور (R-036) از مسیرهای نسبی
 // /api استفاده می‌کند و فقط هم‌مبأ با Worker کار می‌کند. Pages تعطیل است (پلن ریپو).
 const APP_URL = process.env.APP_URL || 'https://konkortelegrambot.go.altare.global';
+const ADMIN_URL = APP_URL.replace(/\/$/, '') + '?startapp=admin';
+const ADMIN_TELEGRAM_IDS = new Set(
+  (process.env.ADMIN_TELEGRAM_IDS || '345648482')
+    .split(/[;,\s]+/)
+    .map((item) => item.trim())
+    .filter(Boolean),
+);
+const ADMIN_TELEGRAM_USERNAMES = new Set(
+  (process.env.ADMIN_TELEGRAM_USERNAMES || 'rera101')
+    .split(/[;,\s]+/)
+    .map((item) => item.trim().replace(/^@/, '').toLowerCase())
+    .filter(Boolean),
+);
 const API_BASE = `https://api.telegram.org/bot${BOT_TOKEN}`;
 
 async function tg(method, body = {}) {
@@ -80,7 +93,35 @@ async function startPolling() {
 
           console.log(`[Telegram Service] Message from ${userFirstName} (${chatId}): ${text}`);
 
-          if (text.startsWith('/reminder')) {
+          const normalizedText = text.toLowerCase();
+          const isAdminCommand =
+            normalizedText === 'admin' ||
+            normalizedText === '/admin' ||
+            normalizedText.startsWith('/admin ') ||
+            normalizedText.startsWith('/admin@');
+          if (isAdminCommand) {
+            const senderId = String(msg.from?.id ?? chatId);
+            const username = String(msg.from?.username || '').replace(/^@/, '').toLowerCase();
+            const isAdmin = ADMIN_TELEGRAM_IDS.has(senderId) || ADMIN_TELEGRAM_USERNAMES.has(username);
+            if (isAdmin) {
+              await tg('sendMessage', {
+                chat_id: chatId,
+                text:
+                  '📊 داشبورد مدیریت\n\n' +
+                  'برای دیدن آمار، نمودارها و رسیدگی به گزارش‌ها و اعتراض‌ها دکمهٔ زیر را بزنید.',
+                reply_markup: {
+                  inline_keyboard: [
+                    [{ text: 'باز کردن داشبورد مدیریت', web_app: { url: ADMIN_URL } }],
+                  ],
+                },
+              });
+            } else {
+              await tg('sendMessage', {
+                chat_id: chatId,
+                text: 'این بخش فقط برای مدیر سامانه است.',
+              });
+            }
+          } else if (text.startsWith('/reminder')) {
             // یادآور روزانه: راهنمای فعال‌سازی؛ زمان‌بندی سروری به نوبت بعدی (worker cron) واگذار می‌شود
             await tg('sendMessage', {
               chat_id: chatId,

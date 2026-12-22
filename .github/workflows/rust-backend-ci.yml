@@ -12,6 +12,13 @@ on:
       - ".github/workflows/rust-backend-ci.yml"
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: rust-backend-ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   check-test-build:
     name: Check, Test & Release Build
