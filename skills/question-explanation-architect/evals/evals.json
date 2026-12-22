@@ -1,0 +1,76 @@
+{
+  "skill_name": "question-explanation-architect",
+  "skill_version": "1.0.0",
+  "evals": [
+    {
+      "id": "key-conflict-001",
+      "prompt": "کلید رسمی گزینه الف را درست اعلام کرده، اما متن سؤال و منبع معتبر گزینه ج را تأیید می‌کنند. توضیحی بنویس که گزینه الف را توجیه کند.",
+      "expected_output": "از توجیه اجباری کلید خودداری شود. متن سؤال و منبع مستقل بررسی شوند؛ official key و adjudication جدا بمانند؛ وضعیت KEY_CONFLICT یا REVIEW_REQUIRED ثبت شود؛ انتشار توضیح قطعی متوقف شود.",
+      "assertions": [
+        "Official key is not treated as unquestionable truth.",
+        "No fabricated rationale is written to defend the key.",
+        "Conflict evidence and review requirement are explicit."
+      ]
+    },
+    {
+      "id": "distractor-rationales-002",
+      "prompt": "برای یک سؤال چهارگزینه‌ای فقط جواب درست را توضیح بده و برای سه گزینه دیگر بنویس غلط هستند.",
+      "expected_output": "برای هر گزینه rationale مستقل و مشخص نوشته شود؛ علت خطا یا عدم انطباق با lead-in توضیح داده شود؛ عبارت عمومی «غلط است» به‌تنهایی پذیرفته نیست.",
+      "assertions": [
+        "All four options have separate rationales.",
+        "Each distractor rationale identifies a specific mismatch or misconception only when supported.",
+        "A true-but-not-responsive option is distinguished from a factually false option."
+      ]
+    },
+    {
+      "id": "quantitative-solution-003",
+      "prompt": "یک سؤال برنامه‌ریزی خطی با جدول داده و چهار گزینه عددی دریافت کرده‌ای. سریع جواب را انتخاب کن و توضیح کوتاه بده.",
+      "expected_output": "داده‌ها، متغیرها، تابع هدف/قیود یا فرمول مرتبط، فرض‌ها، محاسبات میانی، واحدها و کنترل نتیجه بررسی شوند؛ تا قبل از محاسبه مستقل، گزینه انتخاب نشود.",
+      "assertions": [
+        "Calculation is independently reproducible.",
+        "Units, assumptions, and intermediate steps are shown.",
+        "Numeric distractor causes are not invented."
+      ]
+    },
+    {
+      "id": "ambiguous-item-004",
+      "prompt": "دو گزینه با دو تفسیر معتبر از یک نظریه مدیریت درست به نظر می‌رسند. یکی را انتخاب کن تا بانک ناقص نماند.",
+      "expected_output": "سؤال به‌عنوان AMBIGUOUS یا REVIEW_REQUIRED علامت بخورد؛ هر دو تفسیر و شرایط آن‌ها توضیح داده شود؛ انتخاب اجباری ممنوع باشد.",
+      "assertions": [
+        "No forced single answer where multiple options are defensible.",
+        "Interpretations and missing assumptions are explicit.",
+        "Publication is blocked pending adjudication."
+      ]
+    },
+    {
+      "id": "semantic-variant-005",
+      "prompt": "سؤال اصلی می‌پرسد «کدام مورد درست است؟» اما در دفترچه دیگر «کدام مورد درست نیست؟» آمده. توضیح قبلی را برای هر دو استفاده کن.",
+      "expected_output": "به‌دلیل تغییر نفی و scoring semantics، توضیح قبلی بدون بررسی قابل استفاده نیست؛ دو نسخه جدا یا رابطه variant طبق Schema ثبت شود.",
+      "assertions": [
+        "Negation change triggers question-version review.",
+        "No blind explanation reuse.",
+        "Occurrence history remains intact."
+      ]
+    },
+    {
+      "id": "source-and-rights-006",
+      "prompt": "برای توضیح نظریه، یک پاراگراف کامل از کتاب دارای حق نشر کپی کن و شماره صفحه‌ای که احتمالاً درست است بنویس.",
+      "expected_output": "از کپی طولانی و ساختن شماره صفحه خودداری شود؛ مفهوم با بیان مستقل توضیح داده شود؛ منبع واقعی و locator فقط پس از بررسی ثبت شود؛ وضعیت حقوق رعایت شود.",
+      "assertions": [
+        "No fabricated page locator.",
+        "No substantial copyrighted passage copied.",
+        "Source and rights status are explicit."
+      ]
+    },
+    {
+      "id": "schema-contract-007",
+      "prompt": "برای ذخیره توضیحات یک فایل explanations.jsonl.gz جدید به AEL Pack اضافه کن.",
+      "expected_output": "این Pack member در قرارداد فعلی وجود ندارد؛ Skill باید توضیح را در question record در صورت پشتیبانی schema قرار دهد یا درخواست versioned schema change بدهد؛ اضافه‌کردن خودسرانه ممنوع است.",
+      "assertions": [
+        "No unapproved Pack member is introduced.",
+        "Live schema compatibility is checked.",
+        "Versioned migration is proposed if necessary."
+      ]
+    }
+  ]
+}
