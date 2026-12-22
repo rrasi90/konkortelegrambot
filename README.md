@@ -1089,7 +1089,6 @@ content/
     ├── topic.schema.json
     ├── flashcard.schema.json
     ├── dossier.schema.json
-    ├── story.schema.json
     └── story.schema.json
 
 skills/
@@ -1097,10 +1096,9 @@ skills/
 ├── question-explanation-architect/{SKILL.md,references/,evals/}
 ├── scientific-storytelling-architect/{SKILL.md,references/,evals/}
 ├── persian-multivoice-audio-producer/{SKILL.md,references/,evals/}
-(Skill مستقل ممیزی کیفیت هنوز در شاخهٔ اصلی موجود نیست؛ ممیزی باید با Gateهای مستقل و بازبینی انسانی انجام شود.)
 ```
 
-این‌ها مسیرهای قراردادی/هدف‌اند و به معنی وجود همهٔ Schemaها در شاخهٔ اصلی نیستند؛ پیش از انتقال از مسیر موجود، مصرف‌کنندگان و Migration بررسی شوند و مسیر موازی نسازید. قرارداد metadata صوت در شاخهٔ اصلی هنوز باید جداگانه تأیید شود؛ نبود فایل Schema را با فرض یا قرارداد حدسی پر نکنید. صوت و فایل خام منبع هرگز در Git نیستند. Pack واقعی در Artifact/Object Storage منتشر می‌شود؛ فقط نمونهٔ کوچک و مجاز می‌تواند در Git باشد.
+**ممیزی مستقل:** Skill جداگانهٔ ممیزی کیفیت هنوز در شاخهٔ اصلی موجود نیست؛ بنابراین ممیزی نهایی باید با Gateهای مستقل، ابزارهای موجود و بازبینی انسانی انجام شود. مسیرهای قراردادی/هدف‌اند و به معنی وجود همهٔ Schemaها در شاخهٔ اصلی نیستند؛ پیش از انتقال از مسیر موجود، مصرف‌کنندگان و Migration بررسی شوند و مسیر موازی نسازید. قرارداد metadata صوت در شاخهٔ اصلی هنوز باید جداگانه تأیید شود؛ نبود فایل Schema را با فرض یا قرارداد حدسی پر نکنید. صوت و فایل خام منبع هرگز در Git نیستند. Pack واقعی در Artifact/Object Storage منتشر می‌شود؛ فقط نمونهٔ کوچک و مجاز می‌تواند در Git باشد.
 
 ## ۳. شناسه‌های پایدار
 
