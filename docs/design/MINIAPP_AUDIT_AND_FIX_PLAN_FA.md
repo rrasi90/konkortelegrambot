@@ -70,7 +70,7 @@
 | API-04 | بالا | `src/lib/examSessions.ts` و `backend/src/main.rs` | مسیرهای `GET /api/exam-simulation` و `GET /api/exam-simulation/:id` در Rust نیستند. | ۳ |
 | API-05 | متوسط | `src/components/YearlyKonkorExamView.tsx` خط ۹۰ تا ۱۱۵ | state و توابع تاریخچهٔ آزمون (`historyOpen`، `history`، `refreshHistory`، `resumeSession`) تعریف شده‌اند اما هیچ‌جا در render استفاده نمی‌شوند؛ قابلیت مرده است. | ۳ |
 | API-06 | متوسط | `src/components/AudioLessonsView.tsx` و `backend/src/main.rs` | مسیر `GET /api/audio/episodes` در Rust نیست و پاسخ ۴۰۴ با دادهٔ نمونه پوشانده می‌شود؛ باید پاسخ صادقانه و خوانا برگردد. | ۳ |
-| API-07 | متوسط | `backend/src/main.rs` و `apps/worker/src/index.ts` | قرارداد پاسخ‌ها و کدهای خطای مسیرهای جدید باید با Worker و کلاینت یکسان باشد تا fallback محلی بی‌صدا جای خطا را نگیرد. | ۳ |
+| API-07 | متوسط | `backend/src/main.rs` و `apps/worker/src/index.ts` | مسیر زندهٔ Rust پاسخ خطای یکسان `{ok:false,error:{code,message}}` می‌دهد و مسیرهای جدید (انتخاب آزمون، انتخاب درس، شبیه‌ساز، صوت) در `backend/src/main.rs` و `backend/src/selections.rs` پیاده‌شده‌اند؛ کلاینت خطای هر مسیر را بدون جایگزینی بی‌صدا مدیریت می‌کند. مسیر قدیمی Worker فقط برای سازگاری باقی است. | ۳ |
 | API-08 | متوسط | `src/lib/learnerScope.ts` | دامنهٔ یادگیرنده به `/api/course-selections` و `/api/me` وابسته است؛ تا تکمیل API-02، دامنهٔ سرور ناقص می‌ماند. | ۳ |
 | API-09 | پایین | `backend/src/flashcards.rs` و `backend/src/importer.rs` | جدول `flashcards` در سرور خالی بود و ایمپورتر فلش‌کارت نداشت. وضعیت فعلی: ایمپورتر در `cc118884` افزوده شد و در `7f91c4b9` دسته‌ای شد؛ ۵۰۲ کارت با `verified=false` وارد شد و آمار ادمین `flashcardsActive=502` است. مینی‌اپ هنوز از دک local-first استفاده می‌کند و اتصال UI به API سرور کار بعدی است. | ۳ |
 
@@ -79,7 +79,7 @@
 | شناسه | شدت | شاهد | توضیح | فاز |
 |---|---|---|---|---|
 | BOT-01 | بالا | `scripts/qa/telegram-bot-service.mjs` خط ۱۶ | مقدار پیش‌فرض `APP_URL` همچنان Worker قدیمی `https://adaptive-exam-worker.ael-worker.workers.dev` است و با دامنهٔ Altare هم‌خوان نیست. | ۳ |
-| BOT-02 | متوسط | `scripts/qa/telegram-bot-service.mjs` | لینک‌های `?startapp=placement/lessons/flashcards/yearly_exams` باید با دامنهٔ جدید و مسیرهای واقعی مینی‌اپ بررسی شوند. | ۳ |
+| BOT-02 | متوسط | `scripts/qa/telegram-bot-service.mjs` | بررسی شد: لینک‌های `?startapp=placement/lessons/flashcards/yearly_exams` با دامنهٔ Altare ساخته می‌شوند و `parseTelegramStartParam` در `src/utils/telegramBridge.ts` هر چهار مقدار را می‌شناسد و `App.tsx` زبانهٔ متناظر را باز می‌کند. | ۳ |
 | BOT-03 | متوسط | تنظیمات BotFather و وب‌هوک | منو و دستورات روی دامنهٔ Altare تنظیم شده‌اند؛ پس از استقرار باید تست زندهٔ دکمه‌ها و deep linkها انجام شود. | ۵ |
 | BOT-04 | بالا | امنیت توکن و لاگ‌های تاریخی | خطوط تاریخی لاگ‌های Altare حاوی بلاب متغیرهای محیطی هستند؛ توکن ربات باید در BotFather با `/revoke` و همهٔ رازها (`ADMIN_API_TOKEN`، `SESSION_SECRET`، `DATABASE_URL` و `TELEGRAM_WEBHOOK_SECRET`) چرخانده شوند و هیچ رازی در کد، لاگ یا پاسخ نیاید. | ۵ |
 
@@ -103,7 +103,7 @@
 |---|---|---|---|---|
 | CODE-01 | پایین | `src/App.tsx` | قطعه‌های شرطی و stateهای بدون مصرف باید در بازبینی بعدی حذف یا وصل شوند، بدون تغییر موتور/API در این مرحله. | ۲ |
 | CODE-02 | پایین | `src/components` | چند متن راهنما با `text-[10px]` و `text-[11px]` در کامپوننت‌های مختلف تکرار شده‌اند؛ یکدست‌سازی اندازه‌ها در فاز UI انجام می‌شود. | ۱ |
-| CODE-03 | پایین | گیت قدیمی GitHub Actions | گیت `Dependency & Supply Chain` روی `main` به‌خاطر آسیب‌پذیری `vite` از قبل قرمز است و بی‌ربط به این تغییرات است. | ۵ |
+| CODE-03 | پایین | گیت قدیمی GitHub Actions | رفع شد: در ۲۳ دسامبر ۲۰۲۶ `package-lock.json` به `vite 8.4.5` و `hono 4.13.28` به‌روز شد و `npm audit --omit=dev --audit-level=critical` صفر آسیب‌پذیری داد. | ۵ |
 
 ## پلن مرحله‌ای اجرا
 
