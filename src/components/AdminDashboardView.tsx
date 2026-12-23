@@ -1351,7 +1351,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, 
           </div>
           <p className="text-[11px] leading-6 text-slate-500 dark:text-slate-400">
             پیام برای همهٔ کاربرانی که شناسهٔ تلگرام دارند فرستاده می‌شود. پیش از ارسال واقعی،
-            آزمایش گیرندگان را اجرا کنید.
+            ابتدا آزمایش گیرندگان را اجرا کنید.
           </p>
           <label className="field-label block text-xs">
             متن پیام

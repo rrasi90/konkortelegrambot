@@ -16,9 +16,10 @@ mod telegram;
 mod users;
 
 use axum::{
-    extract::State,
-    http::StatusCode,
-    response::IntoResponse,
+    extract::{Request, State},
+    http::{header, StatusCode},
+    middleware::{self, Next},
+    response::{IntoResponse, Response},
     routing::{get, post, put},
     Json, Router,
 };
@@ -40,6 +41,34 @@ pub struct AppState {
     pub pool: PgPool,
     pub http: reqwest::Client,
     pub(crate) client_keys: Arc<practice_keys::ClientKeyMap>,
+}
+
+/// Never let the SPA fallback answer for a missing `/assets/*` file with
+/// index.html: a 200 HTML response for a `.js` URL can be cached by the edge
+/// and keep the app broken after a deploy.
+async fn guard_missing_assets(req: Request, next: Next) -> Response {
+    let path = req.uri().path().to_string();
+    let response = next.run(req).await;
+    if path.starts_with("/assets/") {
+        let is_html = response
+            .headers()
+            .get(header::CONTENT_TYPE)
+            .and_then(|value| value.to_str().ok())
+            .map(|value| value.starts_with("text/html"))
+            .unwrap_or(false);
+        if is_html {
+            return (
+                StatusCode::NOT_FOUND,
+                [
+                    (header::CONTENT_TYPE, "text/plain; charset=utf-8"),
+                    (header::CACHE_CONTROL, "no-store"),
+                ],
+                "Not Found",
+            )
+                .into_response();
+        }
+    }
+    response
 }
 
 async fn health(State(state): State<Arc<AppState>>) -> impl IntoResponse {
@@ -227,6 +256,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     } else {
         api
     }
+    .layer(middleware::from_fn(guard_missing_assets))
     .layer(CompressionLayer::new())
     .layer(TraceLayer::new_for_http())
     .layer(CorsLayer::permissive());
