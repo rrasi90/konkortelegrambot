@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/content/build-all-courses-pipeline-staging.mjs",
+  "generated_at": "2026-12-23T22:48:44.031Z",
+  "staging_version": "all-courses-staging-20261224",
+  "scope": "all_management_courses",
+  "status": "staged_pending_owner_review",
+  "pack_policy": "additive_staging_only_locked_pack_untouched",
+  "rights_status": "pending_review",
+  "answer_key_policy": {
+    "policy": "no_guessed_keys_no_official_label",
+    "official_criteria": "official_key_cited_in_reference + valid draft + parts.validity=official + bank key + draft matches bank key",
+    "official_rows": 709,
+    "note": "برچسب official فقط وقتی به کار رفته که همهٔ شرط‌های سیاست برقرار بوده است. هیچ کلیدی حدس زده نشده و کلیدهای مشتق‌شده هرگز official نامیده نمی‌شوند."
+  },
+  "stages": {
+    "stage1": {
+      "status": "complete_candidate",
+      "outputs": [
+        "stage1/occurrences.jsonl",
+        "stage1/taxonomy.json",
+        "stage1/question-topics.jsonl",
+        "stage1/topic-recurrence.json",
+        "stage1/dossiers.jsonl",
+        "stage1/flashcards.jsonl",
+        "stage1/excluded-questions.json"
+      ],
+      "counts": {
+        "occurrences": 6319,
+        "courses": 20,
+        "topics": 50,
+        "dossiers": 50,
+        "flashcards": 59,
+        "flashcards_skipped": 16,
+        "flashcards_source_total": 75,
+        "excluded": 305
+      },
+      "taxonomy_version": "all-courses-taxonomy-v1",
+      "note": "فقط سؤال‌های واقعی آزمون (شمارهٔ چاپی صحیح و بخش درس معتبر) در staging آمده‌اند؛ ردیف‌های کنارگذاشته‌شده در excluded-questions.json مستند شده‌اند."
+    },
+    "stage2": {
+      "status": "complete_candidate_with_policy_split",
+      "outputs": [
+        "stage2/explanations.jsonl",
+        "stage2/derived-keys.json",
+        "stage2/escalations.json"
+      ],
+      "counts": {
+        "explanations": 6319,
+        "official": 709,
+        "provisional": 5117,
+        "provisional_valid_draft": 3715,
+        "provisional_bank7": 688,
+        "provisional_template": 714,
+        "derived_verified": 295,
+        "derived_needs_review": 171,
+        "derived_with_valid_draft": 3,
+        "derived_prose_extracted": 463,
+        "derived_prose_fallback": 0,
+        "no_correct_option": 9,
+        "multi_answer": 1,
+        "unresolved_after_research": 17,
+        "unresolved_existing": 8,
+        "unresolved_missing": 6,
+        "unresolved_owner": 3,
+        "escalations": 2691,
+        "valid_drafts": 4427,
+        "corrupt_drafts": 29,
+        "missing_drafts": 1863
+      },
+      "note": "official فقط با معیار سیاست (کلید ذکرشده در مرجع + پیش‌نویس معتبر با validity=official + توافق با کلید بانک) ثبت شد. پیش‌نویس معتبر خارج از این معیار provisional است. پاسخ‌های derived با وضعیت خود و basis=provisional_analysis و official_key_status=missing ثبت شدند. وضعیت‌های منفی و سؤالات بدون پیش‌نویس/کلید با گزینهٔ null و چهار دلیل unresolved ثبت شدند."
+    },
+    "stage3": {
+      "status": "complete_candidate_draft",
+      "outputs": [
+        "stage3/stories.jsonl"
+      ],
+      "counts": {
+        "stories": 50,
+        "episodes": 50
+      },
+      "note": "برای هر مبحث یک اپیزود پیش‌نویس (DRAFT) با ارجاع به شناسه‌های واقعی staging ساخته شده است؛ حقوق pending_review و بازبینی انسانی الزامی است."
+    },
+    "stage4": {
+      "status": "deferred_by_owner",
+      "outputs": [],
+      "counts": {
+        "audio_metadata": 0
+      },
+      "note": "تولید صدا به درخواست مالک به تعویق افتاده است؛ خروجی مرحلهٔ ۴ ساخته نمی‌شود و مجوز وزن‌های مدل صدا (CC-BY-NC) پیش از هر انتشار عمومی باید روشن شود."
+    }
+  },
+  "limitations": [
+    "بازبینی متخصص انسانی برای همهٔ رکوردهای official، provisional، derived، منفی و نامشخص هنوز انجام نشده است.",
+    "ردیف‌هایی که در بانک شمارهٔ سؤال یا بخش درس معتبر ندارند از staging خارج شده‌اند و در stage1/excluded-questions.json آمده‌اند.",
+    "در برخی سؤالات، متن توضیح هفت‌بخشی بانک ناقص یا مخدوش است؛ این ردیف‌ها با متن قالبی و محدودیت صریح ثبت شده‌اند.",
+    "فلش‌کارت‌ها فقط از کاتالوگ دست‌نویس موجود بازاستفاده شده‌اند؛ کارت‌های بدون نگاشت مبحث و آیتم‌های Anki خارج از staging مانده‌اند.",
+    "داستان‌ها پیش‌نویس تحلیلی (DRAFT) هستند و متن علمی آن‌ها نیازمند بازبینی متخصص است.",
+    "مرحلهٔ ۴ (صدا) به درخواست مالک و به دلیل وضعیت مجوز مدل صدا به تعویق افتاده است."
+  ],
+  "next_steps": [
+    "بازبینی متخصص انسانی رکوردهای official و provisional و پاسخ‌های derived پیش از هر استفادهٔ قطعی.",
+    "تصمیم مالک دربارهٔ سه ردیف پروندهٔ مالک و شش سؤال بدون توضیح و کلید.",
+    "تکمیل توضیح هفت‌بخشی برای ردیف‌هایی که متن بانک آن‌ها ناقص یا مخدوش است.",
+    "تأیید مالک برای ورود خروجی‌های staging به AEL Pack و تصمیم دربارهٔ ازسرگیری مرحلهٔ ۴."
+  ]
+}
