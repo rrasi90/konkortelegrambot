@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/content/build-phd-tourism-2170-pipeline-staging.mjs",
+  "generated_at": "2026-12-23T14:35:22.957Z",
+  "exam_set_code": "2170",
+  "exam_level": "doctorate",
+  "status": "staged_pending_owner_review",
+  "pack_policy": "additive_staging_only_locked_pack_untouched",
+  "official_answer_key": {
+    "status": "missing",
+    "keyed": 0,
+    "keyless": 760,
+    "note": "هیچ کلید رسمی برای سؤالات ۲۱۷۰ در منابع مخزن ثبت نشده است؛ هیچ کلیدی حدس زده نمی‌شود."
+  },
+  "rights_status": "pending_review",
+  "stages": {
+    "stage1": {
+      "status": "complete_candidate",
+      "outputs": [
+        "stage1/occurrences.jsonl",
+        "stage1/taxonomy.json",
+        "stage1/question-topics.jsonl",
+        "stage1/topic-recurrence.json",
+        "stage1/flashcards.jsonl",
+        "stage1/dossiers.jsonl"
+      ],
+      "counts": {
+        "occurrences": 760,
+        "courses": 3,
+        "topics": 32,
+        "flashcards": 101,
+        "dossiers": 32
+      },
+      "taxonomy_version": "phd-tourism-2170-taxonomy-v1"
+    },
+    "stage2": {
+      "status": "complete_candidate_with_derived_keys",
+      "outputs": [
+        "stage2/pilot-explanations.jsonl",
+        "stage2/derived-keys.json",
+        "stage2/explanations.jsonl",
+        "stage2/escalations.json"
+      ],
+      "counts": {
+        "explanations": 760,
+        "independently_verified": 20,
+        "derived_verified": 662,
+        "derived_needs_review": 64,
+        "unresolved_after_research": 14,
+        "escalations": 4
+      },
+      "note": "بیست توضیح پایلوت دست‌نویس با برچسب independently_verified می‌مانند. برای سؤالات بدون کلید رسمی، کلید استنتاجی غیررسمی از دو پاس مستقل ساخته شده و اختلاف‌ها داوری شده‌اند؛ رکوردهای حاصل با برچسب derived_verified یا derived_needs_review و basis برابر provisional_analysis ثبت می‌شوند. سؤالات دارای گزینه‌های هم‌متن، سؤال ناقص و سؤالات بدون پاسخ داوری‌شده همچنان unresolved_after_research هستند."
+    },
+    "stage3": {
+      "status": "complete_candidate_draft",
+      "outputs": [
+        "authored/stories.json",
+        "stage3/stories.jsonl"
+      ],
+      "counts": {
+        "stories": 3,
+        "episodes": 3
+      },
+      "note": "سه اپیزود یک درس به ازای هر درس با وضعیت DRAFT و حقوق pending_review."
+    },
+    "stage4": {
+      "status": "deferred_by_owner",
+      "outputs": [],
+      "counts": {
+        "audio_metadata": 0
+      },
+      "note": "تولید صدا به درخواست مالک فعلاً کنار گذاشته شده است؛ خروجی مرحلهٔ ۴ ساخته نمی‌شود. مجوز وزن‌های پیش‌فرض مدل هم غیرتجاری است و پیش از هر انتشار عمومی باید روشن شود."
+    }
+  },
+  "next_steps": [
+    "بازبینی متخصص انسانی کلیدهای استنتاجی (derived_verified و derived_needs_review) و سؤالات unresolved_after_research پیش از هر استفادهٔ قطعی.",
+    "تهیهٔ کلید رسمی آزمون ۲۱۷۰ در صورت دسترسی؛ هیچ‌یک از پاسخ‌های استنتاجی جای کلید رسمی نیست.",
+    "بازبینی متخصص فلش‌کارت‌ها، پرونده‌ها و داستان‌ها و تأیید مالک پیش از ورود به AEL Pack.",
+    "تصمیم مالک دربارهٔ از سرگیری مرحلهٔ ۴ و وضعیت مجوز مدل صدا."
+  ]
+}

@@ -157,6 +157,7 @@ const TAB_LABELS = {
   users: 'کاربران',
   reports: 'گزارش‌ها و اعتراضات',
   messages: 'پیام‌های تلگرام',
+  broadcast: 'پیام همگانی',
   settings: 'تنظیمات',
 } as const;
 
@@ -358,6 +359,14 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, 
   const [reports, setReports] = useState<AdminReport[] | null>(null);
   const [statusFilter, setStatusFilter] = useState<string>('all');
   const [telegramMessages, setTelegramMessages] = useState<TelegramInboundMessage[] | null>(null);
+  const [broadcastText, setBroadcastText] = useState('');
+  const [broadcastBusy, setBroadcastBusy] = useState(false);
+  const [broadcastResult, setBroadcastResult] = useState<{
+    dryRun: boolean;
+    total: number;
+    sent: number;
+    failed: number;
+  } | null>(null);
 
   const [selected, setSelected] = useState<AdminReport | null>(null);
   const [threadMessages, setThreadMessages] = useState<FeedbackMessage[] | null>(null);
@@ -449,7 +458,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, 
       else if (tab === 'analytics' || tab === 'users') await loadAnalytics();
       else if (tab === 'reports') await loadReports(statusFilter);
       else if (tab === 'messages') await loadTelegramMessages();
-      else await loadSettings();
+      else if (tab === 'settings') await loadSettings();
     } catch (error) {
       setNotice({
         ok: false,
@@ -471,7 +480,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, 
         else if (tab === 'analytics' || tab === 'users') await loadAnalytics();
         else if (tab === 'reports') await loadReports(statusFilter);
         else if (tab === 'messages') await loadTelegramMessages();
-        else await loadSettings();
+        else if (tab === 'settings') await loadSettings();
       } catch (error) {
         if (!cancelled) {
           setNotice({
@@ -607,6 +616,68 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, 
     }
   };
 
+  const runBroadcast = async (dryRun: boolean) => {
+    const text = broadcastText.trim();
+    if (text.length < 2) {
+      setNotice({ ok: false, text: 'متن پیام همگانی را بنویس.' });
+      return;
+    }
+    if (
+      !dryRun &&
+      !window.confirm(
+        'این پیام برای همهٔ کاربرانی که در تلگرام ربات را شروع کرده‌اند فرستاده می‌شود. ادامه می‌دهید؟',
+      )
+    ) {
+      return;
+    }
+    setBroadcastBusy(true);
+    setNotice(null);
+    setBroadcastResult(null);
+    try {
+      const response = await authedFetch('/api/admin/broadcast', {
+        method: 'POST',
+        body: JSON.stringify({ text, dryRun }),
+      });
+      if (!response.ok) {
+        throw new Error(await readErrorMessage(response, 'ارسال پیام همگانی ناموفق بود'));
+      }
+      const data = (await response.json()) as {
+        dryRun?: boolean;
+        total?: number;
+        sent?: number;
+        failed?: number;
+      };
+      const result = {
+        dryRun: Boolean(data.dryRun),
+        total: data.total ?? 0,
+        sent: data.sent ?? 0,
+        failed: data.failed ?? 0,
+      };
+      setBroadcastResult(result);
+      if (result.dryRun) {
+        setNotice({
+          ok: true,
+          text: `آزمایش ارسال: ${toFaDigits(result.total)} گیرنده آماده است و پیامی فرستاده نشد.`,
+        });
+      } else {
+        setNotice({
+          ok: result.failed === 0,
+          text:
+            result.failed === 0
+              ? `پیام همگانی برای ${toFaDigits(result.sent)} کاربر فرستاده شد.`
+              : `${toFaDigits(result.sent)} پیام فرستاده شد و ${toFaDigits(result.failed)} مورد ناموفق بود.`,
+        });
+      }
+    } catch (error) {
+      setNotice({
+        ok: false,
+        text: error instanceof Error ? error.message : 'ارسال پیام همگانی ناموفق بود.',
+      });
+    } finally {
+      setBroadcastBusy(false);
+    }
+  };
+
   const checkWebhook = async () => {
     setBusy(true);
     setNotice(null);
@@ -690,7 +761,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, 
             </div>
           </div>
 
-      <div role="tablist" aria-label="بخش‌های پنل مدیریت" className="grid grid-cols-3 gap-1.5 sm:grid-cols-6">
+      <div role="tablist" aria-label="بخش‌های پنل مدیریت" className="grid grid-cols-3 gap-1.5 sm:grid-cols-7">
         {(Object.keys(TAB_LABELS) as AdminTab[]).map((key) => {
           const active = tab === key;
           return (
@@ -1269,6 +1340,53 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({ onExit, 
                 </li>
               ))}
             </ul>
+          )}
+        </div>
+      )}
+
+      {tab === 'broadcast' && (
+        <div className="space-y-3">
+          <div className="flex items-center gap-1.5 text-xs font-bold text-slate-700 dark:text-slate-200">
+            <Send className="h-3.5 w-3.5" aria-hidden="true" /> پیام همگانی به کاربران ربات
+          </div>
+          <p className="text-[11px] leading-6 text-slate-500 dark:text-slate-400">
+            پیام برای همهٔ کاربرانی که شناسهٔ تلگرام دارند فرستاده می‌شود. پیش از ارسال واقعی،
+            آزمایش گیرندگان را اجرا کنید.
+          </p>
+          <label className="field-label block text-xs">
+            متن پیام
+            <textarea
+              value={broadcastText}
+              onChange={(event) => setBroadcastText(event.target.value)}
+              rows={8}
+              maxLength={4000}
+              className="field-input mt-1"
+            />
+          </label>
+          <div className="flex flex-wrap gap-2">
+            <button
+              type="button"
+              onClick={() => void runBroadcast(true)}
+              disabled={broadcastBusy}
+              className="min-h-[44px] rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] px-4 text-xs font-bold text-slate-700 disabled:opacity-50 dark:text-slate-200 cursor-pointer"
+            >
+              آزمایش گیرندگان
+            </button>
+            <button
+              type="button"
+              onClick={() => void runBroadcast(false)}
+              disabled={broadcastBusy}
+              className="min-h-[44px] rounded-xl bg-[var(--brand)] px-4 text-xs font-bold text-white disabled:opacity-50 cursor-pointer"
+            >
+              {broadcastBusy ? 'در حال ارسال…' : 'ارسال همگانی'}
+            </button>
+          </div>
+          {broadcastResult && (
+            <div className="rounded-xl border border-[var(--card-outline)] bg-[var(--paper)] p-3 text-xs leading-6 text-slate-700 dark:text-slate-200">
+              {broadcastResult.dryRun ? 'آزمایش ارسال' : 'نتیجهٔ ارسال'}: کل{' '}
+              {toFaDigits(broadcastResult.total)} · فرستاده‌شده {toFaDigits(broadcastResult.sent)} ·
+              ناموفق {toFaDigits(broadcastResult.failed)}
+            </div>
           )}
         </div>
       )}

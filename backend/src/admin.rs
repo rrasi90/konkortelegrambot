@@ -1204,3 +1204,91 @@ pub async fn set_telegram_webhook(
     }
     Ok(Json(json!({ "ok": true, "url": webhook_url })))
 }
+
+#[derive(Debug, Deserialize)]
+pub struct BroadcastRequest {
+    #[serde(rename = "text")]
+    pub text: Option<String>,
+    #[serde(rename = "dryRun")]
+    pub dry_run: Option<bool>,
+    #[serde(rename = "limit")]
+    pub limit: Option<i64>,
+}
+
+/// Sends an admin announcement to every user that has a Telegram chat id.
+/// `dryRun` returns only the recipient count; no message is sent.
+pub async fn broadcast_message(
+    State(state): State<Arc<AppState>>,
+    headers: HeaderMap,
+    Json(payload): Json<BroadcastRequest>,
+) -> Result<Json<Value>, AppError> {
+    let actor = require_admin(&state, &headers).await?;
+    let text = payload
+        .text
+        .map(|v| v.trim().to_string())
+        .filter(|v| !v.is_empty())
+        .ok_or_else(|| AppError::BadRequest("متن پیام همگانی الزامی است".into()))?;
+    let text: String = text.chars().take(4000).collect();
+    let dry_run = payload.dry_run.unwrap_or(false);
+    let limit = payload.limit.map(|v| v.clamp(1, 5000) as usize);
+
+    let mut recipients: Vec<i64> = sqlx::query_scalar(
+        "SELECT telegram_user_id FROM users WHERE telegram_user_id IS NOT NULL ORDER BY telegram_user_id",
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    if let Some(limit) = limit {
+        recipients.truncate(limit);
+    }
+    let total = recipients.len();
+
+    if dry_run {
+        tracing::info!(
+            actor = %actor.label,
+            total,
+            "broadcast dry run"
+        );
+        return Ok(Json(json!({
+            "ok": true,
+            "dryRun": true,
+            "total": total,
+            "sent": 0,
+            "failed": 0,
+        })));
+    }
+
+    let token = state
+        .config
+        .telegram_bot_token
+        .as_deref()
+        .ok_or_else(|| AppError::Internal("TELEGRAM_BOT_TOKEN configured نیست".into()))?;
+
+    let mut sent = 0usize;
+    let mut failed = 0usize;
+    for (index, chat_id) in recipients.iter().enumerate() {
+        match telegram::send_message(&state.http, token, *chat_id, &text, None).await {
+            Ok(_) => sent += 1,
+            Err(()) => failed += 1,
+        }
+        if index + 1 < total {
+            // Stay well under Telegram's broadcast rate limit.
+            tokio::time::sleep(std::time::Duration::from_millis(60)).await;
+        }
+    }
+
+    tracing::info!(
+        actor = %actor.label,
+        total,
+        sent,
+        failed,
+        "broadcast finished"
+    );
+
+    Ok(Json(json!({
+        "ok": failed == 0,
+        "dryRun": false,
+        "total": total,
+        "sent": sent,
+        "failed": failed,
+    })))
+}

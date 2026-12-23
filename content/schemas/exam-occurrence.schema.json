@@ -27,8 +27,8 @@
     },
     "canonical_question_id": {
       "type": "string",
-      "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$",
-      "description": "Stable identifier of the canonical question item."
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{1,127}$",
+      "description": "Stable identifier of the canonical question item. Matches the live AEL registry convention, which may contain uppercase control codes (for example q.phd2170.1396.134F.1)."
     },
     "canonical_question_version": {
       "type": "integer",
@@ -37,8 +37,8 @@
     },
     "source_id": {
       "type": "string",
-      "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$",
-      "description": "Authoritative exam booklet or source registry ID."
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{1,127}$",
+      "description": "Authoritative exam booklet or source registry ID. May contain uppercase control codes (for example src.phd2170.1396.134F.1)."
     },
     "exam_level": {
       "type": "string",

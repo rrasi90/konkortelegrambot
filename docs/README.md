@@ -13,6 +13,7 @@
 | `docs/qa/` | ماتریس پوشش صلاحیت و شاهدهای کیفیت | [ELIGIBILITY_COVERAGE_MATRIX.md](qa/ELIGIBILITY_COVERAGE_MATRIX.md) |
 | `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) |
 | `docs/learning/` | راهبرد تجربهٔ یادگیری داستان‌محور و صوتی، استاندارد اسکیل‌های داستان‌نویسی، پادکست و پایلوت | [LEARNING_EXPERIENCE_STRATEGY.md](learning/LEARNING_EXPERIENCE_STRATEGY.md) |
+| `docs/pipeline/` | پایپ‌لاین چهارمرحله‌ای محتوای آزمون‌های دکتری | [TOURISM_2170_PIPELINE_STATUS_FA.md](pipeline/TOURISM_2170_PIPELINE_STATUS_FA.md) |
 | `docs/api/` | قرارداد مسیرهای API و احراز هویت ورکر | [api.md](api/api.md) |
 | `docs/product/` | تعریف مسئله و بوم محصول | [product-brief.md](product/product-brief.md) |
 | `docs/roadmap/` | نقشهٔ راه جامع و اولویت‌های اجرا | [AEL_Master_Roadmap_FA_2026-11-05.md](roadmap/AEL_Master_Roadmap_FA_2026-11-05.md) |

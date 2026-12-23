@@ -210,6 +210,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
             "/api/admin/settings",
             get(admin::get_settings).put(admin::update_settings),
         )
+        .route("/api/admin/broadcast", post(admin::broadcast_message))
         .route(
             "/api/admin/telegram/webhook-info",
             get(admin::telegram_webhook_info),

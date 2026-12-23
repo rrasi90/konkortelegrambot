@@ -12,6 +12,7 @@
  */
 import { FLASHCARDS, FLASHCARD_COURSES, type Flashcard } from './flashcards';
 import { ANKI_IMPORTED_FLASHCARDS, type AnkiFlashcardItem } from './flashcardsAnkiImport';
+import PHD_TOURISM_2170_CARDS from './phdTourism2170Flashcards.json';
 import { normalizeCardText, stripAnkiHtml } from '../utils/cardText';
 import { FLASHCARD_REWRITES, REWRITTEN_CARD_COUNT } from './flashcardRewrites';
 
@@ -154,13 +155,50 @@ function dedupeByFront(cards: StudyCard[]): StudyCard[] {
   return out;
 }
 
+interface Tourism2170CardRow {
+  id: string;
+  courseId: string;
+  courseTitle: string;
+  topicId: string;
+  topicTitle: string;
+  layer: CardLayer;
+  front: string;
+  back: string;
+  tags: string[];
+}
+
+function toTourism2170Card(card: Tourism2170CardRow): StudyCard {
+  const type: StudyCardType = card.layer === 'L1' ? 'term' : card.layer === 'L3' ? 'question' : 'concept';
+  return {
+    id: card.id,
+    courseId: card.courseId,
+    courseTitle: card.courseTitle,
+    front: stripAnkiHtml(card.front),
+    back: stripAnkiHtml(card.back),
+    source: 'درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)',
+    layer: card.layer,
+    type,
+    difficulty: card.layer === 'L1' ? 'basic' : card.layer === 'L2' ? 'intermediate' : 'advanced',
+    origin: 'authored',
+    tags: [...card.tags, card.topicTitle],
+  };
+}
+
 export const AUTHORED_STUDY_CARDS: StudyCard[] = dedupeByFront(FLASHCARDS.map(toAuthoredCard));
+
+export const TOURISM_2170_STUDY_CARDS: StudyCard[] = dedupeByFront(
+  (PHD_TOURISM_2170_CARDS as Tourism2170CardRow[]).map(toTourism2170Card),
+);
 
 export const ANKI_STUDY_CARDS: StudyCard[] = dedupeByFront(
   ANKI_IMPORTED_FLASHCARDS.map(toAnkiCard).filter((card): card is StudyCard => card !== null),
 );
 
-export const BUILT_IN_STUDY_DECK: StudyCard[] = [...AUTHORED_STUDY_CARDS, ...ANKI_STUDY_CARDS];
+export const BUILT_IN_STUDY_DECK: StudyCard[] = [
+  ...AUTHORED_STUDY_CARDS,
+  ...TOURISM_2170_STUDY_CARDS,
+  ...ANKI_STUDY_CARDS,
+];
 
 export function withUserCards(userCards: StudyCard[]): StudyCard[] {
   return dedupeByFront([...userCards, ...BUILT_IN_STUDY_DECK]);

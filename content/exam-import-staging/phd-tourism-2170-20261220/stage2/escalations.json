@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/content/build-phd-tourism-2170-pipeline-staging.mjs",
+  "answer_key_policy": "no_guessed_keys_no_official_label",
+  "note": "موارد باز مرحلهٔ داوری که پاسخ قطعی ندارند یا گزینه‌هایشان با سیاست حفظ عین دفترچه دست‌نخورده مانده است.",
+  "items": [
+    {
+      "escalation_id": "esc.phd2170.dup.1397.134E.7",
+      "question_id": "q.phd2170.1397.134E.7",
+      "kind": "duplicate_options",
+      "policy": "preserve_exact_word_options_no_auto_edit",
+      "status": "open",
+      "source_ref": "content/exam-key-evidence/phd-tourism-2170-duplicate-options-review.json",
+      "summary": "گزینه‌های ۳ و ۴ این سؤال در دفترچهٔ رسمی عیناً هم‌متن هستند و طبق سیاست حفظ عین گزینه‌های دفترچه ویرایش نمی‌شوند؛ برای تعیین پاسخ این سؤال داوری دستی لازم است."
+    },
+    {
+      "escalation_id": "esc.phd2170.dup.1400.333A.21",
+      "question_id": "q.phd2170.1400.333A.21",
+      "kind": "duplicate_options",
+      "policy": "preserve_exact_word_options_no_auto_edit",
+      "status": "open",
+      "source_ref": "content/exam-key-evidence/phd-tourism-2170-duplicate-options-review.json",
+      "summary": "گزینه‌های ۲ و ۴ این سؤال در دفترچهٔ رسمی عیناً هم‌متن هستند و طبق سیاست حفظ عین گزینه‌های دفترچه ویرایش نمی‌شوند؛ برای تعیین پاسخ این سؤال داوری دستی لازم است."
+    },
+    {
+      "escalation_id": "esc.phd2170.dup.1400.333A.24",
+      "question_id": "q.phd2170.1400.333A.24",
+      "kind": "duplicate_options",
+      "policy": "preserve_exact_word_options_no_auto_edit",
+      "status": "open",
+      "source_ref": "content/exam-key-evidence/phd-tourism-2170-duplicate-options-review.json",
+      "summary": "گزینه‌های ۲ و ۳ این سؤال در دفترچهٔ رسمی عیناً هم‌متن هستند و طبق سیاست حفظ عین گزینه‌های دفترچه ویرایش نمی‌شوند؛ برای تعیین پاسخ این سؤال داوری دستی لازم است."
+    },
+    {
+      "escalation_id": "esc.phd2170.defective.1405.623A.23",
+      "question_id": "q.phd2170.1405.623A.23",
+      "kind": "question_defective",
+      "policy": "unresolved_after_research",
+      "status": "open",
+      "source_ref": "src/data/phdTourism2170Docx.ts",
+      "summary": "با فرمول استاندارد واریانس تفاضل دو متغیر تصادفی، مقدار کوواریانس برابر ۳ به دست می‌آید که در هیچ‌یک از گزینه‌ها نیست؛ بنابراین این سؤال ناقص است و به داوری انسانی ارجاع می‌شود."
+    }
+  ]
+}

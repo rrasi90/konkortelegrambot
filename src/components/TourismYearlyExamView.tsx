@@ -7,7 +7,53 @@ import {
   PHD_TOURISM_2170_BOOKLETS,
   PHD_TOURISM_2170_DOCX_QUESTIONS,
 } from '../data/phdTourism2170Docx';
+import PHD_TOURISM_2170_EXPLANATIONS from '../data/phdTourism2170Explanations.json';
 import type { KonkorCourseSectionId } from '../data/yearlyKonkorExams';
+
+type TourismExplanationStatus =
+  | 'independently_verified'
+  | 'derived_verified'
+  | 'derived_needs_review'
+  | 'unresolved_after_research';
+
+interface TourismExplanationRow {
+  id: string;
+  s: TourismExplanationStatus;
+  a: number | null;
+  r: string;
+  qi: string;
+  ce: string;
+  steps: string[];
+  opts: Array<{ n: number; c: string; r: string }>;
+  takeaway: string;
+  limits: string[];
+}
+
+const EXPLANATION_BY_ID = new Map<string, TourismExplanationRow>(
+  (PHD_TOURISM_2170_EXPLANATIONS as TourismExplanationRow[]).map((row) => [row.id, row]),
+);
+
+const EXPLANATION_STATUS_META: Record<
+  TourismExplanationStatus,
+  { label: string; boxClass: string }
+> = {
+  independently_verified: {
+    label: 'تحلیل مستقل (غیررسمی)',
+    boxClass: 'border-[var(--success)] bg-[var(--success-soft)]',
+  },
+  derived_verified: {
+    label: 'پاسخ استنتاجی دوپاس (غیررسمی)',
+    boxClass: 'border-[var(--brand-border)] bg-[var(--brand-soft)]',
+  },
+  derived_needs_review: {
+    label: 'استنتاجی، نیازمند بازبینی (غیررسمی)',
+    boxClass: 'border-[var(--attention-border)] bg-[var(--paper)]',
+  },
+  unresolved_after_research: {
+    label: 'پاسخ قطعی نشده',
+    boxClass: 'border-[var(--card-outline)] bg-[var(--paper)]',
+  },
+};
 
 const TOURISM_SECTIONS: { id: KonkorCourseSectionId; title: string }[] = [
   { id: 'tourism_research_methods', title: 'روش تحقیق و آمار' },
@@ -50,6 +96,7 @@ export const TourismYearlyExamView: React.FC<TourismYearlyExamViewProps> = ({
   const [selectedSection, setSelectedSection] = useState<KonkorCourseSectionId | 'all'>('all');
   const [activeQuestionIndex, setActiveQuestionIndex] = useState(0);
   const [selections, setSelections] = useState<Record<string, number>>({});
+  const [revealedQuestions, setRevealedQuestions] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
     if (initialYear && TOURISM_YEARS.includes(initialYear)) {
@@ -111,6 +158,10 @@ export const TourismYearlyExamView: React.FC<TourismYearlyExamViewProps> = ({
   const safeIndex = Math.min(activeQuestionIndex, Math.max(0, questionsOfYear.length - 1));
   const currentQuestion = questionsOfYear[safeIndex];
   const chosenOption = currentQuestion ? selections[currentQuestion.id] : undefined;
+  const currentExplanation = currentQuestion ? EXPLANATION_BY_ID.get(currentQuestion.id) : undefined;
+  const explanationRevealed = currentQuestion
+    ? Boolean(revealedQuestions[currentQuestion.id])
+    : false;
 
   const chooseYear = (year: number) => {
     setSelectedYear(year);
@@ -135,9 +186,10 @@ export const TourismYearlyExamView: React.FC<TourismYearlyExamViewProps> = ({
           مالک ثبت شده است.
         </p>
         <p>
-          کلید رسمی این دفترچه‌ها در منابع بررسی‌شده در دسترس نیست؛ بنابراین این بخش فقط
-          برای مطالعه و تمرین بدون تصحیح نمایش داده می‌شود و درصد یا پاسخ صحیح محاسبه
-          نمی‌شود.
+          کلید رسمی این دفترچه‌ها در منابع بررسی‌شده در دسترس نیست. پاسخ‌ها و توضیح‌های این
+          بخش با دو مرحله استنتاج مستقل و بازبینی چندایجنتی ساخته شده‌اند، غیررسمی‌اند و
+          جایگزین کلید سازمان سنجش نمی‌شوند؛ این بخش برای مطالعه و تمرین بدون تصحیح
+          خودکار است و درصد یا پاسخ صحیح محاسبه نمی‌شود.
         </p>
       </div>
 
@@ -251,6 +303,8 @@ export const TourismYearlyExamView: React.FC<TourismYearlyExamViewProps> = ({
             <div className="grid grid-cols-1 gap-2">
               {currentQuestion.options.map((option, optionIndex) => {
                 const chosen = chosenOption === optionIndex;
+                const isDerivedAnswer =
+                  explanationRevealed && currentExplanation?.a === optionIndex + 1;
                 return (
                   <button
                     key={`${currentQuestion.id}-${optionIndex}`}
@@ -263,9 +317,11 @@ export const TourismYearlyExamView: React.FC<TourismYearlyExamViewProps> = ({
                     }
                     aria-pressed={chosen}
                     className={`flex min-h-[44px] w-full items-start gap-2 rounded-xl border p-3 text-right text-sm leading-6 transition-colors cursor-pointer ${
-                      chosen
-                        ? 'border-[var(--brand)] bg-[var(--paper)] font-bold text-[var(--text)]'
-                        : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
+                      isDerivedAnswer
+                        ? 'border-[var(--brand)] bg-[var(--brand-soft)] font-bold text-[var(--text)]'
+                        : chosen
+                          ? 'border-[var(--brand)] bg-[var(--paper)] font-bold text-[var(--text)]'
+                          : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
                     }`}
                   >
                     <span className="shrink-0 font-bold text-[var(--text-3)]">
@@ -274,15 +330,135 @@ export const TourismYearlyExamView: React.FC<TourismYearlyExamViewProps> = ({
                     <span className="min-w-0 flex-1">
                       <MathText text={option} />
                     </span>
-                    {chosen && (
-                      <span className="shrink-0 text-[11px] font-bold text-[var(--brand)]">
-                        انتخاب شما
-                      </span>
-                    )}
+                    <span className="flex shrink-0 flex-col items-end gap-0.5 text-[11px] font-bold">
+                      {chosen && (
+                        <span className="text-[var(--brand)]">انتخاب شما</span>
+                      )}
+                      {isDerivedAnswer && (
+                        <span className="text-[var(--brand)]">پاسخ استنتاجی</span>
+                      )}
+                    </span>
                   </button>
                 );
               })}
             </div>
+
+            {currentExplanation && (
+              <div className="space-y-3">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setRevealedQuestions((previous) => ({
+                      ...previous,
+                      [currentQuestion.id]: !previous[currentQuestion.id],
+                    }))
+                  }
+                  aria-expanded={explanationRevealed}
+                  className="cta-secondary min-h-[44px] px-4 text-xs font-bold"
+                >
+                  {explanationRevealed
+                    ? 'پنهان کردن پاسخ و توضیح'
+                    : 'نمایش پاسخ استنتاجی و توضیح'}
+                </button>
+
+                {explanationRevealed && (
+                  <div
+                    className={`space-y-3 rounded-xl border p-4 text-sm leading-7 text-[var(--text)] ${EXPLANATION_STATUS_META[currentExplanation.s].boxClass}`}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="text-xs font-bold">
+                        {EXPLANATION_STATUS_META[currentExplanation.s].label}
+                      </span>
+                      <span className="text-xs font-bold text-[var(--text-2)]">
+                        {currentExplanation.a === null
+                          ? 'پاسخ قطعی ندارد'
+                          : `گزینهٔ ${toFaDigits(currentExplanation.a)}`}
+                      </span>
+                    </div>
+
+                    {currentExplanation.r && (
+                      <p className="text-sm font-bold leading-7">
+                        <MathText text={currentExplanation.r} />
+                      </p>
+                    )}
+
+                    {currentExplanation.qi && (
+                      <div className="space-y-1">
+                        <div className="text-xs font-bold text-[var(--text-2)]">تفسیر سؤال</div>
+                        <p className="text-sm leading-7">
+                          <MathText text={currentExplanation.qi} />
+                        </p>
+                      </div>
+                    )}
+
+                    {currentExplanation.ce && (
+                      <div className="space-y-1">
+                        <div className="text-xs font-bold text-[var(--text-2)]">شرح مفهوم</div>
+                        <p className="text-sm leading-7">
+                          <MathText text={currentExplanation.ce} />
+                        </p>
+                      </div>
+                    )}
+
+                    {currentExplanation.steps.length > 0 && (
+                      <div className="space-y-1">
+                        <div className="text-xs font-bold text-[var(--text-2)]">گام‌های استدلال</div>
+                        <ol className="list-decimal space-y-1 pr-5 text-sm leading-7">
+                          {currentExplanation.steps.map((step, stepIndex) => (
+                            <li key={`${currentQuestion.id}-step-${stepIndex}`}>
+                              <MathText text={step} />
+                            </li>
+                          ))}
+                        </ol>
+                      </div>
+                    )}
+
+                    {currentExplanation.opts.some((opt) => opt.c === 'supported') && (
+                      <div className="space-y-1">
+                        <div className="text-xs font-bold text-[var(--text-2)]">تحلیل گزینه‌ها</div>
+                        <ul className="space-y-1.5 text-sm leading-7">
+                          {currentExplanation.opts
+                            .filter((opt) => opt.c === 'supported')
+                            .map((opt) => (
+                              <li key={`${currentQuestion.id}-opt-${opt.n}`}>
+                                <span className="font-bold">گزینهٔ {toFaDigits(opt.n)}: </span>
+                                <MathText text={opt.r} />
+                              </li>
+                            ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    {currentExplanation.takeaway && (
+                      <div className="space-y-1">
+                        <div className="text-xs font-bold text-[var(--text-2)]">نکتهٔ آزمون</div>
+                        <p className="text-sm leading-7">
+                          <MathText text={currentExplanation.takeaway} />
+                        </p>
+                      </div>
+                    )}
+
+                    {currentExplanation.limits.length > 0 && (
+                      <div className="space-y-1">
+                        <div className="text-xs font-bold text-[var(--text-2)]">محدودیت‌ها</div>
+                        <ul className="list-disc space-y-1 pr-5 text-xs leading-6 text-[var(--text-2)]">
+                          {currentExplanation.limits.map((limit, limitIndex) => (
+                            <li key={`${currentQuestion.id}-limit-${limitIndex}`}>
+                              <MathText text={limit} />
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
+                    <p className="text-[11px] leading-5 text-[var(--text-3)]">
+                      این توضیح غیررسمی است و کلید رسمی آزمون در دسترس نیست؛ انتخاب شما
+                      همچنان تصحیح نمی‌شود.
+                    </p>
+                  </div>
+                )}
+              </div>
+            )}
 
             <p className="text-[11px] leading-5 text-[var(--text-3)]">
               پاسخ‌های انتخابی شما فقط برای مرور شخصی روی همین دستگاه می‌مانند و تصحیح

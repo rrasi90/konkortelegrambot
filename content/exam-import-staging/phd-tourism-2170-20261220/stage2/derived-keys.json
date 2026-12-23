@@ -1,0 +1,4437 @@
+{
+  "generated_at": "2026-12-23",
+  "note": "Derived (non-official) keys built from two independent passes plus adjudication of disagreements. official_key_status is missing; these are not official keys.",
+  "counts": {
+    "merged": 740,
+    "keys": 726,
+    "derived_verified": 662,
+    "derived_needs_review": 64,
+    "unresolved": 14
+  },
+  "keys": [
+    {
+      "question_id": "q.phd2170.1396.134F.9",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "چون انحراف معیار برابر ۲ است، مقدار متناظر برابر ۱۰ + (۰٫۴۴ × ۲) = ۱۰٫۸۸ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.10",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "این گزاره نادرست است؛ زیرا همهٔ آماره‌ها لزوماً برآوردکنندهٔ نااریب نیستند و نااریبی ویژگی همهٔ آماره‌ها نیست."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.11",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "نسبت نمونه ۰٫۱ و خطای معیار ۰٫۰۳ است؛ بازهٔ اطمینان ۹۵٪ برابر ۰٫۱ ± (۱٫۹۶ × ۰٫۰۳) یعنی (۰٫۰۴۱۲ و ۰٫۱۵۸۸) می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.12",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای مقایسهٔ واریانس دو گروه مستقل از آمارهٔ آزمون F استفاده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.13",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "همان گروه پرسنل قبل و بعد از آموزش سنجیده می‌شوند، پس طرح وابسته و آزمون تی وابسته مناسب است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.14",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "درجهٔ آزادی جدول توافقی برابر (۳−۱)(۴−۱) = ۶ است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.15",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب تعیین برابر ۱ منهای نسبت SSE به SST است: ۱ − (۱۵ ÷ ۴۰) = ۰٫۶۲۵."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.16",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "با افزایش متغیرهای ناخواسته، کنترل آن‌ها دشوارتر می‌شود و حجم نمونهٔ لازم برای کاهش خطا بیشتر می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.18",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در حجم نمونهٔ ثابت، خطای نمونه‌گیری در نمونه‌گیری خوشه‌ای بیشتر از نمونه‌گیری تصادفی ساده و طبقه‌ای است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.19",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیش‌آزمون، بلوغ و تاریخچه از عوامل تهدیدکنندهٔ روایی درونی‌اند، اما «تأثیر مستقل بر وابسته» از این عوامل نیست."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.20",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برابر کردن گروه‌ها از نظر معیارهای آماری مانند میانگین و واریانس، موازنه‌سازی گروه‌ها نام دارد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.21",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش آماری کنترل متغیرهای مزاحم، تحلیل کواریانس است که اثر متغیر همراه را از واریانس تعدیل می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.22",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "هدف، حل مسئله و بهبود عملکرد کارکنان در سازمان است؛ بنابراین پژوهش در عمل مناسب‌ترین روش است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.23",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقیاس فاصله‌ای واحد ثابت اندازه‌گیری دارد و تفاوت اعداد را معنا می‌دهد، اما صفر آن مطلق نیست."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.24",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پژوهش تاریخی با یافتن و بررسی داده‌ها و اسناد موجود دربارهٔ رویدادهای گذشته انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.25",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "آلفای کرونباخ همسانی درونی گویه‌های یک آزمون را می‌سنجد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.26",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقایسهٔ یادگیری یک گروه در زمان‌های مختلف، اندازه‌گیری مکرر روی همان گروه و طرح درون‌گروهی است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.27",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تشخیص و برنامه‌ریزی، اقدام برای رفع مشکل و مشاهده، از مراحل اقدام‌پژوهی است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.28",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوی نظری و چارچوب نظری با تعیین جهت و چگونگی رابطهٔ متغیرها، تدوین فرضیهٔ جهت‌دار را ممکن می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.29",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در طرح پانلی همان نمونه در چند مقطع پیگیری می‌شود و ریزش تدریجی افراد نمونه مشکل اصلی آن است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.30",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "معنی‌داری در سطح ۰/۰۵ یعنی با رد فرضیه صفر در ۹۵ درصد مواقع تصمیم درست گرفته‌ایم و خطای نوع اول ۵ درصد است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.31",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "منتقدان کثرت‌گرایی می‌گویند این دیدگاه از تأثیر نامتقارن قدرت غافل است و نقش گروه‌های ضعیف جامعه را نادیده می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.32",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی گردشگری چارچوب و جهت می‌دهد اما ضمانت اجرای برنامه‌ها وظیفه خط‌مشی نیست."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.33",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فاز تعریفی فلسفه، اهداف و نتایج استراتژیک خط‌مشی گردشگری مشخص می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.34",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ذی‌نفعان از مؤلفه‌های اساسی فرایند سیاست‌گذاری گردشگری‌اند؛ گزینه‌های دیگر حالت خاص یا مقوله‌ای متفاوت‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.35",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۲ یعنی «تصریحی» است؛ تقسیم‌بندی برایان اسمیت از خط‌مشی‌های عمومی سه نوع تقنینی، اجرایی و قضایی را در بر می‌گیرد و «تصریحی» جزو آن نیست. گزینهٔ ۴ (قضایی) که پاسخ پیشین دوم به آن اشاره داشت، در واقع یکی از انواع همین تقسیم‌بندی است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.36",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "همکاری مشارکتی به هم‌افزایی منابع و دانش می‌انجامد و توسعه محصولات و خدمات گردشگری را تقویت می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.37",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدیریت گردشگری پایدار به خط‌مشی‌های آینده‌نگر و فلسفه‌های مدیریتی مناسب وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.38",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "اصول نهادینه‌شده بازتاب ارزش‌ها در فرایند سیاست‌گذاری هستند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.39",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "گزینه ۴ جامع‌ترین و منسجم‌ترین توصیف از ویژگی‌های دانش جدید خط‌مشی‌گذاری است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.40",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "گزینه ۳ توالی منطقی و کامل مراحل خط‌مشی‌گذاری از شناخت مسئله تا اجرا و ارزیابی را بیان می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.41",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "گزینه ۴ کامل‌ترین بیان کاربرد مدل‌های مفهومی در خط‌مشی‌گذاری گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.42",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی خدمات اجتماعی از راه تأثیر بر ماهیت و رفتار نیروی کار بر خط‌مشی گردشگری اثر می‌گذارد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.43",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "گزینه ۴ هر شش مرحله ارزیابی محققانه را به‌درستی و کامل فهرست می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.44",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکردهای فرایند تصمیم‌گیری به دو دسته هنجاری و توصیفی تقسیم می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.45",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "بازاریابی و تبلیغات برای جذب گردشگر به مناطقی که در مسیر اصلی جریان گردشگری نیستند مؤثر است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.46",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مراحل ارزیابی شامل تکوینی، توسعه و تلخیصی است و ارزیابی توسعه اجرای خط‌مشی را ممکن می‌سازد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.47",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "حمایت از راه‌اندازی موزه‌های تخصصی و دفاع مقدس در برنامه پنجم توسعه آمده است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.48",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "فاز تعریفی فلسفه گردشگری، اهداف و محدودیت‌ها و چشم‌انداز را تعیین می‌کند؛ ماهیت و مسیر توسعه جزء آن نیست."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.49",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ماهیت اقتصادی گردشگری در نسبت با گزینه‌ها، به فراهم آمدن منابع جدید درآمدی و ارزی برای مقصد، دولت و کشور مربوط است و گزینه‌های دیگر بیشتر نقش فرهنگی و اجتماعی را می‌رسانند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.50",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فرایند سیاست‌گذاری، ارزیابی سیاست‌ها مرحله‌ای ضروری برای بازخورد و اصلاح تصمیم‌گیری است؛ ارزیابی برنامه و سرمایه‌گذاری در سطح اجرایی مطرح می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.51",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۱ است؛ سه نوع شکل‌گیری و تدوین خط‌مشی عبارت‌اند از عادی، قیاسی و خلاق. گزینهٔ ۳ که پاسخ پیشین دوم انتخاب کرده بود، «استقرایی» را جای «قیاسی» آورده و نادرست است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.52",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در اجرای خط‌مشی، در کنار مسئولان اداری، قانون‌گذاران، قضات و شهروندان نیز ممکن است مشارکت کنند و کارگزاران اداری وظایف دیگری جز اجرا هم دارند؛ این گزینه کامل‌ترین بیان است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.53",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "گروه ذی‌نفوذ گروهی است که مستقل از هدف قانونی‌اش می‌کوشد بر فرایند خط‌مشی‌گذاری عمومی اثر بگذارد و منافع خود را پیش ببرد؛ گزینه ۱ این دو عنصر را با هم دارد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.54",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "منابع نفوذ این گروه‌ها شامل ترغیب و اقناع، نمایندگان مجلس، انتخابات، هزینه کردن پول و نخبگان است؛ گزینه‌های دیگر اقلام نامتناسب مانند مقررات و کنترل آرا را دارند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.55",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نهادها بخشی از محیط ساختاری سیاست‌گذاری‌اند؛ رهبری نهادی و اصول نهادینه‌شده به درون نظام سیاسی و گروه‌های ذی‌نفع به بازیگران تعلق دارند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.56",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "چون بسیاری از عوامل آینده قطعی نیستند، برنامه‌ریزی معمولاً چارچوبی کلی از آینده ترسیم می‌کند؛ گزینه ۱ نادرست و گزینه ۴ ادعای مطلق‌تر از متن است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.57",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در ارزیابی آثار زیست‌محیطی ایران، روش ماتریس لئوپلد رایج‌ترین ابزار است و در بسیاری از مطالعات و طرح‌ها به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.58",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۳ است؛ ظرفیت تحمل تفصیلی یک مجتمع تفریحی در سطح طرح محلی و سایت بررسی می‌شود، نه در هنگام تهیهٔ طرح توسعهٔ منطقه‌ای. گزینهٔ ۴ که پاسخ پیشین دوم آن را نادرست دانسته بود، درست است، چون در منطقهٔ حفاظت‌شده با کیفیت بالا و تراکم پایین استانداردها سخت‌گیرانه‌ترند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.59",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "حفاظت (Conservation) مدیریت برنامه‌ریزی‌شده و پویا با امکان بازگرداندن شرایط اولیه است، در مقابل صیانت (Preservation) که محافظت مطلق و بی‌تغییر را می‌رساند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.60",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "به نظر داس‌ویل، دستگاه دولتی متولی گردشگری بیشتر در هماهنگی میان نهادها و بخش خصوصی ضعف دارد؛ سایر وظایف مدیریتی در اولویت ضعف او نیست."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.61",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مکتب برنامه‌ریزی دموکراتیک، برنامه‌ریزی برای انسان‌ها و به منظور بهتر کردن زندگی آنان و در برابر برنامه‌ریزی تولیدمحور قرار می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.62",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "اجرای سلسله‌مراتبی همراه با بازخورد، ویژگی اصلی نگرش سیستمی به توسعه و برنامه‌ریزی است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.63",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مکتب خردگرایی با برنامه‌ریزی جامع، متمرکز، توسعه اقتصادی و کالبدی-فضایی شناخته می‌شود؛ گزینه‌های دیگر برنامه‌های ساختاری، راهبردی و گام‌به‌گام را که در مکاتب دیگر جای دارند در بر می‌گیرند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.64",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۲ است؛ بررسی رقبا با ماتریس خط‌مشی هدایتی، نقشهٔ ادراکی و جذابیت بازار انجام می‌شود. تحلیل نوسانات تقاضا و تحلیل سر به سر ابزار تحلیل تقاضا و هزینه‌اند و گزینهٔ ۴ پاسخ پیشین دوم یکی از آن‌ها را جای ابزار بررسی رقبا گذاشته است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.65",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "طرح ملی توسعه گردشگری سند فرادستی است که محدودیت‌ها و الزامات استقرار فعالیت در مناطق حساس امنیتی، زیست‌محیطی و میراثی را در خود دارد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.66",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی راهبردی در سیر تکامل خود به برنامه‌ریزی عملی، اجرا و مشارکت روی آورده است؛ گزینه‌های ۱ و ۲ به مکتب عقلایی مربوط‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.67",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "دهه ۱۹۸۰ با طرح مفاهیم پایداری (گزارش برونتلند) و ورود آن به برنامه‌ریزی گردشگری شناخته می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.68",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیتر مورفی در رویکرد جامعه‌محور، مدل اجتماعی برنامه‌ریزی گردشگری را ارائه کرده است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.69",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۱ است؛ کلر گان (۱۹۷۹) از نخستین نویسندگان حامی رویکرد جامع و هم‌پیوند در گردشگری بود. پرسش هم‌خانوادهٔ همین بانک نیز گان را با همین رویکرد معرفی می‌کند و مدل فرآیندی که پاسخ پیشین دوم آورده، صفت متمایزکنندهٔ او در این پرسش نیست."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.70",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مشارکت جامعه محلی سنگ‌بنای توسعه گردشگری جامعه‌محور است و دیگر موارد از آن شکل می‌گیرند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.71",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "اولویت دولت در توسعه گردشگری تدوین قوانین و مقررات، توسعه زیرساخت‌ها و سپس نظارت و ارزیابی است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.72",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ایجاد مجتمع‌های تفریحی گسترده و یکپارچه در یک ناحیه، برنامه‌ریزی در سطح سایت گردشگری را می‌طلبد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.73",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل داده-ستانده با ضرایب فزاینده، اثر ارزآوری، اشتغال‌زایی و درآمدزایی گردشگری را می‌سنجد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.74",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۴ است؛ لاوسون و بادبوی تحلیل توالی محصول (پاسلوپ) را برای برنامه‌ریزی گذران اوقات فراغت در فضای باز تدوین کردند. پرسش هم‌خانوادهٔ همین بانک نیز همین معنا را برای پاسلوپ تأیید می‌کند و برنامه‌ریزی بازارگرا که پاسخ پیشین اول آورده، با آن نمی‌خواند."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.75",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "گتز مدل‌های برنامه‌ریزی گردشگری را به مدل‌های فرآیند نظری برنامه‌ریزی و مدیریت و مدل‌های پیش‌بینی دسته‌بندی کرد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.76",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نظام‌های برنامه‌ریزی از بطن یکدیگر متولد نمی‌شوند، بلکه از یکدیگر بهره می‌برند و در دوره‌هایی پررنگ‌تر می‌شوند؛ بنابراین تشبیه ققنوس نادرست است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.77",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "بر پایهٔ متن منبع، برنامه‌ریزی راهبردی با افق زمانی بلند، شیوهٔ گزینش اطلاعات و تصمیم‌سازی توسط نخبگان از سایر شکل‌های برنامه‌ریزی متمایز می‌شود؛ اما این تفکیک به منبع درسی وابسته است و باید با متن اصلی بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.78",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی اصلاحی با افزایش کارایی نظام موجود و بهسازی فعالیت‌ها و منابع، تضادهای مقصد را از میان می‌برد."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.79",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پایش، بازبینی سیاست‌ها و اهداف و انتخاب برنامه‌های جایگزین از ویژگی‌های برنامه‌های پویا است."
+    },
+    {
+      "question_id": "q.phd2170.1396.134F.80",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد غالب در خوشه‌بندی، توسعه چندین جاذبه ثانویه ویژه و غیرمکان‌محور در اطراف یک جاذبه اصلی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.1",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "چندضلعی فراوانی امکان مقایسه هم‌زمان توزیع متغیر پیوسته در چند گروه را در یک نمودار فراهم می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.2",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "هیستوگرام ذکر‌شده در صورت سؤال در دسترس نیست، اما در حالت راست‌چولهٔ متداول این سؤال رابطهٔ نما < میانه < میانگین برقرار است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.3",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مجموع توان دوم مشاهدات همواره بزرگ‌تر یا مساوی n برابر توان دوم میانگین است، پس این عبارت نادرست است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.4",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۳ است؛ رابطهٔ تجربی پیرسون میانهٔ متغیر X را ۷ می‌دهد و با جای‌گذاری در رابطهٔ سؤال میانهٔ متغیر Y برابر ۸٫۵ می‌شود. گزینه‌های ۱ و ۲ از میانهٔ نادرست یا جای‌گذاری اشتباه به دست آمده‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.5",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "احتمال کنار هم قرار گرفتن آبی و قرمز ۱/۳ است، پس احتمال کنار هم نبودن ۲/۳ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.6",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نرخ خرابی روزانه ۱/۶ و در ۵ روز ۵/۶ است؛ با بی‌حافظگی فرآیند پوآسون، احتمال خرابی در ۵ روز بعد برابر ۱ منهای e به توان ۵/۶ است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.8",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۲ است؛ احتمال معیوب بودن برابر است با (۹/۱۵)×۰٫۰۵+(۶/۱۵)×۰٫۱۰=۰٫۰۳+۰٫۰۴=۰٫۰۷. گزینهٔ ۱ با این محاسبه نمی‌خواند و دو گزینهٔ دیگر از مقدار درست بزرگ‌ترند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.9",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمره‌ی استاندارد معادل ۲− تا ۰ است؛ با تقریب ۰/۵ − ۰/۰۲ = ۰/۴۸ و نزدیک‌ترین گزینه ۰/۴۷ است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.10",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "حجم نمونه برابر است با (۱/۹۶ × ۲۰ ÷ ۲) به توان ۲ که حدود ۳۸۴/۱۶ می‌شود و با گرد کردن به بالا ۳۸۵ است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.11",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "هر سه برآوردکننده نااریب‌اند و واریانس‌ها به‌ترتیب ۰/۴۰۶، ۰/۳۳۳ و ۰/۵۵۶ است؛ پس کارایی دوم بیشتر از اول و اول بیشتر از سوم است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.12",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "آماره‌ی آزمون نسبت برابر است با (۰/۵۵ − ۰/۵) ÷ ریشه‌ی (۰/۲۵ ÷ ۱۰۰) که حاصل ۱ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.13",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "آماره‌ی آزمون واریانس برابر است با (۳۵ × ۶۴) ÷ ۱۰۰ که ۲۲/۴ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.15",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "چون احتمال توأم در خانه‌ی (۰ و ۱) صفر است در حالی که حاصل ضرب احتمال‌های حاشیه‌ای ناصفر است، متغیرها مستقل نیستند؛ اما امید ریاضی حاصل‌ضربشان صفر است، پس کوواریانس صفر است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.16",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "شیب ۲ برابر است با ضریب همبستگی ضربدر نسبت انحراف‌های معیار یعنی ۵ به ۲؛ پس ضریب همبستگی ۰/۸ است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.17",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "سنجش افزایش یا کاهش عددی تعداد گردشگران با داده‌های کمّی انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.18",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیش‌بینی یک متغیر از روی چند متغیر دیگر با روش همبستگی و رگرسیون بررسی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.19",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "هدف اصلی نمونه‌گیری تصادفی این است که احتمال انتخاب همه‌ی اعضای جامعه برابر باشد و سوگیری نمونه کمینه شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.20",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "فارغ دانستن پژوهشگر از ارزش‌ها پیش‌فرض پژوهش کمّی است، نه کیفی؛ در پژوهش کیفی نقش ارزش‌ها و ذهنی‌بودن پذیرفته می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.21",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "جمع‌آوری نظر خبرگان در چند مرحله با بازنگری پرسشنامه تا رسیدن به اجماع، روش دلفی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.22",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای سنجش نگرش ساکنین در نمونه‌ای بزرگ، روش پیمایشی مناسب است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.23",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای مطالعه‌ی روستاهای کشور که از نظر توسعه‌یافتگی و امکانات ناهمگون‌اند، نمونه‌گیری طبقه‌ای مناسب‌تر است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.24",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "جنسیت که در این پژوهش تنها به زنان محدود شده، متغیر کنترل است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.25",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "طرح چهارگروهی سالومون اثر پیش‌آزمون و تعامل آن با مداخله را کنترل می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.26",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "افزودن سؤال‌های مناسب و همگن طول آزمون را بالا می‌برد و پایایی را افزایش می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.27",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مجموعه‌ی نظام‌مند سازه‌ها و روابط میان متغیرها برای پیش‌بینی پدیده‌ها نظریه نام دارد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.28",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در طرح‌های تجربی با انتساب تصادفی، رویدادهای بیرونی هم‌زمان با آزمایش یعنی «تاریخ» از تهدیدهای اصلی روایی درونی است؛ اما انتخاب آن به‌عنوان «مهم‌ترین» خطر به منبع درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.29",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "قوم‌نگاری روش مناسب مطالعه رسوم، باورها و تحولات فرهنگی یک روستاست."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.30",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پژوهش کیفی از زبان رسمی بهره نمی‌گیرد و صدای شخصی و استقرا از ویژگی‌های آن است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.31",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "لیندبلوم مدل تدریجی را در نقد مدل عقلایی خط‌مشی‌گذاری معرفی کرد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.32",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل فرایندی شامل شناسایی مشکل، تدوین راه‌حل، اجرا و ارزیابی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.33",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "منطق سیاست گردشگری در اقتصادهای سرمایه‌داری بیشتر متأثر از اثرات اقتصادی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.34",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "منشور و کدهای اخلاق سازمان بر حق مسافرت و آزادی سفر تأکید دارند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.35",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "عقلایی و سنجیده عمل کردن انسان با مطلوبیت‌گرایی و محاسبه سود و منفعت متفاوت است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.36",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "هدف‌های عملیاتی گام‌های عینی و کاربردی تعریف‌کننده موفقیت مورد انتظار پروژه‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.37",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پایداری، آینده‌نگری، هدف‌داری، عمومیت، گستردگی و نمایانگری از ویژگی‌های خط‌مشی عمومی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.38",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در طبقه‌بندی بوئر خط‌مشی تلویحی یکی از انواع خط‌مشی عمومی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.39",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "بی‌توجهی و درک‌نکردن نقش نظام سیاسی در سیاست‌گذاری سبب دشواری این مطالعات در سه سطح می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.40",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "اثر اقتصادی گردشگری اهمیت و اندازه این صنعت را در یک اقتصاد نشان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.41",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "حساب اقماری گردشگری (TSA) هم روشی استاندارد و بین‌المللی برای سنجش اهمیت گردشگری است و هم سهم آن را در صنایع در حساب‌های ملی نشان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.42",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در ادبیات سیاست گردشگری، فرایندها شامل قدرت‌ها و مشارکت‌ها و شیوه نمایش آن‌ها دانسته شده است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.43",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تجارت عادلانه به عنوان ابزار عدالت اجتماعی در نظام‌های تولید و توزیع مطرح است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.44",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نظریه جامعه مرکب طبقه‌بندی مشخصی وجود ندارد و هیچ طبقه‌ای بر دیگری حاکم نیست."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.45",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ابهام در سیاست‌گذاری در سه شکل اولویت‌ها، روابط علت و معلول و شرایط و نحوه مشارکت اعضا بروز می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.46",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل جریان‌ها سه جریان مسائل و مشکلات، سیاسی و خط‌مشی را در بر می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.47",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "هال و جنکینز ذی‌نفعان را به پویا، ناپایدار و پایدار تقسیم کرده‌اند و مولد در آن نیست."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.48",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "از دید ایگل بزرگ‌ترین هدف خط‌مشی گردشگری یکپارچه کردن منافع اقتصادی، فرهنگی، سیاسی و فکری با مردم، مقصدها و کشورهاست."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.49",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۲ است؛ مدل بررسی تلفیقی اتزیونی ترکیبی از روش عقلایی و تغییرات جزئی است. گزینهٔ ۳ با افزودن مدل رضایت‌بخش، ترکیب را نادرست بیان کرده است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.50",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیترز چهار دیدگاه در اجرای خط‌مشی را ابزارگرایی، فرایندگرایی، اقتضائون و هم‌زمانی معرفی می‌کند که در گزینهٔ ۲ آمده است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.51",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مجمع جهانی اقتصاد از سال ۲۰۰۵ شاخص رقابت‌پذیری جهانی را مبنای تحلیل رقابت‌پذیری کشورها قرار داد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.52",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "فرهنگ سازمانی مجموعه‌ای از ارزش‌ها، هنجارها و رویه‌های حاکم در سازمان است؛ گزینهٔ ۳ جامع‌تر از تعریف صرف ارزش‌ها و باورهاست."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.53",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در چرخهٔ ارزیابی خط‌مشی، نتیجهٔ مطلوب آن است که برنامه‌ها مطابق اهداف پیش‌بینی‌شده پیشرفت کنند و اجرایشان ادامه یابد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.54",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "راهبرد تمرکزگرایی دلالت بر تمرکز فعالیت بنگاه در یک ناحیهٔ جغرافیایی و بازار مشخص دارد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.55",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "موافقت‌نامهٔ عمومی تجارت خدمات چهار شیوه دارد و شیوهٔ حضور اشخاص حقیقی دقیقاً شامل حضور شخص از کشور دیگر است؛ پس نادرست بودن گزینهٔ ۲ آشکار است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.56",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تدابیر قانونی مانند ثبت اختراع و علائم تجاری هم تمایز بنگاه را حفظ می‌کنند و هم مانع ورود سایر بنگاه‌ها به بازار می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.57",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدیریت کارآمد منابع به پایداری زیست‌محیطی/اقتصادی مربوط است، نه پایداری اجتماعی؛ سه گزینهٔ دیگر مؤلفه‌های اجتماعی‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.58",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۳ است؛ در مدل فرید دیوید، ماتریس‌های اسپیس، بی‌سی‌جی و استراتژی اصلی در مرحلهٔ مقایسه (تطابق) به کار می‌روند. گزینهٔ ۴ که پاسخ پیشین دوم آورده، مرحلهٔ تصمیم‌گیری است و ابزارهای آن متفاوت‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.59",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "گردشگری هم‌پیوند در برابر گردشگری محصور بیشترین ارتباط را با جوامع محلی ایجاد می‌کند؛ اما چون گزینهٔ ۱ نیز واژهٔ هم‌پیوند را دارد، انتخاب گزینهٔ ۴ به متن اصلی منبع وابسته است و باید بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.60",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "احداث پارک موضوعی بدون مطالعهٔ امکان‌سنجی بازار، مالی، زیست‌محیطی و اجتماعی ضروری نیست و این اصل لازم و ضروری است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.61",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تجزیه و تحلیل بخش‌بندی بازار بر پایهٔ شاخص‌های اجتماعی-اقتصادی و روان‌شناختی (جهت‌شناختی) انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.62",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ساختار بازار گردشگری با تعداد فروشندگان، تمایز محصول، ساختار هزینه، تنوع محصول و موانع ورود سنجیده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.63",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب تکاثری اشتغال نسبت اشتغال کل (مستقیم و ثانویهٔ غیرمستقیم و القایی) به اشتغال مستقیم ناشی از یک واحد افزایش تقاضای نهایی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.64",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "استراتژی ترکیبی در محصولات گردشگری از تلفیق هزینهٔ اندک تولید و تنوع زیاد محصولات به دست می‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.65",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مفهوم معاصر اکوتوریسم بازتاب خط‌مشی و رویکرد محتاطانه (اصل احتیاط) در برابر پیامدهای زیست‌محیطی است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.66",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۴ یعنی نگرش کالبدی است؛ این نگرش به ظرفیت تحمل و پیامدهای زیست‌محیطی فضا توجه دارد. نگرش جامعه‌محور که پاسخ پیشین دوم آورده، بر پیامدهای اجتماعی و مشارکت مردم تمرکز دارد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.67",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "بازدید از چند مقصد مختلف در یک منطقهٔ هدف، پیکربندی «گشت‌های منطقه‌ای» را می‌سازد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.68",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پَس‌لاپ (PASLOP) مخفف توالی تجزیه و تحلیل محصول برای برنامه‌ریزی گذران اوقات فراغت در فضای باز است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.69",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "گزارش اولیه پس از آغاز طرح و انجام بررسی‌های میدانی و گفت‌وگو با کارشناسان تهیه می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.70",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "سه اصل اعلام‌شدهٔ کنفرانس جهانی ۹۰ کانادا شامل شناخت گردشگری به‌عنوان گزینهٔ توسعهٔ پایدار، برنامه‌ریزی مشارکتی و جامعه‌محور و سازگاری با اصول توسعهٔ پایدار است؛ بنابراین گزینهٔ ۴ جزو آن سه اصل نیست. با این حال بدون متن اصلی منبع، این نتیجه قطعی نیست و نیاز به بازبینی انسانی دارد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.71",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تخصیص بهینه فعالیت‌ها به فضا و تعیین کاربری زمین و تراکم بر پایه تقاضای موجود و آتی، موضوع آمایش فضا است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.72",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی عدالت‌محور، نظریه عمومی سیستم‌ها و خردگرایی هر سه در الگوواره مدرنیسم جای می‌گیرند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.73",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی گام‌به‌گام از نظر مکتب به نظریه عمومی سیستم‌ها وابسته است و در بستر پست‌مدرنیسم قرار می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.74",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "این سیاست راهبردی در متن برنامهٔ پنجم توسعه آمده است؛ اما بدون دسترسی به متن اصلی برنامه، تفکیک آن از برنامهٔ چهارم قطعی نیست و باید با منبع بررسی شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.75",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در طبقه‌بندی منبع، انواع برنامه‌ریزی خردگرا شامل توسعهٔ اقتصادی، متمرکز، جامع و کالبدی فضایی است و «سیستمی» و «فرایندی» در این فهرست جای ندارند؛ اما این پاسخ به متن درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.76",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی آمایش بر پایه نگرش‌های جغرافیایی و سازمان‌دهی فضایی توسعه شکل گرفته است."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.77",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "قیمت‌گذاری نفوذی با قیمت پایین برای جذب مشتریان بازار و ورود سریع به بازار انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.78",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پاسخ گزینهٔ ۳ است؛ برنامه‌ریزی ساختاری جزو مکتب سیستمی و مبتنی بر نظریهٔ عمومی سیستم‌هاست. پرسش‌های هم‌خانوادهٔ همین بانک نیز این نسبت را با نظریهٔ عمومی سیستم‌ها تأیید می‌کنند و مکتب تلفیقی که پاسخ پیشین دوم آورده با آن نمی‌خواند."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.79",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تعداد تخت برابر است با حاصل‌ضرب تعداد گردشگر سالیانه در تعداد شب اقامت تقسیم بر حاصل‌ضرب ضریب اشغال در ۳۶۵."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.80",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برخورداری از محیط سالم و تخریب‌نشده فرهنگی و انسانی از بنیادی‌ترین شرایط توسعه گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.1",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "احتمال خطای نوع اول ۱۰٪ است، پس احتمال پذیرش فرضیه صفر در صورت درست بودن آن برابر ۹۰٪ است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.2",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نسبت برابر ۰/۵ است و خطای استاندارد نسبت از رابطه ریشه دوم ۰/۵ در ۰/۵ تقسیم بر ۱۰۰ به دست می‌آید که ۰/۰۵ است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.3",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "درجه آزادی بین گروهی ۴ و درون گروهی ۳۲ است؛ میانگین مربعات هر دو ۶ می‌شود و نسبت آن‌ها ۱ است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.5",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ترکیب دو از پنج برابر ۱۰ و یک از چهار برابر ۴ است و حاصل‌ضرب آن‌ها ۴۰ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.6",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "جدول دو در سه است و درجه آزادی برابر حاصل‌ضرب (۲−۱) در (۳−۱) یعنی ۲ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.7",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل رگرسیون به‌عنوان مدل خطی عمومی، زیربنای بسیاری از روش‌های آماری از جمله واریانس و کوواریانس است؛ تحلیل واریانس خود حالت خاصی از همین مدل است و گزینهٔ پایه به شمار نمی‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.8",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مربع آماره تی برابر ۱۶ و همان آماره اف است؛ درجه آزادی بین گروهی ۱ و درون گروهی برابر ۳۰+۲۵−۲ یعنی ۵۳ است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.9",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "دامنه بین ۵۵ و ۱۳۵ است؛ عدد ۱۲۵ در این بازه قرار دارد و پرت نیست، اما ۵۰، ۱۴۱ و ۱۵۰ بیرون از آن هستند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.10",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب اتا رابطه غیرخطی میان دو متغیر را نشان می‌دهد، در حالی که پیرسون و اسپیرمن رابطه خطی یا تک‌نوا را می‌سنجند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.11",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارتفاع منحنی نرمال در میانگین برابر یک تقسیم بر انحراف معیار ضرب در ریشه ۲پی است؛ پس بیشترین انحراف معیار یعنی ۱۰ کمترین ارتفاع را می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.12",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمودارهای پی‌پی و کیو‌کیو ابزارهای استاندارد بررسی نرمال بودن توزیع داده‌ها هستند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.14",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل کواریانس برای مقایسه گروه‌های یک متغیر مقوله‌ای بر متغیر کمی وابسته با کنترل یک متغیر مزاحم کمی به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.15",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای دو متغیر اسمی، ضریب لاندا و ضریب فی مناسب‌ترین شاخص‌های سنجش رابطه هستند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.16",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "گزینه‌های سنی با هم هم‌پوشانی دارند (۵ تا ۱۰ و ۸ تا ۱۵ و ۱۲ تا ۲۰)، بنابراین ناسازگاری گزینه‌ها اصل نقض‌شده است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.17",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "چون هر سال نمونه تازه‌ای از همان جامعه انتخاب شده، روند پژوهی است نه پانل که نمونه آن ثابت می‌ماند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.18",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نظریه داده بنیاد نخستین سطح تحلیل، کدگذاری باز است و سپس کدگذاری محوری و گزینشی انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.19",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "روایی و پایایی ابزارهای اندازه‌گیری معمولاً در بخش روش پژوهش گزارش می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.20",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "بررسی نگرش یک جامعه بزرگ نسبت به یک پدیده با روش پیمایشی انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.21",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "طرح تبیینی ابتدا مرحله کمی را با وزن بیشتر اجرا می‌کند و سپس با مرحله کیفی آن را توضیح می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.22",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مطالعه رسوم، باورها و تحولات فرهنگی یک منطقه خاص موضوع کلاسیک قوم‌نگاری است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.23",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "منطق نمونه‌گیری هدفمند انتخاب عمیق تعداد اندکی از موارد دارای اطلاعات غنی برای کسب بینش بیشتر است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.24",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پارادایم چارچوب کلی و دیدگاه پذیرفته‌شده بسیاری از پژوهشگران است که جهت‌گیری پژوهش را تعیین می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.25",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "اثربخشی سازمانی متغیر وابسته، هم‌افزایی خلاق واسطه‌ای، تجارب مدیریتی تعدیل‌گر و تنوع نیروی کار مستقل است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.26",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نظریه داده بنیاد با مقایسه پیوسته و رفت‌وبرگشت میان گردآوری و تحلیل داده ماهیت خوداصلاحی دارد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.27",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تبدیل مفاهیم نظری به فعالیت‌های قابل تشخیص و تکرار، تعریف عملیاتی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.28",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "حجم نمونه با مربع خطای قابل قبول نسبت عکس دارد؛ افزایش خطای قابل قبول حجم نمونه مورد نیاز را کاهش می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.29",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "آزمون دو دامنه برای فرضیه‌های غیرجهت‌دار (رابطه وجود دارد در II و متفاوت است در IV) به کار می‌رود؛ I و III جهت‌دار و یک‌دامنه‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.30",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پژوهش کیفی عمدتاً استقرایی است و به نظریه جهان‌شمول نمی‌رسد و شرکت‌کنندگان فعال‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.31",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مالیات تصاعدی برای بازتوزیع درآمد به نفع اقشار کم‌درآمد، نمونه بارز خط‌مشی توزیعی مجدد است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.32",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "گسترش در همان نقطه از زنجیره عرضه و ادغام با بخش‌های مکمل یا رقیب، ادغام افقی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.33",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مدل عقلایی، تصمیم‌گیری و اجرا دو مرحله اصلی شمرده می‌شوند، اما صورت سؤال با گزینه‌ها به‌روشنی تطابق ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.34",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ایمنی و امنیت از عوامل کلیدی آسیب‌پذیری و اعتبار مقصد گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.35",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در الگوی درور، تهیهٔ فهرست اهداف اصلی از گام‌های آغازین و بارز برنامه‌ریزی است؛ با این حال این نکته به متن منبع درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.36",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیوند خط‌مشی گردشگری با دولت و نهادهای رسمی به مدل نهادی خط‌مشی‌گذاری عمومی اشاره دارد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.37",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مدل سیستمی، خط‌مشی‌گذاری واکنشی به تقاضاها و نیروهای بیرونی محیط است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.38",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "فیشکین در بحث مشارکت عمومی سه معیار برابری سیاسی، مشارکت و تأمل را مطرح می‌کند؛ ازاین‌رو نسبت «فیشکین - سه» با گزینهٔ ۱ می‌خواند، اما واژهٔ «مرحله» در صورت سؤال با «معیار» یکی نیست و پاسخ به متن منبع وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.39",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "«تقنینی-اجرایی» به تفکیک سیاست از اداره مربوط است نه تقسیم‌بندی تی. جی. لوئیس."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.40",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "دسته‌بندی کلاسیک مدل‌های خط‌مشی‌گذاری شامل نهادی، فرایندی، عقلایی، رضایت‌بخش و جزئی-تدریجی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.41",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی تشریعی، اصول مقرر سیاسی برای روشن ساختن حقوق و تکالیف است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.42",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "شکل‌گیری خط‌مشی به سه صورت عادی، قیاسی و خلاق صورت می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.43",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "بر اساس ماهیت، خط‌مشی‌های عمومی به سه دسته تشریعی، تحلیلی و تدبیری تقسیم می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.44",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارباب‌محوری یعنی تطابق نتایج سیاست‌ها با منافع گروه‌های فشار قدرتمند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.45",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "بر پایه جدایی سیاست از اداره، خط‌مشی‌ها به سیاسی-تقنینی و اداری-اجرایی تقسیم می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.46",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تقسیم‌بندی رایج، چهار نوع عملیاتی، نمایندگی، ترویجی و تبلیغی را دربرمی‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.47",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "اعمال تغییرات جزئی در فعالیت‌های گذشته مشخصه مدل جزئی-تدریجی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.48",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تجزیه و تحلیل سیاست‌های عمومی بدون درک فرایند سیاست‌گذاری ممکن نیست."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.49",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل عقلایی خط‌مشی‌گذار را جویای بهترین راه‌حل برای مسئله عمومی می‌داند و گزینه ۲ درست است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.50",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی هادی چارچوب‌ها، معیارها و رهنمودهای پایه‌ای را تعیین می‌کند که سایر خط‌مشی‌ها باید از آن تبعیت کنند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.51",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی توزیعی به توزیع خدمات و امکانات عمومی می‌پردازد و بهداشت و رفاه عمومی از زمینه‌های اصلی آن است؛ مالیات تصاعدی بازتوزیعی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.52",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل توصیفی شیوه واقعی و عملی سیاست‌گذاری را بازنمایی می‌کند، در برابر مدل‌های تجویزی و ارشادی."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.53",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "حساب‌های اقماری گردشگری مبنای تفکیک محصولات مشخصه و مرتبط گردشگری در نظام آماری هستند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.54",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در سیاست حمل‌ونقل گردشگری، پیامدهای سفر هوایی و زمینی که بخش عمده سفرهای گردشگری را شکل می‌دهند، محور اصلی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.55",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "سیاست بخش عمومی ناظر بر مداخله دولت در بازار برای تنظیم و تأثیرگذاری بر فعالیت‌های اقتصادی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.56",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "سطوح برنامه‌ریزی راهبردی به کلان، میانی و خرد تقسیم می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.57",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "سنجش و نظارت مستمر پیامدها، امکان شناسایی و کاهش هزینه‌ها و اثرات منفی زیست‌محیطی گردشگری را فراهم می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.58",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ظرفیت تحمل به سطحی از توسعه اشاره دارد که از بروز مشکلات زیست‌محیطی، اجتماعی‌ـ‌فرهنگی و افت تجربه بازدیدکنندگان جلوگیری می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.59",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد سیستمی گردشگری منطقه را مجموعه‌ای به‌هم‌پیوسته از عناصر می‌داند و تغییر هر جزء را در کل سیستم بررسی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.60",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "توسعه برون‌زا (اکزوژن) با تکیه بر سرمایه و الگوهای بیرونی، الگوی معروف توسعه غربی در گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.61",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مشارکت، مشترکات مناسب و شفافیت و پاسخگویی از اصول برنامه‌ریزی پایدارند، اما برندسازی جزء این اصول نیست."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.62",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی گردشگری مکانیزمی سازمان‌یافته برای تأمین تسهیلات و امکانات مورد نیاز گردشگری در سطح مناطق گسترده فراهم می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.63",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی بر پایه منابع منحصربه‌فرد گردشگری با نظریه مزیت مطلق همخوان است، زیرا این منابع در انحصار آن کشورند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.64",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در برنامه‌ریزی راهبردی علاوه بر اهداف کلان و خطوط راهنما، مدیریت تحول و ایجاد ساختارها و ابزارهای جدید مدنظر است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.65",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "ضریب تکاثری نشان می‌دهد هر واحد درآمد گردشگری چند بار در اقتصاد منطقه گردش و بازخرج می‌شود و بنابراین شاخص سنجش تعداد گردش درآمدهای گردشگری است. نرخ رشد و روند گردشگری و سری‌های زمانی تغییر در گذر زمان را نشان می‌دهند، نه تعداد گردش درآمد را."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.66",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "جشنواره‌های فرهنگی در دسته‌بندی جاذبه‌ها به‌عنوان جاذبه‌های ویژه یا رویدادی شناخته می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.67",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "طرح‌های جامع و تفصیلی اقتصادی، کالبدی و فضایی برآمده از مکتب خردگرا و برنامه‌ریزی جامع‌نگر هستند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.68",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پست‌مدرنیسم بر هویت، تفاوت‌ها و حفظ میراث فرهنگی، هنری و صنایع دستی در گردشگری تأکید می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.69",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تغییر درصدی تقاضا در اثر تغییر یک درصدی قیمت کالای جانشین یا مکمل، تعریف کشش متقاطع است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.70",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی راهبردی نخست با شناخت و تحلیل وضعیت آغاز می‌شود، سپس تدوین راهبرد و در پایان برنامه‌های عملیاتی می‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.71",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فرایند برنامه‌ریزی نخست چارچوب کلی تعیین می‌شود، سپس هدف‌گذاری و پس از آن پیمایش و بررسی میدانی انجام می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.72",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "گیاهان کارکردهای زیبایی‌بخشی، ایجاد موانع بصری و هدایت مسیر را دارند؛ علائم راهنما از عناصر کالبدی و سنگی است نه منظرسازی گیاهی."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.73",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در چارچوب گان، عوامل اثرگذار بر عملکرد نظام گردشگری شامل تأمین مالی، کارآفرینی، سیاست‌های دولت، نیروی کار، منابع، رقابت و رهبری است و الگوی فراغت در این فهرست جای ندارد؛ اما این پاسخ به متن منبع وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.74",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "روند گزارش‌دهی طرح‌ها از گزارش اولیه آغاز و سپس موقت، پیش‌نویس و در پایان نهایی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.75",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "انگیزه سفر از متغیرهای روان‌شناختی و سبک زندگی است؛ از این رو بخش‌بندی بر پایه انگیزه، روان‌شناختی است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.76",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "بهره‌برداری پایدار از منابع تجدیدپذیر (در حد نرخ بازتولید) از اصول و هدف‌های پایداری در توسعه پایدار است، نه فرایند شناخت."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.77",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "توسان محدودیت‌های مشارکت جوامع محلی در کشورهای در حال توسعه را در سه دستهٔ اجرایی، ساختاری و فرهنگی دسته‌بندی می‌کند؛ «مالی» جایگاه مستقل در این طبقه‌بندی ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.78",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "کنفرانس مادرید سال ۱۹۹۶ به پشتیبانی سازمان جهانی گردشگری به اعلامیه مادرید درباره توسعه نیروی انسانی و نیاز به نیروی کار شایسته انجامید."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.79",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "بیشترین حجم مطالعات ظرفیت تحمل گردشگری در مناطق حفاظت‌شده و پارک‌های طبیعی انجام شده است؛ اما این پاسخ به متن منبع درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.80",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "نهاد شورای اجتماع محلی که به‌طور طبیعی در قلمرو جغرافیایی خاص شکل می‌گیرد، بستر مشارکت و افزایش تعلق خاطر جامعه محلی را فراهم می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.1",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "فاصله مراکز دو طبقه متوالی برابر طول طبقه است: ۱۹٫۵−۱۴٫۵=۵؛ دامنه تغییرات برای ۱۰ طبقه برابر ۱۰×۵=۵۰ است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.2",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تغییر مقیاس خطی با ضرایب مثبت، ضریب همبستگی را تغییر نمی‌دهد؛ پس همچنان ۰٫۴۵ است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.3",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "آماره ویژگی عددی متغیر (نمونه) و متغیری تصادفی است و گزینهٔ ۱ همین را بیان می‌کند؛ گزینه‌های ۲ و ۴ جای نمونه و جامعه را جابه‌جا کرده‌اند و پارامتر ثابت جامعه است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.4",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "انحراف معیار ۲۰ است و بازه ۵۱۰ تا ۵۹۰ یعنی μ±۲σ؛ مطابق چبیشف حداقل ۱−۱/۴=۰٫۷۵ مشاهده‌ها داخل این بازه‌اند: ۰٫۷۵×۵۰۰=۳۷۵."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.6",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "کوواریانس برابر r×σx×σy است: ۰٫۶×۵×۶=۱۸."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.7",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "خطای استاندارد میانگین σ/√n باید حداکثر ۲ باشد: ۱۰/√n≤۲ ← √n≥۵ ← n≥۲۵."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.8",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "انتخاب ۲ مرد از ۶ مرد برابر ترکیب ۲ از ۶ یعنی ۱۵ و انتخاب ۱ زن از ۴ زن برابر ۴ است؛ حاصل ۱۵×۴=۶۰."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.9",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیش‌بینی متغیر وابسته (وفاداری) از چند متغیر مستقل، کار تحلیل رگرسیون است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.10",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "رابطه دو متغیر اسمی/طبقه‌ای (جنسیت و نوع گردشگری) با آزمون کای اسکوئر بررسی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.11",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "کروسکال والیس معادل ناپارامتری آنوای بین‌گروهی یک‌راهه است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.13",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "انحراف معیار ۵ است؛ Z=(۵۵−۴۵)/۵=۲ و احتمال سمت راست ۰/۰۲۲۸ است. ۴۰۰×۰/۰۲۲۸≈۹/۱ نفر، یعنی حدود ۱۰ نفر."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.14",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "خطای معیار=۴۲/√۴۹=۶ و آماره t=(۴۱۸−۴۰۰)/۶=۳."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.15",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در توزیع دوجمله‌ای واریانس برابر n p (۱−p) است: ۲۵×۰/۴×۰/۶=۶."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.16",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای کشف روابط ضعیف یا اثرات کوچک، توان آماری کافی نیازمند حجم نمونه بزرگ‌تر است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.17",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "کنترل نکردن متغیرهای مزاحم، روایی درونی پژوهش را تهدید می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.18",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمونه‌گیری اتفاقی (در دسترس) سریع‌ترین، راحت‌ترین و کم‌هزینه‌ترین روش است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.19",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "جامعه و نمونه آماری از اجزای بخش روش پژوهش است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.20",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پژوهش کمی عمدتاً قیاسی است؛ نسبت دادن روش استقرایی به آن نادرست است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.21",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "روایی بیرونی مترادف تعمیم‌دهی و روایی درونی مترادف علی (استنباط علّی) است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.22",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش قیاس رویکردی بالا به پایین برای آزمون نظریه‌ها و فرضیه‌هاست."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.23",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "متغیر تعدیل‌کننده جهت یا شدت رابطه میان متغیر مستقل و وابسته را تغییر می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.24",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "طرح همسوسازی (مثلث‌بندی) روش‌های کمی و کیفی را هم‌زمان و با وزن یکسان به کار می‌برد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.25",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "گروه‌های آزمایشی در طرح چندگروهی باید از نظر متغیر مستقل با هم متفاوت باشند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.26",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "قوم‌نگاری بر داده‌های اولیه میدانی تکیه دارد؛ تاریخی، فراتحلیل و تحلیل محتوا از داده‌های ثانویه استفاده می‌کنند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.27",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش دلفی برای رسیدن به اتفاق نظر صاحب‌نظران درباره یک موضوع است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.28",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "آزمون فرضیه صفر نشان می‌دهد روابط مشاهده‌شده به شانس نسبت داده نمی‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.29",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مطالعه تجربه زیسته و معنای تجربه گردشگران، موضوع اصلی روش پدیدارشناسی است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.30",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ترکیب آماری نتایج چند پژوهش و محاسبه میانگین اندازه اثر، تعریف فراتحلیل است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.31",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل‌های هنجاری روش‌های استاندارد و مطلوب سیاست‌گذاری را نشان می‌دهند، در برابر مدل‌های توصیفی که به توصیف واقعیت می‌پردازند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.32",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در متون خط‌مشی عمومی، تقسیم خط‌مشی‌ها بر اساس قوای سه‌گانه (تقنینی، اجرایی، قضایی) به کونز نسبت داده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.33",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل عقلایی خط‌مشی‌گذاری به دنبال بیشینه‌سازی دستاورد اجتماعی و بیشترین فایده برای جامعه است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.34",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در طبقه‌بندی هال و جنکینز گروه‌های حامی محیط زیست در دستهٔ نامولد جای می‌گیرند؛ دستهٔ ناپایدار عنوانی است که در این طبقه‌بندی برای آن‌ها به کار نمی‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.35",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد اتحادیه بین‌المللی سازمان‌های دولتی گردشگری نقش دولت را تدوین و اجرای سیاست‌ها می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.36",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوی عقلایی خط‌مشی‌گذاری بلندمدت، مبتنی بر دانش فنی و طراحی خبرگان است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.37",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در متون خط‌مشی‌گذاری عمومی، الگوی باچهولز ارزیابی و سنجش خط‌مشی اجراشده در عمل را در فرایند خط‌مشی‌گذاری لحاظ می‌کند؛ اما این پاسخ به متن منبع درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.38",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارزش‌ها نقش اساسی در فرایند سیاست‌گذاری عمومی و به تبع آن سیاست‌گذاری گردشگری دارند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.39",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیوند یافتن یک گروه ذی‌نفع با ساختارهای رسمی سیاست‌گذاری، فرایند تلفیق نام دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.40",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "چارلز لیندبلوم مدل جزئی-تدریجی را در نقد مدل عقلایی معرفی کرد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.41",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارزیابی خط‌مشی عمومی امری فرایندی است و در مراحل مختلف فرایند خط‌مشی انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.42",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در تحلیل سیاست‌گذاری گردشگری، نبودن اطلاعات قابل مقایسه در زمینهٔ سیاست‌گذاری مقایسه و ارزیابی را دشوار می‌کند؛ این پاسخ به متن منبع درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.43",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌های موازی قابلیت مقایسه دارند و دولت‌های کشورهای مختلف برای حل مسئله‌ای یکسان به کار می‌برند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.44",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "حساب‌های اقماری گردشگری فعالیت‌های اقتصادی مرتبط با گردشگری را در حساب‌های مجزا ولی مرتبط گردآوری می‌کنند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.45",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "رکن هنجاری اسکات بر مشروعیت سازمانی و الزامات اجتماعی اتکا دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.46",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ریپلی و فرانکلین خط‌مشی‌ها را به توزیعی، انضباطی-محافظتی و توزیعی مجدد تقسیم می‌کنند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.47",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "لووی سه نوع خط‌مشی توزیعی، انضباطی-بازدارنده و توزیعی مجدد را معرفی کرده است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.48",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوی اندرسون شامل شناسایی مسائل و تنظیم دستور کار، تدوین و اتخاذ و به کارگیری، و اجرا و ارزیابی است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.49",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارزش‌ها جزو اصول نهادینه‌شده سیاست‌گذاری به‌شمار می‌روند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.50",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی توزیعی، نحوه استفاده از کالاها و خدمات را برای بخش معینی از جامعه تعیین می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.51",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "فاز تکوینی ارزیابی در جریان اجرای خط‌مشی انجام می‌شود و مناسب‌ترین فرصت را برای مطالعات موردی خط‌مشی و پروژه‌های تحقیقاتی فراهم می‌آورد؛ اما این پاسخ به متن منبع درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.52",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نتیجه‌گیری استراتژیک در فاز تحلیلی تدوین خط‌مشی جای دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.53",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل خارجی تقاضامحور شامل تحلیل کلان داده‌ها، تحلیل خرد و تحلیل تقاضا است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.54",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "فوناتور صندوق ملی ترفیع گردشگری مکزیک است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.55",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدیریت افقی به هماهنگی میان دو یا چند بخش سازمانی بدون کنترل سلسله‌مراتبی اشاره دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.56",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در نظر گرفتن کل‌نگرانهٔ همهٔ ابعاد توسعهٔ نهادی، محیطی، اجتماعی و اقتصادی در چارچوب برنامه‌ریزی به نظام‌مند بودن اشاره دارد؛ اما مرز آن با «فراگیر بودن» به متن منبع وابسته است و باید بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.57",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "مدل‌سازی طرح عملیاتی با تعیین زمان و مسئولیت هر فعالیت، استفادهٔ مفید از زمان و حذف الگوهای خارج از حیطهٔ مسئولیت را ممکن می‌کند؛ اما این پاسخ به متن منبع درسی وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.58",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "بر پایهٔ متن منبع، برنامه‌های ترفیع بازاریابی در دستهٔ برنامه‌ریزی ترکیبی قرار می‌گیرند و برنامه‌ریزی ارشادی جنبهٔ هدایتی دارد؛ اما بدون دسترسی به منبع، این نسبت قطعی نیست و نیاز به بازبینی انسانی دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.59",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "نظام‌مندی، یکپارچگی و ضمانت اجرا از ویژگی‌های برنامه‌ریزی و سازماندهی مناسب است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.60",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل سری‌های زمانی روندهای گذشته رایج‌ترین و مؤثرترین روش پیش‌بینی بازار است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.61",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "آمایش گردشگری ابزار تجهیز و ساماندهی سنجیده فضا در جهت اهداف توسعه است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.62",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در منبع، برنامه‌ریزی راهبردی برای سطوح خرد مانند سطح استانی، منطقه‌ای، شهری، محلی و سازمانی کاربرد دارد و سطوح کلان با برنامه‌ریزی جامع پوشش داده می‌شود؛ اما این پاسخ به متن منبع وابسته است و باید با آن بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.63",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "گشایش سرمایه‌گذاری و حضور فعالان چندملیتی در جست‌وجوی هزینه پایین تولید به نئولیبرالیسم اقتصادی مربوط است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.64",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تدوین راهبرد، نقاط قوت و ضعف محصول گردشگری منطقه و اهداف خرد و کلان تعیین می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.65",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ این سؤال به عددی که اینسکیپ برای افق برنامه‌ریزی نواحی گردشگری جدید آورده وابسته است و از صورت سؤال به دست نمی‌آید؛ میان گزینه‌های ۱۵ و ۲۰ ساله، ۱۵ سال محتمل‌تر است، اما تا رجوع به متن کتاب نمی‌توان آن را قطعی دانست."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.66",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ساماندهی و حفاظت از محیط طبیعی در سطح برنامه‌ریزی راهبردی کلان بررسی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.67",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقصدها در انتخاب رسانه باید تعداد و نوع مخاطبان، هزینه تبلیغات و برد رسانه را در نظر بگیرند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.68",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی تلفیقی زیرمجموعه برنامه‌ریزی میان‌بخشی است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.69",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ماتریس QSPM برای اولویت‌بندی و انتخاب راهبردها در مرحله تصمیم‌گیری به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.70",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در برنامه‌ریزی جامع، انسان و محیط به‌صورت یک کلیت ارگانیک و پویا نگریسته می‌شوند؛ ازاین‌رو گزینهٔ ۴ درست است و رویکرد راهبردی بیشتر بر تغییرات سریع محیط و اقدام تمرکز دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.71",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "سنجش عملکرد برنامه‌ها در برابر هدف‌ها و استانداردها همان ارزشیابی است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.72",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش دیمتل فازی بر پایه نظریه گراف‌ها روابط علت‌ومعلولی و شدت اثر آن‌ها را استخراج می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.73",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در طبقه‌بندی‌های کتابی، «برنامه‌ریزی فرایندی» با تأکید بر بازخورد و پیوستگی مراحل گاه زیر مکتب خردگرا و گاه زیر نظریهٔ عمومی سیستم‌ها آورده می‌شود؛ از صورت سؤال نمی‌توان گزینهٔ ۲ یا ۳ را قطعی کرد و پاسخ به منبع مرجع نیاز دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.74",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی عملیاتی مستقیماً به اقدام و اجرا منجر می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.75",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "کد اخلاق جهانی گردشگری دارای ۱۰ ماده است و در سال ۱۹۹۹ در سانتیاگو شیلی تصویب شد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.76",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تعیین ظرفیت تحمل از جنبه‌های مهم ارزیابی زیست‌محیطی سایت‌های گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.77",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ویلیامز تنوع نگرش مصرف‌کنندگان را در سه جنبه شناختی/ادراکی، احساسی و تمایلات رفتاری می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.78",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی ساختاری از انواع برنامه‌ریزی در مکتب سیستمی است؛ برنامه‌ریزی جامع بیشتر زیر مکتب خردگرا و جامع‌گرا قرار می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.79",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مخفف TOR (Terms of Reference) به معنای شرح خدمات پروژه است."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.80",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "بخش‌بندی بر پایه جاذبه‌ها و تسهیلات مقصد، بخش‌بندی محصول‌گرا است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.1",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای متغیر مستقل مقوله‌ای و متغیر وابسته دوارزشی، رگرسیون لجستیک مناسب است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.2",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "سه عبارت نخست درست است و بازنگری پیشینه پیش از گردآوری داده در نظریه برخاسته از داده نادرست است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.3",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "طبقه اجتماعی و سطح رضایتمندی هر دو رتبه‌ای‌اند و همبستگی اسپیرمن مناسب است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.4",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تفسیر و تأویل متن برای کشف معنای نهفته، دیدگاه هرمنوتیکی است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.5",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "کروسکال والیس آزمون ناپارامتریک برای مقایسه داده‌های رتبه‌ای/فاصله‌ای با توزیع غیرنرمال است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.6",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "هوش شدت رابطه مطالعه و معدل را تغییر می‌دهد، پس متغیر تعدیل‌گر است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.7",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در ارزشیابی مبانی نظری، مربوط بودن نظریه‌ها به مسئله پژوهش مهم‌ترین ملاک است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.8",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "از میان گزینه‌ها تنها ضریب فی یک ضریب همبستگی ناپارامتریک است؛ اسپیرمن که همتای اصلی پیرسون است در گزینه‌ها نیامده و من‌ویتنی و آزمون علامت آزمون تفاوت‌اند نه ضریب همبستگی."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.9",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "هدف اصلی نمونه‌گیری تصادفی، به حداقل رساندن سوگیری انتخاب نمونه و نماینده بودن آن است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.10",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "وقتی الگوی نظری و چارچوب نظری پژوهش مشخص باشد، فرضیه را می‌توان جهت‌دار تدوین کرد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.11",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش توصیفی را می‌توان برای پیش‌بینی و مطالعات آینده‌نگر نیز به کار برد؛ پس‌رویدادی گذشته‌نگر است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.12",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "آزمون‌های پارامتری به داده‌های فاصله‌ای یا نسبی و توزیع نرمال نیاز دارند؛ اسمی و ترتیبی شرط آن‌ها نیست."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.13",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمونه‌گیری سهمیه‌ای از انواع روش‌های غیراحتمالی است؛ طبقه‌ای، سیستماتیک و خوشه‌ای احتمالی‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.14",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مشاهدهٔ افراد در موقعیت‌های روزمره ویژگی مشاهدهٔ میدانی است، نه پیمایش که با پرسش‌نامه یا مصاحبه اجرا می‌شود؛ کنترل آماری نیز در تحلیل پیمایش لازم است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.15",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در طرح همسوسازی، کمی و کیفی هم‌زمان اجرا و در مرحله تفسیر ادغام می‌شوند؛ تدوین ابزار از کارکردهای طرح متوالی اکتشافی است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.16",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "اگر اعداد جدول کران پایین طبقات (۳-۷، ۷-۱۱، ۱۱-۱۵، ۱۵-۱۹) در نظر گرفته شوند، با a=۵ فراوانی‌ها ۳، ۴، ۵ و ۰ و مجموع ۱۲ می‌شود و میانه در طبقهٔ ۷ تا ۱۱ برابر ۷+(۶−۳)÷۴×۴=۱۰ است؛ با a=۳ میانه ۱۳ و با a=۴ میانه ۱۱ می‌شود، پس گزینهٔ ۴ درست است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.17",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب چولگی پیرسون (۵−۳)÷s = ۱ است پس s=۲؛ برای Y میانگین ۸ و انحراف معیار ۴ می‌شود و ضریب تغییرات ۴÷۸ = ۰/۵ است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.18",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تعداد آزمایش‌ها تا نخستین موفقیت از توزیع هندسی پیروی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.19",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "با جای‌گذاری مقادیر داریم ۰/۶×۰/۰۴ + ۰/۳F + ۰/۱×۰/۱ = ۰/۰۴۹ پس ۰/۳F = ۰/۰۱۵ و F = ۰/۰۵ است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.20",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای توزیع نمایی با نرخ ۵، احتمال بیش از ۵ برابر e^(−۵×۵) یعنی e^(−۲۵) است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.22",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "بیشترین اندازه نمونه با p=۰/۵ و Z=۱/۹۶ محاسبه می‌شود: n = (۱/۹۶²×۰/۲۵)÷۰/۰۰۰۹ ≈ ۱۰۶۷ که گزینه ۱۰۶۸ است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.23",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نیم‌طول فاصله ۲/۹۴ = ۱/۹۶×σ÷۶ است، پس σ = ۹؛ در فهرست گزینه‌ها رقم ۹ به نظر ۶ ثبت شده و گزینه دوم مدنظر است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.25",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "چون فاصله اطمینان تفاضل میانگین‌ها شامل صفر است، تفاوت معنی‌داری میان دو میانگین وجود ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.26",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "آمارهٔ آزمون نسبت واریانس‌ها برابر F = ۱۴۴÷۸۱ ≈ ۱/۷۸ است که در گزینه‌ها نیامده؛ برچسب‌های گزینه‌ها با مقادیر دیگری مثل نسبت میانگین‌ها (۱/۵۶) و نسبت انحراف‌های معیار (۰/۷۵) هم‌خوانی دارد و تا بررسی دفترچهٔ اصلی یا کلید رسمی، پاسخ قطعی نیست."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.27",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مجموع مربعات خطا برابر ۲۸۰−۲۰۰−۵۰=۳۰ و درجهٔ آزادی خطا (۳−۱)(۴−۱)=۶ است، پس MSE برابر ۳۰÷۶=۵ یعنی گزینهٔ ۳؛ گزینهٔ ۲ اشتباه محاسباتی است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.28",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "کوواریانس یک متغیر تصادفی با خودش برابر واریانس همان متغیر است؛ سایر گزینه‌ها نادرست‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.29",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "شیب رگرسیون برابر حاصل‌ضرب همبستگی در نسبت انحراف معیارهاست: ۰/۸ × (۶÷۲) = ۲/۴."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.30",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "با ۱۰۰ پرتاب دو سکه، فراوانی نظری ۰ خط ۲۵، ۱ خط ۵۰ و ۲ خط ۲۵ است؛ پس a=۵۰ و b=۲۵."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.31",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ به این سؤال وابسته به متن منبع دربارهٔ سیاست‌های گردشگری برنامه‌های توسعهٔ ایران است؛ در میان گزینه‌ها برنامهٔ دوم توسعه محتمل‌تر است، اما از صورت سؤال نمی‌توان آن را اثبات کرد و بررسی منبع لازم است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.32",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ویلداوسکی ارزیابی را ذاتاً فعالیتی سیاسی و مبتنی بر منازعه ارزش‌ها می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.33",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پس از ۱۱ سپتامبر، کنگره مسافرت داخلی آمریکا از نهادهای مؤثر بر خط‌مشی گردشگری دولت ایالات متحده بود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.34",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نظریهٔ سه جهان مائو، جهان اول امپریالیسم، جهان دوم سوسیال‌امپریالیسم و جهان سوم کشورهای سوم است؛ گزینهٔ ۱ فقط تکرار نام جهان‌هاست و محتوای تقسیم‌بندی را بیان نمی‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.35",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارزیابی تلفیقی به بازبینی خط‌مشی‌های قدیمی و اصول پذیرفته‌شده می‌پردازد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.36",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در گروه مولد، منافع مشترک اعضا تضمین‌کننده بقای گروه است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.37",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در انقلاب‌های کشاورزی و صنعتی، ثروت ملت‌ها با شاخص توسعه، صادرات کالا و توسعه زیرساخت‌ها سنجیده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.38",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مدل تکثرگرا قدرت میان نهادهای مدنی و گروه‌های متعدد اجتماعی توزیع می‌شود؛ مدل نهادی بر نقش نهادهای رسمی و ساختارهای حکومتی تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.39",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "دستور کار نهادی شامل موضوعاتی است که دولت‌ها روی آن‌ها کار می‌کنند و به دستور کار فعال تبدیل می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.40",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در دیدگاه درور، خط‌مشی‌ها به عمومی عادی، عمومی تاکتیکی و عمومی اساسی تقسیم می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.41",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "اهداف عملیاتی گام‌های عینی، واقعی و کاربردی تعریف‌کنندهٔ موفقیت مورد انتظار پروژه‌اند؛ اهداف تاکتیکی بیشتر میان‌مدت و در سطح واحدهای سازمانی‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.42",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "سنجش سازگاری راه‌حل‌ها با هنجارهای جامعه در مرحله ارزیابی راه‌حل‌ها انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.43",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مفهوم دولت‌ـ‌شهر، بخش‌های سیاست‌گذاری از عناصر سطح میانی به شمار می‌آیند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.44",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تشکل‌های صنعتی در اجرای سیاست در دسته گروه‌های ذی‌نفوذ قرار می‌گیرند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.45",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل هزینه‌ـ‌فایده امکان مقایسه منافع پولی و غیرپولی طرح‌ها را فراهم می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.46",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در دسته‌بندی جونگ، مدل عقلایی فعال است ولی به ارزش‌های دیگران کم‌توجه است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.47",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ این سؤال به دسته‌بندی کتابی رویکردهای تحلیل اجرای خط‌مشی وابسته است و از صورت سؤال برنمی‌آید؛ ترکیب «ابزاری-فرهنگی» محتمل‌تر است، اما تا رجوع به منبع نمی‌توان آن را با قطعیت پذیرفت."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.48",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ این سؤال به عبارت کتاب درسی دربارهٔ اصول تدوین سیاست‌های عمومی گردشگری وابسته است؛ ترکیب «نهادی و عمومی» محتمل‌تر است، اما از خود سؤال قابل اثبات نیست و بررسی منبع لازم دارد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.49",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل‌های کاربردی خط‌مشی‌گذاری همان مدل‌های نهادی، فرایندی، عقلایی، رضایت‌بخش و جزئی/تدریجی‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.50",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تجزیه و تحلیل تصمیم سه‌مرحله‌ای است: قبل از عمل، حین عمل و بعد از عمل."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.51",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "اهداف خط‌مشی‌گذاری گردشگری شامل توسعه محصول و بازاریابی، بهبود کیفیت زندگی و یکپارچه‌سازی منافع است؛ ساخت زیربنا برای «صلح و شکوفایی» در این فهرست نیست."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.52",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ویژگی‌های خط‌مشی عمومی: پایداری، آینده‌نگری، هدف‌داری، عمومیت، گستردگی و نمایانگری."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.53",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "اصل ۷۶ قانون اساسی به مجلس اختیار وضع قانون در عموم مسائل را می‌دهد که مبنای سیاست‌گذاری و تحقیق است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.54",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی‌گذاری عالی با پویایی، تداوم و استمرار، انعطاف‌پذیری، پاسخ‌گویی و خلاقیت شناخته می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.55",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نقش گروه‌ها در سازمان از جنبه سازمان‌یافتگی، ذی‌نفع بودن، قدرتمند بودن و پایدار بودن بررسی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.56",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی ساختاری از نظریهٔ عمومی سیستم‌ها و الگووارهٔ مدرنیسم سرچشمه می‌گیرد؛ خردگرایی و پسامدرنیسم قرابت کمتری با آن دارند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.57",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در روند تاریخی، توسعه گردشگری انبوه در بازه ۱۹۵۸ تا ۱۹۶۸ شکل گرفت."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.58",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نظریه وابستگی در دهه ۱۹۶۰ به عنوان نقدی بر الگوی توسعه نوگرایی (مدرنیزاسیون) مطرح شد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.59",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش VIKOR برای تصمیم‌گیری چندمعیاره در شرایط معیارهای متضاد و رسیدن به راه‌حل سازش‌پذیر به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.60",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "میل و موریسون نظام گردشگری را شامل بازار، سفر، مقصد و بازاریابی تعریف می‌کنند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.61",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "از نظر تاریخی هر دو روش PERT و CPM در ادامهٔ تکنیک‌های تحقیق در عملیات شکل گرفتند و صورت سؤال قرینه‌ای برای ترجیح یکی ندارد؛ PERT محتمل‌تر است، اما تعیین پاسخ به عبارت کتاب درسی وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.62",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ناهماهنگی میان گردشگر و مقصد منجر به اتلاف می‌شود و شناخت بازار با بازاریابی هدفمند از آن جلوگیری می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.63",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در برنامه‌ریزی سطح مقصد، تبدیل منابع به محصولات به منظور رضایتمندی گردشگران اولویت دارد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.64",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ به شمار مراحلی که لامسدن برای چرخهٔ حیات محصول گردشگری ذکر کرده وابسته به متن کتاب اوست؛ پنج مرحله محتمل‌تر است، اما از صورت سؤال قابل اثبات نیست و باید با منبع بررسی شود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.65",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تدوین راهبردها در سه مرحله و بر اساس مطالعات مرحله قبل انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.66",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در نظرگاه رایج، امکان‌سنجی توسعهٔ گردشگری در مقصد نخستین گام اساسی است و تدوین سیاست بر پایهٔ یافته‌های آن انجام می‌شود؛ با این حال چون توالی دقیق این مراحل به متن کتاب درسی وابسته است، پاسخ محتمل است و نه قطعی."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.67",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد مدیریتی به فعالیت‌های اداره مؤسسه گردشگری مانند برنامه‌ریزی، قیمت‌گذاری، تبلیغ و کنترل می‌پردازد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.68",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه چهارم توسعه، نخستین برنامه در چارچوب سند چشم‌انداز ۲۰ ساله، توجه ویژه‌ای به گردشگری و میراث فرهنگی داشت."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.69",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در ادبیات برنامه‌ریزی، رویکردهای یکپارچه و نظام‌مند از دههٔ ۱۹۶۰ و پس از آن شکل گرفتند؛ گزینهٔ ۳ محتمل‌ترین پاسخ است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.70",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی جامع، استقرار جمعیت و فعالیت‌های انسانی را در محیط فیزیکی سازمان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.71",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "شولته چهار نیروی عقل‌گرایی، سرمایه‌داری، نوآوری فناورانه و نظارت را از عوامل گسترش فضاهای فرامنطقه‌ای می‌داند؛ گزینهٔ ۴ هر چهار عامل را دارد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.72",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در الگوی چهار رویکردی جعفری (حمایتی، هشداردهنده، تطابق‌گرا، دانش‌محور)، رویکرد تطابق‌گرایانه در بوم‌گردی معاصر بازتاب یافته است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.73",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "توسعهٔ نواحی خاص گردشگری، استانداردها، معماری منظر و زیرساخت‌ها از محتوای برنامه‌ریزی منطقه‌ای گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.74",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "سنت «برنامه‌ریزی به مثابه اصلاح اجتماعی» در سدهٔ نوزدهم و در واکنش به مادی‌گرایی و پیامدهای انقلاب صنعتی پدید آمد."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.75",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "راهبردهای بخشی در سطح میانی (سطح بخش‌ها و فعالیت‌ها) قرار می‌گیرند و بین راهبردهای کلان و خرد جای می‌گیرند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.76",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فرایند اینسکیپ پس از ارزیابی بازار و محصول و تعیین اهداف و اندازه، انتخاب مکان (مکان‌یابی) گام سوم است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.77",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "گردشگری با علایق ویژه از نظر تقاضا سریع‌ترین رشد را نسبت به انواع دیگر گردشگری داشته است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.78",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ماتریس برنامه‌ریزی استراتژیک کمی (QSPM) جذابیت نسبی هر راهبرد را می‌سنجد و راهبردهای برتر را مشخص می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.79",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تخریب زیرساخت‌ها و ناامنی پس از سونامی ۲۰۰۵ تقاضا را سرکوب کرد و به تقاضای سرکوب‌شده انجامید."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.80",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تمایل به سفر (travel propensity) بیانگر میزان مشارکت و دفعات سفر جمعیت و اندازه‌گیری تقاضای گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.1",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "پژوهش بنیادی برای تدوین، آزمون و تکمیل نظریه است و حل مسائل جاری را هدف قرار نمی‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.2",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "بررسی فعالیت‌های فصلی در روستا با جزئیات کامل نیازمند مشاهده و مطالعهٔ ژرف است و با پرسش‌نامهٔ پیمایشی دقیق به دست نمی‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.3",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "وقتی گروه‌ها در درون خود همگن و بین خود ناهمگن‌اند، نمونه‌گیری طبقه‌ای مناسب‌ترین روش است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.4",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ به عبارت کتاب روش‌شناسی کیفی دربارهٔ فلسفهٔ اشباع نظری وابسته است؛ گزینهٔ «دفاع از اعتبار یافته‌ها و نتیجه‌گیری تحقیق» محتمل‌تر است، اما از صورت سؤال به‌تنهایی قابل اثبات نیست."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.5",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در پژوهش کیفی، مسئله اغلب باز، سیال و درهم‌تنیده با بافت است و محقق در دل مسئله قرار دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.6",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "سازه مفهومی انتزاعی است که ساختار یا فرایند زیرین پدیده‌های مشاهده‌پذیر را توصیف و تبیین می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.7",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تقلیل‌گرایی (تحلیل پدیده‌ها به اجزای ساده‌تر) از مفروضات بنیادین رویکرد اثبات‌گرایی است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.8",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "اندازهٔ اثر برای تجمیع و مقایسهٔ کمّی نتایج مطالعات در فراتحلیل به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.9",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش‌های ترکیبی بر پایه فلسفه عمل‌گرایی (پراگماتیسم) بنا شده‌اند که تلفیق کمی و کیفی را ممکن می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.10",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "وقتی هر دو متغیر دوقطبی و اسمی‌اند، ضریب همبستگی مناسب ضریب فی است؛ دورشته‌ای برای متغیر پیوسته و دوقطبی به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.11",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نمونه‌گیری تغییرات بیشینه، موارد دارای بیشترین و کمترین مقدار صفت مورد مطالعه انتخاب می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.12",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "جنسیت اثر روش تدریس را تعدیل می‌کند و بنابراین متغیر تعدیل‌کننده است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.13",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش تحقیق گروه‌های منتخب یکی از قالب‌های پژوهش علی ـ مقایسه‌ای است که گروه‌های موجود را با هم مقایسه می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.14",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تفسیرپذیری و معناسازی داده‌ها جوهره بنیادین رویکردهای کیفی تلقی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.15",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقیاس فاصله اجتماعی بوگاردوس برای سنجش نگرش نسبت به گروه‌های قومی، طبقاتی و مذهبی ساخته شده است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.16",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمودار جعبه‌ای میانه، چارک‌ها و دامنه داده‌ها را هم‌زمان نشان می‌دهد و برای مقایسه دو مجموعه مناسب است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.17",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "با d۱ = نصف d۲ سهم کسر مد یک‌سوم است؛ طول ۱۲ = L + (۱/۳)×۶ پس L = ۱۰ و طبقه ۱۰ تا ۱۶ است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.18",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب چولگی پیرسون برابر ۳(میانگین − میانه)/انحراف معیار است؛ پس انحراف معیار ۶ و ضریب تغییرات ۶/۱۰ = ۰/۶ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.19",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "از رابطه اجتماع و شرط به دست می‌آید P(B) = ۰/۷۵ و در نتیجه P(A∩B) = ۰/۴۵."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.20",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ابتدا P(C) = ۰/۴ و P(A∩C) = ۰/۱ به دست می‌آید؛ پس P(A|C) = ۰/۱÷۰/۴ = ۰/۲۵."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.21",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای توزیع نمایی با میانگین ۱۰۰، احتمال شرطی برابر ۱ − e^(−۰/۲) است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.22",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "با حداکثر واریانس p(۱−p) = ۰/۲۵ و فرمول n = Z²pq/d²، حجم نمونه ۴×۰/۲۵÷۰/۰۰۰۱ = ۱۰۰۰۰ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.23",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "آماره z = (۰/۵۵ − ۰/۵) ÷ sqrt(۰/۲۵÷۱۰۰) = ۰/۰۵÷۰/۰۵ = ۱ است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.24",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "np = ۱۲ و np(۱−p) = ۳ پس ۱−p = ۰/۲۵، p = ۰/۷۵ و n = ۱۲÷۰/۷۵ = ۱۶."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.25",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "واریانس جامعه ۶ است و در نمونه‌گیری با جایگذاری واریانس میانگین ۶÷۴ = ۱/۵ می‌شود که با گزینه ۱/۶ (نزدیک‌ترین و احتمالاً غلط تایپی) مطابقت دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.26",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "آماره آزمون واریانس از توزیع کای‌دو با درجه آزادی n−۱ = ۹ پیروی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.27",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای مقایسه میانگین سه جامعه، تحلیل واریانس یک‌طرفه و آماره F به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.28",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تعداد کل ۱۳، گروه‌ها ۳ و درجات آزادی صورت ۲ و مخرج ۱۳−۳ = ۱۰ است که گزینه ۱۰ ـ ۲ آن را نشان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.29",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "واریانس مشترک یعنی کوواریانس و برابر است با r×σx×σy = ۰٫۴×۲×۴ = ۳٫۲ که گزینهٔ ۱ است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.30",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "درجهٔ آزادی رگرسیون برابر تعداد متغیرهای مستقل یعنی ۴ و درجهٔ آزادی کل ۲۰ است؛ پس حجم نمونه ۲۱ است و گزینهٔ «۴ - ۲۱» درست است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.31",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نظریهٔ قطب رشد، رشد از یک قطب آغاز می‌شود و به بخش‌های دیگر سریان می‌یابد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.32",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی‌گذاری ماورای عقلایی مبتنی بر قدرت فردی، بر خلاقیت، شهود و تفکر خارق‌العادهٔ انسان تکیه دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.33",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در الگوی بروک، فرایند خط‌مشی‌گذاری با بروز مشکل در جامعه و شکل‌گیری انتظار مردم برای حل آن آغاز می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.34",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحول تاریخی توسعهٔ گردشگری در پنج دوره بررسی می‌شود و نگاه به نظام‌های گردشگری به‌عنوان نهادی اجتماعی مربوط به دورهٔ پنجم است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.35",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مراحل ارزیابی خط‌مشی گردشگری به‌صورت تکوینی، تحلیلی و تلفیقی بیان می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.36",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "بر اساس اصل دوشاخگی، خط‌مشی‌ها به سیاسی‑تقنینی و اداری‑اجرایی تقسیم می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.37",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در روش مطالعهٔ تطبیقی مطلق، تنها مقایسهٔ سیاست‌ها انجام می‌شود و از تعبیرهای تئوریک پرهیز می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.38",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "اپل‌بی خط‌مشی‌های عمومی را به دو دستهٔ فراگیر و هادی تقسیم کرده است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.39",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "تقسیم خط‌مشی‌ها به تصریحی و تلویحی یک طبقه‌بندی کتاب‌محور است و از صورت سؤال برنمی‌آید؛ نسبت‌دادن آن به بوئر، کونز یا لوئیس بدون رجوع به منبع درسی قابل تأیید نیست."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.40",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارزش‌ها از عوامل بسیار اساسی در فرایند سیاست‌گذاری عمومی و در نتیجه سیاست‌گذاری گردشگری‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.41",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "بر پایهٔ ساختار سازمانی، ذی‌نفعان در سه گروه مولد، نامولد و ناپایدار جای می‌گیرند؛ گزینهٔ ۴ همین سه گروه را دارد و گزینهٔ ۱ به‌جای نامولد، پایدار را آورده است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.42",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ به عبارت کتاب درسی دربارهٔ ابزارهای سیاست‌گذاران برای تعویق تصمیم‌گیری وابسته است؛ گزینهٔ «فشار گروه‌های ذی‌نفع» محتمل‌تر است، اما از صورت سؤال قابل اثبات نیست و اعتبار استدلال به منبع بستگی دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.43",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "فرایند تدوین خط‌مشی گردشگری به‌ترتیب شامل فازهای تعریفی، تحلیلی، عملیاتی و اجرا است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.44",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ریموند بوئر خط‌مشی‌ها را بر اساس قوای سه‌گانهٔ هیئت حاکمه طبقه‌بندی کرده است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.45",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "از نظر درور، خط‌مشی‌ها به عمومی عادی، عمومی تاکتیکی و عمومی اساسی تقسیم می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.46",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "سیاست دولت به‌ دلیل پیوستگی گردشگری با بخش‌های اقتصادی، هماهنگی نزدیک‌تری میان این بخش‌ها ایجاد می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.47",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "حقوق گردشگری و کد گردشگری در ششمین نشست مجمع عمومی سازمان جهانی گردشگری در سال ۱۹۸۵ در صوفیه تصویب شد؛ گزینهٔ ۳ درست است و سال ۱۹۹۹ به کد جهانی اخلاق گردشگری مربوط می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.48",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل نهادی خط‌مشی‌گذاری گردشگری بر رابطهٔ نزدیک میان خط‌مشی و بخش دولتی دلالت دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.49",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "فرایند پیوستن یک گروه ذی‌نفع به ساختارهای رسمی سیاست‌گذاری، «تلفیق» نامیده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.50",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تعاریف مختلف خط‌مشی عمومی، توجه به مسئله عمومی و اصلاح آن نقطه مشترک است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.51",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل عقلایی خط‌مشی‌گذاری به دنبال کسب حداکثر دستاورد اجتماعی و توجه به ارزش‌های اجتماعی، سیاسی و اقتصادی است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.52",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ای که مطلوب است اما منابع لازم برای اجرای آن فراهم نیست، راه‌حل نامطلوب تلقی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.53",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تقلید انتخابی، برنامه کشور دیگر با تغییراتی جزئی و با حفظ عناصر اصلی در کشور مقصد اجرا می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.54",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نبود تمایل داخلی، تعامل در قالب تسلیم، مذاکره یا طفره در برابر توصیه سازمان بین‌المللی صورت می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.55",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در خط‌مشی حمل‌ونقل گردشگری، سفر هوایی و پس از آن سفر با ماشین مهم‌ترین موضوع به شمار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.56",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مخفف TSA برابر عبارت Tourism Satellite Account و معادل «حساب اقماری گردشگری» است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.57",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در برنامه‌ریزی روابط بین ساختمان‌ها، الگوی استقرار منفرد کمترین توجه را به ارتباط میان ساختمان‌ها دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.58",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "کدام‌یک از این چهار عامل در فهرست ارزیابی تفصیلی زیست‌محیطی کتاب درسی نیامده، از صورت سؤال برنمی‌آید؛ «پیشینه و الگوی قبلی» محتمل‌ترین گزینهٔ بیرون از فهرست است، اما تعیین پاسخ به منبع نیاز دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.59",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "گی، مکنز و چوی پنج معیار فاصله، مدت اقامت، محل اقامت، هدف سفر و حمل‌ونقل را برای تعریف گردشگر مطرح کردند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.60",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد جامع (Comprehensive Approach) تمام جنبه‌های توسعه گردشگری از جمله عناصر نهادی و پیامدهای محیطی و اجتماعی-اقتصادی را کل‌گرایانه بررسی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.61",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "از نگاه مالتوس، عوامل سیاسی و معنوی، تمرکز سرمایه، تقاضای مؤثر، زمین حاصلخیز و نوآوری و اختراع بر افزایش ثروت اثر دارند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.62",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوی توسعه جایگزین رویکردی منبع‌محور و از پایین به بالا است که بر ملاحظات انسانی و محیطی تمرکز دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.63",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "سال ۱۹۸۵ به‌عنوان نقطهٔ ظهور کدام رویکرد در جدول تحول فنون برنامه‌ریزی گردشگری آمده، از صورت سؤال برنمی‌آید؛ «تحلیل سیستمی» محتمل‌تر است اما این انتساب به منبع کتاب درسی نیاز دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.64",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی مفهومی و تحلیل پیش‌امکان‌سنجی در مرحله شناسایی پروژه انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.65",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "انتساب این نقل‌قول به تلفر (۲۰۰۰) یا ماتیسون (۲۰۰۶) فقط با رجوع به منبع کتاب درسی روشن می‌شود؛ «تلفر» محتمل‌تر است، اما از صورت سؤال به‌طور قطعی به دست نمی‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.66",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "از دید جیمز، کشمکش جهان‌گرایی و منطقه‌گرایی به جذب گردشگران به مناطق به دلیل علاقه آنان به تفاوت‌های منطقه‌ای مربوط است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.67",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "ورود تحلیل‌های اقتصادسنجی به برنامه‌ریزی گردشگری در دههٔ ۱۹۶۰ محتمل‌تر است، اما این تاریخ از صورت سؤال قابل استخراج نیست و به جدول کتاب درسی وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.68",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "شولت چهار عامل عقل‌گرایی، سرمایه‌داری، نوآوری‌های فناورانه و نظارت را از محرکان جهانی شدن و گسترش فضاهای فرامنطقه‌ای می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.69",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در خوانش پساتوسعه شارپلی و تلفر، این گروه توسعه را به این دلیل رد می‌کند که آن را به تنگنا و بن‌بست رسیده می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.70",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "دسته‌بندی سازمان‌های گردشگری بر پایهٔ نوع هدف به فهرست کتاب درسی وابسته است؛ گزینهٔ «خصوصی، دولتی، منطقه‌ای» محتمل‌تر است، اما دلیل استدلال فعلی برای رد «ملی» از صورت سؤال به دست نمی‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.71",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "بر پایه آمار اعلامی سازمان جهانی گردشگری، هر اکوتوریست حدود ۲ برابر گردشگر عادی شغل ایجاد می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.72",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "کدهای اخلاق جهانی گردشگری در سال ۱۹۹۹ در سانتیاگو شیلی به تصویب مجمع عمومی سازمان جهانی گردشگری رسید."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.73",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی سیستمی شیوه‌ای نظام‌یافته برای تصمیم‌گیری و اجرای فعالیت‌های مرتبط با سیستم و کارکردهای آن است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.74",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی جامع جهات کلی، چارچوب‌ها، خط‌مشی‌ها و اصول کلی توسعه را تعیین می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.75",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "درآمد قابل مصرف (اختیاری) بهترین شاخص متمایزکننده برای سنجش توان مشارکت در گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.76",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "گماردن عنوان «اولین» حامی رویکرد جامع و هم‌پیوند به کلر گان یا لاوسون فقط با منبع کتاب درسی روشن می‌شود؛ کلر گان محتمل‌تر است، اما استدلال فعلی رد لاوسون را اثبات نمی‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.77",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تعریف بانک جهانی، ظرفیت ترکیبی از مردم، نهادها و تجارب آن‌هاست."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.78",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "وانگ و فسنمیر سه خروجی بازاریابی مشارکتی مقصد را استراتژی‌محور، یادگیری سازمانی و سرمایه اجتماعی می‌دانند."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.79",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی کالبدی فضایی بر توزیع متعادل کاربری‌های خدماتی گردشگری برای پرهیز از تداخل کاربری تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1401.133F.80",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ماتریس‌های SPACE و استراتژی اصلی در مرحله تطبیق (مقایسه) برنامه‌ریزی استراتژیک به کار می‌روند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.1",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "روایی به میزان ارتباط ابزار اندازه‌گیری با متغیرها و دنیای خارجی اشاره دارد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.2",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "بررسی آزمایشی رابطه خشونت تلویزیونی و رفتار خشن به سبب محدودیت‌های اخلاقی و عملی بسیار دشوار است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.3",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در روش تحقیق تاریخی، داده‌ها با نقد ظاهری (خارجی) و نقد درونی (داخلی) ارزشیابی می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.4",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نگارش ادبیات پژوهش معمولاً از متغیر وابسته (سرمایه اجتماعی) آغاز می‌شود و سپس متغیر مستقل و تعدیل‌گر می‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.5",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "سؤال مفهومی از دسته‌های سؤالات پژوهش کیفی است و در زمره سؤالات کمی (تفاوتی، رابطه‌ای، توصیفی) نیست."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.6",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "متغیر میانجی در کنار متغیر مستقل و وابسته معنا می‌یابد و مسیر اثر میان آن‌ها را توضیح می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.7",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در پدیدارشناسی پرسش‌ها معمولاً با واژه‌های «چگونه» و «چه» درباره ماهیت و نحوه تجربه زیسته صورت می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.8",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تعریف عملیاتی تعریفی است که بر ویژگی‌ها و شاخص‌های قابل مشاهده و اندازه‌گیری استوار است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.9",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "چکیدهٔ یافته‌ها بخشی از گزارش نتیجه است و جزو عناصر پیش از اجرای طرح تحقیق (ابزار، نمونه‌گیری، تحلیل داده‌ها) نیست."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.10",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در پدیدارشناسی تجربه‌های زیستهٔ دیگران گردآوری و مفاهیم نهفته در آن‌ها بازنمایی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.11",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "شاخص روایی محتوا (CVI) میزان پوشش و اندازه‌گیری محتوا توسط گویه‌های ابزار را نشان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.12",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "معرف‌نبودن نمونه (عدم تعمیم‌پذیری) روایی بیرونی را تهدید می‌کند؛ بلوغ، پیش‌آزمون و هم‌زمانی از عوامل روایی درونی‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.13",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نظریهٔ زمینه‌ای کدگذاری باز، محوری و سپس گزینشی انجام می‌شود و گزینشی مرحلهٔ نهایی است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.14",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "طرح آمیختهٔ اکتشافی (کیفی سپس کمی) هنگامی سودمند است که پژوهشگر خواهان تعمیم یافته‌های کیفی به جمعیت بزرگ‌تر باشد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.15",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "صورت سؤال مبهم است و مشخص نمی‌کند «هم‌خوانی» به معنای کنترل خطای اندازه‌گیری یا تکرارپذیری است؛ پایایی با کاهش خطای اندازه‌گیری به روایی درونی و از جهتی با انتساب تصادفی مرتبط است و پاسخ بدون منبع نمی‌تواند قطعی شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.16",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "با چولگی ۳(میانگین−مد)/واریانس=۶ و ضریب تغییرات ۰٫۲، معادلهٔ ۲σ²−۵σ+۲=۰ می‌دهد σ=۲ و واریانس ۴."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.18",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "اگر P(ساعت ۷ تا ۱۰ | ناراضی)=۰/۳ و P(ناراضی | ساعت ۷ تا ۱۰)=۰/۶ در نظر گرفته شود، اجتماع برابر ۰/۳۰ و خارج از گزینه‌هاست؛ نتیجهٔ ۶۰٪ (گزینهٔ ۳) فقط با جا‌به‌جا کردن دو احتمال شرطی به دست می‌آید و همین ناسازگاری، داوری را نیازمند تأیید دفترچهٔ اصلی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.19",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برآوردگر دوم MSE برابر ۹+۳²=۱۸ و کارایی نسبی برابر ۱۸/۱۶ = ۹/۸ است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.20",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "گزارهٔ ۱ نادرست است چون توان آزمون احتمال رد H₀ در حالی که H₁ درست است، نه احتمال پذیرش H₀؛ با این حال گزارهٔ ۴ نیز نادرست است چون فاصلهٔ اطمینان دربارهٔ احتمال پذیرش H₀ بحث نمی‌کند و همین ابهام، داوری را نیازمند تأیید کلید رسمی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.21",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "با n=۳۶ نصف پهنای فاصلهٔ اطمینان دو انحراف معیاری برابر ۲σ/۶=σ/۳ است و چون برابر a است، σ=۳a می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.22",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "با df=۱۵ و سطح ۰/۱۰ مقدار بحرانی χ² برابر ۲۲ است و تأیید فرضیهٔ پژوهشی (σ>۴) به ۱۵S²/۱۶>۲۲ یعنی S²>۲۳/۵ می‌انجامد؛ گزینهٔ ۴ همان عدد ۲۳/۵ را دارد، اما علامت نامساوی آن برعکس چاپ شده و به همین دلیل پاسخ قطعی نیست."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.23",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "آزمون F دوطرفه با df=(۹ و ۷)؛ آستانهٔ بالا ۶٫۹ و پایین ۱/۶٫۹≈۰٫۱۴؛ عدم رد ادعا در بازهٔ ۰٫۱۴ تا ۶٫۹."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.24",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تحلیل واریانس یک‌طرفه با k گروه و n مشاهده، آمارهٔ F دارای درجه‌های آزادی df₁=k−۱ و df₂=k(n−۱) است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.26",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مراحل فرایند خط‌مشی: شناخت و بیان مسئله، تدوین و شکل‌گیری، قانونی‌سازی و مشروعیت‌بخشی، عملیاتی‌کردن و نظارت."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.27",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی گردشگری بلندمدت، چندرشته‌ای و واکنشی به تغییرات محیط است، نه کوتاه‌مدت؛ بنابراین گزینهٔ ۱ مشخصهٔ آن نیست."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.28",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "توالی «تعریفی، تحلیلی، عملیاتی، اجرایی» ساختار منظم‌تری دارد و محتمل‌ترین گزینه است، اما فهرست دقیق فازهای تدوین خط‌مشی گردشگری به متن کتاب درسی وابسته است و از صورت سؤال به‌تنهایی اثبات نمی‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.29",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل رضایت‌بخش سایمون تصمیم‌گیری را با محدودیت‌های شناختی و واقع‌بینانه کردن آن توصیف می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.30",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای ارزش‌گذاری اثرات جانبی و کالاهای غیربازاری طرح‌های عمومی، روش ترجیحات ابرازشده (ارزش‌گذاری مشروط) به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.31",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در صورت سؤال نمی‌توان تشخیص داد کدام عامل با افزایش سرمایه‌گذاری همراه می‌شود و نرخ ارز را جابه‌جا می‌کند؛ «واردات» با تقاضای ارز سازگارتر است، اما گزینهٔ «ورود سرمایهٔ خارجی» نیز توجیه دارد و پاسخ به منبع کتاب درسی نیازمند است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.32",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ به طبقه‌بندی کتابی ذی‌نفعان گردشگری وابسته است؛ «مولد-نامولد» با گزینه‌های دیگر سؤال ۱۴۰۱/۴۱ هم‌خوان است، اما از صورت سؤال به‌تنهایی قابل اثبات نیست و باید با منبع بررسی شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.33",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در برخی منابع فارسی خط‌مشی‌ها به چهار دستهٔ فراگیر، اداری، هادی و توزیعی تقسیم می‌شوند و گزینهٔ ۴ همین فهرست را دارد؛ اما انتساب آن به درور از صورت سؤال به دست نمی‌آید و نیازمند رجوع به منبع درسی است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.34",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ریموند بوئر تقسیم‌بندی خط‌مشی به تصریحی و تلویحی را مطرح کرده است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.35",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "انسجام و تداوم خط‌مشی‌های سازمان به همسویی با خطوط کلی ترسیم‌شده نظام اجتماعی و سازمان وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.36",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل جزئی و تدریجی تغییرات خط‌مشی را بر پایه تصمیمات قبلی و نتایج آن‌ها اعمال می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.37",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مهم‌ترین نقش خط‌مشی‌های عمومی تأمین منافع و مصلحت عامه مردم است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.38",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی‌گذاری عقلایی بر نگرش سیستمی و بررسی و سنجش کلیه جنبه‌ها و سطوح استوار است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.39",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "حسابرسی منابع در فاز تحلیلی تدوین خط‌مشی گردشگری انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.40",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برونی‌سازی هنجار و احترام و اعتماد متقابل از مؤلفه‌های اساسی تئوری صلح دموکراتیک‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.41",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پاسخ این سؤال به عبارت یک کتاب درسی دربارهٔ تحلیل خط‌مشی وابسته است و از خود سؤال به‌طور مستقل به دست نمی‌آید؛ بنابراین تا رجوع به منبع، پاسخ قطعی‌شدنی نیست و هر یک از دو گزینهٔ «اطلاعات» و «درس‌آموخته‌ها» محتمل است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.42",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ریموند بوئر خط‌مشی‌ها را بر اساس پیچیدگی و سادگی به تصریحی و تلویحی تقسیم می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.43",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مدل نهادی دولت به خط‌مشی مشروعیت می‌بخشد تا ضمانت اجرا یابد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.44",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در میان گزینه‌ها، «نظارت و ارزیابی پیشنهادهای خط‌مشی‌ها» به‌عنوان فعالیت اصلی سازمان در حوزهٔ خط‌مشی‌ها محتمل‌تر است، اما این پاسخ به متن کتاب درسی وابسته است و از صورت سؤال به‌تنهایی قابل اثبات نیست."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.45",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "هدف اصلی گروه‌های فشار اثرگذاری بر فرایند خط‌مشی‌گذاری عمومی است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.46",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارتقای کیفیت تصمیمات و برنامه‌های آینده دولتی در راستای بهبود جنبه‌های زندگی بشری از اهداف نهایی خط‌مشی‌های عمومی است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.47",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل فرایندی خط‌مشی را مجموعه‌ای از فعالیت‌های سیاسی در مراحل شناسایی مشکل، تدوین راه‌حل، اجرا و ارزیابی می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.48",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پارادایم ساختار‌ـ‌رفتار‌ـ‌عملکرد شرایط بازار را به‌صورت زنجیرهٔ علّی از ساختار به رفتار و عملکرد نشان می‌دهد؛ گزینهٔ ۳ صرفاً تصویری کلی و غیرعلّی از بازار ارائه می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.49",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ممیزی و بررسی منابع گردشگری بر فهرست‌گیری و ارزیابی منابع موجود تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.50",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "فن سری‌های زمانی رایج‌ترین و مؤثرترین روش پیش‌بینی تقاضا و بازار در برنامه‌ریزی گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.51",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "این پرسش به تعریف کتاب درسیِ «رویکرد جامع» در برابر «رویکرد فراگیر و هم‌پیوند» وابسته است و از متن سؤال نمی‌توان با قطعیت میان گزینه‌های ۳ و ۴ داوری کرد؛ پاسخ فعلی باید با منبع بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.52",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مهمان‌نوازی، قابل‌اعتماد بودن و بردباری ساکنان محلی از عوامل مؤثر در جذب گردشگر به جاذبه‌های واقعی است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.53",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "انواع برنامه‌ریزی اقتصادی، کالبدی و فضایی در مکتب برنامه‌ریزی جامع شکل گرفتند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.54",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل‌های اجتماعی-فرهنگی با محوریت انسان و هدف سامان‌دهی ارتباطات بین جامعهٔ میزبان و مهمان انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.55",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تخصیص بهینهٔ فضا و توجه به قابلیت مناطق، موضوع محوری آمایش گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.56",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "انتخاب میان «پایدار ـ دیدگاه سیستمی» و «پایدار ـ دیدگاه مشارکتی» به عبارت کتاب درسی وابسته است و از صورت سؤال به‌تنهایی استدلال‌پذیر نیست؛ باید با منبع درسی بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.57",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مکتب سیستمی، تلفیق فرایند برنامه‌ریزی با مدیریت بخش گردشگری به برنامه‌ریزی ساختاری می‌انجامد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.58",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی کالبدی-فضایی در جهانگردی بر توزیع متعادل کاربری‌های خدماتی گردشگری و فراغت تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.59",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "اهداف غایی ماهیتی کلان و کیفی و اهداف عینی ماهیتی خرد و کمی دارند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.60",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مفهوم چرخهٔ حیات محصول نخستین بار توسط تئودور لویت مطرح شد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.61",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "سیمای عمومی گردشگری به‌عنوان عنصری مستقل در آمیختهٔ بازاریابی گردشگری مطرح شده است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.62",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تقاضای گردشگری در سه سطح مقدماتی، اولیه و نهایی دسته‌بندی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.63",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی دموکراتیک بر گفتمان، تفاهم، اجماع و رضایتمندی پایدار تکیه دارد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.64",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نظام‌های اکولوژیکی در برنامه‌ریزی گردشگری بر پهنه‌های زمینی و آبی تأکید می‌ورزند."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.65",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "روبینز در ۱۹۹۶ جنبه‌های فرهنگی گردشگری و جهانی شدن را در سه بُعد همگون‌سازی، تعامل و پیوند فرهنگی و تنوع فرهنگی تحلیل کرد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.66",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "دفتر بین‌المللی طرح گردشگری حامی فقرا (ST-EP) در سئول قرار دارد و گزینه‌های دیگر شهرهای نامرتبط را با سال‌های متفاوت آورده‌اند؛ بنابراین گزینهٔ ۳ («۲۰۰۳ ـ سئول») در میان گزینه‌ها هماهنگ‌ترین است، هرچند سال آغاز طرح در منابع بین ۲۰۰۲ و ۲۰۰۳ نوسان دارد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.67",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مکتب حفاظت از محیط زیست پس از ۱۹۷۲ بر محیط طبیعی و مسائل اقتصادی و اجتماعی تمرکز کرد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.68",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "بوم‌گردی معاصر بازتاب رویکرد تطابق‌گرایانه در نظریهٔ گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.69",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "«تأمین تدریجی شرایط خودکفایی در صنعت گردشگری» از سیاست‌های برنامهٔ اول توسعهٔ اقتصادی، اجتماعی و فرهنگی پس از انقلاب است؛ برنامهٔ دوم بر توسعهٔ پایدارتر و رشد گردشگری متمرکز بود."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.70",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی تفصیلی بر پایهٔ چارچوب‌ها و خطوط کلی طرح جامع، معیارها، ضوابط، اصول راهنما و کاربری اراضی مستعد گردشگری و هتل‌داری را تدقیق می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.1",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمونه‌گیری تصادفی ساده زمانی به‌کار می‌رود که جامعه همگن و دارای گستردگی محدود باشد؛ بنابراین «عدم گستردگی» از شروط استفاده از آن است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.2",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پژوهش‌ها از نظر مسیر به سه دستهٔ کیفی، کمی و آمیخته تقسیم‌بندی می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.3",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "کروتی (۱۹۹۸) چهار عنصر تحقیق را به‌ترتیب معرفت‌شناسی، دیدگاه فکری، روش‌شناسی و روش‌ها معرفی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.4",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ویژگی پژوهش اکتشافی این است که نظریه حاصل و محصول نهایی آن است؛ برخلاف پژوهش‌های فرضیه‌آزمایی یا تبینی."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.5",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نمونه‌گیری گلوله برفی، هر آزمودنی نمونه‌های بعدی فراتر از شبکهٔ آشنا را معرفی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.6",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مفهوم پدیده‌ای است که از راه علم یا تجربه در ذهن انسان شکل می‌گیرد؛ سازه برساخته‌ای انتزاعی‌تر برای پژوهش است و تعریف ذکرشده به مفهوم اشاره دارد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.7",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "متغیر تعدیل‌کننده بر رابطهٔ متغیر مستقل و وابسته اثر اقتضایی دارد و شدت یا جهت آن رابطه را تغییر می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.8",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "فرضیه هنگامی ناپارامتریک است که متغیرهای آن اسمی یا رتبه‌ای باشند و نتوان از آزمون‌های پارامتریک استفاده کرد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.9",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "چارچوب مفهومی چگونگی تئوری‌پردازی دربارهٔ روابط بین چند عامل مؤثر بر مسئله را نشان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.10",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقیاس گاتمن ماهیت تراکمی دارد؛ مجموعهٔ گویه‌ها یک پیوستار را می‌سازد و پاسخ‌ها تراکمی هستند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.11",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "قوم‌نگاری بررسی در شرایط طبیعی با دید کل‌نگر و رویکرد پدیدارشناختی برای فهم فرهنگ و درک افراد است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.12",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "اعتبار عاملی از طریق تحلیل عاملی ساختار و اجزای تشکیل‌دهندهٔ ابزار اندازه‌گیری را بررسی می‌کند؛ روایی سازه به سنجش کل سازه و روابط آن با متغیرهای دیگر می‌پردازد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.13",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل معادلات ساختاری برای بررسی روابط علّی بین متغیرها و متغیرهای مکنون به‌کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.14",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب همبستگی پیرسون برای دو متغیر فاصله‌ای یا نسبی (کمّی) محاسبه می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.15",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در دیدگاه تفسیرگرایی به کلیت هر موقعیت و وابستگی یافته‌ها به بافت توجه می‌شود و تعمیم‌پذیری عام موردنظر نیست."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.17",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "میانگین محاسبه‌شده از مراکز طبقات برابر ۱۰ است و تنها گزینهٔ ۱ این میانگین را دارد؛ واریانس واقعی حدود ۱۷٫۹۲ است که با ۱۳٫۵۲ گزینه اختلاف دارد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.18",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب تغییرات نسبت انحراف معیار به میانگین است؛ با دو برابر شدن همهٔ داده‌ها هر دو دو برابر می‌شوند و ضریب تغییرات همچنان ۴ می‌ماند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.19",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "از رابطهٔ اجتماع دو پیشامد مستقل داریم ۰/۷ = p + ۰/۵ − ۰/۵p؛ پس p برابر ۰/۴ است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.20",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "امید ریاضی برابر مجموع x·p(x) است: ۰×۰/۱ + ۱×۰/۲ + ۲×۰/۴ + ۳×۰/۲ + ۴×۰/۱ = ۲."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.21",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "دنبالهٔ متغیرهای مستقل و هم‌توزیع، تعریف نمونهٔ تصادفی ساده از یک جامعهٔ نامتناهی است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.22",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "شرط دو ریشهٔ حقیقی متمایز مثبت بودن ممیز است: ۹ − ۱۶a > ۰، یعنی a < ۹/۱۶؛ با توزیع یکنواخت احتمال برابر ۹/۱۶ است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.23",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "با هندسهٔ فضای نمونه (مربع ۶۰×۶۰ و نوار اختلاف کمتر از ۵ دقیقه) احتمال دیدار برابر ۱ − (۵۵/۶۰)² ≈ ۰/۱۵۹ است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.24",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "تابع توزیع تجمعی x³/۸ است؛ با حل x³/۸ = ۰/۵ به x = ∛۴ می‌رسیم."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.25",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "شیب رگرسیون cov/var = −۱۰/۴ = −۲/۵ است؛ پس ŷ = ۱۰ − ۲/۵(۴ − ۱۰) = ۲۵."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.26",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "این گزارهٔ شناخته‌شده در ادبیات خط‌مشی گردشگری به ادگل و ماریس نسبت داده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.27",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "گروه‌های بخشی (Sectional) بر پایهٔ نقش اقتصادی ویژه شکل می‌گیرند و از منافع اعضای خود دفاع می‌کنند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.28",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی زمانی عمومی است که چند نهاد دولتی آن را بپذیرند، اجرا و اعمال کنند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.29",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "الهام‌گیری منضبط به پاسخ به محرکی اشاره دارد که برنامه‌های سایر کشورها ایجاد کرده‌اند و در آن برنامه‌ای جدید و سازگار با نمونه‌های خارجی طراحی می‌شود؛ گزینهٔ ۱ تعریف سطحی الهام‌گیری است نه نسخهٔ منضبط آن."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.30",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در طبقه‌بندی مدل‌های خط‌مشی‌گذاری، مدل اقماری در دستهٔ مدل‌های سازمانی جای می‌گیرد؛ مدل سیستمی و جامع مرکب در دسته‌های دیگرند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.31",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فاز تلخیصی خط‌مشی‌های قدیمی بازبینی و ارزیابی می‌شوند تا دربارهٔ ادامه، اصلاح یا خاتمهٔ آن‌ها تصمیم گرفته شود؛ فاز ارزیابی به سنجش نتایج خط‌مشی جاری می‌پردازد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.32",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "تعریف سیاست عمومی به‌عنوان رابطهٔ دولت یا مجموعه‌ای دولتی با محیط خود به دای و استیون نسبت داده می‌شود؛ اندرسون بیشتر با تعریف خط‌مشی به‌عنوان اقدام هدفمند دولت شناخته می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.33",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "از میان الگوهای چهارگانه، ارزیابی و سنجش خط‌مشیِ اجراشده در عمل بیشتر با «الگوی بروک» سازگار است، اما این انتساب به متن درسی وابسته است و از خود سؤال قابل اثبات نیست."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.34",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ویلداوسکی ارزیابی خط‌مشی را فعالیتی ذاتاً سیاسی می‌داند که پذیرش نتیجهٔ آن به اشتراک ارزش‌ها بستگی دارد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.35",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش قیاس بر شباهت نقطهٔ اصلی مشکل فعلی با مشکل گذشته تکیه می‌کند و فرض می‌کند سایر ویژگی‌ها نیز مشترک‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.36",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "شش مدل ایده‌آل رواستاین برای مشروع‌سازی فرایند خط‌مشی عبارت‌اند از قانونی، بوروکراتیک، حرفه‌ای، مشارکتی، کاربردمحور و شانس (قرعه)‌محور؛ گزینهٔ ۲ با «رندوم‌ـ‌سیاست‌محور» با این فهرست نمی‌خواند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.37",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فرایند اجرا، ارتباط مفاهیم خط‌مشی با خروجی‌های آن و ارتباط سطح بوروکراتیک با عملیات سازمانی متقابلاً اثرگذارند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.38",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "به باور ادگل، همکاری رقابتی برای ترکیب منابع میان حکومت، بخش غیرانتفاعی و کسب‌وکار شکل می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.39",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "نقش خط‌مشی‌های عمومی روشن‌ساختن روح قوانین و مقررات و هدایت اجرای آن‌ها است؛ گزینهٔ ۱ و ۲ مربوط به راهبرد و بازاریابی است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.40",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تقسیم‌بندی گروه‌های ذی‌نفوذ، انجمن‌ها و نهضت‌هایی که صرفاً فعالیت سیاسی دارند «ذی‌نفوذ محض» نامیده می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.41",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ویژگی‌های خط‌مشی عمومی شامل پایداری، آینده‌نگری، هدف‌داری و عمومیت است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.42",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در طبقه‌بندی لوئیس، خط‌مشی عمومی‑توزیعی نحوهٔ استفاده از کالاها و خدمات را برای بخش‌های معینی از جامعه تعیین می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.43",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مطالعات گردشگری مدرن با مطالعات و گونه‌شناسی کوهن پایه‌گذاری شد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.44",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل رنجش داکسی بر تعامل پیچیدهٔ بازدیدکنندگان و جامعهٔ محلی و سیر تدریجی نگرش میزبانان تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.45",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "اساس‌نامهٔ سازمان جهانی گردشگری در ۲۷ سپتامبر ۱۹۷۰ تصویب شد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.46",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برای راه‌حل ساده و عملی در خط‌مشی‌گذاری، تکیه بر روش‌های بنیادین سیاست‌گذاری اهمیت بیشتری از فناوری یا مدل‌های نوین دارد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.47",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "اقتدار خط‌مشی‌ها به تنوعات محیطی و میزان پایبندی و استقبال از خط‌مشی‌ها وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.48",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فرایند عقلایی خط‌مشی‌گذاری، مدل‌سازی ابزار شناخت ساده‌تر عوامل و متغیرها است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.49",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "انتخاب میان «فراگیر» و «عمومی» به تعریف کتاب درسی از خط‌مشی فراگیر (خط‌مشی توزیعی) و خط‌مشی عمومی وابسته است و از صورت سؤال به‌تنهایی قابل حصول نیست؛ نیازمند رجوع به منبع است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.50",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌های موازی برنامه‌هایی قابل‌مقایسه‌اند که دولت‌های کشورهای مختلف برای حل یک مسئلهٔ یکسان به کار می‌گیرند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.51",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "کدهای اخلاق جهانی گردشگری در سال ۱۹۹۹ در شیلی (سانتیاگو) به تصویب مجمع عمومی سازمان جهانی گردشگری رسید."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.52",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیت (۱۹۹۹) بعد سیاسی تفکر توسعه و لایه‌های ایدئولوژیک نظریه‌های توسعه را برجسته می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.53",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "فالودی نخستین و تأثیرگذارترین گونه‌شناسی نظریه‌های برنامه‌ریزی را ارائه کرد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.54",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب تکاثری اثر نهایی و کلان گردشگری بر اقتصاد یک منطقه را توصیف می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.55",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در عقلانیت ارتباطی هابرماس، مشروعیت یعنی تناسب گفت‌وگو با جایگاه و اختیار مشارکت‌کنندگان."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.56",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ظرفیت تحمل مقصد در سه بُعد اصلی محیط فیزیکی، اجتماعی‑فرهنگی و اقتصادی سنجیده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.57",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "با آغاز گردشگری انبوه، رویکرد برنامه‌ریزی جامع در برنامه‌ریزی صنعت گردشگری به کار رفت."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.58",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی ارشادی، دستوری و مختلط بر پایهٔ میزان دخالت دولت طبقه‌بندی می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.59",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "کتاب «مدیریت راهبردی مهمان‌نوازی و گردشگری» نوشتهٔ نایجل ایوانز است و از آثار شاخص موج دوم برنامه‌ریزی گردشگری شمرده می‌شود؛ گزینه‌های دیگر (انز، استون‌هاوس، کمپبل) با این کتاب مرتبط نیستند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.60",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "انعطاف‌پذیری، فرصت‌آفرینی و پیوند واقعیت با تصویرسازی از ویژگی‌های بارز برنامه‌ریزی راهبردی است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.61",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "هدف کلی بررسی و ممیزی منابع، تشکیل بانک جامع اطلاعاتی از منابع گردشگری به‌عنوان مبنای برنامه‌ریزی است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.62",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "تأکید بر تحلیل هم‌زمان عناصر نهادی، زیست‌محیطی و اجتماعی ـ اقتصادی در ادبیات برنامه‌ریزی به رویکرد «یکپارچه» نزدیک‌تر است، اما رویکرد «سیستمی» نیز همین مؤلفه‌ها را پوشش می‌دهد؛ پاسخ قطعی به تعریف کتاب درسی وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.63",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی مدرن شهری در قرن نوزدهم و در انگلستان با جنبش شهرهای صنعتی و جنبش‌های اصلاح شهری ظهور کرد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.64",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "برنامه‌ریزی گام‌به‌گام همان برنامه‌ریزی تدریجی است و در رده‌بندی مکاتب معمولاً در برابر خردگرایی جامع قرار می‌گیرد؛ تعیین اینکه در کتاب درسی ذیل کدام گزینه آمده است از متن سؤال ممکن نیست."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.65",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "آرا و نظام مدل سیستمی گان، زمینه‌ساز ورود نگرش سیستمی به برنامه‌ریزی گردشگری شد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.66",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "ورود ملاحظات مردمی به استعدادسنجی محیطی هم‌زمان با جنبش‌های زیست‌محیطی دههٔ ۱۹۶۰ رخ داد، اما انتساب آن به دههٔ ۱۹۶۰ در برابر ۱۹۷۵ به منبع درسی وابسته است و از سؤال قابل اثبات نیست."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.67",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی عملیاتی به یک سایت و جنبه‌ای مشخص از صنعت گردشگری مربوط است و جزئیات اجرا را بیان می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.68",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی بر اساس میزان دقت و وسعت برنامه‌ها به نوع تفصیلی یا جامع تقسیم می‌شود و در این پرسش «تفصیلی» موردنظر است."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.69",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌های آموزشی و تربیت نیروی انسانی بیشتر در سطح ملی و به‌صورت راهبردی مورد تأکید قرار می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.70",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "فرایند برنامه‌ریزی سیستماتیک بر رعایت سلسله‌مراتب و توالی منطقی مراحل برنامه‌ریزی دلالت دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.1",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمونه‌گیری هدفمند از انواع نمونه‌گیری غیراحتمالی است؛ طبقه‌ای، خوشه‌ای و سیستماتیک ماهیت احتمالی دارند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.2",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقیاس اسمی صرفاً طبقات را از هم تفکیک می‌کند و تفاوت کیفی میان آن‌ها را نشان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.3",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "متغیر مداخله‌گر حالتی موقت و واسط میان متغیر مستقل و وابسته است، هرچند این تعبیر در برخی منابع به متغیر وابسته نیز نسبت داده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.4",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمونه‌گیری تصادفی ساده به‌دلیل شانس برابر و نمایندگی مناسب، بالاترین قابلیت تعمیم‌پذیری یافته‌ها را دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.5",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "وقتی متغیرهای کنترل‌نشده فراوان باشند، برای کاهش خطا و افزون خطای نمونه‌گیری به حجم نمونه بزرگ‌تر نیاز است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.6",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پارادایم در برخی متون روش‌شناسی به‌عنوان روش‌شناسی تحقیق نیز یاد می‌شود، اما «رویکرد» هم گاه به همین معنا به کار می‌رود؛ تعیین گزینهٔ درست به متن مرجع وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.7",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پیروان پارادایم تفسیرگرایی بر این باورند که روش‌های علوم طبیعی برای مطالعه پدیده‌های اجتماعی مناسب نیست."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.8",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "پارادایم انتقادی در دهه ۱۹۳۰ توسط مکتب فرانکفورت در آلمان شکل گرفت."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.9",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقیاس لیکرت رایج‌ترین مقیاس سنجش نگرش در پژوهش‌های گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.10",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "اعتبار عاملی با تحلیل عاملی، ساختار و اجزای تشکیل‌دهنده ابزار را بررسی می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.11",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "روش دلفی برای رسیدن به اتفاق نظر گروهی از صاحب‌نظران درباره یک موضوع به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.12",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "تحلیل رگرسیون هدفش پیش‌بینی متغیر یا متغیرهای ملاک از متغیرهای پیش‌بین است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.13",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "آزمون همبستگی اسپیرمن مخصوص داده‌های رتبه‌ای (ترتیبی) است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.14",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "متغیر مداخله‌گر گاهی در طرح تحقیق ذکر نمی‌شود اما محقق باید وجود آن را تشخیص دهد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.15",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل مفهومی خطوط کلی پژوهش را ترسیم می‌کند و رویکرد ترجیحی پژوهشگر را نشان می‌دهد؛ چارچوب نظری از نظریه‌های موجود استخراج می‌شود و این نقش را ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.16",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "با z برابر ۵− فرض صفر (میانگین دست‌کم ۲۵۰) رد می‌شود؛ پس ادعای کمتر بودن وزن تأیید و شکایت پذیرفته می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.17",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "حجم نمونه برابر n=(Zσ/E)²=(۱٫۹۶×۲۰÷۵)²≈۶۱٫۴۷ است که به ۶۲ گرد می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.18",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "با تفریق دو معادله ۲E(X)−۳=۴ و E(X)=۷/۲ به دست می‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.19",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ثابت نرمال‌سازی c=۱/۹۶ است؛ احتمال برابر (۱٫۵×۲٫۵)/۹۶=۵/۱۲۸ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.20",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقدار R² مجذور ضریب همبستگی چندگانه و سهم تبیین‌شده واریانس متغیر وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.21",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "طبقه‌بندی سن به صورت گروه‌های بازه‌ای شده و ترتیب‌دار، مقیاس ترتیبی است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.22",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مسیر A تا C دارای ۴ راست و ۳ بالا و مسیر C تا B دارای ۲ راست و ۲ بالا است؛ حاصل ۷!/(۳!×۲!×۲!) می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.24",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "با «واریانس مشترک» به معنای کوواریانس ۴، پاسخ گزینه ۳ است؛ رابطه خطی ذکرشده با این داده کاملاً هم‌خوان نیست."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.25",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "زنان یک بلوک واحدند؛ با ۶ مرد، ۷ واحد داریم که ۷! حالت دارد و ترتیب درونی زنان ۶! است، پس حاصل ۶! × ۷! می‌شود؛ ۱۲! تعداد حالت‌های بی‌قید کنار هم بودن است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.26",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل جزئی ـ تدریجی لیندبلوم بر کاهش تعارض، ثبات و حفظ نظام سیاسی تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.27",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در ادبیات خط‌مشی‌گذاری، تقسیم خط‌مشی‌ها به فراگیر و هادی به بوئر نسبت داده شده است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.28",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "تحلیل رفتاری، روانی و اجتماعی تصمیم‌گیری در سازمان به‌ترتیب هم به مدل اجتماعی و هم به مدل رضایت‌بخش نسبت داده می‌شود و تمییز قطعی میان گزینه‌های ۱ و ۴ از صورت سؤال ممکن نیست؛ پاسخ نیازمند منبع درسی است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.29",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوی دولتی خط‌مشی را فراگیر و ابلاغ‌شده از سوی دولت برای اجرا در سطح جامعه می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.30",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "هدف اصلی خط‌مشی‌گذاری را توسعه و پیشرفت جامعه قلمداد می‌کنند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.31",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوی اقتضایی شرایط و موقعیت را عامل تعیین‌کننده شیوه خط‌مشی‌گذاری می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.32",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در الگوی فرایندی، سازمان گردشگری صحنه چانه‌زنی و توزیع قدرت است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.33",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "پس از احساس مشکل، مرحله دوم تعریف و بیان مشکل است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.34",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "پذیرش تغییرات محیطی و پاسخ به نیازهای زمان حال به پایداری خط‌مشی اشاره دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.35",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی هادی یا راهنما اطلاعات لازم و آشنایی با فرهنگ خط‌مشی‌گذاری را به تصمیم‌گیرندگان می‌دهد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.36",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "سال تصویب قانون مسافرت داخلی آمریکا به کتاب درسی و تاریخ تقنینی وابسته است و از صورت سؤال قابل استنتاج نیست؛ پاسخ فعلی (۱۹۴۰) باید با منبع بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.37",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد رضایت‌بخش (satisficing) از هربرت سایمون است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.38",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "سیاست بین‌المللی با ملی‌گرایی امپریالیستی مخالف است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.39",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "سیاست‌گذاری و تنظیم مقررات گردشگری با اثر انقباضی یا انبساطی از طریق تحلیل اثرات اقتصادی سنجیده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.40",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی عمومی را شامل هدف، محتوا و اثر می‌دانند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.41",
+      "answer": 2,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "در الگوی هفت‌مرحله‌ای گلدنر و ریچی، بررسی و آزمایش راه‌حل‌های پیشنهادی در مرحلهٔ «ایجاد برنامهٔ مقدماتی» جای می‌گیرد؛ گزینه‌های «اجرا» و «تصویب» مراحل بعدی‌اند، اما این انتساب به منبع درسی وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.42",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی راهبردی ابزار خط‌مشی‌گذاری در راستای هدف‌های تعیین‌شده است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.43",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارتقای ظرفیت‌های فرهنگی و اجتماعی جامعه میزبان از ضوابط معمول موافقت‌نامه‌های گردشگری نیست."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.44",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مخفف WTTC برابر شورای جهانی مسافرت و گردشگری است؛ سایر گزینه‌ها نادرست‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.45",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی مشارکتی، توسعه‌محور و پویا می‌تواند منافع ذی‌نفعان را به هم پیوند دهد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.46",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تقاطع مارپیچ سه‌حلقه‌ای، پیشگامی بخش عمومی با هدف نوآوری و تغییر روش‌های کنونی همکاری را تقویت می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.47",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل عقلایی بر بیشینه‌سازی منافع اجتماعی و دستاورد جامعه تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.48",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ماهیت بین‌بخشی گردشگری در کشورهای توسعه‌یافته بر برنامه ملی به جای منطقه‌ای تأکید می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.49",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در فرایند برنامه‌ریزی گردشگری، نگرش‌ها به ترتیب سیاسی، علمی و اجرایی مطرح می‌شوند؛ گزینهٔ ۳ همین ترتیب را دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.50",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "عدم مداخلهٔ دولت در بازاریابی و مدیریت گردشگری سبب اختلال در تعادل میان تقاضا و زیرساخت‌ها می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.51",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "اثر نهایی و غیرمستقیم درآمدهای گردشگری با ضریب تکاثری سنجیده می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.52",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "بر پایهٔ روند تحولی نظریه‌های توسعه، گردشگری به پایدار، جایگزین و انبوه تقسیم می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.53",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "محصولات مرتبط با علایق خاص در چارچوب استراتژی توسعهٔ تولیدات (محصول) برنامه‌ریزی می‌شوند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.54",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "تقسیم برنامه‌ریزی به جامع، تفصیلی و عملیاتی بر اساس حد تفصیل (سطح جزئیات) برنامه است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.55",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "مقایسهٔ عملکرد واقعی با نتایج مطلوب و صورت‌گرفته، وظیفهٔ کنترل و ارزیابی است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.56",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مخفف عوامل خارجی مؤثر بر محیط گردشگری PEST (سیاسی، اقتصادی، اجتماعی و فناوری) است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.57",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد پایدار بر محدودیت‌های رشد تأکید دارد و تفکر بلندمدت را جانشین تفکر کوتاه‌مدت می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.58",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "پلاگ در ۱۹۷۴ بازارها را بر پایهٔ ویژگی‌های شخصیتی به دیگرمحور، روان‌محور و اعتدال‌محور تقسیم کرد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.59",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی دموکراتیک از انواع برنامه‌ریزی مشارکتی است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.60",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی ساختاری در چارچوب نظریهٔ عمومی سیستم‌ها قرار می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.61",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "سطوح مهم تقاضای گردشگری شامل حال، آینده، بالقوه و بالفعل است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.62",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مکتب فرهنگی بدون سلسله‌مراتب مرکزی با پیچیدگی، تنوع و انسجام درونی، ویژگی پسانوگرایی است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.63",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی سیستمی بر متغیرهای درون‌زا و برون‌زا در جریان توسعه و حفاظت محیط طبیعی-انسانی تکیه دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.64",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "این پرسش بین گزینه‌های «جامع» (۱) و «هم‌پیوند» (۳) رقابت دارد و انتساب برنامه‌ریزی هم‌پیوند به سنت برنامه‌های توسعه و عمران شهری و منطقه‌ای از صورت سؤال قابل اثبات نیست؛ پاسخ باید با منبع درسی بازبینی شود."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.65",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوواره‌های برنامه‌ریزی در بستر اجتماعی-فرهنگی و اقتصادی-سیاسی، علاوه بر مدرنیسم، شامل پست‌مدرنیسم و جهانی شدن است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.66",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "میل و موریسون نظام گردشگری را به چهار جزء بازار، بازاریابی، مقصد و سفر تقسیم کرده‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.67",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "فنون مدیریت پروژه‌های بزرگ در برنامه‌ریزی توسعهٔ جهانگردی در دههٔ ۱۹۶۰ شکل گرفت."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.68",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "از دیدگاه اینسکیپ، تحقیق و مطالعهٔ زمینه‌ای جایگاه مهم‌تری در برنامه‌ریزی گردشگری دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.69",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "ادغام سازمان‌های ایرانگردی و جهانگردی و میراث فرهنگی در سال ۱۳۸۳ و در پایان برنامه سوم توسعه (۱۳۷۹ تا ۱۳۸۳) رخ داد؛ گزینه ۳ هم برنامه و هم بازه سال‌ها را درست دارد."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.70",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی میان چند استان همجوار در سطح منطقه‌ای قرار می‌گیرد که بالاتر از سطح استانی است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.13",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "آمار استنباطی با برآورد پارامترهای جامعه و آزمون فرضیه، نتایج نمونه را به جامعه آماری تعمیم می‌دهد؛ گزینه‌های ۱ و ۲ مربوط به آمار توصیفی‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.14",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در پژوهش کمی، مدل تحلیل چارچوب و راهنمای عملی مشاهده و سنجش برای پژوهشگر است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.15",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "ضریب همبستگی شدت و جهت رابطه را نشان می‌دهد و ضریب رگرسیون مقدار و اندازه تأثیر تغییر یک واحد متغیر مستقل را."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.16",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "متغیر آزمون برای بررسی درستی روابط مفروض در فرضیه‌های اصلی و اطمینان از آن‌ها به کار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.17",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "فاصله نمونه‌گیری ۲۵۲۰ تقسیم بر ۴۲۰ برابر ۶ است؛ پس شماره پانزدهم ۲۸ به‌اضافه ۱۰ ضربدر ۶ برابر ۸۸ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.18",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "واریانس صفر گروه B یعنی همه سن‌ها برابر ۶۵ سال است و اختلاف سنی در این گروه وجود ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.19",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "نمره پایگاه اجتماعی از نسبت نظرات مثبت به حداکثر ممکن (۴ نفر دیگر) به دست می‌آید: ۳ تقسیم بر ۴ برابر ۰/۷۵."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.20",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نسبت ضریب همبستگی اول به دوم ۰/۲ تقسیم بر ۰/۸ برابر یک چهارم است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.21",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "با استقلال دو متغیر، واریانس Z برابر ۳ به‌اضافه ۴ ضربدر ۵ می‌شود که ۲۳ است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.22",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "احتمال درست انجام کار مستقل از کارشناس و برابر ۰/۹۸ است؛ با قانون احتمال کل هم ۰/۷ ضربدر ۰/۹۸ به‌اضافه ۰/۳ ضربدر ۰/۹۸ برابر ۰/۹۸ می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.24",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "طبق نامساوی مارکوف، احتمال بیش از ۳۰۰ لیتر حداکثر برابر نسبت میانگین به ۳۰۰ یعنی ۲۵۰ تقسیم بر ۳۰۰ برابر حدود ۰/۸۳ است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.25",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "درصد خطا در مقیاس گاتمن از ۵ تقسیم بر حاصل‌ضرب ۵ سؤال در ۲۰ پاسخگو به دست می‌آید که ۵ درصد است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.26",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "اصل تفکیک سیاست از اداره در طبقه‌بندی سیاسی-اداری و قضایی-اداری بازتاب دارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.27",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مدل چندجریانی کینگدان سه جریان مسئله‌ای، سیاستی و سیاسی وجود دارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.28",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل عقلایی خط‌مشی‌گذاری با بیشینه‌سازی سود و دستاورد اجتماعی تعریف می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.29",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "گروه ذی‌نفوذ و گروه فشار هر دو با هدف اثرگذاری بر فرایند خط‌مشی‌گذاری عمومی برای تأمین منافع خود تعریف شده‌اند و تمییز دقیق آن‌ها به کتاب درسی مرجع وابسته است؛ پاسخ از صورت سؤال قابل حصول نیست."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.30",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکردهای اصلی فرایند تصمیم‌گیری هنجاری (تجویزی) و توصیفی (تبیینی) هستند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.31",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "رویکرد عقلایی تصمیم‌گیری بر منطقی و عقلانی بودن مراحل و عملیات دستورالعمل‌ها تأکید دارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.32",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "این تعریف به اپل‌بای نسبت داده می‌شود که خط‌مشی عمومی را حاصل تصمیمات مراجع مختلف بخش عمومی از جمله دولت، مجلس و قوهٔ قضائیه می‌داند؛ نسبت دادن آن به بوچ‌هولز در متون خط‌مشی‌گذاری رایج نیست."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.33",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "مازمانین و ساباتیر با توجه به شرایط اجرایی و تناسب سازمان مجری با ماهیت خط‌مشی، الگوی اجرای خط‌مشی را ارائه کردند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.34",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "«قانون‌گذاری بهتر» برای ارتقای کیفیت قوانین در سال ۱۹۹۷ در انگلستان مطرح شد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.35",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارزش تولید کالا و خدمات نهایی توسط افراد یک ملیت، تولید ناخالص ملی (GNP) است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.36",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "بنگاه‌ها برای کنترل و هموارسازی زنجیره عرضه از ادغام عمودی، ادغام افقی و اتحادهای استراتژیک بهره می‌گیرند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.37",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "در متون خط‌مشی‌گذاری، تقسیم‌بندی خط‌مشی‌ها بر پایهٔ سادگی و پیچیدگی به تی. جی. لوئیس نسبت داده می‌شود؛ ریموند بوئر طبقه‌بندی متمایزی بر این مبنا ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.38",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "خط‌مشی تلویحی بر پایه روح قانون اساسی، قوانین موضوعه، آداب و سنن و ارزش‌های جامعه عمل می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.39",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "این عبارت به ویلداوسکی نسبت داده می‌شود که ارزیابی را فعالیتی ذاتاً سیاسی می‌داند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.40",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "شناسایی منابع مالی و پشتیبانی از رقابت در فاز عملیاتی تدوین خط‌مشی گردشگری انجام می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.41",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در الگوی بحران، تصمیم‌گیری سریع و متمرکز در اختیار مقام‌های رسمی قرار می‌گیرد و منبع قدرت از اختیار رسمی می‌آید؛ دانش فنی بیشتر مبنای الگوهای عقلایی و فن‌سالارانه است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.42",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل جزئی - تدریجی لیندبلوم در نقد مدل عقلایی تصمیم‌گیری ارائه شد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.43",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ویمر و وینینگ تحلیل خط‌مشی را در ساده‌ترین تعریف، مشاوره‌ای مشتری‌گرا و وابسته به تصمیمات عمومی و ارزش‌های اجتماعی می‌دانند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.44",
+      "answer": 1,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "اینسکیپ با رویکرد تلفیقی و پایدار در برنامه‌ریزی و مدیریت گردشگری از پیشگامان این حوزه شمرده می‌شود، اما سلنگوت و جان لی نیز در همان زمینه سهم دارند و انتساب «پیشگام» به منبع درسی وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.45",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "بنیاد THEMIS سازمان جهانی گردشگری در سال ۱۹۹۸ تأسیس شد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.46",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "ارزیابی خط‌مشی‌های قدیمی و سنجش نتایج آن‌ها در مرحلهٔ تلخیصی انجام می‌شود و تصمیم‌گیری برای مشارکت در تکنولوژی جدید در مرحلهٔ تکوینی جای می‌گیرد؛ گزینهٔ ۳ این دو را جابه‌جا می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.47",
+      "answer": 3,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "بر پایهٔ تقسیم‌بندی تی. جی. لوئیس، خط‌مشی‌های قانونی ـ اداری فعالیت‌ها و اعمال شهروندان را در سطح جامعه تنظیم می‌کنند و گزینهٔ ۱ («انضباطی ـ بازدارنده») معنای مجازات و گزینهٔ ۴ («قانونی ـ سیاسی») مسیر دیگری را دنبال می‌کند؛ این انتساب به منبع درسی وابسته است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.48",
+      "answer": 4,
+      "adjudication_status": "derived_needs_review",
+      "rationale": "پیگرام در آثار خود بر کاربرد رویکرد زیست‌محیطی در برنامه‌ریزی گردشگری تأکید کرده است، اما اینسکیپ و گان نیز از چهره‌های شناخته‌شدهٔ رویکرد زیست‌محیطی‌اند و تمییز آن‌ها نیازمند رجوع به منبع درسی است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.49",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در گونه‌شناسی کوهن، گردشگران اکتشافی و آسان‌گرد که مستقل سفر می‌کنند شناخت عمیق‌تری از فرهنگ جامعهٔ میزبان به دست می‌آورند؛ گردشگران انبوه سازمان‌یافته کمترین شناخت را دارند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.50",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مخفف SICTA برابر طبقه‌بندی بین‌المللی استاندارد فعالیت‌های گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.51",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "الگوواره‌های برنامه‌ریزی توسعه سه دوران فکری مدرنیسم، پست‌مدرنیسم و جهانی شدن را طی کرده‌اند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.52",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی گردشگری در کشورهای در حال توسعه معمولاً بالابه‌پایین است و به تسلط سرمایه خارجی و حاشیه‌رانی مردم محلی می‌انجامد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.53",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "سازمان بین‌المللی هواپیمایی کشوری (ایکائو) مقر آن در مونترآل کانادا است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.54",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نخستین پارک موضوعی مدرن (دیزنی‌لند) در سال ۱۹۵۵ در کالیفرنیا افتتاح شد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.55",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "سطوح تقسیمات کالبدی کشور برای برنامه‌ریزی گردشگری شامل حوزه، مجموعه، منظومه، ناحیه‌ای و منطقه‌ای است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.56",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "شبکه جهانی ژئوپارک‌ها در دستور کار یونسکو قرار دارد و بنیان آن در سال ۱۹۹۸ گذاشته شده است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.57",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مدل میل و موریسون چهار بخش سیستم گردشگری بازارها، سفر، مقصد و بازاریابی است؛ گزینه ۴ به‌جای بازاریابی «مراکز تجاری» آورده و احتمال غلط تایپی وجود دارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.58",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "برنامه‌ریزی راهبردی به همه متغیرهای درون‌زا و برون‌زای مؤثر در توسعه توجه می‌کند."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.59",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "عناصر اصلی طرح‌های استراتژیک گردشگری شامل خط‌مشی‌گذاری، اهداف، چشم‌انداز و برنامه جامع است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.60",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "در مکتب سنتی برنامه‌ریزی، فراغت و مهمان‌نوازی از خصوصیات اصلی بخش گردشگری به شمار می‌رود."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.61",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در تحول فنون برنامه‌ریزی گردشگری، رویکرد توسعه قاعده‌مند از سال ۱۹۸۰ مطرح شد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.62",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "از دیدگاه اینسکیپ، فرایند برنامه‌ریزی مجتمع‌های تفریحی با تعیین اهداف و نوع و اندازه مجتمع آغاز می‌شود."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.63",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "نقشه ادراکی ابزار شناسایی موقعیت رقبا و تمایز مقصد در بازار گردشگری است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.64",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "مدل تخریب خلاق در گردشگری توسط میشل در سال ۱۹۹۸ مطرح شد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.65",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "از دیدگاه ویلیامز حوزه‌های برنامه‌ریزی شامل اقتصادی، اجتماعی - فرهنگی، زیست‌محیطی، کسب‌وکار و بازاریابی و نهادی است؛ گزینهٔ ۲ بخش کسب‌وکار و بازاریابی را نادیده می‌گیرد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.66",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "مخفف PLC برابر چرخه حیات محصول (Product Life Cycle) است."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.67",
+      "answer": 1,
+      "adjudication_status": "derived_verified",
+      "rationale": "نگاه سیستمی و هم‌پیوند گردشگری با طرح‌های توسعه منطقه به رویکرد یکپارچه در برنامه‌ریزی گردشگری اشاره دارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.68",
+      "answer": 4,
+      "adjudication_status": "derived_verified",
+      "rationale": "نظریه جوهری به موضوع و محتوای برنامه‌ریزی می‌پردازد، در مقابل نظریه رویه‌ای که به روش و فرایند توجه دارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.69",
+      "answer": 3,
+      "adjudication_status": "derived_verified",
+      "rationale": "عقلانیت ارتباطی در برنامه‌ریزی توسط یورگن هابرماس مطرح شد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.70",
+      "answer": 2,
+      "adjudication_status": "derived_verified",
+      "rationale": "در نظریه نهادگرا، اقتصاد مجموعه‌ای از کنش‌های جمعی است که فرد در آن به زمان و مکان وابسته است."
+    }
+  ],
+  "unresolved": [
+    {
+      "question_id": "q.phd2170.1396.134F.17",
+      "reason": "adjudicated_unresolved",
+      "note": "هیچ‌یک از گزینه‌ها یعنی توصیفی، پس‌رویدادی، مقطعی و موردی ماهیت آینده‌نگر ندارند و طرح آزمایشی یا پیگیری آینده‌نگر که تعریف استاندارد پژوهش آینده‌نگر است در میان گزینه‌ها نیامده. پس صورت سؤال معیوب است و پاسخ درست در گزینه‌ها وجود ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.7",
+      "reason": "escalated_or_defective"
+    },
+    {
+      "question_id": "q.phd2170.1397.134E.14",
+      "reason": "adjudicated_unresolved",
+      "note": "شکل ناحیهٔ رد که در صورت سؤال به آن ارجاع شده در متن موجود نیست و بدون دیدن آن نمی‌توان یک‌طرفه یا دوطرفه بودن و جهت آزمون را تشخیص داد. بنابراین نوع فرض صفر قابل تعیین نیست و انتخاب گزینه ممکن نیست."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.4",
+      "reason": "adjudicated_unresolved",
+      "note": "با انحراف معیار ۸ نمرهٔ استاندارد ۱− و احتمال حدود ۰/۱۶ به دست می‌آید که در هیچ گزینه‌ای نیست؛ پس پاسخ صحیح در میان گزینه‌ها وجود ندارد و سؤال معیوب است."
+    },
+    {
+      "question_id": "q.phd2170.1398.533A.13",
+      "reason": "adjudicated_unresolved",
+      "note": "علامت همبستگی پس از تبدیل برابر حاصل‌ضرب علامت دو شیب است؛ هم گزینهٔ ۱ و هم گزینهٔ ۲ ضرب منفی می‌دهند و به r منفی می‌انجامند، پس سؤال دو پاسخ درست و گزینهٔ یکتا ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.5",
+      "reason": "adjudicated_unresolved",
+      "note": "هر فاصله‌ای که مقدار ۱۴۳ را در بر نگیرد به رد فرض صفر می‌انجامد؛ هم گزینهٔ ۳ (۱۳۵ تا ۱۴۱) و هم گزینهٔ ۴ (۱۲۲ تا ۱۲۸) این شرط را دارند، پس سؤال دو پاسخ درست دارد."
+    },
+    {
+      "question_id": "q.phd2170.1399.133E.12",
+      "reason": "adjudicated_unresolved",
+      "note": "با فرمول η²=(F×df₁)/(F×df₁+df₂) مقدار ۹/(۹+۱۸)=۰٫۳۳ به دست می‌آید که در گزینه‌ها نیست. گزینهٔ ۰٫۲۵ فقط با df₁=۲ حاصل می‌شود و ۰٫۶۶ از فرمول نادرستی چون ۱−۱/F می‌آید؛ بنابراین گزینهٔ درست وجود ندارد و سؤال معیوب است."
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.21",
+      "reason": "escalated_or_defective"
+    },
+    {
+      "question_id": "q.phd2170.1400.333A.24",
+      "reason": "escalated_or_defective"
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.17",
+      "reason": "adjudicated_unresolved",
+      "note": "احتمال قرمز شدن توپ برابر ۳/۸×۵/۱۰ به‌اضافهٔ ۵/۸×۴/۱۰ یعنی ۳۵/۸۰ است که با ۷/۱۶ برابر است؛ پس گزینه‌های ۲ و ۳ هر دو درست‌اند و سؤال پاسخ یکتا ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1402.333F.25",
+      "reason": "adjudicated_unresolved",
+      "note": "با داده‌های مسئله مجموع مربعات خطا برابر ۲۰۹۲−۷×۸۰−۲×۸۲۰=−۱۰۸ می‌شود که منفی و ناممکن است؛ پس داده‌ها ناسازگارند و پاسخ درستی از میان گزینه‌ها به دست نمی‌آید."
+    },
+    {
+      "question_id": "q.phd2170.1403.623C.16",
+      "reason": "adjudicated_unresolved",
+      "note": "با توزیع داده‌شده E(X)=۳/۴ و E(X²)=۵/۴ است و امید ریاضی عبارت برابر ۱۳/۴ (۳٫۲۵) می‌شود که در گزینه‌ها (۱، ۲، ۴، ۳) وجود ندارد؛ بنابراین صورت سؤال با گزینه‌ها ناسازگار است."
+    },
+    {
+      "question_id": "q.phd2170.1404.823A.23",
+      "reason": "adjudicated_unresolved",
+      "note": "با داده‌های مسئله P(A'∪B) = ۰٫۴۴ + ۰٫۴۲ − ۰٫۲۰ = ۰٫۶۶ می‌شود که در گزینه‌ها نیست؛ پس پاسخ درست در میان گزینه‌ها وجود ندارد و انتخاب گزینهٔ ۰٫۶۲ پشتوانه‌ای ندارد."
+    },
+    {
+      "question_id": "q.phd2170.1405.623A.23",
+      "reason": "escalated_or_defective"
+    }
+  ]
+}
