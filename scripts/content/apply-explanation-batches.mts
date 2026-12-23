@@ -171,6 +171,8 @@ const pending: { batchId: string; row: DraftRow; text: string }[] = [];
  * اعمال batch مشخص با آرگومان انجام می‌شود و پوشهٔ خالی باید دیده شود.
  */
 const skippedUnfinished: string[] = [];
+/** ردیف‌های در انتظار تصمیم مالک که از اعمال و drift کنار گذاشته می‌شوند. */
+const escalatedRows: string[] = [];
 
 const batchDirs = existsSync(EXPLANATION_ROOT)
   ? readdirSync(EXPLANATION_ROOT, { withFileTypes: true })
@@ -213,6 +215,33 @@ for (const batchId of batchDirs) {
     }
     errors.push(`${batchId}: draft خالی است.`);
   }
+  /**
+   * ردیف‌های ارجاع‌شده به تصمیم مالک (escalations.json همان batch) تا تعیین
+   * تکلیف مالک نه اعمال می‌شوند و نه در `--check` drift حساب می‌شوند؛ پیش‌نویس
+   * این ردیف‌ها ممکن است عمداً با کلید فعلی بانک هم‌خوان نباشد.
+   */
+  const escalationIds = new Set<string>();
+  const escalationPath = join(draftDir, 'escalations.json');
+  if (existsSync(escalationPath)) {
+    try {
+      const doc = JSON.parse(readFileSync(escalationPath, 'utf8')) as unknown;
+      const addId = (value: unknown) => {
+        if (typeof value === 'string' && value.trim()) escalationIds.add(value.trim());
+        else if (value && typeof value === 'object' && typeof (value as { id?: unknown }).id === 'string') {
+          escalationIds.add((value as { id: string }).id);
+        }
+      };
+      if (Array.isArray(doc)) doc.forEach(addId);
+      else if (doc && typeof doc === 'object') {
+        for (const key of ['escalations', 'items', 'escalatedIds', 'escalated']) {
+          const value = (doc as Record<string, unknown>)[key];
+          if (Array.isArray(value)) value.forEach(addId);
+        }
+      }
+    } catch {
+      // فایل شکسته در گیت همان batch دیده می‌شود؛ اینجا نادیده گرفته می‌شود.
+    }
+  }
   const seen = new Set<string>();
   for (const [index, line] of lines.entries()) {
     const where = `${batchId}:${index + 1}`;
@@ -228,6 +257,10 @@ for (const batchId of batchDirs) {
       continue;
     }
     seen.add(row.id);
+    if (escalationIds.has(row.id)) {
+      escalatedRows.push(`${batchId}: ${row.id}`);
+      continue;
+    }
     const bank = bankRows.get(row.id);
     if (!bank) {
       errors.push(`${where}: ${row.id} در بانک نیست.`);
@@ -297,10 +330,23 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
+/**
+ * یک شناسه ممکن است در چند batch (نسخهٔ قدیمی و بازنویسی بعدی) آمده باشد؛
+ * متن نهایی بانک از آخرین batchی است که اعمال شده. در `--check` ردیف قدیمی
+ * زمانی drift است که هیچ batch دیگری متن فعلی بانک را بازتولید نکند.
+ */
+const candidateTextsById = new Map<string, string[]>();
+for (const { row, text } of pending) {
+  const list = candidateTextsById.get(row.id) ?? [];
+  list.push(text);
+  candidateTextsById.set(row.id, list);
+}
 const drift: string[] = [];
 for (const { batchId, row, text } of pending) {
   const bank = bankRows.get(row.id)!;
-  if (bank.row.explanation !== text) drift.push(`${batchId}: ${row.id}`);
+  if (bank.row.explanation === text) continue;
+  const superseded = (candidateTextsById.get(row.id) ?? []).some((other) => other === bank.row.explanation);
+  if (!superseded) drift.push(`${batchId}: ${row.id}`);
 }
 if (checkOnly) {
   if (drift.length > 0) {
@@ -317,6 +363,11 @@ if (checkOnly) {
   if (skippedUnfinished.length > 0) {
     console.log(
       `SKIP: ${skippedUnfinished.length} پوشهٔ ناتمام بدون draft در --check رد شد: ${skippedUnfinished.join(', ')}`,
+    );
+  }
+  if (escalatedRows.length > 0) {
+    console.log(
+      `ESCALATED: ${escalatedRows.length} ردیف در انتظار تصمیم مالک از بررسی کنار گذاشته شد: ${escalatedRows.join(', ')}`,
     );
   }
   process.exit(0);
