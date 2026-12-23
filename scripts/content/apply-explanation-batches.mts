@@ -385,11 +385,26 @@ const previous = existsSync(LEDGER) ? readJson<{ batches?: Record<string, unknow
 const batches = previous.batches ?? {};
 for (const batchId of new Set(pending.map((item) => item.batchId))) {
   const rows = pending.filter((item) => item.batchId === batchId);
+  /**
+   * یک پوشهٔ batch ممکن است در موج‌های بعدی با slice تازه بازنویسی شود؛
+   * ردیف‌های slice قبلی که پیش‌تر اعمال شده‌اند نباید از دفتر حذف شوند.
+   * شناسه‌های قبلی حفظ می‌شوند و slice تازه فقط به آن‌ها افزوده می‌شود.
+   */
+  const previousEntry = batches[batchId] as
+    | { appliedAt?: string; count?: number; ids?: string[]; verified?: number }
+    | undefined;
+  const previousIds = Array.isArray(previousEntry?.ids) ? previousEntry.ids : [];
+  const newIds = rows.map((item) => item.row.id);
+  const newIdSet = new Set(newIds);
+  const keptIds = previousIds.filter((id) => !newIdSet.has(id));
+  const keptVerified =
+    previousEntry && previousEntry.verified === previousEntry.count ? keptIds.length : 0;
+  const mergedIds = [...keptIds, ...newIds];
   batches[batchId] = {
     appliedAt: new Date().toISOString(),
-    count: rows.length,
-    ids: rows.map((item) => item.row.id),
-    verified: rows.filter((item) => item.row.verified).length,
+    count: mergedIds.length,
+    ids: mergedIds,
+    verified: keptVerified + rows.filter((item) => item.row.verified).length,
   };
 }
 writeFileSync(LEDGER, `${JSON.stringify({ schema: 'applied-explanations-v1', batches }, null, 2)}\n`);

@@ -1,0 +1,482 @@
+{
+  "schema": "explanation-ledger-recovery-v1",
+  "generatedAt": "2026-12-23T22:11:11.146Z",
+  "reason": "بازنویسی draft.jsonl در sliceهای بعدی همان batch باعث حذف شناسه‌های slice قبلی از applied.json شده بود؛ شناسه‌ها از تاریخ git و ردیف‌های تأییدشده‌ای که متن بانک را عیناً بازتولید می‌کنند بازگردانی شدند.",
+  "totalRestored": 635,
+  "verifiedRestored": 620,
+  "unverifiedRestored": 15,
+  "excludedMismatch": [
+    {
+      "id": "q.k1391.244",
+      "batch": "exp-2026-12-14-governmental_accounting-01a"
+    },
+    {
+      "id": "q.k1392.258",
+      "batch": "exp-2026-12-14-governmental_accounting-02a"
+    },
+    {
+      "id": "q.k1393.120",
+      "batch": "exp-2026-12-14-governmental_accounting-02a"
+    }
+  ],
+  "batches": [
+    {
+      "batch": "exp-2026-12-14-operations_research-01a",
+      "rev": "6e33dec8",
+      "restored": 4,
+      "verified": 4
+    },
+    {
+      "batch": "exp-2026-12-14-accounting-03a",
+      "rev": "c5fc4b1d",
+      "restored": 1,
+      "verified": 1
+    },
+    {
+      "batch": "exp-2026-12-14-governmental_accounting-01a",
+      "rev": "c5fc4b1d",
+      "restored": 1,
+      "verified": 1
+    },
+    {
+      "batch": "exp-2026-12-14-operations_research-03a",
+      "rev": "1f20f596",
+      "restored": 1,
+      "verified": 1
+    },
+    {
+      "batch": "exp-2026-12-14-economics-03a",
+      "rev": "96127747",
+      "restored": 10,
+      "verified": 10
+    },
+    {
+      "batch": "exp-2026-12-14-financial_management-04a",
+      "rev": "96127747",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-operations_research-04a",
+      "rev": "96127747",
+      "restored": 2,
+      "verified": 2
+    },
+    {
+      "batch": "exp-2026-12-14-accounting-06a",
+      "rev": "ca40a64a",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-economics-04a",
+      "rev": "ca40a64a",
+      "restored": 6,
+      "verified": 6
+    },
+    {
+      "batch": "exp-2026-12-14-financial_management-05a",
+      "rev": "ca40a64a",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-operations_research-05a",
+      "rev": "ca40a64a",
+      "restored": 3,
+      "verified": 3
+    },
+    {
+      "batch": "exp-2026-12-14-accounting-07a",
+      "rev": "73af47be",
+      "restored": 9,
+      "verified": 9
+    },
+    {
+      "batch": "exp-2026-12-14-economics-05a",
+      "rev": "73af47be",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-financial_management-06a",
+      "rev": "73af47be",
+      "restored": 10,
+      "verified": 10
+    },
+    {
+      "batch": "exp-2026-12-14-operations_research-06a",
+      "rev": "73af47be",
+      "restored": 5,
+      "verified": 5
+    },
+    {
+      "batch": "exp-2026-12-14-accounting-08a",
+      "rev": "cf63e119",
+      "restored": 11,
+      "verified": 11
+    },
+    {
+      "batch": "exp-2026-12-14-economics-06a",
+      "rev": "cf63e119",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-financial_management-07a",
+      "rev": "cf63e119",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-operations_research-07a",
+      "rev": "cf63e119",
+      "restored": 4,
+      "verified": 4
+    },
+    {
+      "batch": "exp-2026-12-14-accounting-09a",
+      "rev": "a07a0607",
+      "restored": 9,
+      "verified": 9
+    },
+    {
+      "batch": "exp-2026-12-14-economics-07a",
+      "rev": "a07a0607",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-financial_management-08a",
+      "rev": "a07a0607",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-operations_research-08a",
+      "rev": "a07a0607",
+      "restored": 5,
+      "verified": 5
+    },
+    {
+      "batch": "exp-2026-12-14-operations_research-09a",
+      "rev": "3ebbc41d",
+      "restored": 7,
+      "verified": 7
+    },
+    {
+      "batch": "exp-2026-12-14-production-01a",
+      "rev": "3ebbc41d",
+      "restored": 5,
+      "verified": 5
+    },
+    {
+      "batch": "exp-2026-12-14-publishing-01a",
+      "rev": "1d430b03",
+      "restored": 10,
+      "verified": 10
+    },
+    {
+      "batch": "exp-2026-12-14-production-04a",
+      "rev": "8ccb862a",
+      "restored": 8,
+      "verified": 8
+    },
+    {
+      "batch": "exp-2026-12-14-publishing-02a",
+      "rev": "8ccb862a",
+      "restored": 3,
+      "verified": 3
+    },
+    {
+      "batch": "exp-2026-12-14-transportation-02a",
+      "rev": "8ccb862a",
+      "restored": 1,
+      "verified": 1
+    },
+    {
+      "batch": "exp-2026-12-14-production-05a",
+      "rev": "00e9a4d9",
+      "restored": 9,
+      "verified": 9
+    },
+    {
+      "batch": "exp-2026-12-14-publishing-03a",
+      "rev": "00e9a4d9",
+      "restored": 5,
+      "verified": 5
+    },
+    {
+      "batch": "exp-2026-12-14-transportation-03a",
+      "rev": "00e9a4d9",
+      "restored": 10,
+      "verified": 10
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-03a",
+      "rev": "33cc70de",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-production-06a",
+      "rev": "33cc70de",
+      "restored": 10,
+      "verified": 10
+    },
+    {
+      "batch": "exp-2026-12-14-transportation-04a",
+      "rev": "33cc70de",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-04a",
+      "rev": "42d926c7",
+      "restored": 9,
+      "verified": 9
+    },
+    {
+      "batch": "exp-2026-12-14-production-07a",
+      "rev": "42d926c7",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-public_finance-08a",
+      "rev": "42d926c7",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-transportation-05a",
+      "rev": "42d926c7",
+      "restored": 11,
+      "verified": 11
+    },
+    {
+      "batch": "exp-2026-12-14-investment_risk-09a",
+      "rev": "d5272a13",
+      "restored": 8,
+      "verified": 8
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-05a",
+      "rev": "d5272a13",
+      "restored": 8,
+      "verified": 8
+    },
+    {
+      "batch": "exp-2026-12-14-production-08a",
+      "rev": "d5272a13",
+      "restored": 10,
+      "verified": 10
+    },
+    {
+      "batch": "exp-2026-12-14-transportation-06a",
+      "rev": "d5272a13",
+      "restored": 3,
+      "verified": 3
+    },
+    {
+      "batch": "exp-2026-12-14-governmental_accounting-02a",
+      "rev": "1d4e9a11",
+      "restored": 2,
+      "verified": 2
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-06a",
+      "rev": "1d4e9a11",
+      "restored": 9,
+      "verified": 9
+    },
+    {
+      "batch": "exp-2026-12-14-production-09a",
+      "rev": "1d4e9a11",
+      "restored": 11,
+      "verified": 11
+    },
+    {
+      "batch": "exp-2026-12-14-transportation-07a",
+      "rev": "1d4e9a11",
+      "restored": 11,
+      "verified": 11
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-07a",
+      "rev": "4abccddd",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-08a",
+      "rev": "4abccddd",
+      "restored": 4,
+      "verified": 4
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-09a",
+      "rev": "4abccddd",
+      "restored": 2,
+      "verified": 2
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-09b",
+      "rev": "8fdb328e",
+      "restored": 2,
+      "verified": 2
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-12a",
+      "rev": "8fdb328e",
+      "restored": 8,
+      "verified": 8
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-13a",
+      "rev": "34ea3801",
+      "restored": 7,
+      "verified": 7
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-14a",
+      "rev": "34ea3801",
+      "restored": 8,
+      "verified": 8
+    },
+    {
+      "batch": "exp-2026-12-14-human_resources-03a",
+      "rev": "34ea3801",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-management_theories-08a",
+      "rev": "34ea3801",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-marketing-09a",
+      "rev": "34ea3801",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-business_transportation-13b",
+      "rev": "878b5a7c",
+      "restored": 1,
+      "verified": 1
+    },
+    {
+      "batch": "exp-2026-12-14-english-07a",
+      "rev": "878b5a7c",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-management_theories-09a",
+      "rev": "878b5a7c",
+      "restored": 11,
+      "verified": 11
+    },
+    {
+      "batch": "exp-2026-12-14-marketing-10a",
+      "rev": "878b5a7c",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-english-08a",
+      "rev": "31527a0e",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-human_resources-05a",
+      "rev": "31527a0e",
+      "restored": 11,
+      "verified": 11
+    },
+    {
+      "batch": "exp-2026-12-14-management_theories-10a",
+      "rev": "31527a0e",
+      "restored": 1,
+      "verified": 1
+    },
+    {
+      "batch": "exp-2026-12-14-marketing-11a",
+      "rev": "31527a0e",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-english-09a",
+      "rev": "622caffb",
+      "restored": 3,
+      "verified": 3
+    },
+    {
+      "batch": "exp-2026-12-14-human_resources-06a",
+      "rev": "622caffb",
+      "restored": 11,
+      "verified": 11
+    },
+    {
+      "batch": "exp-2026-12-14-management_theories-11a",
+      "rev": "622caffb",
+      "restored": 4,
+      "verified": 4
+    },
+    {
+      "batch": "exp-2026-12-14-marketing-12a",
+      "rev": "622caffb",
+      "restored": 12,
+      "verified": 12
+    },
+    {
+      "batch": "exp-2026-12-14-english-10a",
+      "rev": "efcab9e3",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-human_resources-07a",
+      "rev": "efcab9e3",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-marketing-13a",
+      "rev": "efcab9e3",
+      "restored": 13,
+      "verified": 13
+    },
+    {
+      "batch": "exp-2026-12-14-english-13a",
+      "rev": "780899e5",
+      "restored": 4,
+      "verified": 4
+    },
+    {
+      "batch": "exp-2026-12-14-accounting-04a",
+      "rev": "42902fee",
+      "restored": 2,
+      "verified": 2
+    },
+    {
+      "batch": "exp-2026-12-14-entrepreneurship-03a",
+      "rev": "5559d276",
+      "restored": 7,
+      "verified": 7
+    },
+    {
+      "batch": "exp-2026-12-12-math-stats-01",
+      "rev": "9cd25950",
+      "restored": 15,
+      "verified": 0,
+      "note": "historical unverified slice (verified=0)"
+    }
+  ],
+  "note": "ردیف q.k1404.176 پس از افزودن یادداشت بازداوری (که ابزار اعمال برای شناسه‌های داوری‌شده به انتهای متن می‌افزاید) عیناً متن بانک را بازتولید کرد و بازگردانی شد."
+}
