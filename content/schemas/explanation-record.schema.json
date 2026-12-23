@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ael.local/schemas/explanation-record.schema.json",
+  "title": "AEL Question Explanation & Retrieval Provenance Record",
+  "description": "Stage 2 contract (question-explanation-architect). Captures epistemic answer status separate from official keys, per-distractor rationales, retrieval provenance, and 7-part Persian structure. Additive staging schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "explanation_id",
+    "question_id",
+    "question_version",
+    "status",
+    "adjudication_status",
+    "language",
+    "final_answer",
+    "short_rationale",
+    "question_interpretation",
+    "concept_explanation",
+    "reasoning_steps",
+    "option_rationales",
+    "exam_takeaway",
+    "sources",
+    "rights_status",
+    "review",
+    "version"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "explanation_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$"
+    },
+    "question_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$"
+    },
+    "question_version": { "type": "integer", "minimum": 1 },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "candidate", "pending_review", "approved", "published", "quarantined", "superseded"]
+    },
+    "adjudication_status": {
+      "type": "string",
+      "enum": [
+        "official",
+        "independently_verified",
+        "derived_verified",
+        "derived_needs_review",
+        "provisional",
+        "disputed",
+        "ambiguous_item",
+        "no_correct_option",
+        "multi_answer",
+        "question_defective",
+        "unresolved_after_research"
+      ]
+    },
+    "depth_profile": {
+      "type": "string",
+      "enum": ["concise", "standard", "deep"],
+      "default": "standard"
+    },
+    "language": { "const": "fa" },
+    "final_answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["option_id", "basis", "official_key_status"],
+      "properties": {
+        "option_id": { "type": ["string", "integer", "null"] },
+        "basis": {
+          "type": "string",
+          "enum": ["official_key", "independent_verification", "provisional_analysis", "unresolved"]
+        },
+        "official_key_status": {
+          "type": "string",
+          "enum": ["missing", "unverified", "verified", "invalid", "disputed", "matched", "conflicted"]
+        }
+      }
+    },
+    "short_rationale": { "type": "string", "minLength": 1 },
+    "question_interpretation": { "type": "string", "minLength": 1 },
+    "concept_explanation": { "type": "string", "minLength": 1 },
+    "reasoning_steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["step", "claim", "evidence_refs"],
+        "properties": {
+          "step": { "type": "integer", "minimum": 1 },
+          "claim": { "type": "string", "minLength": 1 },
+          "evidence_refs": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "option_rationales": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["option_id", "classification", "rationale"],
+        "properties": {
+          "option_id": { "type": ["string", "integer"] },
+          "classification": {
+            "type": "string",
+            "enum": ["supported", "contradicted", "partially_true", "irrelevant", "ambiguous", "unresolved"]
+          },
+          "rationale": { "type": "string", "minLength": 1 },
+          "misconception": { "type": ["string", "null"] },
+          "evidence_refs": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "exam_takeaway": { "type": "string", "minLength": 1 },
+    "assumptions": { "type": "array", "items": { "type": "string" } },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source_id", "title", "evidence_tier"],
+        "properties": {
+          "source_id": { "type": "string", "minLength": 1 },
+          "title": { "type": "string", "minLength": 1 },
+          "locator": { "type": ["string", "null"] },
+          "url": { "type": ["string", "null"] },
+          "evidence_tier": { "type": "string", "enum": ["S0", "S1", "S2", "S3", "S4", "S5"] }
+        }
+      }
+    },
+    "retrieval_trace": {
+      "type": ["object", "null"],
+      "properties": {
+        "retrieval_run_id": { "type": "string", "minLength": 1 },
+        "content_fingerprint": { "type": "string", "minLength": 8 },
+        "semantic_equivalence_verified": { "type": "boolean" },
+        "reused_from_explanation_id": { "type": ["string", "null"] }
+      }
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"]
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewer_role"],
+      "properties": {
+        "status": { "type": "string", "enum": ["pending", "passed", "needs_revision", "rejected"] },
+        "reviewer_role": { "type": ["string", "null"] },
+        "score_14": { "type": ["number", "null"], "minimum": 0, "maximum": 14 }
+      }
+    },
+    "version": { "type": "integer", "minimum": 1 }
+  }
+}

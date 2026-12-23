@@ -18,6 +18,7 @@
     "bot": "node scripts/qa/telegram-bot-service.mjs",
     "build:worker": "npm run --prefix apps/worker build",
     "validate:content": "node scripts/content/validate-content.mjs --all",
+    "validate:pipeline": "node scripts/content/validate-pipeline-skills.mjs",
     "audit:question-review-queue": "node --import tsx scripts/content/export-question-review-queue.mts",
     "export:flashcards": "node --import tsx scripts/content/export-flashcards-bank.mts",
     "build:course-taxonomy": "node --import tsx scripts/content/build-course-taxonomy.mts",

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ael.local/schemas/exam-occurrence.schema.json",
+  "title": "AEL Exam Occurrence & Canonical Deduplication Record",
+  "description": "Stage 1 contract (exam-knowledge-flashcard-architect). Separates canonical question identity from distinct exam occurrence history. Additive staging schema — does not alter locked AEL Pack members.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "occurrence_id",
+    "canonical_question_id",
+    "source_id",
+    "exam_year",
+    "booklet_code",
+    "printed_question_number",
+    "match_disposition",
+    "verification_status",
+    "answer_key_status",
+    "rights_status"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "occurrence_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$",
+      "description": "Stable unique identifier for one exam administration appearance."
+    },
+    "canonical_question_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$",
+      "description": "Stable identifier of the canonical question item."
+    },
+    "canonical_question_version": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$",
+      "description": "Authoritative exam booklet or source registry ID."
+    },
+    "exam_level": {
+      "type": "string",
+      "enum": ["master", "doctorate"]
+    },
+    "field_code": { "type": "string", "minLength": 1 },
+    "course_id": { "type": "string", "minLength": 1 },
+    "exam_year": {
+      "type": ["integer", "string"],
+      "description": "Solar Hijri exam year (1300-1500) or 'MISSING_DATA' when unavailable. Never use 0 for missing.",
+      "oneOf": [
+        { "type": "integer", "minimum": 1300, "maximum": 1500 },
+        { "const": "MISSING_DATA" }
+      ]
+    },
+    "booklet_code": { "type": "string", "minLength": 1 },
+    "printed_question_number": { "type": "integer", "minimum": 1 },
+    "page": { "type": ["integer", "null"], "minimum": 1 },
+    "locator": { "type": ["string", "null"] },
+    "match_disposition": {
+      "type": "string",
+      "enum": [
+        "canonical_first_seen",
+        "exact_duplicate",
+        "format_variant",
+        "content_variant",
+        "related_concept",
+        "distinct_question"
+      ]
+    },
+    "content_fingerprint": { "type": ["string", "null"], "minLength": 8 },
+    "similarity_score": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+    "verification_status": {
+      "type": "string",
+      "enum": ["unverified", "verified", "quarantined"]
+    },
+    "answer_key_status": {
+      "type": "string",
+      "enum": ["missing", "unverified", "verified", "invalid", "disputed"],
+      "description": "Aligned with QUESTION_KEY_STATUSES in packages/contracts/src/index.ts."
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"],
+      "description": "Independent from academic correctness; governs distribution."
+    },
+    "review_required": { "type": "boolean", "default": true },
+    "audit_event_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    }
+  }
+}

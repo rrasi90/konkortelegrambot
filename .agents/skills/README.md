@@ -24,6 +24,21 @@
 
 ---
 
+## ۱.۱. مهارت‌های معماری پایپ‌لاین چهارمرحله‌ای (`skills/`)
+
+این چهار مهارت معماری، سطح بالاتری از مهارت‌های اجرایی زیر `.agents/skills/` را مدیریت می‌کنند و زنجیرهٔ تولید محتوای AEL را از ورودی آزمون تا خروجی صوتی چندصدا به هم متصل می‌سازند:
+
+| مرحله | مهارت (`skills/`) | اسکیمای قرارداد (`content/schemas/`) | محدودهٔ مالکیت و مرز با `.agents/skills/` |
+|---|---|---|---|
+| ۱ | `exam-knowledge-flashcard-architect` | `exam-occurrence.schema.json` | جذب منبع، هویت کانونیکال سؤال، حذف تکرار با حفظ کامل رخدادهای آزمون، تاکسونومی، آمار تکرار، فلش‌کارت و پروندهٔ علمی مبحث |
+| ۲ | `question-explanation-architect` | `explanation-record.schema.json` | بازیابی پیش از نگارش، هم‌ارزی معنایی، داوری معرفتی مستقل از کلید رسمی و توضیح فارسی ساختاریافته (هماهنگ با `question-source-research`، `answer-adjudication`، `explanation-authoring` و `question-content-quality-control`) |
+| ۳ | `scientific-storytelling-architect` | `story.schema.json` | طراحی کتابچهٔ داستان، نگاشت سرفصل و هدف یادگیری، گیت تناسب روایت، دفتر ادعاها و تحویل متن مرجع (`reference_text`) به مرحلهٔ صدا |
+| ۴ | `persian-multivoice-audio-producer` | `audio-metadata.schema.json` | آماده‌سازی متن فارسی برای TTS، بنچمارک موتور، انتخاب صداپیشه و رضایت‌نامه، رندر، هم‌ترازی متن و صدا و کنترل کیفیت نهایی |
+
+> کنترل خودکار یکپارچگی مهارت‌ها، مراجع، فایل‌های `evals/evals.json` و اسکیماهای JSON با دستور `npm run validate:pipeline` انجام می‌شود.
+
+---
+
 ## ۲. نقشهٔ مهارت‌ها بر پایهٔ بخش‌های پروژه (Skill Matrix)
 
 | حوزه / مسیر | مهارت مخزن (`.agents/skills/`) | مهارت سیستم (`~/.gemini/config/skills/`) | پلاگین Marketplace |

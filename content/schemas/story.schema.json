@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ael.local/schemas/story.schema.json",
+  "title": "AEL Educational Story & Episode Handoff Record",
+  "description": "Stage 3 contract (scientific-storytelling-architect). Links approved dossiers, learning objectives, narrative suitability gates, claim ledgers, and canonical reference_text to TTS handoff. Compatible with stories.jsonl.gz Pack slot.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "story_id",
+    "episode_id",
+    "version",
+    "course_id",
+    "title",
+    "language",
+    "suitability_gate",
+    "learning_objectives",
+    "scenes",
+    "claim_ledger",
+    "reference_text",
+    "reference_text_sha256",
+    "rights_status",
+    "review_status"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "story_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$" },
+    "episode_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$" },
+    "version": { "type": "integer", "minimum": 1 },
+    "course_id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "synopsis": { "type": "string" },
+    "language": { "const": "fa" },
+    "story_bible_ref": { "type": ["string", "null"] },
+    "suitability_gate": {
+      "type": "string",
+      "enum": ["STORY_CORE", "STORY_CONTEXT", "DIRECT_INSTRUCTION", "HYBRID", "NOT_SUITABLE"]
+    },
+    "learning_objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["objective_id", "action_verb", "source_version"],
+        "properties": {
+          "objective_id": { "type": "string", "minLength": 1 },
+          "action_verb": {
+            "type": "string",
+            "enum": ["define", "distinguish", "explain", "calculate", "apply", "critique", "transfer"]
+          },
+          "source_version": { "type": "string", "minLength": 1 },
+          "related_question_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "related_flashcard_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["scene_id", "order", "purpose", "characters", "claim_ids"],
+        "properties": {
+          "scene_id": { "type": "string", "minLength": 1 },
+          "order": { "type": "integer", "minimum": 1 },
+          "purpose": { "type": "string", "minLength": 1 },
+          "characters": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "claim_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "explicit_teaching_summary": { "type": ["string", "null"] },
+          "retrieval_prompt": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "claim_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim_id", "text", "classification", "source_refs", "rights_status"],
+        "properties": {
+          "claim_id": { "type": "string", "minLength": 1 },
+          "text": { "type": "string", "minLength": 1 },
+          "classification": {
+            "type": "string",
+            "enum": [
+              "verified_fact",
+              "attributed_interpretation",
+              "fictional_scenario",
+              "composite_case",
+              "analogy",
+              "disputed_open"
+            ]
+          },
+          "source_refs": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "rights_status": {
+            "type": "string",
+            "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"]
+          }
+        }
+      }
+    },
+    "reference_text": { "type": "string", "minLength": 1 },
+    "reference_text_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "tts_text_sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+    "rights_status": {
+      "type": "string",
+      "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "IN_REVIEW",
+        "APPROVED_CANDIDATE",
+        "PUBLISHED",
+        "BLOCKED_SCIENCE",
+        "BLOCKED_RIGHTS",
+        "BLOCKED_SCHEMA",
+        "NEEDS_SME_REVIEW",
+        "REJECTED"
+      ]
+    }
+  }
+}

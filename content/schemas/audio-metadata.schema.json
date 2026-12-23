@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ael.local/schemas/audio-metadata.schema.json",
+  "title": "AEL Persian Multi-Voice Audio Production Metadata",
+  "description": "Stage 4 contract (persian-multivoice-audio-producer). Tracks canonical reference_text vs derived tts_text hashes, immutable engine/model/voice revisions, consent and rights clearance, alignment markers, and QC verdicts. Audio binaries stay outside Git and AEL Pack.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "audio_id",
+    "job_id",
+    "episode_id",
+    "episode_version",
+    "reference_text_sha256",
+    "tts_text_sha256",
+    "engine",
+    "speaker_map",
+    "rights_clearance",
+    "qc_report",
+    "publication_status"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "audio_id": {
+      "type": "string",
+      "pattern": "^audio_[a-z0-9][a-z0-9._-]{1,120}$"
+    },
+    "job_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$" },
+    "episode_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$" },
+    "episode_version": { "type": "integer", "minimum": 1 },
+    "reference_text_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "tts_text_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "pronunciation_lexicon_version": { "type": ["string", "null"] },
+    "engine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider", "model_id", "revision", "license_status"],
+      "properties": {
+        "provider": { "type": "string", "minLength": 1 },
+        "model_id": { "type": "string", "minLength": 1 },
+        "revision": { "type": "string", "minLength": 1 },
+        "license_status": {
+          "type": "string",
+          "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"]
+        }
+      }
+    },
+    "speaker_map": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["speaker_id", "voice_profile_id", "source_category", "consent_status"],
+        "properties": {
+          "speaker_id": { "type": "string", "minLength": 1 },
+          "character_id": { "type": ["string", "null"] },
+          "voice_profile_id": { "type": "string", "minLength": 1 },
+          "source_category": {
+            "type": "string",
+            "enum": ["built_in_synthetic", "licensed_performer", "consented_clone"]
+          },
+          "consent_status": {
+            "type": "string",
+            "enum": ["not_applicable", "pending", "documented_active", "expired", "revoked"]
+          },
+          "consent_ref": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "asset_metrics": {
+      "type": ["object", "null"],
+      "properties": {
+        "duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+        "sample_rate_hz": { "type": "integer", "minimum": 8000 },
+        "channels": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "codec": { "type": "string", "minLength": 1 },
+        "loudness_lufs": { "type": ["number", "null"] },
+        "true_peak_dbtp": { "type": ["number", "null"] },
+        "file_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    },
+    "alignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["transcript_available", "alignment_status"],
+      "properties": {
+        "transcript_available": { "type": "boolean" },
+        "alignment_status": { "type": "string", "enum": ["pending", "auto_aligned", "human_verified", "failed"] },
+        "segment_count": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "rights_clearance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["script_rights", "voice_rights", "model_rights", "distribution_status"],
+      "properties": {
+        "script_rights": { "type": "string", "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"] },
+        "voice_rights": { "type": "string", "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"] },
+        "model_rights": { "type": "string", "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"] },
+        "distribution_status": { "type": "string", "enum": ["pending_review", "cleared_internal", "cleared_public", "restricted", "blocked"] }
+      }
+    },
+    "qc_report": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["automated_passed", "human_reviewed", "protected_tokens_preserved", "verdict"],
+      "properties": {
+        "automated_passed": { "type": "boolean" },
+        "human_reviewed": { "type": "boolean" },
+        "protected_tokens_preserved": { "type": "boolean" },
+        "verdict": { "type": "string", "enum": ["pass", "needs_regeneration", "blocked"] }
+      }
+    },
+    "publication_status": {
+      "type": "string",
+      "enum": ["candidate", "approved_candidate", "published", "blocked_rights", "blocked_qc"]
+    }
+  }
+}
