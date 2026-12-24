@@ -5,8 +5,11 @@
 // - Includes only genuine exam occurrences: integer bookletQuestionNumber and
 //   non-null courseSectionId (6319 rows). Excluded rows are documented in
 //   stage1/excluded-questions.json.
-// - Uses the deterministic taxonomy in ./data/all-courses-taxonomy.mjs (20
-//   sections, 50 topics).
+// - Uses the deterministic taxonomy v2 in ./data/all-courses-taxonomy.mjs
+//   (20 sections, 131 topics). The v1 rollback module stays next to it as
+//   all-courses-taxonomy-v1.mjs.
+// - Writes assignment_confidence per question-topic row and an additive
+//   low-confidence review queue (confidence < 0.7).
 // - Stage 2 is honest about keys: official only for official_key_cited_in_reference
 //   + valid draft whose parts.validity is official + bank key + draft agreement.
 //   Everything else is provisional/derived/unresolved per the documented policy.
@@ -26,6 +29,9 @@ import {
   TAXONOMY_VERSION,
   FLASHCARD_NODE_TOPIC,
   classifyQuestion,
+  LOW_CONFIDENCE_THRESHOLD,
+  ASSIGNMENT_CONFIDENCE_POLICY,
+  PEDAGOGICAL_EXCEPTIONS,
 } from './data/all-courses-taxonomy.mjs';
 import { FLASHCARDS } from '../../src/data/flashcards.ts';
 
@@ -355,12 +361,46 @@ function buildQuestionTopicRows(included) {
       course_id: meta.course_id,
       topic_id: classification.topic_id,
       assignment_method: classification.method,
+      assignment_confidence: classification.assignment_confidence,
       review_required: true,
     };
     rows.push(row);
-    byQuestion.set(q.id, { topic_id: classification.topic_id, method: classification.method, meta });
+    byQuestion.set(q.id, {
+      topic_id: classification.topic_id,
+      method: classification.method,
+      assignment_confidence: classification.assignment_confidence,
+      meta,
+    });
   }
   return { rows, byQuestion };
+}
+
+function reviewReasonFor(row) {
+  if (row.assignment_method === 'course_default_fallback') return 'course_default_fallback';
+  if (row.assignment_method === 'keyword_rule_classification') {
+    if (row.assignment_confidence === 0.45) return 'keyword_tie';
+    if (row.assignment_confidence === 0.65) return 'keyword_weak_match';
+  }
+  if (row.assignment_method === 'english_structural_classification' && row.assignment_confidence === 0.65) {
+    return 'english_structural_low_confidence';
+  }
+  return 'low_assignment_confidence';
+}
+
+function buildLowConfidenceReviewQueue(questionTopicRows) {
+  return questionTopicRows
+    .filter((row) => row.assignment_confidence < LOW_CONFIDENCE_THRESHOLD)
+    .map((row) => ({
+      schema_version: 1,
+      question_id: row.question_id,
+      occurrence_id: row.occurrence_id,
+      course_id: row.course_id,
+      topic_id: row.topic_id,
+      assignment_method: row.assignment_method,
+      assignment_confidence: row.assignment_confidence,
+      review_reason: reviewReasonFor(row),
+      review_required: true,
+    }));
 }
 
 function buildOccurrences(included, explanationsByQuestion, byQuestion) {
@@ -579,6 +619,9 @@ function buildTaxonomyFiles(included, questionTopicRows, byQuestion) {
     schema_version: 1,
     taxonomy_version: TAXONOMY_VERSION,
     assignment_method: ASSIGNMENT_METHOD,
+    low_confidence_threshold: LOW_CONFIDENCE_THRESHOLD,
+    assignment_confidence_policy: ASSIGNMENT_CONFIDENCE_POLICY,
+    pedagogical_exceptions: PEDAGOGICAL_EXCEPTIONS,
     generated_by: GENERATED_BY,
     exam_set_code: 'all-management-courses',
     exam_levels: ['master', 'doctorate'],
@@ -1648,6 +1691,7 @@ function buildPipelineStatus({
   explanations,
   escalations,
   stories,
+  lowConfidenceQueue,
   draftsInfo,
 }) {
   const counters = explanations.counters;
@@ -1685,6 +1729,7 @@ function buildPipelineStatus({
           'stage1/occurrences.jsonl',
           'stage1/taxonomy.json',
           'stage1/question-topics.jsonl',
+          'stage1/low-confidence-review-queue.jsonl',
           'stage1/topic-recurrence.json',
           'stage1/dossiers.jsonl',
           'stage1/flashcards.jsonl',
@@ -1699,9 +1744,11 @@ function buildPipelineStatus({
           flashcards_skipped: skippedFlashcards.length,
           flashcards_source_total: flashcardSourceTotal,
           excluded: excluded.length,
+          low_confidence_assignments: lowConfidenceQueue.length,
         },
         taxonomy_version: TAXONOMY_VERSION,
-        note: 'فقط سؤال‌های واقعی آزمون (شمارهٔ چاپی صحیح و بخش درس معتبر) در staging آمده‌اند؛ ردیف‌های کنارگذاشته‌شده در excluded-questions.json مستند شده‌اند.',
+        low_confidence_threshold: LOW_CONFIDENCE_THRESHOLD,
+        note: 'فقط سؤال‌های واقعی آزمون (شمارهٔ چاپی صحیح و بخش درس معتبر) در staging آمده‌اند؛ ردیف‌های کنارگذاشته‌شده در excluded-questions.json مستند شده‌اند. نگاشت موضوعی با روش و نمرهٔ اطمینان ثبت شده و ردیف‌های کم‌اعتماد در صف بازبینی جدا آمده‌اند.',
       },
       stage2: {
         status: 'complete_candidate_with_policy_split',
@@ -1758,6 +1805,7 @@ function buildPipelineStatus({
       'ردیف‌های دکتری با کد رشتهٔ نامشخص (۴۰ سؤال زبان با دفترچهٔ 720A و ۹ ردیف تک‌سؤالی سال‌های ۱۳۹۴ تا ۱۴۰۲) با field_code برابر MISSING_DATA ثبت شده‌اند و هویت رشتهٔ آن‌ها نیازمند منبع رسمی است.',
       'در بانک برای دکتری ۱۴۰۳ تا ۱۴۰۵ در هر سال ۴۰ سؤال انگلیسی ثبت شده است؛ اختلاف با سقف رسمی اعلام‌شده (۳۰ سؤال) بدون حذف داده ثبت شده و نیازمند بازبینی منبع رسمی است.',
       'مجموعهٔ گردشگری ۲۱۷۰ در پوشهٔ staging مستقل خود نگهداری می‌شود و در فهرست یکپارچهٔ catalog-index.json فقط خوانده و نمایه شده است.',
+      `نگاشت موضوعی با قواعد قطعی و نمرهٔ اطمینان انجام شده است؛ ${toFaDigits(lowConfidenceQueue.length)} ردیف با اطمینان کمتر از هفتاد صدم در stage1/low-confidence-review-queue.jsonl برای بازبینی انسانی قرار دارد و نمونه‌گیری انسانی پنج‌درصدی هر موج هنوز ثبت نشده است.`,
     ],
     next_steps: [
       'بازبینی متخصص انسانی رکوردهای official و provisional و پاسخ‌های derived پیش از هر استفادهٔ قطعی.',
@@ -1786,6 +1834,7 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
   const draftsInfo = loadDrafts(repoRoot);
   const topicResult = buildQuestionTopicRows(included);
   const byQuestion = topicResult.byQuestion;
+  const lowConfidenceQueue = buildLowConfidenceReviewQueue(topicResult.rows);
 
   const explanations = buildExplanations(included, byQuestion, draftsInfo.drafts);
   const explanationsByQuestion = new Map(explanations.rows.map((row) => [row.question_id, row]));
@@ -1804,7 +1853,10 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
     bankById,
   );
   const stories = buildStories(included, byQuestion, flashcardResult.cards);
-  if (stories.length !== 50) throw new Error(`Expected 50 stories, got ${stories.length}`);
+  const expectedStoryCount = taxonomyFiles.taxonomy.totals.topics;
+  if (stories.length !== expectedStoryCount) {
+    throw new Error(`Expected ${expectedStoryCount} stories, got ${stories.length}`);
+  }
 
   const derivedKeys = {
     schema_version: 1,
@@ -1818,6 +1870,7 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
   writeJsonl(join(stagingRoot, 'stage1/occurrences.jsonl'), occurrences);
   writeJson(join(stagingRoot, 'stage1/taxonomy.json'), taxonomyFiles.taxonomy);
   writeJsonl(join(stagingRoot, 'stage1/question-topics.jsonl'), topicResult.rows);
+  writeJsonl(join(stagingRoot, 'stage1/low-confidence-review-queue.jsonl'), lowConfidenceQueue);
   writeJson(join(stagingRoot, 'stage1/topic-recurrence.json'), taxonomyFiles.topicRecurrence);
   writeJsonl(join(stagingRoot, 'stage1/dossiers.jsonl'), dossiers);
   writeJsonl(join(stagingRoot, 'stage1/flashcards.jsonl'), flashcardResult.cards);
@@ -1848,6 +1901,7 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
     explanations,
     escalations,
     stories,
+    lowConfidenceQueue,
     draftsInfo,
   });
   writeJson(join(stagingRoot, 'pipeline-status.json'), pipelineStatus);
@@ -1860,6 +1914,7 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
       occurrences: occurrences.length,
       courses: taxonomyFiles.taxonomy.courses.length,
       topics: taxonomyFiles.taxonomy.totals.topics,
+      low_confidence_assignments: lowConfidenceQueue.length,
       dossiers: dossiers.length,
       flashcards: flashcardResult.cards.length,
       flashcards_skipped: flashcardResult.skipped.length,

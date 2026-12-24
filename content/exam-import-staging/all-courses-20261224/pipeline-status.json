@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "scripts/content/build-all-courses-pipeline-staging.mjs",
-  "generated_at": "2026-12-24T09:14:54.401Z",
+  "generated_at": "2026-12-24T10:23:34.851Z",
   "staging_version": "all-courses-staging-20261224",
   "scope": "all_management_courses",
   "status": "staged_pending_owner_review",
@@ -57,6 +57,7 @@
         "stage1/occurrences.jsonl",
         "stage1/taxonomy.json",
         "stage1/question-topics.jsonl",
+        "stage1/low-confidence-review-queue.jsonl",
         "stage1/topic-recurrence.json",
         "stage1/dossiers.jsonl",
         "stage1/flashcards.jsonl",
@@ -65,15 +66,17 @@
       "counts": {
         "occurrences": 6319,
         "courses": 20,
-        "topics": 50,
-        "dossiers": 50,
+        "topics": 131,
+        "dossiers": 131,
         "flashcards": 59,
         "flashcards_skipped": 16,
         "flashcards_source_total": 75,
-        "excluded": 305
+        "excluded": 305,
+        "low_confidence_assignments": 2460
       },
-      "taxonomy_version": "all-courses-taxonomy-v1",
-      "note": "فقط سؤال‌های واقعی آزمون (شمارهٔ چاپی صحیح و بخش درس معتبر) در staging آمده‌اند؛ ردیف‌های کنارگذاشته‌شده در excluded-questions.json مستند شده‌اند."
+      "taxonomy_version": "all-courses-taxonomy-v2",
+      "low_confidence_threshold": 0.7,
+      "note": "فقط سؤال‌های واقعی آزمون (شمارهٔ چاپی صحیح و بخش درس معتبر) در staging آمده‌اند؛ ردیف‌های کنارگذاشته‌شده در excluded-questions.json مستند شده‌اند. نگاشت موضوعی با روش و نمرهٔ اطمینان ثبت شده و ردیف‌های کم‌اعتماد در صف بازبینی جدا آمده‌اند."
     },
     "stage2": {
       "status": "complete_candidate_with_policy_split",
@@ -113,8 +116,8 @@
         "stage3/stories.jsonl"
       ],
       "counts": {
-        "stories": 50,
-        "episodes": 50
+        "stories": 131,
+        "episodes": 131
       },
       "note": "برای هر مبحث یک اپیزود پیش‌نویس (DRAFT) با ارجاع به شناسه‌های واقعی staging ساخته شده است؛ حقوق pending_review و بازبینی انسانی الزامی است."
     },
@@ -136,7 +139,8 @@
     "مرحلهٔ ۴ (صدا) به درخواست مالک و به دلیل وضعیت مجوز مدل صدا به تعویق افتاده است.",
     "ردیف‌های دکتری با کد رشتهٔ نامشخص (۴۰ سؤال زبان با دفترچهٔ 720A و ۹ ردیف تک‌سؤالی سال‌های ۱۳۹۴ تا ۱۴۰۲) با field_code برابر MISSING_DATA ثبت شده‌اند و هویت رشتهٔ آن‌ها نیازمند منبع رسمی است.",
     "در بانک برای دکتری ۱۴۰۳ تا ۱۴۰۵ در هر سال ۴۰ سؤال انگلیسی ثبت شده است؛ اختلاف با سقف رسمی اعلام‌شده (۳۰ سؤال) بدون حذف داده ثبت شده و نیازمند بازبینی منبع رسمی است.",
-    "مجموعهٔ گردشگری ۲۱۷۰ در پوشهٔ staging مستقل خود نگهداری می‌شود و در فهرست یکپارچهٔ catalog-index.json فقط خوانده و نمایه شده است."
+    "مجموعهٔ گردشگری ۲۱۷۰ در پوشهٔ staging مستقل خود نگهداری می‌شود و در فهرست یکپارچهٔ catalog-index.json فقط خوانده و نمایه شده است.",
+    "نگاشت موضوعی با قواعد قطعی و نمرهٔ اطمینان انجام شده است؛ ۲۴۶۰ ردیف با اطمینان کمتر از هفتاد صدم در stage1/low-confidence-review-queue.jsonl برای بازبینی انسانی قرار دارد و نمونه‌گیری انسانی پنج‌درصدی هر موج هنوز ثبت نشده است."
   ],
   "next_steps": [
     "بازبینی متخصص انسانی رکوردهای official و provisional و پاسخ‌های derived پیش از هر استفادهٔ قطعی.",

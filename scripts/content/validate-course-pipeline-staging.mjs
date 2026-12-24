@@ -29,9 +29,11 @@ export const EXPECTED = {
   excluded: 305,
   bankRows: 6624,
   courses: 20,
-  topics: 50,
-  dossiers: 50,
+  taxonomyVersion: 'all-courses-taxonomy-v2',
+  topics: 131,
+  dossiers: 131,
   flashcards: 59,
+  lowConfidenceAssignments: 2460,
   explanations: 6319,
   official: 709,
   provisional: 5117,
@@ -45,7 +47,7 @@ export const EXPECTED = {
   addedOwner: 3,
   closedEscalations: 4,
   missingExplanation: 6,
-  stories: 50,
+  stories: 131,
 };
 
 export const OWNER_ESCALATED_IDS = [
@@ -86,7 +88,29 @@ function expectedFieldCodeFor(occ) {
 
 const NEGATIVE_STATUSES = new Set(['no_correct_option', 'unresolved_after_research', 'multi_answer', 'question_defective']);
 const DERIVED_STATUSES = new Set(['derived_verified', 'derived_needs_review']);
-const ASSIGNMENT_METHODS = new Set(['source_node_mapping', 'exam_block_subject_layout', 'exam_section_layout']);
+const ASSIGNMENT_METHODS = new Set([
+  'keyword_rule_classification',
+  'english_structural_classification',
+  'course_default_fallback',
+  'exam_block_subject_layout',
+  'exam_section_layout',
+]);
+const METHOD_CONFIDENCE = {
+  keyword_rule_classification: new Set([0.45, 0.65, 0.9]),
+  english_structural_classification: new Set([0.65, 0.9]),
+  course_default_fallback: new Set([0.35]),
+  exam_block_subject_layout: new Set([0.9]),
+  exam_section_layout: new Set([0.9]),
+};
+const LOW_CONFIDENCE_THRESHOLD = 0.7;
+const TOPIC_SHARE_EXCEPTIONS = new Set(['english.reading', 'phd_aptitude.verbal']);
+const REVIEW_REASONS = new Set([
+  'course_default_fallback',
+  'keyword_tie',
+  'keyword_weak_match',
+  'english_structural_low_confidence',
+  'low_assignment_confidence',
+]);
 const CORRUPT_RE = /\?{4,}/;
 const FLASHCARD_ID_RE = /^fc\.[a-z0-9][a-z0-9._-]*$/;
 const STORY_ID_RE = /^story\.[a-z0-9][a-z0-9._-]*\.ep[0-9]{2}$/;
@@ -186,6 +210,18 @@ function sumsTo(value, expected) {
   return Object.values(value || {}).reduce((sum, n) => sum + (typeof n === 'number' ? n : 0), 0) === expected;
 }
 
+function expectedReviewReason(row) {
+  if (row.assignment_method === 'course_default_fallback') return 'course_default_fallback';
+  if (row.assignment_method === 'keyword_rule_classification') {
+    if (row.assignment_confidence === 0.45) return 'keyword_tie';
+    if (row.assignment_confidence === 0.65) return 'keyword_weak_match';
+  }
+  if (row.assignment_method === 'english_structural_classification' && row.assignment_confidence === 0.65) {
+    return 'english_structural_low_confidence';
+  }
+  return 'low_assignment_confidence';
+}
+
 function findForbiddenOfficialLabels(value, path, hits) {
   if (Array.isArray(value)) {
     value.forEach((item, i) => findForbiddenOfficialLabels(item, `${path}[${i}]`, hits));
@@ -229,6 +265,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
     unresolved: 0,
     escalations: 0,
     stories: 0,
+    lowConfidenceAssignments: 0,
     audioMetadata: 0,
     stage4: 'absent',
   };
@@ -260,6 +297,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
   const flashcardRows = readJsonlFile(repoRoot, p('stage1/flashcards.jsonl'), errors);
   const expRows = readJsonlFile(repoRoot, p('stage2/explanations.jsonl'), errors);
   const storyRows = readJsonlFile(repoRoot, p('stage3/stories.jsonl'), errors);
+  const lowConfQueueRows = readJsonlFile(repoRoot, p('stage1/low-confidence-review-queue.jsonl'), errors);
   const taxonomyLoaded = readJsonFile(repoRoot, p('stage1/taxonomy.json'), errors);
   const recurrenceLoaded = readJsonFile(repoRoot, p('stage1/topic-recurrence.json'), errors);
   const excludedLoaded = readJsonFile(repoRoot, p('stage1/excluded-questions.json'), errors);
@@ -274,6 +312,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
   const flashcards = (flashcardRows || []).map((r) => r.value);
   const explanations = (expRows || []).map((r) => r.value);
   const stories = (storyRows || []).map((r) => r.value);
+  const lowConfidenceQueue = (lowConfQueueRows || []).map((r) => r.value);
 
   // ---- Stage 1: occurrences ---------------------------------------------
   const occFieldCounts = new Map();
@@ -360,6 +399,18 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       }
       if (typeof tax.assignment_method !== 'string' || !tax.assignment_method.trim()) {
         errors.push(`${rel}: assignment_method: must be a non-empty string`);
+      }
+      if (tax.taxonomy_version !== EXPECTED.taxonomyVersion) {
+        errors.push(`${rel}: taxonomy_version: expected "${EXPECTED.taxonomyVersion}", got ${JSON.stringify(tax.taxonomy_version)}`);
+      }
+      if (tax.low_confidence_threshold !== LOW_CONFIDENCE_THRESHOLD) {
+        errors.push(`${rel}: low_confidence_threshold: expected ${LOW_CONFIDENCE_THRESHOLD}, got ${JSON.stringify(tax.low_confidence_threshold)}`);
+      }
+      if (!isPlainObject(tax.assignment_confidence_policy)) {
+        errors.push(`${rel}: assignment_confidence_policy: must be an object`);
+      }
+      if (!isPlainObject(tax.pedagogical_exceptions)) {
+        errors.push(`${rel}: pedagogical_exceptions: must be an object`);
       }
       if (!Array.isArray(tax.courses) || tax.courses.length === 0) {
         errors.push(`${rel}: courses: must be a non-empty array`);
@@ -465,8 +516,8 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
             }
             if (!Array.isArray(topic.key_concepts)) errors.push(`${tat('key_concepts')}: must be an array`);
             if (!Array.isArray(topic.misconceptions)) errors.push(`${tat('misconceptions')}: must be an array`);
-            if (!Number.isInteger(topic.question_count) || topic.question_count < 1) {
-              errors.push(`${tat('question_count')}: must be a positive integer (zero-count topics are forbidden)`);
+            if (!Number.isInteger(topic.question_count) || topic.question_count < 2) {
+              errors.push(`${tat('question_count')}: must be an integer of at least 2 (zero/one-question topics are forbidden)`);
             }
             if (!isPlainObject(topic.by_year) || !sumsTo(topic.by_year, topic.question_count)) {
               errors.push(`${tat('by_year')}: yearly counts must sum to question_count (${topic.question_count})`);
@@ -485,6 +536,47 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
         const topicCount = tax.courses.reduce((n, c) => n + (Array.isArray(c?.topics) ? c.topics.length : 0), 0);
         if (topicCount !== EXPECTED.topics) {
           errors.push(`${rel}: expected ${EXPECTED.topics} topics, got ${topicCount}`);
+        }
+        if (isPlainObject(tax.pedagogical_exceptions)) {
+          const exceptionKeys = Object.keys(tax.pedagogical_exceptions);
+          if (!sameStringSet(new Set(exceptionKeys), TOPIC_SHARE_EXCEPTIONS)) {
+            errors.push(
+              `${rel}: pedagogical_exceptions: expected keys ${[...TOPIC_SHARE_EXCEPTIONS].join(', ')}, got ${exceptionKeys.join(', ') || 'none'}`,
+            );
+          }
+        }
+        for (const [topicId, topic] of topicMap) {
+          const course = courseMap.get(topic.course_id);
+          if (!course || !Number.isInteger(course.question_count) || course.question_count <= 0) continue;
+          const share = topic.question_count / course.question_count;
+          if (share > 0.4 && !TOPIC_SHARE_EXCEPTIONS.has(topicId)) {
+            errors.push(
+              `${rel}: topic "${topicId}" has ${(share * 100).toFixed(1)}% of its course; topics above 40% need a documented pedagogical exception`,
+            );
+          }
+          const exception = isPlainObject(tax.pedagogical_exceptions) ? tax.pedagogical_exceptions[topicId] : undefined;
+          if (TOPIC_SHARE_EXCEPTIONS.has(topicId)) {
+            if (!isPlainObject(exception)) {
+              errors.push(`${rel}: pedagogical_exceptions["${topicId}"]: must be a documented exception object`);
+            } else {
+              if (typeof exception.reason_code !== 'string' || !exception.reason_code.trim()) {
+                errors.push(`${rel}: pedagogical_exceptions["${topicId}"].reason_code: must be a non-empty string`);
+              }
+              if (typeof exception.summary_fa !== 'string' || !exception.summary_fa.trim()) {
+                errors.push(`${rel}: pedagogical_exceptions["${topicId}"].summary_fa: must be a non-empty string`);
+              }
+              if (
+                typeof exception.observed_share_at_authoring !== 'number' ||
+                Math.abs(exception.observed_share_at_authoring - share) > 0.005
+              ) {
+                errors.push(
+                  `${rel}: pedagogical_exceptions["${topicId}"].observed_share_at_authoring: must match actual share ${share.toFixed(3)}`,
+                );
+              }
+            }
+          } else if (exception !== undefined) {
+            errors.push(`${rel}: pedagogical_exceptions["${topicId}"]: is not an allowed share exception`);
+          }
         }
         if (!Array.isArray(tax.field_codes)) {
           errors.push(`${rel}: field_codes: must be an array`);
@@ -698,6 +790,21 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       if (!ASSIGNMENT_METHODS.has(rec.assignment_method)) {
         errors.push(`${at('assignment_method')}: unexpected value ${JSON.stringify(rec.assignment_method)}`);
       }
+      if (
+        typeof rec.assignment_confidence !== 'number' ||
+        !Number.isFinite(rec.assignment_confidence) ||
+        rec.assignment_confidence < 0 ||
+        rec.assignment_confidence > 1
+      ) {
+        errors.push(`${at('assignment_confidence')}: must be a number between 0 and 1`);
+      } else if (
+        ASSIGNMENT_METHODS.has(rec.assignment_method) &&
+        !METHOD_CONFIDENCE[rec.assignment_method].has(rec.assignment_confidence)
+      ) {
+        errors.push(
+          `${at('assignment_confidence')}: ${rec.assignment_confidence} is not an allowed confidence for ${rec.assignment_method}`,
+        );
+      }
       if (rec.review_required !== true) {
         errors.push(`${at('review_required')}: must be true`);
       }
@@ -727,6 +834,76 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
     }
   }
   summary._topicByQuestion = topicByQuestion;
+
+  // ---- Stage 1: low-confidence review queue -----------------------------
+  if (lowConfQueueRows) {
+    const rel = p('stage1/low-confidence-review-queue.jsonl');
+    const expected = new Map();
+    for (const row of questionTopics) {
+      if (
+        typeof row.assignment_confidence === 'number' &&
+        row.assignment_confidence < LOW_CONFIDENCE_THRESHOLD
+      ) {
+        expected.set(row.question_id, row);
+      }
+    }
+    const seen = new Set();
+    lowConfQueueRows.forEach(({ line, value: rec }) => {
+      const at = (field) => `${rel}:${line}: ${field}`;
+      if (!isPlainObject(rec)) {
+        errors.push(`${rel}:${line}: must be an object`);
+        return;
+      }
+      if (rec.schema_version !== 1) errors.push(`${at('schema_version')}: must be 1`);
+      if (typeof rec.question_id !== 'string' || !rec.question_id.trim()) {
+        errors.push(`${at('question_id')}: must be a non-empty string`);
+        return;
+      }
+      if (seen.has(rec.question_id)) errors.push(`${at('question_id')}: duplicate "${rec.question_id}"`);
+      seen.add(rec.question_id);
+      const source = expected.get(rec.question_id);
+      if (!source) {
+        errors.push(`${at('question_id')}: "${rec.question_id}" is not a low-confidence question-topic row`);
+      } else {
+        if (rec.occurrence_id !== source.occurrence_id) {
+          errors.push(`${at('occurrence_id')}: must match question-topics "${source.occurrence_id}"`);
+        }
+        if (rec.course_id !== source.course_id) {
+          errors.push(`${at('course_id')}: must match question-topics "${source.course_id}"`);
+        }
+        if (rec.topic_id !== source.topic_id) {
+          errors.push(`${at('topic_id')}: must match question-topics "${source.topic_id}"`);
+        }
+        if (rec.assignment_method !== source.assignment_method) {
+          errors.push(`${at('assignment_method')}: must match question-topics "${source.assignment_method}"`);
+        }
+        if (rec.assignment_confidence !== source.assignment_confidence) {
+          errors.push(`${at('assignment_confidence')}: must match question-topics ${source.assignment_confidence}`);
+        }
+        if (rec.review_reason !== expectedReviewReason(source)) {
+          errors.push(`${at('review_reason')}: expected "${expectedReviewReason(source)}", got ${JSON.stringify(rec.review_reason)}`);
+        }
+      }
+      if (!REVIEW_REASONS.has(rec.review_reason)) {
+        errors.push(`${at('review_reason')}: unexpected value ${JSON.stringify(rec.review_reason)}`);
+      }
+      if (rec.review_required !== true) {
+        errors.push(`${at('review_required')}: must be true`);
+      }
+    });
+    for (const id of expected.keys()) {
+      if (!seen.has(id)) errors.push(`${rel}: missing low-confidence row for "${id}"`);
+    }
+    if (lowConfidenceQueue.length !== expected.size) {
+      errors.push(`${rel}: expected ${expected.size} low-confidence rows, got ${lowConfidenceQueue.length}`);
+    }
+    if (lowConfidenceQueue.length !== EXPECTED.lowConfidenceAssignments) {
+      errors.push(
+        `${rel}: expected ${EXPECTED.lowConfidenceAssignments} low-confidence rows, got ${lowConfidenceQueue.length}`,
+      );
+    }
+    summary.lowConfidenceAssignments = lowConfidenceQueue.length;
+  }
 
   // ---- Stage 1: topic-recurrence ----------------------------------------
   if (recurrenceLoaded) {
@@ -1644,6 +1821,12 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
         if (!Array.isArray(s4.outputs) || s4.outputs.length !== 0) {
           errors.push(`${rel}: stages.stage4.outputs: must be empty while audio is deferred`);
         }
+        if (taxonomy && s1.taxonomy_version !== taxonomy.taxonomy_version) {
+          errors.push(`${rel}: stages.stage1.taxonomy_version: must match taxonomy.json`);
+        }
+        if (s1.low_confidence_threshold !== LOW_CONFIDENCE_THRESHOLD) {
+          errors.push(`${rel}: stages.stage1.low_confidence_threshold: must be ${LOW_CONFIDENCE_THRESHOLD}`);
+        }
         if (s4.status !== 'deferred_by_owner') errors.push(`${rel}: stages.stage4.status: must be "deferred_by_owner"`);
         if (!isPlainObject(s4.counts) || s4.counts.audio_metadata !== 0) {
           errors.push(`${rel}: stages.stage4.counts.audio_metadata: must be 0 while audio is deferred`);
@@ -1654,6 +1837,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
           ['stage1', s1.counts?.topics, summary.topics],
           ['stage1', s1.counts?.dossiers, dossiers.length],
           ['stage1', s1.counts?.flashcards, flashcards.length],
+          ['stage1', s1.counts?.low_confidence_assignments, lowConfidenceQueue.length],
           ['stage1', s1.counts?.excluded, excludedLoaded?.value?.rows?.length ?? 0],
           ['stage2', s2.counts?.explanations, explanations.length],
           ['stage2', s2.counts?.official, summary.official],
