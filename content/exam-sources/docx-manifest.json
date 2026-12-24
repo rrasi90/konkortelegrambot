@@ -1119,8 +1119,10 @@
             {
               "sectionOrdinal": 13,
               "sectionTitleRaw": "اصول و مبانی نشر",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "publishing",
+              "courseSectionCandidates": [
+                "publishing"
+              ],
               "questionStart": 281,
               "questionEnd": 300,
               "declaredCount": 20,
@@ -1129,7 +1131,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 14,
@@ -1405,8 +1407,10 @@
             {
               "sectionOrdinal": 13,
               "sectionTitleRaw": "اصول و مبانی نشر",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "publishing",
+              "courseSectionCandidates": [
+                "publishing"
+              ],
               "questionStart": 281,
               "questionEnd": 300,
               "declaredCount": 20,
@@ -1415,7 +1419,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 14,
@@ -1708,8 +1712,10 @@
             {
               "sectionOrdinal": 14,
               "sectionTitleRaw": "اصول و مبانی نشر",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "publishing",
+              "courseSectionCandidates": [
+                "publishing"
+              ],
               "questionStart": 236,
               "questionEnd": 250,
               "declaredCount": 15,
@@ -1718,7 +1724,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 15,
@@ -2028,8 +2034,10 @@
             {
               "sectionOrdinal": 14,
               "sectionTitleRaw": "اصول و مبانی نشر",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "publishing",
+              "courseSectionCandidates": [
+                "publishing"
+              ],
               "questionStart": 236,
               "questionEnd": 250,
               "declaredCount": 15,
@@ -2038,7 +2046,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 15,
@@ -2382,8 +2390,10 @@
             {
               "sectionOrdinal": 15,
               "sectionTitleRaw": "اصول و مبانی نشر",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "publishing",
+              "courseSectionCandidates": [
+                "publishing"
+              ],
               "questionStart": 251,
               "questionEnd": 265,
               "declaredCount": 15,
@@ -2392,7 +2402,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 16,
@@ -2719,8 +2729,10 @@
             {
               "sectionOrdinal": 15,
               "sectionTitleRaw": "اصول و مبانی نشر",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "publishing",
+              "courseSectionCandidates": [
+                "publishing"
+              ],
               "questionStart": 251,
               "questionEnd": 265,
               "declaredCount": 15,
@@ -2729,7 +2741,7 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 16,
@@ -5917,23 +5929,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 30,
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 31,
+              "questionEnd": 55,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 31 تا 55)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 77,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 56,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 56 تا 80)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 161,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -5981,23 +6027,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 30,
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 31,
+              "questionEnd": 55,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 31 تا 55)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 77,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 56,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 56 تا 80)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 164,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6045,23 +6125,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 30,
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 31,
+              "questionEnd": 55,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 31 تا 55)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 72,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 56,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 56 تا 80)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 126,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6109,23 +6223,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 30,
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 31,
+              "questionEnd": 55,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 31 تا 55)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 71,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 56,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 56 تا 80)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 137,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6173,23 +6321,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 30,
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 31,
+              "questionEnd": 55,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 31 تا 55)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 86,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 56,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار — اصول و مبانی خط مشی گذاری در گردشگری — برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 56 تا 80)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 152,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6237,23 +6419,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 30,
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 30)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 31,
+              "questionEnd": 55,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 31 تا 55)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 71,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 56,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 80 | 1 | 80 | 120 دقیقه",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 56 تا 80)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 122,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6301,23 +6517,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 25,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 25)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 26,
+              "questionEnd": 48,
+              "declaredCount": 23,
+              "computedCount": 23,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 26 تا 48)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 66,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 49,
               "questionEnd": 70,
-              "declaredCount": 70,
-              "computedCount": 70,
-              "rawRowText": "1 | مجموعه دروس تخصصی: روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 22,
+              "computedCount": 22,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 49 تا 70)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 125,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6365,23 +6615,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 25,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 25)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 26,
+              "questionEnd": 50,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 26 تا 50)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 61,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 51,
               "questionEnd": 70,
-              "declaredCount": 70,
-              "computedCount": 70,
-              "rawRowText": "1 | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 20,
+              "computedCount": 20,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 51 تا 70)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 124,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6429,23 +6713,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 25,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 25)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 26,
+              "questionEnd": 50,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 26 تا 50)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 59,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 51,
               "questionEnd": 70,
-              "declaredCount": 70,
-              "computedCount": 70,
-              "rawRowText": "1 | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 20,
+              "computedCount": 20,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 51 تا 70)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 114,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6492,23 +6810,57 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری",
-              "courseSectionId": null,
+              "sectionTitleRaw": "روش تحقیق و آمار",
+              "courseSectionId": "tourism_research_methods",
               "courseSectionCandidates": [
-                "math_stats"
+                "tourism_research_methods"
               ],
               "questionStart": 1,
+              "questionEnd": 25,
+              "declaredCount": 25,
+              "computedCount": 25,
+              "rawRowText": "بخش اول: روش تحقیق و آمار (سؤالات 1 تا 25)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 7,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "اصول و مبانی خط مشی گذاری در گردشگری",
+              "courseSectionId": "tourism_policy",
+              "courseSectionCandidates": [
+                "tourism_policy"
+              ],
+              "questionStart": 26,
+              "questionEnd": 47,
+              "declaredCount": 22,
+              "computedCount": 22,
+              "rawRowText": "بخش دوم: اصول و مبانی خط مشی گذاری در گردشگری (سؤالات 26 تا 47)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 88,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "برنامه ریزی توسعه و مدیریت گردشگری",
+              "courseSectionId": "tourism_planning_management",
+              "courseSectionCandidates": [
+                "tourism_planning_management"
+              ],
+              "questionStart": 48,
               "questionEnd": 70,
-              "declaredCount": 70,
-              "computedCount": 70,
-              "rawRowText": "1 | روش تحقیق و آمار - اصول و مبانی خط مشی گذاری در گردشگری - برنامه ریزی توسعه و مدیریت گردشگری | 70 | 1 | 70",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 5,
-              "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "declaredCount": 23,
+              "computedCount": 23,
+              "rawRowText": "بخش سوم: برنامه ریزی توسعه و مدیریت گردشگری (سؤالات 48 تا 70)",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 133,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6555,26 +6907,74 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 13,
+              "declaredCount": 13,
+              "computedCount": 13,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 13",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 14,
+              "questionEnd": 30,
+              "declaredCount": 17,
+              "computedCount": 17,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 14 تا 30",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 22,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 31,
+              "questionEnd": 40,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 31 تا 40",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 40,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "نظریه های کارآفرینی -",
+              "courseSectionId": "entrepreneurship",
+              "courseSectionCandidates": [
+                "entrepreneurship"
+              ],
+              "questionStart": 41,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "declaredCount": 40,
+              "computedCount": 40,
+              "rawRowText": "بخش چهارم: نظریه های کارآفرینی - سؤالات 41 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 51,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6621,26 +7021,74 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 25,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 42,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": "entrepreneurship",
+              "courseSectionCandidates": [
+                "entrepreneurship"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 55,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -6682,26 +7130,74 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 25,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 42,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": "entrepreneurship",
+              "courseSectionCandidates": [
+                "entrepreneurship"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 55,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -6743,26 +7239,74 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 26,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 43,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": "entrepreneurship",
+              "courseSectionCandidates": [
+                "entrepreneurship"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 56,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 0,
             "missingRuns": [
@@ -6809,26 +7353,74 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 29,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 46,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": "entrepreneurship",
+              "courseSectionCandidates": [
+                "entrepreneurship"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 59,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -6870,26 +7462,74 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 27,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 44,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": "entrepreneurship",
+              "courseSectionCandidates": [
+                "entrepreneurship"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 57,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -6931,26 +7571,74 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "entrepreneurship"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 10,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 10",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 11,
+              "questionEnd": 30,
+              "declaredCount": 20,
+              "computedCount": 20,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 11 تا 30",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 21,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 31,
+              "questionEnd": 40,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 31 تا 40",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 42,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": "entrepreneurship",
+              "courseSectionCandidates": [
+                "entrepreneurship"
+              ],
+              "questionStart": 41,
               "questionEnd": 70,
-              "declaredCount": 70,
-              "computedCount": 70,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته) | 70 | 1 | 70",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش چهارم: نظریه های کارآفرینی، تئوری های نوآوری و مدیریت استراتژیک پیشرفته - سؤالات 41 تا 70",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 53,
+              "confidence": 0.9,
+              "validationStatus": "valid"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 70,
             "missingRuns": [],
@@ -7130,8 +7818,10 @@
             {
               "sectionOrdinal": 1,
               "sectionTitleRaw": "درک مطلب",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_aptitude",
+              "courseSectionCandidates": [
+                "phd_aptitude"
+              ],
               "questionStart": 1,
               "questionEnd": 7,
               "declaredCount": 7,
@@ -7140,14 +7830,14 @@
               "evidenceKind": "section_heading",
               "sourceBlockIndex": 339,
               "confidence": 0.9,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 2,
               "sectionTitleRaw": "استعداد کمی و ریاضیاتی",
-              "courseSectionId": "math_stats",
+              "courseSectionId": "phd_aptitude",
               "courseSectionCandidates": [
-                "math_stats"
+                "phd_aptitude"
               ],
               "questionStart": 8,
               "questionEnd": 13,
@@ -7162,8 +7852,10 @@
             {
               "sectionOrdinal": 3,
               "sectionTitleRaw": "توانایی تحلیلی",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_aptitude",
+              "courseSectionCandidates": [
+                "phd_aptitude"
+              ],
               "questionStart": 14,
               "questionEnd": 20,
               "declaredCount": 7,
@@ -7172,13 +7864,15 @@
               "evidenceKind": "section_heading",
               "sourceBlockIndex": 356,
               "confidence": 0.9,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 4,
               "sectionTitleRaw": "- الف: استعداد منطقی",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_aptitude",
+              "courseSectionCandidates": [
+                "phd_aptitude"
+              ],
               "questionStart": 21,
               "questionEnd": 25,
               "declaredCount": 5,
@@ -7187,7 +7881,7 @@
               "evidenceKind": "section_heading",
               "sourceBlockIndex": 366,
               "confidence": 0.9,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             }
           ],
           "sectionsSource": "section_heading",
@@ -7210,11 +7904,9 @@
             {
               "sectionOrdinal": 1,
               "sectionTitleRaw": "آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic"
+                "phd_specialized"
               ],
               "questionStart": 1,
               "questionEnd": 40,
@@ -7224,15 +7916,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 2,
               "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "marketing",
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 41,
               "questionEnd": 80,
@@ -7242,14 +7933,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 3,
               "sectionTitleRaw": "نظریه ها و مبانی مدیریت دولتی - نظریه ها و مبانی خط مشی گذاری دولتی",
-              "courseSectionId": "management_theories",
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 81,
               "questionEnd": 120,
@@ -7264,10 +7955,9 @@
             {
               "sectionOrdinal": 4,
               "sectionTitleRaw": "تحقیق در عملیات پیشرفته - مدیریت تولید و عملیات پیشرفته",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "operations_research",
-                "production"
+                "phd_specialized"
               ],
               "questionStart": 121,
               "questionEnd": 160,
@@ -7277,13 +7967,15 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 5,
               "sectionTitleRaw": "سیستم های اطلاعات مدیریت پیشرفته - مدیریت دانش",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_specialized",
+              "courseSectionCandidates": [
+                "phd_specialized"
+              ],
               "questionStart": 161,
               "questionEnd": 200,
               "declaredCount": 40,
@@ -7292,15 +7984,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 6,
               "sectionTitleRaw": "نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "entrepreneurship",
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 201,
               "questionEnd": 240,
@@ -7310,14 +8001,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 7,
               "sectionTitleRaw": "ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "investment_risk"
+                "phd_specialized"
               ],
               "questionStart": 241,
               "questionEnd": 280,
@@ -7327,14 +8018,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 8,
               "sectionTitleRaw": "مدیریت ارتباط و رفتار سازمانی - مدیریت استراتژیک",
-              "courseSectionId": "management_theories",
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 281,
               "questionEnd": 320,
@@ -7444,8 +8135,10 @@
             {
               "sectionOrdinal": 1,
               "sectionTitleRaw": "درک مطلب",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_aptitude",
+              "courseSectionCandidates": [
+                "phd_aptitude"
+              ],
               "questionStart": 1,
               "questionEnd": 7,
               "declaredCount": 7,
@@ -7454,14 +8147,14 @@
               "evidenceKind": "section_heading",
               "sourceBlockIndex": 55,
               "confidence": 0.9,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 2,
               "sectionTitleRaw": "استعداد کمی و ریاضیاتی",
-              "courseSectionId": "math_stats",
+              "courseSectionId": "phd_aptitude",
               "courseSectionCandidates": [
-                "math_stats"
+                "phd_aptitude"
               ],
               "questionStart": 8,
               "questionEnd": 13,
@@ -7476,8 +8169,10 @@
             {
               "sectionOrdinal": 3,
               "sectionTitleRaw": "توانایی تحلیلی",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_aptitude",
+              "courseSectionCandidates": [
+                "phd_aptitude"
+              ],
               "questionStart": 14,
               "questionEnd": 20,
               "declaredCount": 7,
@@ -7486,13 +8181,15 @@
               "evidenceKind": "section_heading",
               "sourceBlockIndex": 72,
               "confidence": 0.9,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 4,
               "sectionTitleRaw": "- الف: استعداد منطقی",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_aptitude",
+              "courseSectionCandidates": [
+                "phd_aptitude"
+              ],
               "questionStart": 21,
               "questionEnd": 25,
               "declaredCount": 5,
@@ -7501,7 +8198,7 @@
               "evidenceKind": "section_heading",
               "sourceBlockIndex": 82,
               "confidence": 0.9,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             }
           ],
           "sectionsSource": "section_heading",
@@ -7529,11 +8226,9 @@
             {
               "sectionOrdinal": 1,
               "sectionTitleRaw": "آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic"
+                "phd_specialized"
               ],
               "questionStart": 1,
               "questionEnd": 40,
@@ -7543,15 +8238,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 2,
               "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "marketing",
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 41,
               "questionEnd": 80,
@@ -7561,14 +8255,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 3,
               "sectionTitleRaw": "نظریه ها و مبانی مدیریت دولتی - نظریه ها و مبانی خط مشی گذاری دولتی",
-              "courseSectionId": "management_theories",
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 81,
               "questionEnd": 120,
@@ -7583,10 +8277,9 @@
             {
               "sectionOrdinal": 4,
               "sectionTitleRaw": "تحقیق در عملیات پیشرفته - مدیریت تولید و عملیات پیشرفته",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "operations_research",
-                "production"
+                "phd_specialized"
               ],
               "questionStart": 121,
               "questionEnd": 160,
@@ -7596,13 +8289,15 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 5,
               "sectionTitleRaw": "سیستم های اطلاعات مدیریت پیشرفته - مدیریت دانش",
-              "courseSectionId": null,
-              "courseSectionCandidates": [],
+              "courseSectionId": "phd_specialized",
+              "courseSectionCandidates": [
+                "phd_specialized"
+              ],
               "questionStart": 161,
               "questionEnd": 200,
               "declaredCount": 40,
@@ -7611,15 +8306,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 6,
               "sectionTitleRaw": "نظریه های کارآفرینی - تئوری های نوآوری - مدیریت استراتژیک پیشرفته",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "entrepreneurship",
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 201,
               "questionEnd": 240,
@@ -7629,14 +8323,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "multi_subject_range"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 7,
               "sectionTitleRaw": "ریسک و مدیریت سرمایه گذاری - بازارها و نهادهای مالی",
-              "courseSectionId": null,
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "investment_risk"
+                "phd_specialized"
               ],
               "questionStart": 241,
               "questionEnd": 280,
@@ -7646,14 +8340,14 @@
               "evidenceKind": "schedule_table",
               "sourceBlockIndex": 6,
               "confidence": 0.99,
-              "validationStatus": "unmapped_title"
+              "validationStatus": "valid"
             },
             {
               "sectionOrdinal": 8,
               "sectionTitleRaw": "مدیریت ارتباط و رفتار سازمانی - مدیریت استراتژیک",
-              "courseSectionId": "management_theories",
+              "courseSectionId": "phd_specialized",
               "courseSectionCandidates": [
-                "management_theories"
+                "phd_specialized"
               ],
               "questionStart": 281,
               "questionEnd": 320,
@@ -7717,26 +8411,75 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 25,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 42,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "marketing",
+                "management_theories"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 55,
+              "confidence": 0.9,
               "validationStatus": "multi_subject_range"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -7778,26 +8521,75 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 25,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 42,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "marketing",
+                "management_theories"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 55,
+              "confidence": 0.9,
               "validationStatus": "multi_subject_range"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -7839,26 +8631,75 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 26,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 43,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "marketing",
+                "management_theories"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 56,
+              "confidence": 0.9,
               "validationStatus": "multi_subject_range"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 78,
             "missingRuns": [
@@ -7905,26 +8746,75 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 29,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 46,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "marketing",
+                "management_theories"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 59,
+              "confidence": 0.9,
               "validationStatus": "multi_subject_range"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -7967,26 +8857,75 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 16,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 16",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 17,
+              "questionEnd": 32,
+              "declaredCount": 16,
+              "computedCount": 16,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 17 تا 32",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 27,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 33,
+              "questionEnd": 44,
+              "declaredCount": 12,
+              "computedCount": 12,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 33 تا 44",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 44,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "marketing",
+                "management_theories"
+              ],
+              "questionStart": 45,
               "questionEnd": 80,
-              "declaredCount": 80,
-              "computedCount": 80,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) | 80 | 1 | 80",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
+              "declaredCount": 36,
+              "computedCount": 36,
+              "rawRowText": "بخش چهارم: بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته - سؤالات 45 تا 80",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 57,
+              "confidence": 0.9,
               "validationStatus": "multi_subject_range"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 80,
             "missingRuns": [],
@@ -8028,26 +8967,75 @@
           "sections": [
             {
               "sectionOrdinal": 1,
-              "sectionTitleRaw": "مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته)",
-              "courseSectionId": null,
+              "sectionTitleRaw": "آمار و کاربرد آن در مدیریت -",
+              "courseSectionId": "math_stats",
               "courseSectionCandidates": [
-                "math_stats",
-                "management_theories",
-                "islamic",
-                "marketing"
+                "math_stats"
               ],
               "questionStart": 1,
+              "questionEnd": 10,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "بخش اول: آمار و کاربرد آن در مدیریت - سؤالات 1 تا 10",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 8,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 2,
+              "sectionTitleRaw": "مبانی سازمان و مدیریت -",
+              "courseSectionId": "management_theories",
+              "courseSectionCandidates": [
+                "management_theories"
+              ],
+              "questionStart": 11,
+              "questionEnd": 30,
+              "declaredCount": 20,
+              "computedCount": 20,
+              "rawRowText": "بخش دوم: مبانی سازمان و مدیریت - سؤالات 11 تا 30",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 21,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 3,
+              "sectionTitleRaw": "اصول و مبانی مدیریت از دیدگاه اسلام -",
+              "courseSectionId": "islamic",
+              "courseSectionCandidates": [
+                "islamic"
+              ],
+              "questionStart": 31,
+              "questionEnd": 40,
+              "declaredCount": 10,
+              "computedCount": 10,
+              "rawRowText": "بخش سوم: اصول و مبانی مدیریت از دیدگاه اسلام - سؤالات 31 تا 40",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 42,
+              "confidence": 0.9,
+              "validationStatus": "valid"
+            },
+            {
+              "sectionOrdinal": 4,
+              "sectionTitleRaw": "بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته -",
+              "courseSectionId": null,
+              "courseSectionCandidates": [
+                "marketing",
+                "management_theories"
+              ],
+              "questionStart": 41,
               "questionEnd": 70,
-              "declaredCount": 70,
-              "computedCount": 70,
-              "rawRowText": "1 | مجموعه دروس تخصصی (آمار و کاربرد آن در مدیریت - مبانی سازمان و مدیریت - اصول و مبانی مدیریت از دیدگاه اسلام - بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته) | 70 | 1 | 70",
-              "evidenceKind": "schedule_table",
-              "sourceBlockIndex": 6,
-              "confidence": 0.99,
+              "declaredCount": 30,
+              "computedCount": 30,
+              "rawRowText": "بخش چهارم: بازاریابی و مدیریت بازار پیشرفته - مدیریت استراتژیک پیشرفته - سؤالات 41 تا 70",
+              "evidenceKind": "section_heading",
+              "sourceBlockIndex": 53,
+              "confidence": 0.9,
               "validationStatus": "multi_subject_range"
             }
           ],
-          "sectionsSource": "schedule_table",
+          "sectionsSource": "section_heading",
           "keyTable": {
             "answerKeyCount": 70,
             "missingRuns": [],
@@ -8553,7 +9541,7 @@
     "incomplete": 7,
     "identityConflict": 29,
     "booklets": 83,
-    "ranges": 293,
+    "ranges": 352,
     "keyedBooklets": 30
   }
 }

@@ -82,7 +82,31 @@ describe('نگاشت عنوان درس', () => {
   });
 
   it('عنوان ناشناخته هیچ درسی نمی‌گیرد', () => {
-    expect(mapSectionTitle('اصول و مبانی نشر').courseId).toBeNull();
+    expect(mapSectionTitle('مبانی برنامه‌ریزی شهری').courseId).toBeNull();
+  });
+
+  it('درس‌های گردشگری، نشر و استعداد دکتری نگاشت می‌شوند', () => {
+    expect(mapSectionTitle('اصول و مبانی نشر').courseId).toBe('publishing');
+    expect(mapSectionTitle('روش تحقیق و آمار', { examSetCode: '2170' }).courseId).toBe(
+      'tourism_research_methods'
+    );
+    // عنوان مشترک مدیریت: بیرون مجموعهٔ گردشگری نباید گردشگری خوانده شود.
+    expect(mapSectionTitle('روش تحقیق و آمار').courseId).toBe('math_stats');
+    expect(mapSectionTitle('اصول و مبانی خط مشی گذاری در گردشگری').courseId).toBe('tourism_policy');
+    expect(mapSectionTitle('برنامه ریزی توسعه و مدیریت گردشگری').courseId).toBe(
+      'tourism_planning_management'
+    );
+    expect(mapSectionTitle('استعداد کمی و ریاضیاتی').courseId).toBe('phd_aptitude');
+    expect(mapSectionTitle('- الف: استعداد منطقی').courseId).toBe('phd_aptitude');
+    expect(mapSectionTitle('درک مطلب').courseId).toBe('phd_aptitude');
+  });
+
+  it('فهرست ویرگولی بیرون پرانتز به کاندیدهای جداگانه می‌شکند', () => {
+    const mapped = mapSectionTitle(
+      'آمار و کاربرد آن در مدیریت، مبانی سازمان و مدیریت، اصول و مبانی مدیریت از دیدگاه اسلام'
+    );
+    expect(mapped.courseId).toBeNull();
+    expect(mapped.candidates).toEqual(['math_stats', 'management_theories', 'islamic']);
   });
 });
 
@@ -134,7 +158,7 @@ describe('بازه‌های رسمی Word', () => {
 describe('تصمیم خودکار درس', () => {
   it('هر تصمیم پذیرفته‌شده شاهد و نسخه دارد', () => {
     for (const record of adjudications.records) {
-      expect(record.algorithmVersion).toBe('course-adjudication/1.0.0');
+      expect(record.algorithmVersion).toBe('course-adjudication/1.1.0');
       expect(record.adjudicatedAt).toBe('2026-12-06');
       if (record.outcome === 'AUTO_ACCEPTED_EXACT_RANGE') {
         expect(record.courseSectionId, record.questionId).toBeTruthy();
@@ -148,6 +172,12 @@ describe('تصمیم خودکار درس', () => {
       if (record.outcome === 'COURSE_UNRESOLVED_COMPOUND_RANGE') {
         expect(record.courseSectionId).toBeNull();
         expect(record.candidateCourseSectionIds.length).toBeGreaterThan(1);
+      }
+      if (record.outcome === 'COURSE_ACCEPTED_PRIOR_MAP_COMPOUND_RANGE') {
+        expect(record.courseSectionId, record.questionId).toBeTruthy();
+        expect(record.decisionMethod).toBe('prior_course_map');
+        expect(record.decisionConfidence).toBe(0.7);
+        expect(record.candidateCourseSectionIds).toContain(record.courseSectionId);
       }
     }
   });

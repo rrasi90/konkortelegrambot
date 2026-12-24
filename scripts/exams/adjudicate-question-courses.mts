@@ -14,12 +14,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const GENERATED_AT = '2026-12-06';
-const ALGORITHM_VERSION = 'course-adjudication/1.0.0';
+const ALGORITHM_VERSION = 'course-adjudication/1.1.0';
 const OUT_DIR = 'content/exam-adjudication';
 const DOCS_DIR = 'docs/exams';
 
 type Outcome =
   | 'AUTO_ACCEPTED_EXACT_RANGE'
+  | 'COURSE_ACCEPTED_PRIOR_MAP_COMPOUND_RANGE'
   | 'COURSE_UNRESOLVED_COMPOUND_RANGE'
   | 'COURSE_UNRESOLVED_UNMAPPED_TITLE'
   | 'UNRESOLVED_NO_RANGE_FOR_NUMBER'
@@ -31,6 +32,7 @@ interface RegistryRecord {
   examLevel: string | null;
   examYear: number | null;
   bookletCode: string | null;
+  bookletControlCode?: string | null;
   bookletQuestionNumber: number | null;
   nodeId: string | null;
 }
@@ -75,7 +77,7 @@ interface AdjudicationRecord {
   courseSectionId: string | null;
   candidateCourseSectionIds: string[];
   rangeId: string | null;
-  decisionMethod: 'word_section_range' | 'none';
+  decisionMethod: 'word_section_range' | 'prior_course_map' | 'none';
   decisionConfidence: number;
   decisionReason: string;
   previousCourseSectionId: string | null;
@@ -106,12 +108,14 @@ export function parseQuestionIdentity(record: RegistryRecord): {
       questionNumber: Number(match[4]),
     };
   }
+  // کد کنترل می‌تواند در رجیستری فقط در bookletControlCode ثبت شده باشد (مثل 1405 720A).
+  const fallbackControlCode = record.bookletCode ?? record.bookletControlCode ?? null;
   if (record.examLevel && record.bookletQuestionNumber !== null) {
     return {
       level: record.examLevel,
       year: record.examYear,
       setCode: null,
-      controlCode: record.bookletCode,
+      controlCode: fallbackControlCode,
       questionNumber: record.bookletQuestionNumber,
     };
   }
@@ -119,7 +123,7 @@ export function parseQuestionIdentity(record: RegistryRecord): {
     level: record.examLevel ?? 'unknown',
     year: record.examYear,
     setCode: null,
-    controlCode: record.bookletCode,
+    controlCode: fallbackControlCode,
     questionNumber: record.bookletQuestionNumber,
   };
 }
@@ -127,7 +131,8 @@ export function parseQuestionIdentity(record: RegistryRecord): {
 const adjudicate = (
   record: RegistryRecord,
   bookletLookup: Map<string, BookletRecord>,
-  previousCourse: string | null
+  previousCourse: string | null,
+  priorUniformCourse: string | null
 ): AdjudicationRecord => {
   const identity = parseQuestionIdentity(record);
   const identityKey = `${identity.level}:${identity.year}:${identity.controlCode}`;
@@ -228,6 +233,24 @@ const adjudicate = (
   }
 
   const compound = section.courseSectionCandidates.length > 1;
+  // بازهٔ ترکیبی که عنوانش دو درس را نام می‌برد، فقط وقتی به یک درس می‌رسد که
+  // همهٔ سؤال‌های همان بازه در نگاشت قبلی یک درس مشترک داشته باشند و آن درس
+  // در کاندیدهای عنوان باشد. این تصمیم «docx_range» نیست و شاهدش نگاشت قبلی است.
+  if (compound && priorUniformCourse && section.courseSectionCandidates.includes(priorUniformCourse)) {
+    return {
+      ...base,
+      outcome: 'COURSE_ACCEPTED_PRIOR_MAP_COMPOUND_RANGE',
+      courseSectionId: priorUniformCourse,
+      candidateCourseSectionIds: section.courseSectionCandidates,
+      rangeId,
+      decisionMethod: 'prior_course_map',
+      decisionConfidence: 0.7,
+      decisionReason: `بازهٔ ${number(section.questionStart)}–${number(section.questionEnd)} چند درس را در عنوان نام می‌برد (${section.courseSectionCandidates.join(
+        '، '
+      )})؛ همهٔ سؤال‌های این بازه در نگاشت قبلی «${priorUniformCourse}» بوده‌اند`,
+      changedFields: previousCourse === priorUniformCourse ? [] : ['courseSectionId'],
+    };
+  }
   return {
     ...base,
     outcome: compound ? 'COURSE_UNRESOLVED_COMPOUND_RANGE' : 'COURSE_UNRESOLVED_UNMAPPED_TITLE',
@@ -264,17 +287,73 @@ function main(): void {
     if (!existing || (existing.sourceTier === 'staging_extract' && sourceTier === 'owner_word')) {
       bookletLookup.set(key, { ...booklet, sourceTier });
     } else if (existing.sourceTier === sourceTier && existing.sourcePath !== booklet.sourcePath) {
-      // دو سند هم‌رده با همان هویت: تعارض منبع، نه انتخاب تصادفی.
-      existing.sections = existing.sections.map((section) => ({ ...section, validationStatus: 'source_conflict' }));
+      // دو سند هم‌رده با همان هویت: اگر یکی سربرگ بخش دارد همان انتخاب می‌شود؛
+      // فقط وقتی هر دو بازه دارند تعارض منبع ثبت می‌شود، نه انتخاب تصادفی.
+      const existingHasSections = existing.sections.length > 0;
+      const incomingHasSections = booklet.sections.length > 0;
+      if (incomingHasSections && !existingHasSections) {
+        bookletLookup.set(key, { ...booklet, sourceTier });
+      } else if (existingHasSections && !incomingHasSections) {
+        // سند کامل موجود را نگه می‌داریم.
+      } else if (existingHasSections && incomingHasSections) {
+        existing.sections = existing.sections.map((section) => ({
+          ...section,
+          validationStatus: 'source_conflict',
+        }));
+      }
     }
   }
 
   const examRecords = registry.records.filter(
     (record) => record.examYear !== null || /^q\.phd\d{4}\./.test(record.questionId)
   );
-  const records = examRecords.map((record) =>
-    adjudicate(record, bookletLookup, previousByQuestion.get(record.questionId) ?? null)
-  );
+
+  // پیش‌سنجی ثبات نگاشت قبلی در هر بازهٔ چنددرسی: فقط وقتی همهٔ سؤال‌های بازه
+  // یک درس غیرخالی مشترک داشته باشند، آن درس نامزد پذیرش است.
+  const rangePrior = new Map<string, { course: string | null; uniform: boolean }>();
+  for (const record of examRecords) {
+    const identity = parseQuestionIdentity(record);
+    if (!identity.controlCode || identity.questionNumber === null) continue;
+    const booklet = bookletLookup.get(`${identity.level}:${identity.year}:${identity.controlCode}`);
+    if (!booklet) continue;
+    const section = booklet.sections.find(
+      (candidate) =>
+        identity.questionNumber! >= candidate.questionStart && identity.questionNumber! <= candidate.questionEnd
+    );
+    if (!section || section.courseSectionId || section.courseSectionCandidates.length <= 1) continue;
+    const rangeId = `${booklet.examId}#${section.sectionOrdinal}`;
+    const prior = previousByQuestion.get(record.questionId) ?? null;
+    const entry = rangePrior.get(rangeId) ?? { course: null, uniform: true };
+    if (prior === null) {
+      entry.uniform = false;
+    } else if (entry.course === null) {
+      entry.course = prior;
+    } else if (entry.course !== prior) {
+      entry.uniform = false;
+    }
+    rangePrior.set(rangeId, entry);
+  }
+  const priorUniformCourseByRange = new Map<string, string>();
+  for (const [rangeId, entry] of rangePrior) {
+    if (entry.uniform && entry.course) priorUniformCourseByRange.set(rangeId, entry.course);
+  }
+
+  const records = examRecords.map((record) => {
+    const identity = parseQuestionIdentity(record);
+    const booklet = identity.controlCode
+      ? bookletLookup.get(`${identity.level}:${identity.year}:${identity.controlCode}`)
+      : undefined;
+    const section =
+      booklet && identity.questionNumber !== null
+        ? booklet.sections.find(
+            (candidate) =>
+              identity.questionNumber! >= candidate.questionStart && identity.questionNumber! <= candidate.questionEnd
+          )
+        : undefined;
+    const rangeId = booklet && section ? `${booklet.examId}#${section.sectionOrdinal}` : null;
+    const priorUniform = rangeId ? priorUniformCourseByRange.get(rangeId) ?? null : null;
+    return adjudicate(record, bookletLookup, previousByQuestion.get(record.questionId) ?? null, priorUniform);
+  });
 
   const byOutcome: Record<string, number> = {};
   for (const record of records) byOutcome[record.outcome] = (byOutcome[record.outcome] ?? 0) + 1;
@@ -288,7 +367,11 @@ function main(): void {
     (record) => record.courseSectionId && record.previousCourseSectionId !== record.courseSectionId
   );
   const rangeCovered = records.filter((record) => record.rangeId !== null);
-  const resolved = records.filter((record) => record.outcome === 'AUTO_ACCEPTED_EXACT_RANGE');
+  const resolved = records.filter(
+    (record) =>
+      record.outcome === 'AUTO_ACCEPTED_EXACT_RANGE' ||
+      record.outcome === 'COURSE_ACCEPTED_PRIOR_MAP_COMPOUND_RANGE'
+  );
 
   // شاهد هر بازه یک‌بار نگه داشته می‌شود، نه تکرار در هر یک از هزاران رکورد.
   const rangeEvidence: Record<string, Record<string, unknown>> = {};
@@ -316,6 +399,7 @@ function main(): void {
     inputs: {
       registry: 'apps/worker/src/data/canonical-question-registry.json',
       ranges: 'content/exam-sources/exam-section-ranges.json',
+      priorMap: 'docs/content-coverage/QUESTION-CHAPTER-MAP.json',
     },
     counts: {
       examCandidates: examRecords.length,
@@ -344,6 +428,7 @@ function main(): void {
 
   const outcomeRows: [Outcome, string][] = [
     ['AUTO_ACCEPTED_EXACT_RANGE', 'درس قطعی از بازهٔ Word'],
+    ['COURSE_ACCEPTED_PRIOR_MAP_COMPOUND_RANGE', 'بازهٔ چنددرسی با ثبات نگاشت قبلی'],
     ['COURSE_UNRESOLVED_COMPOUND_RANGE', 'بازهٔ چنددرسی؛ درس خالی'],
     ['COURSE_UNRESOLVED_UNMAPPED_TITLE', 'عنوان بازه بدون نگاشت'],
     ['UNRESOLVED_NO_RANGE_FOR_NUMBER', 'شماره خارج از همهٔ بازه‌ها'],
@@ -370,8 +455,8 @@ function main(): void {
     '',
     '## ۲. پوشش به تفکیک مقطع',
     '',
-    '| مقطع | کل | درس قطعی | بازه چنددرسی | بدون Word |',
-    '|---|---:|---:|---:|---:|'
+    '| مقطع | کل | درس قطعی | بازه چنددرسی (نگاشت قبلی) | بازه چنددرسی حل‌نشده | بدون Word |',
+    '|---|---:|---:|---:|---:|---:|'
   );
   for (const level of Object.keys(byLevel).sort()) {
     const bucket = byLevel[level];
@@ -380,8 +465,8 @@ function main(): void {
       (bucket.UNRESOLVED_NO_WORD_EVIDENCE ?? 0) + (bucket.UNRESOLVED_REGISTRY_BOOKLET_MISSING ?? 0);
     lines.push(
       `| ${levelLabel[level] ?? level} | ${number(total)} | ${number(bucket.AUTO_ACCEPTED_EXACT_RANGE ?? 0)} | ${number(
-        bucket.COURSE_UNRESOLVED_COMPOUND_RANGE ?? 0
-      )} | ${number(noWord)} |`
+        bucket.COURSE_ACCEPTED_PRIOR_MAP_COMPOUND_RANGE ?? 0
+      )} | ${number(bucket.COURSE_UNRESOLVED_COMPOUND_RANGE ?? 0)} | ${number(noWord)} |`
     );
   }
   lines.push(

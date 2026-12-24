@@ -80,7 +80,35 @@ export interface DocumentRecord {
 }
 
 /** نگاشت عنوان خام درس به شناسهٔ canonical؛ هر قاعده شناسه و اولویت دارد. */
-const COURSE_RULES: { id: string; ruleId: string; test: RegExp }[] = [
+const COURSE_RULES: {
+  id: string;
+  ruleId: string;
+  test: RegExp;
+  /** در صورت وجود، قاعده فقط برای مجموعه‌های امتحانی نام‌برده اعمال می‌شود. */
+  setCodes?: string[];
+}[] = [
+  // درس‌های گردشگری، نشر و استعداد دکتری پیش از قواعد عمومی می‌آیند تا
+  // «آمار» در «روش تحقیق و آمار» یا «ریاضیاتی» در «استعداد کمی و ریاضیاتی»
+  // آن‌ها را به math_stats نکشاند. «روش تحقیق و آمار» عنوان مشترک مدیریت
+  // (مجموعهٔ ۲۱۰۷) هم هست، پس فقط در مجموعهٔ گردشگری ۲۱۷۰ گردشگری خوانده می‌شود.
+  {
+    id: 'tourism_research_methods',
+    ruleId: 'title.tourism_research_methods',
+    test: /روش\s*تحقیق\s*و\s*آمار/,
+    setCodes: ['2170'],
+  },
+  { id: 'tourism_policy', ruleId: 'title.tourism_policy', test: /خط\s*مشی\s*گذاری\s*در\s*گردشگری/ },
+  {
+    id: 'tourism_planning_management',
+    ruleId: 'title.tourism_planning_management',
+    test: /برنامه\s*ریزی\s*توسعه\s*و\s*مدیریت\s*گردشگری/,
+  },
+  { id: 'publishing', ruleId: 'title.publishing', test: /اصول\s*و\s*مبانی\s*نشر/ },
+  {
+    id: 'phd_aptitude',
+    ruleId: 'title.phd_aptitude',
+    test: /درک\s*مطلب|توانایی\s*تحلیلی|استعداد\s*(?:کمی|منطقی|تجسمی)/,
+  },
   { id: 'business_transportation', ruleId: 'title.business_transportation', test: /بازرگانی\s*و\s*حمل/ },
   { id: 'transportation', ruleId: 'title.transportation', test: /حمل\s*و?\s*نقل/ },
   { id: 'english', ruleId: 'title.english', test: /زبان/ },
@@ -103,8 +131,18 @@ const COURSE_RULES: { id: string; ruleId: string; test: RegExp }[] = [
  * یک بازهٔ چنددرسی (مثل دفترچهٔ تخصصی دکتری) به یک درس نسبت داده نمی‌شود.
  * خروجی: درس یکتا، چند کاندید، یا هیچ.
  */
-export function mapSectionTitle(title: string): { courseId: string | null; candidates: string[] } {
+export function mapSectionTitle(
+  title: string,
+  context: { examSetCode?: string | null } = {}
+): { courseId: string | null; candidates: string[] } {
   const normalized = squash(title);
+  const setCode = context.examSetCode ?? null;
+  const matchRule = (part: string): string | null =>
+    COURSE_RULES.find(
+      (rule) =>
+        rule.test.test(part) &&
+        (!rule.setCodes || (setCode !== null && rule.setCodes.includes(setCode)))
+    )?.id ?? null;
   // فقط خط تیره مرز عنوان‌های چنددرسی است؛ «،» داخل پرانتز (دریایی، زمینی و هوایی)
   // نباید عنوان را بشکند. محتوای پرانتز توضیح تکمیلی است (کد کنترل، تعداد سؤال،
   // زمان) و مرز درس نیست، پس پیش از شکستن حذف می‌شود.
@@ -121,8 +159,34 @@ export function mapSectionTitle(title: string): { courseId: string | null; candi
   // «عمومی/تخصصی/پیشرفته» صفت دفترچه است، نه درس دوم.
   const subjectParts = rawParts.filter((part) => !/^(عمومی|تخصصی|پیشرفته)$/.test(part));
   const parts = subjectParts.length > 0 ? subjectParts : rawParts;
-  const perPart = (parts.length > 1 ? parts : [withoutMetadataParens || normalized]).map(
-    (part) => COURSE_RULES.find((rule) => rule.test.test(part))?.id ?? null
+
+  // فهرست درس‌ها با «،» یا «,» بیرون پرانتز جدا می‌شود، اما فقط وقتی همهٔ
+  // اجزا به یک قاعده برسند. ویرگول داخل پرانتز (دریایی، زمینی و هوایی) و
+  // توضیح دفترچه هرگز مرز درس نیست.
+  const splitSubjectList = (part: string): string[] => {
+    const pieces: string[] = [];
+    let depth = 0;
+    let current = '';
+    for (const char of part) {
+      if (char === '(' || char === '（') depth += 1;
+      else if (char === ')' || char === '）') depth = Math.max(0, depth - 1);
+      if ((char === ',' || char === '،') && depth === 0) {
+        pieces.push(current.trim());
+        current = '';
+        continue;
+      }
+      current += char;
+    }
+    pieces.push(current.trim());
+    const nonEmpty = pieces.filter(Boolean);
+    if (nonEmpty.length <= 1) return [part];
+    const allMapped = nonEmpty.every((piece) => matchRule(piece) !== null);
+    return allMapped ? nonEmpty : [part];
+  };
+
+  const expandedParts = parts.flatMap(splitSubjectList);
+  const perPart = (expandedParts.length > 1 ? expandedParts : [withoutMetadataParens || normalized]).map(
+    (part) => matchRule(part)
   );
   const distinct = [...new Set(perPart.filter((value): value is string => value !== null))];
   // بازهٔ چندجزئی فقط وقتی یک درس می‌گیرد که همهٔ اجزا نگاشت شده باشند. یک جزء ناشناخته
@@ -389,7 +453,7 @@ function parseDocument(sourcePath: string): ParsedDocument {
         const to = Number(heading[2]);
         if (to >= from) {
           const title = text.replace(/^.*?بخش\s+\S+\s*[:：]?\s*/, '').replace(/\s*\(?سؤالات?.*$/, '').trim();
-          const mapped = mapSectionTitle(title);
+          const mapped = mapSectionTitle(title, { examSetCode });
           pushRange(headingRangesByBooklet, currentBooklet, {
             sectionOrdinal: (headingRangesByBooklet.get(currentBooklet)?.length ?? 0) + 1,
             sectionTitleRaw: title || text.slice(0, 120),
@@ -451,7 +515,7 @@ function parseDocument(sourcePath: string): ParsedDocument {
       const to = toNumber(row[schedule.cols.to] ?? '');
       const declared = toNumber(row[schedule.cols.count] ?? '');
       if (from === null || to === null) return;
-      const mapped = mapSectionTitle(title);
+      const mapped = mapSectionTitle(title, { examSetCode });
       const computed = to - from + 1;
       pushRange(rangesByBooklet, booklet, {
         sectionOrdinal: ordinal + 1,
@@ -489,14 +553,30 @@ function parseDocument(sourcePath: string): ParsedDocument {
     .map(([bookletNumber, controlCode]) => {
       const tableRanges = rangesByBooklet.get(bookletNumber) ?? [];
       const headingRanges = headingRangesByBooklet.get(bookletNumber) ?? [];
-      let sections = tableRanges.length > 0 ? tableRanges : headingRanges;
+      // سربرگ‌های چاپی دقیق‌تر از ردیف «مجموعه دروس» جدول‌اند، اما فقط وقتی
+      // تعدادشان بیشتر است و بازهٔ کلشان دقیقاً همان بازهٔ جدول است.
+      const headingSpanMatches = (): boolean => {
+        if (headingRanges.length === 0 || tableRanges.length === 0) return false;
+        if (headingRanges.length <= tableRanges.length) return false;
+        const tableMin = Math.min(...tableRanges.map((section) => section.questionStart));
+        const tableMax = Math.max(...tableRanges.map((section) => section.questionEnd));
+        const headingMin = Math.min(...headingRanges.map((section) => section.questionStart));
+        const headingMax = Math.max(...headingRanges.map((section) => section.questionEnd));
+        return headingMin === tableMin && headingMax === tableMax;
+      };
+      const useHeadings = headingSpanMatches();
+      let sections = useHeadings
+        ? headingRanges
+        : tableRanges.length > 0
+          ? tableRanges
+          : headingRanges;
       const keys = keyByBooklet.get(bookletNumber) ?? new Map<number, number>();
       const declared = declaredByBooklet.get(bookletNumber) ?? tableFacts.declared.get(bookletNumber) ?? null;
       // دفترچه‌ای که هیچ سربرگ بخش ندارد ولی عنوان و تعداد سؤالش روشن است: یک بازهٔ
       // کل دفترچه، فقط وقتی عنوان دفترچه درس را مشخص می‌کند؛ نه حدس از متن سؤال.
       if (sections.length === 0 && declared !== null && declared > 0) {
         const bookletTitle = bookletTitles.get(bookletNumber) ?? '';
-        const mapped = mapSectionTitle(bookletTitle);
+        const mapped = mapSectionTitle(bookletTitle, { examSetCode });
         const courseSectionId = mapped.courseId ?? (/زبان/.test(bookletTitle) ? 'english' : null);
         if (courseSectionId) {
           sections = [
@@ -517,6 +597,17 @@ function parseDocument(sourcePath: string): ParsedDocument {
             },
           ];
         }
+      }
+      // دفترچهٔ دروس تخصصی دکتری مدیریت (620C/820A) در بانک و تاکسونومی یک درس
+      // چتری «phd_specialized» است؛ عنوان چاپی مجموعه‌دروس نباید نگاشت را چندپاره
+      // یا خالی بگذارد.
+      if (examLevel === 'doctorate' && (controlCode === '620C' || controlCode === '820A') && sections.length > 0) {
+        sections = sections.map((section) => ({
+          ...section,
+          courseSectionId: 'phd_specialized',
+          courseSectionCandidates: ['phd_specialized'],
+          validationStatus: 'valid',
+        }));
       }
       const total = declared ?? (sections.length > 0 ? Math.max(...sections.map((section) => section.questionEnd)) : keys.size);
       const missingRuns: { start: number; end: number }[] = [];
@@ -539,7 +630,13 @@ function parseDocument(sourcePath: string): ParsedDocument {
         bookletControlCode: controlCode,
         declaredQuestionCount: declared,
         sections,
-        sectionsSource: tableRanges.length > 0 ? 'schedule_table' : headingRanges.length > 0 ? 'section_heading' : 'none',
+        sectionsSource: useHeadings
+          ? 'section_heading'
+          : tableRanges.length > 0
+            ? 'schedule_table'
+            : headingRanges.length > 0
+              ? 'section_heading'
+              : 'none',
         keyTable: {
           answerKeyCount: keys.size,
           missingRuns,

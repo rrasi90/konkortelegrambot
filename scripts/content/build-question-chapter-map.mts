@@ -164,6 +164,7 @@ interface AdjudicationRecord {
   courseSectionId: string | null;
   candidateCourseSectionIds: string[];
   rangeId: string | null;
+  decisionMethod: string;
   decisionConfidence: number;
   decisionReason: string;
 }
@@ -193,8 +194,11 @@ for (const question of questions) {
     rangeId = adjudication.rangeId;
     if (adjudication.courseSectionId) {
       // بازهٔ رسمی Word بر حدس نودی مقدم است، حتی اگر نود درس دیگری را پیشنهاد داده باشد.
+      // تصمیم بازهٔ چنددرسی که از ثبات نگاشت قبلی آمده، شاهد Word یکتا ندارد و
+      // «docx_range» خوانده نمی‌شود.
       section = adjudication.courseSectionId as typeof section;
-      courseAssignmentStatus = 'docx_range';
+      courseAssignmentStatus =
+        adjudication.decisionMethod === 'prior_course_map' ? 'node_taxonomy' : 'docx_range';
       courseAssignmentEvidence = adjudication.decisionReason;
       courseAssignmentConfidence = adjudication.decisionConfidence;
     } else if (section === 'unmapped') {
