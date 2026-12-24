@@ -32,7 +32,7 @@ export const EXPECTED = {
   taxonomyVersion: 'all-courses-taxonomy-v2',
   topics: 131,
   dossiers: 131,
-  flashcards: 59,
+  flashcards: 278,
   lowConfidenceAssignments: 2460,
   explanations: 6319,
   official: 709,
@@ -43,6 +43,10 @@ export const EXPECTED = {
   multiAnswer: 1,
   unresolved: 17,
   escalations: 2691,
+  explanationSourceGaps: 694,
+  sourceGapKeyOnly: 652,
+  sourceGapCorrupt: 27,
+  sourceGapConflict: 15,
   legacyEscalations: 2678,
   addedOwner: 3,
   closedEscalations: 4,
@@ -115,6 +119,30 @@ const CORRUPT_RE = /\?{4,}/;
 const FLASHCARD_ID_RE = /^fc\.[a-z0-9][a-z0-9._-]*$/;
 const STORY_ID_RE = /^story\.[a-z0-9][a-z0-9._-]*\.ep[0-9]{2}$/;
 const EPISODE_ID_RE = /^ep\.[a-z0-9][a-z0-9._-]*\.ep[0-9]{2}$/;
+const FLASHCARD_SOURCE_ORIGIN = new Map([
+  ['existing_authored_catalog_candidate', 'existing_authored_catalog'],
+  ['topic_metadata_flashcard_candidate', 'topic_metadata_auto_generated'],
+]);
+const PRIORITY_FLASHCARD_COURSES = new Set([
+  'course.phd_specialized',
+  'course.phd_aptitude',
+  'course.business_transportation',
+  'course.public_finance',
+  'course.accounting',
+  'course.financial_management',
+  'course.transportation',
+  'course.publishing',
+  'course.governmental_accounting',
+  'course.islamic',
+  'course.economics',
+  'course.human_resources',
+]);
+const SOURCE_GAP_REASONS = new Set([
+  'bank_key_only_prose_missing',
+  'corrupt_bank_text',
+  'bank_prose_conflict_or_missing_shape',
+]);
+const EXPLANATION_TEMPLATE_MARKER = 'متن استدلال هفت‌بخشی کامل برای این سؤال در دسترس نیست';
 
 // ---------------------------------------------------------------------------
 // File helpers
@@ -264,6 +292,10 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
     multiAnswer: 0,
     unresolved: 0,
     escalations: 0,
+    explanationSourceGaps: 0,
+    sourceGapKeyOnly: 0,
+    sourceGapCorrupt: 0,
+    sourceGapConflict: 0,
     stories: 0,
     lowConfidenceAssignments: 0,
     audioMetadata: 0,
@@ -303,6 +335,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
   const excludedLoaded = readJsonFile(repoRoot, p('stage1/excluded-questions.json'), errors);
   const derivedKeysLoaded = readJsonFile(repoRoot, p('stage2/derived-keys.json'), errors);
   const escalationsLoaded = readJsonFile(repoRoot, p('stage2/escalations.json'), errors);
+  const explanationSourceGapsLoaded = readJsonFile(repoRoot, p('stage2/explanation-source-gaps.json'), errors);
   const statusLoaded = readJsonFile(repoRoot, p('pipeline-status.json'), errors);
   const catalogLoaded = readJsonFile(repoRoot, 'content/exam-import-staging/catalog-index.json', errors);
 
@@ -1074,6 +1107,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
   const flashcardById = new Map();
   if (flashcardRows) {
     const rel = p('stage1/flashcards.jsonl');
+    const cardLayersByTopic = new Map();
     flashcardRows.forEach(({ line, value: rec }) => {
       const at = (field) => `${rel}:${line}: ${field}`;
       if (!isPlainObject(rec)) {
@@ -1104,14 +1138,46 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       if (!Array.isArray(rec.tags) || rec.tags.some((t) => typeof t !== 'string')) {
         errors.push(`${at('tags')}: must be an array of strings`);
       }
-      if (rec.source !== 'existing_authored_catalog_candidate') errors.push(`${at('source')}: must be "existing_authored_catalog_candidate"`);
-      if (rec.origin !== 'existing_authored_catalog') errors.push(`${at('origin')}: must be "existing_authored_catalog"`);
+      if (typeof rec.source !== 'string' || !FLASHCARD_SOURCE_ORIGIN.has(rec.source)) {
+        errors.push(`${at('source')}: unsupported flashcard source ${JSON.stringify(rec.source)}`);
+      } else if (rec.origin !== FLASHCARD_SOURCE_ORIGIN.get(rec.source)) {
+        errors.push(`${at('origin')}: source "${rec.source}" requires origin "${FLASHCARD_SOURCE_ORIGIN.get(rec.source)}"`);
+      }
       if (rec.verified !== false) errors.push(`${at('verified')}: must be false`);
       if (rec.rights_status !== 'pending_review') errors.push(`${at('rights_status')}: must be "pending_review"`);
       if (rec.review_required !== true) errors.push(`${at('review_required')}: must be true`);
+      if (typeof rec.topic_id === 'string') {
+        if (!cardLayersByTopic.has(rec.topic_id)) cardLayersByTopic.set(rec.topic_id, new Set());
+        cardLayersByTopic.get(rec.topic_id).add(rec.layer);
+      }
     });
     if (flashcards.length !== EXPECTED.flashcards) {
       errors.push(`${rel}: expected ${EXPECTED.flashcards} flashcards, got ${flashcards.length}`);
+    }
+    const topicMetadataCards = flashcards.filter((rec) => rec.source === 'topic_metadata_flashcard_candidate');
+    if (topicMetadataCards.length !== 219) {
+      errors.push(`${rel}: expected 219 topic-metadata flashcards, got ${topicMetadataCards.length}`);
+    }
+    // Zero cardless courses.
+    for (const course of taxonomy?.courses || []) {
+      const courseTopicIds = (course.topics || []).map((t) => t.topic_id);
+      const hasCard = courseTopicIds.some((tid) => cardLayersByTopic.has(tid));
+      if (!hasCard) errors.push(`${rel}: course "${course.course_id}" has no flashcards`);
+    }
+    // Every topic of the 12 priority courses must have at least one L1, L2 and L3 card.
+    let priorityTopicCount = 0;
+    for (const [topicId, topic] of topicMap.entries()) {
+      if (!PRIORITY_FLASHCARD_COURSES.has(topic.course_id)) continue;
+      priorityTopicCount += 1;
+      const layers = cardLayersByTopic.get(topicId) || new Set();
+      for (const layer of ['L1', 'L2', 'L3']) {
+        if (!layers.has(layer)) {
+          errors.push(`${rel}: priority topic "${topicId}" is missing a ${layer} flashcard`);
+        }
+      }
+    }
+    if (priorityTopicCount !== 73) {
+      errors.push(`${rel}: expected 73 priority flashcard topics, got ${priorityTopicCount}`);
     }
     summary.flashcards = flashcards.length;
   }
@@ -1595,6 +1661,119 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
     }
   }
 
+  // ---- Stage 2: explanation-source-gaps.json -----------------------------
+  if (explanationSourceGapsLoaded) {
+    const rel = p('stage2/explanation-source-gaps.json');
+    const gaps = explanationSourceGapsLoaded.value;
+    if (!isPlainObject(gaps)) {
+      errors.push(`${rel}: root must be a JSON object`);
+    } else {
+      if (gaps.schema_version !== 1) errors.push(`${rel}: schema_version: must be 1`);
+      if (typeof gaps.generated_by !== 'string' || !gaps.generated_by.trim()) {
+        errors.push(`${rel}: generated_by: must be a non-empty string`);
+      }
+      if (gaps.policy !== 'no_guessed_explanations_and_no_forced_drafts') {
+        errors.push(`${rel}: policy: must be "no_guessed_explanations_and_no_forced_drafts"`);
+      }
+      if (typeof gaps.note !== 'string' || !gaps.note.trim()) errors.push(`${rel}: note: must be a non-empty string`);
+      if (!Array.isArray(gaps.items)) {
+        errors.push(`${rel}: items: must be an array`);
+      } else {
+        const gapIds = new Set();
+        const reasonCounts = {};
+        gaps.items.forEach((item, i) => {
+          const at = (field) => `${rel}: items[${i}].${field}`;
+          if (!isPlainObject(item)) {
+            errors.push(`${rel}: items[${i}]: must be an object`);
+            return;
+          }
+          if (typeof item.question_id !== 'string' || !item.question_id.trim()) {
+            errors.push(`${at('question_id')}: must be a non-empty string`);
+          } else {
+            if (gapIds.has(item.question_id)) errors.push(`${at('question_id')}: duplicate "${item.question_id}"`);
+            gapIds.add(item.question_id);
+            if (canonicalKnown && !canonicalIds.has(item.question_id)) {
+              errors.push(`${at('question_id')}: "${item.question_id}" is not a canonical question id`);
+            }
+          }
+          const topic = topicMap.get(item.topic_id);
+          if (!topic) {
+            errors.push(`${at('topic_id')}: "${item.topic_id}" is not in taxonomy`);
+          } else if (item.course_id !== topic.course_id) {
+            errors.push(`${at('course_id')}: must match topic course "${topic.course_id}"`);
+          }
+          if (!SOURCE_GAP_REASONS.has(item.reason_code)) {
+            errors.push(`${at('reason_code')}: unsupported reason ${JSON.stringify(item.reason_code)}`);
+          } else {
+            reasonCounts[item.reason_code] = (reasonCounts[item.reason_code] || 0) + 1;
+          }
+          if (item.status !== 'open') errors.push(`${at('status')}: must be "open"`);
+          if (typeof item.detail_code !== 'string' || !item.detail_code.trim()) {
+            errors.push(`${at('detail_code')}: must be a non-empty string`);
+          }
+          if (typeof item.detail !== 'string' || !item.detail.trim()) {
+            errors.push(`${at('detail')}: must be a non-empty string`);
+          } else if (CORRUPT_RE.test(item.detail)) {
+            errors.push(`${at('detail')}: contains a corrupt question-mark run`);
+          }
+        });
+        if (gaps.items.length !== EXPECTED.explanationSourceGaps) {
+          errors.push(`${rel}: expected ${EXPECTED.explanationSourceGaps} source gap items, got ${gaps.items.length}`);
+        }
+        const expectedReasonCounts = {
+          bank_key_only_prose_missing: EXPECTED.sourceGapKeyOnly,
+          corrupt_bank_text: EXPECTED.sourceGapCorrupt,
+          bank_prose_conflict_or_missing_shape: EXPECTED.sourceGapConflict,
+        };
+        for (const [reason, expected] of Object.entries(expectedReasonCounts)) {
+          if ((reasonCounts[reason] || 0) !== expected) {
+            errors.push(`${rel}: expected ${expected} "${reason}" items, got ${reasonCounts[reason] || 0}`);
+          }
+        }
+        if (!isPlainObject(gaps.totals)) {
+          errors.push(`${rel}: totals: must be an object`);
+        } else {
+          if (gaps.totals.total !== gaps.items.length) {
+            errors.push(`${rel}: totals.total: must equal items.length (${gaps.items.length})`);
+          }
+          for (const [reason, expected] of Object.entries(expectedReasonCounts)) {
+            if (gaps.totals[reason] !== expected) {
+              errors.push(`${rel}: totals.${reason}: expected ${expected}, got ${gaps.totals[reason]}`);
+            }
+          }
+        }
+        // The open gaps must match exactly the template explanation rows in stage 2.
+        if (canonicalKnown && expRows) {
+          const templateIds = new Set(
+            explanations
+              .filter(
+                (rec) =>
+                  isPlainObject(rec) &&
+                  Array.isArray(rec.reasoning_steps) &&
+                  rec.reasoning_steps.some(
+                    (step) =>
+                      typeof step?.claim === 'string' &&
+                      step.claim.includes(EXPLANATION_TEMPLATE_MARKER),
+                  ),
+              )
+              .map((rec) => rec.question_id),
+          );
+          if (!sameStringSet(gapIds, templateIds)) {
+            const missing = [...templateIds].filter((id) => !gapIds.has(id));
+            const extra = [...gapIds].filter((id) => !templateIds.has(id));
+            errors.push(
+              `${rel}: question id set differs from template explanation rows (missing=${missing.slice(0, 5).join(',') || 'none'}, extra=${extra.slice(0, 5).join(',') || 'none'})`,
+            );
+          }
+        }
+        summary.explanationSourceGaps = gaps.items.length;
+        summary.sourceGapKeyOnly = reasonCounts.bank_key_only_prose_missing || 0;
+        summary.sourceGapCorrupt = reasonCounts.corrupt_bank_text || 0;
+        summary.sourceGapConflict = reasonCounts.bank_prose_conflict_or_missing_shape || 0;
+      }
+    }
+  }
+
   // ---- Stage 3: stories ---------------------------------------------------
   if (storyRows) {
     const rel = p('stage3/stories.jsonl');
@@ -1643,7 +1822,13 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       if (rec.language !== 'fa') errors.push(`${at('language')}: must be "fa"`);
       if (rec.review_status !== 'DRAFT') errors.push(`${at('review_status')}: must be "DRAFT"`);
       if (rec.rights_status !== 'pending_review') errors.push(`${at('rights_status')}: must be "pending_review"`);
-      if (rec.tts_text_sha256 !== null) errors.push(`${at('tts_text_sha256')}: must be null before audio approval`);
+      if (typeof rec.tts_text !== 'string' || !rec.tts_text.trim()) {
+        errors.push(`${at('tts_text')}: must be a non-empty TTS derivative of reference_text`);
+      } else if (typeof rec.tts_text_sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(rec.tts_text_sha256)) {
+        errors.push(`${at('tts_text_sha256')}: must be a sha256 hex string derived from tts_text`);
+      } else if (sha256Hex(rec.tts_text) !== rec.tts_text_sha256) {
+        errors.push(`${at('tts_text_sha256')}: sha256 of tts_text does not match`);
+      }
       if (typeof rec.reference_text !== 'string' || !rec.reference_text.trim()) {
         errors.push(`${at('reference_text')}: must be a non-empty string`);
       } else if (sha256Hex(rec.reference_text) !== rec.reference_text_sha256) {
@@ -1818,6 +2003,9 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
         checkOutputsExist('stage2', s2.outputs);
         checkOutputsExist('stage3', s3.outputs);
         checkOutputsExist('stage4', s4.outputs);
+        if (!Array.isArray(s2.outputs) || !s2.outputs.includes('stage2/explanation-source-gaps.json')) {
+          errors.push(`${rel}: stages.stage2.outputs: must include "stage2/explanation-source-gaps.json"`);
+        }
         if (!Array.isArray(s4.outputs) || s4.outputs.length !== 0) {
           errors.push(`${rel}: stages.stage4.outputs: must be empty while audio is deferred`);
         }
@@ -1848,6 +2036,10 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
           ['stage2', s2.counts?.multi_answer, summary.multiAnswer],
           ['stage2', s2.counts?.unresolved_after_research, summary.unresolved],
           ['stage2', s2.counts?.escalations, summary.escalations],
+          ['stage2', s2.counts?.explanation_source_gaps, summary.explanationSourceGaps],
+          ['stage2', s2.counts?.explanation_source_gap_bank_key_only, summary.sourceGapKeyOnly],
+          ['stage2', s2.counts?.explanation_source_gap_corrupt, summary.sourceGapCorrupt],
+          ['stage2', s2.counts?.explanation_source_gap_conflict_or_missing_shape, summary.sourceGapConflict],
           ['stage3', s3.counts?.stories, stories.length],
           ['stage3', s3.counts?.episodes, stories.length],
         ];

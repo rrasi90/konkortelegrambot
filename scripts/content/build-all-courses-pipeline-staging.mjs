@@ -34,6 +34,7 @@ import {
   PEDAGOGICAL_EXCEPTIONS,
 } from './data/all-courses-taxonomy.mjs';
 import { FLASHCARDS } from '../../src/data/flashcards.ts';
+import { TOPIC_FLASHCARDS } from './data/all-courses-topic-flashcards.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 export const DEFAULT_REPO_ROOT = resolve(SCRIPT_DIR, '..', '..');
@@ -71,6 +72,78 @@ const NEGATIVE_STATUSES = new Set(['no_correct_option', 'unresolved_after_resear
 const DERIVED_STATUSES = new Set(['derived_verified', 'derived_needs_review']);
 const CORRUPT_RE = /\?{4,}/;
 
+// Expected open explanation source gaps after Action 5 Part A converted the
+// 20 bank-prose rows whose prose agreed with the bank key and question shape.
+const EXPECTED_SOURCE_GAPS = 694;
+const EXPECTED_SOURCE_GAP_KEY_ONLY = 652;
+const EXPECTED_SOURCE_GAP_CORRUPT = 27;
+const EXPECTED_SOURCE_GAP_CONFLICT = 15;
+
+// The 15 bank-prose template rows whose prose conflicts with the question or
+// key, uses a missing figure, or is unrelated; each stays open for human review.
+const BANK_PROSE_ESCALATIONS = new Map([
+  ['q.k1391.60', {
+    detail_code: 'key_conflict_and_garbled_tableau',
+    detail: 'کلید بانک گزینهٔ ۲ را ثبت کرده اما متن توضیح گزینهٔ ۳ را پاسخ می‌داند و جدول سیمپلکس صورت سؤال مخدوش است؛ بازنویسی بدون داوری انسانی ممکن نیست.',
+  }],
+  ['q.k1392.76', {
+    detail_code: 'key_conflict_non_degenerate_basis',
+    detail: 'کلید بانک گزینهٔ ۲ یعنی مقدار n منهای یک را ثبت کرده، اما متن توضیح حالت غیرتبهگن را برابر n می‌داند؛ اختلاف مبنای حل باید با داوری انسانی روشن شود.',
+  }],
+  ['q.k1392.225', {
+    detail_code: 'question_parameter_mismatch_vc',
+    detail: 'در صورت سؤال مقدار سرمایهٔ متغیر سه آمده اما متن توضیح با عدد شش محاسبه کرده و کلید بانک گزینهٔ اصفهان است؛ تطبیق پارامترها نیازمند داوری است.',
+  }],
+  ['q.k1395.46', {
+    detail_code: 'question_data_missing_value_and_median_mismatch',
+    detail: 'داده‌های صورت سؤال مقدار هفت مورد استفادهٔ متن توضیح را ندارد و میانهٔ حاصل نیز با آن نمی‌خواند؛ بازسازی داده‌ها بدون منبع رسمی ممکن نیست.',
+  }],
+  ['q.k1396.65', {
+    detail_code: 'question_matrix_mismatch',
+    detail: 'ماتریس صورت سؤال با ماتریسی که متن توضیح از آن اثر و دترمینان گرفته یکی نیست؛ محاسبهٔ مجدد نیازمند داوری انسانی است.',
+  }],
+  ['q.k1396.99', {
+    detail_code: 'prose_answer_not_in_options',
+    detail: 'پاسخ محاسبه‌شده در متن توضیح منفی یک‌سوم است که در گزینه‌ها نیامده و کلید بانک منفی ده‌سوم است؛ اصلاح توضیح یا صورت سؤال نیازمند تصمیم مالک است.',
+  }],
+  ['q.k1396.176', {
+    detail_code: 'ambiguous_two_optimal_options',
+    detail: 'صورت سؤال دو توالی بهینهٔ متفاوت دارد که در گزینه‌های یک و سه آمده‌اند و پروندهٔ ارجاع باز موجود نیز همین ابهام را ثبت کرده است؛ انتخاب یک گزینه بدون داوری ممکن نیست.',
+  }],
+  ['q.k1397.111', {
+    detail_code: 'question_parameter_mismatch_tax_consumption',
+    detail: 'متن توضیح با مالیات نرخ ده‌صدم درآمد و مصرف صد و ده محاسبه کرده، در حالی که صورت سؤال نرخ هفده‌صدم و مصرف صد و بیست دارد؛ هم‌راستاسازی نیازمند داوری است.',
+  }],
+  ['q.k1397.180', {
+    detail_code: 'missing_figure',
+    detail: 'متن توضیح به «شکل زیر» ارجاع می‌دهد اما شکلی برای این سؤال در دسترس نیست؛ توضیح بدون شکل مرجع قابل بازنویسی نیست.',
+  }],
+  ['q.k1398.83', {
+    detail_code: 'key_conflict_option',
+    detail: 'کلید بانک گزینهٔ ۲ یعنی کارکنان را پاسخ می‌داند اما متن توضیح گزینهٔ ۳ یعنی ذی‌نفعان اصلی را برمی‌گزیند؛ رفع اختلاف نیازمند داوری انسانی است.',
+  }],
+  ['q.k1398.162', {
+    detail_code: 'question_parameter_mismatch_leverage',
+    detail: 'اعداد درجهٔ اهرم عملیاتی و مالی در متن توضیح با اعداد صورت سؤال یکی نیست؛ محاسبهٔ درست باید با داده‌های رسمی بازانجام شود.',
+  }],
+  ['q.k1400.96', {
+    detail_code: 'question_parameter_mismatch_price',
+    detail: 'صورت سؤال قیمت شش را داده اما متن توضیح با قیمت نه حل کرده و گزینهٔ منفی یک را ثبت کرده در حالی که پاسخ محاسبه منفی یک‌دوم است؛ اصلاح نیازمند داوری است.',
+  }],
+  ['q.k1400.180', {
+    detail_code: 'option_order_mismatch',
+    detail: 'در متن توضیح ترتیب گزینهٔ یک برخلاف صورت سؤال میانگین قدر مطلق خطا و میانگین مربع خطا را جابه‌جا کرده است؛ انطباق گزینه‌ها باید با صورت سؤال رسمی بررسی شود.',
+  }],
+  ['q.k1403.186', {
+    detail_code: 'unrelated_prose_nps',
+    detail: 'متن توضیح دربارهٔ شاخص خالص ترویج‌کنندگان است و با پرسش صورت سؤال ارتباطی ندارد؛ توضیح از منبع نامرتبط آمده و بازنویسی نیازمند داوری است.',
+  }],
+  ['q.k1405.87', {
+    detail_code: 'key_conflict_option',
+    detail: 'کلید بانک گزینهٔ ۱ یعنی بزرگ‌تر از یک را پاسخ می‌داند در حالی که متن توضیح گزینهٔ ۳ یعنی مساوی یک را برمی‌گزیند؛ رفع اختلاف نیازمند داوری انسانی است.',
+  }],
+]);
+
 // ------------------------------------------------------------------------------- helpers
 
 const FA_DIGITS = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
@@ -80,6 +153,19 @@ export function toFaDigits(value) {
 
 function sha256Hex(input) {
   return createHash('sha256').update(input, 'utf8').digest('hex');
+}
+
+// TTS derivative of the canonical reference text: only digits (Latin -> Persian)
+// and dash pauses are normalized; wording and negation stay unchanged.
+function deriveTtsText(referenceText) {
+  return String(referenceText)
+    .replace(/[0-9]/g, (d) => FA_DIGITS[Number(d)])
+    .replace(/\s*[—–]\s*/g, '، ')
+    .replace(/[ \t]+/g, ' ')
+    .split('\n')
+    .map((line) => line.trim())
+    .join('\n')
+    .trim();
 }
 
 function normalizeArabic(text) {
@@ -742,12 +828,40 @@ function buildFlashcards() {
       review_required: true,
     });
   }
+  for (const item of TOPIC_FLASHCARDS) {
+    const topicId = item.topic_id;
+    if (!topicIds.has(topicId)) throw new Error(`Unknown topic flashcard topic ${topicId}`);
+    const sectionId = topicId.split('.')[0];
+    const slug = topicId.split('.').slice(1).join('.');
+    const meta = COURSE_META[sectionId];
+    if (!meta) throw new Error(`No COURSE_META for topic flashcard ${topicId}`);
+    const next = (counters.get(topicId) || 0) + 1;
+    counters.set(topicId, next);
+    cards.push({
+      schema_version: 1,
+      card_id: `fc.${sectionId}.${slug}.${String(next).padStart(2, '0')}`,
+      course_id: meta.course_id,
+      topic_id: topicId,
+      layer: item.layer,
+      front: item.front,
+      back: item.back,
+      tags: Array.isArray(item.tags) ? item.tags : [],
+      source: 'topic_metadata_flashcard_candidate',
+      origin: 'topic_metadata_auto_generated',
+      verified: false,
+      rights_status: 'pending_review',
+      review_required: true,
+    });
+  }
   const seen = new Set();
   for (const card of cards) {
     if (seen.has(card.card_id)) throw new Error(`Duplicate flashcard id ${card.card_id}`);
     seen.add(card.card_id);
   }
-  return { cards, skipped, sourceTotal: FLASHCARDS.length };
+  if (cards.length !== 278) {
+    throw new Error(`Expected 278 flashcards (59 existing + 219 topic metadata), got ${cards.length}`);
+  }
+  return { cards, skipped, sourceTotal: FLASHCARDS.length + TOPIC_FLASHCARDS.length };
 }
 
 // ------------------------------------------------------------------------------- stage 2
@@ -1076,10 +1190,45 @@ function buildBankSevenPartExplanation(q, topic, parts, branch) {
   return record;
 }
 
+function classifyTemplateSourceGap(q) {
+  const bankExplanation = String(q.explanation ?? '');
+  if (CORRUPT_RE.test(bankExplanation)) {
+    return {
+      reason_code: 'corrupt_bank_text',
+      detail_code: 'corrupt_question_mark_prose',
+      detail: 'متن توضیح بانک با رشتهٔ علامت سؤال مخدوش شده و متن قابل خواندن نیست؛ بازنویسی بدون منبع اصلی ممکن نیست.',
+    };
+  }
+  if (bankExplanation.includes('کلید رسمی بازیابی‌شده')) {
+    return {
+      reason_code: 'bank_key_only_prose_missing',
+      detail_code: 'key_only_recovered_key_prose',
+      detail: 'متن توضیح بانک فقط کلید رسمی بازیابی‌شده را ثبت کرده و استدلال هفت‌بخشی ندارد؛ بازنویسی بدون منبع یا محاسبهٔ مستقل ممکن نیست.',
+    };
+  }
+  if (bankExplanation.includes('کلید بازداوری')) {
+    return {
+      reason_code: 'bank_key_only_prose_missing',
+      detail_code: 'key_only_adjudicated_key_prose',
+      detail: 'متن توضیح بانک فقط کلید بازداوری را ذکر کرده و استدلال هفت‌بخشی ندارد؛ بازنویسی بدون منبع یا محاسبهٔ مستقل ممکن نیست.',
+    };
+  }
+  const mapped = BANK_PROSE_ESCALATIONS.get(q.id);
+  if (!mapped) {
+    throw new Error(`Unclassified template bank prose conflict row: ${q.id}`);
+  }
+  return {
+    reason_code: 'bank_prose_conflict_or_missing_shape',
+    detail_code: mapped.detail_code,
+    detail: mapped.detail,
+  };
+}
+
 function buildExplanations(included, byQuestion, drafts) {
   const multiple = [];
   const rows = [];
   const metaByQuestion = new Map();
+  const sourceGapItems = [];
   const escalationsExtra = { missing: [], owner: [], closed: [] };
   const counters = {
     official: 0,
@@ -1256,6 +1405,16 @@ function buildExplanations(included, byQuestion, drafts) {
         rows.push(buildBankKeyTemplateExplanation(q, topic, { option: bankOption, basis }));
         counters.provisional_template += 1;
         metaByQuestion.set(q.id, { branch: 'provisional_template' });
+        const gap = classifyTemplateSourceGap(q);
+        sourceGapItems.push({
+          question_id: q.id,
+          course_id: meta.course_id,
+          topic_id: info.topic_id,
+          reason_code: gap.reason_code,
+          status: 'open',
+          detail_code: gap.detail_code,
+          detail: gap.detail,
+        });
       }
       counters.provisional += 1;
       continue;
@@ -1309,7 +1468,49 @@ function buildExplanations(included, byQuestion, drafts) {
     );
   }
 
-  return { rows, metaByQuestion, counters, escalationsExtra };
+  const gapCounts = {
+    total: sourceGapItems.length,
+    bank_key_only_prose_missing: sourceGapItems.filter((it) => it.reason_code === 'bank_key_only_prose_missing').length,
+    corrupt_bank_text: sourceGapItems.filter((it) => it.reason_code === 'corrupt_bank_text').length,
+    bank_prose_conflict_or_missing_shape: sourceGapItems.filter(
+      (it) => it.reason_code === 'bank_prose_conflict_or_missing_shape',
+    ).length,
+  };
+  if (gapCounts.total !== EXPECTED_SOURCE_GAPS) {
+    throw new Error(`Expected ${EXPECTED_SOURCE_GAPS} open explanation source gaps, got ${gapCounts.total}`);
+  }
+  if (gapCounts.bank_key_only_prose_missing !== EXPECTED_SOURCE_GAP_KEY_ONLY) {
+    throw new Error(
+      `Expected ${EXPECTED_SOURCE_GAP_KEY_ONLY} key-only source gaps, got ${gapCounts.bank_key_only_prose_missing}`,
+    );
+  }
+  if (gapCounts.corrupt_bank_text !== EXPECTED_SOURCE_GAP_CORRUPT) {
+    throw new Error(`Expected ${EXPECTED_SOURCE_GAP_CORRUPT} corrupt source gaps, got ${gapCounts.corrupt_bank_text}`);
+  }
+  if (gapCounts.bank_prose_conflict_or_missing_shape !== EXPECTED_SOURCE_GAP_CONFLICT) {
+    throw new Error(
+      `Expected ${EXPECTED_SOURCE_GAP_CONFLICT} conflict source gaps, got ${gapCounts.bank_prose_conflict_or_missing_shape}`,
+    );
+  }
+  const conflictIds = sourceGapItems
+    .filter((it) => it.reason_code === 'bank_prose_conflict_or_missing_shape')
+    .map((it) => it.question_id)
+    .sort();
+  const expectedConflictIds = [...BANK_PROSE_ESCALATIONS.keys()].sort();
+  if (JSON.stringify(conflictIds) !== JSON.stringify(expectedConflictIds)) {
+    throw new Error(`Conflict source gap ids mismatch: got ${conflictIds.join(',')}`);
+  }
+
+  const sourceGaps = {
+    schema_version: 1,
+    generated_by: GENERATED_BY,
+    policy: 'no_guessed_explanations_and_no_forced_drafts',
+    note: 'این فایل شکاف‌های باز توضیح را مستند می‌کند: ردیف‌هایی که در staging با متن قالبی ثبت شده‌اند چون متن استدلال هفت‌بخشی بانک یا در دسترس نیست یا فقط کلید را دارد یا با صورت سؤال یا گزینه‌ها ناسازگار است. هیچ توضیحی حدس زده نشده و داوری انسانی باز می‌ماند.',
+    totals: gapCounts,
+    items: sourceGapItems,
+  };
+
+  return { rows, metaByQuestion, counters, escalationsExtra, sourceGaps };
 }
 
 // ------------------------------------------------------------------------------- stage 2 escalations
@@ -1552,6 +1753,7 @@ function buildStories(included, byQuestion, flashcards) {
         synopsis,
         ...claimLedger.map((c) => `${toFaDigits(claimLedger.indexOf(c) + 1)}. ${c.text}`),
       ].join('\n');
+      const ttsText = deriveTtsText(referenceText);
       stories.push({
         schema_version: 1,
         story_id: `story.${sectionId}.${topic.slug}.ep01`,
@@ -1568,7 +1770,8 @@ function buildStories(included, byQuestion, flashcards) {
         claim_ledger: claimLedger,
         reference_text: referenceText,
         reference_text_sha256: sha256Hex(referenceText),
-        tts_text_sha256: null,
+        tts_text: ttsText,
+        tts_text_sha256: sha256Hex(ttsText),
         rights_status: 'pending_review',
         review_status: 'DRAFT',
       });
@@ -1756,6 +1959,7 @@ function buildPipelineStatus({
           'stage2/explanations.jsonl',
           'stage2/derived-keys.json',
           'stage2/escalations.json',
+          'stage2/explanation-source-gaps.json',
         ],
         counts: {
           explanations: explanations.rows.length,
@@ -1776,6 +1980,11 @@ function buildPipelineStatus({
           unresolved_missing: counters.unresolved_missing,
           unresolved_owner: counters.unresolved_owner,
           escalations: escalations.items.length,
+          explanation_source_gaps: explanations.sourceGaps.totals.total,
+          explanation_source_gap_bank_key_only: explanations.sourceGaps.totals.bank_key_only_prose_missing,
+          explanation_source_gap_corrupt: explanations.sourceGaps.totals.corrupt_bank_text,
+          explanation_source_gap_conflict_or_missing_shape:
+            explanations.sourceGaps.totals.bank_prose_conflict_or_missing_shape,
           valid_drafts: counters.valid_drafts,
           corrupt_drafts: counters.corrupt_drafts,
           missing_drafts: counters.missing_drafts,
@@ -1798,7 +2007,7 @@ function buildPipelineStatus({
     limitations: [
       'بازبینی متخصص انسانی برای همهٔ رکوردهای official، provisional، derived، منفی و نامشخص هنوز انجام نشده است.',
       'ردیف‌هایی که در بانک شمارهٔ سؤال یا بخش درس معتبر ندارند از staging خارج شده‌اند و در stage1/excluded-questions.json آمده‌اند.',
-      'در برخی سؤالات، متن توضیح هفت‌بخشی بانک ناقص یا مخدوش است؛ این ردیف‌ها با متن قالبی و محدودیت صریح ثبت شده‌اند.',
+      `در برخی سؤالات، متن توضیح هفت‌بخشی بانک ناقص یا مخدوش است؛ این ردیف‌ها با متن قالبی و محدودیت صریح ثبت شده‌اند و شکاف باز آن‌ها در stage2/explanation-source-gaps.json مستند شده است (${toFaDigits(explanations.sourceGaps.totals.total)} ردیف).`,
       'فلش‌کارت‌ها فقط از کاتالوگ دست‌نویس موجود بازاستفاده شده‌اند؛ کارت‌های بدون نگاشت مبحث و آیتم‌های Anki خارج از staging مانده‌اند.',
       'داستان‌ها پیش‌نویس تحلیلی (DRAFT) هستند و متن علمی آن‌ها نیازمند بازبینی متخصص است.',
       'مرحلهٔ ۴ (صدا) به درخواست مالک و به دلیل وضعیت مجوز مدل صدا به تعویق افتاده است.',
@@ -1879,6 +2088,7 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
   writeJsonl(join(stagingRoot, 'stage2/explanations.jsonl'), explanations.rows);
   writeJson(join(stagingRoot, 'stage2/derived-keys.json'), derivedKeys);
   writeJson(join(stagingRoot, 'stage2/escalations.json'), escalations);
+  writeJson(join(stagingRoot, 'stage2/explanation-source-gaps.json'), explanations.sourceGaps);
 
   writeJsonl(join(stagingRoot, 'stage3/stories.jsonl'), stories);
 
@@ -1930,6 +2140,7 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
       multi_answer: explanations.counters.multi_answer,
       unresolved_after_research: explanations.counters.unresolved_after_research,
       escalations: escalations.items.length,
+      explanation_source_gaps: explanations.sourceGaps.totals.total,
       stories: stories.length,
       valid_drafts: explanations.counters.valid_drafts,
       corrupt_drafts: explanations.counters.corrupt_drafts,

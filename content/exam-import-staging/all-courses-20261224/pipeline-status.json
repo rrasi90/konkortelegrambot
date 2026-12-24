@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "generated_by": "scripts/content/build-all-courses-pipeline-staging.mjs",
-  "generated_at": "2026-12-24T10:23:34.851Z",
+  "generated_at": "2026-12-24T11:03:57.668Z",
   "staging_version": "all-courses-staging-20261224",
   "scope": "all_management_courses",
   "status": "staged_pending_owner_review",
@@ -68,9 +68,9 @@
         "courses": 20,
         "topics": 131,
         "dossiers": 131,
-        "flashcards": 59,
+        "flashcards": 278,
         "flashcards_skipped": 16,
-        "flashcards_source_total": 75,
+        "flashcards_source_total": 294,
         "excluded": 305,
         "low_confidence_assignments": 2460
       },
@@ -83,15 +83,16 @@
       "outputs": [
         "stage2/explanations.jsonl",
         "stage2/derived-keys.json",
-        "stage2/escalations.json"
+        "stage2/escalations.json",
+        "stage2/explanation-source-gaps.json"
       ],
       "counts": {
         "explanations": 6319,
         "official": 709,
         "provisional": 5117,
-        "provisional_valid_draft": 3715,
+        "provisional_valid_draft": 3735,
         "provisional_bank7": 688,
-        "provisional_template": 714,
+        "provisional_template": 694,
         "derived_verified": 295,
         "derived_needs_review": 171,
         "derived_with_valid_draft": 3,
@@ -104,9 +105,13 @@
         "unresolved_missing": 6,
         "unresolved_owner": 3,
         "escalations": 2691,
-        "valid_drafts": 4427,
+        "explanation_source_gaps": 694,
+        "explanation_source_gap_bank_key_only": 652,
+        "explanation_source_gap_corrupt": 27,
+        "explanation_source_gap_conflict_or_missing_shape": 15,
+        "valid_drafts": 4447,
         "corrupt_drafts": 29,
-        "missing_drafts": 1863
+        "missing_drafts": 1843
       },
       "note": "official فقط با معیار سیاست (کلید ذکرشده در مرجع + پیش‌نویس معتبر با validity=official + توافق با کلید بانک) ثبت شد. پیش‌نویس معتبر خارج از این معیار provisional است. پاسخ‌های derived با وضعیت خود و basis=provisional_analysis و official_key_status=missing ثبت شدند. وضعیت‌های منفی و سؤالات بدون پیش‌نویس/کلید با گزینهٔ null و چهار دلیل unresolved ثبت شدند."
     },
@@ -133,7 +138,7 @@
   "limitations": [
     "بازبینی متخصص انسانی برای همهٔ رکوردهای official، provisional، derived، منفی و نامشخص هنوز انجام نشده است.",
     "ردیف‌هایی که در بانک شمارهٔ سؤال یا بخش درس معتبر ندارند از staging خارج شده‌اند و در stage1/excluded-questions.json آمده‌اند.",
-    "در برخی سؤالات، متن توضیح هفت‌بخشی بانک ناقص یا مخدوش است؛ این ردیف‌ها با متن قالبی و محدودیت صریح ثبت شده‌اند.",
+    "در برخی سؤالات، متن توضیح هفت‌بخشی بانک ناقص یا مخدوش است؛ این ردیف‌ها با متن قالبی و محدودیت صریح ثبت شده‌اند و شکاف باز آن‌ها در stage2/explanation-source-gaps.json مستند شده است (۶۹۴ ردیف).",
     "فلش‌کارت‌ها فقط از کاتالوگ دست‌نویس موجود بازاستفاده شده‌اند؛ کارت‌های بدون نگاشت مبحث و آیتم‌های Anki خارج از staging مانده‌اند.",
     "داستان‌ها پیش‌نویس تحلیلی (DRAFT) هستند و متن علمی آن‌ها نیازمند بازبینی متخصص است.",
     "مرحلهٔ ۴ (صدا) به درخواست مالک و به دلیل وضعیت مجوز مدل صدا به تعویق افتاده است.",
