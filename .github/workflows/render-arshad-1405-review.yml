@@ -47,7 +47,7 @@ jobs:
             --source-dir "$RUNNER_TEMP/review" \
             --out "$RUNNER_TEMP/review-output"
       - name: Upload image audit pack without committing PDFs or images
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: arshad-management-1405-visual-review
           path: ${{ runner.temp }}/review-output/
