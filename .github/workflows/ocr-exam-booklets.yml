@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 360
     steps:
       - name: Checkout working branch and full Git history
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
