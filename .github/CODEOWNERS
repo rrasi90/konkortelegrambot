@@ -1,0 +1,10 @@
+# Default owner for all repository paths.
+* @rrasi90
+
+# Sensitive surfaces with mandatory owner review.
+/.github/ @rrasi90
+/apps/worker/ @rrasi90
+/supabase/ @rrasi90
+/content/schemas/ @rrasi90
+/packages/contracts/ @rrasi90
+/scripts/content/ @rrasi90
