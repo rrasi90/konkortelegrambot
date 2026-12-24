@@ -1,12 +1,49 @@
 {
   "schema_version": 1,
   "generated_by": "scripts/content/build-all-courses-pipeline-staging.mjs",
-  "generated_at": "2026-12-23T22:48:44.031Z",
+  "generated_at": "2026-12-24T09:14:54.401Z",
   "staging_version": "all-courses-staging-20261224",
   "scope": "all_management_courses",
   "status": "staged_pending_owner_review",
   "pack_policy": "additive_staging_only_locked_pack_untouched",
   "rights_status": "pending_review",
+  "field_code_policy": {
+    "policy": "real_exam_set_code_or_MISSING_DATA_no_flat_management_label",
+    "field_codes": [
+      {
+        "field_code": "1142",
+        "exam_level": "master",
+        "occurrence_count": 4480
+      },
+      {
+        "field_code": "2162",
+        "exam_level": "doctorate",
+        "occurrence_count": 1240
+      },
+      {
+        "field_code": "2169",
+        "exam_level": "doctorate",
+        "occurrence_count": 550
+      },
+      {
+        "field_code": "MISSING_DATA",
+        "exam_level": "doctorate",
+        "occurrence_count": 49
+      }
+    ],
+    "level_scope_totals": {
+      "master_only": 10,
+      "doctorate_only": 2,
+      "shared_cross_level": 8
+    },
+    "program_scope_totals": {
+      "master_16_course_model": 16,
+      "doctorate_only_section": 2,
+      "outside_master_16_course_model_track": 2
+    },
+    "catalog_index": "content/exam-import-staging/catalog-index.json",
+    "note": "کد رشته از پیشوند شناسهٔ سؤال و رجیستری مجموعه‌های امتحانی گرفته شده است؛ ردیف‌های بدون کد قابل اثبات با MISSING_DATA ثبت شده‌اند و مجموعهٔ ۲۱۷۰ در staging مستقل خود دست‌نخورده مانده است."
+  },
   "answer_key_policy": {
     "policy": "no_guessed_keys_no_official_label",
     "official_criteria": "official_key_cited_in_reference + valid draft + parts.validity=official + bank key + draft matches bank key",
@@ -96,7 +133,10 @@
     "در برخی سؤالات، متن توضیح هفت‌بخشی بانک ناقص یا مخدوش است؛ این ردیف‌ها با متن قالبی و محدودیت صریح ثبت شده‌اند.",
     "فلش‌کارت‌ها فقط از کاتالوگ دست‌نویس موجود بازاستفاده شده‌اند؛ کارت‌های بدون نگاشت مبحث و آیتم‌های Anki خارج از staging مانده‌اند.",
     "داستان‌ها پیش‌نویس تحلیلی (DRAFT) هستند و متن علمی آن‌ها نیازمند بازبینی متخصص است.",
-    "مرحلهٔ ۴ (صدا) به درخواست مالک و به دلیل وضعیت مجوز مدل صدا به تعویق افتاده است."
+    "مرحلهٔ ۴ (صدا) به درخواست مالک و به دلیل وضعیت مجوز مدل صدا به تعویق افتاده است.",
+    "ردیف‌های دکتری با کد رشتهٔ نامشخص (۴۰ سؤال زبان با دفترچهٔ 720A و ۹ ردیف تک‌سؤالی سال‌های ۱۳۹۴ تا ۱۴۰۲) با field_code برابر MISSING_DATA ثبت شده‌اند و هویت رشتهٔ آن‌ها نیازمند منبع رسمی است.",
+    "در بانک برای دکتری ۱۴۰۳ تا ۱۴۰۵ در هر سال ۴۰ سؤال انگلیسی ثبت شده است؛ اختلاف با سقف رسمی اعلام‌شده (۳۰ سؤال) بدون حذف داده ثبت شده و نیازمند بازبینی منبع رسمی است.",
+    "مجموعهٔ گردشگری ۲۱۷۰ در پوشهٔ staging مستقل خود نگهداری می‌شود و در فهرست یکپارچهٔ catalog-index.json فقط خوانده و نمایه شده است."
   ],
   "next_steps": [
     "بازبینی متخصص انسانی رکوردهای official و provisional و پاسخ‌های derived پیش از هر استفادهٔ قطعی.",

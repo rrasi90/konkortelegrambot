@@ -65,6 +65,25 @@ export const MISSING_EXPLANATION_IDS = [
   'q.phd2162.1404.950A.20',
 ];
 
+const FIELD_CODES = ['1142', '2162', '2169', 'MISSING_DATA'];
+const LEVEL_SCOPES = new Set(['master_only', 'doctorate_only', 'shared_cross_level']);
+const PROGRAM_SCOPES = new Set([
+  'master_16_course_model',
+  'doctorate_only_section',
+  'outside_master_16_course_model_track',
+]);
+
+function expectedFieldCodeFor(occ) {
+  if (occ.exam_level === 'master') return '1142';
+  if (occ.exam_level === 'doctorate') {
+    const id = String(occ.canonical_question_id || '');
+    if (id.startsWith('q.phd2162.')) return '2162';
+    if (id.startsWith('q.phd2169.')) return '2169';
+    return 'MISSING_DATA';
+  }
+  return null;
+}
+
 const NEGATIVE_STATUSES = new Set(['no_correct_option', 'unresolved_after_research', 'multi_answer', 'question_defective']);
 const DERIVED_STATUSES = new Set(['derived_verified', 'derived_needs_review']);
 const ASSIGNMENT_METHODS = new Set(['source_node_mapping', 'exam_block_subject_layout', 'exam_section_layout']);
@@ -247,6 +266,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
   const derivedKeysLoaded = readJsonFile(repoRoot, p('stage2/derived-keys.json'), errors);
   const escalationsLoaded = readJsonFile(repoRoot, p('stage2/escalations.json'), errors);
   const statusLoaded = readJsonFile(repoRoot, p('pipeline-status.json'), errors);
+  const catalogLoaded = readJsonFile(repoRoot, 'content/exam-import-staging/catalog-index.json', errors);
 
   const occurrences = (occRows || []).map((r) => r.value);
   const questionTopics = (qtRows || []).map((r) => r.value);
@@ -256,6 +276,9 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
   const stories = (storyRows || []).map((r) => r.value);
 
   // ---- Stage 1: occurrences ---------------------------------------------
+  const occFieldCounts = new Map();
+  const occFieldYears = new Map();
+  const courseOccSeen = new Map(); // course_id -> { levels:Set, fields:Set, fieldCounts:{} }
   if (occRows) {
     const occurrenceIds = new Set();
     const canonicalIds = new Set();
@@ -265,6 +288,29 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       const at = (field) => `${rel}:${line}: ${field}`;
       reportSchemaErrors(schemas.occurrence, rec, rel, line, errors);
       if (!isPlainObject(rec)) return;
+      const expectedField = expectedFieldCodeFor(rec);
+      if (expectedField && rec.field_code !== expectedField) {
+        errors.push(`${at('field_code')}: expected "${expectedField}" for ${rec.canonical_question_id}, got ${JSON.stringify(rec.field_code)}`);
+      }
+      if (typeof rec.field_code === 'string') {
+        occFieldCounts.set(rec.field_code, (occFieldCounts.get(rec.field_code) || 0) + 1);
+        if (!occFieldYears.has(rec.field_code)) occFieldYears.set(rec.field_code, {});
+        const byYear = occFieldYears.get(rec.field_code);
+        if (typeof rec.exam_year === 'number') {
+          byYear[String(rec.exam_year)] = (byYear[String(rec.exam_year)] || 0) + 1;
+        }
+      }
+      if (typeof rec.course_id === 'string') {
+        if (!courseOccSeen.has(rec.course_id)) {
+          courseOccSeen.set(rec.course_id, { levels: new Set(), fields: new Set(), fieldCounts: {} });
+        }
+        const seen = courseOccSeen.get(rec.course_id);
+        if (typeof rec.exam_level === 'string') seen.levels.add(rec.exam_level);
+        if (typeof rec.field_code === 'string') {
+          seen.fields.add(rec.field_code);
+          seen.fieldCounts[rec.field_code] = (seen.fieldCounts[rec.field_code] || 0) + 1;
+        }
+      }
       if (typeof rec.occurrence_id === 'string') {
         if (occurrenceIds.has(rec.occurrence_id)) errors.push(`${at('occurrence_id')}: duplicate "${rec.occurrence_id}"`);
         occurrenceIds.add(rec.occurrence_id);
@@ -290,6 +336,7 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
     summary._canonicalIds = canonicalIds;
     summary._occurrenceByQ = occurrenceByQ;
     summary._occurrenceIds = occurrenceIds;
+    summary.field_codes = Object.fromEntries([...occFieldCounts.entries()].sort((a, b) => a[0].localeCompare(b[0])));
   }
   const canonicalIds = summary._canonicalIds || new Set();
   const occurrenceByQ = summary._occurrenceByQ || new Map();
@@ -347,6 +394,47 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
           if (typeof course.title !== 'string' || !course.title.trim()) {
             errors.push(`${cat('title')}: must be a non-empty string`);
           }
+          if (!LEVEL_SCOPES.has(course.level_scope)) {
+            errors.push(`${cat('level_scope')}: invalid value ${JSON.stringify(course.level_scope)}`);
+          }
+          if (!PROGRAM_SCOPES.has(course.program_scope)) {
+            errors.push(`${cat('program_scope')}: invalid value ${JSON.stringify(course.program_scope)}`);
+          }
+          if (!Array.isArray(course.field_codes) || course.field_codes.some((f) => typeof f !== 'string')) {
+            errors.push(`${cat('field_codes')}: must be an array of strings`);
+          }
+          if (!isPlainObject(course.by_field_code)) {
+            errors.push(`${cat('by_field_code')}: must be an object`);
+          }
+          if (occRows && canonicalKnown) {
+            const seen = courseOccSeen.get(course.course_id) || { levels: new Set(), fields: new Set(), fieldCounts: {} };
+            const expectedLevels = [...seen.levels].sort();
+            if (!sameJson(course.levels, expectedLevels)) {
+              errors.push(`${cat('levels')}: expected ${JSON.stringify(expectedLevels)}, got ${JSON.stringify(course.levels)}`);
+            }
+            const expectedScope =
+              expectedLevels.length === 2
+                ? 'shared_cross_level'
+                : expectedLevels[0] === 'doctorate'
+                  ? 'doctorate_only'
+                  : 'master_only';
+            if (course.level_scope !== expectedScope) {
+              errors.push(`${cat('level_scope')}: expected "${expectedScope}", got ${JSON.stringify(course.level_scope)}`);
+            }
+            const expectedFields = [...seen.fields].sort();
+            if (!sameJson(course.field_codes, expectedFields)) {
+              errors.push(`${cat('field_codes')}: expected ${JSON.stringify(expectedFields)}, got ${JSON.stringify(course.field_codes)}`);
+            }
+            const expectedCounts = Object.fromEntries(
+              Object.entries(seen.fieldCounts).sort((a, b) => a[0].localeCompare(b[0])),
+            );
+            if (!sameJson(course.by_field_code, expectedCounts)) {
+              errors.push(`${cat('by_field_code')}: must match occurrence field_code counts ${JSON.stringify(expectedCounts)}`);
+            }
+            if (!sumsTo(course.by_field_code, course.question_count)) {
+              errors.push(`${cat('by_field_code')}: counts must sum to question_count (${course.question_count})`);
+            }
+          }
           if (!Array.isArray(course.topics) || course.topics.length === 0) {
             errors.push(`${cat('topics')}: must be a non-empty array`);
             continue;
@@ -398,6 +486,48 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
         if (topicCount !== EXPECTED.topics) {
           errors.push(`${rel}: expected ${EXPECTED.topics} topics, got ${topicCount}`);
         }
+        if (!Array.isArray(tax.field_codes)) {
+          errors.push(`${rel}: field_codes: must be an array`);
+        } else {
+          const seenCodes = new Set();
+          for (const entry of tax.field_codes) {
+            if (!isPlainObject(entry) || typeof entry.field_code !== 'string' || !entry.field_code.trim()) {
+              errors.push(`${rel}: field_codes: each entry needs a non-empty field_code`);
+              continue;
+            }
+            if (seenCodes.has(entry.field_code)) errors.push(`${rel}: field_codes: duplicate "${entry.field_code}"`);
+            seenCodes.add(entry.field_code);
+            if (!['master', 'doctorate'].includes(entry.exam_level)) {
+              errors.push(`${rel}: field_codes["${entry.field_code}"].exam_level: must be master or doctorate`);
+            }
+            if (!isPlainObject(entry.by_year) || !sumsTo(entry.by_year, entry.occurrence_count)) {
+              errors.push(`${rel}: field_codes["${entry.field_code}"].by_year: must sum to occurrence_count`);
+            }
+            if (occRows && canonicalKnown) {
+              const actual = occFieldCounts.get(entry.field_code) || 0;
+              if (entry.occurrence_count !== actual) {
+                errors.push(`${rel}: field_codes["${entry.field_code}"].occurrence_count: expected ${actual}, got ${entry.occurrence_count}`);
+              }
+              const actualByYear = occFieldYears.get(entry.field_code) || {};
+              const yearKeys = new Set([...Object.keys(entry.by_year), ...Object.keys(actualByYear)]);
+              for (const year of yearKeys) {
+                if ((entry.by_year[year] || 0) !== (actualByYear[year] || 0)) {
+                  errors.push(`${rel}: field_codes["${entry.field_code}"].by_year["${year}"]: must match occurrence year count`);
+                  break;
+                }
+              }
+            }
+          }
+          for (const code of FIELD_CODES) {
+            if (!seenCodes.has(code)) errors.push(`${rel}: field_codes: missing required code "${code}"`);
+          }
+        }
+        if (!isPlainObject(tax.level_scope_totals) || sumsTo(tax.level_scope_totals, tax.courses.length) === false) {
+          errors.push(`${rel}: level_scope_totals: must sum to courses (${tax.courses.length})`);
+        }
+        if (!isPlainObject(tax.program_scope_totals) || sumsTo(tax.program_scope_totals, tax.courses.length) === false) {
+          errors.push(`${rel}: program_scope_totals: must sum to courses (${tax.courses.length})`);
+        }
         if (!isPlainObject(tax.totals)) {
           errors.push(`${rel}: totals: must be an object`);
         } else {
@@ -427,6 +557,103 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
   }
   summary.courses = courseMap.size;
   summary.topics = topicMap.size;
+
+  // ---- Unified catalog index --------------------------------------------
+  if (catalogLoaded) {
+    const rel = 'content/exam-import-staging/catalog-index.json';
+    const catalog = catalogLoaded.value;
+    if (!isPlainObject(catalog)) {
+      errors.push(`${rel}: root must be a JSON object`);
+    } else {
+      if (catalog.schema_version !== 1) errors.push(`${rel}: schema_version: must be 1`);
+      if (!Array.isArray(catalog.sets) || catalog.sets.length === 0) {
+        errors.push(`${rel}: sets: must be a non-empty array`);
+      } else {
+        const setCodes = new Map();
+        for (const set of catalog.sets) {
+          if (!isPlainObject(set) || typeof set.field_code !== 'string' || !set.field_code.trim()) {
+            errors.push(`${rel}: sets: each entry needs a non-empty field_code`);
+            continue;
+          }
+          if (setCodes.has(set.field_code)) errors.push(`${rel}: sets: duplicate "${set.field_code}"`);
+          setCodes.set(set.field_code, set);
+          if (!['master', 'doctorate'].includes(set.exam_level)) {
+            errors.push(`${rel}: sets["${set.field_code}"].exam_level: must be master or doctorate`);
+          }
+          if (!Number.isInteger(set.occurrence_count) || set.occurrence_count < 0) {
+            errors.push(`${rel}: sets["${set.field_code}"].occurrence_count: must be a non-negative integer`);
+          }
+          if (typeof set.staging_dir !== 'string' || !set.staging_dir.trim()) {
+            errors.push(`${rel}: sets["${set.field_code}"].staging_dir: must be a non-empty string`);
+          }
+        }
+        for (const code of FIELD_CODES) {
+          const set = setCodes.get(code);
+          if (!set) {
+            errors.push(`${rel}: sets: missing code "${code}"`);
+            continue;
+          }
+          if (occRows && canonicalKnown) {
+            const actual = occFieldCounts.get(code) || 0;
+            if (set.occurrence_count !== actual) {
+              errors.push(`${rel}: sets["${code}"].occurrence_count: expected ${actual}, got ${set.occurrence_count}`);
+            }
+          }
+        }
+        const tourism = setCodes.get('2170');
+        if (!tourism) {
+          errors.push(`${rel}: sets: missing code "2170"`);
+        } else {
+          if (tourism.exam_level !== 'doctorate') errors.push(`${rel}: sets["2170"].exam_level: must be doctorate`);
+          if (tourism.staging_dir !== 'content/exam-import-staging/phd-tourism-2170-20261220') {
+            errors.push(`${rel}: sets["2170"].staging_dir: must point to the untouched 2170 staging directory`);
+          }
+          const tourismStatusPath = toAbs(repoRoot, 'content/exam-import-staging/phd-tourism-2170-20261220/pipeline-status.json');
+          if (existsSync(tourismStatusPath)) {
+            try {
+              const st = JSON.parse(readFileSync(tourismStatusPath, 'utf8').replace(/^\uFEFF/, ''));
+              const actual = st?.stages?.stage1?.counts?.occurrences;
+              if (Number.isInteger(actual) && tourism.occurrence_count !== actual) {
+                errors.push(`${rel}: sets["2170"].occurrence_count: expected ${actual} from 2170 staging status, got ${tourism.occurrence_count}`);
+              }
+            } catch (err) {
+              errors.push(`${rel}: cannot verify 2170 count: ${err.message}`);
+            }
+          }
+        }
+      }
+      if (!isPlainObject(catalog.identity_notes)) {
+        errors.push(`${rel}: identity_notes: must be an object`);
+      }
+      if (!Array.isArray(catalog.courses)) {
+        errors.push(`${rel}: courses: must be an array`);
+      } else if (courseMap.size > 0) {
+        if (catalog.courses.length !== courseMap.size) {
+          errors.push(`${rel}: courses: expected ${courseMap.size}, got ${catalog.courses.length}`);
+        }
+        for (const entry of catalog.courses) {
+          if (!isPlainObject(entry) || typeof entry.course_id !== 'string') {
+            errors.push(`${rel}: courses: each entry needs course_id`);
+            continue;
+          }
+          const course = courseMap.get(entry.course_id);
+          if (!course) {
+            errors.push(`${rel}: courses: "${entry.course_id}" is not in taxonomy`);
+            continue;
+          }
+          if (entry.level_scope !== course.level_scope) {
+            errors.push(`${rel}: courses["${entry.course_id}"].level_scope: must match taxonomy`);
+          }
+          if (entry.program_scope !== course.program_scope) {
+            errors.push(`${rel}: courses["${entry.course_id}"].program_scope: must match taxonomy`);
+          }
+          if (!sameJson(entry.field_codes, course.field_codes)) {
+            errors.push(`${rel}: courses["${entry.course_id}"].field_codes: must match taxonomy`);
+          }
+        }
+      }
+    }
+  }
 
   // ---- Stage 1: question-topics ----------------------------------------
   const topicByQuestion = new Map();

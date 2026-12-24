@@ -8,6 +8,158 @@
     "master",
     "doctorate"
   ],
+  "field_code_policy": "real_exam_set_code_or_MISSING_DATA_no_flat_management_label",
+  "field_codes": [
+    {
+      "field_code": "1142",
+      "exam_level": "master",
+      "title": "مجموعه مدیریت (ارشد)",
+      "occurrence_count": 4480,
+      "by_year": {
+        "1391": 320,
+        "1392": 320,
+        "1393": 295,
+        "1394": 310,
+        "1395": 310,
+        "1396": 310,
+        "1397": 295,
+        "1398": 295,
+        "1399": 295,
+        "1400": 295,
+        "1401": 295,
+        "1402": 285,
+        "1403": 285,
+        "1404": 285,
+        "1405": 285
+      },
+      "course_sections": [
+        "accounting",
+        "business_transportation",
+        "economics",
+        "english",
+        "entrepreneurship",
+        "financial_management",
+        "governmental_accounting",
+        "human_resources",
+        "investment_risk",
+        "islamic",
+        "management_theories",
+        "marketing",
+        "math_stats",
+        "operations_research",
+        "production",
+        "public_finance",
+        "publishing",
+        "transportation"
+      ],
+      "basis": "canonical_question_id_prefix_and_exam_level_registry"
+    },
+    {
+      "field_code": "2162",
+      "exam_level": "doctorate",
+      "title": "مدیریت بازرگانی و راهبردی",
+      "occurrence_count": 1240,
+      "by_year": {
+        "1391": 0,
+        "1392": 0,
+        "1393": 0,
+        "1394": 0,
+        "1395": 0,
+        "1396": 0,
+        "1397": 80,
+        "1398": 80,
+        "1399": 80,
+        "1400": 80,
+        "1401": 80,
+        "1402": 70,
+        "1403": 385,
+        "1404": 385,
+        "1405": 0
+      },
+      "course_sections": [
+        "english",
+        "islamic",
+        "management_theories",
+        "marketing",
+        "math_stats",
+        "phd_aptitude",
+        "phd_specialized"
+      ],
+      "basis": "canonical_question_id_prefix_and_exam_level_registry"
+    },
+    {
+      "field_code": "2169",
+      "exam_level": "doctorate",
+      "title": "کارآفرینی، آینده‌پژوهی و مدیریت تکنولوژی",
+      "occurrence_count": 550,
+      "by_year": {
+        "1391": 0,
+        "1392": 0,
+        "1393": 0,
+        "1394": 0,
+        "1395": 0,
+        "1396": 80,
+        "1397": 80,
+        "1398": 80,
+        "1399": 80,
+        "1400": 80,
+        "1401": 80,
+        "1402": 70,
+        "1403": 0,
+        "1404": 0,
+        "1405": 0
+      },
+      "course_sections": [
+        "entrepreneurship",
+        "islamic",
+        "management_theories",
+        "math_stats"
+      ],
+      "basis": "canonical_question_id_prefix_and_exam_level_registry"
+    },
+    {
+      "field_code": "MISSING_DATA",
+      "exam_level": "doctorate",
+      "title": "کد رشتهٔ نامشخص (دفترچهٔ زبان 720A و ردیف‌های بدون کد دفترچه)",
+      "occurrence_count": 49,
+      "by_year": {
+        "1391": 0,
+        "1392": 0,
+        "1393": 0,
+        "1394": 1,
+        "1395": 1,
+        "1396": 1,
+        "1397": 1,
+        "1398": 1,
+        "1399": 1,
+        "1400": 1,
+        "1401": 1,
+        "1402": 1,
+        "1403": 0,
+        "1404": 0,
+        "1405": 40
+      },
+      "course_sections": [
+        "english",
+        "management_theories",
+        "marketing",
+        "math_stats",
+        "operations_research",
+        "production"
+      ],
+      "basis": "canonical_question_id_prefix_and_exam_level_registry"
+    }
+  ],
+  "level_scope_totals": {
+    "master_only": 10,
+    "doctorate_only": 2,
+    "shared_cross_level": 8
+  },
+  "program_scope_totals": {
+    "master_16_course_model": 16,
+    "doctorate_only_section": 2,
+    "outside_master_16_course_model_track": 2
+  },
   "courses": [
     {
       "course_id": "course.english",
@@ -15,6 +167,22 @@
       "section_id": "english",
       "title": "زبان عمومی و تخصصی (انگلیسی)",
       "question_count": 550,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "MISSING_DATA"
+      ],
+      "by_field_code": {
+        "1142": 430,
+        "2162": 80,
+        "MISSING_DATA": 40
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 30,
         "1392": 30,
@@ -75,6 +243,22 @@
       "section_id": "islamic",
       "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
       "question_count": 330,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "2169"
+      ],
+      "by_field_code": {
+        "1142": 180,
+        "2162": 70,
+        "2169": 80
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1394": 15,
         "1395": 15,
@@ -132,6 +316,24 @@
       "section_id": "math_stats",
       "title": "ریاضی و آمار",
       "question_count": 545,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "2169",
+        "MISSING_DATA"
+      ],
+      "by_field_code": {
+        "1142": 350,
+        "2162": 90,
+        "2169": 103,
+        "MISSING_DATA": 2
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 40,
         "1392": 40,
@@ -226,6 +428,24 @@
       "section_id": "management_theories",
       "title": "تئوری‌های مدیریت",
       "question_count": 634,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "2169",
+        "MISSING_DATA"
+      ],
+      "by_field_code": {
+        "1142": 415,
+        "2162": 100,
+        "2169": 117,
+        "MISSING_DATA": 2
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 25,
         "1392": 30,
@@ -490,6 +710,17 @@
       "section_id": "economics",
       "title": "اقتصاد خرد و کلان",
       "question_count": 300,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 300
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -550,6 +781,17 @@
       "section_id": "public_finance",
       "title": "مالیه عمومی و بودجه",
       "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 235
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -610,6 +852,17 @@
       "section_id": "human_resources",
       "title": "مدیریت منابع انسانی",
       "question_count": 180,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 180
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1394": 15,
         "1395": 15,
@@ -667,6 +920,20 @@
       "section_id": "operations_research",
       "title": "تحقیق در عملیات",
       "question_count": 242,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "MISSING_DATA"
+      ],
+      "by_field_code": {
+        "1142": 240,
+        "MISSING_DATA": 2
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 25,
         "1392": 20,
@@ -761,6 +1028,17 @@
       "section_id": "financial_management",
       "title": "مدیریت مالی",
       "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 235
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -821,6 +1099,20 @@
       "section_id": "production",
       "title": "مدیریت تولید",
       "question_count": 237,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "MISSING_DATA"
+      ],
+      "by_field_code": {
+        "1142": 235,
+        "MISSING_DATA": 2
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -881,6 +1173,22 @@
       "section_id": "marketing",
       "title": "بازاریابی",
       "question_count": 446,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "MISSING_DATA"
+      ],
+      "by_field_code": {
+        "1142": 235,
+        "2162": 210,
+        "MISSING_DATA": 1
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -1009,6 +1317,17 @@
       "section_id": "investment_risk",
       "title": "مدیریت سرمایه‌گذاری و ریسک",
       "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 235
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -1069,6 +1388,17 @@
       "section_id": "accounting",
       "title": "حسابداری مالی و صنعتی",
       "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 235
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -1129,6 +1459,17 @@
       "section_id": "transportation",
       "title": "دانش حمل‌ونقل",
       "question_count": 195,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 195
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1393": 15,
         "1394": 15,
@@ -1187,6 +1528,17 @@
       "section_id": "business_transportation",
       "title": "دانش مدیریت بازرگانی و حمل‌ونقل",
       "question_count": 390,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 390
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1393": 30,
         "1394": 30,
@@ -1245,6 +1597,17 @@
       "section_id": "publishing",
       "title": "اصول و مبانی نشر",
       "question_count": 100,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 100
+      },
+      "program_scope": "outside_master_16_course_model_track",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -1296,6 +1659,17 @@
       "section_id": "governmental_accounting",
       "title": "حسابداری دولتی",
       "question_count": 55,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "by_field_code": {
+        "1142": 55
+      },
+      "program_scope": "outside_master_16_course_model_track",
       "by_year": {
         "1391": 20,
         "1392": 20,
@@ -1344,6 +1718,17 @@
       "section_id": "phd_specialized",
       "title": "دروس تخصصی دکتری مدیریت (بخش‌های ترکیبی چتری)",
       "question_count": 640,
+      "levels": [
+        "doctorate"
+      ],
+      "level_scope": "doctorate_only",
+      "field_codes": [
+        "2162"
+      ],
+      "by_field_code": {
+        "2162": 640
+      },
+      "program_scope": "doctorate_only_section",
       "by_year": {
         "1403": 320,
         "1404": 320
@@ -1969,6 +2354,17 @@
       "section_id": "phd_aptitude",
       "title": "آزمون استعداد تحصیلی دکتری",
       "question_count": 50,
+      "levels": [
+        "doctorate"
+      ],
+      "level_scope": "doctorate_only",
+      "field_codes": [
+        "2162"
+      ],
+      "by_field_code": {
+        "2162": 50
+      },
+      "program_scope": "doctorate_only_section",
       "by_year": {
         "1403": 25,
         "1404": 25
@@ -2084,6 +2480,20 @@
       "section_id": "entrepreneurship",
       "title": "مبانی کارآفرینی",
       "question_count": 485,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2169"
+      ],
+      "by_field_code": {
+        "1142": 235,
+        "2169": 250
+      },
+      "program_scope": "master_16_course_model",
       "by_year": {
         "1391": 20,
         "1392": 20,

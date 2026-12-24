@@ -163,6 +163,38 @@ function bookletCodeOf(q) {
   return 'MISSING_DATA';
 }
 
+// Real field/set code of the exam booklet a question belongs to.
+// Sources: exam-code-register-1396-1405.json (mscManagement1142, phdManagementFamily)
+// and the canonical id prefix for doctorate rows. Unknown identity stays MISSING_DATA.
+export const FIELD_CODE_META = {
+  1142: { exam_level: 'master', title: 'مجموعه مدیریت (ارشد)' },
+  2162: { exam_level: 'doctorate', title: 'مدیریت بازرگانی و راهبردی' },
+  2169: { exam_level: 'doctorate', title: 'کارآفرینی، آینده‌پژوهی و مدیریت تکنولوژی' },
+  MISSING_DATA: {
+    exam_level: 'doctorate',
+    title: 'کد رشتهٔ نامشخص (دفترچهٔ زبان 720A و ردیف‌های بدون کد دفترچه)',
+  },
+};
+
+export const OUTSIDE_MASTER_16_SECTIONS = ['publishing', 'governmental_accounting'];
+
+export function fieldCodeOf(q) {
+  const level = examLevelOf(q);
+  if (level === 'master') return '1142';
+  const segments = String(q.id).split('.');
+  if (segments[0] === 'q' && segments[1] === 'phd2162') return '2162';
+  if (segments[0] === 'q' && segments[1] === 'phd2169') return '2169';
+  return 'MISSING_DATA';
+}
+
+function levelScopeOf(levels) {
+  const hasMaster = levels.includes('master');
+  const hasDoctorate = levels.includes('doctorate');
+  if (hasMaster && hasDoctorate) return 'shared_cross_level';
+  if (hasDoctorate) return 'doctorate_only';
+  return 'master_only';
+}
+
 function safeIdPart(value) {
   return String(value).toLowerCase().replace(/[^a-z0-9._:-]/g, '-').replace(/^-+|-+$/g, '') || 'x';
 }
@@ -345,7 +377,7 @@ function buildOccurrences(included, explanationsByQuestion, byQuestion) {
       canonical_question_version: 1,
       source_id: ids.source_id,
       exam_level: examLevelOf(q),
-      field_code: 'management',
+      field_code: fieldCodeOf(q),
       course_id: meta.course_id,
       exam_year: examYearOf(q),
       booklet_code: bookletCodeOf(q),
@@ -440,18 +472,67 @@ function buildTaxonomyFiles(included, questionTopicRows, byQuestion) {
       (byYearBySection[q.courseSectionId][String(year)] || 0) + 1;
   }
 
+  const fieldStats = new Map();
+  for (const code of Object.keys(FIELD_CODE_META)) {
+    fieldStats.set(code, {
+      field_code: code,
+      exam_level: FIELD_CODE_META[code].exam_level,
+      title: FIELD_CODE_META[code].title,
+      occurrence_count: 0,
+      by_year: Object.fromEntries(years.map((y) => [String(y), 0])),
+      course_sections: new Set(),
+    });
+  }
+  for (const q of included) {
+    const code = fieldCodeOf(q);
+    const stat = fieldStats.get(code);
+    if (!stat) throw new Error(`No FIELD_CODE_META for ${code}`);
+    stat.occurrence_count += 1;
+    stat.course_sections.add(q.courseSectionId);
+    const year = examYearOf(q);
+    if (typeof year === 'number') stat.by_year[String(year)] += 1;
+  }
+
+  const levelScopeTotals = { master_only: 0, doctorate_only: 0, shared_cross_level: 0 };
+  const programScopeTotals = {
+    master_16_course_model: 0,
+    doctorate_only_section: 0,
+    outside_master_16_course_model_track: 0,
+  };
+
   const courses = [];
   const topicRecurrenceRows = [];
   for (const [sectionId, meta] of Object.entries(COURSE_META)) {
     const topics = TOPICS_BY_COURSE[sectionId];
     if (!Array.isArray(topics) || topics.length === 0) throw new Error(`No topics for ${sectionId}`);
     const courseQuestions = included.filter((q) => q.courseSectionId === sectionId);
+    const levels = [...new Set(courseQuestions.map((q) => examLevelOf(q)))].sort();
+    const levelScope = levelScopeOf(levels);
+    const fieldCodes = [...new Set(courseQuestions.map((q) => fieldCodeOf(q)))].sort();
+    const byFieldCode = {};
+    for (const q of courseQuestions) {
+      const code = fieldCodeOf(q);
+      byFieldCode[code] = (byFieldCode[code] || 0) + 1;
+    }
+    const programScope =
+      levels.length === 1 && levels[0] === 'doctorate'
+        ? 'doctorate_only_section'
+        : OUTSIDE_MASTER_16_SECTIONS.includes(sectionId)
+          ? 'outside_master_16_course_model_track'
+          : 'master_16_course_model';
+    levelScopeTotals[levelScope] += 1;
+    programScopeTotals[programScope] += 1;
     courses.push({
       course_id: meta.course_id,
       course_slug: meta.course_slug,
       section_id: sectionId,
       title: meta.title,
       question_count: courseQuestions.length,
+      levels,
+      level_scope: levelScope,
+      field_codes: fieldCodes,
+      by_field_code: byFieldCode,
+      program_scope: programScope,
       by_year: byYearBySection[sectionId] ?? {},
       topics: topics.map((t) => {
         const stat = stats.get(t.topic_id);
@@ -484,6 +565,16 @@ function buildTaxonomyFiles(included, questionTopicRows, byQuestion) {
     }
   }
 
+  const fieldCodes = [...fieldStats.values()].map((stat) => ({
+    field_code: stat.field_code,
+    exam_level: stat.exam_level,
+    title: stat.title,
+    occurrence_count: stat.occurrence_count,
+    by_year: stat.by_year,
+    course_sections: [...stat.course_sections].sort(),
+    basis: 'canonical_question_id_prefix_and_exam_level_registry',
+  }));
+
   const taxonomy = {
     schema_version: 1,
     taxonomy_version: TAXONOMY_VERSION,
@@ -491,6 +582,10 @@ function buildTaxonomyFiles(included, questionTopicRows, byQuestion) {
     generated_by: GENERATED_BY,
     exam_set_code: 'all-management-courses',
     exam_levels: ['master', 'doctorate'],
+    field_code_policy: 'real_exam_set_code_or_MISSING_DATA_no_flat_management_label',
+    field_codes: fieldCodes,
+    level_scope_totals: levelScopeTotals,
+    program_scope_totals: programScopeTotals,
     courses,
     totals: {
       courses: courses.length,
@@ -1441,6 +1536,105 @@ function buildStories(included, byQuestion, flashcards) {
 
 // ------------------------------------------------------------------------------- pipeline status
 
+function buildCatalogIndex(repoRoot, { taxonomy, occurrences }) {
+  const sets = taxonomy.field_codes.map((entry) => {
+    const rows = occurrences.filter((occ) => occ.field_code === entry.field_code);
+    const years = Object.keys(entry.by_year)
+      .map(Number)
+      .filter((y) => entry.by_year[String(y)] > 0)
+      .sort((a, b) => a - b);
+    return {
+      field_code: entry.field_code,
+      exam_level: entry.exam_level,
+      title: entry.title,
+      occurrence_count: rows.length,
+      years,
+      year_range: years.length ? [years[0], years[years.length - 1]] : [],
+      by_year: entry.by_year,
+      course_sections: entry.course_sections,
+      staging_dir: STAGING_REL,
+      source: 'all-courses-20261224',
+      status: 'staged_pending_owner_review',
+      rights_status: 'pending_review',
+    };
+  });
+
+  const tourismDir = 'content/exam-import-staging/phd-tourism-2170-20261220';
+  const tourismStatusPath = join(repoRoot, tourismDir, 'pipeline-status.json');
+  if (existsSync(tourismStatusPath)) {
+    let status = null;
+    try {
+      status = JSON.parse(stripBom(readFileSync(tourismStatusPath, 'utf8')));
+    } catch {
+      status = null;
+    }
+    const occurrencesCount = status?.stages?.stage1?.counts?.occurrences;
+    if (!Number.isInteger(occurrencesCount)) {
+      throw new Error('phd-tourism-2170 pipeline-status is missing stage1 occurrences count');
+    }
+    sets.push({
+      field_code: '2170',
+      exam_level: 'doctorate',
+      title: 'گردشگری',
+      occurrence_count: occurrencesCount,
+      years: [],
+      year_range: [],
+      by_year: null,
+      course_sections: [],
+      staging_dir: tourismDir,
+      source: 'separate_staging_untouched',
+      status: status.status ?? 'staged_pending_owner_review',
+      rights_status: status.rights_status ?? 'pending_review',
+      taxonomy_version: status?.stages?.stage1?.taxonomy_version ?? null,
+    });
+  }
+
+  const missingFieldRows = occurrences.filter((occ) => occ.field_code === 'MISSING_DATA');
+  const missingByKind = {
+    booklet_720A_english: missingFieldRows.filter((occ) => occ.booklet_code === '720A').length,
+    single_rows_without_booklet_code: missingFieldRows.filter((occ) => occ.booklet_code === 'MISSING_DATA').length,
+  };
+
+  return {
+    schema_version: 1,
+    generated_by: GENERATED_BY,
+    generated_at: new Date().toISOString(),
+    note: 'نمایهٔ یکپارچهٔ مجموعه‌های امتحانی مدیریت برای مشاهدهٔ سال‌به‌سال و کدبه‌کد. مجموعهٔ ۲۱۷۰ در پوشهٔ مستقل خود دست‌نخورده می‌ماند و فقط خوانده می‌شود.',
+    rights_status: 'pending_review',
+    stage4_status: 'deferred_by_owner',
+    sets,
+    level_scope_totals: taxonomy.level_scope_totals,
+    program_scope_totals: taxonomy.program_scope_totals,
+    identity_notes: {
+      field_code_policy: 'real_exam_set_code_or_MISSING_DATA_no_flat_management_label',
+      missing_field_code_rows: missingFieldRows.length,
+      missing_field_code_breakdown: missingByKind,
+      missing_field_rows: missingFieldRows.map((occ) => ({
+        occurrence_id: occ.occurrence_id,
+        canonical_question_id: occ.canonical_question_id,
+        exam_year: occ.exam_year,
+        booklet_code: occ.booklet_code,
+        printed_question_number: occ.printed_question_number,
+        field_code: occ.field_code,
+      })),
+      tourism_2170_policy: 'kept_in_separate_staging_not_merged_or_edited',
+      english_doctorate_cap_note:
+        'در بانک برای دکتری ۱۴۰۳ تا ۱۴۰۵ سالانه ۴۰ سؤال انگلیسی هست؛ اختلاف با سقف رسمی اعلام‌شده (۳۰) بدون حذف داده ثبت شده و نیازمند بازبینی منبع رسمی است.',
+      outside_master_16_course_sections: OUTSIDE_MASTER_16_SECTIONS,
+    },
+    courses: taxonomy.courses.map((course) => ({
+      course_id: course.course_id,
+      section_id: course.section_id,
+      title: course.title,
+      question_count: course.question_count,
+      levels: course.levels,
+      level_scope: course.level_scope,
+      field_codes: course.field_codes,
+      program_scope: course.program_scope,
+    })),
+  };
+}
+
 function buildPipelineStatus({
   included,
   excluded,
@@ -1466,6 +1660,18 @@ function buildPipelineStatus({
     status: 'staged_pending_owner_review',
     pack_policy: 'additive_staging_only_locked_pack_untouched',
     rights_status: 'pending_review',
+    field_code_policy: {
+      policy: 'real_exam_set_code_or_MISSING_DATA_no_flat_management_label',
+      field_codes: taxonomy.field_codes.map((f) => ({
+        field_code: f.field_code,
+        exam_level: f.exam_level,
+        occurrence_count: f.occurrence_count,
+      })),
+      level_scope_totals: taxonomy.level_scope_totals,
+      program_scope_totals: taxonomy.program_scope_totals,
+      catalog_index: 'content/exam-import-staging/catalog-index.json',
+      note: 'کد رشته از پیشوند شناسهٔ سؤال و رجیستری مجموعه‌های امتحانی گرفته شده است؛ ردیف‌های بدون کد قابل اثبات با MISSING_DATA ثبت شده‌اند و مجموعهٔ ۲۱۷۰ در staging مستقل خود دست‌نخورده مانده است.',
+    },
     answer_key_policy: {
       policy: 'no_guessed_keys_no_official_label',
       official_criteria: 'official_key_cited_in_reference + valid draft + parts.validity=official + bank key + draft matches bank key',
@@ -1549,6 +1755,9 @@ function buildPipelineStatus({
       'فلش‌کارت‌ها فقط از کاتالوگ دست‌نویس موجود بازاستفاده شده‌اند؛ کارت‌های بدون نگاشت مبحث و آیتم‌های Anki خارج از staging مانده‌اند.',
       'داستان‌ها پیش‌نویس تحلیلی (DRAFT) هستند و متن علمی آن‌ها نیازمند بازبینی متخصص است.',
       'مرحلهٔ ۴ (صدا) به درخواست مالک و به دلیل وضعیت مجوز مدل صدا به تعویق افتاده است.',
+      'ردیف‌های دکتری با کد رشتهٔ نامشخص (۴۰ سؤال زبان با دفترچهٔ 720A و ۹ ردیف تک‌سؤالی سال‌های ۱۳۹۴ تا ۱۴۰۲) با field_code برابر MISSING_DATA ثبت شده‌اند و هویت رشتهٔ آن‌ها نیازمند منبع رسمی است.',
+      'در بانک برای دکتری ۱۴۰۳ تا ۱۴۰۵ در هر سال ۴۰ سؤال انگلیسی ثبت شده است؛ اختلاف با سقف رسمی اعلام‌شده (۳۰ سؤال) بدون حذف داده ثبت شده و نیازمند بازبینی منبع رسمی است.',
+      'مجموعهٔ گردشگری ۲۱۷۰ در پوشهٔ staging مستقل خود نگهداری می‌شود و در فهرست یکپارچهٔ catalog-index.json فقط خوانده و نمایه شده است.',
     ],
     next_steps: [
       'بازبینی متخصص انسانی رکوردهای official و provisional و پاسخ‌های derived پیش از هر استفادهٔ قطعی.',
@@ -1619,6 +1828,12 @@ export function buildPipelineStaging(repoRoot = DEFAULT_REPO_ROOT) {
   writeJson(join(stagingRoot, 'stage2/escalations.json'), escalations);
 
   writeJsonl(join(stagingRoot, 'stage3/stories.jsonl'), stories);
+
+  const catalogIndex = buildCatalogIndex(repoRoot, {
+    taxonomy: taxonomyFiles.taxonomy,
+    occurrences,
+  });
+  writeJson(join(repoRoot, 'content/exam-import-staging/catalog-index.json'), catalogIndex);
 
   const pipelineStatus = buildPipelineStatus({
     included,

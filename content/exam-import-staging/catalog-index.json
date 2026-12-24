@@ -1,0 +1,963 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/content/build-all-courses-pipeline-staging.mjs",
+  "generated_at": "2026-12-24T09:14:54.399Z",
+  "note": "نمایهٔ یکپارچهٔ مجموعه‌های امتحانی مدیریت برای مشاهدهٔ سال‌به‌سال و کدبه‌کد. مجموعهٔ ۲۱۷۰ در پوشهٔ مستقل خود دست‌نخورده می‌ماند و فقط خوانده می‌شود.",
+  "rights_status": "pending_review",
+  "stage4_status": "deferred_by_owner",
+  "sets": [
+    {
+      "field_code": "1142",
+      "exam_level": "master",
+      "title": "مجموعه مدیریت (ارشد)",
+      "occurrence_count": 4480,
+      "years": [
+        1391,
+        1392,
+        1393,
+        1394,
+        1395,
+        1396,
+        1397,
+        1398,
+        1399,
+        1400,
+        1401,
+        1402,
+        1403,
+        1404,
+        1405
+      ],
+      "year_range": [
+        1391,
+        1405
+      ],
+      "by_year": {
+        "1391": 320,
+        "1392": 320,
+        "1393": 295,
+        "1394": 310,
+        "1395": 310,
+        "1396": 310,
+        "1397": 295,
+        "1398": 295,
+        "1399": 295,
+        "1400": 295,
+        "1401": 295,
+        "1402": 285,
+        "1403": 285,
+        "1404": 285,
+        "1405": 285
+      },
+      "course_sections": [
+        "accounting",
+        "business_transportation",
+        "economics",
+        "english",
+        "entrepreneurship",
+        "financial_management",
+        "governmental_accounting",
+        "human_resources",
+        "investment_risk",
+        "islamic",
+        "management_theories",
+        "marketing",
+        "math_stats",
+        "operations_research",
+        "production",
+        "public_finance",
+        "publishing",
+        "transportation"
+      ],
+      "staging_dir": "content/exam-import-staging/all-courses-20261224",
+      "source": "all-courses-20261224",
+      "status": "staged_pending_owner_review",
+      "rights_status": "pending_review"
+    },
+    {
+      "field_code": "2162",
+      "exam_level": "doctorate",
+      "title": "مدیریت بازرگانی و راهبردی",
+      "occurrence_count": 1240,
+      "years": [
+        1397,
+        1398,
+        1399,
+        1400,
+        1401,
+        1402,
+        1403,
+        1404
+      ],
+      "year_range": [
+        1397,
+        1404
+      ],
+      "by_year": {
+        "1391": 0,
+        "1392": 0,
+        "1393": 0,
+        "1394": 0,
+        "1395": 0,
+        "1396": 0,
+        "1397": 80,
+        "1398": 80,
+        "1399": 80,
+        "1400": 80,
+        "1401": 80,
+        "1402": 70,
+        "1403": 385,
+        "1404": 385,
+        "1405": 0
+      },
+      "course_sections": [
+        "english",
+        "islamic",
+        "management_theories",
+        "marketing",
+        "math_stats",
+        "phd_aptitude",
+        "phd_specialized"
+      ],
+      "staging_dir": "content/exam-import-staging/all-courses-20261224",
+      "source": "all-courses-20261224",
+      "status": "staged_pending_owner_review",
+      "rights_status": "pending_review"
+    },
+    {
+      "field_code": "2169",
+      "exam_level": "doctorate",
+      "title": "کارآفرینی، آینده‌پژوهی و مدیریت تکنولوژی",
+      "occurrence_count": 550,
+      "years": [
+        1396,
+        1397,
+        1398,
+        1399,
+        1400,
+        1401,
+        1402
+      ],
+      "year_range": [
+        1396,
+        1402
+      ],
+      "by_year": {
+        "1391": 0,
+        "1392": 0,
+        "1393": 0,
+        "1394": 0,
+        "1395": 0,
+        "1396": 80,
+        "1397": 80,
+        "1398": 80,
+        "1399": 80,
+        "1400": 80,
+        "1401": 80,
+        "1402": 70,
+        "1403": 0,
+        "1404": 0,
+        "1405": 0
+      },
+      "course_sections": [
+        "entrepreneurship",
+        "islamic",
+        "management_theories",
+        "math_stats"
+      ],
+      "staging_dir": "content/exam-import-staging/all-courses-20261224",
+      "source": "all-courses-20261224",
+      "status": "staged_pending_owner_review",
+      "rights_status": "pending_review"
+    },
+    {
+      "field_code": "MISSING_DATA",
+      "exam_level": "doctorate",
+      "title": "کد رشتهٔ نامشخص (دفترچهٔ زبان 720A و ردیف‌های بدون کد دفترچه)",
+      "occurrence_count": 49,
+      "years": [
+        1394,
+        1395,
+        1396,
+        1397,
+        1398,
+        1399,
+        1400,
+        1401,
+        1402,
+        1405
+      ],
+      "year_range": [
+        1394,
+        1405
+      ],
+      "by_year": {
+        "1391": 0,
+        "1392": 0,
+        "1393": 0,
+        "1394": 1,
+        "1395": 1,
+        "1396": 1,
+        "1397": 1,
+        "1398": 1,
+        "1399": 1,
+        "1400": 1,
+        "1401": 1,
+        "1402": 1,
+        "1403": 0,
+        "1404": 0,
+        "1405": 40
+      },
+      "course_sections": [
+        "english",
+        "management_theories",
+        "marketing",
+        "math_stats",
+        "operations_research",
+        "production"
+      ],
+      "staging_dir": "content/exam-import-staging/all-courses-20261224",
+      "source": "all-courses-20261224",
+      "status": "staged_pending_owner_review",
+      "rights_status": "pending_review"
+    },
+    {
+      "field_code": "2170",
+      "exam_level": "doctorate",
+      "title": "گردشگری",
+      "occurrence_count": 760,
+      "years": [],
+      "year_range": [],
+      "by_year": null,
+      "course_sections": [],
+      "staging_dir": "content/exam-import-staging/phd-tourism-2170-20261220",
+      "source": "separate_staging_untouched",
+      "status": "staged_pending_owner_review",
+      "rights_status": "pending_review",
+      "taxonomy_version": "phd-tourism-2170-taxonomy-v1"
+    }
+  ],
+  "level_scope_totals": {
+    "master_only": 10,
+    "doctorate_only": 2,
+    "shared_cross_level": 8
+  },
+  "program_scope_totals": {
+    "master_16_course_model": 16,
+    "doctorate_only_section": 2,
+    "outside_master_16_course_model_track": 2
+  },
+  "identity_notes": {
+    "field_code_policy": "real_exam_set_code_or_MISSING_DATA_no_flat_management_label",
+    "missing_field_code_rows": 49,
+    "missing_field_code_breakdown": {
+      "booklet_720A_english": 40,
+      "single_rows_without_booklet_code": 9
+    },
+    "missing_field_rows": [
+      {
+        "occurrence_id": "occ.phd1405.1",
+        "canonical_question_id": "q.phd1405.1",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 1,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.2",
+        "canonical_question_id": "q.phd1405.2",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 2,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.3",
+        "canonical_question_id": "q.phd1405.3",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 3,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.4",
+        "canonical_question_id": "q.phd1405.4",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 4,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.5",
+        "canonical_question_id": "q.phd1405.5",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 5,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.6",
+        "canonical_question_id": "q.phd1405.6",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 6,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.7",
+        "canonical_question_id": "q.phd1405.7",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 7,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.8",
+        "canonical_question_id": "q.phd1405.8",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 8,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.9",
+        "canonical_question_id": "q.phd1405.9",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 9,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.10",
+        "canonical_question_id": "q.phd1405.10",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 10,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.11",
+        "canonical_question_id": "q.phd1405.11",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 11,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.12",
+        "canonical_question_id": "q.phd1405.12",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 12,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.13",
+        "canonical_question_id": "q.phd1405.13",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 13,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.14",
+        "canonical_question_id": "q.phd1405.14",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 14,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.15",
+        "canonical_question_id": "q.phd1405.15",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 15,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.16",
+        "canonical_question_id": "q.phd1405.16",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 16,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.17",
+        "canonical_question_id": "q.phd1405.17",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 17,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.18",
+        "canonical_question_id": "q.phd1405.18",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 18,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.19",
+        "canonical_question_id": "q.phd1405.19",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 19,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.20",
+        "canonical_question_id": "q.phd1405.20",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 20,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.21",
+        "canonical_question_id": "q.phd1405.21",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 21,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.22",
+        "canonical_question_id": "q.phd1405.22",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 22,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.23",
+        "canonical_question_id": "q.phd1405.23",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 23,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.24",
+        "canonical_question_id": "q.phd1405.24",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 24,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.25",
+        "canonical_question_id": "q.phd1405.25",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 25,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.26",
+        "canonical_question_id": "q.phd1405.26",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 26,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.27",
+        "canonical_question_id": "q.phd1405.27",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 27,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.28",
+        "canonical_question_id": "q.phd1405.28",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 28,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.29",
+        "canonical_question_id": "q.phd1405.29",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 29,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.30",
+        "canonical_question_id": "q.phd1405.30",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 30,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.31",
+        "canonical_question_id": "q.phd1405.31",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 31,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.32",
+        "canonical_question_id": "q.phd1405.32",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 32,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.33",
+        "canonical_question_id": "q.phd1405.33",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 33,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.34",
+        "canonical_question_id": "q.phd1405.34",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 34,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.35",
+        "canonical_question_id": "q.phd1405.35",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 35,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.36",
+        "canonical_question_id": "q.phd1405.36",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 36,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.37",
+        "canonical_question_id": "q.phd1405.37",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 37,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.38",
+        "canonical_question_id": "q.phd1405.38",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 38,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.39",
+        "canonical_question_id": "q.phd1405.39",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 39,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1405.40",
+        "canonical_question_id": "q.phd1405.40",
+        "exam_year": 1405,
+        "booklet_code": "720A",
+        "printed_question_number": 40,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1394.201",
+        "canonical_question_id": "q.phd1394.201",
+        "exam_year": 1394,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 201,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1395.202",
+        "canonical_question_id": "q.phd1395.202",
+        "exam_year": 1395,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 202,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1396.203",
+        "canonical_question_id": "q.phd1396.203",
+        "exam_year": 1396,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 203,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1397.204",
+        "canonical_question_id": "q.phd1397.204",
+        "exam_year": 1397,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 204,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1398.205",
+        "canonical_question_id": "q.phd1398.205",
+        "exam_year": 1398,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 205,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1399.206",
+        "canonical_question_id": "q.phd1399.206",
+        "exam_year": 1399,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 206,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1400.207",
+        "canonical_question_id": "q.phd1400.207",
+        "exam_year": 1400,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 207,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1401.208",
+        "canonical_question_id": "q.phd1401.208",
+        "exam_year": 1401,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 208,
+        "field_code": "MISSING_DATA"
+      },
+      {
+        "occurrence_id": "occ.phd1402.209",
+        "canonical_question_id": "q.phd1402.209",
+        "exam_year": 1402,
+        "booklet_code": "MISSING_DATA",
+        "printed_question_number": 209,
+        "field_code": "MISSING_DATA"
+      }
+    ],
+    "tourism_2170_policy": "kept_in_separate_staging_not_merged_or_edited",
+    "english_doctorate_cap_note": "در بانک برای دکتری ۱۴۰۳ تا ۱۴۰۵ سالانه ۴۰ سؤال انگلیسی هست؛ اختلاف با سقف رسمی اعلام‌شده (۳۰) بدون حذف داده ثبت شده و نیازمند بازبینی منبع رسمی است.",
+    "outside_master_16_course_sections": [
+      "publishing",
+      "governmental_accounting"
+    ]
+  },
+  "courses": [
+    {
+      "course_id": "course.english",
+      "section_id": "english",
+      "title": "زبان عمومی و تخصصی (انگلیسی)",
+      "question_count": 550,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "MISSING_DATA"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.islamic",
+      "section_id": "islamic",
+      "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "question_count": 330,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "2169"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.math_stats",
+      "section_id": "math_stats",
+      "title": "ریاضی و آمار",
+      "question_count": 545,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "2169",
+        "MISSING_DATA"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.management_theories",
+      "section_id": "management_theories",
+      "title": "تئوری‌های مدیریت",
+      "question_count": 634,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "2169",
+        "MISSING_DATA"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.economics",
+      "section_id": "economics",
+      "title": "اقتصاد خرد و کلان",
+      "question_count": 300,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.public_finance",
+      "section_id": "public_finance",
+      "title": "مالیه عمومی و بودجه",
+      "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.human_resources",
+      "section_id": "human_resources",
+      "title": "مدیریت منابع انسانی",
+      "question_count": 180,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.operations_research",
+      "section_id": "operations_research",
+      "title": "تحقیق در عملیات",
+      "question_count": 242,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "MISSING_DATA"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.financial_management",
+      "section_id": "financial_management",
+      "title": "مدیریت مالی",
+      "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.production",
+      "section_id": "production",
+      "title": "مدیریت تولید",
+      "question_count": 237,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "MISSING_DATA"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.marketing",
+      "section_id": "marketing",
+      "title": "بازاریابی",
+      "question_count": 446,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2162",
+        "MISSING_DATA"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.investment_risk",
+      "section_id": "investment_risk",
+      "title": "مدیریت سرمایه‌گذاری و ریسک",
+      "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.accounting",
+      "section_id": "accounting",
+      "title": "حسابداری مالی و صنعتی",
+      "question_count": 235,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.transportation",
+      "section_id": "transportation",
+      "title": "دانش حمل‌ونقل",
+      "question_count": 195,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.business_transportation",
+      "section_id": "business_transportation",
+      "title": "دانش مدیریت بازرگانی و حمل‌ونقل",
+      "question_count": 390,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "master_16_course_model"
+    },
+    {
+      "course_id": "course.publishing",
+      "section_id": "publishing",
+      "title": "اصول و مبانی نشر",
+      "question_count": 100,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "outside_master_16_course_model_track"
+    },
+    {
+      "course_id": "course.governmental_accounting",
+      "section_id": "governmental_accounting",
+      "title": "حسابداری دولتی",
+      "question_count": 55,
+      "levels": [
+        "master"
+      ],
+      "level_scope": "master_only",
+      "field_codes": [
+        "1142"
+      ],
+      "program_scope": "outside_master_16_course_model_track"
+    },
+    {
+      "course_id": "course.phd_specialized",
+      "section_id": "phd_specialized",
+      "title": "دروس تخصصی دکتری مدیریت (بخش‌های ترکیبی چتری)",
+      "question_count": 640,
+      "levels": [
+        "doctorate"
+      ],
+      "level_scope": "doctorate_only",
+      "field_codes": [
+        "2162"
+      ],
+      "program_scope": "doctorate_only_section"
+    },
+    {
+      "course_id": "course.phd_aptitude",
+      "section_id": "phd_aptitude",
+      "title": "آزمون استعداد تحصیلی دکتری",
+      "question_count": 50,
+      "levels": [
+        "doctorate"
+      ],
+      "level_scope": "doctorate_only",
+      "field_codes": [
+        "2162"
+      ],
+      "program_scope": "doctorate_only_section"
+    },
+    {
+      "course_id": "course.entrepreneurship",
+      "section_id": "entrepreneurship",
+      "title": "مبانی کارآفرینی",
+      "question_count": 485,
+      "levels": [
+        "doctorate",
+        "master"
+      ],
+      "level_scope": "shared_cross_level",
+      "field_codes": [
+        "1142",
+        "2169"
+      ],
+      "program_scope": "master_16_course_model"
+    }
+  ]
+}
