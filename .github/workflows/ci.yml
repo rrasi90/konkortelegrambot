@@ -44,6 +44,13 @@ jobs:
       - name: Word source registry, course adjudication and exam quality (deterministic)
         run: npm run audit:exams:check
       - run: npm run validate:learning
+      - run: npm run validate:pipeline
+      - run: npm run validate:pipeline:staging
+      - run: npm run validate:pipeline:staging:all
+      - name: Explanation ledger audit and apply gate
+        run: |
+          node scripts/content/audit-explanation-ledger.mjs --check
+          node --import tsx scripts/content/apply-explanation-batches.mts --check
       - run: npm run metrics:check
       - run: npm run check:preflight
       - run: npm run build:worker
@@ -84,10 +91,8 @@ jobs:
     runs-on: ubuntu-latest
     services:
       postgres:
-        # TODO(blocked): pin to a digest (postgres:16-alpine@sha256:...). Resolving the
-        # digest requires registry network access that the remediation environment did
-        # not have. Tracked in docs/audit/OPEN_BLOCKERS.md (BLOCKED_EXTERNAL).
-        image: postgres:16-alpine
+        # Pinned to the multi-arch manifest digest for postgres:16-alpine.
+        image: postgres:16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
         env:
           POSTGRES_USER: ael
           POSTGRES_PASSWORD: ael
