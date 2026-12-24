@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # The PDF guard compares against origin/main; fetch full history so the base ref exists.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: actions/setup-node@v4
@@ -108,14 +108,14 @@ jobs:
       AEL_DISPOSABLE_DB: "1"
       DATABASE_URL: postgres://ael:ael@127.0.0.1:5432/ael_test
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: bash supabase/tests/run.sh
 
   security:
     name: Dependency & Supply Chain
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: 24
