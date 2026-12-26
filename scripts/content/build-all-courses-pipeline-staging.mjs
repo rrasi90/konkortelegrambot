@@ -984,10 +984,7 @@ function buildDraftBasedExplanation(q, topic, draftEntry, branch) {
 
 function buildDerivedFromDraft(q, topic, draftEntry, bankOption, adjudicationStatus) {
   const optionFa = toFaDigits(bankOption);
-  const conclusion =
-    adjudicationStatus === 'derived_verified'
-      ? `بر پایهٔ این استدلال، گزینهٔ ${optionFa} به‌عنوان پاسخ مشتق‌شده ثبت می‌شود؛ این پاسخ کلید رسمی نیست و بازبینی انسانی لازم است.`
-      : `بر پایهٔ این استدلال، گزینهٔ ${optionFa} به‌عنوان پاسخ مشتق‌شده ثبت می‌شود؛ این پاسخ کلید رسمی نیست و بازبینی انسانی لازم است.`;
+  const conclusion = `بر پایهٔ این استدلال، گزینهٔ ${optionFa} به‌عنوان پاسخ مشتق‌شده ثبت می‌شود.`;
   return buildDraftBasedExplanation(q, topic, draftEntry, {
     adjudication_status: adjudicationStatus,
     option: bankOption,
@@ -1035,7 +1032,7 @@ function buildDerivedFromBankProse(q, topic, adjudicationStatus) {
     { step: 2, claim: reasoningText, evidence_refs: [ids.source_id] },
     {
       step: 3,
-      claim: `بر پایهٔ این استدلال، گزینهٔ ${optionFa} به‌عنوان پاسخ مشتق‌شده ثبت می‌شود؛ این پاسخ کلید رسمی نیست و بازبینی انسانی لازم است.`,
+      claim: `بر پایهٔ این استدلال، گزینهٔ ${optionFa} به‌عنوان پاسخ مشتق‌شده ثبت می‌شود.`,
       evidence_refs: [ids.source_id],
     },
   ];
@@ -1057,8 +1054,8 @@ function buildDerivedFromBankProse(q, topic, adjudicationStatus) {
         },
   );
   record.exam_takeaway = misconceptions.length
-    ? `اشتباه رایج این مبحث: ${misconceptions[0]} این پاسخ مشتق‌شده است و جای کلید رسمی را نمی‌گیرد.`
-    : 'این پاسخ مشتق‌شده است و جای کلید رسمی را نمی‌گیرد؛ برای مرور نهایی نیازمند بازبینی انسانی است.';
+    ? `اشتباه رایج این مبحث: ${misconceptions[0]}`
+    : 'برای مرور نهایی این مبحث، به استدلال و شاهد کامل‌تر آن تکیه کن.';
   record.assumptions = ['گزینه‌های سؤال مطابق دفترچهٔ رسمی و بدون ویرایش حفظ شده‌اند.'];
   record.limitations = [
     'کلید رسمی پاسخ برای این سؤال در دسترس نیست و پاسخ فعلی مشتق‌شده و غیررسمی است.',
@@ -1084,7 +1081,7 @@ function buildBankKeyTemplateExplanation(q, topic, branch) {
     basis: branch.basis,
     official_key_status: 'unverified',
   };
-  record.short_rationale = `پاسخ ثبت‌شده برای این سؤال گزینهٔ ${optionFa} است، اما توضیح هفت‌بخشی کامل برای آن در دسترس نیست و پاسخ نیازمند بازبینی انسانی است.`;
+  record.short_rationale = `پاسخ ثبت‌شده برای این سؤال گزینهٔ ${optionFa} است، اما متن استدلال هفت‌بخشی کامل برای این سؤال در دسترس نیست.`;
   record.question_interpretation = `این سؤال از مبحث «${topic.title}» در درس «${meta.title}» پرسیده شده است.`;
   record.concept_explanation = `${topic.summary} مفاهیم کلیدی این مبحث عبارت‌اند از: ${keyConcepts || 'مفاهیم اصلی درس'}.`;
   record.reasoning_steps = [
@@ -1100,7 +1097,7 @@ function buildBankKeyTemplateExplanation(q, topic, branch) {
     },
     {
       step: 3,
-      claim: `بر این پایه، گزینهٔ ${optionFa} به‌عنوان پاسخ موقت ثبت می‌شود؛ این پاسخ کلید رسمی تأییدشده نیست و بازبینی انسانی لازم است.`,
+      claim: `بر این پایه، گزینهٔ ${optionFa} به‌عنوان پاسخ موقت ثبت می‌شود.`,
       evidence_refs: [ids.source_id],
     },
   ];
@@ -1109,25 +1106,25 @@ function buildBankKeyTemplateExplanation(q, topic, branch) {
       ? {
           option_id: optionId,
           classification: 'supported',
-          rationale: `گزینهٔ ${optionFa} پاسخ ثبت‌شدهٔ بانک برای این سؤال است؛ استدلال تفصیلی در staging بررسی نشده و نیازمند بازبینی انسانی است.`,
+          rationale: `گزینهٔ ${optionFa} پاسخ ثبت‌شدهٔ بانک برای این سؤال است.`,
           misconception: null,
           evidence_refs: [ids.source_id],
         }
       : {
           option_id: optionId,
           classification: 'contradicted',
-          rationale: `گزینهٔ ${toFaDigits(optionId)} با پاسخ ثبت‌شدهٔ بانک سازگار نیست؛ این نتیجه موقت است و نیازمند بازبینی انسانی است.`,
+          rationale: `گزینهٔ ${toFaDigits(optionId)} با پاسخ ثبت‌شدهٔ بانک سازگار نیست.`,
           misconception: null,
           evidence_refs: [ids.source_id],
         },
   );
   record.exam_takeaway = misconceptions.length
-    ? `اشتباه رایج این مبحث: ${misconceptions[0]} پاسخ فعلی موقت است و باید با بازبینی انسانی تأیید شود.`
-    : 'پاسخ فعلی موقت است و باید با بازبینی انسانی تأیید شود.';
+    ? `اشتباه رایج این مبحث: ${misconceptions[0]}`
+    : 'برای مرور نهایی، این پاسخ را با مفهوم و دام اصلی مبحث بسنج.';
   record.assumptions = ['گزینه‌های سؤال مطابق دفترچهٔ رسمی و بدون ویرایش حفظ شده‌اند.'];
   record.limitations = [
     'توضیح هفت‌بخشی کامل برای این سؤال در دسترس نیست (متن بانک ناقص یا مخدوش است)؛ محتوای این رکورد قالبی و موقت است.',
-    branch.basis === 'official_key'
+    branch.keyCited
       ? 'کلید در سند مرجع ذکر شده اما کلید رسمی مستقلی تأیید نشده و بازبینی متخصص انسانی لازم است.'
       : 'پاسخ فعلی تحلیل موقت است و کلید رسمی تأییدشده ندارد؛ بازبینی متخصص انسانی لازم است.',
   ];
@@ -1158,7 +1155,7 @@ function buildBankSevenPartExplanation(q, topic, parts, branch) {
     { step: 2, claim: parts.reasoning, evidence_refs: [ids.source_id] },
     {
       step: 3,
-      claim: `بر پایهٔ این استدلال، گزینهٔ ${optionFa} به‌عنوان پاسخ این سؤال ثبت می‌شود؛ این پاسخ موقت است و هنوز بازبینی متخصص انسانی نشده است.`,
+      claim: `بر پایهٔ این استدلال، گزینهٔ ${optionFa} به‌عنوان پاسخ این سؤال ثبت می‌شود.`,
       evidence_refs: [ids.source_id],
     },
   ];
@@ -1172,7 +1169,7 @@ function buildBankSevenPartExplanation(q, topic, parts, branch) {
   record.exam_takeaway = parts.trap;
   record.assumptions = ['گزینه‌های سؤال مطابق دفترچهٔ رسمی و بدون ویرایش حفظ شده‌اند.'];
   record.limitations = [
-    branch.basis === 'official_key'
+    branch.keyCited
       ? 'کلید در سند مرجع ذکر شده اما کلید رسمی مستقلی تأیید نشده است؛ بازبینی متخصص انسانی هنوز انجام نشده است.'
       : 'پاسخ فعلی تحلیل موقت و غیررسمی است؛ بازبینی متخصص انسانی لازم است.',
     'این رکورد از توضیح هفت‌بخشی بانک ساخته شده است و هنوز بازبینی متخصص انسانی نشده است.',
@@ -1352,22 +1349,17 @@ function buildExplanations(included, byQuestion, drafts) {
         counters.official += 1;
         metaByQuestion.set(q.id, { branch: 'official' });
       } else {
-        const basis =
-          q.verificationStatus === 'official_key_cited_in_reference' && hasBankKey
-            ? 'official_key'
-            : 'provisional_analysis';
+        const basis = 'provisional_analysis';
         const officialKeyStatus = hasBankKey ? 'unverified' : 'missing';
+        const keyCited = q.verificationStatus === 'official_key_cited_in_reference';
         const record = buildDraftBasedExplanation(q, topic, draftEntry, {
           adjudication_status: 'provisional',
           option: answerOption,
           basis,
           official_key_status: officialKeyStatus,
-          conclusion:
-            basis === 'official_key'
-              ? `بر پایهٔ این استدلال، گزینهٔ ${toFaDigits(answerOption)} به‌عنوان پاسخ این سؤال ثبت می‌شود؛ این پاسخ با کلید ذکرشده در منبع مرجع هم‌راستاست اما کلید رسمی مستقلی تأیید نشده و بازبینی انسانی لازم است.`
-              : `بر پایهٔ این استدلال، گزینهٔ ${toFaDigits(answerOption)} به‌عنوان پاسخ این سؤال ثبت می‌شود؛ این پاسخ موقت است و بازبینی متخصص انسانی لازم دارد.`,
+          conclusion: `بر پایهٔ این استدلال، گزینهٔ ${toFaDigits(answerOption)} به‌عنوان پاسخ این سؤال ثبت می‌شود.`,
           limitations: [
-            basis === 'official_key'
+            keyCited
               ? 'کلید در سند مرجع ذکر شده اما کلید رسمی مستقلی تأیید نشده است؛ بازبینی متخصص انسانی هنوز انجام نشده است.'
               : 'پاسخ فعلی تحلیل موقت و غیررسمی است و کلید رسمی تأییدشده ندارد؛ بازبینی متخصص انسانی لازم است.',
           ],
@@ -1382,17 +1374,17 @@ function buildExplanations(included, byQuestion, drafts) {
 
     // 5. No valid draft + bank key.
     if (hasBankKey) {
-      const basis =
-        q.verificationStatus === 'official_key_cited_in_reference' ? 'official_key' : 'provisional_analysis';
+      const basis = 'provisional_analysis';
+      const keyCited = q.verificationStatus === 'official_key_cited_in_reference';
       const parsed = parseBankSevenPart(q.explanation);
       if (parsed) {
         rows.push(
-          buildBankSevenPartExplanation(q, topic, parsed, { option: bankOption, basis }),
+          buildBankSevenPartExplanation(q, topic, parsed, { option: bankOption, basis, keyCited }),
         );
         counters.provisional_bank7 += 1;
         metaByQuestion.set(q.id, { branch: 'provisional_bank7' });
       } else {
-        rows.push(buildBankKeyTemplateExplanation(q, topic, { option: bankOption, basis }));
+        rows.push(buildBankKeyTemplateExplanation(q, topic, { option: bankOption, basis, keyCited }));
         counters.provisional_template += 1;
         metaByQuestion.set(q.id, { branch: 'provisional_template' });
         const gap = classifyTemplateSourceGap(q);

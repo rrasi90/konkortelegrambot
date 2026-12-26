@@ -289,6 +289,23 @@ const sourceDefectIds = new Set(
   Array.isArray(keyStatus.sourceConfirmedOptionDefects) ? keyStatus.sourceConfirmedOptionDefects : [],
 );
 const debtIds = Object.values(keyDebt.missingServerKeys ?? {}).flat();
+// بازبینی متخصص برای پاسخ استنتاجی: فقط ردیفی که reviewer و reviewed_at دارد و
+// تصمیم آن confirmed است، برای مطالعه و تمرین با برچسب صریح قابل انتشار است.
+// خالی بودن دفتر یعنی هیچ پاسخ استنتاجی هنوز تأیید انسانی نشده است.
+const expertReviewLedger = await readJson('content/exam-key-evidence/expert-review-ledger.json', { items: [] });
+const expertConfirmedIds = new Set(
+  (expertReviewLedger.items ?? [])
+    .filter(
+      (item) =>
+        item?.question_id &&
+        item.decision === 'confirmed' &&
+        typeof item.reviewer === 'string' &&
+        item.reviewer.trim().length > 0 &&
+        typeof item.reviewed_at === 'string' &&
+        item.reviewed_at.trim().length > 0,
+    )
+    .map((item) => item.question_id),
+);
 
 /* ------------------------------------------------------------------ helpers */
 // دانه (grain) سؤال فقط رکورد canonical و سؤال بانک است. کلیدی که هیچ سؤالی ندارد
@@ -374,6 +391,8 @@ function auditRow(questionId) {
     answerConcept = 'unverified';
     answerReason = clientKey ? 'served_without_key_evidence' : 'bank_option_without_key_evidence';
   }
+  // پاسخ استنتاجی فقط با تأیید متخصص انسانی در دفتر بازبینی «تأییدشده» است.
+  const derivedConfirmed = answerConcept === 'derived' && expertConfirmedIds.has(questionId);
 
   const bankVsOfficial =
     officialOptions.length > 0 && bankOption !== null && !officialOptions.includes(bankOption);
@@ -391,6 +410,9 @@ function auditRow(questionId) {
     if (distinctDerived.length > 1 && officialOptions.length === 0) issues.push('derived_key_conflict');
     if (derivedOptions.length > 0 && officialOptions.length > 0 && !derivedOptions.includes(officialOptions[0])) {
       issues.push('derived_overridden_by_official');
+    }
+    if (answerConcept === 'derived' && !derivedConfirmed) {
+      issues.push('derived_key_pending_expert_review');
     }
     if (clientVsResolved) issues.push('client_key_differs_from_evidence');
   }
@@ -506,6 +528,8 @@ function auditRow(questionId) {
 
   // صلاحیت با موتور واقعی، روی واقعیت‌های همان رکورد.
   const facts = canonicalFacts(record, questionId);
+  // وضعیت صریح کلید مشتق فقط وقتی به موتور داده می‌شود که بازبینی متخصص ثبت شده باشد.
+  if (derivedConfirmed) facts.keyStatus = 'derived_verified';
   const level = record?.examLevel ?? null;
   const profileVersion = buildProfileVersion({ examLevel: level, examYear: record?.examYear ?? null });
   const practice = evaluateQuestionEligibility(
@@ -537,6 +561,7 @@ function auditRow(questionId) {
   }
   if (answerConcept === 'unknown') blockers.push('answer_key_unknown');
   if (answerConcept === 'unverified') blockers.push('answer_key_unverified');
+  if (answerConcept === 'derived' && !derivedConfirmed) blockers.push('derived_key_pending_expert_review');
   if (keyIndexStatus === 'out_of_range') blockers.push('answer_key_out_of_range');
   if (issues.includes('source_confirmed_option_defect')) blockers.push('source_confirmed_option_defect');
   if (issues.includes('key_disputed')) blockers.push('key_disputed');
@@ -570,6 +595,7 @@ function auditRow(questionId) {
       code !== 'source_locator_missing' &&
       code !== 'knowledge_node_missing' &&
       code !== 'answer_key_unverified' &&
+      code !== 'derived_key_pending_expert_review' &&
       code !== 'rights_restricted' &&
       code !== 'rights_status_unrecognized' &&
       code !== 'official_answer_non_primary_source' &&
@@ -587,7 +613,7 @@ function auditRow(questionId) {
     blockers.includes('source_reference_missing') ||
     blockers.includes('source_locator_missing') ||
     blockers.includes('knowledge_node_missing') ||
-    answerConcept !== 'official' ||
+    (answerConcept !== 'official' && !derivedConfirmed) ||
     blockers.some((code) => code.startsWith('chapter_'))
   ) {
     releaseStatus = 'pending_review';
@@ -639,6 +665,7 @@ function auditRow(questionId) {
     answer: {
       concept: answerConcept,
       reason: answerReason,
+      expertConfirmed: derivedConfirmed,
       correctOption,
       optionCount: options ? options.length : null,
       keyIndexStatus,
@@ -718,6 +745,7 @@ function exportRow(row) {
     answer: {
       concept: row.answer.concept,
       reason: row.answer.reason,
+      expertConfirmed: row.answer.expertConfirmed,
       correctOption: row.answer.correctOption,
       optionCount: row.answer.optionCount,
       keyIndex: row.answer.keyIndexStatus,
@@ -1083,6 +1111,10 @@ const summary = {
     exceptions: exceptions.length,
   },
   answerConcepts: countBy(rows, (row) => row.answer.concept),
+  derivedKeyReview: {
+    confirmed: rows.filter((row) => row.answer.concept === 'derived' && row.answer.expertConfirmed).length,
+    pending: rows.filter((row) => row.answer.concept === 'derived' && !row.answer.expertConfirmed).length,
+  },
   releaseStatus: countBy(rows, (row) => row.releaseStatus),
   keyIndexStatus: countBy(rows, (row) => row.answer.keyIndexStatus),
   rights: countBy(rows, (row) => row.rights.decision),

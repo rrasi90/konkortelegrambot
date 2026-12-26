@@ -1,0 +1,1982 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/audit/lesson-funnel.mjs",
+  "staging": "content/exam-import-staging/all-courses-20261224",
+  "policy": "پیش‌فرض‌ها آستانه‌های آغازین و قابل تنظیم‌اند؛ این ابزار فقط تشخیص می‌دهد و هیچ داده‌ای را تغییر نمی‌دهد یا تأیید نمی‌کند.",
+  "thresholds": {
+    "source_identity_missing_share_fail": 0.2,
+    "low_confidence_share_fail": 0.15,
+    "low_confidence_threshold": 0.7,
+    "max_topic_share_fail": 0.4,
+    "small_topic_min_questions_warn": 10,
+    "auto_generated_cards_share_fail": 0.5
+  },
+  "gate_order": [
+    "G0_source_identity",
+    "G1_answer_key",
+    "G2_topic_mapping",
+    "G3_explanation_quality",
+    "G4_flashcards",
+    "G5_stories",
+    "G6_release_rights"
+  ],
+  "summary": {
+    "courses": 20,
+    "ready_courses": 0,
+    "blocked_courses": 20,
+    "first_blocking_gate_counts": {
+      "G1_answer_key": 20
+    },
+    "gate_fail_counts": {
+      "G0_source_identity": 0,
+      "G1_answer_key": 20,
+      "G2_topic_mapping": 19,
+      "G3_explanation_quality": 20,
+      "G4_flashcards": 20,
+      "G5_stories": 20,
+      "G6_release_rights": 20
+    },
+    "sample_course": "course.marketing"
+  },
+  "courses": [
+    {
+      "course_id": "course.english",
+      "section_id": "english",
+      "title": "زبان عمومی و تخصصی (انگلیسی)",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "warn",
+          "metrics": {
+            "occurrences": 550,
+            "missing_field_code": 40,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 7.3
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 550,
+            "official_matched": 166,
+            "official_matched_share_pct": 30.2,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 384,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 30.2
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 4,
+            "low_confidence": 228,
+            "low_confidence_share_pct": 41.5,
+            "fallback_rows": 0,
+            "max_topic_share_pct": 46.4,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 550,
+            "template_or_source_gap": 9,
+            "content_ambiguity_caveat": 9,
+            "bad_rationale_shape": 0,
+            "official_matched": 166
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 16,
+            "verified": 0,
+            "auto_generated": 12,
+            "auto_generated_share_pct": 75,
+            "missing_difficulty": 16,
+            "missing_lesson_level": 16
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 4,
+            "draft_or_not_approved": 4,
+            "rights_pending": 4,
+            "all_scenes_without_characters": 4
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 1120,
+            "rights_pending": 1120,
+            "review_required_or_pending": 1116
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.islamic",
+      "section_id": "islamic",
+      "title": "اصول و مبانی مدیریت از دیدگاه اسلام",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 330,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 330,
+            "official_matched": 1,
+            "official_matched_share_pct": 0.3,
+            "derived_verified": 6,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 17,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 306,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 0.3
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 147,
+            "low_confidence_share_pct": 44.5,
+            "fallback_rows": 5,
+            "max_topic_share_pct": 39.1,
+            "small_topics": 1
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 330,
+            "template_or_source_gap": 70,
+            "content_ambiguity_caveat": 1,
+            "bad_rationale_shape": 0,
+            "official_matched": 1
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 16,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 93.8,
+            "missing_difficulty": 16,
+            "missing_lesson_level": 16
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 681,
+            "rights_pending": 681,
+            "review_required_or_pending": 676
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.math_stats",
+      "section_id": "math_stats",
+      "title": "ریاضی و آمار",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "warn",
+          "metrics": {
+            "occurrences": 545,
+            "missing_field_code": 2,
+            "missing_booklet_code": 2,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0.7
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 545,
+            "official_matched": 54,
+            "official_matched_share_pct": 9.9,
+            "derived_verified": 24,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 3,
+            "documented_defective": 3,
+            "unresolved": 0,
+            "provisional": 461,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 10
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 8,
+            "low_confidence": 173,
+            "low_confidence_share_pct": 31.7,
+            "fallback_rows": 12,
+            "max_topic_share_pct": 29.9,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 545,
+            "template_or_source_gap": 189,
+            "content_ambiguity_caveat": 0,
+            "bad_rationale_shape": 3,
+            "official_matched": 54
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 33,
+            "verified": 0,
+            "auto_generated": 24,
+            "auto_generated_share_pct": 72.7,
+            "missing_difficulty": 33,
+            "missing_lesson_level": 33
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 8,
+            "draft_or_not_approved": 8,
+            "rights_pending": 8,
+            "all_scenes_without_characters": 8
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 1131,
+            "rights_pending": 1131,
+            "review_required_or_pending": 1123
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.management_theories",
+      "section_id": "management_theories",
+      "title": "تئوری‌های مدیریت",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "warn",
+          "metrics": {
+            "occurrences": 634,
+            "missing_field_code": 2,
+            "missing_booklet_code": 2,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0.6
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 634,
+            "official_matched": 273,
+            "official_matched_share_pct": 43.1,
+            "derived_verified": 17,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 16,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 328,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 43.1
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 10,
+            "low_confidence": 421,
+            "low_confidence_share_pct": 66.4,
+            "fallback_rows": 33,
+            "max_topic_share_pct": 24.6,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 634,
+            "template_or_source_gap": 27,
+            "content_ambiguity_caveat": 22,
+            "bad_rationale_shape": 0,
+            "official_matched": 273
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 44,
+            "verified": 0,
+            "auto_generated": 30,
+            "auto_generated_share_pct": 68.2,
+            "missing_difficulty": 44,
+            "missing_lesson_level": 44
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 10,
+            "draft_or_not_approved": 10,
+            "rights_pending": 10,
+            "all_scenes_without_characters": 10
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 1322,
+            "rights_pending": 1322,
+            "review_required_or_pending": 1312
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.economics",
+      "section_id": "economics",
+      "title": "اقتصاد خرد و کلان",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 300,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 300,
+            "official_matched": 51,
+            "official_matched_share_pct": 17,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 249,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 17
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 101,
+            "low_confidence_share_pct": 33.7,
+            "fallback_rows": 18,
+            "max_topic_share_pct": 36.7,
+            "small_topics": 1
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 300,
+            "template_or_source_gap": 25,
+            "content_ambiguity_caveat": 1,
+            "bad_rationale_shape": 0,
+            "official_matched": 51
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 17,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 88.2,
+            "missing_difficulty": 17,
+            "missing_lesson_level": 17
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 622,
+            "rights_pending": 622,
+            "review_required_or_pending": 617
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.public_finance",
+      "section_id": "public_finance",
+      "title": "مالیه عمومی و بودجه",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 235,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 235,
+            "official_matched": 28,
+            "official_matched_share_pct": 11.9,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 207,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 11.9
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 116,
+            "low_confidence_share_pct": 49.4,
+            "fallback_rows": 25,
+            "max_topic_share_pct": 34,
+            "small_topics": 1
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 235,
+            "template_or_source_gap": 20,
+            "content_ambiguity_caveat": 0,
+            "bad_rationale_shape": 0,
+            "official_matched": 28
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 15,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 15,
+            "missing_lesson_level": 15
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 490,
+            "rights_pending": 490,
+            "review_required_or_pending": 485
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.human_resources",
+      "section_id": "human_resources",
+      "title": "مدیریت منابع انسانی",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 180,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 180,
+            "official_matched": 29,
+            "official_matched_share_pct": 16.1,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 151,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 16.1
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 72,
+            "low_confidence_share_pct": 40,
+            "fallback_rows": 6,
+            "max_topic_share_pct": 28.9,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 180,
+            "template_or_source_gap": 6,
+            "content_ambiguity_caveat": 4,
+            "bad_rationale_shape": 0,
+            "official_matched": 29
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 17,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 88.2,
+            "missing_difficulty": 17,
+            "missing_lesson_level": 17
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 382,
+            "rights_pending": 382,
+            "review_required_or_pending": 377
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.operations_research",
+      "section_id": "operations_research",
+      "title": "تحقیق در عملیات",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "warn",
+          "metrics": {
+            "occurrences": 242,
+            "missing_field_code": 2,
+            "missing_booklet_code": 2,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 1.7
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 242,
+            "official_matched": 14,
+            "official_matched_share_pct": 5.8,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 228,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 5.8
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 6,
+            "low_confidence": 80,
+            "low_confidence_share_pct": 33.1,
+            "fallback_rows": 0,
+            "max_topic_share_pct": 38.4,
+            "small_topics": 2
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 242,
+            "template_or_source_gap": 74,
+            "content_ambiguity_caveat": 1,
+            "bad_rationale_shape": 0,
+            "official_matched": 14
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 21,
+            "verified": 0,
+            "auto_generated": 18,
+            "auto_generated_share_pct": 85.7,
+            "missing_difficulty": 21,
+            "missing_lesson_level": 21
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 6,
+            "draft_or_not_approved": 6,
+            "rights_pending": 6,
+            "all_scenes_without_characters": 6
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 511,
+            "rights_pending": 511,
+            "review_required_or_pending": 505
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.financial_management",
+      "section_id": "financial_management",
+      "title": "مدیریت مالی",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 235,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 235,
+            "official_matched": 10,
+            "official_matched_share_pct": 4.3,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 225,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 4.3
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 100,
+            "low_confidence_share_pct": 42.6,
+            "fallback_rows": 2,
+            "max_topic_share_pct": 32.8,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 235,
+            "template_or_source_gap": 27,
+            "content_ambiguity_caveat": 0,
+            "bad_rationale_shape": 0,
+            "official_matched": 10
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 15,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 15,
+            "missing_lesson_level": 15
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 490,
+            "rights_pending": 490,
+            "review_required_or_pending": 485
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.production",
+      "section_id": "production",
+      "title": "مدیریت تولید",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "warn",
+          "metrics": {
+            "occurrences": 237,
+            "missing_field_code": 2,
+            "missing_booklet_code": 2,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 1.7
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 237,
+            "official_matched": 6,
+            "official_matched_share_pct": 2.5,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 231,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 2.5
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 6,
+            "low_confidence": 122,
+            "low_confidence_share_pct": 51.5,
+            "fallback_rows": 11,
+            "max_topic_share_pct": 25.3,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 237,
+            "template_or_source_gap": 54,
+            "content_ambiguity_caveat": 0,
+            "bad_rationale_shape": 0,
+            "official_matched": 6
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 21,
+            "verified": 0,
+            "auto_generated": 18,
+            "auto_generated_share_pct": 85.7,
+            "missing_difficulty": 21,
+            "missing_lesson_level": 21
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 6,
+            "draft_or_not_approved": 6,
+            "rights_pending": 6,
+            "all_scenes_without_characters": 6
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 501,
+            "rights_pending": 501,
+            "review_required_or_pending": 495
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.marketing",
+      "section_id": "marketing",
+      "title": "بازاریابی",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "warn",
+          "metrics": {
+            "occurrences": 446,
+            "missing_field_code": 1,
+            "missing_booklet_code": 1,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0.4
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 446,
+            "official_matched": 24,
+            "official_matched_share_pct": 5.4,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 422,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 5.4
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 10,
+            "low_confidence": 221,
+            "low_confidence_share_pct": 49.6,
+            "fallback_rows": 14,
+            "max_topic_share_pct": 29.4,
+            "small_topics": 1
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 446,
+            "template_or_source_gap": 20,
+            "content_ambiguity_caveat": 8,
+            "bad_rationale_shape": 0,
+            "official_matched": 24
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 44,
+            "verified": 0,
+            "auto_generated": 30,
+            "auto_generated_share_pct": 68.2,
+            "missing_difficulty": 44,
+            "missing_lesson_level": 44
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 10,
+            "draft_or_not_approved": 10,
+            "rights_pending": 10,
+            "all_scenes_without_characters": 10
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 946,
+            "rights_pending": 946,
+            "review_required_or_pending": 936
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.investment_risk",
+      "section_id": "investment_risk",
+      "title": "مدیریت سرمایه‌گذاری و ریسک",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 235,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 235,
+            "official_matched": 1,
+            "official_matched_share_pct": 0.4,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 234,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 0.4
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 54,
+            "low_confidence_share_pct": 23,
+            "fallback_rows": 4,
+            "max_topic_share_pct": 29.8,
+            "small_topics": 1
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 235,
+            "template_or_source_gap": 26,
+            "content_ambiguity_caveat": 1,
+            "bad_rationale_shape": 0,
+            "official_matched": 1
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 19,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 78.9,
+            "missing_difficulty": 19,
+            "missing_lesson_level": 19
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 494,
+            "rights_pending": 494,
+            "review_required_or_pending": 489
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.accounting",
+      "section_id": "accounting",
+      "title": "حسابداری مالی و صنعتی",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 235,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 235,
+            "official_matched": 3,
+            "official_matched_share_pct": 1.3,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 232,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 1.3
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 98,
+            "low_confidence_share_pct": 41.7,
+            "fallback_rows": 8,
+            "max_topic_share_pct": 31.9,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 235,
+            "template_or_source_gap": 14,
+            "content_ambiguity_caveat": 1,
+            "bad_rationale_shape": 0,
+            "official_matched": 3
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 15,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 15,
+            "missing_lesson_level": 15
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 490,
+            "rights_pending": 490,
+            "review_required_or_pending": 485
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.transportation",
+      "section_id": "transportation",
+      "title": "دانش حمل‌ونقل",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 195,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 195,
+            "official_matched": 2,
+            "official_matched_share_pct": 1,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 193,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 1
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 54,
+            "low_confidence_share_pct": 27.7,
+            "fallback_rows": 13,
+            "max_topic_share_pct": 32.3,
+            "small_topics": 1
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 195,
+            "template_or_source_gap": 15,
+            "content_ambiguity_caveat": 1,
+            "bad_rationale_shape": 0,
+            "official_matched": 2
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 15,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 15,
+            "missing_lesson_level": 15
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 410,
+            "rights_pending": 410,
+            "review_required_or_pending": 405
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.business_transportation",
+      "section_id": "business_transportation",
+      "title": "دانش مدیریت بازرگانی و حمل‌ونقل",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 390,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 390,
+            "official_matched": 42,
+            "official_matched_share_pct": 10.8,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 348,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 10.8
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 6,
+            "low_confidence": 150,
+            "low_confidence_share_pct": 38.5,
+            "fallback_rows": 36,
+            "max_topic_share_pct": 37.7,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 390,
+            "template_or_source_gap": 26,
+            "content_ambiguity_caveat": 4,
+            "bad_rationale_shape": 0,
+            "official_matched": 42
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 18,
+            "verified": 0,
+            "auto_generated": 18,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 18,
+            "missing_lesson_level": 18
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 6,
+            "draft_or_not_approved": 6,
+            "rights_pending": 6,
+            "all_scenes_without_characters": 6
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 804,
+            "rights_pending": 804,
+            "review_required_or_pending": 798
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.publishing",
+      "section_id": "publishing",
+      "title": "اصول و مبانی نشر",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 100,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 100,
+            "official_matched": 5,
+            "official_matched_share_pct": 5,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 95,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 5
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 5,
+            "low_confidence": 32,
+            "low_confidence_share_pct": 32,
+            "fallback_rows": 10,
+            "max_topic_share_pct": 34,
+            "small_topics": 1
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 100,
+            "template_or_source_gap": 15,
+            "content_ambiguity_caveat": 2,
+            "bad_rationale_shape": 0,
+            "official_matched": 5
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 15,
+            "verified": 0,
+            "auto_generated": 15,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 15,
+            "missing_lesson_level": 15
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 5,
+            "draft_or_not_approved": 5,
+            "rights_pending": 5,
+            "all_scenes_without_characters": 5
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 220,
+            "rights_pending": 220,
+            "review_required_or_pending": 215
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.governmental_accounting",
+      "section_id": "governmental_accounting",
+      "title": "حسابداری دولتی",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 55,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 55,
+            "official_matched": 0,
+            "official_matched_share_pct": 0,
+            "derived_verified": 0,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 55,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 0
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 6,
+            "low_confidence": 20,
+            "low_confidence_share_pct": 36.4,
+            "fallback_rows": 0,
+            "max_topic_share_pct": 32.7,
+            "small_topics": 3
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 55,
+            "template_or_source_gap": 13,
+            "content_ambiguity_caveat": 0,
+            "bad_rationale_shape": 0,
+            "official_matched": 0
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 18,
+            "verified": 0,
+            "auto_generated": 18,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 18,
+            "missing_lesson_level": 18
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 6,
+            "draft_or_not_approved": 6,
+            "rights_pending": 6,
+            "all_scenes_without_characters": 6
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 134,
+            "rights_pending": 134,
+            "review_required_or_pending": 128
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.phd_specialized",
+      "section_id": "phd_specialized",
+      "title": "دروس تخصصی دکتری مدیریت (بخش‌های ترکیبی چتری)",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 640,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 640,
+            "official_matched": 0,
+            "official_matched_share_pct": 0,
+            "derived_verified": 212,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 98,
+            "documented_defective": 7,
+            "unresolved": 7,
+            "provisional": 316,
+            "missing_answer": 7,
+            "trusted_answerable_coverage_pct": 0
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "pass",
+          "metrics": {
+            "topics": 18,
+            "low_confidence": 0,
+            "low_confidence_share_pct": 0,
+            "fallback_rows": 0,
+            "max_topic_share_pct": 10,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 640,
+            "template_or_source_gap": 33,
+            "content_ambiguity_caveat": 6,
+            "bad_rationale_shape": 14,
+            "official_matched": 0
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 54,
+            "verified": 0,
+            "auto_generated": 54,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 54,
+            "missing_lesson_level": 54
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 18,
+            "draft_or_not_approved": 18,
+            "rights_pending": 18,
+            "all_scenes_without_characters": 18
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 1352,
+            "rights_pending": 1352,
+            "review_required_or_pending": 1334
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.phd_aptitude",
+      "section_id": "phd_aptitude",
+      "title": "آزمون استعداد تحصیلی دکتری",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 50,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 50,
+            "official_matched": 0,
+            "official_matched_share_pct": 0,
+            "derived_verified": 5,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 0,
+            "documented_defective": 0,
+            "unresolved": 0,
+            "provisional": 45,
+            "missing_answer": 0,
+            "trusted_answerable_coverage_pct": 0
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 3,
+            "low_confidence": 0,
+            "low_confidence_share_pct": 0,
+            "fallback_rows": 0,
+            "max_topic_share_pct": 48,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 50,
+            "template_or_source_gap": 9,
+            "content_ambiguity_caveat": 1,
+            "bad_rationale_shape": 0,
+            "official_matched": 0
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 9,
+            "verified": 0,
+            "auto_generated": 9,
+            "auto_generated_share_pct": 100,
+            "missing_difficulty": 9,
+            "missing_lesson_level": 9
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 3,
+            "draft_or_not_approved": 3,
+            "rights_pending": 3,
+            "all_scenes_without_characters": 3
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 112,
+            "rights_pending": 112,
+            "review_required_or_pending": 109
+          }
+        }
+      }
+    },
+    {
+      "course_id": "course.entrepreneurship",
+      "section_id": "entrepreneurship",
+      "title": "مبانی کارآفرینی",
+      "funnel_status": "blocked",
+      "first_blocking_gate": "G1_answer_key",
+      "failed_gates": [
+        "G1_answer_key",
+        "G2_topic_mapping",
+        "G3_explanation_quality",
+        "G4_flashcards",
+        "G5_stories",
+        "G6_release_rights"
+      ],
+      "next_action": {
+        "code": "COLLECT_KEY_EVIDENCE",
+        "owner": "subject_expert",
+        "instruction": "شاهد کلید رسمی را جمع کن یا پاسخ را با استنتاج کور دوپاس بساز و بازبینی متخصص را در expert-review-ledger.json ثبت کن؛ تا آن زمان توضیح و کارت جدید برای این درس نساز."
+      },
+      "gates": {
+        "G0_source_identity": {
+          "status": "pass",
+          "metrics": {
+            "occurrences": 485,
+            "missing_field_code": 0,
+            "missing_booklet_code": 0,
+            "missing_question_number": 0,
+            "missing_identity_share_pct": 0
+          }
+        },
+        "G1_answer_key": {
+          "status": "fail",
+          "metrics": {
+            "questions": 485,
+            "official_matched": 0,
+            "official_matched_share_pct": 0,
+            "derived_verified": 39,
+            "derived_verified_expert_confirmed": 0,
+            "derived_needs_review": 37,
+            "documented_defective": 0,
+            "unresolved": 1,
+            "provisional": 408,
+            "missing_answer": 1,
+            "trusted_answerable_coverage_pct": 0
+          }
+        },
+        "G2_topic_mapping": {
+          "status": "fail",
+          "metrics": {
+            "topics": 9,
+            "low_confidence": 271,
+            "low_confidence_share_pct": 55.9,
+            "fallback_rows": 14,
+            "max_topic_share_pct": 36.3,
+            "small_topics": 0
+          }
+        },
+        "G3_explanation_quality": {
+          "status": "fail",
+          "metrics": {
+            "explanations": 485,
+            "template_or_source_gap": 22,
+            "content_ambiguity_caveat": 6,
+            "bad_rationale_shape": 1,
+            "official_matched": 0
+          }
+        },
+        "G4_flashcards": {
+          "status": "fail",
+          "metrics": {
+            "cards": 30,
+            "verified": 0,
+            "auto_generated": 27,
+            "auto_generated_share_pct": 90,
+            "missing_difficulty": 30,
+            "missing_lesson_level": 30
+          }
+        },
+        "G5_stories": {
+          "status": "fail",
+          "metrics": {
+            "stories": 9,
+            "draft_or_not_approved": 9,
+            "rights_pending": 9,
+            "all_scenes_without_characters": 9
+          }
+        },
+        "G6_release_rights": {
+          "status": "fail",
+          "metrics": {
+            "records_checked": 1009,
+            "rights_pending": 1009,
+            "review_required_or_pending": 1000
+          }
+        }
+      }
+    }
+  ]
+}

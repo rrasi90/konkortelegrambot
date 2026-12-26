@@ -86,7 +86,12 @@
     "audit:db": "node scripts/audit/db-inventory-live.mjs",
     "audit:completion-register": "node scripts/audit/build-completion-issue-register.mjs",
     "audit:completion-register:check": "node scripts/audit/build-completion-issue-register.mjs --check",
-    "audit:explanation-ledger": "node scripts/content/audit-explanation-ledger.mjs"
+    "audit:explanation-ledger": "node scripts/content/audit-explanation-ledger.mjs",
+    "audit:lesson-sample": "node scripts/audit/lesson-sample-10pct.mjs",
+    "audit:lesson-funnel": "node scripts/audit/lesson-funnel.mjs",
+    "derive:blind": "node --import tsx scripts/content/derive-answers-blind.mts",
+    "validate:blind-derivation": "node scripts/content/validate-blind-derivation.mjs",
+    "import:derived-keys": "node --import tsx scripts/content/import-derived-keys.mts"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",

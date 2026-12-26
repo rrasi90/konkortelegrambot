@@ -126,11 +126,17 @@ export const QUESTION_LIFECYCLE_STATUSES = [
 ] as const;
 export type QuestionLifecycleStatus = (typeof QUESTION_LIFECYCLE_STATUSES)[number];
 
-/** وضعیت کلید پاسخ؛ «داشتن correctOption» به‌تنهایی یعنی کلید تأییدشده نیست. */
+/**
+ * وضعیت کلید پاسخ؛ «داشتن correctOption» به‌تنهایی یعنی کلید تأییدشده نیست.
+ * `derived_verified` کلید استنتاج کور دوپاس با بازبینی متخصص است: کلید رسمی
+ * آزمون نیست، در فعالیت‌های سخت‌گیر مانند آزمون رسمی رد می‌شود و فقط با برچسب
+ * صریح برای مطالعه و تمرین مجاز است.
+ */
 export const QUESTION_KEY_STATUSES = [
   'missing',
   'unverified',
   'verified',
+  'derived_verified',
   'invalid',
   'disputed',
 ] as const;

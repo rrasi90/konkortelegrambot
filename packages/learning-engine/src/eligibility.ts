@@ -42,6 +42,7 @@ export const ELIGIBILITY_REASON_CODES = [
   'answer_key_missing',
   'answer_key_invalid',
   'answer_key_unverified',
+  'answer_key_derived_verified',
   'rights_denied',
   'rights_restricted',
   'rights_pending_review',
@@ -280,6 +281,12 @@ export function evaluateQuestionEligibility(
   if (facts.keyStatus === 'unverified') {
     if (STRICT_KEY_ACTIVITIES.has(activity)) blocked.push('answer_key_unverified');
     else warnings.push('answer_key_unverified');
+  }
+  // کلید استنتاجی دوپاس با بازبینی متخصص: در آزمون رسمی و کوییز شبانه مثل کلید
+  // تأییدنشده مسدود است؛ در تمرین با هشدار صریح «پاسخ استنتاجی» مجاز است.
+  if (facts.keyStatus === 'derived_verified') {
+    if (STRICT_KEY_ACTIVITIES.has(activity)) blocked.push('answer_key_unverified');
+    else warnings.push('answer_key_derived_verified');
   }
 
   // ۲. حقوق: رد قطعی در همه جا؛ محدودیت فقط در تحویل عمومی.

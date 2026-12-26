@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "batch": "marketing-pilot-20261226",
+  "generated_by": "scripts/content/derive-answers-blind.mts",
+  "staging": "content/exam-import-staging/all-courses-20261224",
+  "course": "marketing",
+  "seed": "marketing-pilot-20261226",
+  "algorithm": "sha256",
+  "policy": "اثر انگشت بسته‌های هر دو پاس پیش از هر حل ثبت می‌شود؛ بسته‌ها هیچ کلید پاسخ یا برچسب کلید ندارند.",
+  "counts": {
+    "requested": 45,
+    "questions": 45,
+    "missing_bank": 0,
+    "skipped_without_topic": 0
+  },
+  "questions": [
+    {
+      "question_id": "q.k1391.301",
+      "pass1_sha256": "1799c3934282942249ba6650ea23a46e9abdf283a7e72b8f82d4281e1d7f9cfd",
+      "pass2_sha256": "3d1ae801f2acd1eefbc33966d410f355fba2726f8147546dede33f99cdd423b1"
+    },
+    {
+      "question_id": "q.k1391.311",
+      "pass1_sha256": "bb3384a50e13ae30a9d94abfe91e920d194d67d15df3f98f684e511806c63e25",
+      "pass2_sha256": "c393ea03b65fc33f493d5787dd48b87c1941bd1558a6df643c175b22867521ba"
+    },
+    {
+      "question_id": "q.k1392.301",
+      "pass1_sha256": "48686b3f354ac846fec1ed145d4970ce71df28828f814e1796dfc96618a32199",
+      "pass2_sha256": "229bbe05eb21aced3bc13807e82e172ba089d7a65318a10def41f30f0c109333"
+    },
+    {
+      "question_id": "q.k1392.311",
+      "pass1_sha256": "31553ed662532413438a380da882e2a3f069d828264e6508b9b957ed562b2df7",
+      "pass2_sha256": "3ee766918e495285139627d1abd8db257028179918b09350e625d4d119ef2f13"
+    },
+    {
+      "question_id": "q.k1393.176",
+      "pass1_sha256": "16e0462de5971e359ad721fbb0b80ae5e3e27e8e240292e8403a2b7bc20b52dc",
+      "pass2_sha256": "e406dba685c2e931f5cf0f1e24545a0b4346ed402e6124283364e495e2ad83bf"
+    },
+    {
+      "question_id": "q.k1393.186",
+      "pass1_sha256": "b5264615d8c309770a0c202636881bd25f2fc4eafdf1a30db7578ab299740e6a",
+      "pass2_sha256": "fea4c26a7d4001d648a4d579246621ea89074e86bccf836be324a469161a9d50"
+    },
+    {
+      "question_id": "q.k1394.181",
+      "pass1_sha256": "b8e21d3b0d850136b298fd348c576022b02310b18a03ad500364256c2df327e3",
+      "pass2_sha256": "bd3dd695d1c8b5af39551a7b1d0ac24901f903906da8dce2a366b90585d9b896"
+    },
+    {
+      "question_id": "q.k1395.191",
+      "pass1_sha256": "76c7e41524474b24b8a24bbc3f2f2ab5558178d8566c9c95fdcea103dbfcc33e",
+      "pass2_sha256": "ee8e37baaf4a8c44aa115d4b14d12264b5156195bdfcc4269151c9a059856924"
+    },
+    {
+      "question_id": "q.k1395.201",
+      "pass1_sha256": "e3fc9f8971e7911409f16578c41214ba0cfb6a7d1a0e0ec5f8eab1d2d4df4ca7",
+      "pass2_sha256": "26c57635b76962ea9de41e3b4ead85993ab20f023cdef9c934d7936020dc992a"
+    },
+    {
+      "question_id": "q.k1396.196",
+      "pass1_sha256": "20d2fb020822a2d1a76d1b3b093097306db5f22fcd3681dba53b3be4d44a86fd",
+      "pass2_sha256": "6fac2587e79a21b216d38ba601a0338d87b261d3014f98dc61ee62b31568cc4c"
+    },
+    {
+      "question_id": "q.phd1396.203",
+      "pass1_sha256": "0672ffcc54705b5f359a3fb30f2e25adb8e3363b3f6df8179e1b67cdc6e325dc",
+      "pass2_sha256": "4a49b2e8e01ad682e67c5f053b0b9311728377858091352138ceeb163849e058"
+    },
+    {
+      "question_id": "q.k1397.200",
+      "pass1_sha256": "351565d294dbf1465b22e345c189e91883387c9d206a10798d7c77a427b57412",
+      "pass2_sha256": "14fbb95e278e41bb2891a629e15b64e42c41067e97dcfdf379a1812ba9b62385"
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.49",
+      "pass1_sha256": "03ece404c9af16be5a5db099232e8209b95d1ee416d9b022fc9a21ed4f656ad3",
+      "pass2_sha256": "dd94685b92d05aabf4961c5e4be6b184f7bfdc01f84588090cfb8f785e284e89"
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.59",
+      "pass1_sha256": "f5a74c535994b6c713a7a92340695fba96b97faeb8f1333e8994e3ec3daa1eb9",
+      "pass2_sha256": "5f111646d6f69823d7288267edaa7d81b591c5330b96280aeec48f6f395edf3b"
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.69",
+      "pass1_sha256": "b1662cb4a81525c34a21191eda056de7ddf8c343626f326d01bc80e4fa049aff",
+      "pass2_sha256": "1f8f93689ac8cae301b20c00504530cf0dba44e8e1b39c86f868c846bef69c5c"
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.79",
+      "pass1_sha256": "8c600e3115b26c2304632bf352067a8007d978e69dc274529da9a53dd18d7280",
+      "pass2_sha256": "f57ae102412dd57dc9161f6d0e2dd02600760b376ce07b060ffb859b9ee181a2"
+    },
+    {
+      "question_id": "q.phd2162.1398.525B.53",
+      "pass1_sha256": "a305c90e8f19114d7e172ca33a0a9f9da037f814aa724230afc692a84f3f3085",
+      "pass2_sha256": "1868bf14049981eaeab3e9a0df39160245a7460d0c5df9002e467739510dc314"
+    },
+    {
+      "question_id": "q.phd2162.1398.525B.63",
+      "pass1_sha256": "3de8a30d6b3f6fdc5f890250ed8cec57e78fc83e2f35d5d3bb6851b7d4342c39",
+      "pass2_sha256": "3de6f63892b21aed617b6138afc412f6c3d64ae911c9565c65fcac2533c5d27d"
+    },
+    {
+      "question_id": "q.phd2162.1398.525B.73",
+      "pass1_sha256": "6438bae65db82b174fd2bc631587c0d24849d5777566328ff49101c75cfae732",
+      "pass2_sha256": "0f3087924e41d5bc48c3d246e07e743a740449d875e5e3a834d3becd5c81c3b5"
+    },
+    {
+      "question_id": "q.k1398.193",
+      "pass1_sha256": "468fc787cd896e240a72b1037027c7558a4cad98322c65725e31dbd8bdcaf002",
+      "pass2_sha256": "08dd9841a17158e05a3b2a36ec8f2d6125168d43a3cca6d93437eec6c3277975"
+    },
+    {
+      "question_id": "q.k1398.203",
+      "pass1_sha256": "aee1a98489e9ece7d651f57819f03fa69f6c6ac51ef47c9fca31b8af90477fd0",
+      "pass2_sha256": "f35357dc7b9d2b73d1219c09bff22843924af76dbfd16942cf6ab9c3a1ab1f3d"
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.52",
+      "pass1_sha256": "20bf160216cfd3fdbac5e45745881b1ea303aef04ef3033a2e124ee87c7c43c0",
+      "pass2_sha256": "a836d35c0bebe322080423f69de6c43247820e500b9a4ed7081a8812bf7e2522"
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.62",
+      "pass1_sha256": "578d241b5214f79dba243528ade3e302a66e17d638fbe5c96ba3facc23179c2c",
+      "pass2_sha256": "3e1ceecd4b0245be889ad82ef438efbb6655b1357915edb70a3de4aad84cfbb7"
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.72",
+      "pass1_sha256": "b23e68ec611fce910460e53f01bb879536997167baf2903076be44a6c752c8e1",
+      "pass2_sha256": "4e31ecc180d8e168b13bd7eca9a72202fd04d92e286c82a1a54fd7013db95cfc"
+    },
+    {
+      "question_id": "q.k1399.192",
+      "pass1_sha256": "ffdb22e5ae46063dab4f068891899ca7b379998ad85929bae7e5ba402bd62f9b",
+      "pass2_sha256": "8034942fba93419a0f1041f6b06559a71ebf732bf078566ade1cf8d6f5340674"
+    },
+    {
+      "question_id": "q.k1399.202",
+      "pass1_sha256": "e0cfa697326cc955ad4f66973fc6706c093a76fdc0c0f3d98b9a0c8986179177",
+      "pass2_sha256": "c6662ea005655e57b9b03e68aed782039a1909d4cd02c293e7a29813e051857e"
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.51",
+      "pass1_sha256": "13f089098ec96a385720b20c9511f15def4a109f17c33553fb10c41c3a56ffaf",
+      "pass2_sha256": "577d0d655dc823c63a8f2b3e48ec5e667c4a67e5a296cd6880cdaa3aef096537"
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.61",
+      "pass1_sha256": "6530793cabf51c4e9d7872f842b62c0c9899aa5e7791662d9028dcc25c00ecce",
+      "pass2_sha256": "8dd52f5cd952c9c2e64150f64ab80c28c43e54ebd102eec89eac7569d380e97d"
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.71",
+      "pass1_sha256": "8dafa79209f26f39659ed4c998bfcc21612238ff7553d3243c0d04a5de9f1f2f",
+      "pass2_sha256": "0402e66bd64761843dd3e8dfeb02a11ca7c207f92f2834de3fe9e3fbdc547441"
+    },
+    {
+      "question_id": "q.k1400.191",
+      "pass1_sha256": "09680dde8f2f90a79cf2a455865e5c2391bc5e09d1316549d360729dab1a312f",
+      "pass2_sha256": "de620f6222650f8da533c2d65432603378c40c88399cf154b5e0b2548472825e"
+    },
+    {
+      "question_id": "q.k1400.201",
+      "pass1_sha256": "a33b38200b258440b34390fc62d2c6147b99779ea6a76054e6de6a908f9a3615",
+      "pass2_sha256": "ca142884d3106e621c7bdc1a18d1cd4f658b8528aaba36f2ab4120e2f56fdc2f"
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.50",
+      "pass1_sha256": "54bd8d72b129ed9327c9a297fa08ddcaeabd00eb535b381e8f53792418da6f76",
+      "pass2_sha256": "bfbab6dbed6211d92a2f483cd9b203455c0633dc4cba75a2d4daefe5e04d86a4"
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.60",
+      "pass1_sha256": "163c1fa7a18a6b46beac9cf50ba0e415113008e2d1472febd51e84b857f9b739",
+      "pass2_sha256": "5c80a1b3fb29fb999acb7ab9450bf81dd119f67efd15f1ddf4142d74472dea66"
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.70",
+      "pass1_sha256": "1ea785ee36e043f6169e3324b0ae778f29df00c578f754bf3c0af7d547482bf9",
+      "pass2_sha256": "6f6f4fc010c3a55834bef67109681dfc8452d38f98011bcbaacdc4be0a1d097d"
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.80",
+      "pass1_sha256": "7522a3f9b1fd2e74694124c0f9648362169470af9a3014945cab8f0e9050bf83",
+      "pass2_sha256": "3b0d93b611196ded08e832f17405ee43e3387ccd5a6b8a7dbf6c4b63288ba84b"
+    },
+    {
+      "question_id": "q.k1401.200",
+      "pass1_sha256": "b4a42176840a2a3f38d5d6a4598c6610e7f665003e29d9dd9596e78b07d49ffd",
+      "pass2_sha256": "61ba2a9be59428bc7c29ecda444bf62e1e5874bd26dfbc901194b425169aceb2"
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.45",
+      "pass1_sha256": "b2d332167093bfca08cb0211a290625c7a5c36acd8d2a615184338fa05b1551f",
+      "pass2_sha256": "2d52f7b45e69f78e3d0daad573c24e383fa311197fc85676c776a7b0c7ce09c9"
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.55",
+      "pass1_sha256": "6ec4f769fda65a49feb9c25f0b1f367ee7b9c02f24eb8b4dcef101e134bb4b75",
+      "pass2_sha256": "d6f8ba7f76a96304723c02a03cf9b5904e00633882722067b44cc0ca32895d42"
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.65",
+      "pass1_sha256": "a52b1a91ed7037b5aa22c4eddb6e82fc9909ffd332cb65c3ff4da035f5ed888e",
+      "pass2_sha256": "a27d7b284436470abc478a5f1affc57205d28adf829ae85be76739ecc1ffc368"
+    },
+    {
+      "question_id": "q.k1402.185",
+      "pass1_sha256": "d406c80b2d57f90c1e490d1c46110c084355575f474176223e0dc23ae45ca7e3",
+      "pass2_sha256": "2f63abceb2b0761043d755826298cd194135d5ecef4af7f9db1288d4dfd45810"
+    },
+    {
+      "question_id": "q.k1402.195",
+      "pass1_sha256": "13fb089632f9b92542b21deb2bb4707ea093905f73a980cbe7e0a7b1db0e069f",
+      "pass2_sha256": "e942bb3b7fc8f9818a49d0dfaa651f2ecce180b5a8e2bfc28a814ceeeb9c0047"
+    },
+    {
+      "question_id": "q.k1403.190",
+      "pass1_sha256": "215c000c5039951de55048b9a944aa48a3240a85566ba492f13e4f6ea8e96df8",
+      "pass2_sha256": "e83f421207fb20eecdb8cc883f40270be39c5936718578f5b58f39a890013eaf"
+    },
+    {
+      "question_id": "q.k1404.185",
+      "pass1_sha256": "717a03871084b3c7aa63df9d64fbc66120be0f094b66b0f5772c28e79b8f240f",
+      "pass2_sha256": "19e38da083dcbbbd71cac0a65df8e6ddf614832369d780b159a001da4c928fd2"
+    },
+    {
+      "question_id": "q.k1404.195",
+      "pass1_sha256": "2ba7bcc0a7b4016c3010d6396104d093dd6de76f5cc5ae2eda279dcec480285e",
+      "pass2_sha256": "45e690c25dab16a656ead0e1393b185c4114a5d5e1cefd66fd6ca8f396a4caa5"
+    },
+    {
+      "question_id": "q.k1405.190",
+      "pass1_sha256": "a28f5ca6f1a5ba7e9bf77c3252492bb9d4e172ab30d5bf1d5532fec286372c30",
+      "pass2_sha256": "90542bb3e9f58625e39c3d44358f29b40a466340201bad8108ffc84081aa25de"
+    }
+  ],
+  "missing_bank": [],
+  "skipped_without_topic": []
+}

@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ael.local/schemas/blind-derivation.schema.json",
+  "title": "AEL Blind Two-Pass Derivation Contract",
+  "description": "قرارداد استنتاج کور دوپاس بدون کلید رسمی. بسته‌ای که به هر پاس می‌رسد فقط متن صورت، چهار گزینه، و فرادادهٔ درس/مبحث/سال/دفترچه را دارد؛ هیچ کلید پاسخ یا برچسب کلیدی در آن نیست. برچسب official هرگز به پاسخ استنتاجی داده نمی‌شود.",
+  "$defs": {
+    "packet": {
+      "title": "blind-derivation-packet-v1",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "packet_schema",
+        "batch",
+        "pass",
+        "question_id",
+        "question_text",
+        "options",
+        "context",
+        "allowed_inputs",
+        "forbidden_inputs"
+      ],
+      "properties": {
+        "packet_schema": { "const": "blind-derivation-packet-v1" },
+        "batch": { "type": "string", "minLength": 1 },
+        "pass": { "enum": [1, 2] },
+        "question_id": { "type": "string", "pattern": "^q\\.[a-z0-9]+\\.[A-Za-z0-9._-]+$" },
+        "question_text": { "type": "string", "minLength": 10 },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["slot", "text"],
+            "properties": {
+              "slot": { "enum": ["A", "B", "C", "D"] },
+              "text": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "context": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["course_id", "topic_id", "topic_title", "exam_year", "booklet_code", "question_number"],
+          "properties": {
+            "course_id": { "type": ["string", "null"] },
+            "topic_id": { "type": ["string", "null"] },
+            "topic_title": { "type": ["string", "null"] },
+            "exam_year": { "type": ["integer", "null"] },
+            "booklet_code": { "type": ["string", "null"] },
+            "question_number": { "type": ["integer", "null"] }
+          }
+        },
+        "allowed_inputs": {
+          "type": "array",
+          "items": { "enum": ["question_text", "options", "booklet_or_scientific_source"] }
+        },
+        "forbidden_inputs": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "passResult": {
+      "title": "blind-derivation-result-v1",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "result_schema",
+        "question_id",
+        "pass",
+        "proposed_slot",
+        "status",
+        "confidence",
+        "reasoning",
+        "evidence",
+        "gaps"
+      ],
+      "properties": {
+        "result_schema": { "const": "blind-derivation-result-v1" },
+        "question_id": { "type": "string", "minLength": 1 },
+        "pass": { "enum": [1, 2] },
+        "proposed_slot": { "enum": ["A", "B", "C", "D", null] },
+        "status": {
+          "enum": ["answered", "unresolved", "question_defective", "multi_answer", "no_correct_option"]
+        },
+        "confidence": { "enum": ["high", "medium", "low"] },
+        "reasoning": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "problem_restatement",
+            "concept",
+            "argument",
+            "solution_steps",
+            "option_analysis",
+            "trap",
+            "source"
+          ],
+          "properties": {
+            "problem_restatement": { "type": "string", "minLength": 1 },
+            "concept": { "type": "string", "minLength": 1 },
+            "argument": { "type": "string", "minLength": 1 },
+            "solution_steps": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["step", "text"],
+                "properties": {
+                  "step": { "type": "integer", "minimum": 1 },
+                  "text": { "type": "string", "minLength": 1 }
+                }
+              }
+            },
+            "option_analysis": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["slot", "classification", "rationale"],
+                "properties": {
+                  "slot": { "enum": ["A", "B", "C", "D"] },
+                  "classification": { "enum": ["supported", "contradicted", "unresolved"] },
+                  "rationale": { "type": "string", "minLength": 1 }
+                }
+              }
+            },
+            "trap": { "type": "string", "minLength": 1 },
+            "source": { "type": "string", "minLength": 1 }
+          }
+        },
+        "evidence": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "gaps": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "decision": {
+      "title": "blind-derivation-decision-v1",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision_schema",
+        "batch",
+        "question_id",
+        "pass1_option",
+        "pass1_confidence",
+        "pass1_status",
+        "pass2_option",
+        "pass2_confidence",
+        "pass2_status",
+        "adjudication_status",
+        "answer_option",
+        "reason_code",
+        "rationale",
+        "evidence",
+        "gaps",
+        "expert_review_required",
+        "human_reviewed"
+      ],
+      "properties": {
+        "decision_schema": { "const": "blind-derivation-decision-v1" },
+        "batch": { "type": "string" },
+        "question_id": { "type": "string" },
+        "pass1_option": { "type": ["integer", "null"], minimum: 1, maximum: 4 },
+        "pass1_confidence": { "enum": ["high", "medium", "low"] },
+        "pass1_status": { "type": "string" },
+        "pass2_option": { "type": ["integer", "null"], minimum: 1, maximum: 4 },
+        "pass2_confidence": { "enum": ["high", "medium", "low"] },
+        "pass2_status": { "type": "string" },
+        "adjudication_status": {
+          "enum": [
+            "derived_verified",
+            "derived_needs_review",
+            "needs_adjudication",
+            "question_defective",
+            "multi_answer",
+            "no_correct_option",
+            "unresolved_after_research"
+          ]
+        },
+        "answer_option": { "type": ["integer", "null"], minimum: 1, maximum: 4 },
+        "reason_code": { "type": "string" },
+        "rationale": { "type": "string" },
+        "evidence": { "type": "array", "items": { "type": "string" } },
+        "gaps": { "type": "array", "items": { "type": "string" } },
+        "expert_review_required": { "const": true },
+        "human_reviewed": { "const": false }
+      }
+    }
+  }
+}

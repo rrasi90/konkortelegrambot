@@ -1,0 +1,1214 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/audit/lesson-sample-10pct.mjs",
+  "staging": "content/exam-import-staging/all-courses-20261224",
+  "method": "Systematic sampling: sorted by year/booklet/question number, every 10th row (10.0% target). Cards/topics/stories sampled the same way after sorting by id.",
+  "limitations": [
+    "این ابزار نشانه‌های ساختاری و شواهد را می‌سنجد و درستی معنایی همهٔ توضیح‌ها را به‌طور مستقل تأیید نمی‌کند.",
+    "بانک ارشد و دکتری هر دو بارگذاری می‌شوند؛ شاخص گزینه در بانک صفرپایه و در توضیح یک‌پایه است و پیش از مقایسه یکسان‌سازی می‌شود."
+  ],
+  "course": {
+    "course_id": "course.marketing",
+    "section_id": "marketing",
+    "title": "بازاریابی",
+    "questions": 446,
+    "topics": 10,
+    "cards": 44,
+    "stories": 10,
+    "bank_rows": 461,
+    "excluded_bank_rows": 15
+  },
+  "sample": {
+    "questions": 45,
+    "question_share_pct": 10.09,
+    "cards": 5,
+    "card_share_pct": 11.36,
+    "topics": 1,
+    "topic_share_pct": 10,
+    "stories": 1,
+    "story_share_pct": 10,
+    "question_ids": [
+      "q.k1391.301",
+      "q.k1391.311",
+      "q.k1392.301",
+      "q.k1392.311",
+      "q.k1393.176",
+      "q.k1393.186",
+      "q.k1394.181",
+      "q.k1395.191",
+      "q.k1395.201",
+      "q.k1396.196",
+      "q.phd1396.203",
+      "q.k1397.200",
+      "q.phd2162.1397.126D.49",
+      "q.phd2162.1397.126D.59",
+      "q.phd2162.1397.126D.69",
+      "q.phd2162.1397.126D.79",
+      "q.phd2162.1398.525B.53",
+      "q.phd2162.1398.525B.63",
+      "q.phd2162.1398.525B.73",
+      "q.k1398.193",
+      "q.k1398.203",
+      "q.phd2162.1399.125D.52",
+      "q.phd2162.1399.125D.62",
+      "q.phd2162.1399.125D.72",
+      "q.k1399.192",
+      "q.k1399.202",
+      "q.phd2162.1400.325B.51",
+      "q.phd2162.1400.325B.61",
+      "q.phd2162.1400.325B.71",
+      "q.k1400.191",
+      "q.k1400.201",
+      "q.phd2162.1401.125D.50",
+      "q.phd2162.1401.125D.60",
+      "q.phd2162.1401.125D.70",
+      "q.phd2162.1401.125D.80",
+      "q.k1401.200",
+      "q.phd2162.1402.325A.45",
+      "q.phd2162.1402.325A.55",
+      "q.phd2162.1402.325A.65",
+      "q.k1402.185",
+      "q.k1402.195",
+      "q.k1403.190",
+      "q.k1404.185",
+      "q.k1404.195",
+      "q.k1405.190"
+    ],
+    "card_ids": [
+      "fc.marketing.brand.01",
+      "fc.marketing.consumer.04",
+      "fc.marketing.international.03",
+      "fc.marketing.stp.01",
+      "fc.marketing.strategic.08"
+    ],
+    "topic_ids": [
+      "marketing.brand"
+    ],
+    "story_ids": [
+      "story.marketing.brand.ep01"
+    ]
+  },
+  "course_metrics": {
+    "low_confidence": 221,
+    "low_confidence_share_pct": 49.6,
+    "assignment_methods": {
+      "keyword_rule_classification": 432,
+      "course_default_fallback": 14
+    },
+    "explanation_status": {
+      "provisional": 422,
+      "official": 24
+    },
+    "official_key_matched": 24,
+    "template_explanations": 20,
+    "source_gap_reasons": {
+      "bank_key_only_prose_missing": 19,
+      "bank_prose_conflict_or_missing_shape": 1
+    },
+    "cards_by_origin": {
+      "existing_authored_catalog": 14,
+      "topic_metadata_auto_generated": 30
+    },
+    "cards_by_layer": {
+      "L1": 20,
+      "L2": 14,
+      "L3": 10
+    },
+    "cards_verified": 0,
+    "cards_with_difficulty": 0,
+    "cards_with_lesson_level": 0,
+    "stories_status": {
+      "DRAFT": 10
+    },
+    "stories_rights": {
+      "pending_review": 10
+    },
+    "topics": [
+      {
+        "topic_id": "marketing.mix",
+        "question_count": 131,
+        "share_pct": 29.4,
+        "low_confidence": 54
+      },
+      {
+        "topic_id": "marketing.stp",
+        "question_count": 27,
+        "share_pct": 6.1,
+        "low_confidence": 12
+      },
+      {
+        "topic_id": "marketing.consumer",
+        "question_count": 59,
+        "share_pct": 13.2,
+        "low_confidence": 25
+      },
+      {
+        "topic_id": "marketing.brand",
+        "question_count": 24,
+        "share_pct": 5.4,
+        "low_confidence": 16
+      },
+      {
+        "topic_id": "marketing.research",
+        "question_count": 14,
+        "share_pct": 3.1,
+        "low_confidence": 8
+      },
+      {
+        "topic_id": "marketing.strategic",
+        "question_count": 97,
+        "share_pct": 21.7,
+        "low_confidence": 33
+      },
+      {
+        "topic_id": "marketing.environment",
+        "question_count": 15,
+        "share_pct": 3.4,
+        "low_confidence": 8
+      },
+      {
+        "topic_id": "marketing.international",
+        "question_count": 13,
+        "share_pct": 2.9,
+        "low_confidence": 4
+      },
+      {
+        "topic_id": "marketing.concept",
+        "question_count": 8,
+        "share_pct": 1.8,
+        "low_confidence": 3
+      },
+      {
+        "topic_id": "marketing.general",
+        "question_count": 58,
+        "share_pct": 13,
+        "low_confidence": 58
+      }
+    ]
+  },
+  "sample_question_flags": {
+    "provisional_explanation": 43,
+    "unverified_official_key": 43,
+    "translation_or_ambiguity_caveat": 1,
+    "low_topic_confidence": 15,
+    "no_flag": 2,
+    "template_explanation": 1
+  },
+  "sample_questions": [
+    {
+      "question_id": "q.k1391.301",
+      "bank_source": "arshad",
+      "year": 1391,
+      "booklet": "103D",
+      "question_number": 301,
+      "field_code": "1142",
+      "topic_id": "marketing.concept",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key",
+        "translation_or_ambiguity_caveat"
+      ]
+    },
+    {
+      "question_id": "q.k1391.311",
+      "bank_source": "arshad",
+      "year": 1391,
+      "booklet": "103D",
+      "question_number": 311,
+      "field_code": "1142",
+      "topic_id": "marketing.strategic",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1392.301",
+      "bank_source": "arshad",
+      "year": 1392,
+      "booklet": "103A",
+      "question_number": 301,
+      "field_code": "1142",
+      "topic_id": "marketing.consumer",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "official",
+      "answer_basis": "official_key",
+      "official_key_status": "matched",
+      "flags": []
+    },
+    {
+      "question_id": "q.k1392.311",
+      "bank_source": "arshad",
+      "year": 1392,
+      "booklet": "103A",
+      "question_number": 311,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1393.176",
+      "bank_source": "arshad",
+      "year": 1393,
+      "booklet": "103A",
+      "question_number": 176,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1393.186",
+      "bank_source": "arshad",
+      "year": 1393,
+      "booklet": "103A",
+      "question_number": 186,
+      "field_code": "1142",
+      "topic_id": "marketing.concept",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1394.181",
+      "bank_source": "arshad",
+      "year": 1394,
+      "booklet": "103C",
+      "question_number": 181,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.45,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1395.191",
+      "bank_source": "arshad",
+      "year": 1395,
+      "booklet": "107A",
+      "question_number": 191,
+      "field_code": "1142",
+      "topic_id": "marketing.general",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1395.201",
+      "bank_source": "arshad",
+      "year": 1395,
+      "booklet": "107A",
+      "question_number": 201,
+      "field_code": "1142",
+      "topic_id": "marketing.research",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1396.196",
+      "bank_source": "arshad",
+      "year": 1396,
+      "booklet": "106C",
+      "question_number": 196,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd1396.203",
+      "bank_source": "phd",
+      "year": 1396,
+      "booklet": "MISSING_DATA",
+      "question_number": 203,
+      "field_code": "MISSING_DATA",
+      "topic_id": "marketing.consumer",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.45,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1397.200",
+      "bank_source": "arshad",
+      "year": 1397,
+      "booklet": "116A",
+      "question_number": 200,
+      "field_code": "1142",
+      "topic_id": "marketing.consumer",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.49",
+      "bank_source": "phd",
+      "year": 1397,
+      "booklet": "126D",
+      "question_number": 49,
+      "field_code": "2162",
+      "topic_id": "marketing.stp",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.59",
+      "bank_source": "phd",
+      "year": 1397,
+      "booklet": "126D",
+      "question_number": 59,
+      "field_code": "2162",
+      "topic_id": "marketing.consumer",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.69",
+      "bank_source": "phd",
+      "year": 1397,
+      "booklet": "126D",
+      "question_number": 69,
+      "field_code": "2162",
+      "topic_id": "marketing.strategic",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.79",
+      "bank_source": "phd",
+      "year": 1397,
+      "booklet": "126D",
+      "question_number": 79,
+      "field_code": "2162",
+      "topic_id": "marketing.strategic",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1398.525B.53",
+      "bank_source": "phd",
+      "year": 1398,
+      "booklet": "525B",
+      "question_number": 53,
+      "field_code": "2162",
+      "topic_id": "marketing.consumer",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1398.525B.63",
+      "bank_source": "phd",
+      "year": 1398,
+      "booklet": "525B",
+      "question_number": 63,
+      "field_code": "2162",
+      "topic_id": "marketing.environment",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1398.525B.73",
+      "bank_source": "phd",
+      "year": 1398,
+      "booklet": "525B",
+      "question_number": 73,
+      "field_code": "2162",
+      "topic_id": "marketing.strategic",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1398.193",
+      "bank_source": "arshad",
+      "year": 1398,
+      "booklet": "716C",
+      "question_number": 193,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1398.203",
+      "bank_source": "arshad",
+      "year": 1398,
+      "booklet": "716C",
+      "question_number": 203,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.52",
+      "bank_source": "phd",
+      "year": 1399,
+      "booklet": "125D",
+      "question_number": 52,
+      "field_code": "2162",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.62",
+      "bank_source": "phd",
+      "year": 1399,
+      "booklet": "125D",
+      "question_number": 62,
+      "field_code": "2162",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.72",
+      "bank_source": "phd",
+      "year": 1399,
+      "booklet": "125D",
+      "question_number": 72,
+      "field_code": "2162",
+      "topic_id": "marketing.general",
+      "assignment_method": "course_default_fallback",
+      "assignment_confidence": 0.35,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1399.192",
+      "bank_source": "arshad",
+      "year": 1399,
+      "booklet": "316A",
+      "question_number": 192,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1399.202",
+      "bank_source": "arshad",
+      "year": 1399,
+      "booklet": "316A",
+      "question_number": 202,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "official",
+      "answer_basis": "official_key",
+      "official_key_status": "matched",
+      "flags": []
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.51",
+      "bank_source": "phd",
+      "year": 1400,
+      "booklet": "325B",
+      "question_number": 51,
+      "field_code": "2162",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.61",
+      "bank_source": "phd",
+      "year": 1400,
+      "booklet": "325B",
+      "question_number": 61,
+      "field_code": "2162",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.71",
+      "bank_source": "phd",
+      "year": 1400,
+      "booklet": "325B",
+      "question_number": 71,
+      "field_code": "2162",
+      "topic_id": "marketing.strategic",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1400.191",
+      "bank_source": "arshad",
+      "year": 1400,
+      "booklet": "716C",
+      "question_number": 191,
+      "field_code": "1142",
+      "topic_id": "marketing.brand",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1400.201",
+      "bank_source": "arshad",
+      "year": 1400,
+      "booklet": "716C",
+      "question_number": 201,
+      "field_code": "1142",
+      "topic_id": "marketing.stp",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.50",
+      "bank_source": "phd",
+      "year": 1401,
+      "booklet": "125D",
+      "question_number": 50,
+      "field_code": "2162",
+      "topic_id": "marketing.general",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.60",
+      "bank_source": "phd",
+      "year": 1401,
+      "booklet": "125D",
+      "question_number": 60,
+      "field_code": "2162",
+      "topic_id": "marketing.general",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.70",
+      "bank_source": "phd",
+      "year": 1401,
+      "booklet": "125D",
+      "question_number": 70,
+      "field_code": "2162",
+      "topic_id": "marketing.brand",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.80",
+      "bank_source": "phd",
+      "year": 1401,
+      "booklet": "125D",
+      "question_number": 80,
+      "field_code": "2162",
+      "topic_id": "marketing.general",
+      "assignment_method": "course_default_fallback",
+      "assignment_confidence": 0.35,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1401.200",
+      "bank_source": "arshad",
+      "year": 1401,
+      "booklet": "517A",
+      "question_number": 200,
+      "field_code": "1142",
+      "topic_id": "marketing.strategic",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.45",
+      "bank_source": "phd",
+      "year": 1402,
+      "booklet": "325A",
+      "question_number": 45,
+      "field_code": "2162",
+      "topic_id": "marketing.general",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.65,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.55",
+      "bank_source": "phd",
+      "year": 1402,
+      "booklet": "325A",
+      "question_number": 55,
+      "field_code": "2162",
+      "topic_id": "marketing.stp",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.65",
+      "bank_source": "phd",
+      "year": 1402,
+      "booklet": "325A",
+      "question_number": 65,
+      "field_code": "2162",
+      "topic_id": "marketing.brand",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.45,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1402.185",
+      "bank_source": "arshad",
+      "year": 1402,
+      "booklet": "818C",
+      "question_number": 185,
+      "field_code": "1142",
+      "topic_id": "marketing.stp",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.45,
+      "bank_answer_0based": 2,
+      "explanation_answer_1based": 3,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "low_topic_confidence",
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1402.195",
+      "bank_source": "arshad",
+      "year": 1402,
+      "booklet": "818C",
+      "question_number": 195,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 3,
+      "explanation_answer_1based": 4,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1403.190",
+      "bank_source": "arshad",
+      "year": 1403,
+      "booklet": "141C",
+      "question_number": 190,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1404.185",
+      "bank_source": "arshad",
+      "year": 1404,
+      "booklet": "519C",
+      "question_number": 185,
+      "field_code": "1142",
+      "topic_id": "marketing.concept",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key",
+        "template_explanation"
+      ]
+    },
+    {
+      "question_id": "q.k1404.195",
+      "bank_source": "arshad",
+      "year": 1404,
+      "booklet": "519C",
+      "question_number": 195,
+      "field_code": "1142",
+      "topic_id": "marketing.mix",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 1,
+      "explanation_answer_1based": 2,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    },
+    {
+      "question_id": "q.k1405.190",
+      "bank_source": "arshad",
+      "year": 1405,
+      "booklet": "319A",
+      "question_number": 190,
+      "field_code": "1142",
+      "topic_id": "marketing.research",
+      "assignment_method": "keyword_rule_classification",
+      "assignment_confidence": 0.9,
+      "bank_answer_0based": 0,
+      "explanation_answer_1based": 1,
+      "adjudication_status": "provisional",
+      "answer_basis": "provisional_analysis",
+      "official_key_status": "unverified",
+      "flags": [
+        "provisional_explanation",
+        "unverified_official_key"
+      ]
+    }
+  ],
+  "sample_cards": [
+    {
+      "card_id": "fc.marketing.brand.01",
+      "topic_id": "marketing.brand",
+      "layer": "L2",
+      "origin": "existing_authored_catalog",
+      "front": "چهار پله هرم CBBE کلر به ترتیب چه سؤالاتی را پاسخ می‌دهند؟",
+      "flags": [
+        "not_verified",
+        "missing_difficulty",
+        "missing_lesson_level",
+        "rights_pending_review",
+        "human_review_required"
+      ]
+    },
+    {
+      "card_id": "fc.marketing.consumer.04",
+      "topic_id": "marketing.consumer",
+      "layer": "L2",
+      "origin": "topic_metadata_auto_generated",
+      "front": "مبحث «رفتار مصرف‌کننده» چه چیزی را بررسی می‌کند و کدام مفاهیم کلیدی را در بر می‌گیرد؟",
+      "flags": [
+        "auto_generated_from_topic_metadata",
+        "not_verified",
+        "missing_difficulty",
+        "missing_lesson_level",
+        "rights_pending_review",
+        "human_review_required"
+      ]
+    },
+    {
+      "card_id": "fc.marketing.international.03",
+      "topic_id": "marketing.international",
+      "layer": "L3",
+      "origin": "topic_metadata_auto_generated",
+      "front": "دام رایج مبحث «بازاریابی بین‌الملل» چیست و مرز درست آن کدام است؟",
+      "flags": [
+        "auto_generated_from_topic_metadata",
+        "not_verified",
+        "missing_difficulty",
+        "missing_lesson_level",
+        "rights_pending_review",
+        "human_review_required"
+      ]
+    },
+    {
+      "card_id": "fc.marketing.stp.01",
+      "topic_id": "marketing.stp",
+      "layer": "L1",
+      "origin": "topic_metadata_auto_generated",
+      "front": "مفهوم اصلی مبحث «بخش‌بندی، هدف‌گذاری و جایگاه‌یابی» چیست؟",
+      "flags": [
+        "auto_generated_from_topic_metadata",
+        "not_verified",
+        "missing_difficulty",
+        "missing_lesson_level",
+        "rights_pending_review",
+        "human_review_required"
+      ]
+    },
+    {
+      "card_id": "fc.marketing.strategic.08",
+      "topic_id": "marketing.strategic",
+      "layer": "L1",
+      "origin": "existing_authored_catalog",
+      "front": "شایستگی محوری (Prahalad & Hamel) سه شرط دارد؟",
+      "flags": [
+        "not_verified",
+        "missing_difficulty",
+        "missing_lesson_level",
+        "rights_pending_review",
+        "human_review_required"
+      ]
+    }
+  ],
+  "sample_topics": [
+    {
+      "topic_id": "marketing.brand",
+      "title": "برند و ارزش ویژهٔ برند",
+      "question_count": 24,
+      "low_confidence": 16,
+      "cards": 4
+    }
+  ],
+  "sample_stories": [
+    {
+      "story_id": "story.marketing.brand.ep01",
+      "title": "برند و ارزش ویژهٔ برند — بازاریابی",
+      "review_status": "DRAFT",
+      "rights_status": "pending_review",
+      "suitability_gate": "HYBRID",
+      "story_bible_ref": null,
+      "scenes": 2,
+      "claims": 3,
+      "objectives": 2,
+      "flags": [
+        "draft_not_reviewed",
+        "rights_pending_review",
+        "missing_story_bible_ref",
+        "all_scenes_have_no_characters",
+        "generic_scene_purpose"
+      ]
+    }
+  ]
+}

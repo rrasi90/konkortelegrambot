@@ -1355,8 +1355,10 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       }
       if (status === 'provisional') {
         if (!hasOption) errors.push(`${at('final_answer.option_id')}: provisional requires option 1..4`);
-        if (!['official_key', 'provisional_analysis'].includes(fa.basis)) {
-          errors.push(`${at('final_answer.basis')}: provisional basis must be official_key or provisional_analysis`);
+        // سیاست بی‌کلید: ردیف موقت هرگز برچسب official_key نمی‌گیرد؛ حتی اگر
+        // کلید در سند مرجع ذکر شده باشد، پایه تحلیل موقت است.
+        if (fa.basis !== 'provisional_analysis') {
+          errors.push(`${at('final_answer.basis')}: provisional basis must be provisional_analysis (no official_key label without a matched official key)`);
         }
         if (fa.official_key_status === 'matched') {
           errors.push(`${at('final_answer.official_key_status')}: provisional must not use "matched"`);
@@ -1439,6 +1441,27 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
     }
   }
 
+  // Key caveats are limitations, not explanation narrative: provisional and
+  // derived rows must not carry a key caveat phrase inside the reasoning text.
+  if (expRows) {
+    const KEY_CAVEAT_RE = /کلید رسمی مستقلی|بازبینی انسانی لازم|تأیید نشده/;
+    for (const rec of explanations) {
+      if (!rec) continue;
+      if (rec.adjudication_status !== 'provisional' && !DERIVED_STATUSES.has(rec.adjudication_status)) continue;
+      const narrative = JSON.stringify({
+        steps: rec.reasoning_steps,
+        rationales: rec.option_rationales,
+        takeaway: rec.exam_takeaway,
+        short: rec.short_rationale,
+      });
+      if (KEY_CAVEAT_RE.test(narrative)) {
+        errors.push(
+          `${p('stage2/explanations.jsonl')}:${rec.question_id}: key caveat must be in limitations, not in the explanation narrative`,
+        );
+      }
+    }
+  }
+
   // Special rows must follow the documented policy.
   if (expRows) {
     for (const qid of OWNER_ESCALATED_IDS) {
@@ -1473,8 +1496,8 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       if (rec.adjudication_status !== 'provisional') {
         errors.push(`${p('stage2/explanations.jsonl')}: closed-escalation row ${qid} must be provisional`);
       }
-      if (rec.final_answer?.basis !== 'official_key' || rec.final_answer?.official_key_status !== 'unverified' || rec.final_answer?.option_id == null) {
-        errors.push(`${p('stage2/explanations.jsonl')}: closed-escalation row ${qid} must use official_key basis, unverified key status and an option`);
+      if (rec.final_answer?.basis !== 'provisional_analysis' || rec.final_answer?.official_key_status !== 'unverified' || rec.final_answer?.option_id == null) {
+        errors.push(`${p('stage2/explanations.jsonl')}: closed-escalation row ${qid} must use provisional_analysis basis, unverified key status and an option`);
       }
     }
   }

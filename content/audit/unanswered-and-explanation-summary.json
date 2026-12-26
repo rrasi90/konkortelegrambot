@@ -8,8 +8,8 @@
       "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 96,
       "explanation_missing": 0,
-      "missing_answer": 760,
-      "not_measurable": 0,
+      "missing_answer": 14,
+      "not_measurable": 746,
       "practice_authored": 0
     },
     "master": {
@@ -50,7 +50,7 @@
     "shallow": 270,
     "structured": 5698
   },
-  "generatedAt": "2026-12-22T23:26:32.959Z",
+  "generatedAt": "2026-12-24T16:46:23.592Z",
   "listFiles": {
     "exceptions": "content/audit/unanswered-and-explanation-exceptions.jsonl",
     "rows": "content/audit/unanswered-and-explanation-audit.json"
@@ -66,12 +66,12 @@
   "schema": "unanswered-and-explanation-summary-v1",
   "scope": {
     "auditedQuestions": 7456,
-    "examQuestions": 7079,
+    "examQuestions": 6333,
     "healthyQuestions": 5600,
-    "measuredQuestions": 7456,
+    "measuredQuestions": 6710,
     "practiceAuthoredQuestions": 377,
     "problemQuestions": 1479,
-    "unmeasurableQuestions": 0
+    "unmeasurableQuestions": 746
   },
   "source": "scripts/audit/question-readiness.mjs",
   "statusCounts": {
@@ -82,8 +82,8 @@
     "explanation_incorrect_or_conflicting": 0,
     "explanation_insufficient": 618,
     "explanation_missing": 0,
-    "missing_answer": 760,
-    "not_measurable": 0,
+    "missing_answer": 14,
+    "not_measurable": 746,
     "practice_authored": 377
   },
   "statusIssueCounts": {
@@ -93,12 +93,14 @@
     "answer_disposition:no_correct_option": 35,
     "authored_practice_question": 377,
     "client_key_differs_from_evidence": 1,
+    "derived_key_pending_expert_review": 1209,
     "derived_overridden_by_official": 2,
     "documented_duplicate_option_source": 6,
+    "explanation_not_measurable": 746,
     "key_disputed": 15,
     "official_answer_non_primary_source": 78,
     "official_vs_bank_conflict": 2,
-    "options_not_auditable_in_bank": 55,
+    "options_not_auditable_in_bank": 801,
     "source_confirmed_option_defect": 9
   }
 }

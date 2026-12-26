@@ -10,8 +10,8 @@
         "explanation_incorrect_or_conflicting": 0,
         "explanation_insufficient": 96,
         "explanation_missing": 0,
-        "missing_answer": 760,
-        "not_measurable": 0,
+        "missing_answer": 14,
+        "not_measurable": 746,
         "practice_authored": 0
       },
       "master": {
@@ -79,7 +79,8 @@
         "answer_unverified": 1,
         "complete": 342,
         "explanation_insufficient": 46,
-        "missing_answer": 80,
+        "missing_answer": 1,
+        "not_measurable": 79,
         "total": 471
       },
       "1397": {
@@ -87,14 +88,16 @@
         "answer_unverified": 1,
         "complete": 416,
         "explanation_insufficient": 38,
-        "missing_answer": 80,
+        "missing_answer": 2,
+        "not_measurable": 78,
         "total": 536
       },
       "1398": {
         "answer_unverified": 1,
         "complete": 403,
         "explanation_insufficient": 52,
-        "missing_answer": 80,
+        "missing_answer": 2,
+        "not_measurable": 78,
         "total": 536
       },
       "1399": {
@@ -102,7 +105,8 @@
         "answer_unverified": 1,
         "complete": 418,
         "explanation_insufficient": 34,
-        "missing_answer": 80,
+        "missing_answer": 2,
+        "not_measurable": 78,
         "total": 536
       },
       "1400": {
@@ -110,7 +114,8 @@
         "answer_unverified": 1,
         "complete": 429,
         "explanation_insufficient": 25,
-        "missing_answer": 80,
+        "missing_answer": 2,
+        "not_measurable": 78,
         "total": 536
       },
       "1401": {
@@ -118,14 +123,15 @@
         "answer_unverified": 2,
         "complete": 421,
         "explanation_insufficient": 31,
-        "missing_answer": 80,
+        "not_measurable": 80,
         "total": 536
       },
       "1402": {
         "answer_unverified": 1,
         "complete": 385,
         "explanation_insufficient": 40,
-        "missing_answer": 70,
+        "missing_answer": 2,
+        "not_measurable": 68,
         "total": 496
       },
       "1403": {
@@ -133,7 +139,8 @@
         "answer_incorrect_or_invalid": 7,
         "complete": 614,
         "explanation_insufficient": 47,
-        "missing_answer": 70,
+        "missing_answer": 1,
+        "not_measurable": 69,
         "total": 740
       },
       "1404": {
@@ -141,14 +148,16 @@
         "answer_incorrect_or_invalid": 12,
         "complete": 617,
         "explanation_insufficient": 37,
-        "missing_answer": 70,
+        "missing_answer": 1,
+        "not_measurable": 69,
         "total": 740
       },
       "1405": {
         "answer_unverified": 40,
         "complete": 255,
         "explanation_insufficient": 30,
-        "missing_answer": 70,
+        "missing_answer": 1,
+        "not_measurable": 69,
         "total": 395
       },
       "unknown": {
@@ -156,7 +165,7 @@
         "total": 377
       }
     },
-    "examQuestions": 7079,
+    "examQuestions": 6333,
     "explanationDefectCounts": {
       "explanation_is_key_provenance": 626,
       "explanation_no_option_analysis": 972,
@@ -171,7 +180,7 @@
       "structured": 5698
     },
     "healthyQuestions": 5600,
-    "measuredQuestions": 7456,
+    "measuredQuestions": 6710,
     "practiceAuthoredQuestions": 377,
     "problemQuestions": 1479,
     "rubricCounts": {
@@ -191,8 +200,8 @@
       "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 618,
       "explanation_missing": 0,
-      "missing_answer": 760,
-      "not_measurable": 0,
+      "missing_answer": 14,
+      "not_measurable": 746,
       "practice_authored": 377
     },
     "statusIssueCounts": {
@@ -202,25 +211,27 @@
       "answer_disposition:no_correct_option": 35,
       "authored_practice_question": 377,
       "client_key_differs_from_evidence": 1,
+      "derived_key_pending_expert_review": 1209,
       "derived_overridden_by_official": 2,
       "documented_duplicate_option_source": 6,
+      "explanation_not_measurable": 746,
       "key_disputed": 15,
       "official_answer_non_primary_source": 78,
       "official_vs_bank_conflict": 2,
-      "options_not_auditable_in_bank": 55,
+      "options_not_auditable_in_bank": 801,
       "source_confirmed_option_defect": 9
     },
-    "unmeasurableQuestions": 0
+    "unmeasurableQuestions": 746
   },
   "answerConcepts": {
-    "derived": 592,
+    "derived": 1338,
     "invalid": 35,
     "official": 5692,
-    "unknown": 760,
+    "unknown": 14,
     "unverified": 377
   },
   "blockers": {
-    "answer_key_unknown": 760,
+    "answer_key_unknown": 14,
     "answer_key_unverified": 377,
     "blocked_pending_legal_review": 832,
     "chapter_ambiguous": 3222,
@@ -228,6 +239,7 @@
     "chapter_record_absent": 17,
     "chapter_unmapped": 3967,
     "content_quarantined": 508,
+    "derived_key_pending_expert_review": 1338,
     "key_disputed": 15,
     "knowledge_node_missing": 543,
     "official_answer_non_primary_source": 78,
@@ -244,6 +256,10 @@
     "source_locator_missing": 917,
     "source_reference_missing": 868,
     "usage_policy_none": 508
+  },
+  "derivedKeyReview": {
+    "confirmed": 0,
+    "pending": 1338
   },
   "eligibility": {
     "clientBundle": {
@@ -267,7 +283,7 @@
     "mapping_missing": 543,
     "profile_level_unknown": 377
   },
-  "generatedAt": "2026-12-22T23:26:32.959Z",
+  "generatedAt": "2026-12-24T16:46:23.592Z",
   "inputs": {
     "bank": {
       "files": [
@@ -313,7 +329,7 @@
         "kind": "official"
       },
       {
-        "count": 501,
+        "count": 1247,
         "file": "exam-derived-keys.json",
         "kind": "derived"
       },
@@ -361,14 +377,14 @@
   },
   "keyDebt": {
     "baselineTotal": 760,
-    "open": 760,
+    "open": 14,
     "openWithoutQuestion": 0,
     "openWithoutRegistry": 0,
     "orphansOutsideQuestionGrain": 74
   },
   "keyIndexStatus": {
-    "missing": 795,
-    "options_not_in_bank": 55,
+    "missing": 49,
+    "options_not_in_bank": 801,
     "valid": 6606
   },
   "orphans": {
@@ -919,8 +935,8 @@
     ]
   },
   "releaseStatus": {
-    "blocked": 1274,
-    "pending_review": 5849,
+    "blocked": 528,
+    "pending_review": 6595,
     "ready": 8,
     "unknown": 325
   },
