@@ -70,6 +70,7 @@ export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
             // سؤال بدون نگاشت در هیچ فیلتر درسی پیشنهاد نمی‌شود.
             courseSectionId: sectionId === 'unmapped' ? undefined : sectionId,
             expectedTimeMs: question.expectedTimeMs,
+            lessonLevel: question.lessonLevel,
           };
         })
         .filter((candidate) => !candidate.courseSectionId || isSectionAllowedBySubjects(candidate.courseSectionId, selectedSubjectIds)),
@@ -302,6 +303,14 @@ export const ExamBuilderView: React.FC<ExamBuilderViewProps> = ({
           </div>
           <p className="text-xs leading-6 text-slate-600 dark:text-slate-300">
             حالت: {PRACTICE_MODE_LABELS[draft.mode]} · {PRACTICE_MODE_DESCRIPTIONS[draft.mode]}
+          </p>
+          <p className="rounded-xl bg-[var(--paper)] px-3 py-2 text-[11px] leading-6 text-slate-600 dark:text-slate-300">
+            {eligibility.levelCounts.foundation +
+              eligibility.levelCounts.intermediate +
+              eligibility.levelCounts.advanced >
+            0
+              ? `ترتیب جلسه از پایه به پیشرفته است؛ ${toFaDigits(eligibility.levelCounts.unclassified)} سؤال بدون سطح در پایان می‌آید.`
+              : 'سطح سؤال‌های این جلسه هنوز ثبت نشده است؛ ترتیب آن‌ها بر پایهٔ دادهٔ جلسه می‌ماند و برچسب سطح جعل نمی‌شود.'}
           </p>
           {eligibility.warnings.length > 0 && (
             <ul className="space-y-1 rounded-xl bg-amber-500/10 p-3 text-[11px] leading-6 text-amber-800 dark:text-amber-300">

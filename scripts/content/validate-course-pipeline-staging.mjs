@@ -32,44 +32,33 @@ export const EXPECTED = {
   taxonomyVersion: 'all-courses-taxonomy-v2',
   topics: 131,
   dossiers: 131,
-  flashcards: 278,
+  flashcards: 452,
   lowConfidenceAssignments: 2460,
   explanations: 6319,
   official: 709,
-  provisional: 5117,
-  derivedVerified: 295,
+  provisional: 5118,
+  derivedVerified: 303,
   derivedNeedsReview: 171,
   noCorrectOption: 9,
   multiAnswer: 1,
-  unresolved: 17,
-  escalations: 2691,
+  unresolved: 8,
+  escalations: 2679,
   explanationSourceGaps: 694,
   sourceGapKeyOnly: 652,
   sourceGapCorrupt: 27,
   sourceGapConflict: 15,
-  legacyEscalations: 2678,
-  addedOwner: 3,
+  legacyEscalations: 2675,
+  addedOwner: 0,
   closedEscalations: 4,
-  missingExplanation: 6,
+  missingExplanation: 0,
   stories: 131,
 };
 
-export const OWNER_ESCALATED_IDS = [
-  'q.phd2169.1400.332A.2',
-  'q.phd2169.1401.132F.39',
-  'q.phd2169.1401.132F.73',
-];
+export const OWNER_ESCALATED_IDS = [];
 
 export const CLOSED_ESCALATED_IDS = ['q.k1391.244', 'q.k1392.258', 'q.k1393.120', 'q.k1394.76'];
 
-export const MISSING_EXPLANATION_IDS = [
-  'q.k1400.288',
-  'q.phd2162.1404.950A.5',
-  'q.phd2162.1404.950A.6',
-  'q.phd2162.1404.950A.10',
-  'q.phd2162.1404.950A.17',
-  'q.phd2162.1404.950A.20',
-];
+export const MISSING_EXPLANATION_IDS = [];
 
 const FIELD_CODES = ['1142', '2162', '2169', 'MISSING_DATA'];
 const LEVEL_SCOPES = new Set(['master_only', 'doctorate_only', 'shared_cross_level']);
@@ -122,20 +111,6 @@ const EPISODE_ID_RE = /^ep\.[a-z0-9][a-z0-9._-]*\.ep[0-9]{2}$/;
 const FLASHCARD_SOURCE_ORIGIN = new Map([
   ['existing_authored_catalog_candidate', 'existing_authored_catalog'],
   ['topic_metadata_flashcard_candidate', 'topic_metadata_auto_generated'],
-]);
-const PRIORITY_FLASHCARD_COURSES = new Set([
-  'course.phd_specialized',
-  'course.phd_aptitude',
-  'course.business_transportation',
-  'course.public_finance',
-  'course.accounting',
-  'course.financial_management',
-  'course.transportation',
-  'course.publishing',
-  'course.governmental_accounting',
-  'course.islamic',
-  'course.economics',
-  'course.human_resources',
 ]);
 const SOURCE_GAP_REASONS = new Set([
   'bank_key_only_prose_missing',
@@ -1155,8 +1130,8 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       errors.push(`${rel}: expected ${EXPECTED.flashcards} flashcards, got ${flashcards.length}`);
     }
     const topicMetadataCards = flashcards.filter((rec) => rec.source === 'topic_metadata_flashcard_candidate');
-    if (topicMetadataCards.length !== 219) {
-      errors.push(`${rel}: expected 219 topic-metadata flashcards, got ${topicMetadataCards.length}`);
+    if (topicMetadataCards.length !== 393) {
+      errors.push(`${rel}: expected 393 topic-metadata flashcards, got ${topicMetadataCards.length}`);
     }
     // Zero cardless courses.
     for (const course of taxonomy?.courses || []) {
@@ -1164,20 +1139,19 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
       const hasCard = courseTopicIds.some((tid) => cardLayersByTopic.has(tid));
       if (!hasCard) errors.push(`${rel}: course "${course.course_id}" has no flashcards`);
     }
-    // Every topic of the 12 priority courses must have at least one L1, L2 and L3 card.
-    let priorityTopicCount = 0;
+    // Every topic across all 20 courses must have at least one L1, L2 and L3 card.
+    let coveredTopicCount = 0;
     for (const [topicId, topic] of topicMap.entries()) {
-      if (!PRIORITY_FLASHCARD_COURSES.has(topic.course_id)) continue;
-      priorityTopicCount += 1;
+      coveredTopicCount += 1;
       const layers = cardLayersByTopic.get(topicId) || new Set();
       for (const layer of ['L1', 'L2', 'L3']) {
         if (!layers.has(layer)) {
-          errors.push(`${rel}: priority topic "${topicId}" is missing a ${layer} flashcard`);
+          errors.push(`${rel}: topic "${topicId}" is missing a ${layer} flashcard`);
         }
       }
     }
-    if (priorityTopicCount !== 73) {
-      errors.push(`${rel}: expected 73 priority flashcard topics, got ${priorityTopicCount}`);
+    if (coveredTopicCount !== EXPECTED.topics) {
+      errors.push(`${rel}: expected ${EXPECTED.topics} flashcard topics, got ${coveredTopicCount}`);
     }
     summary.flashcards = flashcards.length;
   }

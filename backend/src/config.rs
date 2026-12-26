@@ -8,6 +8,9 @@ pub struct AppConfig {
     pub max_db_connections: u32,
     pub telegram_bot_token: Option<String>,
     pub telegram_webhook_secret: Option<String>,
+    pub telegram_api_base: String,
+    pub telegram_send_rate_per_sec: u32,
+    pub telegram_send_max_attempts: u32,
     pub public_base_url: Option<String>,
     pub session_secret: String,
     pub static_dir: String,
@@ -69,11 +72,14 @@ impl AppConfig {
         let database_url = env::var("DATABASE_URL")
             .map_err(|_| "DATABASE_URL is required".to_string())?;
 
+        // 100 concurrent webhook deliveries plus Mini App API traffic need more
+        // than the old 6-connection default; PostgreSQL 17 comfortably handles
+        // tens of pooled connections per instance.
         let max_db_connections: u32 = env::var("DB_MAX_CONNECTIONS")
             .ok()
             .and_then(|v| v.parse().ok())
-            .unwrap_or(6)
-            .clamp(2, 20);
+            .unwrap_or(16)
+            .clamp(2, 40);
 
         let telegram_bot_token = env::var("TELEGRAM_BOT_TOKEN")
             .ok()
@@ -84,6 +90,28 @@ impl AppConfig {
             .ok()
             .map(|v| v.trim().to_string())
             .filter(|v| !v.is_empty());
+
+        // Testability/self-hosted Bot API compatible endpoints. Production uses
+        // the official https://api.telegram.org unless explicitly overridden.
+        let telegram_api_base = env::var("TELEGRAM_API_BASE")
+            .ok()
+            .map(|v| v.trim().trim_end_matches('/').to_string())
+            .filter(|v| !v.is_empty())
+            .unwrap_or_else(|| "https://api.telegram.org".to_string());
+
+        // Telegram allows ~30 outgoing messages per second per bot. Staying at
+        // 25 leaves headroom for admin replies and broadcast retries.
+        let telegram_send_rate_per_sec: u32 = env::var("TELEGRAM_SEND_RATE_PER_SEC")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .unwrap_or(25)
+            .clamp(1, 30);
+
+        let telegram_send_max_attempts: u32 = env::var("TELEGRAM_SEND_MAX_ATTEMPTS")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .unwrap_or(5)
+            .clamp(1, 10);
 
         let session_secret = env::var("SESSION_SECRET")
             .ok()
@@ -148,6 +176,9 @@ impl AppConfig {
             max_db_connections,
             telegram_bot_token,
             telegram_webhook_secret,
+            telegram_api_base,
+            telegram_send_rate_per_sec,
+            telegram_send_max_attempts,
             public_base_url,
             session_secret,
             static_dir,

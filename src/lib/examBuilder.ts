@@ -6,6 +6,10 @@
  * وضعیت را نشان دهد و شمارش eligibility دوباره در کامپوننت نوشته نشود.
  */
 import type { PracticeMode } from './practiceModes';
+import {
+  sortByLessonLevel,
+  type LessonLevel,
+} from '../data/lessonLevel';
 import { toFaDigits } from '../utils/persianDigits';
 
 export type BuilderStepId = 'scope' | 'topic' | 'size' | 'review';
@@ -44,6 +48,8 @@ export interface BuilderCandidate {
   nodeId: string;
   courseSectionId?: string;
   expectedTimeMs?: number;
+  /** سطح صریح سؤال؛ بدون آن سؤال در بخش «بدون سطح» می‌ماند. */
+  lessonLevel?: LessonLevel;
 }
 
 export interface BuilderEligibility {
@@ -57,6 +63,13 @@ export interface BuilderEligibility {
   selected: number;
   /** هشدارهای صادقانه برای نمایش در گام پیش‌نمایش. */
   warnings: string[];
+  /** شمار سؤال‌های واجد شرایط به تفکیک سطح؛ سؤال بدون سطح در unclassified می‌آید. */
+  levelCounts: {
+    foundation: number;
+    intermediate: number;
+    advanced: number;
+    unclassified: number;
+  };
 }
 
 const DEFAULT_SECONDS_BY_MODE: Record<PracticeMode, number> = {
@@ -85,6 +98,18 @@ export function evaluateEligibility(
   const available = Math.max(0, afterTopic);
   const requested = Math.max(1, Math.round(draft.size));
   const selected = Math.min(requested, available);
+  const filtered =
+    draft.nodeIds.length === 0 ? scoped : scoped.filter((item) => draft.nodeIds.includes(item.nodeId));
+  const levelCounts = {
+    foundation: 0,
+    intermediate: 0,
+    advanced: 0,
+    unclassified: 0,
+  };
+  for (const item of filtered) {
+    if (item.lessonLevel) levelCounts[item.lessonLevel] += 1;
+    else levelCounts.unclassified += 1;
+  }
   const warnings: string[] = [];
   if (total === 0) {
     warnings.push('هیچ سؤالی در دسترس نیست؛ اول یک درس با بانک تست انتخاب کن.');
@@ -93,7 +118,7 @@ export function evaluateEligibility(
   } else if (available < requested) {
     warnings.push(`فقط ${toFaDigits(available)} سؤال با این فیلترها موجود است؛ جلسه با همین تعداد ساخته می‌شود.`);
   }
-  return { total, afterScope, afterTopic, selected, warnings };
+  return { total, afterScope, afterTopic, selected, warnings, levelCounts };
 }
 
 /** زمان تخمینی جلسه به دقیقه؛ از زمان ثبت‌شدهٔ سؤال استفاده می‌کند و اگر نبود، پیش‌فرض حالت. */
@@ -132,7 +157,9 @@ export function buildSessionCandidates(
       : candidates.filter((item) => item.courseSectionId && draft.courseSectionIds.includes(item.courseSectionId));
   const filtered =
     draft.nodeIds.length === 0 ? scoped : scoped.filter((item) => draft.nodeIds.includes(item.nodeId));
-  return filtered.slice(0, eligibility.selected);
+  // ترتیب پیش‌فرض: پایه، متوسط، پیشرفته؛ سؤال بدون سطح پس از آن‌ها و با ترتیب اصلی.
+  const ordered = sortByLessonLevel(filtered, (item) => item.lessonLevel);
+  return ordered.slice(0, eligibility.selected);
 }
 
 export function builderStepIndex(step: BuilderStepId): number {

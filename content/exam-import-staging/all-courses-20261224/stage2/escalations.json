@@ -4,11 +4,11 @@
   "answer_key_policy": "no_guessed_keys_no_official_label",
   "note": "موارد باز و بستهٔ مرحلهٔ داوری. ارجاع‌های قدیمی از فایل‌های escalations.json حفظ شده‌اند؛ تصمیم‌های مالک، ارجاع‌های بسته‌شده و سؤالات بدون توضیح و کلید نیز به‌صورت افزودنی ثبت شده‌اند.",
   "totals": {
-    "legacy_items": 2678,
-    "added_owner": 3,
+    "legacy_items": 2675,
+    "added_owner": 0,
     "closed": 4,
-    "missing_explanation": 6,
-    "total": 2691
+    "missing_explanation": 0,
+    "total": 2679
   },
   "items": [
     {
@@ -28541,48 +28541,6 @@
       }
     },
     {
-      "escalation_id": "esc.exp-2026-12-19-fastfix-reuse-01a.1",
-      "question_id": "q.phd2169.1400.332A.2",
-      "kind": "تصمیم مالک",
-      "status": "open",
-      "source_ref": "content/explanations/exp-2026-12-19-fastfix-reuse-01a/escalations.json",
-      "summary": "در پروندهٔ مالک، گروه ج (قرنطینه یا اصلاح صورت سؤال/گزینه) ثبت شده است؛ نتیجهٔ مستقل در گزینه‌ها نیست. پیش‌نویس بازاستفاده تا تأیید مالک اعمال نمی‌شود.",
-      "raw": {
-        "id": "q.phd2169.1400.332A.2",
-        "category": "تصمیم مالک",
-        "reason": "در پروندهٔ مالک، گروه ج (قرنطینه یا اصلاح صورت سؤال/گزینه) ثبت شده است؛ نتیجهٔ مستقل در گزینه‌ها نیست. پیش‌نویس بازاستفاده تا تأیید مالک اعمال نمی‌شود.",
-        "note": "کلید عوض نشده؛ بانک دست‌نخورده."
-      }
-    },
-    {
-      "escalation_id": "esc.exp-2026-12-19-fastfix-reuse-01a.2",
-      "question_id": "q.phd2169.1401.132F.39",
-      "kind": "تصمیم مالک",
-      "status": "open",
-      "source_ref": "content/explanations/exp-2026-12-19-fastfix-reuse-01a/escalations.json",
-      "summary": "در پروندهٔ مالک، گروه الف (تغییر کلید با شاهد محکم) ثبت شده است؛ بررسی مستقل گزینهٔ ۲ را درست می‌داند، خلاف کلید بانک ۳. تا تأیید مالک اعمال نمی‌شود.",
-      "raw": {
-        "id": "q.phd2169.1401.132F.39",
-        "category": "تصمیم مالک",
-        "reason": "در پروندهٔ مالک، گروه الف (تغییر کلید با شاهد محکم) ثبت شده است؛ بررسی مستقل گزینهٔ ۲ را درست می‌داند، خلاف کلید بانک ۳. تا تأیید مالک اعمال نمی‌شود.",
-        "note": "کلید عوض نشده؛ بانک دست‌نخورده."
-      }
-    },
-    {
-      "escalation_id": "esc.exp-2026-12-19-fastfix-reuse-01a.3",
-      "question_id": "q.phd2169.1401.132F.73",
-      "kind": "تصمیم مالک",
-      "status": "open",
-      "source_ref": "content/explanations/exp-2026-12-19-fastfix-reuse-01a/escalations.json",
-      "summary": "در پروندهٔ مالک، گروه الف (تغییر کلید با شاهد محکم) ثبت شده است؛ بررسی مستقل تمایز را درست می‌داند، خلاف کلید بانک ۲. تا تأیید مالک اعمال نمی‌شود.",
-      "raw": {
-        "id": "q.phd2169.1401.132F.73",
-        "category": "تصمیم مالک",
-        "reason": "در پروندهٔ مالک، گروه الف (تغییر کلید با شاهد محکم) ثبت شده است؛ بررسی مستقل تمایز را درست می‌داند، خلاف کلید بانک ۲. تا تأیید مالک اعمال نمی‌شود.",
-        "note": "کلید عوض نشده؛ بانک دست‌نخورده."
-      }
-    },
-    {
       "escalation_id": "esc.exp-2026-12-19-recovery-business_transportation-01a.1",
       "question_id": "q.k1405.282",
       "kind": "نبود شاهد منبع",
@@ -37794,48 +37752,6 @@
       }
     },
     {
-      "escalation_id": "esc.owner_decision.phd2169.1400.332a.2",
-      "question_id": "q.phd2169.1400.332A.2",
-      "kind": "open_owner_decision",
-      "status": "open",
-      "source_ref": "content/explanations/exp-2026-12-19-fastfix-reuse-01a/escalations.json",
-      "summary": "این سؤال در پروندهٔ تصمیم مالک قرار دارد؛ تا اعلام تصمیم مالک، هیچ پیش‌نویس یا کلیدی اعمال نمی‌شود و رکورد در وضعیت unresolved_after_research می‌ماند.",
-      "raw": {
-        "id": "q.phd2169.1400.332A.2",
-        "category": "تصمیم مالک",
-        "reason": "در پروندهٔ مالک، گروه ج (قرنطینه یا اصلاح صورت سؤال/گزینه) ثبت شده است؛ نتیجهٔ مستقل در گزینه‌ها نیست. پیش‌نویس بازاستفاده تا تأیید مالک اعمال نمی‌شود.",
-        "note": "کلید عوض نشده؛ بانک دست‌نخورده."
-      }
-    },
-    {
-      "escalation_id": "esc.owner_decision.phd2169.1401.132f.39",
-      "question_id": "q.phd2169.1401.132F.39",
-      "kind": "open_owner_decision",
-      "status": "open",
-      "source_ref": "content/explanations/exp-2026-12-19-fastfix-reuse-01a/escalations.json",
-      "summary": "این سؤال در پروندهٔ تصمیم مالک قرار دارد؛ تا اعلام تصمیم مالک، هیچ پیش‌نویس یا کلیدی اعمال نمی‌شود و رکورد در وضعیت unresolved_after_research می‌ماند.",
-      "raw": {
-        "id": "q.phd2169.1401.132F.39",
-        "category": "تصمیم مالک",
-        "reason": "در پروندهٔ مالک، گروه الف (تغییر کلید با شاهد محکم) ثبت شده است؛ بررسی مستقل گزینهٔ ۲ را درست می‌داند، خلاف کلید بانک ۳. تا تأیید مالک اعمال نمی‌شود.",
-        "note": "کلید عوض نشده؛ بانک دست‌نخورده."
-      }
-    },
-    {
-      "escalation_id": "esc.owner_decision.phd2169.1401.132f.73",
-      "question_id": "q.phd2169.1401.132F.73",
-      "kind": "open_owner_decision",
-      "status": "open",
-      "source_ref": "content/explanations/exp-2026-12-19-fastfix-reuse-01a/escalations.json",
-      "summary": "این سؤال در پروندهٔ تصمیم مالک قرار دارد؛ تا اعلام تصمیم مالک، هیچ پیش‌نویس یا کلیدی اعمال نمی‌شود و رکورد در وضعیت unresolved_after_research می‌ماند.",
-      "raw": {
-        "id": "q.phd2169.1401.132F.73",
-        "category": "تصمیم مالک",
-        "reason": "در پروندهٔ مالک، گروه الف (تغییر کلید با شاهد محکم) ثبت شده است؛ بررسی مستقل تمایز را درست می‌داند، خلاف کلید بانک ۲. تا تأیید مالک اعمال نمی‌شود.",
-        "note": "کلید عوض نشده؛ بانک دست‌نخورده."
-      }
-    },
-    {
       "escalation_id": "esc.closed_escalation.k1391.244",
       "question_id": "q.k1391.244",
       "kind": "closed_escalation",
@@ -37914,60 +37830,6 @@
         ],
         "reason": "کلید رسمی گزینهٔ کنترل فنی را تأیید می‌کند و توضیح پیشین نیز همین را می‌گوید، اما منبع بازشده‌ای که ترکیب دقیق کار تکراری، حیطهٔ نظارت وسیع و پایش مستقیم همهٔ زیردستان را صراحتاً به کنترل فنی پیوند دهد یافت نشد؛ برای جلوگیری از حدس، این مورد ارجاع داده شد."
       }
-    },
-    {
-      "escalation_id": "esc.missing_explanation.k1400.288",
-      "question_id": "q.k1400.288",
-      "kind": "missing_explanation",
-      "status": "open",
-      "source_ref": "content/questions/bank-official_traced_arshad.json",
-      "summary": "برای این سؤال نه پیش‌نویس توضیح معتبر و نه کلید بانکی موجود است؛ هیچ کلیدی حدس زده نمی‌شود و داوری انسانی لازم است.",
-      "raw": null
-    },
-    {
-      "escalation_id": "esc.missing_explanation.phd2162.1404.950a.5",
-      "question_id": "q.phd2162.1404.950A.5",
-      "kind": "missing_explanation",
-      "status": "open",
-      "source_ref": "content/questions/bank-official_traced_phd.json",
-      "summary": "برای این سؤال نه پیش‌نویس توضیح معتبر و نه کلید بانکی موجود است؛ هیچ کلیدی حدس زده نمی‌شود و داوری انسانی لازم است.",
-      "raw": null
-    },
-    {
-      "escalation_id": "esc.missing_explanation.phd2162.1404.950a.6",
-      "question_id": "q.phd2162.1404.950A.6",
-      "kind": "missing_explanation",
-      "status": "open",
-      "source_ref": "content/questions/bank-official_traced_phd.json",
-      "summary": "برای این سؤال نه پیش‌نویس توضیح معتبر و نه کلید بانکی موجود است؛ هیچ کلیدی حدس زده نمی‌شود و داوری انسانی لازم است.",
-      "raw": null
-    },
-    {
-      "escalation_id": "esc.missing_explanation.phd2162.1404.950a.10",
-      "question_id": "q.phd2162.1404.950A.10",
-      "kind": "missing_explanation",
-      "status": "open",
-      "source_ref": "content/questions/bank-official_traced_phd.json",
-      "summary": "برای این سؤال نه پیش‌نویس توضیح معتبر و نه کلید بانکی موجود است؛ هیچ کلیدی حدس زده نمی‌شود و داوری انسانی لازم است.",
-      "raw": null
-    },
-    {
-      "escalation_id": "esc.missing_explanation.phd2162.1404.950a.17",
-      "question_id": "q.phd2162.1404.950A.17",
-      "kind": "missing_explanation",
-      "status": "open",
-      "source_ref": "content/questions/bank-official_traced_phd.json",
-      "summary": "برای این سؤال نه پیش‌نویس توضیح معتبر و نه کلید بانکی موجود است؛ هیچ کلیدی حدس زده نمی‌شود و داوری انسانی لازم است.",
-      "raw": null
-    },
-    {
-      "escalation_id": "esc.missing_explanation.phd2162.1404.950a.20",
-      "question_id": "q.phd2162.1404.950A.20",
-      "kind": "missing_explanation",
-      "status": "open",
-      "source_ref": "content/questions/bank-official_traced_phd.json",
-      "summary": "برای این سؤال نه پیش‌نویس توضیح معتبر و نه کلید بانکی موجود است؛ هیچ کلیدی حدس زده نمی‌شود و داوری انسانی لازم است.",
-      "raw": null
     }
   ]
 }

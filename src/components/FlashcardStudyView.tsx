@@ -16,8 +16,18 @@ import { GlassFolder, type ArtPreset } from './ui/glass-folder-cards';
 import { GlassButton } from './ui/glass-button';
 import { GlassSelect } from './ui/glass-select';
 import { LiquidGlassFlipCard } from './ui/liquid-glass-flip-card';
-import { isFlashcardAllowedBySubjects, isFlashcardCourseAllowedBySubjects } from '../lib/subjectFilter';
+import {
+  isFlashcardAllowedBySubjects,
+  isFlashcardCourseAllowedBySubjects,
+  resolveFlashcardSubjectId,
+} from '../lib/subjectFilter';
 import { FLASHCARD_COURSES } from '../data/flashcards';
+import {
+  LESSON_LEVEL_LABELS_FA,
+  LESSON_LEVEL_ORDER,
+  type LessonLevelSelection,
+} from '../data/lessonLevel';
+import { summarizeFlashcardLevels } from '../data/lessonProfiles';
 import {
   ANKI_STUDY_CARDS,
   AUTHORED_STUDY_CARDS,
@@ -94,19 +104,8 @@ const RATING_LABELS: Record<FlashcardRating, { label: string; className: string 
   },
 };
 
-function resolveSubjectKey(courseId: string): string {
-  const id = courseId.toLowerCase();
-  if (id.includes('islamic') || id.includes('eslami')) return 'islamic';
-  if (id.includes('theory') || id.includes('theories') || id.includes('mb') || id.includes('org') || id.includes('behavior') || id.includes('hr')) {
-    return 'management_theories';
-  }
-  if (id.includes('market')) return 'marketing';
-  if (id.includes('econ')) return 'economics';
-  if (id.includes('math') || id.includes('stat')) return 'math_stats';
-  if (id.includes('or') || id.includes('operation')) return 'operations_research';
-  if (id.includes('prod')) return 'production';
-  if (id.includes('eng') || id.includes('lang')) return 'english';
-  return 'unknown';
+function resolveSubjectKey(card: StudyCard): string {
+  return resolveFlashcardSubjectId(card) ?? 'unknown';
 }
 
 function loadDeck(): StudyCard[] {
@@ -128,6 +127,7 @@ export const FlashcardStudyView: React.FC<{
   const [deck, setDeck] = useState<StudyCard[]>(() => loadDeck());
   const [selectedCourse, setSelectedCourse] = useState<string | null>(null);
   const [layerFilter, setLayerFilter] = useState<'all' | CardLayer>('all');
+  const [levelFilter, setLevelFilter] = useState<LessonLevelSelection>('all');
   const [mode, setMode] = useState<SessionMode>('reveal');
   const [sessionCards, setSessionCards] = useState<StudyCard[]>([]);
   const [sessionIdx, setSessionIdx] = useState(0);
@@ -206,14 +206,28 @@ export const FlashcardStudyView: React.FC<{
     }
   }, [courseOptions, selectedCourse]);
 
+  // با ورود به هر درس، فیلتر سطح به حالت «همه» برمی‌گردد تا ترتیب پایه ← متوسط ← پیشرفته اجرا شود.
+  useEffect(() => {
+    setLevelFilter('all');
+  }, [selectedCourse]);
+
+  const profileCards = useMemo(
+    () => (selectedCourse && selectedCourse !== 'all'
+      ? allowedDeck.filter((card) => card.courseId === selectedCourse)
+      : allowedDeck),
+    [allowedDeck, selectedCourse],
+  );
+  const profileLevels = useMemo(() => summarizeFlashcardLevels(profileCards), [profileCards]);
+
   const buildQueue = useCallback(() => {
     return buildFlashcardQueue(allowedDeck, schedulesRef.current, {
       courseId: selectedCourse ?? 'all',
       layer: layerFilter,
+      level: levelFilter,
       mode,
       cap: reviewCap,
     });
-  }, [allowedDeck, layerFilter, mode, selectedCourse, reviewCap]);
+  }, [allowedDeck, layerFilter, levelFilter, mode, selectedCourse, reviewCap]);
 
   useEffect(() => {
     const queue = buildQueue();
@@ -535,7 +549,7 @@ export const FlashcardStudyView: React.FC<{
         <p className="text-sm text-[var(--text-2)]">کارتی برای نمایش پیدا نشد.</p>
         <button
           type="button"
-          onClick={() => { setSelectedCourse('all'); setLayerFilter('all'); }}
+          onClick={() => { setSelectedCourse('all'); setLayerFilter('all'); setLevelFilter('all'); }}
           className="cta mx-auto mt-4 max-w-[200px]"
         >
           پاک‌کردن فیلتر
@@ -544,7 +558,7 @@ export const FlashcardStudyView: React.FC<{
     );
   }
 
-  const subjectKey = resolveSubjectKey(current.courseId);
+  const subjectKey = resolveSubjectKey(current);
 
   return (
     <div
@@ -575,6 +589,46 @@ export const FlashcardStudyView: React.FC<{
           }}
         />
       </div>
+
+      {/* پروفایل سطح درس: پایه، متوسط، پیشرفته؛ ترتیب پیش‌فرض از پایه شروع می‌شود */}
+      <section className="ael-surface p-3" aria-label="پروفایل سطح درس">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="text-xs font-extrabold text-[var(--text)]">پروفایل سطح درس</h3>
+          <span className="text-[11px] text-[var(--text-3)]">
+            ترتیب پیش‌فرض: پایه، بعد متوسط، بعد پیشرفته
+          </span>
+        </div>
+        <div className="mt-2 grid grid-cols-2 gap-1.5 sm:grid-cols-4">
+          <button
+            type="button"
+            onClick={() => setLevelFilter('all')}
+            aria-pressed={levelFilter === 'all'}
+            className={`min-h-[44px] rounded-xl border px-2 text-xs font-bold tabular-nums cursor-pointer ${
+              levelFilter === 'all'
+                ? 'border-[var(--brand)] bg-[var(--brand)] text-[var(--brand-ink)]'
+                : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
+            }`}
+          >
+            همه ({toFaDigits(profileLevels.total)})
+          </button>
+          {LESSON_LEVEL_ORDER.map((level) => (
+            <button
+              key={level}
+              type="button"
+              onClick={() => setLevelFilter(level)}
+              aria-pressed={levelFilter === level}
+              disabled={profileLevels[level] === 0}
+              className={`min-h-[44px] rounded-xl border px-2 text-xs font-bold tabular-nums cursor-pointer disabled:opacity-40 ${
+                levelFilter === level
+                  ? 'border-[var(--brand)] bg-[var(--brand)] text-[var(--brand-ink)]'
+                  : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
+              }`}
+            >
+              {LESSON_LEVEL_LABELS_FA[level]} ({toFaDigits(profileLevels[level])})
+            </button>
+          ))}
+        </div>
+      </section>
 
       {/* کنترل‌های فیلتر فشرده و خوانا */}
       <details className="ael-surface p-3">

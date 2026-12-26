@@ -7,6 +7,7 @@
 import { YEARLY_KONKOR_QUESTIONS } from './yearlyKonkorExams';
 import { PHD_EXPANSION_NODES, PHD_EXPANSION_QUESTIONS } from './phdExpansionContent';
 import { CHAPTER_AUTHORED_QUESTIONS } from './chapterAuthoredQuestions';
+import type { LessonLevel } from './lessonLevel';
 
 export type TrackId = 'common' | 'business' | 'industrial' | 'technology' | 'strategy';
 export type DependencyRelation = 'prerequisite' | 'cross_course';
@@ -128,6 +129,11 @@ export interface QuestionItem {
   designedFromTextbook?: string;
   referenceChapterId?: string;
   examLevel?: 'ارشد' | 'دکتری';
+  /**
+   * سطح برنامهٔ درسی سؤال (پایه/متوسط/پیشرفته) فقط وقتی شاهد صریح دارد.
+   * این فیلد دشواری روان‌سنجی نیست؛ سؤال رسمی بدون شاهد بدون سطح می‌ماند.
+   */
+  lessonLevel?: LessonLevel;
   isQuarantinedProof?: boolean;
   isDiagnosticProbe?: boolean;
   text: string;

@@ -234,6 +234,27 @@ for (const ADJUDICATION_FILE of ADJUDICATION_FILES) {
     });
   }
 }
+// Owner-approved research (2026-12-24) is the newest layer: its accepted target
+// overrides older dispositions and acts as an owner_decision adjudication.
+const OWNER_DECISION_FILE = 'owner-approved-research-decisions-20261224.json';
+const ownerDecisionLedger = await readJson(`content/exam-key-evidence/${OWNER_DECISION_FILE}`, { items: [] });
+for (const item of ownerDecisionLedger.items ?? []) {
+  const id = item?.id ?? item?.question_id;
+  if (!id) continue;
+  adjudicationById.set(id, {
+    status: 'adjudicated',
+    kind: 'owner_decision',
+    option:
+      typeof item.target_correct_option === 'number' && Number.isInteger(item.target_correct_option)
+        ? item.target_correct_option
+        : typeof item.reviewedCorrectOption === 'number'
+          ? item.reviewedCorrectOption - 1
+          : null,
+    rationale: item.rationale ?? null,
+    confidence: item.confidence ?? 'owner_decision',
+    file: OWNER_DECISION_FILE,
+  });
+}
 // تصمیم مالک دربارهٔ اختلاف جدول Word با شاهد بازیابی‌شدهٔ قبلی: برای verdictهای
 // docx_key و bank_correct، کلید جدول Word مبناست و اختلاف حل‌شده است. verdict
 // needs_booklet_review حل‌نشده می‌ماند. شمارهٔ گزینه در این گزارش یک‌مبناست.

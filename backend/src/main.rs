@@ -40,6 +40,7 @@ pub struct AppState {
     pub config: AppConfig,
     pub pool: PgPool,
     pub http: reqwest::Client,
+    pub telegram: Arc<telegram::TelegramSender>,
     pub(crate) client_keys: Arc<practice_keys::ClientKeyMap>,
 }
 
@@ -157,11 +158,18 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     }
 
     let client_keys = Arc::new(practice_keys::load_client_bank_keys(&repo_root));
+    let telegram = Arc::new(telegram::TelegramSender::new(
+        http.clone(),
+        cfg.telegram_api_base.clone(),
+        cfg.telegram_send_rate_per_sec,
+        cfg.telegram_send_max_attempts,
+    ));
 
     let state = Arc::new(AppState {
         config: cfg.clone(),
         pool,
         http,
+        telegram,
         client_keys,
     });
 

@@ -45,28 +45,18 @@ const STAGING_VERSION = 'all-courses-staging-20261224';
 const EXPECTED_INCLUDED = 6319;
 const EXPECTED_EXCLUDED = 305;
 const EXPECTED_OFFICIAL = 709;
-const EXPECTED_UNRESOLVED = 17;
+const EXPECTED_UNRESOLVED = 8;
 const ASSIGNMENT_METHOD = 'deterministic_all_courses_taxonomy';
 const DUPLICATE_POLICY = 'preserve_exact_word_options_no_auto_edit';
 
-// Rows in the owner's fastfix batch that are not applied until the owner decides.
-const OWNER_ESCALATED_IDS = [
-  'q.phd2169.1400.332A.2',
-  'q.phd2169.1401.132F.39',
-  'q.phd2169.1401.132F.73',
-];
+// Owner-approved decisions on 2026-12-24 resolved the fastfix owner rows and
+// the six missing-explanation rows; no owner escalations remain open.
+const OWNER_ESCALATED_IDS = [];
 const OWNER_ESCALATION_DIR = 'exp-2026-12-19-fastfix-reuse-01a';
 // Four rows whose escalation is closed by audit_complete (not restored to drafts).
 const CLOSED_ESCALATED_IDS = ['q.k1391.244', 'q.k1392.258', 'q.k1393.120', 'q.k1394.76'];
 // Expected no-draft, no-bank-key rows (missing explanation).
-const MISSING_EXPLANATION_IDS = [
-  'q.k1400.288',
-  'q.phd2162.1404.950A.5',
-  'q.phd2162.1404.950A.6',
-  'q.phd2162.1404.950A.10',
-  'q.phd2162.1404.950A.17',
-  'q.phd2162.1404.950A.20',
-];
+const MISSING_EXPLANATION_IDS = [];
 
 const NEGATIVE_STATUSES = new Set(['no_correct_option', 'unresolved_after_research', 'multi_answer']);
 const DERIVED_STATUSES = new Set(['derived_verified', 'derived_needs_review']);
@@ -858,8 +848,8 @@ function buildFlashcards() {
     if (seen.has(card.card_id)) throw new Error(`Duplicate flashcard id ${card.card_id}`);
     seen.add(card.card_id);
   }
-  if (cards.length !== 278) {
-    throw new Error(`Expected 278 flashcards (59 existing + 219 topic metadata), got ${cards.length}`);
+  if (cards.length !== 452) {
+    throw new Error(`Expected 452 flashcards (59 existing + 393 topic metadata), got ${cards.length}`);
   }
   return { cards, skipped, sourceTotal: FLASHCARDS.length + TOPIC_FLASHCARDS.length };
 }

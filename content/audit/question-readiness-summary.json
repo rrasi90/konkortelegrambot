@@ -1,27 +1,27 @@
 {
   "answerAndExplanation": {
-    "auditedQuestions": 6696,
+    "auditedQuestions": 7456,
     "byLevel": {
       "doctorate": {
         "answer_conflict": 6,
         "answer_incorrect_or_invalid": 23,
         "answer_unverified": 49,
-        "complete": 1657,
+        "complete": 1665,
         "explanation_incorrect_or_conflicting": 0,
-        "explanation_insufficient": 99,
-        "explanation_missing": 5,
-        "missing_answer": 0,
+        "explanation_insufficient": 96,
+        "explanation_missing": 0,
+        "missing_answer": 760,
         "not_measurable": 0,
         "practice_authored": 0
       },
       "master": {
-        "answer_conflict": 4,
+        "answer_conflict": 3,
         "answer_incorrect_or_invalid": 18,
         "answer_unverified": 2,
-        "complete": 3933,
+        "complete": 3935,
         "explanation_incorrect_or_conflicting": 0,
         "explanation_insufficient": 522,
-        "explanation_missing": 1,
+        "explanation_missing": 0,
         "missing_answer": 0,
         "not_measurable": 0,
         "practice_authored": 0
@@ -75,192 +75,199 @@
         "total": 311
       },
       "1396": {
-        "answer_conflict": 1,
         "answer_incorrect_or_invalid": 2,
         "answer_unverified": 1,
-        "complete": 341,
+        "complete": 342,
         "explanation_insufficient": 46,
-        "total": 391
+        "missing_answer": 80,
+        "total": 471
       },
       "1397": {
         "answer_incorrect_or_invalid": 1,
         "answer_unverified": 1,
         "complete": 416,
         "explanation_insufficient": 38,
-        "total": 456
+        "missing_answer": 80,
+        "total": 536
       },
       "1398": {
         "answer_unverified": 1,
         "complete": 403,
         "explanation_insufficient": 52,
-        "total": 456
+        "missing_answer": 80,
+        "total": 536
       },
       "1399": {
         "answer_incorrect_or_invalid": 3,
         "answer_unverified": 1,
         "complete": 418,
         "explanation_insufficient": 34,
-        "total": 456
+        "missing_answer": 80,
+        "total": 536
       },
       "1400": {
         "answer_incorrect_or_invalid": 1,
         "answer_unverified": 1,
-        "complete": 427,
-        "explanation_insufficient": 26,
-        "explanation_missing": 1,
-        "total": 456
+        "complete": 429,
+        "explanation_insufficient": 25,
+        "missing_answer": 80,
+        "total": 536
       },
       "1401": {
         "answer_incorrect_or_invalid": 2,
         "answer_unverified": 2,
-        "complete": 419,
-        "explanation_insufficient": 33,
-        "total": 456
+        "complete": 421,
+        "explanation_insufficient": 31,
+        "missing_answer": 80,
+        "total": 536
       },
       "1402": {
         "answer_unverified": 1,
         "complete": 385,
         "explanation_insufficient": 40,
-        "total": 426
+        "missing_answer": 70,
+        "total": 496
       },
       "1403": {
         "answer_conflict": 2,
         "answer_incorrect_or_invalid": 7,
         "complete": 614,
         "explanation_insufficient": 47,
-        "total": 670
+        "missing_answer": 70,
+        "total": 740
       },
       "1404": {
         "answer_conflict": 4,
         "answer_incorrect_or_invalid": 12,
-        "complete": 612,
+        "complete": 617,
         "explanation_insufficient": 37,
-        "explanation_missing": 5,
-        "total": 670
+        "missing_answer": 70,
+        "total": 740
       },
       "1405": {
         "answer_unverified": 40,
         "complete": 255,
         "explanation_insufficient": 30,
-        "total": 325
+        "missing_answer": 70,
+        "total": 395
       },
       "unknown": {
         "practice_authored": 377,
         "total": 377
       }
     },
-    "examQuestions": 6319,
+    "examQuestions": 7079,
     "explanationDefectCounts": {
-      "explanation_empty": 6,
-      "explanation_is_key_provenance": 629,
-      "explanation_no_option_analysis": 994,
-      "explanation_no_reasoning": 568,
-      "explanation_not_measurable": 55
+      "explanation_is_key_provenance": 626,
+      "explanation_no_option_analysis": 972,
+      "explanation_no_reasoning": 565,
+      "explanation_not_measurable": 815
     },
     "explanationKindCounts": {
-      "absent": 6,
-      "key_provenance": 629,
-      "not_in_bank": 55,
+      "key_provenance": 626,
+      "not_in_bank": 815,
       "partial": 47,
       "shallow": 270,
-      "structured": 5689
+      "structured": 5698
     },
-    "healthyQuestions": 5590,
-    "measuredQuestions": 6696,
+    "healthyQuestions": 5600,
+    "measuredQuestions": 7456,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 729,
+    "problemQuestions": 1479,
     "rubricCounts": {
-      "0": 6,
-      "1": 899,
+      "0": 0,
+      "1": 896,
       "2": 47,
-      "3": 5689,
-      "unscored": 55
+      "3": 5698,
+      "unscored": 815
     },
     "rubricNote": "صفحهٔ ساختاری ۰–۳؛ امتیاز ۴ عمداً خودکار داده نمی‌شود و ۳ یعنی ساختار کافی با بازبینی معنایی باز.",
     "rubricVersion": "explanation-screen/1.0.0",
     "statusCounts": {
-      "answer_conflict": 10,
+      "answer_conflict": 9,
       "answer_incorrect_or_invalid": 41,
       "answer_unverified": 51,
-      "complete": 5590,
+      "complete": 5600,
       "explanation_incorrect_or_conflicting": 0,
-      "explanation_insufficient": 621,
-      "explanation_missing": 6,
-      "missing_answer": 0,
+      "explanation_insufficient": 618,
+      "explanation_missing": 0,
+      "missing_answer": 760,
       "not_measurable": 0,
       "practice_authored": 377
     },
     "statusIssueCounts": {
-      "adjudicated_needs_manual_source": 10,
+      "adjudicated_needs_manual_source": 9,
       "adjudicated_question_defective": 35,
-      "adjudicated_supersedes_conflicting_evidence": 42,
+      "adjudicated_supersedes_conflicting_evidence": 41,
       "answer_disposition:no_correct_option": 35,
       "authored_practice_question": 377,
       "client_key_differs_from_evidence": 1,
       "derived_overridden_by_official": 2,
       "documented_duplicate_option_source": 6,
-      "key_disputed": 14,
+      "key_disputed": 15,
       "official_answer_non_primary_source": 78,
       "official_vs_bank_conflict": 2,
       "options_not_auditable_in_bank": 55,
-      "source_confirmed_option_defect": 6
+      "source_confirmed_option_defect": 9
     },
     "unmeasurableQuestions": 0
   },
   "answerConcepts": {
-    "derived": 617,
+    "derived": 592,
     "invalid": 35,
-    "official": 5667,
+    "official": 5692,
+    "unknown": 760,
     "unverified": 377
   },
   "blockers": {
+    "answer_key_unknown": 760,
     "answer_key_unverified": 377,
-    "blocked_pending_legal_review": 72,
+    "blocked_pending_legal_review": 832,
     "chapter_ambiguous": 3222,
     "chapter_map_record_missing": 560,
     "chapter_record_absent": 17,
-    "chapter_unmapped": 3207,
+    "chapter_unmapped": 3967,
     "content_quarantined": 508,
-    "key_disputed": 14,
+    "key_disputed": 15,
     "knowledge_node_missing": 543,
     "official_answer_non_primary_source": 78,
-    "official_exam_content_disputed": 62,
+    "official_exam_content_disputed": 60,
     "official_exam_content_not_published": 508,
     "official_exam_content_quarantined": 508,
     "official_exam_mapping_missing": 543,
     "official_exam_profile_level_unknown": 377,
-    "practice_content_disputed": 62,
+    "practice_content_disputed": 60,
     "practice_content_not_published": 508,
     "practice_content_quarantined": 508,
     "registry_blocked": 508,
-    "source_confirmed_option_defect": 6,
+    "source_confirmed_option_defect": 9,
     "source_locator_missing": 917,
     "source_reference_missing": 868,
     "usage_policy_none": 508
   },
   "eligibility": {
     "clientBundle": {
-      "allowed": 6139,
-      "excluded": 557
+      "allowed": 6144,
+      "excluded": 1312
     },
     "officialExam": {
-      "allowed": 5762,
-      "excluded": 609,
+      "allowed": 6527,
+      "excluded": 604,
       "unknown": 325
     },
     "practice": {
-      "allowed": 6139,
-      "excluded": 557
+      "allowed": 6904,
+      "excluded": 552
     }
   },
   "examExclusionReasons": {
-    "content_disputed": 62,
+    "content_disputed": 60,
     "content_not_published": 508,
     "content_quarantined": 508,
     "mapping_missing": 543,
     "profile_level_unknown": 377
   },
-  "generatedAt": "2026-12-09T16:09:30.976Z",
+  "generatedAt": "2026-12-22T23:26:32.959Z",
   "inputs": {
     "bank": {
       "files": [
@@ -283,11 +290,11 @@
     "chapterMap": {
       "byStatus": {
         "ambiguous": 3222,
-        "unmapped": 2664,
+        "unmapped": 3424,
         "verified": 250
       },
       "path": "docs/content-coverage/QUESTION-CHAPTER-MAP.json",
-      "total": 6136
+      "total": 6896
     },
     "clientKeyRegistry": {
       "entries": 6681,
@@ -349,18 +356,18 @@
     "registry": {
       "path": "apps/worker/src/data/canonical-question-registry.json",
       "schema": "canonical-question-registry-v1",
-      "total": 6696
+      "total": 7456
     }
   },
   "keyDebt": {
-    "baselineTotal": 482,
-    "open": 17,
+    "baselineTotal": 760,
+    "open": 760,
     "openWithoutQuestion": 0,
     "openWithoutRegistry": 0,
     "orphansOutsideQuestionGrain": 74
   },
   "keyIndexStatus": {
-    "missing": 35,
+    "missing": 795,
     "options_not_in_bank": 55,
     "valid": 6606
   },
@@ -821,7 +828,7 @@
     "total": 74
   },
   "practiceExclusionReasons": {
-    "content_disputed": 62,
+    "content_disputed": 60,
     "content_not_published": 508,
     "content_quarantined": 508
   },
@@ -849,7 +856,7 @@
       {
         "id": "G3_answer_key_integrity",
         "label": "کلید با شاهد و اندیس معتبر",
-        "measured": 100,
+        "measured": 859,
         "query": "keyIndexStatus + answer.issues over all rows",
         "status": "fail",
         "threshold": 0,
@@ -858,7 +865,7 @@
       {
         "id": "G4_rights",
         "label": "حقوق انتشار تأییدشده",
-        "measured": 72,
+        "measured": 832,
         "query": "rightsStatus from canonical records",
         "status": "blocked_pending_legal_review",
         "threshold": 0,
@@ -867,7 +874,7 @@
       {
         "id": "G5_mapping",
         "label": "نگاشت درس/فصل تأییدشده",
-        "measured": 6446,
+        "measured": 7206,
         "query": "nodeId + QUESTION-CHAPTER-MAP.mappingStatus",
         "status": "fail",
         "threshold": 0,
@@ -876,7 +883,7 @@
       {
         "id": "G6_practice_serving",
         "label": "صلاحیت واقعی برای سرو تمرین",
-        "measured": 557,
+        "measured": 552,
         "query": "evaluateQuestionEligibility(activity=practice, surface=server_session)",
         "status": "fail",
         "threshold": 0,
@@ -885,7 +892,7 @@
       {
         "id": "G7_exam_serving",
         "label": "صلاحیت واقعی برای آزمون رسمی",
-        "measured": 934,
+        "measured": 929,
         "query": "evaluateQuestionEligibility(activity=official_exam, surface=server_session)",
         "status": "fail",
         "threshold": 0,
@@ -894,7 +901,7 @@
       {
         "id": "G8_client_bundle",
         "label": "عدم افشای سؤال دارای حقوق نامعلوم در باندل کلاینت",
-        "measured": 540,
+        "measured": 535,
         "query": "clientKey presence × evaluateQuestionEligibility(surface=client_bundle)",
         "status": "fail",
         "threshold": 0,
@@ -912,19 +919,19 @@
     ]
   },
   "releaseStatus": {
-    "blocked": 515,
-    "pending_review": 5848,
+    "blocked": 1274,
+    "pending_review": 5849,
     "ready": 8,
     "unknown": 325
   },
   "rights": {
-    "blocked_pending_legal_review": 72,
+    "blocked_pending_legal_review": 832,
     "cleared": 6624
   },
   "rightsStatus": {
     "original_ael": 262,
     "owner_attested_permission": 6362,
-    "pending_review": 72
+    "pending_review": 832
   },
   "rightsVocabulary": {
     "contract": [
@@ -997,9 +1004,9 @@
       "q.k1394.159",
       "q.k1394.78",
       "q.k1394.79",
-      "q.k1396.38",
       "q.k1397.246",
-      "q.k1399.148"
+      "q.k1399.148",
+      "q.k1400.54"
     ],
     "keyOrphans": [
       "orphan:exam-phd-docx-carried.json:q.phd1403.10",
@@ -1049,14 +1056,14 @@
   "schema": "question-readiness-audit-v1",
   "source": "scripts/audit/question-readiness.mjs",
   "totals": {
-    "auditedQuestions": 6696,
+    "auditedQuestions": 7456,
     "bank": 6641,
     "bankOnly": 0,
     "canaries": 2,
     "clientKeys": 6681,
-    "exceptions": 6688,
+    "exceptions": 7448,
     "keyOrphans": 74,
-    "registry": 6696,
-    "registryOnly": 55
+    "registry": 7456,
+    "registryOnly": 815
   }
 }

@@ -28,6 +28,30 @@ const ADMIN_TELEGRAM_USERNAMES = new Set(
     .filter(Boolean),
 );
 const API_BASE = `https://api.telegram.org/bot${BOT_TOKEN}`;
+const ALLOW_LEGACY_BOT_POLLING =
+  process.env.ALLOW_LEGACY_BOT_POLLING === '1' ||
+  process.env.ALLOW_LEGACY_BOT_POLLING === 'true';
+
+function isLocalAppUrl(raw) {
+  try {
+    const host = new URL(raw).hostname;
+    return host === 'localhost' || host === '127.0.0.1' || host === '::1' || host === '[::1]';
+  } catch {
+    return false;
+  }
+}
+
+// Long polling calls deleteWebhook at startup, which would silently break the
+// production Rust webhook backend. Only allow non-local targets when the
+// operator explicitly opts in.
+if (!isLocalAppUrl(APP_URL) && !ALLOW_LEGACY_BOT_POLLING) {
+  console.error(
+    'Refusing to start the legacy long-polling bot against a non-local APP_URL because ' +
+      'deleteWebhook would disable production webhook delivery. Use the Rust backend webhook ' +
+      'for production, or set ALLOW_LEGACY_BOT_POLLING=1 for an intentional legacy run.',
+  );
+  process.exit(1);
+}
 
 async function tg(method, body = {}) {
   const res = await fetch(`${API_BASE}/${method}`, {

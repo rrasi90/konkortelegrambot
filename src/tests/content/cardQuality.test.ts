@@ -27,6 +27,34 @@ describe('کیفیت کارت‌های مطالعه', () => {
     expect(ANKI_STUDY_CARDS.some((card) => card.id === `anki.${imageCard?.id}`)).toBe(false);
   });
 
+  it('کارت‌های مدیریت اسلامی از تئوری مدیریت جدا مانده‌اند', () => {
+    const rescuedIslamicIds = [
+      'anki_management_theory_755',
+      'anki_management_theory_756',
+      'anki_management_theory_757',
+      'anki_management_theory_758',
+      'anki_management_theory_873',
+    ];
+    for (const id of rescuedIslamicIds) {
+      const card = ANKI_IMPORTED_FLASHCARDS.find((item) => item.id === id);
+      expect(card, `کارت ${id}`).toBeTruthy();
+      expect(card?.subjectId).toBe('islamic_management');
+      expect(card?.sourceDeck).toBe('islam');
+      expect(card?.tags).toContain('islamic_theory');
+      expect(card?.tags).not.toContain('management_theory');
+    }
+    const managementTheoryCards = ANKI_IMPORTED_FLASHCARDS.filter(
+      (card) => card.subjectId === 'management_theory',
+    );
+    expect(managementTheoryCards.length).toBeGreaterThan(0);
+    expect(
+      managementTheoryCards.every(
+        (card) =>
+          card.tags.includes('management_theory') && !card.tags.includes('islamic_theory'),
+      ),
+    ).toBe(true);
+  });
+
   it('برچسب‌های بی‌صورت‌سؤال در دِک مطالعه نمی‌مانند', () => {
     expect(DECK_STATS.quarantinedIncomplete).toBeGreaterThan(0);
     expect(

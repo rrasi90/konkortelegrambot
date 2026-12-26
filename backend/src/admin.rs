@@ -13,7 +13,6 @@ use uuid::Uuid;
 use crate::{
     auth::{constant_time_eq_str, extract_session_from_headers},
     common::AppError,
-    telegram,
     AppState,
 };
 
@@ -896,7 +895,7 @@ pub async fn reply_to_report(
         .as_deref()
         .ok_or_else(|| AppError::Internal("TELEGRAM_BOT_TOKEN configured نیست".into()))?;
 
-    let result = telegram::send_message(&state.http, token, chat_id, &text, None).await;
+    let result = state.telegram.send_message(token, chat_id, &text, None).await;
     let (status, delivered_id) = match result {
         Ok(message_id) => ("sent".to_string(), message_id),
         Err(()) => ("delivery_uncertain".to_string(), None),
@@ -1133,7 +1132,10 @@ pub async fn telegram_webhook_info(
         .as_deref()
         .ok_or_else(|| AppError::Internal("TELEGRAM_BOT_TOKEN configured نیست".into()))?;
 
-    let endpoint = format!("https://api.telegram.org/bot{token}/getWebhookInfo");
+    let endpoint = format!(
+        "{}/bot{token}/getWebhookInfo",
+        state.telegram.api_base().trim_end_matches('/')
+    );
     let response = state
         .http
         .get(&endpoint)
@@ -1147,6 +1149,16 @@ pub async fn telegram_webhook_info(
         .json()
         .await
         .map_err(|_| AppError::Internal("پاسخ تلگرام قابل خواندن نبود".into()))?;
+    if data.get("ok").and_then(Value::as_bool) != Some(true) {
+        tracing::warn!(
+            error_type = "telegram_webhook_info_rejected",
+            error_code = data.get("error_code").and_then(|v| v.as_i64()),
+            "Telegram getWebhookInfo returned not ok"
+        );
+        return Err(AppError::Internal(
+            "دریافت اطلاعات وب‌هوک از تلگرام ناموفق بود".into(),
+        ));
+    }
 
     let result = data.get("result").cloned().unwrap_or(Value::Null);
     Ok(Json(json!({
@@ -1182,7 +1194,10 @@ pub async fn set_telegram_webhook(
         body["secret_token"] = json!(secret);
     }
 
-    let endpoint = format!("https://api.telegram.org/bot{token}/setWebhook");
+    let endpoint = format!(
+        "{}/bot{token}/setWebhook",
+        state.telegram.api_base().trim_end_matches('/')
+    );
     let response = state
         .http
         .post(&endpoint)
@@ -1265,14 +1280,12 @@ pub async fn broadcast_message(
 
     let mut sent = 0usize;
     let mut failed = 0usize;
-    for (index, chat_id) in recipients.iter().enumerate() {
-        match telegram::send_message(&state.http, token, *chat_id, &text, None).await {
+    for chat_id in recipients.iter() {
+        // The shared TelegramSender rate-limits every send, so the broadcast
+        // loop no longer needs its own fixed sleep.
+        match state.telegram.send_message(token, *chat_id, &text, None).await {
             Ok(_) => sent += 1,
             Err(()) => failed += 1,
-        }
-        if index + 1 < total {
-            // Stay well under Telegram's broadcast rate limit.
-            tokio::time::sleep(std::time::Duration::from_millis(60)).await;
         }
     }
 

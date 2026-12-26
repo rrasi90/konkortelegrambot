@@ -78,10 +78,10 @@ describe('تاکسونومی نسخهٔ ۲ دوره‌های مدیریت', () =
     expect(result.summary.topics).toBe(131);
     expect(result.summary.dossiers).toBe(131);
     expect(result.summary.stories).toBe(131);
-    expect(result.summary.flashcards).toBe(278);
+    expect(result.summary.flashcards).toBe(452);
     expect(result.summary.lowConfidenceAssignments).toBe(2460);
     expect(result.summary.explanationSourceGaps).toBe(694);
-    expect(result.summary.unresolved).toBe(17);
+    expect(result.summary.unresolved).toBe(8);
     expect(result.summary.official).toBe(709);
     expect(result.summary.audioMetadata).toBe(0);
     expect(result.summary.stage4).toBe('absent');
@@ -164,13 +164,13 @@ describe('تاکسونومی نسخهٔ ۲ دوره‌های مدیریت', () =
   });
 
   it('فلش‌کارت‌ها و نگاشت گره‌ها فقط به موضوع‌های معتبر نسخهٔ ۲ اشاره می‌کنند', () => {
-    expect(flashcards).toHaveLength(278);
+    expect(flashcards).toHaveLength(452);
     expect(Object.keys(FLASHCARD_NODE_TOPIC)).toHaveLength(40);
     const topicIds = new Set(taxonomy.courses.flatMap((c: any) => c.topics.map((t: any) => t.topic_id)));
     for (const [nodeId, topicId] of Object.entries(FLASHCARD_NODE_TOPIC)) {
       expect(topicIds.has(topicId as string), nodeId).toBe(true);
     }
-    expect(new Set(flashcards.map((c) => c.card_id)).size).toBe(278);
+    expect(new Set(flashcards.map((c) => c.card_id)).size).toBe(452);
     for (const card of flashcards) {
       expect(topicIds.has(card.topic_id), card.card_id).toBe(true);
       expect(card.verified).toBe(false);
@@ -178,21 +178,7 @@ describe('تاکسونومی نسخهٔ ۲ دوره‌های مدیریت', () =
     }
   });
 
-  it('هر ۷۳ موضوع دوازده درس اولویت‌دار حداقل یک کارت L1 و L2 و L3 دارد و هیچ درسی بی‌کارت نیست', () => {
-    const priorityCourses = new Set([
-      'course.phd_specialized',
-      'course.phd_aptitude',
-      'course.business_transportation',
-      'course.public_finance',
-      'course.accounting',
-      'course.financial_management',
-      'course.transportation',
-      'course.publishing',
-      'course.governmental_accounting',
-      'course.islamic',
-      'course.economics',
-      'course.human_resources',
-    ]);
+  it('هر ۱۳۱ موضوع بیست درس حداقل یک کارت L1 و L2 و L3 دارد و هیچ درسی بی‌کارت نیست', () => {
     const layersByTopic = new Map<string, Set<string>>();
     const coursesWithCards = new Set<string>();
     for (const card of flashcards) {
@@ -200,18 +186,17 @@ describe('تاکسونومی نسخهٔ ۲ دوره‌های مدیریت', () =
       if (!layersByTopic.has(card.topic_id)) layersByTopic.set(card.topic_id, new Set());
       layersByTopic.get(card.topic_id)!.add(card.layer);
     }
-    let priorityTopicCount = 0;
+    let coveredTopicCount = 0;
     for (const course of taxonomy.courses as any[]) {
       expect(coursesWithCards.has(course.course_id), course.course_id).toBe(true);
-      if (!priorityCourses.has(course.course_id)) continue;
       for (const topic of course.topics) {
-        priorityTopicCount += 1;
+        coveredTopicCount += 1;
         const layers = layersByTopic.get(topic.topic_id) || new Set();
         for (const layer of ['L1', 'L2', 'L3']) {
           expect(layers.has(layer), `${topic.topic_id} ${layer}`).toBe(true);
         }
       }
     }
-    expect(priorityTopicCount).toBe(73);
+    expect(coveredTopicCount).toBe(131);
   });
 });

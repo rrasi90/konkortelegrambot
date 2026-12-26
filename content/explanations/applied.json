@@ -378,12 +378,12 @@
       "verified": 0
     },
     "exp-2026-12-08-management-1396-key-conflict-01": {
-      "appliedAt": "2026-12-13T11:50:02.041Z",
+      "appliedAt": "2026-12-24T16:25:35.043Z",
       "count": 1,
       "ids": [
         "q.k1396.38"
       ],
-      "verified": 0
+      "verified": 1
     },
     "exp-2026-12-09-economics-02": {
       "appliedAt": "2026-12-13T11:50:02.041Z",
@@ -2014,7 +2014,7 @@
       "verified": 1
     },
     "exp-2026-12-13-marketing-03": {
-      "appliedAt": "2026-12-13T14:08:28.830Z",
+      "appliedAt": "2026-12-24T16:46:23.205Z",
       "count": 4,
       "ids": [
         "q.k1394.182",
@@ -5979,7 +5979,7 @@
       "verified": 16
     },
     "exp-2026-12-14-entrepreneurship-14a": {
-      "appliedAt": "2026-12-14T12:02:24.572Z",
+      "appliedAt": "2026-12-24T16:25:35.043Z",
       "count": 13,
       "ids": [
         "q.k1403.223",
@@ -6824,7 +6824,7 @@
       "verified": 4
     },
     "exp-2026-12-14-islamic-12d": {
-      "appliedAt": "2026-12-14T16:31:52.695Z",
+      "appliedAt": "2026-12-24T16:25:35.043Z",
       "count": 4,
       "ids": [
         "q.k1404.26",
@@ -8949,6 +8949,30 @@
         "q.k1400.293"
       ],
       "verified": 1
+    },
+    "exp-2026-12-19-fastfix-reuse-01a": {
+      "appliedAt": "2026-12-24T16:25:35.043Z",
+      "count": 3,
+      "ids": [
+        "q.phd2169.1400.332A.2",
+        "q.phd2169.1401.132F.39",
+        "q.phd2169.1401.132F.73"
+      ],
+      "verified": 3
+    },
+    "exp-2026-12-24-owner-research-01": {
+      "appliedAt": "2026-12-24T16:46:23.205Z",
+      "count": 7,
+      "ids": [
+        "q.k1399.198",
+        "q.k1400.288",
+        "q.phd2162.1404.950A.5",
+        "q.phd2162.1404.950A.6",
+        "q.phd2162.1404.950A.10",
+        "q.phd2162.1404.950A.17",
+        "q.phd2162.1404.950A.20"
+      ],
+      "verified": 7
     }
   }
 }

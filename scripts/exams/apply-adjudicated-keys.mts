@@ -50,6 +50,7 @@ interface LedgerItem {
   docxKey?: number | null;
   previousKey?: number | null;
   reviewedCorrectOption?: number | null;
+  ownerDecision?: boolean;
   disposition: 'adjudicated' | 'question_defective' | 'needs_manual_source' | string;
   rationale?: string;
   /** متن آموزشی آماده؛ اگر نباشد از rationale ساخته می‌شود. */
@@ -87,6 +88,21 @@ function main() {
     const ledger = JSON.parse(readFileSync(path, 'utf8')) as { items: LedgerItem[] };
     for (const item of ledger.items) byId.set(item.id, item);
   }
+  // Owner-approved research (2026-12-24) is the newest layer and overrides older
+  // dispositions for the same id. Explanations are owned by explanation batches.
+  const ownerLedgerPath = join(root, 'content', 'exam-key-evidence', 'owner-approved-research-decisions-20261224.json');
+  const ownerLedger = JSON.parse(readFileSync(ownerLedgerPath, 'utf8')) as {
+    items: Array<{ id: string; target_correct_option: number; target_option_number?: number }>;
+  };
+  for (const item of ownerLedger.items) {
+    byId.set(item.id, {
+      id: item.id,
+      reviewedCorrectOption:
+        typeof item.target_option_number === 'number' ? item.target_option_number : item.target_correct_option + 1,
+      disposition: 'adjudicated',
+      ownerDecision: true,
+    });
+  }
   const adjudicated = [...byId.values()].filter((item) => item.disposition === 'adjudicated');
 
   let changed = 0;
@@ -112,6 +128,17 @@ function main() {
         continue;
       }
       const target = reviewed - 1;
+      if (item.ownerDecision) {
+        if (row.correctOption === target) {
+          alreadyApplied += 1;
+          continue;
+        }
+        drift.push(`${item.id}: bank ${String(row.correctOption)} -> owner ${target}`);
+        if (checkOnly) continue;
+        row.correctOption = target;
+        bankChanged += 1;
+        continue;
+      }
       const expectedExplanation = adjudicatedExplanation(item);
 
       // توضیح آموزشی کاملِ batchها جای یادداشت داوری را می‌گیرد؛ معیار: طول

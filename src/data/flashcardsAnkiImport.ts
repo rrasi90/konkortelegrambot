@@ -9823,7 +9823,7 @@ export const ANKI_IMPORTED_FLASHCARDS: AnkiFlashcardItem[] = [
     "back": "به معنی کوشش عالمانه با روش صحیح برای درک مقررات اسلام با استفاده از منابع فقه یعنی کتاب سنت اجماع و عقل",
     "sourceDeck": "islam",
     "tags": [
-      "management_theory",
+      "islamic_theory",
       "anki_import",
       "1405_verified"
     ],
@@ -9836,7 +9836,7 @@ export const ANKI_IMPORTED_FLASHCARDS: AnkiFlashcardItem[] = [
     "back": "اجتهاد (به تعریف اقبال لاهوری)",
     "sourceDeck": "islam",
     "tags": [
-      "management_theory",
+      "islamic_theory",
       "anki_import",
       "1405_verified"
     ],
@@ -9849,7 +9849,7 @@ export const ANKI_IMPORTED_FLASHCARDS: AnkiFlashcardItem[] = [
     "back": "<img src=\"img6023848326677922422.jpg\">",
     "sourceDeck": "islam",
     "tags": [
-      "management_theory",
+      "islamic_theory",
       "anki_import",
       "1405_verified"
     ],
@@ -9862,7 +9862,7 @@ export const ANKI_IMPORTED_FLASHCARDS: AnkiFlashcardItem[] = [
     "back": "اصل مدیریت بر مبنای استثنا",
     "sourceDeck": "islam",
     "tags": [
-      "management_theory",
+      "islamic_theory",
       "anki_import",
       "1405_verified"
     ],
@@ -11357,7 +11357,7 @@ export const ANKI_IMPORTED_FLASHCARDS: AnkiFlashcardItem[] = [
     "back": "قدرت علمی و جرات علمی",
     "sourceDeck": "islam",
     "tags": [
-      "management_theory",
+      "islamic_theory",
       "anki_import",
       "1405_verified"
     ],

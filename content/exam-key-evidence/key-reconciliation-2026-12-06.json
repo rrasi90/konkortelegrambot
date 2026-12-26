@@ -4,15 +4,15 @@
   "policy": "کلید فقط از جدول Word همان دفترچه یا شاهد رسمی موجود پذیرفته می‌شود. کلید ساخته‌شده با استدلال، derived است و official نامیده نمی‌شود.",
   "counts": {
     "missing": 760,
-    "disputed": 62,
+    "disputed": 60,
     "resolvableFromDocx": 0,
     "orphanKeyEvidence": 74,
     "missingOutcomes": {
       "source_has_no_key_table": 760
     },
     "disputedOutcomes": {
-      "docx_confirms_served": 49,
-      "docx_has_no_row": 13
+      "docx_confirms_served": 44,
+      "docx_has_no_row": 16
     }
   },
   "missing": [
@@ -7174,22 +7174,22 @@
       "outcome": "docx_confirms_served"
     },
     {
-      "questionId": "q.k1394.182",
-      "examId": "master:1394:1142:103C",
-      "servedOption": 1,
+      "questionId": "q.k1394.78",
+      "examId": "",
+      "servedOption": 2,
       "servedSource": "exam-docx-keys.json",
-      "docxOption": 1,
-      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1394.docx",
-      "outcome": "docx_confirms_served"
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
     },
     {
-      "questionId": "q.k1396.38",
-      "examId": "master:1396:1142:106C",
-      "servedOption": 3,
+      "questionId": "q.k1394.79",
+      "examId": "",
+      "servedOption": 1,
       "servedSource": "exam-docx-keys.json",
-      "docxOption": 3,
-      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1396.docx",
-      "outcome": "docx_confirms_served"
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
     },
     {
       "questionId": "q.k1398.1",
@@ -7228,15 +7228,6 @@
       "outcome": "docx_confirms_served"
     },
     {
-      "questionId": "q.k1399.198",
-      "examId": "master:1399:1142:316A",
-      "servedOption": 1,
-      "servedSource": "exam-docx-keys.json",
-      "docxOption": 1,
-      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1399.docx",
-      "outcome": "docx_confirms_served"
-    },
-    {
       "questionId": "q.k1400.181",
       "examId": "master:1400:1142:716C",
       "servedOption": 3,
@@ -7244,6 +7235,15 @@
       "docxOption": 3,
       "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1400.docx",
       "outcome": "docx_confirms_served"
+    },
+    {
+      "questionId": "q.k1400.54",
+      "examId": "",
+      "servedOption": 3,
+      "servedSource": "exam-docx-keys.json",
+      "docxOption": null,
+      "wordSource": null,
+      "outcome": "docx_has_no_row"
     },
     {
       "questionId": "q.k1400.55",
@@ -7359,24 +7359,6 @@
       "servedOption": 1,
       "servedSource": "exam-docx-keys.json",
       "docxOption": 1,
-      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
-      "outcome": "docx_confirms_served"
-    },
-    {
-      "questionId": "q.k1404.215",
-      "examId": "master:1404:1142:519C",
-      "servedOption": 0,
-      "servedSource": "exam-docx-keys.json",
-      "docxOption": 0,
-      "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
-      "outcome": "docx_confirms_served"
-    },
-    {
-      "questionId": "q.k1404.26",
-      "examId": "master:1404:1142:519C",
-      "servedOption": 2,
-      "servedSource": "exam-docx-keys.json",
-      "docxOption": 2,
       "wordSource": "konkor/master/ارشد مدیریت/word/Azmoon_Arshad_Modiriyat_1142_1404.docx",
       "outcome": "docx_confirms_served"
     },

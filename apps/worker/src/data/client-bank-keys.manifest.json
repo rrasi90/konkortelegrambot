@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T00:46:00.720Z",
+  "generatedAt": "2026-12-24T16:26:27.726Z",
   "registryPath": "apps/worker/src/data/client-bank-keys.server.ts",
-  "registrySha256": "4c70d2157acf718b510c8656eb46aadd250f3871aeed2719d24827b41008c6bb",
+  "registrySha256": "24874539a10d54aaa28025a050b9cb24a56f4357f26857c5ca7f7e57851f0c83",
   "totalKeys": 6681,
   "perBank": {
     "konkorData": 359,
@@ -9,11 +9,11 @@
     "security-canary": 2,
     "yearlyKonkorExams": 40,
     "examArchivePersian": 1,
-    "examArchiveDocx": 4422,
+    "examArchiveDocx": 4425,
     "examArchiveConfirmed": 10,
-    "examArchiveDerived": 468,
-    "examArchivePhdDocx": 1308,
-    "examArchiveSourceVerified": 44
+    "examArchivePhdDocx": 1310,
+    "examArchiveSourceVerified": 44,
+    "examArchiveDerived": 463
   },
   "canaryIds": [
     "sec.canary.correct.0001",

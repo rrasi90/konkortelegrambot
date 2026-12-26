@@ -20,6 +20,7 @@ interface LedgerItem {
   disposition: string;
   reviewedCorrectOption: number | null;
   rationale?: string;
+  ownerDecision?: boolean;
 }
 
 interface BankRow {
@@ -29,10 +30,20 @@ interface BankRow {
 }
 
 // دفترهای داوری به ترتیب زمان؛ دفتر تازه‌تر بر همان شناسه می‌چربد.
+const ownerDecisions = readJson('content/exam-key-evidence/owner-approved-research-decisions-20261224.json') as {
+  items: Array<{ id: string; target_correct_option: number; rationale?: string }>;
+};
 const ledgerItems = [
   ...(readJson('content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json') as { items: LedgerItem[] }).items,
   ...(readJson('content/exam-key-evidence/adjudicated-keys-2026-12-07.json') as { items: LedgerItem[] }).items,
   ...(readJson('content/exam-key-evidence/adjudication-ledger-20261212.json') as { items: LedgerItem[] }).items,
+  ...ownerDecisions.items.map((item) => ({
+    id: item.id,
+    disposition: 'adjudicated',
+    reviewedCorrectOption: item.target_correct_option + 1,
+    rationale: item.rationale,
+    ownerDecision: true,
+  })),
 ];
 const ledgerById = new Map(ledgerItems.map((item) => [item.id, item]));
 const ledger = { items: [...ledgerById.values()] };
@@ -69,7 +80,7 @@ describe('اعمال گزارش بازداوری روی بانک محتوایی'
   });
 
   it('سؤال نقص‌دار یا نیازمند منبع با کلید بازداوری پر نشده است', () => {
-    const parked = ledger.items.filter((item) => item.disposition !== 'adjudicated');
+    const parked = ledger.items.filter((item) => item.disposition !== 'adjudicated' && !item.ownerDecision);
     expect(parked.length).toBeGreaterThan(0);
     for (const item of parked) {
       const row = bankById.get(item.id);

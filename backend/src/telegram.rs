@@ -6,6 +6,8 @@ use axum::{
 use serde::Deserialize;
 use serde_json::{json, Value};
 use std::sync::Arc;
+use std::time::Duration;
+use tokio::time::Instant;
 
 use crate::{
     auth::constant_time_eq_str,
@@ -133,48 +135,174 @@ pub struct TelegramChat {
     pub id: i64,
 }
 
-/// Sends a Telegram message. Never logs the request URL because it contains the bot token.
-/// Returns the Telegram message id when available; `Err(())` means delivery is uncertain/failed.
-pub async fn send_message(
-    http: &reqwest::Client,
-    token: &str,
-    chat_id: i64,
-    text: &str,
-    reply_markup: Option<Value>,
-) -> Result<Option<i64>, ()> {
-    let mut body = json!({ "chat_id": chat_id, "text": text });
-    if let Some(markup) = reply_markup {
-        body["reply_markup"] = markup;
+/// Process-wide rate-limited Telegram sender.
+///
+/// Telegram enforces roughly 30 outgoing messages per second per bot and
+/// returns HTTP 429 with `parameters.retry_after` when the limit is exceeded.
+/// A single sender shared through `AppState` serialises all outbound sends
+/// into evenly spaced slots and retries transient failures.
+pub struct TelegramSender {
+    http: reqwest::Client,
+    api_base: String,
+    rate_per_sec: u32,
+    max_attempts: u32,
+    next_slot: tokio::sync::Mutex<Instant>,
+}
+
+impl TelegramSender {
+    pub fn new(
+        http: reqwest::Client,
+        api_base: String,
+        rate_per_sec: u32,
+        max_attempts: u32,
+    ) -> Self {
+        Self {
+            http,
+            api_base: api_base.trim_end_matches('/').to_string(),
+            rate_per_sec: rate_per_sec.max(1),
+            max_attempts: max_attempts.max(1),
+            next_slot: tokio::sync::Mutex::new(Instant::now()),
+        }
     }
-    let endpoint = format!("https://api.telegram.org/bot{token}/sendMessage");
-    let response = match http.post(&endpoint).json(&body).send().await {
-        Ok(resp) => resp,
-        Err(err) => {
+
+    pub fn api_base(&self) -> &str {
+        &self.api_base
+    }
+
+    async fn wait_for_slot(&self) {
+        let min_interval = Duration::from_secs_f64(1.0 / self.rate_per_sec as f64);
+        let scheduled = {
+            let mut next = self.next_slot.lock().await;
+            let now = Instant::now();
+            let slot = if *next > now { *next } else { now };
+            *next = slot + min_interval;
+            slot
+        };
+        let now = Instant::now();
+        if scheduled > now {
+            tokio::time::sleep(scheduled - now).await;
+        }
+    }
+
+    async fn defer_all(&self, delay: Duration) {
+        let target = Instant::now() + delay;
+        let mut next = self.next_slot.lock().await;
+        if *next < target {
+            *next = target;
+        }
+    }
+
+    /// Sends a Telegram message. Never logs the request URL because it contains
+    /// the bot token. Returns the Telegram message id when available; `Err(())`
+    /// means delivery failed after bounded retries.
+    pub async fn send_message(
+        &self,
+        token: &str,
+        chat_id: i64,
+        text: &str,
+        reply_markup: Option<Value>,
+    ) -> Result<Option<i64>, ()> {
+        let mut body = json!({ "chat_id": chat_id, "text": text });
+        if let Some(markup) = reply_markup {
+            body["reply_markup"] = markup;
+        }
+        let endpoint = format!("{}/bot{token}/sendMessage", self.api_base);
+
+        for attempt in 1..=self.max_attempts {
+            self.wait_for_slot().await;
+            let response = match self.http.post(&endpoint).json(&body).send().await {
+                Ok(resp) => resp,
+                Err(err) => {
+                    tracing::warn!(
+                        error_type = "telegram_send_failed",
+                        timed_out = err.is_timeout(),
+                        attempt = attempt,
+                        "failed to call Telegram sendMessage"
+                    );
+                    if attempt < self.max_attempts {
+                        sleep_backoff(attempt).await;
+                        continue;
+                    }
+                    return Err(());
+                }
+            };
+
+            let status = response.status();
+            if status.as_u16() == 429 {
+                let data: Value = response.json().await.unwrap_or(Value::Null);
+                let retry_after = data
+                    .pointer("/parameters/retry_after")
+                    .and_then(Value::as_i64)
+                    .unwrap_or(1)
+                    .clamp(1, 60) as u64;
+                tracing::warn!(
+                    error_type = "telegram_rate_limited",
+                    retry_after_secs = retry_after,
+                    attempt = attempt,
+                    "Telegram sendMessage rate limited"
+                );
+                self.defer_all(Duration::from_secs(retry_after)).await;
+                if attempt < self.max_attempts {
+                    continue;
+                }
+                return Err(());
+            }
+
+            if status.is_server_error() {
+                tracing::warn!(
+                    error_type = "telegram_send_server_error",
+                    status = status.as_u16(),
+                    attempt = attempt,
+                    "Telegram sendMessage server error"
+                );
+                if attempt < self.max_attempts {
+                    sleep_backoff(attempt).await;
+                    continue;
+                }
+                return Err(());
+            }
+
+            let data: Value = match response.json().await {
+                Ok(v) => v,
+                Err(_) => {
+                    if attempt < self.max_attempts {
+                        sleep_backoff(attempt).await;
+                        continue;
+                    }
+                    return Err(());
+                }
+            };
+
+            if data.get("ok").and_then(Value::as_bool) == Some(true) {
+                return Ok(data
+                    .get("result")
+                    .and_then(|r| r.get("message_id"))
+                    .and_then(Value::as_i64));
+            }
+
             tracing::warn!(
-                error_type = "telegram_send_failed",
-                timed_out = err.is_timeout(),
-                "failed to call Telegram sendMessage"
+                error_type = "telegram_send_rejected",
+                status = status.as_u16(),
+                "Telegram rejected sendMessage"
             );
             return Err(());
         }
-    };
-    let data: Value = match response.json().await {
-        Ok(v) => v,
-        Err(_) => return Err(()),
-    };
-    if data.get("ok").and_then(Value::as_bool) == Some(true) {
-        Ok(data
-            .get("result")
-            .and_then(|r| r.get("message_id"))
-            .and_then(Value::as_i64))
-    } else {
-        tracing::warn!(error_type = "telegram_send_rejected", "Telegram rejected sendMessage");
         Err(())
     }
 }
 
-async fn answer_callback_query(http: &reqwest::Client, token: &str, callback_id: &str) {
-    let endpoint = format!("https://api.telegram.org/bot{token}/answerCallbackQuery");
+async fn sleep_backoff(attempt: u32) {
+    let delay_ms = 250u64.saturating_mul(1u64 << (attempt.saturating_sub(1)).min(4));
+    tokio::time::sleep(Duration::from_millis(delay_ms.min(5000))).await;
+}
+
+async fn answer_callback_query(
+    http: &reqwest::Client,
+    api_base: &str,
+    token: &str,
+    callback_id: &str,
+) {
+    let endpoint = format!("{}/bot{token}/answerCallbackQuery", api_base.trim_end_matches('/'));
     let result = http
         .post(&endpoint)
         .json(&json!({ "callback_query_id": callback_id }))
@@ -282,30 +410,37 @@ pub async fn handle_webhook(
 
         if callback.data.as_deref() == Some("reminder_info") {
             if let Some(chat_id) = callback.message.as_ref().map(|m| m.chat.id) {
-                let token_opt = state.config.telegram_bot_token.clone();
-                let base_url = state.config.public_base_url.clone();
-                let http = state.http.clone();
+                let state_bg = state.clone();
                 let callback_id = callback.id.clone();
                 tokio::spawn(async move {
-                    if let Some(token) = token_opt {
-                        answer_callback_query(&http, &token, &callback_id).await;
-                        let reply_markup = base_url.as_deref().map(|url| {
-                            json!({
-                                "inline_keyboard": [[{
-                                    "text": "باز کردن تنظیمات",
-                                    "web_app": { "url": url }
-                                }]]
-                            })
-                        });
-                        if send_message(&http, &token, chat_id, REMINDER_TEXT, reply_markup)
-                            .await
-                            .is_err()
-                        {
-                            tracing::warn!(
-                                error_type = "telegram_reminder_reply_failed",
-                                "failed to send reminder reply"
-                            );
-                        }
+                    let Some(token) = state_bg.config.telegram_bot_token.clone() else {
+                        return;
+                    };
+                    answer_callback_query(
+                        &state_bg.http,
+                        &state_bg.config.telegram_api_base,
+                        &token,
+                        &callback_id,
+                    )
+                    .await;
+                    let reply_markup = state_bg.config.public_base_url.clone().map(|url| {
+                        json!({
+                            "inline_keyboard": [[{
+                                "text": "باز کردن تنظیمات",
+                                "web_app": { "url": url }
+                            }]]
+                        })
+                    });
+                    if state_bg
+                        .telegram
+                        .send_message(&token, chat_id, REMINDER_TEXT, reply_markup)
+                        .await
+                        .is_err()
+                    {
+                        tracing::warn!(
+                            error_type = "telegram_reminder_reply_failed",
+                            "failed to send reminder reply"
+                        );
                     }
                 });
             }
@@ -371,50 +506,49 @@ pub async fn handle_webhook(
         if !edit && is_admin_command {
             let sender_is_admin =
                 is_admin_sender(&state, sender_id, sender_username.as_deref());
-            let token_opt = state.config.telegram_bot_token.clone();
-            let base_url = state.config.public_base_url.clone();
-            let http = state.http.clone();
             let chat_id = msg.chat.id;
-            let summary = if sender_is_admin {
-                load_admin_bot_summary(&state).await
-            } else {
-                None
-            };
+            let state_bg = state.clone();
             tokio::spawn(async move {
-                if let Some(token) = token_opt {
-                    if sender_is_admin {
-                        let reply_text = summary.unwrap_or_else(|| {
-                            "📊 داشبورد مدیریت\n\nبرای دیدن آمار و گزارش‌ها دکمهٔ زیر را بزنید."
-                                .to_string()
-                        });
-                        let reply_markup = base_url.as_deref().map(|url| {
-                            json!({
-                                "inline_keyboard": [[{
-                                    "text": "باز کردن داشبورد مدیریت",
-                                    "web_app": {
-                                        "url": format!("{}?startapp=admin", url.trim_end_matches('/'))
-                                    }
-                                }]]
-                            })
-                        });
-                        if send_message(&http, &token, chat_id, &reply_text, reply_markup)
-                            .await
-                            .is_err()
-                        {
-                            tracing::warn!(
-                                error_type = "telegram_admin_reply_failed",
-                                "failed to send admin dashboard reply"
-                            );
-                        }
-                    } else if send_message(&http, &token, chat_id, ADMIN_DENIED_TEXT, None)
+                let Some(token) = state_bg.config.telegram_bot_token.clone() else {
+                    return;
+                };
+                if sender_is_admin {
+                    let summary = load_admin_bot_summary(&state_bg).await;
+                    let reply_text = summary.unwrap_or_else(|| {
+                        "📊 داشبورد مدیریت\n\nبرای دیدن آمار و گزارش‌ها دکمهٔ زیر را بزنید."
+                            .to_string()
+                    });
+                    let reply_markup = state_bg.config.public_base_url.clone().map(|url| {
+                        json!({
+                            "inline_keyboard": [[{
+                                "text": "باز کردن داشبورد مدیریت",
+                                "web_app": {
+                                    "url": format!("{}?startapp=admin", url.trim_end_matches('/'))
+                                }
+                            }]]
+                        })
+                    });
+                    if state_bg
+                        .telegram
+                        .send_message(&token, chat_id, &reply_text, reply_markup)
                         .await
                         .is_err()
                     {
                         tracing::warn!(
-                            error_type = "telegram_admin_denied_failed",
-                            "failed to send admin denial reply"
+                            error_type = "telegram_admin_reply_failed",
+                            "failed to send admin dashboard reply"
                         );
                     }
+                } else if state_bg
+                    .telegram
+                    .send_message(&token, chat_id, ADMIN_DENIED_TEXT, None)
+                    .await
+                    .is_err()
+                {
+                    tracing::warn!(
+                        error_type = "telegram_admin_denied_failed",
+                        "failed to send admin denial reply"
+                    );
                 }
             });
             return Ok((StatusCode::OK, Json(json!({ "ok": true }))));
@@ -424,37 +558,184 @@ pub async fn handle_webhook(
                 || text.starts_with("/help")
                 || is_reminder)
         {
-            let token_opt = state.config.telegram_bot_token.clone();
-            let base_url = state.config.public_base_url.clone();
-            let http = state.http.clone();
             let chat_id = msg.chat.id;
-            let reply_text = if is_reminder {
-                REMINDER_TEXT.to_string()
-            } else {
-                load_welcome_message(&state).await
-            };
+            let state_bg = state.clone();
 
-            // Respond fast to Telegram; send reply message asynchronously.
+            // Respond fast to Telegram; answerCallbackQuery, DB lookups and the
+            // outbound reply all happen asynchronously after the ACK.
             tokio::spawn(async move {
-                if let Some(token) = token_opt {
-                    let reply_markup = base_url.as_deref().map(|url| {
-                        json!({
-                            "inline_keyboard": [[{
-                                "text": if is_reminder { "باز کردن تنظیمات" } else { "ورود به آموزش کنکور مدیریت" },
-                                "web_app": { "url": url }
-                            }]]
-                        })
-                    });
-                    if send_message(&http, &token, chat_id, &reply_text, reply_markup)
-                        .await
-                        .is_err()
-                    {
-                        tracing::warn!(error_type = "telegram_start_reply_failed", "failed to send bot reply");
-                    }
+                let Some(token) = state_bg.config.telegram_bot_token.clone() else {
+                    return;
+                };
+                let reply_text = if is_reminder {
+                    REMINDER_TEXT.to_string()
+                } else {
+                    load_welcome_message(&state_bg).await
+                };
+                let reply_markup = state_bg.config.public_base_url.clone().map(|url| {
+                    json!({
+                        "inline_keyboard": [[{
+                            "text": if is_reminder { "باز کردن تنظیمات" } else { "ورود به آموزش کنکور مدیریت" },
+                            "web_app": { "url": url }
+                        }]]
+                    })
+                });
+                if state_bg
+                    .telegram
+                    .send_message(&token, chat_id, &reply_text, reply_markup)
+                    .await
+                    .is_err()
+                {
+                    tracing::warn!(error_type = "telegram_start_reply_failed", "failed to send bot reply");
                 }
             });
         }
     }
 
     Ok((StatusCode::OK, Json(json!({ "ok": true }))))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use axum::extract::State as AxumState;
+    use axum::http::StatusCode as AxumStatus;
+    use axum::response::IntoResponse;
+    use axum::Router;
+    use std::collections::VecDeque;
+    use std::sync::Mutex;
+
+    #[derive(Clone)]
+    struct MockState {
+        calls: Arc<Mutex<Vec<(std::time::Instant, Value)>>>,
+        responses: Arc<Mutex<VecDeque<(u16, Value)>>>,
+        default_ok: bool,
+    }
+
+    async fn mock_handler(
+        AxumState(mock): AxumState<MockState>,
+        Json(body): Json<Value>,
+    ) -> impl IntoResponse {
+        mock.calls
+            .lock()
+            .unwrap()
+            .push((std::time::Instant::now(), body));
+        let next = mock.responses.lock().unwrap().pop_front();
+        match next {
+            Some((code, body)) => (
+                AxumStatus::from_u16(code).unwrap(),
+                Json(body),
+            ),
+            None if mock.default_ok => (
+                AxumStatus::OK,
+                Json(json!({ "ok": true, "result": { "message_id": 100 } })),
+            ),
+            None => (
+                AxumStatus::BAD_REQUEST,
+                Json(json!({ "ok": false, "error_code": 400 })),
+            ),
+        }
+    }
+
+    async fn spawn_mock(mock: MockState) -> (String, tokio::task::JoinHandle<()>) {
+        let app = Router::new().fallback(mock_handler).with_state(mock);
+        let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let addr = listener.local_addr().unwrap();
+        let handle = tokio::spawn(async move {
+            let _ = axum::serve(listener, app).await;
+        });
+        (format!("http://{addr}"), handle)
+    }
+
+    fn client() -> reqwest::Client {
+        reqwest::Client::builder()
+            .timeout(Duration::from_secs(5))
+            .build()
+            .unwrap()
+    }
+
+    #[tokio::test]
+    async fn retries_after_rate_limit() {
+        let mock = MockState {
+            calls: Arc::new(Mutex::new(Vec::new())),
+            responses: Arc::new(Mutex::new(VecDeque::from([(
+                429,
+                json!({
+                    "ok": false,
+                    "error_code": 429,
+                    "parameters": { "retry_after": 1 }
+                }),
+            )]))),
+            default_ok: true,
+        };
+        let (base, handle) = spawn_mock(mock.clone()).await;
+        let sender = TelegramSender::new(client(), base, 30, 3);
+        let result = sender.send_message("test-token", 123, "hello", None).await;
+        assert_eq!(result, Ok(Some(100)));
+        assert_eq!(mock.calls.lock().unwrap().len(), 2);
+        handle.abort();
+    }
+
+    #[tokio::test]
+    async fn does_not_retry_permanent_rejection() {
+        let mock = MockState {
+            calls: Arc::new(Mutex::new(Vec::new())),
+            responses: Arc::new(Mutex::new(VecDeque::new())),
+            default_ok: false,
+        };
+        let (base, handle) = spawn_mock(mock.clone()).await;
+        let sender = TelegramSender::new(client(), base, 30, 3);
+        let result = sender.send_message("test-token", 123, "hello", None).await;
+        assert!(result.is_err());
+        assert_eq!(mock.calls.lock().unwrap().len(), 1);
+        handle.abort();
+    }
+
+    #[tokio::test]
+    async fn retries_after_server_error() {
+        let mock = MockState {
+            calls: Arc::new(Mutex::new(Vec::new())),
+            responses: Arc::new(Mutex::new(VecDeque::from([(
+                500,
+                json!({ "ok": false, "error_code": 500 }),
+            )]))),
+            default_ok: true,
+        };
+        let (base, handle) = spawn_mock(mock.clone()).await;
+        let sender = TelegramSender::new(client(), base, 30, 2);
+        let result = sender.send_message("test-token", 123, "hello", None).await;
+        assert_eq!(result, Ok(Some(100)));
+        assert_eq!(mock.calls.lock().unwrap().len(), 2);
+        handle.abort();
+    }
+
+    #[tokio::test]
+    async fn rate_limits_concurrent_burst() {
+        let mock = MockState {
+            calls: Arc::new(Mutex::new(Vec::new())),
+            responses: Arc::new(Mutex::new(VecDeque::new())),
+            default_ok: true,
+        };
+        let (base, handle) = spawn_mock(mock.clone()).await;
+        let sender = TelegramSender::new(client(), base, 5, 1);
+        let (a, b, c) = tokio::join!(
+            sender.send_message("test-token", 1, "one", None),
+            sender.send_message("test-token", 2, "two", None),
+            sender.send_message("test-token", 3, "three", None),
+        );
+        assert!(a.is_ok() && b.is_ok() && c.is_ok());
+        let calls = mock.calls.lock().unwrap();
+        assert_eq!(calls.len(), 3);
+        let gap = calls
+            .iter()
+            .map(|(ts, _)| *ts)
+            .max()
+            .unwrap()
+            .duration_since(calls.iter().map(|(ts, _)| *ts).min().unwrap());
+        assert!(
+            gap >= Duration::from_millis(300),
+            "expected rate-limited slots, got gap {gap:?}"
+        );
+        handle.abort();
+    }
 }

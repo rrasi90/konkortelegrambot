@@ -215,6 +215,29 @@ async function main(): Promise<void> {
     }
   }
 
+  // Owner-approved research (2026-12-24) overrides keys after old adjudication
+  // and before bank explanation sync. Keys only; explanations stay with batches.
+  const ownerLedgerPath = path.resolve('content/exam-key-evidence/owner-approved-research-decisions-20261224.json');
+  if (fs.existsSync(ownerLedgerPath)) {
+    const ownerLedger = JSON.parse(fs.readFileSync(ownerLedgerPath, 'utf8')) as {
+      items: Array<{ id: string; target_correct_option: number }>;
+    };
+    for (const item of ownerLedger.items) {
+      const current = keys.get(item.id);
+      if (!current) {
+        keys.set(item.id, {
+          id: item.id,
+          bank: 'ownerApprovedResearch',
+          correctOption: item.target_correct_option,
+          explanation: '',
+          trapNote: '',
+        });
+      } else {
+        keys.set(item.id, { ...current, correctOption: item.target_correct_option });
+      }
+    }
+  }
+
   // همگام‌سازی توضیحات تشریحی از بانک‌های رسمی محتوا (content/questions/bank-official_traced_*.json).
   // بدون این گام، apply-explanation-batches.mts فقط JSON بانک را به‌روز می‌کرد اما
   // client-bank-keys.server.ts همچنان توضیح کوتاه/قدیمی src/data را برمی‌گرداند.

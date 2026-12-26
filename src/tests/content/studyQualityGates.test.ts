@@ -5,6 +5,7 @@ import {
   isFlashcardAllowedBySubjects,
   isFlashcardCourseAllowedBySubjects,
   isSectionAllowedBySubjects,
+  resolveFlashcardSubjectId,
 } from '../../lib/subjectFilter';
 import { buildChoiceOptions } from '../../utils/studyModes';
 import type { StudyCard } from '../../data/flashcardDeck';
@@ -23,6 +24,30 @@ describe('فیلتر درس‌ها — fail-closed', () => {
     expect(isFlashcardCourseAllowedBySubjects('mis', ['management_theories'])).toBe(false);
     expect(isFlashcardCourseAllowedBySubjects('mkt', ['marketing'])).toBe(true);
     expect(isFlashcardCourseAllowedBySubjects('mkt', ['economics'])).toBe(false);
+  });
+
+  it('کارت‌های تئوری مدیریت و مدیریت اسلامی شناسهٔ درس درست می‌گیرند', () => {
+    expect(
+      resolveFlashcardSubjectId({
+        courseId: 'sm',
+        source: 'ورودی انکی: management_theory',
+        courseTitle: 'تئوری‌های مدیریت و استراتژیک پیشرفته',
+      }),
+    ).toBe('management_theories');
+    expect(
+      resolveFlashcardSubjectId({
+        courseId: 'bus',
+        source: 'ورودی انکی: islam',
+        courseTitle: 'اقتصاد، اسلام، زبان',
+      }),
+    ).toBe('islamic');
+    expect(
+      resolveFlashcardSubjectId({
+        courseId: 'bus',
+        source: 'ورودی انکی: management_theory',
+        courseTitle: 'اقتصاد، اسلام، زبان',
+      }),
+    ).toBe('islamic');
   });
 
   it('کارت‌های bus با متادیتای منبع به درس واقعی خودشان تفکیک می‌شوند', () => {

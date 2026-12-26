@@ -6,7 +6,6 @@ use std::sync::Arc;
 use crate::{
     auth::extract_session_from_headers,
     common::AppError,
-    telegram,
     AppState,
 };
 
@@ -147,15 +146,16 @@ pub async fn test_reminder(
         ));
     }
 
-    telegram::send_message(
-        &state.http,
-        token,
-        session.tgid,
-        "این پیام آزمایشی یادآور آموزش کنکور مدیریت است. یادآور واقعی در ساعت انتخابی‌ات فرستاده می‌شود.",
-        None,
-    )
-    .await
-    .map_err(|_| AppError::Internal("ارسال پیام آزمایشی ناموفق بود".into()))?;
+    state
+        .telegram
+        .send_message(
+            token,
+            session.tgid,
+            "این پیام آزمایشی یادآور آموزش کنکور مدیریت است. یادآور واقعی در ساعت انتخابی‌ات فرستاده می‌شود.",
+            None,
+        )
+        .await
+        .map_err(|_| AppError::Internal("ارسال پیام آزمایشی ناموفق بود".into()))?;
 
     Ok(Json(json!({ "ok": true })))
 }

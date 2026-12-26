@@ -55,6 +55,7 @@ const adjudicatedIds = (() => {
     'content/exam-key-evidence/adjudicated-docx-conflicts-2026-12-01.json',
     'content/exam-key-evidence/adjudicated-keys-2026-12-07.json',
     'content/exam-key-evidence/adjudication-ledger-20261212.json',
+    'content/exam-key-evidence/owner-approved-research-decisions-20261224.json',
   ];
   const byId = new Map<string, string>();
   for (const rel of ledgerPaths) {

@@ -3,6 +3,7 @@ import type { InteractiveLesson, KnowledgeNode, NodeDependency } from '../data/k
 import type { LearnerSixDState } from '../engine/aelEngine';
 import { toFaDigits } from '../utils/persianDigits';
 import { MathText } from './MathText';
+import { lessonLevelFromNodeLayer, lessonLevelRank } from '../data/lessonLevel';
 import { BookOpen, ChevronLeft, Layers, Play, ShieldCheck, Link2 } from 'lucide-react';
 
 interface StudyPathViewProps {
@@ -79,7 +80,11 @@ export const StudyPathView: React.FC<StudyPathViewProps> = ({
         key,
         course: chapterNodes[0].course,
         chapter: chapterNodes[0].chapter,
-        nodes: chapterNodes,
+        nodes: [...chapterNodes].sort(
+          (a, b) =>
+            lessonLevelRank(lessonLevelFromNodeLayer(a.graphPos.layer)) -
+            lessonLevelRank(lessonLevelFromNodeLayer(b.graphPos.layer)),
+        ),
         prerequisites,
         provenCount,
       };
