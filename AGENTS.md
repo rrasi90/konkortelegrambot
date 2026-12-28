@@ -15,17 +15,20 @@ For frontend/UI work, read `.agents/skills/elite-frontend-ux/SKILL.md` and apply
 - No purple/blue gradients, no generic glass/bento card kit, no more than 3 font weights.
 - Respect `prefers-reduced-motion`; never animate layout properties.
 
-## Persian copy
+## Persian copy (mandatory project-wide rule)
 
-For any Persian/Farsi text, read `.agents/skills/persian-writing/SKILL.md` plus `references/orthography.md` and `references/writing-style.md`.
+Source of truth: [`ali2000hos/persian-writing`](https://github.com/ali2000hos/persian-writing) (installed at `.agents/skills/persian-writing/`, v2.1.1). These rules apply to **every** Persian text in the project: UI strings, docs, reports, flashcards, explanations, stories, scripts, commit messages, PR descriptions, and chat replies.
 
-- UI register: formal-but-human. Full verb forms, direct address, short sentences. No `می‌باشد`, `لازم به ذکر است`, `در راستای`, `نقش بسزایی`, em dashes, or rule-of-three filler.
-- ZWNJ (نیم‌فاصله), Persian ی/ک, Persian digits (۰-۹), Persian guillemets «...», Persian comma/question mark.
-- Every Persian sentence, heading, bullet and table cell starts with a Persian word (bidi rule). Wrap Latin fragments in `<bdi>`; use `dir="ltr"` for formulas/code.
-- Lint prose before handover:
+Before writing or editing Persian text, read `.agents/skills/persian-writing/SKILL.md` and the matching reference (`orthography.md`, `writing-style.md`, `neutral-documentation.md`, `localization.md`, `reports.md`, `imla-academy.md`, `locale.md`, `chat-answers.md`, `html-css.md`).
+
+- UI and docs register: formal-but-human. Full verb forms, direct address, short sentences. No `می‌باشد`, `لازم به ذکر است`, `در راستای`, `نقش بسزایی`, em dashes, tatweel (کشیده), or rule-of-three filler.
+- ZWNJ (نیم‌فاصله), Persian ی/ک, Persian digits (۰-۹), Persian thousands separator (`٬`), Persian guillemets `«...»`, Persian comma/question mark (`،`/`؟`).
+- Every Persian sentence, heading, bullet, and table cell starts with a Persian word (bidi rule). Wrap Latin fragments in `<bdi>` or inline code; use `dir="ltr"` for formulas/code.
+- Lint every new or edited Persian prose file and reply before handover (never pass `--fix` blindly on files with numbers/code without checking diff):
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 PYTHONIOENCODING=utf-8 python .agents/skills/persian-writing/scripts/fa_lint.py --check <file>
+PYTHONDONTWRITEBYTECODE=1 PYTHONIOENCODING=utf-8 python .agents/skills/persian-writing/scripts/rtl_output.py --check <file>
 ```
 
 ## Flashcards
@@ -36,6 +39,18 @@ For flashcard content or review UI, read `.agents/skills/cognitive-flashcards/SK
 - Label each card L1 (recall), L2 (understanding) or L3 (boundary).
 - No cards for multi-step proofs, worked examples or tightly coupled lists longer than 3 items; send those to practice/lesson.
 - L1 answer: one sentence or up to 3 bullets. L2/L3: up to 2 sentences.
+
+## Lesson profiles (mandatory onboarding rule)
+
+Every lesson/course — including any new course added to `src/data/lessonProfiles.ts` or any new `content/exam-import-staging/<pack>/stage1/taxonomy.json` — must have a profile in `content/lesson-profiles/lesson-profiles.json` from day one (status `active`, `excluded_with_reason`, or `needs_owner_decision`). Never leave a new course unmapped or rely on raw `provisional` candidate keys as `official`.
+
+After adding or changing a lesson or its notes:
+
+```bash
+npm run build:lesson-profiles
+npm run check:lesson-profiles
+npm run audit:lesson-profiles:check
+```
 
 ## Redesign status
 

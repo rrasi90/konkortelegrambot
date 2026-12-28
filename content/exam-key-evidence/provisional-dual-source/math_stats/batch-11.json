@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 11,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1400.55",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Harmonic mean - Wikipedia", "url": "https://en.wikipedia.org/wiki/Harmonic_mean", "domain": "en.wikipedia.org", "conclusion_fa": "میانگین هارمونیک برای داده‌های مثبت همیشه کوچک‌ترین میانگین فیثاغورسی است، میانگین حسابی بزرگ‌ترین و میانگین هندسی میان آن‌ها قرار می‌گیرد."},
+        {"title": "Harmonic Mean -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/HarmonicMean.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "میانگین هارمونیک را یکی از میانگین‌های فیثاغورسی و در رابطه با میانگین حسابی و هندسی تعریف می‌کند."}
+      ],
+      "rationale_fa": "برای اعداد مثبت نامساوی میانگین‌های فیثاغورسی برقرار است: میانگین هارمونیک کوچک‌تر یا مساوی میانگین هندسی و میانگین هندسی کوچک‌تر یا مساوی میانگین حسابی است (HM ≤ GM ≤ AM). پس ترتیب درست μ_H ≤ μ_G ≤ μ_x یعنی گزینهٔ ۴ است.",
+      "computation": "HM<=GM<=AM; example [1,2,9]: HM=1.862 <= GM=2.621 <= AM=4 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.56",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "multi_answer",
+      "matches_candidate": null,
+      "sources": [
+        {"title": "Variance - Wikipedia", "url": "https://en.wikipedia.org/wiki/Variance", "domain": "en.wikipedia.org", "conclusion_fa": "برای تبدیل خطی Y=aX+b داریم Var(Y)=a²Var(X) و میانگین Y برابر aμ+b است."},
+        {"title": "Variance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Variance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "ویژگی‌های واریانس از جمله اثر مقیاس و انتقال خطی بر آن را ارائه می‌کند."}
+      ],
+      "rationale_fa": "در رابطهٔ خطی y=ax+b داریم σ_y=|a|σ_x و μ_y=aμ_x+b. با σ_x=2، σ_y=√4=2 و μ_x=5، μ_y=15 نتیجه می‌شود |a|=1 و b=15−5a. پس هم گزینهٔ ۱ (a=1,b=10) و هم گزینهٔ ۳ (a=−1,b=20) هر دو میانگین ۱۵ و واریانس ۴ را می‌دهند؛ گزینهٔ ۲ (a=2) واریانس y را ۱۶ می‌کند و گزینهٔ ۴ نیز واریانس ۶۴ می‌دهد. چون صورت سؤال علامت همبستگی یا جهت رابطه را مشخص نکرده، دو گزینه درست است.",
+      "computation": "sd_y=2, sd_x=2 -> |a|=1; option1 a=1,b=10 and option3 a=-1,b=20 both give mean 15 and var 4; option2 a=2 gives var 16",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.57",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Conditional probability - Wikipedia", "url": "https://en.wikipedia.org/wiki/Conditional_probability", "domain": "en.wikipedia.org", "conclusion_fa": "احتمال شرطی P(B|A)=P(A∩B)/P(A) است و P(A'∩B)=P(B)−P(A∩B)."},
+        {"title": "Conditional Probability -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ConditionalProbability.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول احتمال شرطی و رابطهٔ آن با احتمال اشتراک را ارائه می‌کند."}
+      ],
+      "rationale_fa": "احتمال شرطی P(B|A') = P(A'∩B)/P(A') = (P(B)−P(A∩B))/(1−P(A)) = (0.3−0.1)/(1−0.2) = 0.2/0.8 = 0.25 = 1/4 یعنی گزینهٔ ۳.",
+      "computation": "P(B|A')=(0.3-0.1)/(1-0.2)=0.2/0.8=0.25=1/4 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.58",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Probability density function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Probability_density_function", "domain": "en.wikipedia.org", "conclusion_fa": "تابع چگالی احتمال باید نامنفی باشد و انتگرال آن روی کل دامنه برابر 1 شود."},
+        {"title": "Probability Density Function -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "شرط نرمال‌سازی تابع چگالی احتمال را ارائه می‌کند."}
+      ],
+      "rationale_fa": "شرط نرمال‌سازی چگالی: ∫₀⁵ (2x+1)/k dx = (1/k)[x²+x]₀⁵ = 30/k = 1 پس k=30 یعنی گزینهٔ ۳.",
+      "computation": "integral_0^5 (2x+1)/k dx = 30/k = 1 -> k=30 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.59",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Normal distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Normal_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "بازهٔ دوطرفهٔ حول میانگین به‌صورت μ±zσ است؛ برای پوشش 95٪ مقدار z=1.96 و برای پوشش 90٪ حدود 1.64 است."},
+        {"title": "Normal Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NormalDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "توزیع نرمال و رابطهٔ انحراف از میانگین با انحراف معیار را تعریف می‌کند."}
+      ],
+      "rationale_fa": "در نماد سؤال عدد دوم انحراف معیار (σ=2) است، چون تنها همین خوانش با گزینه‌ها جور درمی‌آید (اگر واریانس=2 بود بازه [8.68,13.32] می‌شد که در گزینه‌ها نیست). برای بازهٔ دوطرفهٔ ۹۰٪ هر دم ۵٪ است و با راهنمای سؤال z=1.64؛ پس بازه = 11 ± 1.64×2 = 11 ± 3.28 = [7.72, 14.28] یعنی گزینهٔ ۱.",
+      "computation": "sigma=2; 11 +/- 1.64*2 = [7.72,14.28] -> option 1; if var=2: [8.68,13.32] not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.60",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Efficiency (statistics) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Efficiency_(statistics)", "domain": "en.wikipedia.org", "conclusion_fa": "خطای میانگین مربعات برابر واریانس به‌علاوهٔ مربع اریبی است و کارایی نسبی دو برآوردکننده از نسبت آن‌ها به‌دست می‌آید."},
+        {"title": "Estimator -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Estimator.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "MSE برابر E[(θ̂−θ)²] و در نتیجه برابر اریبی به‌توان ۲ به‌علاوهٔ واریانس است."}
+      ],
+      "rationale_fa": "خطای میانگین مربعات (MSE) = واریانس + مربع اریبی. برآوردکنندهٔ اول: 2²+0²=4؛ برآوردکنندهٔ دوم: 2²+1²=5. کارایی نسبی برآوردکنندهٔ دوم به اول = MSE اول / MSE دوم = 4/5 = 0.8 یعنی گزینهٔ ۱.",
+      "computation": "MSE1=4+0^2=4; MSE2=4+1^2=5; relative efficiency=4/5=0.8 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.61",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Sample size determination - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sample_size_determination", "domain": "en.wikipedia.org", "conclusion_fa": "حجم نمونه برای برآورد میانگین با حاشیهٔ خطای E برابر n=(zσ/E)² است."},
+        {"title": "Confidence Interval -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ConfidenceInterval.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "بازهٔ اطمینان میانگین با انحراف معیار معلوم به‌صورت x̄ ± zσ/√n است."}
+      ],
+      "rationale_fa": "نیم‌عرض بازه = (49.8−30.2)/2 = 9.8 و z=1.96 برای اطمینان ۹۵٪ است. از 9.8 = 1.96×30/√n داریم √n = 1.96×30/9.8 = 6 پس n = 36 یعنی گزینهٔ ۲.",
+      "computation": "half-width=(49.8-30.2)/2=9.8; sqrt(n)=1.96*30/9.8=6; n=36 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.46",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Function composition - Wikipedia", "url": "https://en.wikipedia.org/wiki/Function_composition", "domain": "en.wikipedia.org", "conclusion_fa": "ترکیب توابع f(g(x)) با جایگذاری خروجی یک تابع در تابع دیگر ساخته می‌شود."},
+        {"title": "Function Composition -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/FunctionComposition.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "ترکیب توابع را به‌صورت تودرتویی دو یا چند تابع تعریف می‌کند."}
+      ],
+      "rationale_fa": "f(x)=∛x+1، پس f(x)−1=∛x و (f(x)−1)³=x. بنابراین f((f(x)−1)³)=f(x)=∛x+1 یعنی گزینهٔ ۱.",
+      "computation": "f(x)=cbrt(x)+1; (f(x)-1)^3=x; f(x)=cbrt(x)+1 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.47",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "از cos⁴x−sin⁴x=cos2x=0.4 داریم sin²2x=1−0.16=0.84. آنگاه cos⁶x−sin⁶x=cos2x(1−sin²2x/4)=0.4(1−0.21)=0.4×0.79=0.316 که در گزینه‌های {0.84, 0.52, 0.504, 0.312} نیست. اگر رقم صورت سؤال 0.6 بود حاصل 0.6(1−0.64/4)=0.504 یعنی گزینهٔ ۳ (کلید بانک) می‌شد؛ پس رقم صورت سؤال (0.4 یا 0.6) مخدوش است و پاسخ قطعی نیست.",
+      "computation": "cos2x=0.4; cos^6-sin^6=0.4*(1-0.84/4)=0.316 not in options; if cos2x=0.6 -> 0.504 (option 3)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.48",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "برای حذف عامل (x−2) باید 4+2a+b=0 یعنی b=−2a−4 باشد. آنگاه حد (x³−8)(x²+ax+b)/(x²−4)² = (x²+2x+4)(x+a+2)/(x+2)² در x=2 برابر 3(a+4)/4 می‌شود. برابری با 3 می‌دهد a=0 و b=−4، پس a+b=−4 که در گزینه‌های {−10, 10, −8, 8} نیست. صورت سؤال در بانک هم ناقص («...») و با عبارت اصلاحی ثبت شده است.",
+      "computation": "b=-2a-4; limit=3(a+4)/4=3 -> a=0,b=-4; a+b=-4 not in {-10,10,-8,8}",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.49",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Asymptote - Wikipedia", "url": "https://en.wikipedia.org/wiki/Asymptote", "domain": "en.wikipedia.org", "conclusion_fa": "مجانب افقی حد تابع در ±∞ است و هر حد متناهی متفاوت یک مجانب افقی می‌سازد."},
+        {"title": "Asymptote -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Asymptote.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "مجانب را خطی می‌داند که فاصلهٔ نمودار از آن به صفر میل می‌کند."}
+      ],
+      "rationale_fa": "f'(x)=ln2·2^x/(1+2^x). وقتی x→−∞ مشتق به 0 و وقتی x→+∞ به ln2 میل می‌کند؛ مخرج همیشه مثبت است پس مجانب قائم ندارد. دو حد متناهی متفاوت یعنی دو مجانب افقی y=0 و y=ln2، پس گزینهٔ ۳.",
+      "computation": "f'=ln2*2^x/(1+2^x); lim_-inf=0, lim_+inf=ln2; no vertical asymptote; 2 asymptotes -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.50",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Separation of variables - Wikipedia", "url": "https://en.wikipedia.org/wiki/Separation_of_variables", "domain": "en.wikipedia.org", "conclusion_fa": "معادلهٔ دیفرانسیل جدایی‌پذیر با تفکیک متغیرها و انتگرال‌گیری دو طرف حل می‌شود."},
+        {"title": "Separable Differential Equation -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SeparableDifferentialEquation.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش حل معادلهٔ دیفرانسیل جدایی‌پذیر را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "شیب مماس همان dy/dx است: dy/dx=2y/(1−2x) که جدایی‌پذیر است و می‌دهد y(1−2x)=C. شرط f(0)=1 ثابت C=1 را می‌دهد؛ پس f(x)=1/(1−2x) و f(1/3)=1/(1−2/3)=3 یعنی گزینهٔ ۲.",
+      "computation": "dy/dx=2y/(1-2x) -> y(1-2x)=C; f(0)=1 -> C=1; f(1/3)=1/(1-2/3)=3 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.51",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Integration by substitution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integration_by_substitution", "domain": "en.wikipedia.org", "conclusion_fa": "تغییر متغیر t=√(x+1) با x=t²−1 و dx=2t dt انتگرال را به شکل ساده‌تری تبدیل می‌کند."},
+        {"title": "Integration -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Integration.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش‌های انتگرال‌گیری از جمله تغییر متغیر را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با t=√(x+1) داریم x=t²−1، dx=2t dt و حدود t از 2 تا 3. انتگرال به ∫₂³ 2t²/(t²−1) dt = ∫₂³ [2+2/(t²−1)] dt = [2t+ln|(t−1)/(t+1)|]₂³ = (6+ln(1/2))−(4+ln(1/3)) = 2+ln(3/2) یعنی گزینهٔ ۱.",
+      "computation": "t=sqrt(x+1); integral_2^3 2t^2/(t^2-1) dt = 2+ln(3/2) -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.52",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Improper integral - Wikipedia", "url": "https://en.wikipedia.org/wiki/Improper_integral", "domain": "en.wikipedia.org", "conclusion_fa": "انتگرال ناسره با حد انتگرال‌های معین تعریف می‌شود و همگرایی یا واگرایی آن از رفتار مقایسه‌ای در بی‌نهایت تعیین می‌شود."},
+        {"title": "Improper Integral -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ImproperIntegral.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "قضیهٔ مقایسه برای همگرایی و واگرایی انتگرال‌های ناسره را ارائه می‌کند."}
+      ],
+      "rationale_fa": "گزینهٔ ۱: چون sin²x ≤ 1، داریم 1/(x+sin²x) ≥ 1/(x+1) و انتگرال 1/(x+1) واگراست، پس این انتگرال هم واگراست. گزینهٔ ۲ مانند 1/x² (همگرا)، گزینهٔ ۳ مانند 2/x² (همگرا) و گزینهٔ ۴ با u=√x به 2·4^{−u} تبدیل می‌شود که انتگرالش همگراست. پس تنها گزینهٔ ۱ واگراست.",
+      "computation": "opt1 >= 1/(x+1) divergent; opt2 ~1/x^2; opt3 ~2/x^2; opt4 u=sqrt(x) -> 2*4^-u convergent",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.53",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Integral - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integral", "domain": "en.wikipedia.org", "conclusion_fa": "مساحت ناحیهٔ بین دو نمودار از انتگرال قدرمطلق اختلاف توابع بین نقاط تقاطع به‌دست می‌آید."},
+        {"title": "Definite Integral -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/DefiniteIntegral.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "انتگرال معین و تفسیر مساحت علامت‌دار آن را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "نقاط تقاطع x²=|x| در x=−1، 0 و 1 هستند. در [0,1] داریم x ≥ x²؛ با تقارن، مساحت = 2∫₀¹ (x−x²) dx = 2(1/2−1/3) = 2/6 = 1/3 یعنی گزینهٔ ۳، نه گزینهٔ نامزد ۴ (1/2).",
+      "computation": "intersections x=-1,0,1; area=2*integral_0^1 (x-x^2) dx=2*(1/2-1/3)=1/3 -> option 3 (candidate 4=1/2 wrong)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.54",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Harmonic mean - Wikipedia", "url": "https://en.wikipedia.org/wiki/Harmonic_mean", "domain": "en.wikipedia.org", "conclusion_fa": "میانگین هارمونیک برای داده‌های مثبت همیشه کوچک‌ترین میانگین فیثاغورسی است و میانگین هندسی میان هارمونیک و حسابی قرار می‌گیرد."},
+        {"title": "Harmonic Mean -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/HarmonicMean.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "رابطهٔ میانگین هارمونیک با میانگین‌های حسابی و هندسی و جایگاه آن را در میانگین‌های فیثاغورسی نشان می‌دهد."},
+        {"title": "Skewness - Wikipedia", "url": "https://en.wikipedia.org/wiki/Skewness", "domain": "en.wikipedia.org", "conclusion_fa": "چولگی منفی را با کشیدگی دُم چپ تعریف می‌کند و قاعدهٔ کتاب‌های درسی مد ≥ میانه ≥ میانگین را برای چولگی منفی توضیح می‌دهد."},
+        {"title": "Skewness -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Skewness.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "چولگی منفی یعنی دُم چپ (سمت مقادیر کوچک) برجسته‌تر از دُم راست است."}
+      ],
+      "rationale_fa": "برای داده‌های مثبت همیشه HM ≤ GM ≤ AM برقرار است؛ پس میانگین هارمونیک از دو میانگین دیگر بزرگ‌تر نیست. در چولگی منفی دُم چپ کشیده‌تر است و بر پایهٔ قاعدهٔ رایج کتاب‌های درسی مد بزرگ‌ترین شاخص مرکزی است (مد ≥ میانه ≥ میانگین)؛ این با جهت نابرابری میانگین‌ها هم‌سو است. بنابراین در میان چهار گزینه، میانگین هارمونیک کم‌ترین مقدار را دارد یعنی گزینهٔ ۱.",
+      "computation": "HM<=GM<=AM always; negative skew = longer left tail, mode is largest in textbook convention; min among options = harmonic mean -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.55",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Median - Wikipedia", "url": "https://en.wikipedia.org/wiki/Median", "domain": "en.wikipedia.org", "conclusion_fa": "میانه را مقدار جداکنندهٔ نیمهٔ بالا و پایین داده‌ها تعریف می‌کند و برای داده‌های طبقه‌بندی‌شده روش درون‌یابی متناسب با عرض طبقه را توضیح می‌دهد."},
+        {"title": "Median -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Median.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "میانه را آمارهٔ مرتبه‌ای میانهٔ نمونه و مقدار تقسیم‌کنندهٔ نمونه به دو نیمه تعریف می‌کند."}
+      ],
+      "rationale_fa": "حجم کل n=20 و جایگاه میانه n/2=10 است. فراوانی تجمعی 3، 8، 16 است پس طبقهٔ میانه 15-19 با کران واقعی پایین L=14.5، عرض w=5، فراوانی f=8 و فراوانی تجمعی پیشین cf=8 است. میانه = L + w(n/2−cf)/f = 14.5 + 5(10−8)/8 = 14.5+1.25 = 15.75 یعنی گزینهٔ ۴.",
+      "computation": "n=20, n/2=10; cf=3,8,16; median class 15-19: L=14.5,w=5,f=8,cf_before=8; 14.5+5*(10-8)/8=15.75 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.56",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "داریم σ_y=(1/4)σ_x پس Var(y)=Var(x)/16. از Var(X+Y)=Var(X)+Var(Y)+2Cov=8 نتیجه می‌شود Vx(1+1/16)+2(2/3)=8 پس Vx·17/16=20/3 و Vx=320/51≈6.2745. این مقدار در گزینه‌های {9.9, 8.25, 4.5, 3.75} نیست؛ گزینه‌ها یا ضریب سؤال مخدوش است.",
+      "computation": "Vy=Vx/16; Vx+Vy+2*(2/3)=8 -> Vx*(17/16)=20/3 -> Vx=320/51=6.2745 not in {9.9,8.25,4.5,3.75}",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.57",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "از P(A|B)=P(A∩B)/P(B) داریم P(A∩B)=(1/4)(1/3)=1/12. طبق دمورگان P(A'∪B')=1−P(A∩B)=11/12≈0.9167 که در گزینه‌های {21/20, 19/20, 7/8, 6/8} نیست (گزینهٔ 21/20 هم بزرگ‌تر از 1 و ناممکن است). پس صورت یا گزینه‌ها مخدوش‌اند.",
+      "computation": "P(A∩B)=1/4*1/3=1/12; P(A'∪B')=1-1/12=11/12=0.9167 not in {21/20,19/20,7/8,6/8}",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.58",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Variance - Wikipedia", "url": "https://en.wikipedia.org/wiki/Variance", "domain": "en.wikipedia.org", "conclusion_fa": "واریانس متغیر تصادفی برابر E[X²]−E[X]² است."},
+        {"title": "Variance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Variance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "واریانس را گشتاور مرکزی دوم یا اختلاف E[X²] و مربع میانگین تعریف می‌کند."}
+      ],
+      "rationale_fa": "E[X]=1(0.1)+2(0.15)+3(0.4)+4(0.35)=0.1+0.3+1.2+1.4=3 و E[X²]=1(0.1)+4(0.15)+9(0.4)+16(0.35)=0.1+0.6+3.6+5.6=9.9. پس Var=9.9−9=0.9 یعنی گزینهٔ ۴.",
+      "computation": "EX=3, EX^2=9.9, Var=9.9-9=0.9 -> option 4",
+      "expertReviewed": false
+    }
+  ]
+}

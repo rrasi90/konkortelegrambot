@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 7,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1396.50",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Multinomial distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Multinomial_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "احتمال توزیع چندجمله‌ای برابر ضریب چندجمله‌ای ضرب در توان‌های احتمال دسته‌هاست."},
+        {"title": "Multinomial Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/MultinomialDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول توزیع چندجمله‌ای را ارائه می‌کند."}
+      ],
+      "rationale_fa": "احتمال = 7!/(1!4!2!)×(0.3)×(0.2)^4×(0.5)^2 = 105×0.00012 = 0.0126 یعنی گزینهٔ ۱.",
+      "computation": "105*0.3*0.0016*0.25=0.0126",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.51",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Binomial distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Binomial_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "تقریب نرمال توزیع دوجمله‌ای با میانگین np و انحراف معیار √(np(1−p)) و تصحیح پیوستگی انجام می‌شود."},
+        {"title": "Normal Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NormalDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع توزیع تجمعی نرمال استاندارد و مقادیر Φ را ارائه می‌کند."}
+      ],
+      "rationale_fa": "میانگین 192×0.25 = 48 و انحراف معیار √(192×0.25×0.75) = 6 است. با تصحیح پیوستگی P(X<44) ≈ P(Z<43.5−48)/6 = Φ(−0.75) = 1−0.7734 = 0.2266 یعنی گزینهٔ ۱.",
+      "computation": "mu=48,sd=6,z=(43.5-48)/6=-0.75; 1-0.7734=0.2266",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.52",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Sample size determination - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sample_size_determination", "domain": "en.wikipedia.org", "conclusion_fa": "حجم نمونه برای برآورد میانگین برابر n=(zσ/E)² است."},
+        {"title": "Sample Size -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SampleSize.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول حجم نمونه بر اساس سطح اطمینان، انحراف معیار و حاشیهٔ خطا را ارائه می‌کند."}
+      ],
+      "rationale_fa": "n = (1.64×20/4)² = 8.2² = 67.24 است که به نزدیک‌ترین گزینه یعنی 67 (گزینهٔ ۲) گرد می‌شود.",
+      "computation": "(1.64*20/4)^2=67.24 -> option 67",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.53",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Spearman's rank correlation coefficient - Wikipedia", "url": "https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient", "domain": "en.wikipedia.org", "conclusion_fa": "r_s = 1 − 6Σd²/(n(n²−1)) برای داده‌های بدون رتبهٔ تکراری است."},
+        {"title": "Spearman Rank Correlation -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SpearmanRankCorrelation.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول ضریب همبستگی رتبه‌ای اسپیرمن را ارائه می‌کند."}
+      ],
+      "rationale_fa": "رتبه‌های X برابر [1,3,4,2,5] و رتبه‌های Y برابر [3,2,5,1,4] هستند؛ Σd² = 4+1+1+1+1 = 8 و n=5. پس r_s = 1 − 6×8/(5×24) = 0.6 یعنی گزینهٔ ۲.",
+      "computation": "ranks X [1,3,4,2,5], Y [3,2,5,1,4]; sum d^2=8; r_s=0.6",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.54",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "L'Hôpital's rule - Wikipedia", "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule", "domain": "en.wikipedia.org", "conclusion_fa": "حدهای نامعین صفر‌بر‌صفر با قاعدهٔ هوپیتال یا بسط تیلور محاسبه می‌شوند."},
+        {"title": "L'Hôpital's Rule -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/LHopitalsRule.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش محاسبهٔ حد کسرها با مشتق را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با x=1+t داریم 1/ln(1+t) − 1/t = (t−ln(1+t))/(t ln(1+t)). بسط ln(1+t)=t−t²/2+… صورت را t²/2 و مخرج را t² می‌دهد؛ حد = 1/2 یعنی گزینهٔ ۳.",
+      "computation": "limit(1/ln x - 1/(x-1),x,1)=1/2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.55",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Parametric equation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Parametric_equation", "domain": "en.wikipedia.org", "conclusion_fa": "مشتق اول و دوم y نسبت به x در منحنی پارامتری از مشتق‌های t و تقسیم بر dx/dt محاسبه می‌شود."},
+        {"title": "Parametric Equations -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ParametricEquations.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "مشتق‌گیری پارامتری و مشتق مرتبهٔ دوم را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "x=ln(t+1) و y=ln(t²−1) می‌دهد dy/dx = [2t/(t²−1)]/[1/(t+1)] = 2t/(t−1). سپس d²y/dx² = [d/dt(2t/(t−1))]/(1/(t+1)) = [−2/(t−1)²](t+1). در x=2ln2 داریم t=3 و مقدار برابر −2 یعنی گزینهٔ ۳.",
+      "computation": "t=3; d2y/dx2=-2/(t-1)^2*(t+1)=-2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.56",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Derivative - Wikipedia", "url": "https://en.wikipedia.org/wiki/Derivative", "domain": "en.wikipedia.org", "conclusion_fa": "تابع مشتق‌پذیر در بازه‌ای نزولی است اگر مشتق آن در آن بازه منفی باشد."},
+        {"title": "Derivative -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Derivative.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "مفهوم مشتق و رابطهٔ علامت آن با صعودی یا نزولی بودن تابع را ارائه می‌کند."}
+      ],
+      "rationale_fa": "f'(x)=2x ln x + x = x(2 ln x+1) است. روی دامنهٔ x>0 علامت f' با 2ln x+1 تعیین می‌شود و f'<0 وقتی ln x<−1/2 یعنی x<e^{−1/2}=1/√e است. پس بازهٔ نزولی (0, 1/√e) گزینهٔ ۱ است.",
+      "computation": "f'=x(2ln x+1)<0 -> 0<x<1/sqrt(e)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.57",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Limit of a function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Limit_of_a_function", "domain": "en.wikipedia.org", "conclusion_fa": "حد تابع دو متغیری در نقطه باید مستقل از مسیر باشد و اگر دو مسیر مقادیر متفاوت بدهند، حد وجود ندارد."},
+        {"title": "Limit -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Limit.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "مفهوم حد و شرط مستقل‌بودن از مسیر را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "در (1,−1) صورت و مخرج صفر می‌شوند. در مسیر y=−1 داریم (x−1)/((x−1)(x+1)) → 1/2، اما در مسیر x=1 داریم (1+y)/(1+y) = 1. چون دو مسیر مقادیر متفاوت می‌دهند، حد وجود ندارد یعنی گزینهٔ ۴.",
+      "computation": "path y=-1 -> 1/2; path x=1 -> 1; limit does not exist",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.58",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Hessian matrix - Wikipedia", "url": "https://en.wikipedia.org/wiki/Hessian_matrix", "domain": "en.wikipedia.org", "conclusion_fa": "طبقه‌بندی نقاط بحرانی با دترمینان هسین و علامت مشتق دوم انجام می‌شود: D<0 زینی، D>0 و z_xx>0 مینیمم و z_xx<0 ماکسیمم است."},
+        {"title": "Second Partial Derivative Test -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SecondPartialDerivativeTest.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "آزمون مشتق دوم برای طبقه‌بندی نقاط بحرانی توابع دو متغیری را ارائه می‌کند."}
+      ],
+      "rationale_fa": "z_x=3x²+y و z_y=x+3y²؛ نقاط بحرانی حقیقی (0,0) و (−1/3,−1/3) هستند. هسین z_xx=6x، z_yy=6y و z_xy=1 می‌دهد D=36xy−1. در (0,0) داریم D=−1<0 (زینی) و در (−1/3,−1/3) داریم D=3>0 و z_xx=−2<0 (ماکسیمم). پس گزینهٔ ۲ درست است، نه گزینهٔ نامزد ۳.",
+      "computation": "crit (0,0) saddle D=-1; (-1/3,-1/3) D=3,zxx=-2 maximum",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.59",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Differential of a function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Differential_of_a_function", "domain": "en.wikipedia.org", "conclusion_fa": "دیفرانسیل تابع تک‌متغیری dy=f'(x)dx تقریب خطی تغییر تابع است."},
+        {"title": "Differential -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Differential.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تعریف دیفرانسیل و رابطهٔ آن با مشتق را ارائه می‌کند."}
+      ],
+      "rationale_fa": "برای f(x)=arctan(√x) داریم f'(x)=1/((1+x)·2√x). در x=1 مقدار f'(1)=1/4 است و با dx=0.04 دیفرانسیل = (1/4)×0.04 = 0.01 یعنی گزینهٔ ۴.",
+      "computation": "f'(1)=1/4; dy=0.25*0.04=0.01",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.60",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Inverse function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Inverse_function", "domain": "en.wikipedia.org", "conclusion_fa": "تابع وارون با حل y=f(x) برای x و سپس جایگزینی متغیر به‌دست می‌آید و شاخهٔ مناسب با دامنه انتخاب می‌شود."},
+        {"title": "Inverse Function -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/InverseFunction.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش یافتن ضابطهٔ تابع وارون را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "از y=(x²−1)/(2x) داریم x²−2yx−1=0 پس x = y ± √(y²+1). چون x>0 باید شاخهٔ مثبت x = y+√(y²+1) انتخاب شود. با جایگذاری y=2x داریم f⁻¹(2x) = 2x+√(4x²+1) یعنی گزینهٔ ۲.",
+      "computation": "x=y+sqrt(y^2+1); f^-1(2x)=2x+sqrt(4x^2+1)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.61",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "تعادل از 2x+5 = −(1/2)(x−1)²+16 به x=√22−1 ≈ 3.6904 و y=2√22+3 ≈ 12.3808 می‌رسد. مازاد مصرف‌کننده = ∫₀^{x*} [تقاضا−قیمت تعادلی] dx = 28√22/3 − 203/6 ≈ 9.944 است که در گزینه‌های {4.5, 3, 3.5, 4} نیست؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "x*=sqrt22-1≈3.6904; y*=12.3808; CS=28sqrt22/3-203/6≈9.944",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.62",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Telescoping series - Wikipedia", "url": "https://en.wikipedia.org/wiki/Telescoping_series", "domain": "en.wikipedia.org", "conclusion_fa": "سری تلوسکوپی با تجزیهٔ جمله به تفاضل و حذف جمله‌های میانی جمع می‌شود."},
+        {"title": "Telescoping Sum -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/TelescopingSum.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش جمع سری‌های تلوسکوپی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "1/(n²+n) = 1/n − 1/(n+1) است. پس مجموع جزئی از 1 تا N برابر 1 − 1/(N+1) و حد آن در بی‌نهایت برابر 1 یعنی گزینهٔ ۴ است.",
+      "computation": "1/(n(n+1))=1/n-1/(n+1); sum=1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.63",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Integration by parts - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integration_by_parts", "domain": "en.wikipedia.org", "conclusion_fa": "انتگرال ln(1+x²) با جزء‌به‌جزء برابر x ln(1+x²) − 2x + 2 arctan x است."},
+        {"title": "Integration by Parts -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/IntegrationbyParts.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول انتگرال جزء‌به‌جزء را ارائه می‌کند."}
+      ],
+      "rationale_fa": "تابع زوج است، پس انتگرال = 2∫₀¹ ln(1+x²) dx = 2[x ln(1+x²) − 2x + 2 arctan x]₀¹ = 2(ln2 − 2 + π/2) = π − 4 + 2ln2 یعنی گزینهٔ ۳.",
+      "computation": "2*(ln2-2+pi/2)=pi-4+2ln2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.64",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "از سه معادله برای سازگاری باید دترمینان ماتریس افزودهٔ [[2,m,1],[m,1,5],[1,−2,6]] صفر باشد. این دترمینان برابر −6m²+3m+31 است و ریشه‌های آن m = (3±√753)/12 ≈ 2.537 و −2.037 هستند که در گزینه‌های {−9/4 و 2، −5/2 و 2، −9/4 و 5، −2/3 و 2} نیستند؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "det=-6m^2+3m+31=0 -> m≈2.5367,-2.0367",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.65",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "شرط AX=λX با X ناصفر یعنی λ مقدار ویژهٔ A=[[3,2],[2,1]] است. چندجمله‌ای مشخصه λ²−4λ−1 است و مقادیر ویژه 2±√5 ≈ 4.236 و −0.236 می‌شوند که در گزینه‌های {5 و 2، 3 و 2، 5 و 1، 3 و 1} نیستند؛ ماتریس یا گزینه‌ها مخدوش است.",
+      "computation": "det(A-λI)=λ^2-4λ-1=0 -> λ=2±sqrt5",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.46",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Pooled variance - Wikipedia", "url": "https://en.wikipedia.org/wiki/Pooled_variance", "domain": "en.wikipedia.org", "conclusion_fa": "واریانس ترکیب گروه‌ها از مجموع وزن‌دار واریانس درون‌گروهی و مجذور اختلاف میانگین‌ها محاسبه می‌شود."},
+        {"title": "Variance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Variance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول واریانس و ترکیب گشتاورها را ارائه می‌کند."}
+      ],
+      "rationale_fa": "میانگین کل = (15×20+10×25)/25 = 22 است. واریانس جامعهٔ کل = [15(9+(20−22)²)+10(4+(25−22)²)]/25 = [15×13+10×13]/25 = 13 یعنی گزینهٔ ۴.",
+      "computation": "mean=22; var=(15*(9+4)+10*(4+9))/25=13",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.47",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "فراوانی‌های تجمعی 12، 23، 38، 47 و 60 با n=60 است. با روش جایگاه n/4 داریم Q1=18.818، Q2=22.4 و Q3=26.333 و ضریب چولگی چارکی = (Q3+Q1−2Q2)/(Q3−Q1) = +0.0468؛ با روش (n+1)/4 مقدار +0.061 می‌شود. هر دو مثبت‌اند، اما گزینهٔ نامزد ۱ منفی (−0.045) است و گزینه‌های ۰/۰۵۴ و ۰/۰۶۵ هم دقیقاً با محاسبه نمی‌خوانند؛ روش چارک یا گزینه‌ها مخدوش است.",
+      "computation": "Q1=18.818,Q2=22.4,Q3=26.333; skew=+0.0468; (n+1)/4 -> +0.061",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.48",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "از V(X+Y)=V(X)+V(Y)+2Cov(X,Y) داریم Cov = (4.2−2.5−2)/2 = −0.15. پس V(2X−1/2Y) = 4(2.5)+1/4(2)+2(2)(−1/2)(−0.15) = 10+0.5+0.3 = 10.8 است که در گزینه‌های {9.95, 11.55, 8.75, 9.35} نیست؛ داده‌های سؤال یا گزینه‌ها مخدوش است.",
+      "computation": "cov=(4.2-4.5)/2=-0.15; var=4*2.5+0.25*2-2*cov=10.8",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.49",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Poisson distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Poisson_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "برای توزیع پواسون واریانس برابر λ است و P(X=k)=e^{−λ}λ^k/k!."},
+        {"title": "Poisson Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/PoissonDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع جرم احتمال پواسون و نسبت جمله‌ها را ارائه می‌کند."}
+      ],
+      "rationale_fa": "λ برابر واریانس یعنی 2.5 است و P(X=0)=0.08 داده شده. پس P(X=4) = P(X=0)×λ⁴/4! = 0.08×39.0625/24 = 0.130208 = 25/192 یعنی گزینهٔ ۴.",
+      "computation": "lambda=2.5; P4=0.08*2.5^4/24=25/192≈0.1302",
+      "expertReviewed": false
+    }
+  ]
+}

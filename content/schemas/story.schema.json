@@ -28,6 +28,8 @@
     "episode_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._:-]{1,127}$" },
     "version": { "type": "integer", "minimum": 1 },
     "course_id": { "type": "string", "minLength": 1 },
+    "lesson_profile_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "lesson_level": { "type": "string", "enum": ["foundation", "intermediate", "advanced"] },
     "title": { "type": "string", "minLength": 1 },
     "synopsis": { "type": "string" },
     "language": { "const": "fa" },

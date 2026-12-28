@@ -590,103 +590,110 @@ export const FlashcardStudyView: React.FC<{
         />
       </div>
 
-      {/* پروفایل سطح درس: پایه، متوسط، پیشرفته؛ ترتیب پیش‌فرض از پایه شروع می‌شود */}
-      <section className="ael-surface p-3" aria-label="پروفایل سطح درس">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h3 className="text-xs font-extrabold text-[var(--text)]">پروفایل سطح درس</h3>
-          <span className="text-[11px] text-[var(--text-3)]">
-            ترتیب پیش‌فرض: پایه، بعد متوسط، بعد پیشرفته
-          </span>
-        </div>
-        <div className="mt-2 grid grid-cols-2 gap-1.5 sm:grid-cols-4">
-          <button
-            type="button"
-            onClick={() => setLevelFilter('all')}
-            aria-pressed={levelFilter === 'all'}
-            className={`min-h-[44px] rounded-xl border px-2 text-xs font-bold tabular-nums cursor-pointer ${
-              levelFilter === 'all'
-                ? 'border-[var(--brand)] bg-[var(--brand)] text-[var(--brand-ink)]'
-                : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
-            }`}
-          >
-            همه ({toFaDigits(profileLevels.total)})
-          </button>
-          {LESSON_LEVEL_ORDER.map((level) => (
-            <button
-              key={level}
-              type="button"
-              onClick={() => setLevelFilter(level)}
-              aria-pressed={levelFilter === level}
-              disabled={profileLevels[level] === 0}
-              className={`min-h-[44px] rounded-xl border px-2 text-xs font-bold tabular-nums cursor-pointer disabled:opacity-40 ${
-                levelFilter === level
-                  ? 'border-[var(--brand)] bg-[var(--brand)] text-[var(--brand-ink)]'
-                  : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
-              }`}
-            >
-              {LESSON_LEVEL_LABELS_FA[level]} ({toFaDigits(profileLevels[level])})
-            </button>
-          ))}
-        </div>
-      </section>
-
-      {/* کنترل‌های فیلتر فشرده و خوانا */}
+      {/* تنظیمات جلسه: فیلترهای پیشرفته به‌صورت پیش‌فرض بسته */}
       <details className="ael-surface p-3">
         <summary className="flex min-h-[36px] cursor-pointer items-center justify-between gap-2 text-xs font-bold text-[var(--text-2)]">
           <span>
-            تنظیم دسته ({toFaDigits(deck.length)} کارت · {STUDY_MODES.find((item) => item.id === mode)?.label})
+            تنظیمات جلسه ({toFaDigits(deck.length)} کارت · {STUDY_MODES.find((item) => item.id === mode)?.label})
           </span>
           <ChevronDown className="h-4 w-4 shrink-0" aria-hidden="true" />
         </summary>
-        <div className="mt-3 space-y-2.5 border-t border-[var(--border)] pt-3">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-3)]">
-            <span>
-              {toFaDigits(ANKI_STUDY_CARDS.length)} از انکی · {toFaDigits(AUTHORED_STUDY_CARDS.length)} دستی
-            </span>
-            <span className="chip">
-              {toFaDigits(DECK_STATS.quarantinedImages)} تصویری قرنطینه
-            </span>
+        <div className="mt-3 space-y-3 border-t border-[var(--border)] pt-3">
+          {/* پروفایل سطح درس: پایه، متوسط، پیشرفته؛ ترتیب پیش‌فرض از پایه شروع می‌شود */}
+          <section className="space-y-2" aria-label="پروفایل سطح درس">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="text-xs font-extrabold text-[var(--text)]">پروفایل سطح درس</h3>
+              <span className="text-[11px] text-[var(--text-3)]">
+                ترتیب پیش‌فرض: پایه، بعد متوسط، بعد پیشرفته
+              </span>
+            </div>
+            <div className="grid grid-cols-2 gap-1.5 sm:grid-cols-4">
+              <button
+                type="button"
+                onClick={() => setLevelFilter('all')}
+                aria-pressed={levelFilter === 'all'}
+                className={`min-h-[44px] rounded-xl border px-2 text-xs font-bold tabular-nums cursor-pointer ${
+                  levelFilter === 'all'
+                    ? 'border-[var(--brand)] bg-[var(--brand)] text-[var(--brand-ink)]'
+                    : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
+                }`}
+              >
+                همه ({toFaDigits(profileLevels.total)})
+              </button>
+              {LESSON_LEVEL_ORDER.map((level) => (
+                <button
+                  key={level}
+                  type="button"
+                  onClick={() => setLevelFilter(level)}
+                  aria-pressed={levelFilter === level}
+                  disabled={profileLevels[level] === 0}
+                  className={`min-h-[44px] rounded-xl border px-2 text-xs font-bold tabular-nums cursor-pointer disabled:opacity-40 ${
+                    levelFilter === level
+                      ? 'border-[var(--brand)] bg-[var(--brand)] text-[var(--brand-ink)]'
+                      : 'border-[var(--card-outline)] bg-[var(--paper)] text-[var(--text-2)]'
+                  }`}
+                >
+                  {LESSON_LEVEL_LABELS_FA[level]} ({toFaDigits(profileLevels[level])})
+                </button>
+              ))}
+            </div>
+          </section>
+          <div className="space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--text-3)]">
+              <span>
+                {toFaDigits(ANKI_STUDY_CARDS.length)} از انکی · {toFaDigits(AUTHORED_STUDY_CARDS.length)} دستی
+              </span>
+              <span className="chip">
+                {toFaDigits(DECK_STATS.quarantinedImages)} تصویری قرنطینه
+              </span>
+            </div>
+            <div className="grid grid-cols-3 gap-2">
+              <GlassSelect
+                label="درس"
+                size="sm"
+                value={selectedCourse}
+                options={[
+                  { value: 'all', label: 'همه' },
+                  ...courseOptions.map((course) => ({ value: course.id, label: course.title })),
+                ]}
+                onValueChange={(val) => setSelectedCourse(val)}
+              />
+              <GlassSelect
+                label="لایه"
+                size="sm"
+                value={layerFilter}
+                options={[
+                  { value: 'all', label: 'همه' },
+                  { value: 'L1', label: 'L1' },
+                  { value: 'L2', label: 'L2' },
+                  { value: 'L3', label: 'L3' },
+                ]}
+                onValueChange={(val) => setLayerFilter(val as 'all' | CardLayer)}
+              />
+              <GlassSelect
+                label="حالت"
+                size="sm"
+                value={mode}
+                options={STUDY_MODES.map((item) => ({
+                  value: item.id,
+                  label: item.label,
+                  group: item.group === 'main' ? 'حالت‌های اصلی' : 'بیشتر',
+                }))}
+                onValueChange={(val) => setMode(val as SessionMode)}
+              />
+            </div>
+            <p className="text-xs leading-5 text-[var(--text-3)]">
+              {STUDY_MODES.find((item) => item.id === mode)?.hint}
+            </p>
           </div>
-          <div className="grid grid-cols-3 gap-2">
-            <GlassSelect
-              label="درس"
-              size="sm"
-              value={selectedCourse}
-              options={[
-                { value: 'all', label: 'همه' },
-                ...courseOptions.map((course) => ({ value: course.id, label: course.title })),
-              ]}
-              onValueChange={(val) => setSelectedCourse(val)}
-            />
-            <GlassSelect
-              label="لایه"
-              size="sm"
-              value={layerFilter}
-              options={[
-                { value: 'all', label: 'همه' },
-                { value: 'L1', label: 'L1' },
-                { value: 'L2', label: 'L2' },
-                { value: 'L3', label: 'L3' },
-              ]}
-              onValueChange={(val) => setLayerFilter(val as 'all' | CardLayer)}
-            />
-            <GlassSelect
-              label="حالت"
-              size="sm"
-              value={mode}
-              options={STUDY_MODES.map((item) => ({
-                value: item.id,
-                label: item.label,
-                group: item.group === 'main' ? 'حالت‌های اصلی' : 'بیشتر',
-              }))}
-              onValueChange={(val) => setMode(val as SessionMode)}
-            />
-          </div>
-          <p className="text-xs leading-5 text-[var(--text-3)]">
-            {STUDY_MODES.find((item) => item.id === mode)?.hint}
-          </p>
         </div>
       </details>
+
+      {ratedCount === 0 && (
+        <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-xs leading-6 text-[var(--text-2)]">
+          راهنمای امتیاز: اگر یادت نیامد «دوباره»، اگر سخت بود «سخت»، اگر درست یادت آمد «خوب» و اگر خیلی آسان بود «آسان» بزن.
+        </p>
+      )}
 
       {/* ردیف وضعیت گام + چیپ رنگ درس */}
       <div className="flex items-center justify-between gap-2 text-xs text-[var(--text-2)]">

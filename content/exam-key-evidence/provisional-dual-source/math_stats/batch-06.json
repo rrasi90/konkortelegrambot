@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 6,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1395.50",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Hypergeometric distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hypergeometric_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال انتخاب x موفق از K موفق در نمونهٔ nتایی بدون جایگزینی از N عضو برابر C(K,x)C(N−K,n−x)/C(N,n) است."
+        },
+        {
+          "title": "Hypergeometric Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/HypergeometricDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول توزیع فوق‌هندسی را برای نمونه‌گیری بدون جایگزینی ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "از 9 کالا 6 سالم و 3 معیوب است و نمونه 4تایی بدون جایگزینی برداشته می‌شود. تعداد حالت‌های مطلوب 3 سالم و 1 معیوب برابر C(6,3)×C(3,1) = 20×3 = 60 و کل حالت‌ها C(9,4) = 126 است. احتمال = 60/126 = 10/21 یعنی گزینهٔ ۲.",
+      "computation": "C(6,3)*C(3,1)/C(9,4)=60/126=10/21",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.51",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Inclusion–exclusion principle - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای دو پیشامد P(A∪B) = P(A)+P(B)−P(A∩B) است."
+        },
+        {
+          "title": "Probability -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Probability.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قواعد جمع احتمال پیشامدها و احتمال اجتماع را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "P(A)=0.75 و P(B)=0.60 و P(A∩B)=0.45 است. طبق اصل شمول و عدم شمول P(A∪B) = 0.75+0.60−0.45 = 0.90 یعنی 90 درصد که گزینهٔ ۱ است.",
+      "computation": "0.75+0.60-0.45=0.90",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.52",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "کوواریانس برابر E[XY]−E[X]E[Y] است و از جدول احتمال توأم با حاشیه‌ای‌ها محاسبه می‌شود."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول گشتاوری کوواریانس را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "جمع احتمال‌ها 1 است. حاشیه‌ای X برابر 0.5 و 0.5، حاشیه‌ای Y برابر 0.5، 0.3 و 0.2 می‌شود؛ E[X]=4، E[Y]=1.9 و E[XY]=6.9 است. پس Cov = 6.9−7.6 = −0.7 می‌شود که در گزینه‌های {−0.6, 0.6, −0.8, 0.7} نیست. گزینهٔ نامزد 4 فقط قدر مطلق 0.7 را با علامت مثبت دارد؛ جدول یا گزینه‌ها مخدوش است.",
+      "computation": "E[X]=4,E[Y]=1.9,E[XY]=6.9; cov=-7/10=-0.7",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.53",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Probability density function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Probability_density_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع چگالی باید روی دامنه انتگرال 1 داشته باشد و احتمال بازه از انتگرال چگالی روی آن بازه به‌دست می‌آید."
+        },
+        {
+          "title": "Probability Density Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "شرط نرمال‌بودن تابع چگالی و محاسبهٔ احتمال روی بازه را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "شرط نرمال‌بودن: ∫₂^∞ k/x³ dx = k/8 = 1 پس k=8. آنگاه P(X>3) = ∫₃^∞ 8/x³ dx = 8×(1/18) = 4/9 یعنی گزینهٔ ۴، نه گزینهٔ نامزد ۲ (5/36).",
+      "computation": "k/8=1 -> k=8; P(X>3)=8/(2*9)=4/9",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.54",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Floor and ceiling functions - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Floor_and_ceiling_functions",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع کف [t] بزرگ‌ترین عدد صحیح کوچک‌تر یا مساوی t است و [t]=0 دقیقاً برای 0≤t<1 برقرار است."
+        },
+        {
+          "title": "Floor Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/FloorFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تابع کف و بازه‌های مقدار صفر آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "برای f(x)=[2/x] شرط برابر صفر بودن [2/x] این است که 0≤2/x<1. برای x>0 این شرط به x>2 تبدیل می‌شود؛ برای x<0 مقدار 2/x منفی است و کف آن منفی می‌شود. پس بازهٔ (2,+∞) گزینهٔ ۳ است.",
+      "computation": "0<=2/x<1 -> x>2; interval (2,+inf)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.55",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "L'Hôpital's rule - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/L%27H%C3%B4pital%27s_rule",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای حدهای نامعین 1^∞ می‌توان از لگاریتم‌گیری و قاعدهٔ هوپیتال یا بسط تیلور استفاده کرد."
+        },
+        {
+          "title": "L'Hôpital's Rule -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LHopitalsRule.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "روش محاسبهٔ حدها با مشتق و اشکال نامعین را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "پایه برابر (1−tan x)/cos²x است که بسط آن حول صفر 1−x+x²−… می‌شود. پس لگاریتم عبارت برابر (1/x)ln(1−x+…) → −1 است و حد = e^{−1} = 1/e یعنی گزینهٔ ۱.",
+      "computation": "base=1-x+x^2+...; ln(base)/x -> -1; limit=e^-1=1/e",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.56",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Complement (set theory) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Complement_(set_theory)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قوانین دمرگان می‌گویند (A∪B')' = A'∩B و A−B = A∩B'؛ برای مجموعه‌های جدا از هم این ساده می‌شود."
+        },
+        {
+          "title": "Set Difference -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SetDifference.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تفاضل مجموعه‌ای را اعضای یک مجموعه که در دیگری نیستند تعریف می‌کند."
+        }
+      ],
+      "rationale_fa": "چون A و B جدا از هم‌اند (A∩B=∅)، داریم (A∪B')' = A'∩B = B و A−B = A∩B' = A. اجتماع این دو برابر A∪B یعنی گزینهٔ ۴ است.",
+      "computation": "(A∪B')'=A'∩B=B; A-B=A; union=A∪B",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.57",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Parametric equation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Parametric_equation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق y نسبت به x در منحنی پارامتری dy/dx = (dy/dt)/(dx/dt) است و شیب خط قائم منفی وارون آن است."
+        },
+        {
+          "title": "Parametric Equations -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ParametricEquations.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "نمایش پارامتری منحنی و محاسبهٔ مشتق و خط مماس و قائم را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "با x=t²−4t+5 و y=−t²+2t+1، نقطهٔ (2,1) روی منحنی نیست: x=2 در t=1 یا 3 رخ می‌دهد که y به‌ترتیب 2 و −2 است، و y=1 در t=0 یا 2 رخ می‌دهد که x به‌ترتیب 5 و 1 است. اگر نقطهٔ درست (2,−2) در t=3 باشد، شیب مماس −2 و شیب قائم 1/2 (گزینهٔ ۲) می‌شود؛ صورت سؤال مخدوش است.",
+      "computation": "t=1 -> (2,2); t=3 -> (2,-2); t=0 -> (5,1); t=2 -> (1,1); no t gives (2,1)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.58",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Integral - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Integral",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مساحت زیر نمودار تابع مثبت با انتگرال معین محاسبه می‌شود و انتگرال 1/((x−a)²+1) برابر arctan(x−a) است."
+        },
+        {
+          "title": "Integration -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Integration.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "روش‌های انتگرال‌گیری و محاسبهٔ انتگرال معین را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "مخرج را کامل می‌کنیم: x²−2x+2 = (x−1)²+1. پس مساحت = ∫₀² dx/((x−1)²+1) = [arctan(x−1)]₀² = π/4 − (−π/4) = π/2 یعنی گزینهٔ ۲.",
+      "computation": "integral(1/((x-1)^2+1),x,0,2)=arctan(1)-arctan(-1)=pi/2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.59",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Permutation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Permutation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "شمارش ترتیب‌های انتخابی از چندمجموعه با در نظر گرفتن تکرار حروف و تقسیم بر فاکتوریل تکرارها انجام می‌شود."
+        },
+        {
+          "title": "Permutation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Permutation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "جایگشت‌ها و جایگشت‌های چندمجموعه‌ای را تعریف می‌کند."
+        }
+      ],
+      "rationale_fa": "حروف WHENCE عبارت‌اند از W، H، E، N، C و E تکراری. تعداد رمزهای سه‌حرفی: بدون E برابر P(4,3)=24؛ با یک E برابر 3×P(4,2)=36؛ با دو E برابر C(3,2)×4=12. مجموع = 24+36+12 = 72 یعنی گزینهٔ ۴ (شمارش مستقیم همهٔ ترتیب‌های سه‌تایی نیز 72 می‌دهد).",
+      "computation": "24+36+12=72; brute force unique 3-permutations=72",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.60",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Limit of a sequence - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Limit_of_a_sequence",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حد دنباله‌های گویا از مقایسهٔ درجهٔ صورت و مخرج و حد مجموع جمله‌های ساده محاسبه می‌شود."
+        },
+        {
+          "title": "Limit -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Limit.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مفهوم حد و روش‌های محاسبهٔ حد در بی‌نهایت را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "مجموع اعداد فرد اول S_n = 1+3+…+(2n−1) = n² است. پس حد n²/(2n²+3n) در بی‌نهایت برابر ضریب نسبت جمله‌های پیشرو یعنی 1/2 است؛ گزینهٔ ۱.",
+      "computation": "Sn=n^2; lim n^2/(2n^2+3n)=1/2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.61",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Inverse hyperbolic functions - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inverse_hyperbolic_functions",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع cosh x برای x≥0 وارون‌پذیر است و arccosh y = ln(y+√(y²−1)) برای y≥1."
+        },
+        {
+          "title": "Inverse Hyperbolic Functions -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/InverseHyperbolicFunctions.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول لگاریتمی تابع وارون کسینوس هیپربولیک را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "تابع (1/2)(e^x+e^{−x}) = cosh x روی x≥0 اکیداً صعودی و وارون‌پذیر است. حل y=(u+1/u)/2 با u=e^x می‌دهد u = y ± √(y²−1)؛ چون x≥0 باید u≥1 باشد پس u = y+√(y²−1) و x = ln(y+√(y²−1)) یعنی گزینهٔ ۲.",
+      "computation": "cosh x=(e^x+e^-x)/2; inverse ln(y+sqrt(y^2-1))",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.62",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Implicit function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Implicit_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق تابع پنهان z(x,y) از رابطهٔ F(x,y,z)=0 برابر z_y = −F_y/F_z است."
+        },
+        {
+          "title": "Implicit Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ImplicitFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قضیهٔ تابع پنهان و محاسبهٔ مشتق‌های جزئی آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "نقطهٔ (3,1,−2) در رابطهٔ z³ = 3x/y + ln(x−2y) صدق نمی‌کند: سمت چپ −8 و سمت راست 9 است. حتی با مشتق‌گیری پنهان از همین رابطه 3z² z_y = −3x/y² − 2/(x−2y) و در این نقطه z_y = −11/12 می‌شود که در گزینه‌های {5/3, −5/12, 7/6, −11/6} نیست؛ صورت سؤال یا گزینه‌ها مخدوش است.",
+      "computation": "F(3,1,-2)=z^3-3x/y-ln(x-2y)=-8-9=-17; z_y=-11/12",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.63",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Differential of a function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Differential_of_a_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دیفرانسیل کامل تابع دو متغیری dz = z_x dx + z_y dy است."
+        },
+        {
+          "title": "Total Differential -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/TotalDifferential.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف دیفرانسیل کل و کاربرد آن در تقریب خطی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "برای z = xy²+x²y مشتق‌های جزئی z_x = y²+2xy و z_y = 2xy+x² هستند. در (2,−1) داریم z_x = 1−4 = −3 و z_y = −4+4 = 0. پس dz = −3(0.01)+0(0.02) = −0.03 است که در گزینه‌های {0.09, 0.12, 0.15, 0.08} نیست؛ داده‌های سؤال یا گزینه‌ها مخدوش است.",
+      "computation": "z_x=-3,z_y=0 at(2,-1); dz=-3*0.01=-0.03",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.64",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "System of linear equations - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/System_of_linear_equations",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دستگاه همگن جواب غیرصفر دارد اگر و تنها اگر دترمینان ماتریس ضرایب صفر باشد."
+        },
+        {
+          "title": "Determinant -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Determinant.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "دترمینان ماتریس و شرط تکین‌بودن آن را تعریف می‌کند."
+        }
+      ],
+      "rationale_fa": "دترمینان ماتریس ضرایب [[2,−3,1],[1,2,−2],[5,3,a]] برابر 7a+35 است. شرط جواب غیرصفر 7a+35=0 یعنی a=−5 است که در گزینه‌های {4, 6, −8, 7} نیست؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "det=7a+35; a=-5 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.65",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Matrix multiplication - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Matrix_multiplication",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضرب بردار سطری در ماتریس و سپس در بردار ستونی با ضرب درایه‌های متناظر و جمع انجام می‌شود."
+        },
+        {
+          "title": "Matrix Multiplication -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MatrixMultiplication.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قاعدهٔ ضرب ماتریس‌ها و بردارها را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "حاصل ضرب سطر [1,2,3] در ماتریس سه‌در‌دو برابر [8,8] است. سپس [8,8]·[x−2; x+2] = 8(x−2)+8(x+2) = 16x می‌شود. معادلهٔ 16x = −6 به x = −3/8 می‌رسد که در گزینه‌های {1,2,3,4} نیست؛ عدد سمت راست یا ماتریس مخدوش است.",
+      "computation": "[1,2,3]*M=[8,8]; [8,8]*[x-2;x+2]=16x; 16x=-6 -> x=-3/8",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.46",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Mode (statistics) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مد در داده‌های دسته‌بندی‌شده با فرمول L+(d1/(d1+d2))w و از فراوانی طبقهٔ مد و همسایه‌ها محاسبه می‌شود."
+        },
+        {
+          "title": "Mode -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Mode.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مد را مقدار بیشینه‌فراوانی و تعمیم آن برای داده‌های دسته‌بندی‌شده معرفی می‌کند."
+        }
+      ],
+      "rationale_fa": "فراوانی‌های طبقات از تفاضل فراوانی تجمعی برابر 5، 10، 15، 13 و 7 با n=50 است. طبقهٔ مد 23-26 با فراوانی 15 است؛ d1=15−10=5، d2=15−13=2 و w=3. مد = 23 + (5/7)×3 = 23+2.1429 = 25.14 یعنی گزینهٔ ۳.",
+      "computation": "mode=23+(15-10)/((15-10)+(15-13))*3=25.142857",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.47",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Harmonic mean - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harmonic_mean",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "سرعت متوسط برای قطعه‌های مسیر با سرعت‌های متفاوت برابر مساحت کل تقسیم بر مجموع زمان‌ها و معادل میانگین موزون با وزن مسافت است."
+        },
+        {
+          "title": "Harmonic Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/HarmonicMean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانگین همساز و کاربرد آن در متوسط سرعت را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "مسافت کل را 1 می‌گیریم. زمان‌ها برابر 1/3÷60 = 1/180، 1/2÷75 = 1/150 و 1/6÷100 = 1/600 ساعت‌اند که مجموع آن 25/1800 = 1/72 ساعت است. پس سرعت متوسط = 1 ÷ (1/72) = 72 کیلومتر بر ساعت یعنی گزینهٔ ۲.",
+      "computation": "t=1/3/60+1/2/75+1/6/100=1/72; avg=72",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.48",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Quartile - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Quartile",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "چارک‌ها از فراوانی تجمعی و درون‌یابی خطی در طبقهٔ متناظر به‌دست می‌آیند و انحراف چارکی برابر (Q3−Q1)/2 است."
+        },
+        {
+          "title": "Quartile -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Quartile.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چارک‌ها را نقاط تقسیم داده و مبنای انحراف چارکی معرفی می‌کند."
+        }
+      ],
+      "rationale_fa": "فراوانی‌های تجمعی 5، 12، 27، 46، 56 با n=56 است. جایگاه Q1 = 14 در طبقهٔ 13-15 و جایگاه Q3 = 42 در طبقهٔ 15-17 قرار دارد: Q1 = 13+(14−12)/15×2 = 13.267 و Q3 = 15+(42−27)/19×2 = 16.579. انحراف چارکی = (16.579−13.267)/2 = 1.656 ≈ 1.66 یعنی گزینهٔ ۳.",
+      "computation": "Q1=13.2667; Q3=16.5789; QD=1.6561",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1396.49",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس تابعی از متغیرهای تصادفی از توزیع حاصل با E[W²]−E[W]² محاسبه می‌شود."
+        },
+        {
+          "title": "Variance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Variance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول واریانس و خواص آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "برای W=X−2Y مقادیر −7، −5، −3 و −1 با احتمال‌های 0.25، 0.15، 0.5 و 0.1 به‌دست می‌آید. E[W]=−4.1 و E[W²]=20.6، پس Var(W)=20.6−16.81=3.79 است که در گزینه‌های {7, 8, 9, 10} نیست؛ جدول یا گزینه‌ها مخدوش است.",
+      "computation": "W dist {-7:0.25,-5:0.15,-3:0.5,-1:0.1}; E=-4.1; E2=20.6; Var=3.79",
+      "expertReviewed": false
+    }
+  ]
+}

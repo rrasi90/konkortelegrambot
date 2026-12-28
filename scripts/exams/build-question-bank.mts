@@ -8,6 +8,7 @@ import { writeFile, mkdir } from 'node:fs/promises';
 import { INITIAL_QUESTION_BANK } from '../../src/data/konkorData';
 import { YEARLY_KONKOR_QUESTIONS, YEARLY_KONKOR_BOOKLETS } from '../../src/data/yearlyKonkorExams';
 import { CLIENT_BANK_ANSWER_KEY_BY_ID } from '../../apps/worker/src/data/client-bank-keys.server';
+import { APPROVED_LESSON_LEVEL_BY_QUESTION_ID } from '../../src/data/lessonProfileLevels.generated';
 
 type Tier = 'official_traced_phd' | 'official_traced_arshad' | 'quarantine';
 
@@ -105,6 +106,7 @@ for (const q of unique) {
       ? { correctOption: key.correctOption, explanation: key.explanation, trapNote: key.trapNote }
       : {}),
     expectedTimeMs: q.expectedTimeMs ?? null,
+    lessonLevel: APPROVED_LESSON_LEVEL_BY_QUESTION_ID[q.id] ?? null,
     difficulty: 'unclassified',
     cognitiveLevel: 'unclassified',
     questionType: tier === 'quarantine' ? 'quarantined_unverified' : 'official_traced',

@@ -783,6 +783,12 @@ function buildDossiers(included, byQuestion) {
 
 function buildFlashcards() {
   const layerForType = (type) => (type === 'term' || type === 'formula' ? 'L1' : 'L2');
+  const levelForDifficulty = (difficulty) => {
+    if (difficulty === 'basic') return 'foundation';
+    if (difficulty === 'intermediate') return 'intermediate';
+    if (difficulty === 'advanced') return 'advanced';
+    return null;
+  };
   const counters = new Map();
   const cards = [];
   const skipped = [];
@@ -808,6 +814,8 @@ function buildFlashcards() {
       course_id: meta.course_id,
       topic_id: topicId,
       layer: layerForType(card.type),
+      difficulty: card.difficulty ?? null,
+      lesson_level: levelForDifficulty(card.difficulty),
       front: card.front,
       back: card.back,
       tags: Array.isArray(card.tags) ? card.tags : [],
@@ -833,6 +841,8 @@ function buildFlashcards() {
       course_id: meta.course_id,
       topic_id: topicId,
       layer: item.layer,
+      difficulty: null,
+      lesson_level: null,
       front: item.front,
       back: item.back,
       tags: Array.isArray(item.tags) ? item.tags : [],

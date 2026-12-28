@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "record_id": "ael.pr102-concept-research.20261227",
+  "policy": "derived_concept_research_not_official",
+  "method_note_fa": "مطابق دستور مالک، فقط دربارهٔ مفهوم علمی/دستوری/واژگانی هر سؤال در منابع مرجع عمومی پژوهش شده و هیچ جست‌وجویی برای سؤال یا کلید کنکور انجام نشده است. هیچ ردیفی برچسب official ندارد.",
+  "source_booklets": {
+    "phd_2107_1395_104D": {
+      "total_questions": 75,
+      "researched_in_batch": 3
+    },
+    "phd_english_1398_1400_1401": {
+      "total_questions": 90,
+      "researched_in_batch": 7
+    }
+  },
+  "entries": [
+    {
+      "booklet": "phd_2107_1395_104D",
+      "question_number": 2,
+      "section_fa": "روش تحقیق و آمار",
+      "status": "derived_verified",
+      "derived_option_1based": 3,
+      "derived_option_text": "قیاسی",
+      "concept_summary_fa": "در استدلال قیاسی (deductive)، نتیجه یا گزارهٔ پژوهش به‌صورت منطقی از نظریه‌ها و مقدمات کلان‌تر استخراج می‌شود.",
+      "reference_url": "https://en.wikipedia.org/wiki/Deductive_reasoning",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_2107_1395_104D",
+      "question_number": 4,
+      "section_fa": "روش تحقیق و آمار",
+      "status": "derived_verified",
+      "derived_option_1based": 4,
+      "derived_option_text": "مانعیت و جامعیت",
+      "concept_summary_fa": "اصل امساک (parsimony / تیغ اوکام) بیان می‌کند در قدرت تبیین برابر، مدلی که از متغیرها و فرض‌های کمتری استفاده کند ارجح است؛ در فارسی مدیریت، این ویژگی در کتاب‌های روش تحقیق با عنوان «امساک / مانعیت و جامعیت» شناخته می‌شود.",
+      "reference_url": "https://en.wikipedia.org/wiki/Occam%27s_razor",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_2107_1395_104D",
+      "question_number": 5,
+      "section_fa": "روش تحقیق و آمار",
+      "status": "derived_verified",
+      "derived_option_1based": 2,
+      "derived_option_text": "نسبتی > فاصله‌ای > رتبه‌ای > اسمی",
+      "concept_summary_fa": "بر پایهٔ رده‌بندی استیونز (۱۹۴۶)، سلسله‌مراتب قدرت اطلاعاتی مقیاس‌های اندازه‌گیری از قوی‌ترین به ضعیف‌ترین عبارت است از: نسبتی (ratio)، فاصله‌ای (interval)، رتبه‌ای (ordinal) و اسمی (nominal).",
+      "reference_url": "https://en.wikipedia.org/wiki/Level_of_measurement",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_english_1398_801C",
+      "question_number": 1,
+      "section_fa": "Grammar",
+      "status": "derived_verified",
+      "derived_option_1based": 4,
+      "derived_option_text": "shopping",
+      "concept_summary_fa": "در بند قیدی زمانِ کوتاه‌شده پس از When با فاعل مشترک و معنای معلوم، از وجه وصفی حال (V-ing) استفاده می‌شود.",
+      "reference_url": "https://en.wikipedia.org/wiki/Participle",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_english_1398_801C",
+      "question_number": 5,
+      "section_fa": "Grammar",
+      "status": "derived_verified",
+      "derived_option_1based": 2,
+      "derived_option_text": "the better able he is",
+      "concept_summary_fa": "در ساختار مقایسه‌ای دوگانه (the + comparative ... , the + comparative ...) هر دو بخش باید با حرف تعریف معین the آغاز شوند.",
+      "reference_url": "https://en.wikipedia.org/wiki/Comparison_(grammar)",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_english_1398_801C",
+      "question_number": 7,
+      "section_fa": "Grammar",
+      "status": "derived_verified",
+      "derived_option_1based": 3,
+      "derived_option_text": "5.3 percent of the time",
+      "concept_summary_fa": "واژهٔ percent همراه عدد صورت جمع (percents) نمی‌گیرد و ترکیب استاندارد «percent of the time» است.",
+      "reference_url": "https://en.wiktionary.org/wiki/percent",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_english_1398_801C",
+      "question_number": 8,
+      "section_fa": "Grammar",
+      "status": "derived_verified",
+      "derived_option_1based": 4,
+      "derived_option_text": "comfort and love",
+      "concept_summary_fa": "رعایت موازنهٔ دستوری (parallelism) در فهرست اسمی «your time, patience, ...» نیازمند هم‌ساخت‌بودن موارد پایانی به‌صورت اسم است.",
+      "reference_url": "https://en.wikipedia.org/wiki/Parallelism_(grammar)",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_english_1398_801C",
+      "question_number": 9,
+      "section_fa": "Vocabulary",
+      "status": "derived_verified",
+      "derived_option_1based": 1,
+      "derived_option_text": "eschew",
+      "concept_summary_fa": "فعل رسمی eschew به معنای پرهیزکردن و دوری‌گزیدن است و هم‌نشینی معنایی و جناس گفتاری با chew دارد.",
+      "reference_url": "https://en.wiktionary.org/wiki/eschew",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_english_1398_801C",
+      "question_number": 10,
+      "section_fa": "Vocabulary",
+      "status": "derived_verified",
+      "derived_option_1based": 2,
+      "derived_option_text": "inauguration",
+      "concept_summary_fa": "واژهٔ inauguration به معنای مراسم تحلیف و آغاز رسمی دورهٔ مسئولیت یک مقام مانند فرماندار است.",
+      "reference_url": "https://en.wiktionary.org/wiki/inauguration",
+      "retrieved_at": "2026-12-27"
+    },
+    {
+      "booklet": "phd_english_1398_801C",
+      "question_number": 11,
+      "section_fa": "Vocabulary",
+      "status": "derived_verified",
+      "derived_option_1based": 4,
+      "derived_option_text": "encompasses",
+      "concept_summary_fa": "فعل encompass به معنای دربرگرفتن و شامل‌شدن عناصر و سبک‌های گوناگون است.",
+      "reference_url": "https://en.wiktionary.org/wiki/encompass",
+      "retrieved_at": "2026-12-27"
+    }
+  ],
+  "remaining_questions_count": 155,
+  "note_on_remaining_fa": "این فایل نخستین بستهٔ مستندشده با منابع مرجع مفهومی (۱۰ سؤال از ۱۶۵ سؤال) است. در این محیط ابزار web_search در دسترس نبود (exa_unavailable) و web_read به سقف بودجه برخورد کرد؛ بنابراین پژوهش از طریق webfetch مستقیم روی صفحات مرجع معتبر (Wikipedia و Wiktionary) انجام شد."
+}

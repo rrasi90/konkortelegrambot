@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import type { StudyCard } from '../../data/flashcardDeck';
 import {
   LESSON_LEVEL_LABELS_FA,
@@ -165,6 +167,63 @@ describe('ترتیب سطح در صف فلش‌کارت', () => {
     });
     expect(queue.cards.map((item) => item.id)).toEqual(['mid']);
     expect(queue.total).toBe(1);
+  });
+});
+
+describe('پوشش رجیستری پروفایل و دفتر شواهد سطح', () => {
+  it('رجیستری همهٔ درس‌های تاکسونومی و گردشگری را یک بار پوشش می‌دهد', () => {
+    const registry = JSON.parse(
+      readFileSync(join(process.cwd(), 'content/lesson-profiles/lesson-profiles.json'), 'utf8'),
+    );
+    expect(registry.schema_version).toBe('ael.lesson-profiles.v2');
+    expect(registry.total_profiles).toBe(registry.profiles.length);
+
+    const mapped: string[] = registry.profiles.flatMap((p: any) => p.pipeline_course_ids);
+    expect(new Set(mapped).size).toBe(mapped.length);
+
+    const allTaxonomy = JSON.parse(
+      readFileSync(
+        join(process.cwd(), 'content/exam-import-staging/all-courses-20261224/stage1/taxonomy.json'),
+        'utf8',
+      ),
+    );
+    const tourismTaxonomy = JSON.parse(
+      readFileSync(
+        join(process.cwd(), 'content/exam-import-staging/phd-tourism-2170-20261220/stage1/taxonomy.json'),
+        'utf8',
+      ),
+    );
+    const expected = [
+      ...allTaxonomy.courses.map((c: any) => c.course_id),
+      ...tourismTaxonomy.courses.map((c: any) => c.course_id),
+    ];
+    expect(expected.length).toBe(23);
+    expect([...mapped].sort()).toEqual([...expected].sort());
+
+    const publishing = registry.profiles.find((p: any) => p.profile_id === 'publishing');
+    expect(publishing.status).toBe('excluded_with_reason');
+    expect(publishing.exclusion_reason).toBeTruthy();
+    const governmental = registry.profiles.find((p: any) => p.profile_id === 'governmental_accounting');
+    expect(governmental.status).toBe('needs_owner_decision');
+    expect(governmental.exclusion_reason).toBeTruthy();
+    expect(getLessonProfile('phd_aptitude')?.scope).toBe('doctorate');
+  });
+
+  it('دفتر شواهد سطح حداقل یک ردیف تأییدشده و یک ردیف در انتظار بازبینی دارد', () => {
+    const rows = readFileSync(join(process.cwd(), 'content/lesson-profiles/lesson-level-evidence.jsonl'), 'utf8')
+      .trim()
+      .split(/\r?\n/)
+      .map((line) => JSON.parse(line));
+    expect(rows.length).toBeGreaterThanOrEqual(2);
+    expect(rows.some((row) => row.review_status === 'approved')).toBe(true);
+    expect(rows.some((row) => row.review_status === 'pending_review')).toBe(true);
+    const allowedLevels = ['foundation', 'intermediate', 'advanced'];
+    for (const row of rows) {
+      expect(allowedLevels).toContain(row.lesson_level);
+      expect(['topic', 'question', 'flashcard']).toContain(row.target_type);
+      expect(['pending_review', 'approved', 'rejected']).toContain(row.review_status);
+      expect(row.evidence_ref.length).toBeGreaterThan(0);
+    }
   });
 });
 

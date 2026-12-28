@@ -14,6 +14,7 @@ import { jalaliToIso, gregorianToJalaliFromIso, formatJalaliFa } from '../utils/
 import { isValidTime } from '../utils/studySettings';
 import {
   getMajorsByLevel,
+  getSubjectsForMajor,
   getSubjectsForMajors,
   type CatalogLevelId,
 } from '../data/catalog';
@@ -57,6 +58,12 @@ function toCatalogLevelId(level: OnboardLevel): CatalogLevelId {
   if (level === 'phd') return 'doctorate';
   if (level === 'bachelor') return 'bachelor';
   return 'master';
+}
+
+function majorSubjectsHintFa(majorId: string): string {
+  return getSubjectsForMajor(majorId)
+    .map((subject) => subject.shortTitleFa)
+    .join('، ');
 }
 
 export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => void }> = ({
@@ -162,8 +169,8 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
     });
   };
 
-  const finish = () => {
-    if (!isValidTime(reminderTime)) {
+  const finish = (skipSchedule = false) => {
+    if (!skipSchedule && !isValidTime(reminderTime)) {
       setReminderError('ساعت را به شکل ساعت و دقیقه انتخاب کنید.');
       return;
     }
@@ -174,10 +181,12 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
     onComplete({
       track: primary,
       tracks,
-      examDate: examDate || null,
+      examDate: skipSchedule ? null : examDate || null,
       level: level ?? 'arshad',
       selectedSubjectIds: subjectIds,
-      reminder: { enabled: reminderEnabled, timeLocal: reminderTime },
+      reminder: skipSchedule
+        ? { enabled: false, timeLocal: reminderTime || '21:00' }
+        : { enabled: reminderEnabled, timeLocal: reminderTime },
     });
   };
 
@@ -279,6 +288,11 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
                     <div>
                       <div className="text-sm font-bold">{major.titleFa}</div>
                       <div className="mt-0.5 text-xs text-slate-400">{major.hintFa}</div>
+                      {majorSubjectsHintFa(major.id) && (
+                        <div className="mt-1 text-[11px] leading-5 text-slate-400">
+                          درس‌های این رشته: {majorSubjectsHintFa(major.id)}
+                        </div>
+                      )}
                     </div>
                   </button>
                 );
@@ -366,6 +380,11 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
                     <div>
                       <div className="text-sm font-bold">{major.titleFa}</div>
                       <div className="mt-0.5 text-xs text-slate-400">{major.hintFa}</div>
+                      {majorSubjectsHintFa(major.id) && (
+                        <div className="mt-1 text-[11px] leading-5 text-slate-400">
+                          درس‌های این رشته: {majorSubjectsHintFa(major.id)}
+                        </div>
+                      )}
                     </div>
                   </button>
                 );
@@ -543,13 +562,20 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
               </button>
               <button
                 type="button"
-                onClick={finish}
+                onClick={() => finish(false)}
                 className="flex min-h-[48px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] cursor-pointer"
               >
                 شروع کنیم
                 <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
+            <button
+              type="button"
+              onClick={() => finish(true)}
+              className="min-h-[44px] w-full rounded-xl px-3 text-xs font-bold text-slate-300 hover:text-white cursor-pointer"
+            >
+              بعداً تنظیم می‌کنم
+            </button>
           </div>
         )}
       </div>

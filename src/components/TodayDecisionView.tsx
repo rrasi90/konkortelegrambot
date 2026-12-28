@@ -102,8 +102,8 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
       ? `${toFaDigits(totalWork)} مورد بر پایهٔ گرایش شما آماده است؛ با انتخاب درس‌ها برنامه دقیق‌تر می‌شود.`
       : 'برای ساخت برنامهٔ شخصی، ابتدا درس‌های خودتان را انتخاب کنید.'
     : totalWork > 0
-      ? `${toFaDigits(dueReview)} مرور، ${toFaDigits(fresh)} تازه و ${toFaDigits(repair)} ترمیم در صف امروز قرار دارد.`
-      : 'مرور امروز کامل شده است؛ یک تمرین کوتاه برای تثبیت کافی است.';
+      ? `${toFaDigits(dueReview)} مرور واجب، ${toFaDigits(fresh)} مورد تازه و ${toFaDigits(repair)} رفع اشکال در برنامهٔ امروز قرار دارد.`
+      : 'برنامهٔ امروز کامل شد؛ یک تمرین کوتاه برای تثبیت کافی است.';
 
   const primaryLabel =
     !hasCourses && totalWork === 0
@@ -123,8 +123,8 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
 
   return (
     <Page className="px-0 pt-1">
-      {/* ردیف دامنهٔ فعال و شمارش معکوس */}
-      <section aria-label="دامنهٔ فعال" className="mb-4">
+      {/* ردیف مقطع و درس‌های فعال */}
+      <section aria-label="مقطع و درس‌های فعال" className="mb-4">
         <button
           type="button"
           onClick={onChangeScope}
@@ -134,7 +134,7 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
             <Target className="h-4 w-4" />
           </span>
           <span className="min-w-0 flex-1">
-            <span className="block text-xs text-[var(--text-3)]">دامنهٔ فعال</span>
+            <span className="block text-xs text-[var(--text-3)]">مقطع و درس‌های فعال</span>
             <strong className="mt-0.5 block truncate text-sm font-bold text-[var(--text)]">
               {domainLabel}
             </strong>
@@ -201,9 +201,9 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
         <section aria-label="تفکیک کار امروز" className="mb-5">
           <StatStrip
             items={[
-              { label: 'مرور', value: toFaDigits(dueReview), tone: dueReview > 0 ? 'brand' : 'default' },
-              { label: 'تازه', value: toFaDigits(fresh) },
-              { label: 'ترمیم', value: toFaDigits(repair), tone: repair > 0 ? 'attention' : 'default' },
+              { label: 'مرور واجب', value: toFaDigits(dueReview), tone: dueReview > 0 ? 'brand' : 'default' },
+              { label: 'مورد تازه', value: toFaDigits(fresh) },
+              { label: 'رفع اشکال', value: toFaDigits(repair), tone: repair > 0 ? 'attention' : 'default' },
             ]}
           />
         </section>

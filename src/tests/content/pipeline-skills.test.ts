@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import {
+  EXPECTED_LESSON_LEVEL_ENUM,
   EXPECTED_PIPELINE_SKILLS,
   EXPECTED_RIGHTS_ENUM,
   EXPECTED_SCHEMAS,
@@ -32,6 +33,32 @@ describe('AEL 4-stage content pipeline & skills integrity', () => {
     expect(audio.properties.rights_clearance.properties.voice_rights.enum).toEqual(EXPECTED_RIGHTS_ENUM);
     expect(audio.properties.rights_clearance.properties.model_rights.enum).toEqual(EXPECTED_RIGHTS_ENUM);
     expect(audio.properties.rights_clearance.properties.distribution_status.enum).toEqual(EXPECTED_RIGHTS_ENUM);
+  });
+
+  it('recognizes lesson profile and lesson level evidence schemas with a shared level enum', () => {
+    expect(EXPECTED_SCHEMAS).toEqual(
+      expect.arrayContaining(['lesson-profile.schema.json', 'lesson-level-evidence.schema.json']),
+    );
+    const profile = JSON.parse(readFileSync(join(root, 'content/schemas/lesson-profile.schema.json'), 'utf8'));
+    const evidence = JSON.parse(
+      readFileSync(join(root, 'content/schemas/lesson-level-evidence.schema.json'), 'utf8'),
+    );
+    expect(profile.additionalProperties).toBe(false);
+    expect(evidence.additionalProperties).toBe(false);
+    expect(evidence.properties.lesson_level.enum).toEqual(EXPECTED_LESSON_LEVEL_ENUM);
+    expect(evidence.properties.review_status.enum).toEqual(['pending_review', 'approved', 'rejected']);
+    expect(evidence.required).toEqual(
+      expect.arrayContaining([
+        'evidence_id',
+        'target_type',
+        'target_id',
+        'course_id',
+        'lesson_level',
+        'basis',
+        'evidence_ref',
+        'review_status',
+      ]),
+    );
   });
 
   it('forbids 0 as a missing exam_year and enforces MISSING_DATA', () => {

@@ -1108,6 +1108,12 @@ export function validateCoursePipelineStaging(repoRoot = SCRIPT_REPO_ROOT, optio
         }
       }
       if (!['L1', 'L2', 'L3'].includes(rec.layer)) errors.push(`${at('layer')}: must be L1, L2 or L3`);
+      if (rec.difficulty !== undefined && rec.difficulty !== null && !['basic', 'intermediate', 'advanced'].includes(rec.difficulty)) {
+        errors.push(`${at('difficulty')}: invalid difficulty ${JSON.stringify(rec.difficulty)}`);
+      }
+      if (rec.lesson_level !== undefined && rec.lesson_level !== null && !['foundation', 'intermediate', 'advanced'].includes(rec.lesson_level)) {
+        errors.push(`${at('lesson_level')}: invalid lesson_level ${JSON.stringify(rec.lesson_level)}`);
+      }
       if (typeof rec.front !== 'string' || !rec.front.trim()) errors.push(`${at('front')}: must be a non-empty string`);
       if (typeof rec.back !== 'string' || !rec.back.trim()) errors.push(`${at('back')}: must be a non-empty string`);
       if (!Array.isArray(rec.tags) || rec.tags.some((t) => typeof t !== 'string')) {

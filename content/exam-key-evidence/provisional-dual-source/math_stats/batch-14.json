@@ -1,0 +1,505 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 14,
+  "created_at": "2026-12-28",
+  "entries": [
+    {
+      "question_id": "q.k1404.45",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Limit of a function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Limit_of_a_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حد تابع در نقطه را با رفتار مقادیر تابع در نزدیکی آن نقطه تعریف می‌کند و برای حالت مبهم ۰/۰ از مشتق یا ساده‌سازی استفاده می‌شود."
+        },
+        {
+          "title": "L'Hôpital's Rule -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LHopitalsRule.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قاعدهٔ هوپیتال برای حدهای ۰/۰ می‌گوید حد نسبت دو تابع برابر حد نسبت مشتق‌های آن‌هاست."
+        }
+      ],
+      "rationale_fa": "برای متناهی و ناصفر بودن حد در x→۲، صورت ۲^x−۴ به صفر میل می‌کند (۴−۴=۰)، پس مخرج هم باید در ۲ صفر شود: ۲^{2m}−۱۶=۰ یعنی ۴^m=۱۶ و m=۲. آنگاه مخرج x^۴−۱۶ است و با قاعدهٔ هوپیتال حد برابر مشتق صورت بر مشتق مخرج در ۲ می‌شود: مشتق صورت ۲^x ln۲ در ۲ برابر ۴ ln۲ و مشتق مخرج ۴x³ در ۲ برابر ۳۲ است. پس A=۴ ln۲/۳۲=(۱/۸) ln۲ یعنی گزینهٔ ۱.",
+      "computation": "2^2-4=0 -> 2^(2m)=16 -> m=2; limit (2^x-4)/(x^4-16) at x=2 = (4 ln2)/32 = ln2/8 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.46",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Limit of a function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Limit_of_a_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حد چپ تابع در نقطه از مقادیر تابع برای ورودی‌های کوچک‌تر از نقطه تعریف می‌شود."
+        },
+        {
+          "title": "Piecewise function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Piecewise",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع چندضابطه‌ای برای هر بازه از ورودی ضابطهٔ جداگانه دارد و مقدار تابع از ضابطهٔ همان بازه به‌دست می‌آید."
+        },
+        {
+          "title": "Absolute Value -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/AbsoluteValue.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قدر مطلق فاصلهٔ عدد از صفر است و |x+۱| در نزدیکی x=−۱ به صفر میل می‌کند."
+        }
+      ],
+      "rationale_fa": "برای x→−۱⁻ داریم x<۰، پس شرط |x−۱|>۱ برقرار است (در x=−۱ مقدار |−۲|=۲>۱) و ضابطهٔ f(x)=|x+۱| است. در نتیجه lim_{x→−۱⁻} f(x)=|−۱+۱|=۰ یعنی گزینهٔ ۴.",
+      "computation": "x=-1: |-2|=2>1 -> f(x)=|x+1|; limit x->-1- |x+1|=0 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.47",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق تابع در یک نقطه شیب خط مماس بر نمودار در آن نقطه است."
+        },
+        {
+          "title": "Derivative -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Derivative.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مشتق نرخ تغییر لحظه‌ای و شیب خط مماس است."
+        },
+        {
+          "title": "Exponential function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exponential_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق e^{kx} برابر k e^{kx} است."
+        }
+      ],
+      "rationale_fa": "برای y=e^{−x/۲} مشتق برابر y′=−(۱/۲)e^{−x/۲} و در x=۰ شیب مماس −۱/۲ است. دو خط عمودند هرگاه ضرب شیب‌هایشان −۱ باشد، پس شیب خط y=ax+۱ باید ۲ باشد: a×(−۱/۲)=−۱ ⇒ a=۲. گزینهٔ ۲.",
+      "computation": "f'(0)=-1/2; perpendicular slope a=-1/(-1/2)=2 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.48",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "در x=۱ معادلهٔ sin y=۱+y−۱ به sin y=y می‌رسد که تنها جواب حقیقی آن y=۰ است. مشتق‌گیری ضمنی می‌دهد cos y·y′=۱+y′ و در y=۰ به y′(۱−۱)=۱ یعنی ۰=۱ می‌رسد؛ مشتق در این نقطه وجود ندارد (نزدیک y=۰ داریم x−۱≈−y³/۶، پس y∼(۶(۱−x))^{۱/۳} و dy/dx واگراست). بنابراین عبارت (d²y/dx²)−(dy/dx) در x=۱ تعریف نمی‌شود و هیچ‌یک از گزینه‌های متناهی {۱/۲، −۱/۲، ۱/۴، −۱/۴} پاسخ درستی نیست؛ صورت سؤال احتمالاً در رونویسی مخدوش شده است.",
+      "computation": "x=1 -> sin y=y -> y=0; implicit: cos y y'=1+y' -> at y=0: 0=1 contradiction; x=sin y-y+1 ~ 1-y^3/6 -> dy/dx diverges; expression undefined, no finite option",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.49",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Partial derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Partial_derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق جزئی تابع چندمتغیره نسبت به یک متغیر، مشتق با ثابت گرفتن دیگر متغیرهاست."
+        },
+        {
+          "title": "Partial Derivative -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PartialDerivative.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مشتق جزئی نرخ تغییر تابع در راستای یک محور است."
+        }
+      ],
+      "rationale_fa": "برای z=e^{xy} cos x داریم ∂z/∂x=e^{xy}(y cos x−sin x) و ∂z/∂y=x e^{xy} cos x. در x=۰ و y=۲: ∂z/∂x=۱×(۲×۱−۰)=۲ و ∂z/∂y=۰؛ پس ∂z/∂x−۲∂z/∂y=۲−۰=۲ یعنی گزینهٔ ۲.",
+      "computation": "z_x(0,2)=2, z_y(0,2)=0 -> 2-2*0=2 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.50",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Integral - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Integral",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مساحت ناحیه بین نمودار و محور xها از انتگرال معین تابع (یا قدر مطلق آن) به‌دست می‌آید."
+        },
+        {
+          "title": "Definite Integral -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/DefiniteIntegral.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "انتگرال معین با قضیهٔ اساسی حسابان از پادمشتق و تفاضل مقادیر در کران‌ها محاسبه می‌شود."
+        }
+      ],
+      "rationale_fa": "تابع y=sin x/cos²x فرد است و روی [۰,π/۳] نامنفی، پس مساحت برابر ۲∫₀^{π/۳} sin x/cos²x dx است. با تغییر متغیر u=cos x داریم ∫ sin x/cos²x dx=sec x، پس انتگرال روی [۰,π/۳] برابر sec(π/۳)−sec ۰=۲−۱=۱ و مساحت کل ۲×۱=۲، یعنی گزینهٔ ۱.",
+      "computation": "2*int_0^{pi/3} sin x/cos^2 x dx = 2*[sec x]_0^{pi/3} = 2*(2-1)=2 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.51",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Chi-squared distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chi-squared_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای نمونهٔ نرمال با واریانس نمونه s²، متغیر (n−۱)s²/σ² توزیع کای‌دو با n−۱ درجهٔ آزادی دارد و فاصلهٔ اطمینان واریانس از همین محور ساخته می‌شود."
+        },
+        {
+          "title": "Chi-Square Test for the Variance -- NIST",
+          "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda358.htm",
+          "domain": "itl.nist.gov",
+          "conclusion_fa": "آمارهٔ (N−۱)(s/σ₀)² با N−۱ درجهٔ آزادی برای استنباط دربارهٔ واریانس جامعهٔ نرمال به‌کار می‌رود."
+        }
+      ],
+      "rationale_fa": "با n=۱۰ و s²=۱/۲۱=۱٫۲۱، کران پایین فاصلهٔ اطمینان ۹۵٪ برای انحراف معیار برابر sqrt((n−۱)s²/χ²_{۰٫۰۲۵,۹}) است. این کران ۰٫۸ داده شده، پس χ²=(۹×۱٫۲۱)/۰٫۸²=۱۰٫۸۹/۰٫۶۴=۱۷٫۰۱۵۶≈۱۷٫۱ که گزینهٔ ۴ است (گزینه‌های دیگر با کران ۱٫۷ هم‌خوان نیستند).",
+      "computation": "n=10, s^2=1.21; chi2=(9*1.21)/0.8^2=10.89/0.64=17.0156 ~ 17.1 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.52",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Arithmetic mean - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arithmetic_mean",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانگین حسابی مجموع مقادیر تقسیم بر تعداد آن‌هاست."
+        },
+        {
+          "title": "Arithmetic Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ArithmeticMean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانگین حسابی n عدد برابر مجموع آن‌ها بر n است."
+        }
+      ],
+      "rationale_fa": "برای میانگین ۶ در چهار فصل باید مجموع نرخ‌ها ۴×۶=۲۴ باشد. سه فصل اول مجموع ۷٫۲+۴+۵=۱۶٫۲ می‌دهند، پس نرخ فصل چهارم ۲۴−۱۶٫۲=۷٫۸ درصد است. گزینهٔ ۱ با نماد ۷/۸ یعنی ۷٫۸.",
+      "computation": "sum first 3=7.2+4+5=16.2; total=24; fourth=7.8 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.53",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در توزیع با چولگی راست، دنبالهٔ راست کشیده است و معمولاً میانگین بزرگ‌تر از میانه و میانه بزرگ‌تر از مد است."
+        },
+        {
+          "title": "Geometric Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/GeometricMean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانگین هندسی برای اعداد مثبت از میانگین حسابی کوچک‌تر یا مساوی آن است."
+        }
+      ],
+      "rationale_fa": "با چولگی به راست مقدارهای بزرگ در دنبالهٔ راست، میانگین را بالا می‌کشند؛ رابطهٔ رایج میانگین>میانه>مد برقرار است (مد کوچک‌ترین است) و میانگین هندسی نیز از میانگین حسابی بزرگ‌تر نمی‌شود. میان گزینه‌ها فقط گزینهٔ ۱ با Mod کوچک‌ترین و x̄>x̄_G سازگار است: x̄>x̄_G>Me>Mod.",
+      "computation": "right skew: mean>median>mode; GM<=AM -> only option 1 (xbar > xbar_G > Me > Mod)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.54",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب چولگی پیرسون به‌صورت ۳(میانگین−میانه)/انحراف معیار تعریف می‌شود و علامت آن جهت چولگی را نشان می‌دهد."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چولگی پیرسون از فاصلهٔ میانگین و میانه نسبت به انحراف معیار ساخته می‌شود."
+        },
+        {
+          "title": "Coefficient of variation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب تغییرات نسبت انحراف معیار به میانگین است."
+        }
+      ],
+      "rationale_fa": "متن بانک عدد چولگی را «۵/۵» ثبت کرده، اما رونویسی صفحهٔ ۱۱ دفترچهٔ ۵۱۹C آن را «۰,۵−» یعنی −۰٫۵ نشان می‌دهد. با چولگی پیرسون ۳(μ−Me)/σ=−۰٫۵، میانه ۴ و CV=σ/μ=۰٫۴ داریم σ=۰٫۴μ و ۳(μ−۴)/(۰٫۴μ)=−۰٫۵ ⇒ ۳μ−۱۲=−۰٫۲μ ⇒ ۳٫۲μ=۱۲ ⇒ μ=۳٫۷۵ و σ=۰٫۴×۳٫۷۵=۱٫۵. واریانس σ²=۲٫۲۵ یعنی گزینهٔ ۴. (اگر عدد بانک ۵٫۵ خوانده شود واریانس ۳۶ می‌شود که در گزینه‌ها نیست.)",
+      "computation": "OCR: skew=-0.5, median=4, CV=0.4 -> sigma=0.4 mu; 3(mu-4)/(0.4 mu)=-0.5 -> 3.2 mu=12 -> mu=3.75, sigma=1.5, var=2.25 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.55",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Conditional probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال شرطی P(A|B)=P(A∩B)/P(B) است."
+        },
+        {
+          "title": "Conditional Probability -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConditionalProbability.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "احتمال شرطی از نسبت احتمال مشترک دو پیشامد به احتمال پیشامد شرط به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "۸۰٪ تولید در زمان عادی و ۲۰٪ در اضافه‌کاری است. از ۲۰٪ اضافه‌کاری، ۱۵٪ کل تولید سالم است، پس ۵٪ کل تولید معیوب و در اضافه‌کاری است. کل معیوب‌ها ۲۵٪ است، پس معیوب‌های زمان عادی ۲۵٪−۵٪=۲۰٪ کل تولیدند. احتمال اینکه محصول معیوب از زمان عادی باشد ۲۰/۲۵=۰٫۸ یعنی ۸۰٪ و گزینهٔ ۲.",
+      "computation": "P(overtime)=0.2; P(overtime & sound)=0.15 -> P(overtime & defective)=0.05; P(normal & defective)=0.25-0.05=0.20; 0.20/0.25=0.8 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.56",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Conditional probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال شرطی نسبت تعداد حالت‌های مطلوب به حالت‌های پیشامد شرط در فضای نمونهٔ هم‌احتمال است."
+        },
+        {
+          "title": "Conditional Probability -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConditionalProbability.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "احتمال شرطی P(A|B)=P(A∩B)/P(B) برای پیشامدهای هم‌احتمال به شمارش حالت‌ها کاهش می‌یابد."
+        }
+      ],
+      "rationale_fa": "پیشامد شرط «در یکی از دو پرتاب عدد ۳ آمده» شامل ۱۱ حالت از ۳۶ حالت است: (۳,۱) تا (۳,۶)، (۱,۳) تا (۶,۳) و (۳,۳) یک بار. حالتی که پرتاب دیگر زوج باشد ۶ حالت است: (۳,۲)، (۳,۴)، (۳,۶)، (۲,۳)، (۴,۳)، (۶,۳). پس احتمال ۶/۱۱ یعنی گزینهٔ ۳.",
+      "computation": "at least one 3: 11 outcomes; other even: 6 outcomes -> 6/11 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.57",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Normal distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "توزیع نرمال استاندارد حول صفر متقارن است، پس P(−a≤Z≤۰)=P(۰≤Z≤a)=Φ(a)−۰٫۵."
+        },
+        {
+          "title": "Normal Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/NormalDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تابع چگالی نرمال نسبت به میانگین متقارن است و احتمال بازه از تابع توزیع تجمعی به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "به تقارن نرمال استاندارد، P(Z>۲٫۵)=۱−P(Z≤۲٫۵)=۱−۰٫۹۷۹۸=۰٫۰۲۰۲ و P(Z<−۲٫۵)=۰٫۰۲۰۲. پس P(−۲٫۵≤Z≤۰)=۰٫۵−۰٫۰۲۰۲=۰٫۴۷۹۸ یعنی گزینهٔ ۱.",
+      "computation": "1-0.9798=0.0202; 0.5-0.0202=0.4798 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.58",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Sample size determination - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای برآورد نسبت p با حاشیهٔ خطای d، حجم نمونه n=(z²p(1−p))/d² است که با p=۰٫۵ بیشترین مقدار را دارد."
+        },
+        {
+          "title": "Sample Size -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SampleSize.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "حجم نمونه برای برآورد نسبت به سطح اطمینان، حاشیهٔ خطا و نسبت مورد انتظار وابسته است."
+        }
+      ],
+      "rationale_fa": "با بدترین حالت p=۰٫۲ (بیشینهٔ مجاز) و Z=۱٫۹۶ داریم n=Z²p(۱−p)/d². با حل برای d: d=Z√(p(۱−p)/n)=۱٫۹۶×√(۰٫۱۶/۳۸۵)=۱٫۹۶×۰٫۴/۱۹٫۶۲۱=۰٫۰۳۹۹۶≈۰٫۰۴ یعنی گزینهٔ ۳.",
+      "computation": "d=1.96*sqrt(0.2*0.8/385)=1.96*0.4/19.621=0.03996 ~ 0.04 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.59",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "F-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای مقایسهٔ واریانس دو جامعهٔ نرمال، آمارهٔ F=s₁²/s₂² با درجات آزادی n₁−۱ و n₂−۱ استفاده می‌شود و فاصلهٔ اطمینان نسبت واریانس‌ها از همین توزیع ساخته می‌شود."
+        },
+        {
+          "title": "F-Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/F-Test.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آزمون F نسبت واریانس‌های نمونه را با توزیع F مقایسه می‌کند."
+        }
+      ],
+      "rationale_fa": "با n_A=۹ و n_B=۱۰، کران بالای فاصلهٔ اطمینان نسبت واریانس‌ها برابر (s_A²/s_B²)×F_{α/۲}(۸,۹) است. از جدول، F(۸,۹)=۷٫۳ و کران بالا ۱۱٫۴ داده شده؛ با s_A=۵ داریم (۲۵/s_B²)×۷٫۳=۱۱٫۴ ⇒ s_B²=۲۵×۷٫۳/۱۱٫۴=۱۶٫۰۱≈۱۶ یعنی گزینهٔ ۲. (کران پایین در دفترچه ۰٫۲۳ است؛ ۱٫۵۶۲۵/۶٫۷=۰٫۲۳۳ نیز با s_B²=۱۶ و F(۹,۸)=۶٫۷ سازگار است که تأیید دوباره است.)",
+      "computation": "upper=11.4=(25/sB^2)*7.3 -> sB^2=25*7.3/11.4=16.01 ~ 16; lower=(25/16)/6.7=0.233 matches OCR 0.23 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.60",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Simple linear regression - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simple_linear_regression",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "معادلهٔ خط رگرسیون y=a+bx است و با مقیاس کردن متغیر مستقل، شیب به همان نسبت مقیاس تغییر می‌کند."
+        },
+        {
+          "title": "Least Squares Fitting -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "برازش کمترین مربعات خط y=a+bx را با کمینه کردن مجموع مربعات باقیمانده تعیین می‌کند."
+        }
+      ],
+      "rationale_fa": "رابطهٔ برآوردشده y=۵+۸x است. اگر مقادیر x در −۲ ضرب شوند، متغیر جدید x′=۲x− یعنی x=−x′/۲ است؛ با جایگذاری y=۵+۸(−x′/۲)=۵−۴x′. پس شیب خط جدید −۴ یعنی گزینهٔ ۴ است.",
+      "computation": "x_new=-2x -> x=-x_new/2; y=5+8(-x_new/2)=5-4x_new; slope=-4 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.41",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Permutation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Permutation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تعداد ترتیب‌های r شیء از n شیء متمایز بدون جایگذاری P(n,r)=n!/(n−r)! است."
+        },
+        {
+          "title": "Permutation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Permutation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "جایگشت شمارش ترتیب‌های بدون تکرار است و با nPr نمایش داده می‌شود."
+        }
+      ],
+      "rationale_fa": "برای اینکه مهرهٔ سوم سیاه باشد از ۲ مهرهٔ سیاه یکی انتخاب می‌شود (۲ راه). دو مهرهٔ اول از ۵ مهرهٔ باقی‌مانده به‌ترتیب و بدون جایگذاری انتخاب می‌شوند: P(۵,۲)=۵×۴=۲۰ راه. با اصل ضرب ۲×۲۰=۴۰ راه یعنی گزینهٔ ۴.",
+      "computation": "third black: 2 choices; first two from remaining 5: 5*4=20; total 40 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.42",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Injective function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Injective_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع یک‌به‌یک هر عضو دامنه را به عضو متمایزی از هم‌دامنه می‌برد؛ تعداد توابع یک‌به‌یک از مجموعهٔ n عضوی به مجموعهٔ m عضوی P(m,n) است."
+        },
+        {
+          "title": "Permutation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Permutation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعداد ترتیب‌های n شیء متمایز برابر n! است."
+        }
+      ],
+      "rationale_fa": "A سه عضو و B سه عضو دارد. تابع یک‌به‌یک از A به B یعنی برای هر سه عضو A تصویرهای متمایز از B انتخاب کنیم؛ این همان جایگشت ۳ عضو از ۳ عضو است: ۳!=۶. گزینهٔ ۳.",
+      "computation": "injective maps from 3-set to 3-set: P(3,3)=3!=6 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.43",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Asymptote - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Asymptote",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مجانب مایل خط y=ax+b است که فاصلهٔ منحنی از آن در بی‌نهایت به صفر میل می‌کند."
+        },
+        {
+          "title": "Limit -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Limit.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "حد تابع در بی‌نهایت رفتار مجانبی تابع را تعیین می‌کند."
+        },
+        {
+          "title": "Rational function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rational_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تقسیم چندجمله‌ای صورت بر مخرج، قسمت صحیح و باقیمانده را جدا می‌کند و رفتار بی‌نهایت را می‌دهد."
+        }
+      ],
+      "rationale_fa": "با تقسیم (x²+۱) بر (x+۱) داریم (x²+۱)/(x+۱)=x−۱+۲/(x+۱). با شرط حد صفر در ∞ باید α=۱ و β=−۱ باشد تا جملهٔ خطی حذف شود و باقی‌مانده ۲/(x+۱)→۰. پس αβ=۱×(−۱)=−۱ یعنی گزینهٔ ۳.",
+      "computation": "(x^2+1)/(x+1)=x-1+2/(x+1); alpha=1, beta=-1 -> alpha*beta=-1 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.44",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع در نقطه‌ای مشتق‌پذیر است که مشتق چپ و راست موجود و برابر باشند و تابع پیوسته باشد."
+        },
+        {
+          "title": "Derivative -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Derivative.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مشتق یک‌طرفه از حد نسبت تغییر تابع به تغییر ورودی از یک سمت تعریف می‌شود."
+        },
+        {
+          "title": "Exponential function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exponential_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق a^{x} برابر a^{x} ln a است."
+        }
+      ],
+      "rationale_fa": "رونویسی چشمی صفحهٔ اصلی PDF، ضابطهٔ بخش منفی را ۲^{ax} نشان می‌دهد (نه ۴^{ax}). پیوستگی در ۰ برقرار است: حد چپ ۲^{۰}=۱ و f(۰)=۱. مشتق راست از x²+۳x+۱ برابر ۲x+۳ است که در ۰ می‌شود ۳. مشتق چپ از ۲^{ax}=e^{ax ln۲} برابر a ln۲·e^{ax ln۲} است که در ۰ می‌شود a ln۲. برای مشتق‌پذیری این دو برابرند: a ln۲=۳ ⇒ a=۳/ln۲، یعنی گزینهٔ ۲ که با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "high-res base 2; right deriv at 0=3; left deriv at 0=a ln2 -> a=3/ln2 -> option 2 (candidate 2)",
+      "expertReviewed": false
+    }
+  ]
+}

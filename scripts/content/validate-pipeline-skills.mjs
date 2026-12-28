@@ -30,7 +30,11 @@ export const EXPECTED_SCHEMAS = [
   'explanation-record.schema.json',
   'story.schema.json',
   'audio-metadata.schema.json',
+  'lesson-profile.schema.json',
+  'lesson-level-evidence.schema.json',
 ];
+
+export const EXPECTED_LESSON_LEVEL_ENUM = ['foundation', 'intermediate', 'advanced'];
 
 export const EXPECTED_RIGHTS_ENUM = [
   'pending_review',
@@ -174,6 +178,7 @@ export function validatePipeline(repoRoot = root) {
   const expSchema = loadedSchemas.get('explanation-record.schema.json');
   const storySchema = loadedSchemas.get('story.schema.json');
   const audioSchema = loadedSchemas.get('audio-metadata.schema.json');
+  const lessonEvidenceSchema = loadedSchemas.get('lesson-level-evidence.schema.json');
 
   for (const [name, schema, path] of [
     ['exam-occurrence', occSchema, (s) => s?.properties?.rights_status?.enum],
@@ -187,6 +192,19 @@ export function validatePipeline(repoRoot = root) {
     const actual = path(schema);
     if (!sameArray(actual, EXPECTED_RIGHTS_ENUM)) {
       errors.push(`rights_status enum drift in ${name}: got ${JSON.stringify(actual)}`);
+    }
+  }
+
+  if (lessonEvidenceSchema) {
+    const actualLevels = lessonEvidenceSchema.properties?.lesson_level?.enum;
+    if (!sameArray(actualLevels, EXPECTED_LESSON_LEVEL_ENUM)) {
+      errors.push(`lesson_level enum drift in lesson-level-evidence: got ${JSON.stringify(actualLevels)}`);
+    }
+  }
+  if (storySchema?.properties?.lesson_level) {
+    const actualStoryLevels = storySchema.properties.lesson_level.enum;
+    if (!sameArray(actualStoryLevels, EXPECTED_LESSON_LEVEL_ENUM)) {
+      errors.push(`lesson_level enum drift in story: got ${JSON.stringify(actualStoryLevels)}`);
     }
   }
 

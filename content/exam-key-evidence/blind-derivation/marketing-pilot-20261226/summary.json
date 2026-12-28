@@ -1,0 +1,14 @@
+{
+  "step": "ingest",
+  "outDir": "content/exam-key-evidence/blind-derivation/marketing-pilot-20261226",
+  "counts": {
+    "decisions": 45,
+    "derived_verified": 39,
+    "derived_needs_review": 6
+  },
+  "agreement": {
+    "both_answered": 45,
+    "both_same_option": 45,
+    "needs_adjudication": 0
+  }
+}

@@ -1,0 +1,603 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 15,
+  "created_at": "2026-12-28",
+  "entries": [
+    {
+      "question_id": "q.k1405.45",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع در بازه‌ای اکیداً صعودی است که مشتق آن در آن بازه مثبت باشد و علامت مشتق از ریشه‌ها تغییر کند."
+        },
+        {
+          "title": "Exponential function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exponential_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق e^{u} برابر e^{u}u′ است و e^{u} همواره مثبت است."
+        },
+        {
+          "title": "Derivative -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Derivative.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مشتق آهنگ تغییر تابع است و علامت آن صعودی یا نزولی بودن تابع را تعیین می‌کند."
+        }
+      ],
+      "rationale_fa": "مشتق تابع f(x)=(x−۱/۲)e^{−x²} برابر e^{−x²}(۱+x−۲x²)=−e^{−x²}(x−۱)(۲x+۱) است. چون e^{−x²} مثبت است، علامت مشتق از ضرب (x−۱)(۲x+۱) منفی‌شده تعیین می‌شود: ریشه‌ها −۱/۲ و ۱ هستند و مشتق در بازهٔ (−۱/۲، ۱) مثبت است (مثلاً در x=۰ مقدار ۱). پس تابع در بازهٔ (−۱/۲، ۱) اکیداً صعودی است؛ گزینهٔ ۱ که با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "f'(x)=-(x-1)(2x+1)e^(-x^2); roots -1/2,1; positive on (-1/2,1) -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.46",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "System of linear equations - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/System_of_linear_equations",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دستگاه معادلات خطی با رتبهٔ کمتر از تعداد مجهول‌ها بی‌شمار جواب دارد و در دستگاه سازگار، ردیف وابستهٔ خطی است."
+        },
+        {
+          "title": "Cramer's rule -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/CramersRule.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "حل دستگاه دو معادله‌ای برای یافتن مختصات نقطهٔ تقاطع دو خط با نسبت دترمینان‌ها انجام می‌شود."
+        },
+        {
+          "title": "Maximum and minimum - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maximum_and_minimum",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "بیشینهٔ یک تابع خطی روی بازهٔ بسته در یکی از دو سر بازه به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "رونویسی چشمی صفحهٔ اصلی PDF معادلات دو خط را x+۴y=۴ و ۲x+۵y=۱۰ نشان می‌دهد. خط افقی y=k (k>۰) آن‌ها را به‌ترتیب در A و B قطع می‌کند: x_A=۴−۴k و x_B=۵−(۵/۲)k. هر دو نقطه در ربع اول‌اند اگر ۰<k<۱. طول AB برابر x_B−x_A=۱+(۳/۲)k است که با k افزایش می‌یابد و در k→۱ به بیشینهٔ ۵/۲ می‌رسد. پس گزینهٔ ۲ درست است و با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "xA=4-4k, xB=5-2.5k, L=xB-xA=1+1.5k on k in (0,1) -> max 5/2 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.47",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Implicit function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Implicit_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای منحنی ضمنی F(x,y)=۰، مشتق y نسبت به x از رابطهٔ ضمنی و با شرط Fy≠۰ محاسبه می‌شود."
+        },
+        {
+          "title": "Second derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در نقطه‌ای که مشتق دوم منفی است، تقعر منحنی به سمت پایین است."
+        },
+        {
+          "title": "Implicit Differentiation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ImplicitDifferentiation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مشتق ضمنی از دیفرانسیل‌گیری هر دو طرف رابطه نسبت به متغیر مستقل به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "برای F(x,y)=xy(x+y)+۲=۰ در A(−۱،−۱)، مشتق‌های جزئی Fx=۲xy+y² و Fy=x²+۲xy هر دو در A برابر ۳ هستند؛ پس Fy≠۰ و y′=−Fx/Fy=−۱ است، بنابراین A نقطهٔ بحرانی نیست. مشتق دوم از تمایز ضمنی برابر −(Fxx+۲Fxy y′+Fyy (y′)²)/Fy با Fxx=۲y=−۲، Fyy=۲x=−۲ و Fxy=۲x+۲y=−۴ می‌شود: −(−۲+۸−۲)/۳=−۴/۳ که منفی است. پس تقعر منحنی در A به سمت پایین است؛ گزینهٔ ۴ که با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "Fx=Fy=3 at (-1,-1); y'=-1; y''=-4/3<0 -> concave down -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.48",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Integration by substitution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Integration_by_substitution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در تغییر متغیر، dx برابر مشتق متغیر جدید نسبت به متغیر قدیم ضرب در دیفرانسیل آن است."
+        },
+        {
+          "title": "Integration by Substitution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/IntegrationbySubstitution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "با قرار دادن u=√x و dx=۲u du، انتگرال به انتگرال ساده‌تر برحسب u تبدیل می‌شود."
+        },
+        {
+          "title": "Integral - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Integral",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "انتگرال نامعین تابع ثابت انتگرال‌گیری را با علامت C نشان می‌دهد."
+        }
+      ],
+      "rationale_fa": "با تغییر متغیر u=√x داریم x=u² و dx=۲u du. انتگرال tan²(√x)/√x dx به ۲∫tan²u du تبدیل می‌شود. چون tan²u=sec²u−۱، حاصل ۲(tan u−u)+C=۲(tan√x−√x)+C است که همان ۲(−√x+tan√x)+C و گزینهٔ ۲ است؛ پاسخ ثبت‌شده نیز همین است.",
+      "computation": "u=sqrt(x), dx=2u du -> 2*integral tan^2 u du = 2(tan u - u)+C -> 2(tan sqrt x - sqrt x)+C -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.49",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "System of linear equations - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/System_of_linear_equations",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دستگاه معادلات خطی با رتبهٔ کمتر از تعداد مجهول‌ها بی‌شمار جواب دارد و در دستگاه سازگار، ردیف وابستهٔ خطی است."
+        },
+        {
+          "title": "Rank (linear algebra) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rank_(linear_algebra)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "رتبهٔ ماتریس تعداد سطرهای مستقل خطی است؛ در دستگاه سازگار با رتبهٔ کمتر از مجهول‌ها بی‌شمار جواب وجود دارد."
+        },
+        {
+          "title": "Matrix Rank -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MatrixRank.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "رتبهٔ ماتریس با حذف سطرها و ستون‌های وابستهٔ خطی یا از دترمینان مینورها تعیین می‌شود."
+        }
+      ],
+      "rationale_fa": "رونویسی چشمی صفحهٔ اصلی PDF دستگاه را x+y+۲z=۵، ax+۲y+z=۱ و ۳x+۴y+۵z=b نشان می‌دهد. برای بی‌شمار جواب، سطر سوم باید ترکیب خطی دو سطر اول باشد: ۳x+۴y+۵z=α(x+y+۲z)+β(ax+۲y+z). از برابری ضرایب y و z داریم α+۲β=۴ و ۲α+β=۵ که می‌دهد α=۲ و β=۱. سپس ضریب x: ۲+a=۳ ⇒ a=۱ و ثابت: ۵α+β=b ⇒ b=۱۱. پس گزینهٔ ۱ درست است و با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "row3 = 2*row1 + 1*row2 -> 2+a=3 -> a=1; b=5*2+1=11 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.50",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Partial derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Partial_derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق جزئی z نسبت به x با ثابت نگه داشتن y محاسبه می‌شود."
+        },
+        {
+          "title": "Partial Derivative -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PartialDerivative.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مشتق جزئی آهنگ تغییر تابع چندمتغیره در راستای یک متغیر با ثابت ماندن دیگر متغیرهاست."
+        }
+      ],
+      "rationale_fa": "با ساده‌سازی z=ln(x²e^{−y/x})=۲ln x−y/x (برای x>۰)، مشتق‌های جزئی z_x=۲/x+y/x² و z_y=−۱/x هستند. بنابراین x z_x+y z_y=(۲+y/x)+y(−۱/x)=۲. با توجه به ترتیب گزینه‌های رونویسی چشمی (صفر، ln۲، ۲، ۲x²e^{−y/x})، گزینهٔ ۳ یعنی ۲ درست است و با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "z=2 ln x - y/x; x z_x + y z_y = 2 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.51",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Coefficient of variation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب تغییرات نسبت انحراف معیار به میانگین است؛ پس CV=۰٫۴ یعنی σ=۰٫۴μ."
+        },
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب چولگی پیرسون برابر ۳(میانگین−میانه)/انحراف معیار است."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چولگی عدم تقارن توزیع را با گشتاور سوم یا رابطهٔ میانگین، میانه و انحراف معیار می‌سنجد."
+        }
+      ],
+      "rationale_fa": "ضریب تغییرات CV=σ/μ=۰٫۴ است، پس σ=۰٫۴μ. میانه برابر ۰٫۸ میانگین، یعنی ۰٫۸μ است. ضریب چولگی پیرسون برابر ۳(μ−median)/σ=۳(μ−۰٫۸μ)/(۰٫۴μ)=۰٫۶μ/(۰٫۴μ)=۱٫۵ است. پس گزینهٔ ۴ (۱/۵ به‌صورت اعشار ۱٫۵) درست است و با پاسخ ثبت‌شده هم‌خوان می‌شود.",
+      "computation": "CV=0.4 -> sigma=0.4 mu; median=0.8 mu; skew=3(0.2mu)/(0.4mu)=1.5 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.52",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Mode (statistics) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در داده‌های دسته‌بندی‌شده نما با فرمول درون‌یابی طبقهٔ مد و اختلاف فراوانی طبقات مجاور به‌دست می‌آید."
+        },
+        {
+          "title": "Mode -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Mode.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "نما مقداری است که بیشترین بسامد را دارد و در جدول فراوانی از روی حدود طبقه و فراوانی‌ها تعیین می‌شود."
+        }
+      ],
+      "rationale_fa": "در جدول فراوانی تجمعی، فراوانی تجمعی طبقهٔ ۱۶–۲۲ برابر ۲۲ و طبقهٔ ۲۸–۳۲ برابر ۴۶ است. اگر f۱ فراوانی مطلق طبقهٔ ۲۲–۲۸ و f۲ فراوانی مطلق طبقهٔ ۲۸–۳۲ باشد، f۱+f۲=۴۶−۲۲=۲۴ و طبق صورت سؤال f۱−f۲=۴؛ از حل این دو معادله f۱=۱۴ و f۲=۱۰ به‌دست می‌آید. با فرمول نما نیز ۲۲+۶(۱۴−f۰)/(۲۸−f۰)=۲۴ ⇒ f۰=۱۲ که سازگار است. پس فراوانی مطلق طبقهٔ مد ۱۴ و گزینهٔ ۲ درست است؛ پاسخ ثبت‌شده نیز همین است.",
+      "computation": "f1+f2=46-22=24; f1-f2=4 -> f1=14, f2=10; mode formula -> f0=12 consistent -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.53",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس مجموع X+Y برابر Var(X)+Var(Y)+۲Cov(X,Y) است و واریانس aX برابر a²Var(X)."
+        },
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "کوواریانس میزان تغییر هم‌جهت دو متغیر را می‌سنجد و در رابطهٔ واریانس مجموع با ضریب ۲ ظاهر می‌شود."
+        },
+        {
+          "title": "Variance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Variance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "واریانس میانگین توان دوم انحرافات است و واریانس مجموع متغیرها شامل جملهٔ کوواریانس است."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "کوواریانس Cov(X,Y)=E[(X−μx)(Y−μy)] و در واریانس X+Y برابر Var(X)+Var(Y)+۲Cov(X,Y) است."
+        }
+      ],
+      "rationale_fa": "رونویسی چشمی صفحهٔ اصلی PDF مقدار کوواریانس را منفی (−۲٫۵) نشان می‌دهد. اگر Var(X)=σx²، از σ_y=۲σ_x داریم Var(Y)=۴σx². واریانس X+Y برابر σx²+۴σx²+۲(−۲٫۵)=۵σx²−۵ است و چون انحراف معیار X+Y برابر ۳ است، ۵σx²−۵=۹ ⇒ ۵σx²=۱۴ ⇒ Var(X)=۱۴/۵. پس گزینهٔ ۴ درست است و با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "Var(X+Y)=sigma_x^2+4sigma_x^2+2(-2.5)=9 -> 5sigma_x^2=14 -> 14/5 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.54",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Conditional probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تعریف P(B|A)=P(A∩B)/P(A) و ضرب احتمال‌ها برای پیشامدهای مکمل به‌کار می‌رود."
+        },
+        {
+          "title": "Complement (set theory) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Complement_(set_theory)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "متمم اجتماع دو پیشامد برابر اشتراک متمم‌هاست: P(A∪B)=۱−P(A′∩B′)."
+        },
+        {
+          "title": "Conditional Probability -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConditionalProbability.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قاعدهٔ ضرب احتمال شرطی P(A∩B)=P(A)P(B|A) را برای حساب احتمال هم‌زمان دو پیشامد به‌کار می‌برد."
+        }
+      ],
+      "rationale_fa": "رونویسی چشمی صفحهٔ اصلی PDF احتمال اینکه همسر علی پیام را نبیند به‌شرط ندیدن علی را ۰٫۸ نشان می‌دهد (متن بانک به‌اشتباه ۰٫۵ دارد). با A=دیدن پیام توسط علی P(A)=۰٫۳ است، پس P(A′)=۰٫۷. از قاعدهٔ ضرب P(A′∩B′)=P(A′)×P(B′|A′)=۰٫۷×۰٫۸=۰٫۵۶. بنابراین P(A∪B)=۱−۰٫۵۶=۰٫۴۴ که گزینهٔ ۳ است. گزینهٔ ثبت‌شده (۰٫۶۵) فقط از خوانش ۰٫۵ به‌دست می‌آید و با متن چشمی صفحهٔ چاپی ناسازگار است.",
+      "computation": "P(A)=0.3, P(not B|not A)=0.8 -> P(A union B)=1-0.7*0.8=0.44 -> option 3 vs candidate 1 (0.65 from 0.5 reading)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.55",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Conditional expectation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Conditional_expectation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "امید ریاضی شرطی E(Y|X) میانگین وزنی مقادیر Y با توزیع شرطی است و E(Y)=Σ yP(Y=y)."
+        },
+        {
+          "title": "Conditional Expectation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConditionalExpectation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "امید ریاضی شرطی از توزیع شرطی محاسبه می‌شود و امید ریاضی کل از حاشیه‌ای کردن توزیع مشترک به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "در رونویسی چشمی صفحهٔ اصلی، جدول توزیع مشترک دارد: ردیف X=−۲ با P(Y=۱)=۰٫۲ و P(Y=۲)=۰٫۶ و ردیف X=۲ با مقادیر a و b؛ پرچم بازبینی دربارهٔ هم‌ترازی جدول ثبت شده است. مجموع ردیف X=۲ برابر ۱−۰٫۸=۰٫۲ است و با P(Y=۲|X=۲)=۰٫۷۵ می‌شود b=۰٫۱۵ و a=۰٫۰۵؛ آنگاه P(Y=۱)=۰٫۲۵ و P(Y=۲)=۰٫۷۵ و E(Y)=۱٫۷۵ که در گزینه‌های چاپی (۱٫۵، ۱٫۴، ۰٫۵، −۰٫۲) نیست. در متن بانک جدول و شرط متفاوت است (X=۱: ۰٫۶ و ۰٫۲؛ P(Y=۲|X=۲)=۰٫۲۵) که E(Y)=۱٫۲۵ می‌دهد و گزینهٔ ثبت‌شده به آن اشاره دارد؛ اما ستون گزینه‌های چاپی هم به‌هم‌ریخته است. تا بازبینی متخصص دربارهٔ هم‌ترازی جدول، پاسخ نهایی ثبت نمی‌شود.",
+      "computation": "high-res table+0.75 gives E(Y)=7/4 not among options (1.5,1.4,0.5,-0.2); bank variant gives 1.25 -> needs review",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.56",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Poisson distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در فرایند پواسون با نرخ λ، احتمال نبودن رخداد در بازهٔ t برابر e^{−λt} است."
+        },
+        {
+          "title": "Memorylessness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Memorylessness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "توزیع نمایی/فرایند پواسون بی‌حافظه است؛ گذشت زمان بدون رخداد احتمال نبودن رخداد در بازهٔ بعدی را تغییر نمی‌دهد."
+        },
+        {
+          "title": "Poisson Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PoissonDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "توزیع پواسون احتمال شمار رخدادها در بازهٔ زمانی با آهنگ میانگین λ را تعریف می‌کند."
+        },
+        {
+          "title": "Exponential Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ExponentialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "توزیع نمایی زمان انتظار تا رخداد بعدی با میانگین ۱/λ و تابع بقای e^{−λt} است."
+        }
+      ],
+      "rationale_fa": "نرخ تماس ۱۲ نفر در ساعت یعنی λ=۰٫۲ نفر در دقیقه. بی‌حافظگی فرایند پواسون یعنی پس از دو دقیقهٔ بدون تماس، احتمال نبودن تماس در t دقیقهٔ بعد نیز e^{−λt} است. اگر نمای چاپی e^{−۱٫۲} باشد آنگاه ۰٫۲t=۱٫۲ ⇒ t=۶ (گزینهٔ ۲)؛ اگر e^{−۱٫۵} باشد t=۷٫۵ (گزینهٔ ۳ نامزد)؛ و رونویسی چشمی صفحهٔ اصلی به‌صورت تحت‌اللفظی e^{−۰٫۲} ثبت شده که t=۱ می‌دهد و هیچ گزینه‌ای ندارد. پرچم‌های بازبینی نیز به نیاز به بررسی نمای چاپی و سازگاری گزینه‌ها اشاره دارند؛ تا روشن شدن نمای چاپی پاسخ نهایی تعیین نمی‌شود.",
+      "computation": "lambda=0.2/min; printed exponent ambiguous: e^-1.2 -> 6 (opt2), e^-1.5 -> 7.5 (opt3), literal e^-0.2 -> 1 (no option)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.57",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس نمونه با n−۱ در مخرج برآورد نااریب واریانس جامعه است و در نمونه‌گیری بدون جایگزینی انحراف معیار میانگین با ضریب اصلاح محدودیت جامعه تصحیح می‌شود."
+        },
+        {
+          "title": "Sample Variance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SampleVariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "برآورد نااریب واریانس جامعه s²=(Σ(x−x̄)²)/(n−۱) و امید ریاضی آن برابر واریانس جامعه است."
+        }
+      ],
+      "rationale_fa": "در متن چشمی صفحهٔ اصلی عبارت «میانگین و واریانس توزیع نمونه‌گیری میانگین روزهای غیبت ... برای نمونه‌های تصادفی ۴تایی» آمده و پرچم بازبینی دربارهٔ اینکه کدام آماره خواسته شده ثبت است. با داده‌های ۵، ۷، ۹، ۶، ۳ میانگین ۶ و مجموع توان دوم انحرافات ۲۰ است، پس واریانس صحیح جامعه S²=۲۰/(۵−۱)=۵. اگر منظور متن بانک «میانگین توزیع نمونه‌گیری واریانس» باشد، امید ریاضی s² برابر ۵ (گزینهٔ ۲ نامزد) می‌شود. اما اگر منظور رونویسی چشمی «میانگین و واریانس توزیع نمونه‌گیری میانگین» باشد، میانگین توزیع نمونه‌گیری ۶ است و واریانس آن با اصلاح محدودیت جامعه (۵/۴)(۴/۵)=۵/۱۶≈۰٫۳۱ که در گزینه‌ها نیست؛ گزینه‌های تک‌عددی فقط با خوانش بانک سازگارند. تا رفع ابهام صورت سؤال، نیازمند بازبینی می‌ماند.",
+      "computation": "data 5,7,9,6,3: mean=6, SS=20, S^2=5; E[s^2]=5 (opt2) matches bank; alternative wording mean/var of xbar gives 6 and 5/16 (no option)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.58",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Standard error - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Standard_error",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "خطای معیار نسبت نمونه برابر √(p(۱−p)/n) است و آمارهٔ Z از نسبت اختلاف به خطای معیار ساخته می‌شود."
+        },
+        {
+          "title": "Standard Error -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardError.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "خطای معیار میانگین برابر انحراف معیار تقسیم بر جذر حجم نمونه و خطای معیار نسبت از √(pq/n) است."
+        },
+        {
+          "title": "Z-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Z-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در آزمون نسبت/میانگین، فاصلهٔ اطمینان و انحراف مجاز از آمارهٔ آزمون ضرب در خطای معیار به‌دست می‌آید."
+        },
+        {
+          "title": "Confidence interval - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حاشیهٔ خطای نسبت برابر z×√(p̂(۱−p̂)/n) است."
+        }
+      ],
+      "rationale_fa": "در نمونهٔ ۴۰۰تایی، ۸ کالا معیوب است؛ پس نسبت نمونه p̂=۸/۴۰۰=۰٫۰۲ است. خطای معیار نسبت برابر √(p̂(۱−p̂)/n)=√(۰٫۰۲×۰٫۹۸/۴۰۰)=√(۰٫۰۰۰۰۴۹)=۰٫۰۰۷ یعنی ۰٫۷٪ است. با آمارهٔ آزمون ۲، انحراف از نسبت برابر ۲×۰٫۰۰۷=۰٫۰۱۴ یعنی ۱٫۴٪ است. پس گزینهٔ ۳ درست است و با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "SE=sqrt(0.02*0.98/400)=0.007; 2*SE=0.014=1.4% -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.59",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Pooled variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pooled_variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس مشترک دو نمونه برابر میانگین وزنی واریانس‌های نمونه با درجهٔ آزادی است و واریانس تفاضل میانگین‌ها sp²(۱/n۱+۱/n۲) است."
+        },
+        {
+          "title": "Student's t-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Student's_t-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در آزمون تفاضل میانگین‌های دو نمونهٔ مستقل با واریانس برابر، خطای معیار تفاضل از واریانس مشترک و معکوس حجم نمونه‌ها ساخته می‌شود."
+        },
+        {
+          "title": "Student's t-Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Studentst-Distribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آمارهٔ t برای تفاضل میانگین‌ها از واریانس مشترک و درجهٔ آزادی n۱+n۲−۲ محاسبه می‌شود."
+        }
+      ],
+      "rationale_fa": "برای دو نمونهٔ مستقل با واریانس برابر، واریانس مشترک sp²=((n۱−۱)s۱²+(n۲−۱)s۲²)/(n۱+n۲−۲)=((۱۵)(۴)+(۱۰)(۹))/۲۵=(۶۰+۹۰)/۲۵=۶ است. واریانس توزیع نمونه‌گیری تفاضل میانگین‌ها برابر sp²(۱/n۱+۱/n۲)=۶(۱/۱۶+۱/۱۱)=۶×۲۷/۱۷۶=۱۶۲/۱۷۶≈۰٫۹۲ است. پس گزینهٔ ۱ درست است و با پاسخ ثبت‌شده هم‌خوان می‌شود؛ گزینه‌های رونویسی چشمی نیز همین ترتیب را دارد.",
+      "computation": "sp2=((15*4)+(10*9))/25=6; Var(xbar1-xbar2)=6(1/16+1/11)=162/176=0.92045 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1405.60",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Pearson correlation coefficient - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب همبستگی پیرسون برابر ریشهٔ دوم ضرب شیب دو خط رگرسیون است و علامت آن با شیب‌های هم‌علامت منفی می‌شود."
+        },
+        {
+          "title": "Simple linear regression - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simple_linear_regression",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "رابطهٔ شیب دو خط رگرسیون با همبستگی: b_yx=ρ sy/sx و b_xy=ρ sx/sy، پس ρ=sign×√(b_yx b_xy)."
+        },
+        {
+          "title": "Correlation Coefficient -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/CorrelationCoefficient.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "ضریب همبستگی بین منفی یک و مثبت یک است و از نسبت کوواریانس به ضرب انحراف‌های معیار یا ریشهٔ ضرب شیب‌ها به‌دست می‌آید."
+        },
+        {
+          "title": "Least Squares Fitting -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "خطوط رگرسیون کمترین مربعات y روی x و x روی y خطوطی با شیب‌های از دو ضریب رگرسیون هستند که حاصل‌ضرب آن‌ها r² است."
+        }
+      ],
+      "rationale_fa": "رونویسی چشمی صفحهٔ اصلی معادلات را x̂_y=۸−۰٫۴۸y و ŷ_x=۵−۳x نشان می‌دهد. در رگرسیون خطی ضریب همبستگی از ρ=−√(b_yx×b_xy) با شیب‌های هم‌علامت منفی به‌دست می‌آید: |ρ|=√(۰٫۴۸×۳)=√۱٫۴۴=۱٫۲ ⇒ ρ=−۱٫۲. این عدد با گزینهٔ ۴ (−۱٫۲) برابر است و با گزینهٔ نامزد هم می‌خواند، اما |ρ|>۱ از نظر ریاضی ناممکن است؛ پرچم‌های بازبینی نیز به ناسازگاری ضریب‌های چاپی (r²=۱٫۴۴>۱) و لزوم اصلاحیهٔ متخصص پیش از تعیین پاسخ اشاره دارند. بنابراین فعلاً نیازمند بازبینی است و به‌عنوان تأییدشده ثبت نمی‌شود.",
+      "computation": "slopes -0.48 and -3 -> |r|=sqrt(1.44)=1.2 > 1 impossible; signed r=-1.2 -> option 4 but mathematical inconsistency -> review",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.1",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Probability density function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Probability_density_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "توزیع متغیر پیوسته با دسته‌بندی بازه‌ها/تراکم احتمال نمایش داده می‌شود و منحنی تراکم برای مقایسهٔ چند توزیع پیوسته به‌کار می‌رود."
+        },
+        {
+          "title": "Probability Density Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تابع چگالی احتمال توزیع پیوسته را توصیف می‌کند و نمودار آن شکل توزیع در بازه‌های پیوسته را نشان می‌دهد."
+        }
+      ],
+      "rationale_fa": "برای داده‌های پیوسته که در بازه‌های دسته‌بندی شده‌اند، چندضلعی فراوانی یک منحنی/خط شکسته برحسب فراوانی یا چگالی هر بازه می‌سازد و می‌توان چند چنین نموداری را روی یک محور برای مقایسهٔ توزیع سه صنعت رسم کرد. بافت‌نگار یا فراوانی تجمعی برای نمایش هم‌زمان و مقایسهٔ چند توزیع پیوسته این‌گونه مناسب نیستند. پس گزینهٔ ۳ (چندضلعی) درست است و با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "continuous grouped income classes; frequency polygon overlays multiple distributions -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.2",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در توزیع چوله به راست (دنبالهٔ کشیده در سمت راست) نما کوچک‌تر از میانه و میانه کوچک‌تر از میانگین است."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چولگی مثبت (راست‌چوله) به معنی دنبالهٔ کشیدهٔ سمت راست و میانگین بزرگ‌تر از میانه و نماست."
+        }
+      ],
+      "rationale_fa": "هیستوگرام شکل نمایش‌داده‌شده در صفحهٔ ۲ دفترچهٔ ۱۲۶D قله‌ای در سمت چپ و دنبالهٔ کشیده به سمت راست دارد، یعنی توزیع راست‌چوله است. در چولگی مثبت (راست‌چوله) رابطهٔ نما < میانه < میانگین برقرار است که گزینهٔ ۲ است. گزینهٔ ثبت‌شدهٔ ۴ («میانگین < میانه، نما ندارد») با شکل نمودار سازگار نیست؛ رونویسی چشمی صفحه نیز گزینهٔ ۲ را چنین نشان می‌دهد.",
+      "computation": "right-skewed histogram -> mode < median < mean -> option 2 vs candidate 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.3",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Arithmetic mean - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arithmetic_mean",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مجموع انحرافات حول میانگین صفر است و مجموع توان دوم انحرافات حول میانگین کمینه است: Σ(x−x̄)²=Σx²−n x̄²≥۰."
+        },
+        {
+          "title": "Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Mean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانگین حساب با تقسیم مجموع مقادیر بر تعداد آن‌ها تعریف می‌شود و Σ(x_i−x̄)=۰ است."
+        },
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس مجموع X+Y برابر Var(X)+Var(Y)+۲Cov(X,Y) است و واریانس aX برابر a²Var(X)."
+        }
+      ],
+      "rationale_fa": "عبارت گزینهٔ ۴ می‌گوید Σx_i² از n x̄² کوچک‌تر است، اما چون Σ(x_i−x̄)²=Σx_i²−n x̄²≥۰ است، همواره Σx_i²≥n x̄² و نامساوی گزینهٔ ۴ وارونه است؛ پس این عبارت نادرست است. گزینه‌های ۱ (Σ(x_i−x̄)=۰)، ۲ (کمینه بودن مجموع قدر مطلق انحرافات حول میانه) و ۳ (کمینه بودن Σ(x_i−c)² در c=x̄) درست‌اند. پس گزینهٔ ۴ پاسخ درست به «کدام نادرست است؟» است و با پاسخ ثبت‌شده هم‌خوان می‌شود.",
+      "computation": "sum (x_i-xbar)^2 = sum x_i^2 - n xbar^2 >= 0 -> sum x_i^2 >= n xbar^2; option 4 reverses inequality -> false statement -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1397.126D.4",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب چولگی پیرسون برابر ۳(میانگین−میانه)/انحراف معیار است."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چولگی عدم تقارن توزیع را با گشتاور سوم یا رابطهٔ میانگین، میانه و انحراف معیار می‌سنجد."
+        },
+        {
+          "title": "Median - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Median",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مجموع قدر مطلق انحرافات حول میانه کمینه است و میانه تحت تبدیل خطی y=ax+b به a×median(x)+b تبدیل می‌شود."
+        },
+        {
+          "title": "Median -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Median.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانه مقدار میانی داده‌های مرتب‌شده است و مینیمم‌کنندهٔ مجموع قدر مطلق انحرافات است."
+        }
+      ],
+      "rationale_fa": "برای متغیر x میانگین ۶، نما ۹ و واریانس ۴ (پس انحراف معیار ۲) است. در رابطهٔ چولگی پیرسون ۳(میانگین−میانه)/σ=(میانگین−نما)/σ ⇒ ۳(۶−median)/۲=(۶−۹)/۲=−۱٫۵ ⇒ ۶−median=−۱ ⇒ median(x)=۷. چون y=x/۲+۵ یک تبدیل خطی صعودی است، میانهٔ y برابر ۷/۲+۵=۸٫۵ می‌شود که گزینهٔ ۳ (۸/۵) است و با پاسخ ثبت‌شده هم‌خوان است.",
+      "computation": "3(6-med)/2=(6-9)/2 -> med=7; median y=7/2+5=8.5 -> option 3",
+      "expertReviewed": false
+    }
+  ]
+}

@@ -73,6 +73,7 @@ import os
 import re
 import sys
 import unicodedata
+from functools import lru_cache
 from functools import partial
 from typing import Callable, Iterable, List, Optional, Sequence, Union
 
@@ -80,7 +81,7 @@ from typing import Callable, Iterable, List, Optional, Sequence, Union
 # Constants
 # ---------------------------------------------------------------------------
 
-__version__ = "1.4.0"  # keep in sync with SKILL.md and .claude-plugin/plugin.json
+__version__ = "2.1.1"  # keep in sync with SKILL.md and .claude-plugin/plugin.json
 
 # Zero-Width Non-Joiner (نیم‌فاصله) — the heart of Persian typography
 ZWNJ = "\u200c"
@@ -134,10 +135,13 @@ _PUNCT_TO_FA = {
 # Common Persian verb prefixes that take ZWNJ
 _VERB_PREFIXES = ("می", "نمی", "بر", "باز", "بی", "می\u200c")  # last one is already-correct
 
-# Preverb particles that join the verb stem with ZWNJ removal (compound verbs).
-# 'در', 'بر', 'بی' are excluded because they are common prepositions/adjectives
-# (e.g. 'بی داشتن', 'در گفتن', 'بر داشتن') whose automatic joining corrupts prose.
-_COMPOUND_PREFIXES = ("فرا", "باز", "فرورد", "وا")
+# Match complete pairs. Combining every prefix with every stem would turn
+# ordinary phrases such as «در را باز کرد» into a single verb.
+_COMPOUND_VERB = re.compile(
+    r"\b(?:فرا[ \t]+(?:گرفتن|گرفت|گرفته|رسید|رسیدن|خواند|خواندن)"
+    r"|باز[ \t]+(?:گشتن|گشت|گشتم|گشته|یافت|یافتن|گرفتن|گرفت)"
+    r"|وا[ \t]+(?:گذاشت|گذاشتن|داشت|داشتن|ایستاد|ایستادن))\b"
+)
 
 # Suffixes that attach with ZWNJ
 _SUFFIXES = ("تر", "ترین", "ها", "های", "هایی", "هایی که", "ام", "ات", "اش")
@@ -169,7 +173,7 @@ _MD_LIST = re.compile(r"^\s*[-*+]\s+|^\s*\d+\.\s+", flags=re.MULTILINE)
 
 # Ellipsis regexes (3+ dots with optional spaces → single …)
 # We don't consume trailing whitespace — that's remove_extra_spaces's job.
-_ELLIPSIS_DOTS = re.compile(r"(?:\.\s*){2,}\.")        # ... or . . .
+_ELLIPSIS_DOTS = re.compile(r"(?:\.[ \t]*){2,}\.")        # ... or . . .
 _ELLIPSIS_MANY = re.compile(r"\.{4,}")                  # 4+ raw dots → …
 _ELLIPSIS_COLLAPSE = re.compile(r"\u2026{2,}")          # ……… → …
 
@@ -204,23 +208,69 @@ _PROTECT_OPEN = ""
 _PROTECT_CLOSE = ""
 
 # Fenced code first — it can legitimately contain ` and | characters.
-_FENCED_CODE = re.compile(r"^[ \t]*(`{3,}|~{3,})[^\n]*\n(?:.*?\n)??[ \t]*\1[^\n]*$",
-                          re.MULTILINE | re.DOTALL)
+# A fence may sit inside a blockquote, and an unclosed one runs to the end of
+# the text, as in Markdown.
+_FENCED_CODE = re.compile(
+    r"^(?:[ \t]*>)*[ \t]*(`{3,}|~{3,})[^\n]*\n"
+    r"(?:(?:[\s\S]*?\n)??(?:[ \t]*>)*[ \t]*\1[^\n]*$|[\s\S]*\Z)", re.MULTILINE)
+# YAML front matter: only when every line looks like YAML, so a document that
+# merely opens with a horizontal rule keeps its prose editable.
+_FRONT_MATTER = re.compile(
+    r"\A\ufeff?---[ \t]*\r?\n(?:(?:[\w.-]+:(?:[ \t].*)?|[ \t]+\S.*|-[ \t].*|#.*|[ \t]*)\r?\n)*?(?:---|\.\.\.)[ \t]*$",
+    re.MULTILINE)
+# «۱.» is not a Markdown list marker: the list would turn into plain text.
+_LIST_MARKER = re.compile(r"^(?:[ \t]*>)*[ \t]*\d{1,3}[.)](?=[ \t])", re.MULTILINE)
 _TABLE_ROW = re.compile(r"^[ \t]*\|.*$", re.MULTILINE)
 _INLINE_CODE = re.compile(r"`[^`\n]+`")
+# Elements whose content is code, then every other HTML tag. A tag may span
+# lines and hold «>» inside a quoted value. Requiring well-formed attributes
+# keeps comparisons in prose («اگر a < b و c > d») out of the match. Comments
+# are left alone: the linter reads its ignore directives from them.
+_HTML_CODE = re.compile(r"<(script|style|pre|code)\b[^>]*>[\s\S]*?</\1\s*>", re.IGNORECASE)
+_HTML_TAG = re.compile(
+    r"""</?[A-Za-z][A-Za-z0-9:-]*"""
+    r"""(?:\s+[A-Za-z_:@][A-Za-z0-9_:.@-]*(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'=<>`]+))?)*"""
+    r"""\s*/?>"""
+)
 
 # Additional regions that must stay Latin/exact: URLs, emails, phone numbers,
 # IBANs, DOIs, English citations, software versions, and technical identifiers.
 _PROTECTED_PATTERNS = (
+    _FRONT_MATTER,
     _FENCED_CODE,
     _TABLE_ROW,
     _INLINE_CODE,
+    _HTML_CODE,
+    _HTML_TAG,
+    _LIST_MARKER,
+    # Link and image targets, reference definitions and labels, footnote labels.
+    re.compile(r"(?<=\]\()(?:[^()\n]|\([^()\n]*\))+(?=\))"),
+    re.compile(r"^[ ]{0,3}\[[^\]^\n][^\]\n]*\]:[ \t]*[^\s\u0600-\u06ff]\S*(?:[ \t]+[\"'(].*)?$", re.MULTILINE),
+    re.compile(r"(?<=[^\W\d]\])\[[A-Za-z0-9_-]+\]"),
+    re.compile(r"\[\^[^\]\s]+\]"),
+    # HTML entities, and message placeholders: ICU blocks, {{count}}, ${user_1},
+    # {% if %}, %(name)03d, %1$02d, %.2f. «50%» in prose is not one of them.
+    re.compile(r"&(?:#[0-9]+|#[xX][0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]*);"),
+    re.compile(r"\{[ \t]*\w+[ \t]*,[ \t]*(?:plural|selectordinal|select|number|date|time)\b"
+               r"(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\}"),
+    re.compile(r"\{%.*?%\}|\$?\{\{?[ \t]*[A-Za-z0-9_][A-Za-z0-9_.:,#%+| \t\[\]-]*\}\}?"),
+    re.compile(r"%(?:\([A-Za-z_]\w*\)|[1-9][0-9]*\$)?[-+0#]*[0-9]*(?:\.[0-9]+)?[sdifxXeEgGcu@](?![A-Za-z0-9_])"),
+    # Two trailing spaces signal a Markdown hard line break.
+    re.compile(r"(?<=\S) {2,}(?=\r?\n)"),
+    # LaTeX display and inline math (protected so digits, commas and quotes stay valid TeX;
+    # inline $...$ follows Pandoc tex_math_dollars rules to avoid matching $100 currency)
+    re.compile(r"\$\$[\s\S]+?\$\$"),
+    re.compile(r"\\\[[\s\S]+?\\\]"),
+    re.compile(r"\\\([^\n]+?\\\)"),
+    re.compile(r"(?<![\\$])\$(?![ \t\n$])(?:\\text\{[^}\n]*\}|\\.|[^$\n\u0600-\u06ff])+?(?<![ \t\n\\$])\$(?![0-9$])"),
     # English bibliography lines starting with [digit] followed by Latin author
     re.compile(r"^[ \t]*\[\d+\]\s+[A-Za-z].*$", re.MULTILINE),
     # Full URLs (http/https/www)
     re.compile(r"https?://[^\s)\]}>\"'\u060c\u061b\u061f]+|www\.[^\s)\]}>\"'\u060c\u061b\u061f]+"),
     # Email addresses
     re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"),
+    # Keep account handles intact, including digits after underscores.
+    re.compile(r"(?<!\w)@[A-Za-z0-9_]+"),
     # IBAN
     re.compile(r"\b[A-Z]{2}\d{2}[A-Za-z0-9]{12,30}\b"),
     # International phone numbers with + or 00
@@ -229,10 +279,20 @@ _PROTECTED_PATTERNS = (
     re.compile(r"\b(?:doi:\s*)?10\.\d{4,9}/[-._;()/:A-Za-z0-9]+"),
     # English parenthetical citations (e.g. (Habermas, 1984: 86))
     re.compile(r"\([A-Za-z][^)\n]*\d{4}[^)\n]*\)"),
+    # IPv4 endpoints.
+    re.compile(r"(?<![\w.])(?:[0-9]{1,3}\.){3}[0-9]{1,3}(?::[0-9]{1,5})?\b"),
     # Software versions: standalone starting with v/V (v1.28.2), or following a Latin name (Python 3.11, Ubuntu 22.04)
     # Standalone decimals in Persian prose (e.g. 2.5 میلیون تومان) are intentionally NOT protected.
-    re.compile(r"\b[vV]\d+(?:\.\d+)+(?:[a-zA-Z0-9_.-]*)\b"),
+    re.compile(r"\b[vV]\d+(?:\.\d+)+(?:[a-zA-Z0-9_.+-]*)\b"),
     re.compile(r"\b[A-Za-z][A-Za-z0-9_.-]*[ \t:=]+\d+(?:\.\d+)+(?:[a-zA-Z0-9_.-]*)\b"),
+    # Bare versions (1.2.3), but not dates written with dots (1404.9.29, 20.12.2026)
+    re.compile(r"(?<![\d.])(?!1[34]\d\d\.|(?:19|20)\d\d\.|\d+\.\d+\.\d{4}\b)\d+(?:\.\d+){2,}(?:[-+][A-Za-z0-9.+-]+)?"),
+    # File names and paths (report_123.txt, docs/v2/3.html, /api/23?ref=y) and
+    # identifiers (user_1)
+    re.compile(r"(?<![\w/])(?:~|\.{1,2})?/(?=[^\s/]*[A-Za-z])[A-Za-z0-9_./?=&%#~+-]*[A-Za-z0-9_/]"),
+    re.compile(r"\b[A-Za-z][A-Za-z0-9_.-]*(?:/[A-Za-z0-9_.-]*[A-Za-z0-9_])+"),
+    re.compile(r"(?<![\w.-])[A-Za-z0-9][A-Za-z0-9_.-]*\.[A-Za-z][A-Za-z0-9]{0,5}\b"),
+    re.compile(r"\b[A-Za-z_][A-Za-z0-9]*(?:_[A-Za-z0-9]+)+\b"),
     # Alphanumeric hardware/model tokens: H100, B200, WH-1000XM5, MP3, QN1, V1, X1, β1, etc.
     re.compile(r"\b[A-Za-z0-9]+-[A-Za-z0-9-]*\d+[A-Za-z0-9-]*\b"),
     re.compile(r"\b[A-Za-z\u0370-\u03ff\u1f00-\u1fff]+[0-9]+[A-Za-z0-9]*\b"),
@@ -240,6 +300,13 @@ _PROTECTED_PATTERNS = (
     re.compile(r"\bHTTP\s+\d{3}\b"),
     # Technical units
     re.compile(r"\b\d+(?:\.\d+)?\s*(?:mm|cm|m|km|kbps|Mbps|Gbps|kHz|MHz|GHz|ms|s|Mi|Gi|MB|GB)\b"),
+    # A quotation or a whole line with Latin letters and no Persian ones is
+    # English: its commas, question marks and digits stay English.
+    re.compile(r"(?<=«)(?=[^»\n]*[A-Za-z])[^«»\n\u0600-\u06ff]+(?=»)"),
+    re.compile(r"(?:(?<=[\s(]\")|(?<=^\"))(?=[^\"\n]*[A-Za-z])[^\"\n\u0600-\u06ff]+(?=\")", re.MULTILINE),
+    # HTML comments stay visible: the linter reads its directives from them.
+    re.compile(r"^(?![ \t]*<!--)(?=(?:\ue000[A-Z]+\ue001|[^\nA-Za-z\ue000])*[A-Za-z])"
+               r"(?:\ue000[A-Z]+\ue001|[^\n\u0600-\u06ff\ue000\ue001])+$", re.MULTILINE),
 )
 
 
@@ -254,8 +321,8 @@ def _encode_index(i: int) -> str:
 
 
 def protect_regions(text: str):
-    """Replace code fences, table rows, inline code, URLs, emails, versions,
-    and other technical tokens with placeholders.
+    """Replace code fences, table rows, inline code, HTML tags, URLs, emails,
+    versions, and other technical tokens with placeholders.
 
     Returns (masked_text, tokens). Restore with restore_regions().
     """
@@ -282,52 +349,40 @@ def _placeholder(i: int, original: str) -> str:
     return f"{_PROTECT_OPEN}{_encode_index(i)}{chr(10) * original.count(chr(10))}{_PROTECT_CLOSE}"
 
 
+def drop_markup(text: str, tokens: Sequence[str]) -> str:
+    """Remove protected HTML tags and list markers from masked text, keeping
+    its line numbers.
+
+    They are not words, so they must not count as the Latin word a Persian
+    line starts with.
+    """
+    for i, original in enumerate(tokens):
+        if _HTML_TAG.fullmatch(original) or re.fullmatch(r"[ \t>]*\d{1,3}[.)]", original):
+            text = text.replace(_placeholder(i, original), "\n" * original.count("\n"))
+    return text
+
+
 def restore_regions(text: str, tokens: Sequence[str]) -> str:
     """Put the protected regions back exactly as they were."""
-    for i, original in enumerate(tokens):
+    # Later matches can contain earlier placeholders (e.g. code inside math).
+    for i in reversed(range(len(tokens))):
+        original = tokens[i]
         text = text.replace(_placeholder(i, original), original)
     return text
 
 # Collapsed-letter pattern: عااااللللیییی → عالی (3+ repeats → 1)
-_REPEATED_LETTER = re.compile(r"(.)\1{2,}")
-_REPEATED_LETTER_DICT = re.compile(r"(.)\1+")
+_REPEATED_LETTER = re.compile(r"([ء-غف-يپچژکگی])\1{2,}")
 
 # Common Persian misspellings → correct form (curated subset for spellcheck)
 # This is NOT a full dictionary — it covers frequent mistakes.
 _COMMON_MISSPELLINGS = {
-    "بهشتی": "بهشتی",
     "لطفا": "لطفاً",
-    "ممنون": "ممنون",
-    "متشکرم": "متشکرم",
     "انشاالله": "ان‌شاءالله",
     "انشاءالله": "ان‌شاءالله",
     "ان شا الله": "ان‌شاءالله",
     "بهرحال": "به‌هرحال",
     "به هر حال": "به‌هرحال",
     "میتوان": "می‌توان",
-    "می‌توانم": "می‌توانم",
-    "چطور": "چطور",
-    "کی": "کی",
-    "که": "که",
-    "است": "است",
-    "هست": "هست",
-    "بود": "بود",
-    "شد": "شد",
-    "داد": "داد",
-    "خواست": "خواست",
-    "رفت": "رفت",
-    "آمد": "آمد",
-    "دید": "دید",
-    "گفت": "گفت",
-    "کرد": "کرد",
-    "داد": "داد",
-    "زد": "زد",
-    "خورد": "خورد",
-    "نوشت": "نوشت",
-    "دانست": "دانست",
-    "شناخت": "شناخت",
-    "فهمید": "فهمید",
-    "بخشود": "بخشود",
 }
 
 
@@ -400,6 +455,12 @@ def load_dictionary(path: Optional[str] = None) -> set:
     global _DICT_RANK
     _DICT_RANK = rank
     return words
+
+
+@lru_cache(maxsize=None)
+def _bundled_words() -> frozenset:
+    """The bundled word list, read once and only when a rule needs it."""
+    return frozenset(load_dictionary())
 
 
 _DICT_RANK: dict = {}
@@ -592,7 +653,7 @@ def remove_extra_spaces(text: str) -> str:
     # had one: files normally end with a newline, and dropping it shows up as a
     # spurious diff in every version-controlled document the tool touches.
     ends_with_newline = text.endswith("\n")
-    text = text.strip()
+    text = text.strip("\n")
     if ends_with_newline:
         text += "\n"
     return text
@@ -603,7 +664,7 @@ def remove_extra_spaces(text: str) -> str:
 # ---------------------------------------------------------------------------
 
 def fix_arabic_chars(text: str) -> str:
-    """Map Arabic ي/ك/ة/ؤ/إ/أ to their Persian equivalents."""
+    """Normalize Arabic letter variants while preserving أ and ؤ."""
     return text.translate(_ARABIC_TO_PERSIAN)
 
 
@@ -668,42 +729,55 @@ def fix_repeated_punctuation(text: str) -> str:
     return fix_multiple_punctuations(text)
 
 
+_MAY_BEFORE = re.compile(r"(?:\bماه|[0-9۰-۹])[ \t]+$")
+_NOT_VERB_STEMS = frozenset("میلادی سال ماه امسال در از به تا که را با برای این آن هر".split())
+
+
 def fix_zwnj_verbs(text: str) -> str:
     """Insert ZWNJ between verb prefix and verb stem.
     'می روم' → 'می‌روم', 'نمی شود' → 'نمی‌شود'.
     """
-    # Handle می / نمی followed by space then a verb stem (Persian letters).
-    # The verb stem should be at least 2 letters and word-bounded.
-    text = re.sub(r"\b(ن?می)\s+([ء-ی]{2,})", r"\1" + ZWNJ + r"\2", text)
-    return text
+    def _join(m):
+        # «می» is also the month of May: «ماه می میلادی», «۵ می در تهران».
+        # Never join before a function word, and after a month word or a number
+        # join only a form the dictionary knows.
+        joined = m[1] + ZWNJ + m[2]
+        if m[1] == "می" and (m[2] in _NOT_VERB_STEMS or (
+                _MAY_BEFORE.search(text[max(0, m.start() - 12):m.start()])
+                and joined not in _bundled_words())):
+            return m[0]
+        return joined
+
+    return re.sub(r"\b(ن?می)[ \t]+([ء-غف-يپچژکگی]{2,})", _join, text)
 
 
 def fix_zwnj_compound_verbs(text: str) -> str:
     """Remove the space inside compound verbs formed from preverb + verb stem.
     'فرا گرفتن' → 'فراگرفتن', 'باز گشتن' → 'بازگشتن'.
     """
-    # We only join when followed by a known verb-stem pattern. Conservative:
-    # join prefix + space + stem when stem is a common verb root.
-    common_stems = (
-        "گرفتن|گرفت|می‌گیرم|گرفته|برداشتن|گشتن|گشت|گشتم|نشست|نشستن|ایستاد|ایستادن|"
-        "آمد|آمدن|رفت|رفتن|داشت|داشتن|شد|شدن|کرد|کردن|زد|زدن|خورد|خوردن|"
-        "یافت|یافتن|گذاشت|گذاشتن|داد|دادن|گفت|گفتن|دید|دیدن|دانست|دانستن"
-    )
-    pattern = re.compile(
-        r"\b(" + "|".join(_COMPOUND_PREFIXES) + r")\s+(" + common_stems + r")\b"
-    )
-    return pattern.sub(r"\1\2", text)
+    return _COMPOUND_VERB.sub(lambda m: "".join(m.group().split()), text)
 
+
+# Only undo a ZWNJ when both sides identify a familiar noun phrase.
+# A following «و» alone says nothing about the preceding comparative.
+_TAR_NOUNS = frozenset(
+    "خانه آشپزخانه اتاق میز پنجره صفحه سایت لباس کفش ظرف زمین کوزه "
+    "سبزی میوه گل نان شیرینی خیار سیب غذا آدم بچه پوست موی مو نسیم هوا".split()
+)
+_TAR_ADJECTIVES = frozenset(
+    "تمیز پاک مرتب تازه فرز خشک خالی چابک کثیف شاداب ترد باریک برشته "
+    "نرم براق شیرین خنک مرطوب".split()
+)
 
 _LEXICAL_COMPARATIVES = {"بهتر", "بیشتر", "کمتر", "پیشتر", "بدتر", "مهتر", "کهتر"}
-_COORD_COMP_AHEAD = re.compile(r"^\s+و\s+([ء-یء-۾]+)(?:\s+تر\b|\u200cتر\b)")
+_COORD_COMP_AHEAD = re.compile(r"^[ \t]+و[ \t]+([ء-غف-يپچژکگی]+)(?:[ \t]+تر\b|\u200cتر\b)")
 
 
 def _is_coord_comparative(tail: str) -> bool:
     """Check if ' و Y' represents a coordinated comparative (e.g. ' و پیچیده‌تر', ' و بهتر')."""
     if _COORD_COMP_AHEAD.match(tail):
         return True
-    m_lex = re.match(r"^\s+و\s+([ء-یء-۾]+)\b", tail)
+    m_lex = re.match(r"^[ \t]+و[ \t]+([ء-غف-يپچژکگی]+)\b", tail)
     return bool(m_lex and m_lex.group(1) in _LEXICAL_COMPARATIVES)
 
 
@@ -716,25 +790,28 @@ def fix_zwnj_suffixes(text: str) -> str:
       both 'تر' elements are comparative suffixes and receive ZWNJ.
     - Coordinated non-comparative compounds ('تر و تمیز', 'تر و تازه', 'تر و فرز', 'تر و خشک'):
       'تَر' is an independent adjective in a hendiadys compound; it stays detached.
-      Also un-joins any mistakenly attached 'X‌تر و Y' (e.g. 'سایت‌تر و تمیز' → 'سایت تر و تمیز').
+      Also un-joins recognized cases of 'X‌تر و Y' (e.g. 'سایت‌تر و تمیز' → 'سایت تر و تمیز').
     """
     # 1. plural suffixes: ها, های, هایی
-    text = re.sub(r"([ء-یء-۾]+)\s+(ها(?:ی|یی)?)\b", r"\1" + ZWNJ + r"\2", text)
+    text = re.sub(r"([ء-غف-يپچژکگی]+)[ \t]+(ها(?:ی|یی)?)\b", r"\1" + ZWNJ + r"\2", text)
     # 2. superlative suffix 'ترین' (always a suffix, never independent)
-    text = re.sub(r"([ء-یء-۾]{2,})\s+(ترین)\b", r"\1" + ZWNJ + r"\2", text)
+    text = re.sub(r"([ء-غف-يپچژکگی]{2,})[ \t]+(ترین)\b", r"\1" + ZWNJ + r"\2", text)
 
     # 3. un-join mistakenly attached 'تر' ONLY in non-comparative idioms (e.g. 'سایت‌تر و تمیز' → 'سایت تر و تمیز')
     def _unjoin_if_idiom(m):
-        w, tail = m.group(1), m.group(2)
-        if _is_coord_comparative(" و " + tail):
-            return m.group(0)  # Keep joined: سخت‌تر و پیچیده‌تر
-        return f"{w} تر و {tail}"
+        if m[1] not in _TAR_NOUNS or m[2] not in _TAR_ADJECTIVES:
+            return m[0]
+        if _is_coord_comparative(text[m.end():m.end() + 40]):
+            return m[0]
+        return m[1] + " تر"
 
-    text = re.sub(r"([ء-یء-۾]+)" + ZWNJ + r"تر\s+و\s+([ء-یء-۾]+)", _unjoin_if_idiom, text)
+    text = re.sub(r"\b([ء-غف-يپچژکگی]+)‌تر(?= و ([ء-غف-يپچژکگی]+)\b)", _unjoin_if_idiom, text)
 
     # 4. comparative suffix 'تر':
     def _join_tar(m):
         w = m.group(1)
+        if w in _TAR_NOUNS:
+            return m.group(0)  # «لباس تر»: wet clothes, not a comparative
         tail = text[m.end():m.end() + 40]
         if tail.startswith(" و "):
             if _is_coord_comparative(tail):
@@ -742,8 +819,11 @@ def fix_zwnj_suffixes(text: str) -> str:
             return m.group(0)  # Keep detached: تر و تمیز
         return w + ZWNJ + "تر"
 
-    text = re.sub(r"([ء-یء-۾]{2,})\s+تر\b", _join_tar, text)
+    text = re.sub(r"([ء-غف-يپچژکگی]{2,})[ \t]+تر\b", _join_tar, text)
     return text
+
+
+_NO_ENCLITIC = frozenset("یک و یا را به از در تا که با بر هر این آن".split())
 
 
 def fix_zwnj_possessives(text: str) -> str:
@@ -751,9 +831,11 @@ def fix_zwnj_possessives(text: str) -> str:
     'خانه ام' → 'خانه‌ام', 'کتابت' (no space — already joined correctly).
     """
     pattern = re.compile(
-        r"([ء-یء-۾][ء-یء-۾]*?)\s+(" + "|".join(_POSSESSIVES) + r")\b"
+        r"([ء-غف-يپچژکگی]+?)[ \t]+(" + "|".join(_POSSESSIVES) + r")\b"
     )
-    return pattern.sub(r"\1" + ZWNJ + r"\2", text)
+    # A function word carries no enclitic: «یک مان» is not «یک‌مان».
+    return pattern.sub(
+        lambda m: m[0] if m[1] in _NO_ENCLITIC else m[1] + ZWNJ + m[2], text)
 
 
 # ---------------------------------------------------------------------------
@@ -797,7 +879,11 @@ def normalize_persian(
 
     # 3-4. Diacritics + keshide removal
     for d in _DIACRITICS:
-        text = text.replace(d, "")
+        if d == "\u0654":
+            # Keep ezafe on final heh, including on a second normalization.
+            text = re.sub(r"(?<!ه)\u0654", "", text)
+        else:
+            text = text.replace(d, "")
     text = text.replace("\u0640", "")  # tatweel/keshide
 
     # 5. Digits → Persian
@@ -856,8 +942,8 @@ def _dict_aware_collapse(text: str, dictionary: set) -> str:
         if core in dictionary:
             return w
         # Build candidates from least to most aggressive
-        c_4to2 = re.sub(r"(.)\1{3,}", r"\1\1", core)         # 4+ → 2
-        c_3to2 = re.sub(r"(.)\1{2,}", r"\1\1", core)         # 3+ → 2
+        c_4to2 = re.sub(r"([ء-غف-يپچژکگی])\1{3,}", r"\1\1", core)         # 4+ → 2
+        c_3to2 = re.sub(r"([ء-غف-يپچژکگی])\1{2,}", r"\1\1", core)         # 3+ → 2
         c_3to1 = _REPEATED_LETTER.sub(r"\1", core)             # 3+ → 1
         for c in (c_4to2, c_3to2, c_3to1):
             if c != core and c in dictionary:
@@ -872,63 +958,42 @@ def _dict_aware_collapse(text: str, dictionary: set) -> str:
 # Spellcheck (paknevis-style, dictionary-assisted)
 # ---------------------------------------------------------------------------
 
-def spellcheck(
-    text: str,
-    dictionary: Optional[set] = None,
-    max_distance: int = 1,
-) -> str:
-    """Lightweight spell-checker. For each word not in the dictionary, find
-    the closest dictionary word within edit distance `max_distance` and
-    replace. Leaves correctly-spelled words untouched.
+def spellcheck(text: str) -> str:
+    """Fix only the misspellings in the curated table.
 
-    Notes:
-      * Uses Levenshtein distance with early termination.
-      * Applies curated common-misspelling fixes first (fast path).
-      * Dictionary is the bundled mini-dictionary by default; pass your own
-        set for production use.
+    Replacing every unknown word with its nearest neighbour changed correct
+    ones: «مؤلف» became «مکلف» and «رأی» became «روی». Everything outside the
+    table is a suggestion for a person to accept: spellcheck_suggestions().
     """
-    if dictionary is None:
-        dictionary = load_dictionary()
-    if not dictionary:
-        # No dictionary — only apply curated common-misspelling table
-        for wrong, right in _COMMON_MISSPELLINGS.items():
-            text = re.sub(r"\b" + re.escape(wrong) + r"\b", right, text)
-        return text
+    for wrong, right in _COMMON_MISSPELLINGS.items():
+        text = re.sub(r"(?<![\w\u200c])" + wrong + r"(?![\w\u200c])", right, text)
+    return text
 
-    def _fix_token(tok: str) -> str:
-        # Strip surrounding punctuation for lookup
-        m = re.match(r"^(\W*)(\S+?)(\W*)$", tok)
-        if not m:
-            return tok
-        pre, core, post = m.groups()
-        if not core or core in dictionary:
-            return tok
-        # Curated table first
-        if core in _COMMON_MISSPELLINGS:
-            return pre + _COMMON_MISSPELLINGS[core] + post
-        # Levenshtein search within max_distance. Ranking among candidates:
-        #   1. smaller edit distance
-        #   2. "doubled-letter collapse" candidates (متتن → متن) — the classic
-        #      fat-finger typo — beat everything else at the same distance
-        #   3. more frequent word (dictionary file order)
+
+# The word list spells «مؤلف» and «رأی» without hamza.
+_HAMZA_TO_PLAIN = str.maketrans("أؤئ", "اوی")
+
+
+def spellcheck_suggestions(text: str, dictionary: Optional[set] = None,
+                           max_distance: int = 1) -> List[tuple]:
+    """(word, closest dictionary word) for each unknown word. Edits nothing."""
+    words = _bundled_words() if dictionary is None else dictionary
+    masked, _ = protect_regions(text)
+    out = []
+    for core in dict.fromkeys(re.findall(r"(?<![\w\u200c])[ء-غف-يپچژکگی]{3,}(?![\w\u200c])", masked)):
+        if core in words or core.translate(_HAMZA_TO_PLAIN) in words:
+            continue
+        # Smaller distance first, then a collapsed double letter (متتن → متن),
+        # then the more frequent word.
         collapsed = re.sub(r"(.)\1+", r"\1", core)
-        best = None
-        best_key = (max_distance + 1, 1, float("inf"))
-        for w in dictionary:
-            if abs(len(w) - len(core)) > max_distance:
-                continue
-            d = _levenshtein(core, w, max_distance=max_distance + 1)
-            if d <= max_distance:
-                key = (d, 0 if (w == collapsed and w != core) else 1,
-                       _DICT_RANK.get(w, float("inf")))
-                if key < best_key:
-                    best_key = key
-                    best = w
-        if best is not None:
-            return pre + best + post
-        return tok
-
-    return " ".join(_fix_token(t) for t in text.split(" "))
+        best = min(
+            ((d, w != collapsed, _DICT_RANK.get(w, float("inf")), w)
+             for w in words if abs(len(w) - len(core)) <= max_distance
+             for d in (_levenshtein(core, w, max_distance=max_distance + 1),) if d <= max_distance),
+            default=None)
+        if best:
+            out.append((core, best[-1]))
+    return out
 
 
 def _levenshtein(a: str, b: str, max_distance: int = 2) -> int:
@@ -1011,7 +1076,7 @@ def edit_persian(text: str, do_spellcheck: bool = False,
     spacing that a table's columns depend on. Set it False only when you
     genuinely want those rules applied to everything.
 
-    If `do_spellcheck=True`, also runs the spell-checker at the end.
+    If `do_spellcheck=True`, also fixes the curated misspellings at the end.
     """
     tokens: Sequence[str] = ()
     if protect_code:
@@ -1068,8 +1133,72 @@ def needs_rlm(segment: str) -> bool:
     است.» therefore renders as a left-to-right paragraph: left-aligned, the
     final period on the wrong side, word order scrambled.
     """
-    return (is_rtl_dominant(segment) and first_strong(segment) == "L"
-            and not segment.lstrip().startswith(RLM))
+    segment = _HTML_TAG.sub("", segment)  # tags are not visible text
+    if first_strong(segment) != "L" or segment.lstrip().startswith(RLM):
+        return False
+    if is_rtl_dominant(segment):
+        return True
+    # «Kubernetes چیست؟»: one long Latin name outweighs the Persian letters, but
+    # the Persian punctuation and word count show whose sentence it is.
+    fa_words = len(re.findall(r"[\u0621-\u06d3\u200c]+", segment))
+    return (fa_words >= len(re.findall(r"[A-Za-z]+", segment)) > 0
+            and bool(re.search(r"[؟،؛][ \t]*$", segment)))
+
+
+# Tokens with no Persian letters: a code span, or a word ending in a Latin
+# letter or an ASCII digit.
+_LTR_TOKEN = r"(?:`[^`\n]+`|[^\s`،؛؟«»()\u0600-\u06ff→⇒\u2066-\u2069]*[A-Za-z0-9%])"
+_ARROW_CHAIN = re.compile(_LTR_TOKEN + r"(?:[ \t]*[→⇒][ \t]*" + _LTR_TOKEN + r")+")
+_ARROW_KEEP = re.compile(r"\u2066[^\u2069\n]*\u2069|`[^`\n]+`|(?:کلید|فلش|پیکان|دکمهٔ?|علامت)[ \t]+[→⇒]")
+_ARROW_FLIP = {"→": "←", "⇒": "⇐"}
+
+
+def fix_arrows(text: str) -> str:
+    """Make arrows in right-to-left lines point along the reading direction.
+
+    «مقدمه → روش» is laid out from right to left while the arrow keeps pointing
+    right, so it reads backwards: it becomes «مقدمه ← روش». In «1.9 → 1.10» the
+    two numbers swap sides; the whole run is wrapped in U+2066…U+2069 instead.
+    A run that starts with a Latin name (React → Vue) already displays in order.
+    Fenced code, code spans and English lines are untouched. Idempotent.
+    """
+    fenced = fenced_lines(text)
+    out = []
+    for i, line in enumerate(text.split("\n")):
+        if i in fenced or not ("→" in line or "⇒" in line):
+            out.append(line)
+            continue
+        rtl = first_strong(_HTML_TAG.sub("", line)) == "R"
+        kept: List[str] = []
+
+        def _keep(s: str) -> str:
+            kept.append(s)
+            return _placeholder(len(kept) - 1, s)
+
+        def _chain(m):
+            starts_latin = re.match(r"`?[^A-Za-z0-9]*[A-Za-z]", m[0])
+            return _keep(m[0] if starts_latin or not rtl else "\u2066" + m[0] + "\u2069")
+
+        line = re.sub(r"\u2066[^\u2069\n]*\u2069", lambda m: _keep(m[0]), line)
+        line = _ARROW_CHAIN.sub(_chain, line)
+        line = _ARROW_KEEP.sub(lambda m: _keep(m[0]), line)
+        for m in reversed(list(re.finditer(r"[→⇒]", line))):
+            before = re.search(r"\S*[ \t]*$", line[:m.start()])[0]
+            after = re.match(r"[ \t]*\S*", line[m.end():])[0]
+            persian = [bool(re.search(r"[\u0600-\u06ff]", s)) for s in (before, after)]
+            if rtl or all(persian):
+                line = line[:m.start()] + _ARROW_FLIP[m[0]] + line[m.end():]
+        out.append(restore_regions(line, kept))
+    return "\n".join(out)
+
+
+def fenced_lines(text: str) -> set:
+    """Zero-based numbers of the lines that belong to fenced code blocks."""
+    out: set = set()
+    for m in _FENCED_CODE.finditer(text):
+        first = text.count("\n", 0, m.start())
+        out.update(range(first, first + m.group(0).count("\n") + 1))
+    return out
 
 
 def fix_bidi(text: str) -> str:
@@ -1091,18 +1220,14 @@ def fix_bidi(text: str) -> str:
     Idempotent; fenced code blocks are left untouched.
     """
     out: List[str] = []
-    in_fence = False
-    for line in text.split("\n"):
+    fenced = fenced_lines(text)
+    for i, line in enumerate(text.split("\n")):
         stripped = line.lstrip()
-        if stripped.startswith("```") or stripped.startswith("~~~"):
-            in_fence = not in_fence
-            out.append(line)
-            continue
-        if in_fence or not stripped:
+        if i in fenced or not stripped:
             out.append(line)
             continue
         if stripped.startswith("|"):
-            cells = line.split("|")
+            cells = re.split(r"(?<!\\)\|", line)  # «\\|» is a pipe inside a cell
             fixed = []
             for cell in cells:
                 if needs_rlm(cell):
@@ -1163,6 +1288,7 @@ _FN_REGISTRY = {
     "fix_zwnj_compound_verbs": fix_zwnj_compound_verbs,
     "edit_persian": edit_persian,
     "fix_bidi": fix_bidi,
+    "fix_arrows": fix_arrows,
     "spellcheck": spellcheck,
     "clean": clean,
 }
@@ -1200,7 +1326,8 @@ def _parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
     )
     p.add_argument(
         "--spellcheck", action="store_true",
-        help="Also run spell-checker (only meaningful with --edit or --normalize).",
+        help="Also fix common misspellings and list other suspect words on stderr "
+             "(with --edit or --normalize).",
     )
     p.add_argument(
         "--fn", help="Run a single function by name. Use --list to see all.",
@@ -1263,6 +1390,12 @@ def _write_output(args: argparse.Namespace, text: str) -> None:
 
 
 def main(argv: Optional[Sequence[str]] = None) -> int:
+    # Windows consoles and pipes often default to cp1252, which has no Persian.
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8")
+        except (AttributeError, ValueError):
+            pass
     args = _parse_args(argv)
 
     if args.list:
@@ -1326,15 +1459,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         out = fix_bidi(out)
         applied.append("fix_bidi")
 
+    suggestions = spellcheck_suggestions(out) if args.spellcheck else []
     if args.json:
         payload = {
             "input": text,
             "output": out,
             "steps_applied": applied,
         }
+        if args.spellcheck:
+            payload["spelling_suggestions"] = suggestions
         sys.stdout.write(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     else:
         _write_output(args, out)
+        for word, suggestion in suggestions:
+            sys.stderr.write(f"spelling: «{word}» → «{suggestion}»? (not applied)\n")
     return 0
 
 

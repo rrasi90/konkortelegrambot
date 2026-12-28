@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 1,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1391.161",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Floor and ceiling functions - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Floor_and_ceiling_functions",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع کف [x] بزرگ‌ترین عدد صحیح کوچک‌تر یا مساوی x است؛ پس [x] − x در بازهٔ (−1, 0] قرار می‌گیرد."
+        },
+        {
+          "title": "Floor Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/FloorFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تابع کف به‌صورت بزرگ‌ترین عدد صحیح ≤ x تأیید می‌شود."
+        }
+      ],
+      "rationale_fa": "برای هر x داریم [x] − x = −{x} ∈ (−1, 0] و در نتیجه g∘f = 2^{[x]−x} در بازهٔ (2^{−1}, 2^0] یعنی (1/2, 1] قرار می‌گیرد. گزینهٔ ۲ درست است و محاسبهٔ مستقل با SymPy همین برد را تأیید کرد.",
+      "computation": "range(2^([x]-x)) = (1/2, 1]",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.162",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Newton's identities - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Newton%27s_identities",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "اتحاد توان‌های متقارن نشان می‌دهد x² + 1/x² = (x + 1/x)² − 2 و x⁴ + 1/x⁴ = (x² + 1/x²)² − 2."
+        },
+        {
+          "title": "Newton's Identities -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/NewtonsIdentities.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "رابطهٔ توان‌های متقارن با جمع‌های توانی را به همین شکل بیان می‌کند."
+        }
+      ],
+      "rationale_fa": "از x + 1/x = 5 داریم x² + 1/x² = 23 و سپس x⁴ + 1/x⁴ = 23² − 2 = 527. گزینهٔ ۴ درست است (SymPy: (5²−2)²−2 = 527).",
+      "computation": "(5^2-2)^2-2 = 527",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.163",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Piecewise function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Piecewise",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای تابع چندضابطه‌ای، مقدار در هر نقطه از روی ضابطهٔ همان بازه محاسبه می‌شود."
+        }
+      ],
+      "rationale_fa": "متن سؤال با گزینه‌ها ناسازگار است: log₂256 = 8 و √8 = 2√2 ≈ 2٫828 در بازهٔ 2 < x < 3 است، پس طبق ضابطهٔ چاپ‌شده f(2√2) = 2√2 − 3 ≈ −0٫۱۷۲ و در گزینه‌ها نیست. احتمالاً ضابطهٔ بخش میانی در رونویسی مخدوش شده است (اگر (x+1)/2 بود، گزینهٔ ۳ می‌شد).",
+      "computation": "sqrt(log2(256)) = 2*sqrt(2); literal f = 2*sqrt(2)-3 = -0.1716",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.164",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Inverse function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inverse_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "نمودار تابع وارون نسبت به خط y = x قرینه است؛ پس تقاطع f^{-1} با نیمساز y = x هم‌ارز حل f(x) = x است."
+        },
+        {
+          "title": "Inverse Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/InverseFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تابع وارون و رابطهٔ f^{-1}(x) = y ⇔ f(y) = x را تأیید می‌کند."
+        }
+      ],
+      "rationale_fa": "حل f(x) = x می‌دهد x² − 2x + 1/2 = 0 → x = 1 ± √2/2. ریشهٔ 1 − √2/2 ≈ 0٫293 در دامنهٔ x > 1/2 نیست، پس طول نقطهٔ تقاطع 1 + √2/2 است. گزینهٔ ۱ درست است (SymPy تأیید کرد).",
+      "computation": "solve(x^2-x+1/2=x) -> [1-sqrt(2)/2, 1+sqrt(2)/2]; valid: 1+sqrt(2)/2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.165",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Sequence - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sequence",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دنباله مجموعه‌ای از اعداد با ترتیب معین است و جملهٔ عمومی آن را می‌توان با الگوی صوری بیان کرد."
+        },
+        {
+          "title": "Sequence -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Sequence.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف دنباله و جملهٔ nاُم آن را به‌صورت تابعی از شمارهٔ جمله بیان می‌کند."
+        }
+      ],
+      "rationale_fa": "صورت کسرها 2، 5، 10، 17، 26، 37 با الگوی n² + 1 و مخرج‌ها 3، 8، 13، 18، 23، 28 با الگوی 5n − 2 پیش می‌روند. جملهٔ ششم 37/28 است (گزینهٔ ۲).",
+      "computation": "n=6: (n^2+1)/(5n-2) = 37/28",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.166",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Limit of a function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Limit_of_a_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حد توابع کسری در بی‌نهایت از مقایسهٔ درجهٔ صورت و مخرج به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "با متن چاپ‌شده حد به −∞ میل می‌کند: جملهٔ اول → 1/2 و جملهٔ دوم x²/(2x+2) → ∞، پس هیچ گزینه‌ای تطابق ندارد (گزینه‌های 1/2 و 2/4 و 3/6 همگی برابر 1/2 هستند). متن سؤال مخدوش به نظر می‌رسد.",
+      "computation": "limit(x^2/(2x^2-4) - x^2/(2x+2), x, +oo) = -oo",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.167",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Characterizations of the exponential function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Characterizations_of_the_exponential_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع نمایی با حدهایی از جمله lim_{t→0}(1 + a t)^{1/t} = e^a مشخص می‌شود."
+        },
+        {
+          "title": "Exponential Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ExponentialFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف و ویژگی‌های پایهٔ تابع نمایی و حدهای مرتبط را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "با حد شناخته‌شدهٔ lim_{x→0}(1 + ax)^{1/x} = e^a داریم (1 + x ln2)^{3/x} = [(1 + x ln2)^{1/x}]³ → (e^{ln2})³ = 2³ = 8. گزینهٔ ۳ درست است (SymPy: limit = 8).",
+      "computation": "limit((1+x*log(2))^(3/x), x, 0) = 8",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.168",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Classification of discontinuities - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Classification_of_discontinuities",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع چندضابطه‌ای یا ترکیبی در نقاطی که در آن‌ها تعریف نشده یا حد نامتناهی دارد ناپیوسته است و انواع ناپیوستگی را دسته‌بندی می‌کند."
+        },
+        {
+          "title": "Discontinuity -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Discontinuity.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف و انواع نقطهٔ ناپیوستگی تابع را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "با حذف u = 1/(x−1) تابع به (2x² − 4x + 1)/(2x² − 5x + 2) ساده می‌شود که مخرج آن (2x − 1)(x − 2) است. نقاط ناپیوستگی x = 1 (که u تعریف نمی‌شود)، x = 1/2 و x = 2 (قطب‌ها) هستند؛ یعنی ۳ مقدار (گزینهٔ ۱). SymPy حدود نامتناهی در x=1/2 و x=2 را تأیید کرد.",
+      "computation": "y = (2x^2-4x+1)/(2x^2-5x+2); discontinuities x=1, 1/2, 2 -> 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.169",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Inverse function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Inverse_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع معکوس تنها برای توابع یک‌به‌یک تعریف می‌شود."
+        }
+      ],
+      "rationale_fa": "طبق ضابطهٔ چاپ‌شده، f برای x > 3 مقدار ثابت ۲ دارد؛ پس f یک‌به‌یک نیست (در [1,3] هم f(√2)=2) و معکوس آن به شکل تابع وجود ندارد. بخش سوم ضابطه در رونویسی مخدوش به نظر می‌رسد (مثلاً x²+1 یا 2x−...).",
+      "computation": "f(x)=2 for x>3 -> not injective",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.170",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Complement (set theory) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Complement_(set_theory)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قوانین دمورگان و تفاضل مجموعه‌ها: (A − B)' = A' ∪ B."
+        },
+        {
+          "title": "Set Difference -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SetDifference.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تفاضل مجموعه‌ها A − B = A ∩ B' را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "طبق دمورگان (A − B)' = A' ∪ B، پس (A − B)' ∩ B = (A' ∪ B) ∩ B = B. گزینهٔ ۳ درست است.",
+      "computation": "(A\\B)' ∩ B = (A' ∪ B) ∩ B = B",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.171",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Polar coordinate system - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Polar_coordinate_system",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مساحت ناحیه در مختصات قطبی با فرمول ½∫ r(θ)² dθ محاسبه می‌شود."
+        },
+        {
+          "title": "Polar Coordinates -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PolarCoordinates.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تبدیل و فرمول انتگرال در مختصات قطبی از جمله مساحت را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "معادلهٔ r = 2 sinθ دایره‌ای به شعاع ۱ است (r² = 2r sinθ → x² + y² = 2y). مساحت = ½∫₀^π (2 sinθ)² dθ = π. گزینهٔ ۱ درست است (SymPy: π).",
+      "computation": "integrate(1/2*(2*sin(theta))^2, 0, pi) = pi",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.172",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Complex conjugate - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Complex_conjugate",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای ساده‌سازی کسر مختلط، صورت و مخرج در مزدوج مخرج ضرب می‌شوند."
+        }
+      ],
+      "rationale_fa": "متن و گزینه‌ها ناسازگارند: Z = (2 − i)/(2 + i) = (3 − 4i)/5 و در نتیجه Z² = (−7 − 24i)/25 که حقیقی نیست و در گزینه‌های {4, −2, 2, −4} وجود ندارد. ضابطهٔ Z در رونویسی مخدوش به نظر می‌رسد.",
+      "computation": "Z = (2-I)/(2+I) = (3-4I)/5; Z^2 = (-7-24I)/25",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.173",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Chain rule - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chain_rule",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قاعدهٔ زنجیره‌ای برای مشتق تابع مرکب: dy/dt = (dy/dx)(dx/dt)."
+        }
+      ],
+      "rationale_fa": "طبق قاعدهٔ زنجیره‌ای dy/dt = (2x − 3)·(t/x) و در t = 2 داریم x = √5، پس dy/dt = 4 − 6/√5 ≈ 1٫317 که در گزینه‌های {4/5, 3, 3/5, 4} نیست؛ متن سؤال یا گزینه‌ها مخدوش است.",
+      "computation": "dy/dt at t=2 = 4 - 6/sqrt(5) = 1.3167",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.174",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Second derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Second_derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق مرتبهٔ دوم با مشتق‌گیری دوباره از تابع به دست می‌آید."
+        }
+      ],
+      "rationale_fa": "طبق ضابطهٔ چاپ‌شده y''(1/2) = 8√(4(1/4) + 7) = 8√8 = 16√2 ≈ 22٫63 است که در گزینه‌های {12, 16, 4, 8} نیست؛ احتمالاً توان یا ضریب در رونویسی مخدوش شده است.",
+      "computation": "d2/dx2[(2x-1)^2*sqrt(4x^2+7)] at x=1/2 = 16*sqrt(2) = 22.627",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.175",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Implicit function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Implicit_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای منحنی ضمنی F(x,y)=0، مشتق dy/dx از رابطهٔ F_x + F_y·y' = 0 به‌دست می‌آید."
+        },
+        {
+          "title": "Implicit Differentiation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ImplicitDifferentiation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "روش مشتق‌گیری ضمنی و کاربرد آن برای خط مماس را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "در x = 1 معادله به 2y² + y − 6 = 0 می‌رسد → y = 3/2 در ناحیهٔ اول. مشتق ضمنی: y' = (7 − y − 2x)/(4y + x) = (7/2)/7 = 1/2. خط مماس y − 3/2 = ½(x − 1) است که محور y را در عرض ۱ قطع می‌کند (گزینهٔ ۲).",
+      "computation": "point (1,3/2); y'=1/2; y-intercept=1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.176",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Integration by substitution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Integration_by_substitution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "روش تغییر متغیر در انتگرال‌گیری و نحوهٔ تبدیل حدود انتگرال را توضیح می‌دهد."
+        },
+        {
+          "title": "Integration by Substitution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/IntegrationbySubstitution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قاعدهٔ تغییر متغیر در انتگرال را با مثال‌ها ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "با u = √x داریم ∫₀¹ √x/(1 + x) dx = 2∫₀¹ u²/(1 + u²) du = 2(u − arctan u)|₀¹ = 2 − π/2. گزینهٔ ۳ درست است (SymPy: 2 − π/2).",
+      "computation": "integrate(sqrt(x)/(1+x), 0, 1) = 2 - pi/2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.177",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Integration by parts - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Integration_by_parts",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قاعدهٔ جزءبه‌جزء ∫u dv = uv − ∫v du را ارائه می‌کند."
+        },
+        {
+          "title": "Integration by Parts -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/IntegrationbyParts.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول جزءبه‌جزء و نحوهٔ انتخاب u و dv را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "با u = ln(x + 1) و dv = 2x dx داریم ∫₀¹ 2x ln(x + 1) dx = ln2 − ∫₀¹ x²/(x + 1) dx = ln2 − (ln2 − 1/2) = 1/2. گزینهٔ ۴ درست است (SymPy: 1/2).",
+      "computation": "integrate(2x*log(x+1), 0, 1) = 1/2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.178",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Invertible matrix - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "درایه‌های ماتریس وارون از هم‌عامل‌ها تقسیم بر دترمینان به دست می‌آیند."
+        },
+        {
+          "title": "Matrix Inverse -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MatrixInverse.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول وارون ماتریس با الحاقی و دترمینان را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "دترمینان A برابر ۴ و درایهٔ سطر دوم ستون سوم A^{-1} برابر −5/4 است (SymPy: −5/4) که در گزینه‌های {4/7, −5/7, 5/7, −4/7} نیست؛ متن یا گزینه‌ها مخدوش است.",
+      "computation": "det(A)=4; A^-1[2][3] = -5/4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.179",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Cross product - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cross_product",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "سه بردار در یک صفحه موازی‌اند اگر حاصل‌ضرب سه‌گانه (دترمینان) آن‌ها صفر باشد."
+        },
+        {
+          "title": "Cross Product -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/CrossProduct.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف ضرب خارجی و تفسیر هندسی آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "شرط هم‌صفحه بودن، صفر بودن دترمینان است: det = 3a − 1 = 0 → a = 1/3 که در گزینه‌های {−2, 1/2, 2, −1/2} نیست؛ متن سؤال یا گزینه‌ها مخدوش است.",
+      "computation": "det = 3a-1 = 0 -> a = 1/3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.180",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Invertible matrix - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "خصایص ماتریس وارون از جمله حل معادلهٔ ماتریسی AX = B با X = A^{-1}B را توضیح می‌دهد."
+        },
+        {
+          "title": "Matrix Inverse -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MatrixInverse.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول و خواص ماتریس وارون را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "از AX = I + A داریم X = A^{-1}(I + A) = I + A^{-1}. برای A = [[2, −2], [0, 1]]، ماتریس A^{-1} = [[1/2, 1], [0, 1]] است، پس X = [[3/2, 1], [0, 2]] (گزینهٔ ۴). SymPy تأیید کرد.",
+      "computation": "X = A^-1(I+A) = [[3/2,1],[0,2]]",
+      "expertReviewed": false
+    }
+  ]
+}

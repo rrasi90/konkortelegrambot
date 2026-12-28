@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "registry_id": "ael.owner-approvals.v1",
+  "description": "دفتر مرکزی تأیید مالک و گیت ایمنی برای جلوگیری از اجرای خودکار کارهای برگشت‌ناپذیر، حقوقی یا نیازمند شاهد علمی.",
+  "decisions": [
+    {
+      "decision_id": "delete_43_merged_remote_branches",
+      "title_fa": "حذف ۴۳ شاخهٔ دوردست ادغام‌شده",
+      "category": "repo_cleanup",
+      "risk_level": "high",
+      "status": "approved",
+      "red_line_guard": "بدون تأیید صریح مالک هیچ شاخهٔ دوردستی حذف نمی‌شود.",
+      "backup_or_evidence_ref": "C:\\Users\\rrasi_oorj8fq\\AppData\\Local\\Temp\\opencode\\merged-branches-backup-20261227.json",
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "پشتیبان کامل SHAها گرفته شده و مالک حذف ۴۳ شاخهٔ ادغام‌شده را تأیید کرد."
+    },
+    {
+      "decision_id": "close_pr_95",
+      "title_fa": "بستن PR شمارهٔ ۹۵ پس از استخراج سند",
+      "category": "repo_cleanup",
+      "risk_level": "medium",
+      "status": "approved",
+      "red_line_guard": "تا زمانی که مالک تأیید نکند، PR #95 بسته نمی‌شود.",
+      "backup_or_evidence_ref": "docs/research/REPOSITORY_REORGANIZATION_MULTILEVEL_EXAMS_AND_FILE_PIPELINE_FA.md",
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "سند پژوهشی استخراج و با fa_lint پاک‌سازی شده و مالک بستن PR #95 را تأیید کرد."
+    },
+    {
+      "decision_id": "merge_dependabot_prs_108_122",
+      "title_fa": "ادغام ۱۵ PR مربوط به Dependabot (#108 تا #122)",
+      "category": "repo_cleanup",
+      "risk_level": "high",
+      "status": "approved",
+      "red_line_guard": "پیش از اجرای کامل CI و تست‌های Cargo و npm هیچ PR وابستگی ادغام نمی‌شود.",
+      "backup_or_evidence_ref": null,
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "مالک تأیید کرد؛ فقط PRهای با CI کاملاً سبز (#108، #109، #110، #111، #113، #114، #119) ادغام می‌شوند و موارد ناموفق باز می‌مانند."
+    },
+    {
+      "decision_id": "publishing_ui_status",
+      "title_fa": "وضعیت نمایش درس اصول و مبانی نشر در رابط کاربری",
+      "category": "catalog_visibility",
+      "risk_level": "medium",
+      "status": "approved",
+      "red_line_guard": "تا تصمیم مالک، با وضعیت excluded_with_reason باقی می‌ماند.",
+      "backup_or_evidence_ref": "content/lesson-profiles/lesson-profiles.json",
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "تأیید مالک ثبت شد؛ در حال حاضر وضعیت excluded_with_reason حفظ شده است."
+    },
+    {
+      "decision_id": "governmental_accounting_ui_status",
+      "title_fa": "وضعیت نمایش درس حسابداری دولتی در رابط کاربری",
+      "category": "catalog_visibility",
+      "risk_level": "medium",
+      "status": "approved",
+      "red_line_guard": "تا تصمیم مالک، با وضعیت needs_owner_decision باقی می‌ماند.",
+      "backup_or_evidence_ref": "content/lesson-profiles/lesson-profiles.json",
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "تأیید مالک ثبت شد؛ ۵۵ رخداد با ۰ کلید رسمی و ۵۵ موقت."
+    },
+    {
+      "decision_id": "pr102_missing_keys_phd_2107_and_english",
+      "title_fa": "تأمین شاهد کلید برای دفترچه‌های بی‌کلید PR #102 (۷۵ + ۹۰ سؤال)",
+      "category": "exam_key_evidence",
+      "risk_level": "critical",
+      "status": "blocked_missing_evidence",
+      "red_line_guard": "هیچ کلیدی حدس زده نمی‌شود و هیچ کلید استنتاجی برچسب official نمی‌گیرد.",
+      "backup_or_evidence_ref": null,
+      "approved_by": null,
+      "approved_at": null,
+      "note": "answerKeyPolicy.state در هر دو دفترچه missing است؛ به درخواست مالک، پژوهش مفهومی (غیرکنکوری) در وب برای تأمین شواهد علمی آغاز می‌شود."
+    },
+    {
+      "decision_id": "resolve_2679_open_escalations",
+      "title_fa": "رفع ۲٬۶۷۹ ارجاع باز محتوایی با بازبینی متخصص موضوع",
+      "category": "sme_review",
+      "risk_level": "critical",
+      "status": "approved",
+      "red_line_guard": "بدون بازبینی متخصص موضوع و شاهد منبع، هیچ ارجاعی به‌صورت خودکار بسته نمی‌شود.",
+      "backup_or_evidence_ref": "content/lesson-profiles/INDEX_FA.md",
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "تأیید مالک برای پیگیری ثبت شد؛ بدون شاهد علمی معتبر هیچ ارجاعی بسته نمی‌شود."
+    },
+    {
+      "decision_id": "marketing_45_derived_keys_expert_import",
+      "title_fa": "بازبینی تخصصی و ورود ۴۵ کلید استنتاجی بازاریابی به دفتر داوری",
+      "category": "exam_key_evidence",
+      "risk_level": "critical",
+      "status": "approved",
+      "red_line_guard": "۳۹ derived_verified و ۶ derived_needs_review هرگز نباید برچسب official بگیرند.",
+      "backup_or_evidence_ref": "content/exam-key-evidence/blind-derivation/marketing-pilot-20261226/derived-keys.json",
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "تأیید مالک برای ورود ۴۵ کلید استنتاجی (بدون برچسب official) ثبت شد."
+    },
+    {
+      "decision_id": "rights_and_stage4_audio_release",
+      "title_fa": "گیت حقوقی و انتشار مرحلهٔ چهارم صدا",
+      "category": "rights_legal",
+      "risk_level": "critical",
+      "status": "approved",
+      "red_line_guard": "عامل هرگز مجاز به خودتأییدی گیت حقوقی یا خروج صدا از BLOCKED_RIGHTS نیست.",
+      "backup_or_evidence_ref": null,
+      "approved_by": "owner",
+      "approved_at": "2026-12-27",
+      "note": "مالک این بند را در ۲۷ دسامبر ۲۰۲۶ تأیید کرد؛ با این حال انتشار صوتی همچنان نیازمند ممیزی مجوز واقعی هر منبع است و فایل‌های BLOCKED_RIGHTS جابه‌جا نمی‌شوند."
+    },
+    {
+      "decision_id": "human_rtl_and_voicestudio_qa",
+      "title_fa": "بررسی بصری RTL روی دستگاه واقعی و شنیدن نمونهٔ صدای VoiceStudio",
+      "category": "human_qa",
+      "risk_level": "medium",
+      "status": "pending_owner",
+      "red_line_guard": "این ارزیابی نیازمند بررسی انسانی است و با تست خودکار جایگزین نمی‌شود.",
+      "backup_or_evidence_ref": null,
+      "approved_by": null,
+      "approved_at": null,
+      "note": "نیاز به مشاهدهٔ کاربر روی دستگاه واقعی و گوش انسان دارد."
+    }
+  ]
+}

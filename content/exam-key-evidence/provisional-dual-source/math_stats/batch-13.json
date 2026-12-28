@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 13,
+  "created_at": "2026-12-28",
+  "entries": [
+    {
+      "question_id": "q.k1402.54",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Conditional probability - Wikipedia", "url": "https://en.wikipedia.org/wiki/Conditional_probability", "domain": "en.wikipedia.org", "conclusion_fa": "احتمال شرطی P(A|B)=P(A∩B)/P(B) است و قانون احتمال کل، احتمال حاشیه‌ای را با جمع‌زدن احتمال‌های مشترک روی یک افراز به‌دست می‌دهد."},
+        {"title": "Marginal distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Marginal_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "توزیع حاشیه‌ای متغیر از جمع‌زدن احتمال‌های مشترک روی مقادیر متغیر دیگر به‌دست می‌آید."},
+        {"title": "Conditional Probability -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ConditionalProbability.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "احتمال شرطی را از نسبت احتمال مشترک دو پیشامد به احتمال شرط و رابطهٔ آن با احتمال مشترک تعریف می‌کند."}
+      ],
+      "rationale_fa": "از جدول، مجموع سطر B برابر ۰٫۲+۰٫۶=۰٫۸ است، پس P(A)=۱−۰٫۸=۰٫۲ (سطر A). از P(C|A)=۰٫۲۵ داریم P(A∩C)=۰٫۲۵×۰٫۲=۰٫۰۵. احتمال حاشیه‌ای C برابر P(C)=P((A,C)∪(B,C))=۰٫۰۵+۰٫۲=۰٫۲۵ است؛ یعنی گزینهٔ ۴ با نماد ۰/۲۵. گزینهٔ ثبت‌شده (۰٫۵) با این محاسبه اختلاف دارد.",
+      "computation": "P(B)=0.2+0.6=0.8 -> P(A)=0.2; P(A and C)=0.25*0.2=0.05; P(C)=0.05+0.2=0.25 -> option 4 vs candidate 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.55",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Poisson distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Poisson_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "برای متغیر پوآسون با پارامتر λ، تابع جرم احتمال P(X=k)=λ^k e^(−λ)/k! است و λ هم امید ریاضی و هم واریانس است."},
+        {"title": "Memorylessness - Wikipedia", "url": "https://en.wikipedia.org/wiki/Memorylessness", "domain": "en.wikipedia.org", "conclusion_fa": "بی‌حافظگی یعنی Pr(X>t+s|X>s)=Pr(X>t)؛ زمان‌های انتظار در توزیع نمایی این ویژگی را دارند."},
+        {"title": "Exponential Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ExponentialDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "توزیع نمایی تنها توزیع پیوستهٔ ناتبهگن با خاصیت بی‌حافظگی است."}
+      ],
+      "rationale_fa": "با خاصیت بی‌حافظگی زمان تا خرابی، دو روز کار بدون خرابی گذشته اثری بر احتمال آینده ندارد و احتمال ۴ روز کار بدون خرابی برابر e^{−۴λ} است. برابری e^{−۴λ}=e^{−۰٫۸} می‌دهد ۴λ=۰٫۸ و λ=۰٫۲ خرابی در روز. پس متوسط خرابی در ۳۰ روز ۰٫۲×۳۰=۶ یعنی گزینهٔ ۳.",
+      "computation": "e^(-4*lambda)=e^(-0.8) -> lambda=0.2/day; 30*lambda=6 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.56",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Standard error - Wikipedia", "url": "https://en.wikipedia.org/wiki/Standard_error", "domain": "en.wikipedia.org", "conclusion_fa": "خطای استاندارد میانگین برابر σ/√n است و برای نمونه‌گیری بدون جایگذاری از جامعهٔ متناهی باید در ضریب تصحیح جامعهٔ متناهی √((N−n)/(N−۱)) ضرب شود."},
+        {"title": "Sample Variance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SampleVariance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "واریانس نمونهٔ بی‌اریب از جامعه با تقسیم بر n−۱ تعریف می‌شود و مقدار مورد انتظار آن برابر واریانس جامعه است."}
+      ],
+      "rationale_fa": "میانگین توزیع نمونه‌گیری واریانس نمونه برابر σ² است، پس σ²=۲۰ و σ=√۲۰=۲√۵. انحراف معیار میانگین نمونه‌های ۴تایی با تصحیح جامعهٔ متناهی برابر σ/√n × √((N−n)/(N−۱)) است. با n=۴ و مقدار ۲ داریم (۲√۵/۲)×√((N−۴)/(N−۱))=۲، پس √۵×√((N−۴)/(N−۱))=۲ و با مربع‌کردن ۵(N−۴)/(N−۱)=۴ که می‌دهد ۵N−۲۰=۴N−۴ و N=۱۶. گزینهٔ ۳ یعنی ۱۶ درست است و گزینهٔ ثبت‌شده (۵) با آن اختلاف دارد.",
+      "computation": "sigma^2=20; SE=sigma/sqrt(4)*sqrt((N-4)/(N-1))=2 -> sqrt(5)*sqrt((N-4)/(N-1))=2 -> 5(N-4)=4(N-1) -> N=16 -> option 3 vs candidate 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.57",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Chebyshev's inequality - Wikipedia", "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality", "domain": "en.wikipedia.org", "conclusion_fa": "قانون چبی‌شف می‌گوید احتمال انحراف متغیر از میانگین بیش از kσ حداکثر ۱/k² است؛ پس دست‌کم ۱−۱/k² داده‌ها در بازهٔ μ±kσ قرار می‌گیرند."},
+        {"title": "Chebyshev Inequality -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ChebyshevInequality.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "نامساوی چبی‌شف احتمال انحراف متغیر تصادفی از میانگین را کران‌دار می‌کند."}
+      ],
+      "rationale_fa": "گیریم k=۲؛ قانون چبی‌شف می‌گوید احتمال قرارگرفتن دست‌کم ۱−۱/k²=۱−۱/۴=۰٫۷۵=۷۵٪ داده‌ها در بازهٔ μ±kσ است. اینجا μ=۲۴۰ و σ=√۴=۲، پس بازه ۲۴۰±۲×۲=۲۴۰±۴ یعنی (۲۳۶,۲۴۴) و گزینهٔ ۲ درست است.",
+      "computation": "k=2 -> 1-1/4=0.75; sigma=2; interval 240+-2*2=(236,244) -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.58",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {"title": "Z-test - Wikipedia", "url": "https://en.wikipedia.org/wiki/Z-test", "domain": "en.wikipedia.org", "conclusion_fa": "آزمون Z برای میانگین زمانی به‌کار می‌رود که توزیع آمارهٔ آزمون در فرض صفر نرمال باشد؛ مانند وقتی انحراف معیار جامعه معلوم است."},
+        {"title": "Student's t-test - Wikipedia", "url": "https://en.wikipedia.org/wiki/Student%27s_t-test", "domain": "en.wikipedia.org", "conclusion_fa": "در آزمون t یک‌نمونه‌ای آماره t=(x̄−μ₀)/(s/√n) با انحراف معیار نمونه s و درجهٔ آزادی n−۱ استفاده می‌شود."},
+        {"title": "Student's t-Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Studentst-Distribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "آمارهٔ t از میانگین نمونه و برآورد واریانس نمونه ساخته می‌شود."}
+      ],
+      "rationale_fa": "برای آزمون میانگین جامعهٔ نرمال، اگر انحراف معیار جامعه معلوم باشد آمارهٔ Z=(x̄−μ₀)/(σ/√n) توزیع N(۰,۱) دارد (گزینهٔ ۳)، اما اگر انحراف معیار جامعه معلوم نباشد و با s نمونه برآورد شود، آمارهٔ t=(x̄−μ₀)/(s/√n) توزیع t با n−۱ درجهٔ آزادی دارد (گزینهٔ ۱). صورت سؤال فقط نرمال بودن جامعه را گفته و دربارهٔ معلوم یا مجهول بودن σ چیزی نگفته، پس توزیع آماره بدون این فرض مشخص نیست و نیازمند بازبینی است.",
+      "computation": "sigma known -> Z~N(0,1) option 3; sigma unknown -> t_{n-1} option 1; stem does not state which",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.59",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Chi-squared distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Chi-squared_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "توزیع کای‌دو با k درجهٔ آزادی مجموع مربعات k متغیر نرمال استاندارد مستقل است و در آزمون واریانس جامعهٔ نرمال به‌کار می‌رود."},
+        {"title": "Chi-Square Test for the Variance -- NIST", "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda358.htm", "domain": "itl.nist.gov", "conclusion_fa": "آمارهٔ آزمون واریانس T=(N−1)(s/σ₀)² با N−۱ درجهٔ آزادی است و برای فرضیهٔ یک‌دامنهٔ کمینه (σ²<σ₀²) ناحیهٔ رد فرض صفر در دنبالهٔ چپ است."}
+      ],
+      "rationale_fa": "فرضیهٔ پژوهشی «پراکندگی کمتر از ۶ است» یعنی H₁: σ²<۶ که مقابل آن H₀: σ²≥۶ است. آمارهٔ آزمون χ²=(n−۱)s²/۶ با درجهٔ آزادی n−۱=۱۹ ساخته می‌شود. ناحیهٔ بحرانی برای حمایت از H₁ (دنبالهٔ چپ) در سطح ۱۰٪ با χ²_{۰٫۱۰,۱۹} تعیین می‌شود که در جدول ستون α=۰٫۹ (سطح دنبالهٔ راست ۹۰٪ یعنی سطح چپ ۱۰٪) مقدار ۱۱٫۶ دارد؛ پس H₁ فقط وقتی در ناحیهٔ بحرانی و پذیرفته‌شده است که χ²≤۱۱٫۶، و در غیر این صورت یعنی χ²≥۱۱٫۶ فرضیهٔ پژوهشی رد می‌شود. گزینهٔ ۴ با این شرط می‌خواند.",
+      "computation": "n=20, df=19; H1: sigma^2<6 lower-tail; chi2_{0.10,19}=11.6 (table alpha=0.9 right-tail area = left tail 0.1); H1 supported if T<=11.6; H1 rejected if T>=11.6 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.60",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Coefficient of determination - Wikipedia", "url": "https://en.wikipedia.org/wiki/Coefficient_of_determination", "domain": "en.wikipedia.org", "conclusion_fa": "ضریب تعیین R² نسبت تغییرات متغیر وابسته را نشان می‌دهد که با متغیر مستقل قابل پیش‌بینی است."},
+        {"title": "Correlation Coefficient -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/CorrelationCoefficient.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "برای برازش خط راست با عرض از مبدأ، ضریب تعیین از مجموع مربعات برازش تعریف می‌شود."}
+      ],
+      "rationale_fa": "با n=۱۶، درجات آزادی خطا n−۲=۱۴ است، پس مجموع مربعات خطا SSE=۱۴×۶=۸۴ و میانگین مربعات رگرسیون MSR=F×MSE=۲۱×۶=۱۲۶ است. در رگرسیون خطی ساده مجموع مربعات رگرسیون SSR=۱×۱۲۶=۱۲۶ و SST=SSR+SSE=۲۱۰ است. ضریب تعیین R²=SSR/SST=۱۲۶/۲۱۰=۰٫۶ یعنی ۶۰ درصد، گزینهٔ ۳.",
+      "computation": "df_error=16-2=14; SSE=14*6=84; MSR=21*6=126; SSR=126; SST=210; R^2=126/210=0.6=60% -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.41",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Invertible matrix - Wikipedia", "url": "https://en.wikipedia.org/wiki/Invertible_matrix", "domain": "en.wikipedia.org", "conclusion_fa": "ماتریس وارون‌پذیر ماتریسی است که وارون دارد و وارون ضرب دو ماتریس وارون‌پذیر برابر ضرب وارون‌ها به ترتیب معکوس است."},
+        {"title": "Matrix Inverse -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/MatrixInverse.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "وارون ضرب دو ماتریس را می‌توان برحسب وارون آن دو ماتریس نوشت و ماتریس وارون را از حاصل‌ضرب با ماتریس همانی تعریف می‌کند."}
+      ],
+      "rationale_fa": "داریم A^{-۱}+B^{-۱}=B^{-۱}(A+B)A^{-۱}؛ چون A و B وارون‌پذیرند، A+B نیز طبق همین رابطه وارون‌پذیر است. پس (A^{-۱}+B^{-۱})^{-۱}=A(A+B)^{-۱}B. با جایگذاری در عبارت: A^{-۱}[A(A+B)^{-۱}B]B^{-۱}=(A+B)^{-۱}، یعنی گزینهٔ ۱.",
+      "computation": "A^-1+B^-1=B^-1(A+B)A^-1; inverse=A(A+B)^-1 B; A^-1 * A(A+B)^-1 B * B^-1=(A+B)^-1 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.42",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "عبارت |۳x−۲|−|۵x+۳| برای x≥۲/۳ برابر ۳x−۲−(۵x+۳)=−۲x−۵ است که با x→+∞ به −∞ میل می‌کند؛ پس عبارت کمینهٔ متناهی ندارد. مثلاً در x=۹/۲۰ (در بازهٔ [−۳/۵,۲/۳]) مقدار −۲۳/۵ به‌دست می‌آید اما این مقدار کمینه نیست و در x بزرگ‌تر کوچک‌تر می‌شود. هیچ گزینه‌ای کمینهٔ واقعی نیست و احتمالاً صورت سؤال ناقص یا علامت آن مخدوش است.",
+      "computation": "x>=2/3: |3x-2|-|5x+3|=-2x-5 -> -inf; at x=9/20 value=-23/5 but not minimum; no finite min in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.44",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Functional equation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Functional_equation", "domain": "en.wikipedia.org", "conclusion_fa": "معادلهٔ تابعی معادله‌ای است که یک یا چند تابع در آن به‌عنوان مجهول ظاهر می‌شوند و رابطه‌ای میان مقادیر مختلف تابع برقرار می‌کند."},
+        {"title": "Functional Equation -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/FunctionalEquation.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "معادلهٔ تابعی شامل متغیرهای مستقل، توابع معلوم و توابع مجهولی است که باید حل شوند."}
+      ],
+      "rationale_fa": "در رابطهٔ f(x+۲)+x f(۲−x)=۱ جای x را با −x عوض می‌کنیم: f(۲−x)−x f(۲+x)=۱، پس f(۲−x)=۱+x f(x+۲). با جایگذاری در رابطهٔ اصلی: f(x+۲)+x[۱+x f(x+۲)]=۱، یعنی (۱+x²)f(x+۲)=۱−x و f(x+۲)=(۱−x)/(۱+x²). حالا u=x+۲ می‌گذاریم (x=u−۲): f(u)=(۱−(u−۲))/(۱+(u−۲)²)=(۳−u)/(u²−۴u+۵). پس f(x)=(۳−x)/(x²−۴x+۵) یعنی گزینهٔ ۱، که با گزینهٔ ثبت‌شده (گزینهٔ ۴) اختلاف دارد.",
+      "computation": "replace x by -x: f(2-x)-x f(2+x)=1 -> f(2-x)=1+x f(x+2); substitute: f(x+2)(1+x^2)=1-x; f(x+2)=(1-x)/(1+x^2); u=x+2 -> f(u)=(3-u)/(u^2-4u+5) -> option 1 vs candidate 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.50",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Integral - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integral", "domain": "en.wikipedia.org", "conclusion_fa": "مساحت ناحیهٔ بین دو نمودار از انتگرال قدرمطلق اختلاف توابع بین نقاط تقاطع به‌دست می‌آید."},
+        {"title": "Definite Integral -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/DefiniteIntegral.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "انتگرال معین با پادمشتق و جایگذاری کران‌ها محاسبه می‌شود."}
+      ],
+      "rationale_fa": "نقاط تقاطع از ۲x²=x²+x به‌دست می‌آید: x²−x=۰، پس x=۰ یا x=۱. در بازهٔ (۰,۱) داریم (x²+x)−۲x²=x−x²>۰، پس مساحت ∫₀¹(x−x²)dx=[x²/۲−x³/۳]₀¹=۱/۲−۱/۳=۱/۶ است، یعنی گزینهٔ ۲؛ گزینهٔ ثبت‌شده (۱/۱۲) با این محاسبه اختلاف دارد.",
+      "computation": "intersections x=0,1; int_0^1 (x^2+x-2x^2) dx=[x^2/2-x^3/3]_0^1=1/2-1/3=1/6 -> option 2 vs candidate 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.51",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {"title": "Skewness - Wikipedia", "url": "https://en.wikipedia.org/wiki/Skewness", "domain": "en.wikipedia.org", "conclusion_fa": "چولگی معیار عدم تقارن توزیع است و تعریف‌های مختلفی مانند گشتاور سوم استاندارد و آماره‌های پیرسون دارد."},
+        {"title": "Skewness -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Skewness.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "چولگی درجهٔ عدم تقارن توزیع را با علامت مثبت برای دنبالهٔ راست و منفی برای دنبالهٔ چپ می‌سنجد."}
+      ],
+      "rationale_fa": "ضریب تغییرات CV=σ/μ=۰٫۲۵ می‌دهد μ=۴σ. تعریف‌های رایج ضریب چولگی متفاوت‌اند: اگر ضریب چولگی پیرسون ۳(μ−Me)/σ باشد، از ۳(μ−۹)/σ=−۱٫۵ نتیجه می‌شود μ−۹=−۰٫۵σ و با μ=۴σ داریم ۴٫۵σ=۹، پس σ=۲ و واریانس ۴ (گزینهٔ ۳). با قدر مطلق همان ضریب هم واریانس ۴ به‌دست می‌آید. اما اگر علامت چولگی همان‌طور که در صورت سؤال آمده مثبت ۱٫۵ باشد، μ=۹+۰٫۵σ و با μ=۴σ داریم ۳٫۵σ=۹ و واریانس ≈۶٫۶۱ که در گزینه‌ها نیست. با تعریف (μ−Me)/σ هم هیچ گزینه‌ای با ۱٫۵ نمی‌خواند. بنابراین ابهام در تعریف و علامت ضریب چولگی و ناسازگاری صورت با گزینه‌ها نیازمند بازبینی است.",
+      "computation": "CV=0.25 -> mu=4*sigma; signed +1.5 with 3(mu-Me)/sigma -> sigma=18/7, var=6.612 not in options; with magnitude 1.5 and mu<Me -> sigma=2, var=4 option 3; with (mu-Me)/sigma=1.5 -> var=12.96 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.52",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Binomial distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Binomial_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "اگر X~B(n,p) باشد، امید ریاضی آن np و واریانس آن np(1−p) است."},
+        {"title": "Binomial Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/BinomialDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "توزیع دو جمله‌ای را از n آزمایش مستقل با احتمال موفقیت p تعریف می‌کند و گشتاورهای آن را دربارهٔ میانگین ارائه می‌دهد."}
+      ],
+      "rationale_fa": "ضریب تغییرات CV=σ/μ=۰٫۰۵ و واریانس σ²=۱۶ است، پس σ=۴ و μ=σ/CV=۴/۰٫۰۵=۸۰. در توزیع دوجمله‌ای μ=np است، پس ۱۰۰p=۸۰ و p=۰٫۸. بررسی واریانس: np(۱−p)=۱۰۰×۰٫۸×۰٫۲=۱۶ که با داده می‌خواند؛ گزینهٔ ۱.",
+      "computation": "sigma=4; mu=sigma/CV=4/0.05=80; p=mu/n=0.8; check Var=100*0.8*0.2=16 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.55",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Conditional expectation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Conditional_expectation", "domain": "en.wikipedia.org", "conclusion_fa": "امید شرطی متغیر گسسته نسبت به پیشامد A برابر E(X|A)=Σx x P(X=x|A) است."},
+        {"title": "Conditional Expectation -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ConditionalExpectation.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "امید شرطی متغیر تصادفی نسبت به یک سیگما-جبر یا افراز متناهی تعریف می‌شود و روی هر سلول از توزیع شرطی به‌دست می‌آید."}
+      ],
+      "rationale_fa": "با توجه به قالب جدول، جفت‌ها به‌صورت (Y,X) آمده‌اند؛ پس P(Y=۳,X=۲)=۰٫۵ و P(Y=۳,X=۴)=۰٫۳ و P(Y=۳)=۰٫۸. امید شرطی E(X|Y=۳)=[۲×۰٫۵+۴×۰٫۳]/۰٫۸=(۱+۱٫۲)/۰٫۸=۲٫۷۵ است. گزینهٔ ۳ با نماد ۲/۷۵ (ویژهٔ اعشار) برابر ۲٫۷۵ است.",
+      "computation": "P(Y=3)=0.5+0.3=0.8; E(X|Y=3)=(2*0.5+4*0.3)/0.8=2.2/0.8=2.75; option3=2/75=2.75 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.59",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "با n=۱۰ داریم ∑x=n x̄=۳۰ و ∑y=n ȳ=۷۰۰. پس ∑xy−∑x∑y/n=۲۱۱۰−۳۰×۷۰۰/۱۰=۲۱۱۰−۲۱۰۰=۱۰ و ∑x²−(∑x)²/n=۱۲۰−۹۰۰/۱۰=۱۲۰−۹۰=۳۰. شیب b=۱۰/۳۰=۱/۳ و عرض از مبدأ a=ȳ−b x̄=۷۰−(۱/۳)×۳=۶۹ است که در گزینه‌های {۲۰،۳۵،۳۳،۸۰} نیست. پس داده‌های صورت سؤال (احتمالاً ∑xy یا ∑x²) با گزینه‌ها سازگار نیست.",
+      "computation": "sum_x=30, sum_y=700; Sxy=2110-2100=10; Sxx=120-90=30; b=1/3; a=70-(1/3)*3=69 not in {20,35,33,80}",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1403.60",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "آمارهٔ آزمون همگونی χ²=Σ(o_i−e_i)²/e_i است. با داده‌ها: (۴−۶)²/۶=۴/۶، (۲−۳)²/۳=۱/۳، (۶−۵)²/۵=۱/۵ و (۴−۲)²/۲=۲. مجموع ۴/۶+۱/۳+۱/۵+۲=۲/۳+۱/۳+۱/۵+۲=۳٫۲=۱۶/۵ است. گزینه‌های {۱/۸، ۲/۷، ۳/۱۷، ۴/۲} چه به‌صورت کسر و چه به‌صورت اعشاری هیچ‌کدام ۳٫۲ نیستند (نزدیک‌ترین گزینه اگر اعشاری خوانده شوند ۳٫۱۷ است که خطای گردکردن نیست). پس گزینه‌ها یا داده‌ها مخدوش‌اند.",
+      "computation": "chi2=4/6+1/3+1/5+2=3.2=16/5; options as decimals {1.8,2.7,3.17,4.2} or fractions {1/8,2/7,3/17,2}; none equals 3.2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.41",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Inclusion–exclusion principle - Wikipedia", "url": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle", "domain": "en.wikipedia.org", "conclusion_fa": "برای دو مجموعهٔ متناهی |A∪B|=|A|+|B|−|A∩B| است."},
+        {"title": "Inclusion-Exclusion Principle -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Inclusion-ExclusionPrinciple.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "اصل شمول و طرد تعداد اعضای اجتماع متناهی مجموعه‌ها را با تصحیح اشتراک‌ها به‌دست می‌دهد؛ برای دو مجموعه |A∪B|=|A|+|B|−|A∩B|."}
+      ],
+      "rationale_fa": "تعداد کسانی که حداقل یکی از دو ورزش را می‌دانند ۱۴۰۰−۶۰=۱۳۴۰ است. با اصل شمول و طرد برای دو مجموعهٔ اسکی (۱۲۵۰) و شنا (۹۵۲): |S∪W|=|S|+|W|−|S∩W|، پس |S∩W|=۱۲۵۰+۹۵۲−۱۳۴۰=۲۲۰۲−۱۳۴۰=۸۶۲. گزینهٔ ۴.",
+      "computation": "at least one=1400-60=1340; both=1250+952-1340=862 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.42",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Rule of product - Wikipedia", "url": "https://en.wikipedia.org/wiki/Rule_of_product", "domain": "en.wikipedia.org", "conclusion_fa": "اصل ضرب می‌گوید اگر یک کار a راه و کار دیگر b راه داشته باشد، انجام دوتایی آن‌ها ab راه دارد."},
+        {"title": "Multiplication Principle -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/MultiplicationPrinciple.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "اصل ضرب یا شمارش بنیادی می‌گوید اگر انتخاب‌های متوالی در تعداد‌های مشخصی انجام شوند، تعداد کل راه‌ها حاصل‌ضرب آن‌هاست."}
+      ],
+      "rationale_fa": "مجموع دو تاس اول باید مضرب ۳ باشد: s=۳،۶،۹،۱۲ با تعداد زوج‌های (a,b) به‌ترتیب ۲،۵،۴،۱. برای هر s، تاس سوم c∈{۱,…,۶} باید s+c مضرب ۴ شود: s=۳ → c=۱ یا ۵ (۲ مقدار)؛ s=۶ → c=۲ یا ۶ (۲ مقدار)؛ s=۹ → c=۳ (۱ مقدار)؛ s=۱۲ → c=۴ (۱ مقدار). با اصل ضرب جمع کل ۲×۲+۵×۲+۴×۱+۱×۱=۴+۱۰+۴+۱=۱۹ حالت است، یعنی گزینهٔ ۱.",
+      "computation": "s=a+b in {3,6,9,12} with pair counts {2,5,4,1}; c counts {2,2,1,1}; total 2*2+5*2+4*1+1*1=19 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.43",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Domain of a function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Domain_of_a_function", "domain": "en.wikipedia.org", "conclusion_fa": "دامنهٔ تابع مجموعهٔ ورودی‌های پذیرفته‌شده است و دامنهٔ طبیعی تابع ریشهٔ دوم مجموعهٔ اعداد نامنفی است."},
+        {"title": "Domain -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Domain.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "دامنهٔ تابع مجموعهٔ ورودی‌هایی است که تابع برای آن‌ها تعریف شده است."}
+      ],
+      "rationale_fa": "برای اینکه ریشهٔ دوم حقیقی باشد باید min{x,۲x−۱}≥۰. اگر x≤۱ باشد آنگاه ۲x−۱≤x و min=۲x−۱، پس شرط ۲x−۱≥۰ یعنی x≥۰٫۵ می‌دهد و بازهٔ [۰٫۵,۱] به‌دست می‌آید. اگر x≥۱ باشد min=x≥۱>۰. با اجتماع دو بازه، دامنه [۰٫۵,+∞) است، یعنی گزینهٔ ۳.",
+      "computation": "sqrt(min{x,2x-1}) requires min>=0; x<=1: min=2x-1>=0 -> x>=0.5; x>=1: min=x>=0 -> domain [0.5,inf) -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1404.44",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Fractional part - Wikipedia", "url": "https://en.wikipedia.org/wiki/Fractional_part", "domain": "en.wikipedia.org", "conclusion_fa": "بخش کسری به‌صورت frac(x)=x−⌊x⌋ تعریف می‌شود و مقدار آن در بازهٔ [۰,۱) قرار دارد."},
+        {"title": "Fractional Part -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/FractionalPart.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "بخش کسری از تابع کف ساخته می‌شود و نمودار آن موج دندانه‌اری است که بین ۰ و ۱ نوسان می‌کند."},
+        {"title": "Function composition - Wikipedia", "url": "https://en.wikipedia.org/wiki/Function_composition", "domain": "en.wikipedia.org", "conclusion_fa": "ترکیب توابع (g∘f)(x)=g(f(x)) با جایگذاری خروجی f در g ساخته می‌شود."}
+      ],
+      "rationale_fa": "تابع f(x)=x−[x] بخش کسری x است و برد آن [۰,۱) است؛ برای هر t∈[۰,۱) عدد x=t چنین می‌دهد که f(x)=t. تابع g(t)=۲t/(t+۱) روی دامنهٔ t≥۰ صعودی است چون g′(t)=۲/(t+۱)²>۰. پس g(۰)=۰ کمینه و حد g(t) در t→۱⁻ برابر ۲/۲=۱ است که به آن نمی‌رسد. بنابرین برد g∘f برابر [۰,۱) یعنی گزینهٔ ۳ است.",
+      "computation": "f range [0,1); g(t)=2t/(t+1) increasing on [0,1); g(0)=0, lim t->1- =1 not attained; range [0,1) -> option 3",
+      "expertReviewed": false
+    }
+  ]
+}

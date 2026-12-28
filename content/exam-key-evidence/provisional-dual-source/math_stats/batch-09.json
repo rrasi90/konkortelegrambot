@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 9,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1398.51",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "از مشتق تابع تجمعی، چگالی f(x)=(2x+3)/18 روی [0,3] است. امید ریاضی = ∫₀³ x(2x+3)/18 dx = (1/18)[2x³/3+3x²/2]₀³ = (18+13.5)/18 = 7/4 = 1.75 است که در گزینه‌های {33/18≈1.833, 14/9≈1.556, 11/9≈1.222, 25/18≈1.389} نیست؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "f=(2x+3)/18; E=integral_0^3 x(2x+3)/18 dx = 7/4 = 1.75 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.52",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Negative binomial distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Negative_binomial_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "احتمال r-امین موفقیت در آزمایش n-ام برابر C(n−1,r−1)p^r(1−p)^{n−r} است."},
+        {"title": "Negative Binomial Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NegativeBinomialDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع جرم احتمال توزیع دوجمله‌ای منفی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "سومین خطا در آزمایش هفتم یعنی r=3، n=7 و p=0.1. پس احتمال = C(6,2)×0.1³×0.9⁴ = 15×0.001×0.6561 = 0.0098415 ≈ 0.0098 یعنی گزینهٔ ۲.",
+      "computation": "C(6,2)*0.1^3*0.9^4=15*0.0006561=0.0098415 ~ 0.0098",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.53",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Normal distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Normal_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "استانداردسازی نرمال X با z=(X−μ)/σ انجام می‌شود و از تقارن P(|Z|≤1.5)=0.866 نتیجه می‌شود P(Z≤1.5)=0.933."},
+        {"title": "Normal Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NormalDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع توزیع تجمعی نرمال استاندارد و رابطهٔ استانداردسازی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "از P(|Z|≤1.5)=0.866 و تقارن نتیجه می‌شود P(X<20)=1−0.933=0.067 متناظر با z=−1.5. پس (20−32)/σ = −1.5 و σ = 12/1.5 = 8 یعنی گزینهٔ ۱.",
+      "computation": "(20-32)/sigma=-1.5 -> sigma=8",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.54",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Binomial distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Binomial_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "میانگین np و واریانس np(1−p) است و احتمال‌ها از فرمول دوجمله‌ای به‌دست می‌آیند."},
+        {"title": "Binomial Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/BinomialDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع جرم احتمال دوجمله‌ای و گشتاورهای آن را ارائه می‌کند."}
+      ],
+      "rationale_fa": "np=2.5 و np(1−p)=1.25 می‌دهد 1−p=0.5 پس p=0.5 و n=5. بنابراین P(1≤X≤4) = 1 − P(0) − P(5) = 1 − 1/32 − 1/32 = 15/16 = 0.9375 یعنی گزینهٔ ۴.",
+      "computation": "n=5,p=0.5; 1-2*(1/32)=15/16=0.9375",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.55",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Poisson distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Poisson_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "تابع جرم احتمال پواسون e^{−λ}λ^k/k! است و سری مک‌لورن e^x جمع توان‌های تقسیم بر فاکتوریل را می‌دهد."},
+        {"title": "Poisson Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/PoissonDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع جرم احتمال پواسون را ارائه می‌کند."}
+      ],
+      "rationale_fa": "داریم E(Y)=Σ_{k=0}∞ e^{−2}2^k/k!×(−1)^k = e^{−2}·e^{−2} = e^{−4} یعنی گزینهٔ ۲.",
+      "computation": "E[Y]=e^-2 * sum (-2)^k/k! = e^-2*e^-2 = e^-4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.56",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Simple linear regression - Wikipedia", "url": "https://en.wikipedia.org/wiki/Simple_linear_regression", "domain": "en.wikipedia.org", "conclusion_fa": "شیب خط کمترین مربعات برابر b=Σ(x−x̄)(y−ȳ)/Σ(x−x̄)² است."},
+        {"title": "Least Squares Fitting -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش برازش کمترین مربعات و فرمول شیب خط را ارائه می‌کند."}
+      ],
+      "rationale_fa": "میانگین X=12 و میانگین Y=15 است. انحراف‌های X برابر [0,−2,1,4,−3] و انحراف‌های Y برابر [5,0,−4,−8,7] هستند؛ Σxy = 0+0−4−32−21 = −57 و Σx² = 0+4+1+16+9 = 30. پس شیب = −57/30 = −19/10 = −1.9 یعنی گزینهٔ ۳.",
+      "computation": "meanX=12, meanY=15; sumxy=-57; sumx2=30; b=-57/30=-1.9",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.57",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Binomial theorem - Wikipedia", "url": "https://en.wikipedia.org/wiki/Binomial_theorem", "domain": "en.wikipedia.org", "conclusion_fa": "جملهٔ عمومی بسط (x+y)^n برابر C(n,k)x^{n−k}y^k است."},
+        {"title": "Binomial Theorem -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/BinomialTheorem.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول جملهٔ عمومی بسط دوجمله‌ای را ارائه می‌کند."}
+      ],
+      "rationale_fa": "جملهٔ عمومی C(12,k)x^{12−k}(−1/2·x^{−1/3})^k = C(12,k)(−1/2)^k x^{12−4k/3} است. برای حذف x باید 12−4k/3=0 یعنی k=9. پس جملهٔ مستقل C(12,9)(−1/2)^9 = 220×(−1/512) = −55/128 یعنی گزینهٔ ۴.",
+      "computation": "k=9; C(12,9)*(-1/2)^9=220*(-1/512)=-55/128",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.58",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Permutation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Permutation", "domain": "en.wikipedia.org", "conclusion_fa": "تعداد جایگشت‌های m شیء با k شیء یکسان برابر m!/k! است."},
+        {"title": "Permutation -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Permutation.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "مفهوم جایگشت و شمارش چیدمان‌های متمایز را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "رقم آخر برای بخش‌پذیری بر 5 باید 5 باشد (رقم 0 در میان ارقام نیست). یک 5 مصرف می‌شود و ارقام باقی‌مانده {7,3,5,2,2} هستند. تعداد جایگشت‌های آن‌ها با دو 2 یکسان برابر 5!/2! = 60 یعنی گزینهٔ ۱.",
+      "computation": "last=5; remaining [7,3,5,2,2]; 5!/2!=60",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.59",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "با مربع کامل f=(x−1)²+y²+z²−1 است، پس مینیمم مقید برابر مجذور فاصلهٔ نقطهٔ (1,0,0) از صفحهٔ x−y+2z=8 منهای 1 است. فاصله = |1−8|/√6 = 7/√6، پس f_min = 49/6−1 = 43/6 ≈ 7.167 است که در گزینه‌های {1,2,3,4} نیست؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "f=(x-1)^2+y^2+z^2-1; d=7/sqrt6; fmin=49/6-1=43/6~7.167 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.60",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Normal plane - Wikipedia", "url": "https://en.wikipedia.org/wiki/Normal_plane", "domain": "en.wikipedia.org", "conclusion_fa": "صفحهٔ عمود بر منحنی در نقطهٔ M صفحه‌ای است با بردار عمودساز موازی بردار مماس منحنی که از M می‌گذرد."},
+        {"title": "Normal Plane -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NormalPlane.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تعریف و معادلهٔ صفحهٔ عمود بر منحنی فضایی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "روی مرز C با y=t داریم x=2t و z=5t²، پس r(t)=(2t,t,5t²) و بردار مماس در t=1 برابر (2,1,10) است. معادلهٔ صفحهٔ عمود: 2(x−2)+(y−1)+10(z−5)=0. در x=y=0 داریم −4−1+10z−50=0 پس z=55/10=5.5 یعنی گزینهٔ ۴.",
+      "computation": "r(t)=(2t,t,5t^2), r'(1)=(2,1,10); at x=y=0: 10z=55 -> z=5.5",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.61",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Exponential function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Exponential_function", "domain": "en.wikipedia.org", "conclusion_fa": "بسط مک‌لورن e^x برابر Σ x^n/n! است که در x=1 مقدار e را می‌دهد."},
+        {"title": "Exponential Function -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ExponentialFunction.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "سری توانی تابع نمایی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "داریم Σ_{n=1}∞ (n−1)/n! = Σ_{n=1}∞ 1/(n−1)! − Σ_{n=1}∞ 1/n! = e − (e−1) = 1 یعنی گزینهٔ ۱.",
+      "computation": "sum 1/(n-1)! - sum 1/n! = e-(e-1)=1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.62",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "تعادل از 2x+3 = 16−2x−x² به x²+4x−13=0 می‌رسد؛ پس x* = √17−2 ≈ 2.123 و y* = 2x*+3 ≈ 7.246. مازاد مصرف‌کننده = ∫₀^{x*}[16−2x−x²−y*]dx = 46√17/3 − 157/3 ≈ 10.888 است که در گزینه‌های {40/3≈13.33, 38/3≈12.67, 25/3≈8.33, 16/3≈5.33} نیست؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "x*=sqrt17-2~2.123, y*~7.246; CS=46sqrt17/3-157/3~10.888 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.63",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "دستگاه سه معادله برای دو مجهول وقتی سازگار است که رتبهٔ ماتریس ضرایب با رتبهٔ ماتریس افزوده برابر باشد؛ چون مرتبهٔ ماتریس افزوده 3×3 است، دترمینان آن باید صفر شود: det[[2,1,−4],[k,2,−7],[3,−k,−1]] = 4k²−13k−1. ریشه‌ها k = (13±√185)/8 ≈ 3.325 و −0.075 هستند که در گزینه‌های {1, 9/4}, {2, 9/2}, {1, 3/2}, {2, 3/4} نیستند؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "det aug=4k^2-13k-1=0 -> k=(13±sqrt185)/8 ~ 3.325,-0.075 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.64",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "برای A=[[3,1],[−1,0]] داریم A^t−I = [[2,−1],[1,−1]] و A^{-1} = [[0,−1],[1,3]]. پس X = (A^t−I)A^{-1} = [[−1,−5],[−1,−4]] که در گزینه‌ها نیست. همچنین هیچ‌یک از چهار گزینه در ضرب XA = A^t−I صدق نمی‌کنند؛ صورت یا گزینه‌ها مخدوش است.",
+      "computation": "A^T-I=[[2,-1],[1,-1]]; Ainv=[[0,-1],[1,3]]; X=(A^T-I)Ainv=[[-1,-5],[-1,-4]]; no option satisfies XA=A^T-I",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.65",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Separation of variables - Wikipedia", "url": "https://en.wikipedia.org/wiki/Separation_of_variables", "domain": "en.wikipedia.org", "conclusion_fa": "معادلهٔ دیفرانسیلی جداپذیر dy/dx=g(x)h(y) با تفکیک متغیرها و انتگرال‌گیری دو طرف حل می‌شود."},
+        {"title": "Separable Differential Equation -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SeparableDifferentialEquation.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش حل معادلات دیفرانسیل جداپذیر را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "با تفکیک متغیرها dy/y = 2dx/(1−x²) و انتگرال‌گیری می‌دهد ln y = ln((1+x)/(1−x)) + C. از f(0)=1 نتیجه می‌شود C=0 و y=(1+x)/(1−x). پس f(1/3) = (4/3)/(2/3) = 2 یعنی گزینهٔ ۱، نه گزینهٔ نامزد ۴.",
+      "computation": "dy/y=2dx/(1-x^2) -> y=(1+x)/(1-x); f(1/3)=2 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.46",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {"title": "Geometric mean - Wikipedia", "url": "https://en.wikipedia.org/wiki/Geometric_mean", "domain": "en.wikipedia.org", "conclusion_fa": "برای میانگین نرخ رشد در چند دوره از میانگین هندسی عامل‌های رشد √((1+r₁)(1+r₂))−1 استفاده می‌شود."},
+        {"title": "Mean -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Mean.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "میانگین حسابی داده‌ها را به‌صورت مجموع مقادیر تقسیم بر تعداد تعریف می‌کند."}
+      ],
+      "rationale_fa": "میانگین حسابی نرخ‌ها برابر (0.40+0.90)/2 = 0.65 یعنی گزینهٔ ۴ است، اما میانگین هندسی عامل‌های رشد √(1.40×1.90)−1 ≈ 0.631 می‌شود که در گزینه‌ها نیست. چون نرخ تورم نرخ رشد است و در متون اقتصادی معمولاً میانگین هندسی به‌کار می‌رود ولی گزینهٔ 0.65 با میانگین حسابی می‌خواند، صورت سؤال از نظر تعریف میانگین مبهم است و گزینهٔ نامزد ۳ (0.60) با هیچ‌کدام نمی‌خواند.",
+      "computation": "arith=(0.4+0.9)/2=0.65; geom=sqrt(1.4*1.9)-1=0.63095 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.47",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Median - Wikipedia", "url": "https://en.wikipedia.org/wiki/Median", "domain": "en.wikipedia.org", "conclusion_fa": "میانهٔ داده‌های گروه‌بندی‌شده با درون‌یابی خطی L+[(n/2−CF)/f]h محاسبه می‌شود."},
+        {"title": "Median -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Median.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "میانه را مقدار میانی توزیع و تقسیم‌کنندهٔ فراوانی تجمعی به دو نیم تعریف می‌کند."}
+      ],
+      "rationale_fa": "فراوانی تجمعی طبقهٔ میانه 75 و فراوانی همان طبقه 30 است؛ پس فراوانی تجمعی طبقهٔ قبل 75−30=45 است. با n/2=50 داریم سهم درون‌یابی = ((50−45)/30)×12 = 2. پس حد پایین طبقه = 30−2 = 28 و حد بالا = 28+12 = 40؛ طبقهٔ 28−40 یعنی گزینهٔ ۲.",
+      "computation": "CFprev=45; (50-45)/30*12=2; L=28; class 28-40",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.48",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {"title": "Skewness - Wikipedia", "url": "https://en.wikipedia.org/wiki/Skewness", "domain": "en.wikipedia.org", "conclusion_fa": "چولگی پیرسون با میانگین و میانه به دو صورت (mean−median)/σ و 3(mean−median)/σ تعریف می‌شود."},
+        {"title": "Skewness -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Skewness.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "ضریب چولگی را بر پایهٔ گشتاور سوم مرکزی و انحراف معیار تعریف می‌کند."}
+      ],
+      "rationale_fa": "میانگین = 360/30 = 12 و واریانس = 4800/30 − 144 = 16 پس σ=4 است. با میانهٔ 12.5، صورت (میانگین−میانه) برابر −0.5 است؛ نسبت (میانگین−میانه)/σ = −0.5/4 = −0.125 یعنی گزینهٔ ۳، اما ضریب چولگی پیرسون با ضریب 3 برابر 3(−0.5)/4 = −0.375 می‌شود که در گزینه‌های یادشده (±5.375 و ±0.125) نیست. چون تعریف انتخاب‌شده در صورت سؤال مشخص نیست و گزینهٔ نامزد ۱ (5.375) با هیچ‌کدام نمی‌خواند، نیازمند بازبینی است.",
+      "computation": "mean=12, var=16, sigma=4, median=12.5; (mean-med)/sigma=-0.125 (opt3); 3*(mean-med)/sigma=-0.375 not in literal options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.49",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Inclusion–exclusion principle - Wikipedia", "url": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle", "domain": "en.wikipedia.org", "conclusion_fa": "برای دو پیشامد P(A∪B)=P(A)+P(B)−P(A∩B) و احتمال متمم 1−P(A∪B) است."},
+        {"title": "Probability -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Probability.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "قواعد بنیادی احتمال از جمله جمع پیشامدها و متمم را ارائه می‌کند."}
+      ],
+      "rationale_fa": "پیشامد A «علاقه‌مند به شغل دولتی» با احتمال 0.40 و B «تحصیلات کمتر از کارشناسی» با احتمال 0.55 و P(A∩B)=0.10 است. احتمال علاقه‌مند نبودن به شغل دولتی و داشتن تحصیلات مکمل B برابر 1−P(A∪B) = 1−(0.40+0.55−0.10) = 0.15 یعنی 15 درصد؛ گزینهٔ ۱.",
+      "computation": "1-(0.40+0.55-0.10)=0.15 -> 15%",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.50",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Series and parallel circuits - Wikipedia", "url": "https://en.wikipedia.org/wiki/Series_and_parallel_circuits", "domain": "en.wikipedia.org", "conclusion_fa": "در مدار سری همهٔ اجزا باید کار کنند و در مدار موازی کار کردن دست‌کم یکی از اجزا کافی است."},
+        {"title": "Independent Events -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/IndependentEvents.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "احتمال هم‌زمان پیشامدهای مستقل حاصل‌ضرب احتمال‌ها و احتمال رخ‌دادن دست‌کم یکی متمم هم‌زمان رخ‌ندادن است."}
+      ],
+      "rationale_fa": "احتمال کار کردن هر مدار 1−0.2 = 0.8 است. در حالت سری هر دو باید کار کنند: 0.8×0.8 = 0.64. در حالت موازی دست‌کم یکی کار می‌کند: 1−0.2×0.2 = 0.96. پس سری و موازی به‌ترتیب 0.64 و 0.96 یعنی گزینهٔ ۲.",
+      "computation": "series=0.8^2=0.64; parallel=1-0.2^2=0.96",
+      "expertReviewed": false
+    }
+  ]
+}

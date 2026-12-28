@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 4,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1392.185",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Invertible matrix - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "وارون ماتریس دو در دو با جابه‌جایی درایه‌های قطر اصلی، تغییر علامت قطر فرعی و تقسیم بر دترمینان به‌دست می‌آید."
+        },
+        {
+          "title": "Matrix Inverse -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MatrixInverse.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول وارون ماتریس دو در دو را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "دترمینان A برابر 16 و A^{-1} = (1/16)[[5, −3], [2, 2]] است. مجموع درایه‌های ستون اول برابر (5+2)/16 = 7/16 است که در گزینه‌های {−2/16, 3/16, −1/8, 1/16} نیست؛ متن یا گزینه‌ها مخدوش است.",
+      "computation": "det=16; A^-1=1/16[[5,-3],[2,2]]; col1 sum=7/16",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.189",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Coefficient of variation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب پراکندگی برابر انحراف معیار تقسیم بر میانگین است و در تبدیل خطی y = aX + b، انحراف معیار در |a| ضرب و میانگین در a مقیاس و با b جابه‌جا می‌شود."
+        },
+        {
+          "title": "Standard Deviation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardDeviation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "انحراف معیار انتقال را نادیده می‌گیرد و در مقیاس خطی به‌صورت |a| تغییر می‌کند."
+        }
+      ],
+      "rationale_fa": "با میانگین 36 و CV=0.25 داریم σ = 9. برای y = 2X+2، میانگین 74 و انحراف معیار 18 می‌شود، پس CV = 18/74 = 9/37 ≈ 0.2432 که با گرد کردن دو رقمی برابر 0.24 گزینهٔ ۲ است.",
+      "computation": "sigma=36*0.25=9; mean_y=74; sd_y=18; CV=18/74=9/37≈0.2432 -> 0.24",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.190",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب چولگی چارکی (باوی) برابر (Q3 + Q1 − 2Q2)/(Q3 − Q1) است و علامت آن جهت چولگی را نشان می‌دهد."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "معیارهای چولگی از جمله معیارهای مبتنی بر چارک‌ها را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "با فراوانی‌های تجمعی 5، 15، 27، 42، 54، 60 و عرض طبقهٔ 4، چارک‌ها Q1=11، Q2=15.8 و Q3=20 به‌دست می‌آیند. ضریب چولگی چارکی = (20+11−31.6)/(20−11) = −0.0667 است. گزینهٔ ۲ فقط قدر مطلق 0.066 را بدون علامت دارد و گزینهٔ نامزد ۳ (−0.022) هم نمی‌خواند؛ متن یا گزینه‌ها دقیق نیست.",
+      "computation": "Q1=11,Q2=15.8,Q3=20; skew=(Q3+Q1-2Q2)/(Q3-Q1)=-1/15≈-0.0667",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.191",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Permutation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Permutation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دنبال کردن جایگشت‌های شش رقم با شمارش ترتیب‌های ممکن و احتمال کلاسیک انجام می‌شود."
+        },
+        {
+          "title": "Permutation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Permutation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعداد ترتیب‌های ممکن و جایگشت‌ها را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "دو رقم اول و آخر به‌صورت مرتب انتخاب می‌شوند: 6×5=30 حالت هم‌احتمال. زوج‌های مرتب با مجموع 7 عبارت‌اند از (1,6),(6,1),(2,5),(5,2),(3,4),(4,3) یعنی 6 حالت. احتمال = 6/30 = 1/5 گزینهٔ ۳ است، نه گزینهٔ نامزد ۲ (1/6).",
+      "computation": "favorable 6 ordered pairs; total 6*5=30; P=1/5",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.192",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Geometric distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geometric_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال نخستین موفقیت در آزمایش kاُم برابر p(1−p)^{k−1} است و برای چند حالت از جمله ادامهٔ مسابقه قابل جمع‌زدن است."
+        },
+        {
+          "title": "Geometric Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/GeometricDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "توزیع هندسی و مجموع سری هندسی را برای احتمال موفقیت تا گام مشخص ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "احتمال ادامه در هر مسابقه = 1 − 1/4 − 1/2 = 1/4 است. احتمال برنده شدن در حداکثر 4 مسابقه = Σ_{k=1}^4 (1/4)^{k−1}(1/4) = (1/4)(1−(1/4)^4)/(1−1/4) = 85/256 ≈ 0.332 است. این مقدار در گزینه‌های {1/4, 2/8, 5/16, 7/16} نیست؛ گزینهٔ نامزد 5/16 = 0.3125 با آن برابر نیست.",
+      "computation": "cont=1/4; sum_{k=1}^4 (1/4)^(k-1)*(1/4)=85/256≈0.33203",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.193",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "کوواریانس برابر E[XY] − E[X]E[Y] است و از جدول احتمال توأم با حاشیه‌ای‌ها محاسبه می‌شود."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف و فرمول گشتاوری کوواریانس را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "حاشیه‌ای‌ها P(X=1)=0.35، P(X=3)=0.65، P(Y=2)=0.35 و P(Y=5)=0.65 هستند. E[X]=2.3، E[Y]=3.95 و E[XY]=9.55، پس Cov = 9.55 − 2.3×3.95 = 0.465 = 93/200 است که در گزینه‌های {0.4, 0.2, 0.44, 0.5} نیست؛ گزینهٔ 0.44 هم دقیقاً برابر آن نیست.",
+      "computation": "E[X]=2.3, E[Y]=3.95, E[XY]=9.55; cov=0.465",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.194",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Poisson distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای رویدادهای کم‌بسامد و جمعیت بزرگ، توزیع پواسون با λ=np تقریب مناسب است و P(X=k)=e^{−λ}λ^k/k!."
+        },
+        {
+          "title": "Poisson Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PoissonDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تابع جرم احتمال پواسون را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "λ = 300000 × 2/100000 = 6. احتمال حداکثر دو کشته برابر e^{−6}(1+6+36/2) = 25e^{−6} و احتمال دقیقاً سه کشته برابر e^{−6}·216/6 = 36e^{−6} است. نسبت = 25/36 یعنی گزینهٔ ۱.",
+      "computation": "lambda=6; P<=2=25e^-6; P(3)=36e^-6; ratio=25/36",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.195",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Multinomial distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Multinomial_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال توزیع چندجمله‌ای برابر n!/(x1!…xk!) · p1^{x1}…pk^{xk} است."
+        },
+        {
+          "title": "Multinomial Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MultinomialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول توزیع چندجمله‌ای را با ضریب چندجمله‌ای ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "احتمال موردنظر = 5!/(2!2!1!) × (1/3)² × (1/2)² × (1/6) = 30 × 1/216 = 5/36 است. این مقدار گزینهٔ ۳ است، نه گزینهٔ نامزد ۴ (5/72).",
+      "computation": "5!/(2!2!1!)*(1/3)^2*(1/2)^2*(1/6)=5/36",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.197",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Standard error - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Standard_error",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "خطای معیار میانگین نمونه σ/√n است و در نمونه‌گیری بدون جایگزینی از جامعهٔ متناهی ضریب تصحیح √((N−n)/(N−1)) دارد."
+        },
+        {
+          "title": "Standard Error -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardError.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف خطای معیار و رابطهٔ آن با انحراف معیار و اندازهٔ نمونه را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "انحراف معیار تصحیح‌شده برای جامعهٔ متناهی = √((149/25)×(3601−25)/(3601−1)) = √((149/25)×(149/150)) = 149√6/150 ≈ 2.433 است. گزینهٔ ۴ درست است؛ گزینهٔ نامزد ۳ یعنی √149/5 ≈ 2.441 بدون ضریب تصحیح جامعهٔ متناهی است.",
+      "computation": "sqrt((149/25)*(3576/3600))=149*sqrt(6)/150≈2.43316",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1392.200",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Chi-squared test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chi-squared_test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "آماره آزمون استقلال/همگنی برابر Σ(O−E)²/E با E_ij = (سطر_i×ستون_j)/کل است."
+        },
+        {
+          "title": "Chi-Squared Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Chi-SquaredTest.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "روش محاسبهٔ آمارهٔ خی‌دو و فراوانی‌های مورد انتظار را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "جمع کل 110، جمع سطرها 70 و 40 و جمع ستون‌ها 30، 50 و 30 است. با فراوانی‌های مورد انتظار 210/11، 350/11، 210/11، 120/11، 200/11 و 120/11 آمارهٔ خی‌دو = 143/75 ≈ 1.907 می‌شود که در گزینه‌های {1.222, 1.311, 1.252, 1.111} نیست؛ جدول یا گزینه‌ها مخدوش است.",
+      "computation": "chi2=143/75≈1.9067",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.31",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Truncated mean - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Truncated_mean",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانگین پیراسته با حذف نسبت معینی از کوچک‌ترین و بزرگ‌ترین داده‌ها محاسبه می‌شود؛ تعداد حذف‌شده از هر طرف باید مشخص باشد."
+        },
+        {
+          "title": "Trimmed Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/TrimmedMean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف و روش محاسبهٔ میانگین پیراسته با درصد حذف از دو انتها را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "داده‌ها 14 مقدار و میانه 52.5 است. حذف 25 درصد از هر طرف یعنی 3.5 داده؛ اگر 3 داده از هر طرف حذف شود میانگین پیراسته 421/8 = 52.625 و اختلاف 0.125≈0.1 است، و اگر 4 داده حذف شود اختلاف 0.167≈0.2 می‌شود. با این حال گزینهٔ نامزد 0.3 با هیچ‌یک نمی‌خواند و قاعدهٔ گرد کردن حذف در صورت سؤال مشخص نیست.",
+      "computation": "n=14; median=52.5; cut3 trimmed mean=52.625 diff=0.125; cut4 diff=0.1667",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.34",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Chebyshev's inequality - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای هر k>1 حداقل نسبت 1−1/k² داده‌ها در فاصلهٔ μ±kσ قرار می‌گیرد."
+        },
+        {
+          "title": "Chebyshev Inequality -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ChebyshevInequality.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول نامساوی چبیشف و بازهٔ متناظر با انحراف معیار را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "انحراف معیار √16 = 4 است. حداقل 36 درصد یعنی 1−1/k² = 0.36 ⇒ k=1.25، پس بازهٔ μ±kσ = 71±1.25×4 = 71±5 = (66,76) است که گزینهٔ ۳ است.",
+      "computation": "sigma=4; k=1.25; interval=(71-5,71+5)=(66,76)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.35",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Kurtosis - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurtosis",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب کشیدگی گشتاوری مازاد برابر μ4/σ⁴ − 3 است."
+        },
+        {
+          "title": "Kurtosis -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Kurtosis.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول گشتاور چهارم مرکزی و کشیدگی مازاد را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "چون Σf(x−17)=0، میانگین 17 است. واریانس = 240/60 = 4 و گشتاور چهارم مرکزی = 2760/60 = 46 است. کشیدگی مازاد = 46/16 − 3 = 2.875 − 3 = −0.125 یعنی گزینهٔ ۳؛ گزینهٔ نامزد ۲ (0.125) علامت اشتباه دارد.",
+      "computation": "var=4; mu4=46; excess=46/16-3=-0.125",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.37",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "کوواریانس از E[XY] − E[X]E[Y] با حاشیه‌ای‌های جدول احتمال توأم محاسبه می‌شود."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول گشتاوری کوواریانس را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "جمع احتمال‌ها 0.80+α=1 می‌دهد α=0.20. با حاشیه‌ای‌ها P(X=9)=0.4، P(X=15)=0.6، P(Y=4)=0.3، P(Y=6)=0.38 و P(Y=10)=0.32، داریم E[X]=12.6، E[Y]=6.68 و E[XY]=82.44. پس Cov = 82.44 − 12.6×6.68 = −1.728 نیست در گزینه‌های {1/8, 0, 0.52, 1.02} نیست؛ متن یا جدول مخدوش است.",
+      "computation": "alpha=1/5; E[X]=12.6,E[Y]=6.68,E[XY]=82.44; cov=-216/125=-1.728",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.38",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Expected value - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Expected_value",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "امید ریاضی متغیر پیوسته برابر ∫ x f(x) dx است و تابع چگالی باید انتگرال 1 داشته باشد."
+        },
+        {
+          "title": "Probability Density Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "شرط نرمال‌بودن تابع چگالی و فرمول امید ریاضی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "تابع f(x)=x/64 روی (0,8) انتگرال ∫₀⁸ x/64 dx = 1/2 می‌دهد و تابع چگالی معتبر نیست. حتی با همان ضابطه، E[X] = ∫₀⁸ x²/64 dx = 8/3 ≈ 2.667 است که در گزینه‌های {21/25, 21/5, 21/75, 22/5} نیست؛ متن یا ضریب تابع چگالی مخدوش است.",
+      "computation": "normalization integral=1/2; integral x^2/64 0..8 = 8/3≈2.667",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.42",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Spearman's rank correlation coefficient - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای نبود رتبه‌های تکراری r_s = 1 − 6Σd²/(n(n²−1)) است و علامت آن جهت همبستگی رتبه‌ای را نشان می‌دهد."
+        },
+        {
+          "title": "Spearman Rank Correlation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SpearmanRankCorrelation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول ضریب همبستگی رتبه‌ای اسپیرمن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "رتبه‌های X برابر [4,5,2,1,3] و رتبه‌های Y برابر [3,2,1,5,4] هستند؛ Σd²=1+9+1+16+1=28 و n=5. پس r_s = 1 − 6×28/(5×24) = −0.4 است. گزینهٔ ۲ فقط 0.4 مثبت را دارد و علامت منفی حذف شده؛ چون هیچ گزینه‌ای −0.4 نیست، تطابق دقیق برقرار نمی‌شود.",
+      "computation": "sum d^2=28; r_s=1-168/120=-0.4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.44",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Injective function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Injective_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع یک‌به‌یک (تزریقی) است اگر مقادیر متفاوت ورودی مقادیر متفاوت بدهند؛ تابع وارون‌پذیر باید یک‌به‌یک باشد."
+        },
+        {
+          "title": "Injective -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Injective.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تابع یک‌به‌یک و معکوس‌پذیری را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "تابع را ساده می‌کنیم: برای x≤−4 داریم f(x)=8/x (اکیداً نزولی روی این بازه)، برای −4<x<0 داریم f(x)=−2 (ثابت) و برای x>0 داریم f(x)=0 (ثابت). فقط روی بازهٔ (−∞,−4] تابع اکیداً یکنوا و یک‌به‌یک است، پس گزینهٔ ۳ درست است.",
+      "computation": "x<=-4: f=8/x decreasing; -4<x<0: f=-2; x>0: f=0 -> injective only (-inf,-4]",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.46",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Floor and ceiling functions - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Floor_and_ceiling_functions",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تابع کف [t] بزرگ‌ترین عدد صحیح کوچک‌تر یا مساوی t است."
+        },
+        {
+          "title": "Floor Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/FloorFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تابع کف و مقادیر صحیح آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "وقتی x روی R−{0} تغییر کند، t=2/x همهٔ اعداد حقیقی به‌جز صفر را می‌پیماید؛ پس [2/x] همهٔ اعداد صحیح Z را می‌گیرد. گزینه‌ها فقط زیرمجموعه‌های محدودی مانند {−1,0,1} دارند و هیچ‌کدام برد کامل Z نیست؛ احتمالاً دامنه یا ضابطه در رونویسی مخدوش شده است.",
+      "computation": "2/x covers R\\{0}; floor covers Z",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.47",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Limit of a sequence - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Limit_of_a_sequence",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حد دنباله‌ها و فرم‌های نامعین از جمله (1+a_n)^{b_n} با a_n→0 و b_n→∞ را توضیح می‌دهد."
+        },
+        {
+          "title": "Limit -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Limit.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مفهوم حد و روش‌های محاسبهٔ حدهای نامعین را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "نسبت عبارت برابر 1 + (−3n+2)/(n²+n) = 1 − 3/n + O(1/n²) است. پس حد توان n برابر lim exp(n·(−3/n)) = e^{−3} می‌شود؛ گزینهٔ ۱ درست است (SymPy نیز e^{−3} را داد).",
+      "computation": "limit(((n^2-2n+2)/(n^2+n))^n,n,oo)=exp(-3)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.48",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Classification of discontinuities - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Classification_of_discontinuities",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "نقاط ناپیوستگی تابع مرکب شامل نقاط تعریف‌نشدهٔ تابع درونی و ریشه‌های مخرج تابع بیرونی است."
+        },
+        {
+          "title": "Discontinuity -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Discontinuity.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف و انواع نقاط ناپیوستگی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "g(x)=1/(x−1) در x=1 تعریف نمی‌شود. برای f(g(x)) مخرج f یعنی g²−g−2=(g−2)(g+1) نباید صفر باشد: g=2 به x=3/2 و g=−1 به x=0 می‌رسد. مجموعهٔ طول‌ها {0, 1, 3/2} است، اما گزینه‌ها 2/3 را به‌جای 3/2 دارند و گزینهٔ نامزد ۳ هم 0 را ندارد؛ متن یا گزینه‌ها مخدوش است.",
+      "computation": "x=1 (g undefined), g=2 -> x=3/2, g=-1 -> x=0; set {0,1,3/2}",
+      "expertReviewed": false
+    }
+  ]
+}

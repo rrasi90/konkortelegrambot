@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 8,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1397.50",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Binomial distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Binomial_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "تقریب نرمال توزیع دوجمله‌ای با میانگین np و انحراف معیار √(np(1−p)) و تصحیح پیوستگی انجام می‌شود."},
+        {"title": "Normal Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NormalDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع توزیع تجمعی نرمال استاندارد و تقارن Φ(−z)=1−Φ(z) را ارائه می‌کند."}
+      ],
+      "rationale_fa": "میانگین 162×1/9 = 18 و انحراف معیار √(162×1/9×8/9) = √16 = 4 است. با تصحیح پیوستگی P(X≤20) ≈ P(Z ≤ (20.5−18)/4) = Φ(0.625) = 1−Φ(−0.625) = 1−0.265 = 0.735 یعنی گزینهٔ ۴.",
+      "computation": "mu=18, sd=4, z=(20.5-18)/4=0.625; 1-0.265=0.735",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.51",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Sample size determination - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sample_size_determination", "domain": "en.wikipedia.org", "conclusion_fa": "حجم نمونه برای برآورد نسبت با بدترین حالت p=0.5 برابر n=z²p(1−p)/E² است."},
+        {"title": "Sample Size -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SampleSize.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول حجم نمونه بر اساس سطح اطمینان، نسبت و حاشیهٔ خطا را ارائه می‌کند."}
+      ],
+      "rationale_fa": "در نبود اطلاع از نسبت، p=0.5 بدترین حالت است و z=1.96 برای اطمینان 95 درصد. پس n = (1.96²×0.25)/0.03² = 0.9604/0.0009 ≈ 1067.11 که رو به بالا به 1068 گرد می‌شود یعنی گزینهٔ ۲.",
+      "computation": "n=1.96^2*0.25/0.03^2=1067.11 -> ceil 1068",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.52",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "نرمال‌سازی ∫₁⁹ k x^{−3/2} dx = k(2/3) = 1 می‌دهد k=3/4. سپس P(4<X<9) = ∫₄⁹ (3/4) x^{−3/2} dx = (3/4)(1−1/3) = 1/4 = 0.25 است که در گزینه‌های {2/3, 5/21, 1/7, 4/21} نیست؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "k=3/4; P(4<X<9)=1/4=0.25 not among options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.53",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Chi-squared test - Wikipedia", "url": "https://en.wikipedia.org/wiki/Chi-squared_test", "domain": "en.wikipedia.org", "conclusion_fa": "آمارهٔ آزمون واریانس جامعه برابر χ²=(n−1)s²/σ₀² است."},
+        {"title": "Chi-Squared Test -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Chi-SquaredTest.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول آمارهٔ کای‌دو برای آزمون فرض واریانس را ارائه می‌کند."}
+      ],
+      "rationale_fa": "برای آزمون H₀: σ=5 در برابر σ<5 آماره برابر χ² = (n−1)s²/σ₀² = 15×16/25 = 240/25 = 9.6 است یعنی گزینهٔ ۳.",
+      "computation": "chi2=(16-1)*4^2/5^2=240/25=9.6",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.54",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "جدول داده‌شده جمعاً 105 نفر است (پسر 65 و دختر 40) در حالی که متن سؤال نمونهٔ 100 نفری گفته؛ این ناسازگاری نشانهٔ تحریف جدول است. با ارقام فعلی جدول [[35,20,10],[15,10,15]] مجموع‌ها 65 و 40 و ستون‌ها 50، 30 و 25 است و χ² = 1407/208 ≈ 6.764 با df=2 به‌دست می‌آید که در گزینه‌های {5.55, 5.03} نیست (اگر 35 به 30 اصلاح شود χ²=5.555 می‌دام). پس صورت/جدول مخدوش است و پاسخ قطعی نیست.",
+      "computation": "total=105; chi2=1407/208≈6.764, df=2; if 35->30 chi2=5.555",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.56",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Binomial theorem - Wikipedia", "url": "https://en.wikipedia.org/wiki/Binomial_theorem", "domain": "en.wikipedia.org", "conclusion_fa": "جملهٔ عمومی بسط (x+y)^n برابر C(n,k)x^{n−k}y^k است و مجموع ضرایب سه جملهٔ اول 1+n+n(n−1)/2 می‌شود."},
+        {"title": "Binomial Theorem -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/BinomialTheorem.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول جملهٔ عمومی و ضرایب بسط دوجمله‌ای را ارائه می‌کند."}
+      ],
+      "rationale_fa": "مجموع ضرایب سه جملهٔ اول 1+n+n(n−1)/2 = 79 است که n=12 (ریشهٔ مثبت) می‌دهد. جملهٔ عمومی C(12,k)x^{12−k}(x^{−1/2})^k = C(12,k)x^{12−3k/2} است؛ برای حذف x باید 12−3k/2=0 یعنی k=8. پس جملهٔ مستقل C(12,8)=495 است یعنی گزینهٔ ۳.",
+      "computation": "1+n+n(n-1)/2=79 -> n=12; 12-3k/2=0 -> k=8; C(12,8)=495",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.57",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "کلمهٔ HESSABRAS شامل 9 حرف با فراوانی S×3، A×2 و H، E، B، R هر کدام یک بار است. تعداد رمزهای چهارحرفی متمایز = حالت‌های ۴ حرف متمایز (C(6,4)×4!=360) + یک حرف تکراری (240) + دو جفت تکراری S,S,A,A (6) + سه‌تایی S,S,S,X (20) = 626 است که در گزینه‌های {640, 620, 540, 720} نیست؛ چندحرفی یا گزینه‌ها مخدوش است.",
+      "computation": "count distinct 4-permutations of HESSABRAS = 360+240+6+20=626 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.58",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Absolute value - Wikipedia", "url": "https://en.wikipedia.org/wiki/Absolute_value", "domain": "en.wikipedia.org", "conclusion_fa": "در بازه‌های مختلف قدرمطلق به‌صورت خطی باز می‌شود و تابع خطی صعودی روی دامنهٔ خود وارون‌پذیر است."},
+        {"title": "Absolute Value -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/AbsoluteValue.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تعریف قدرمطلق و باز کردن آن را در بازه‌های مختلف ارائه می‌کند."}
+      ],
+      "rationale_fa": "در بازهٔ صعودی x≥3 داریم |2x−2|=2x−2 و |3x−9|=3x−9، پس f(x)=5x−11 با برد x≥4. از y=5x−11 داریم x=(y+11)/5؛ با جایگزینی متغیر f⁻¹(x)=(x+11)/5 و x≥4 یعنی گزینهٔ ۴.",
+      "computation": "x>=3: f=2x-2+3x-9=5x-11; inverse (x+11)/5, x>=4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.59",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Telescoping series - Wikipedia", "url": "https://en.wikipedia.org/wiki/Telescoping_series", "domain": "en.wikipedia.org", "conclusion_fa": "سری با تجزیهٔ جمله به تفاضل، به مجموع حدی جمله‌های ابتدایی و انتهایی تبدیل می‌شود."},
+        {"title": "Telescoping Sum -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/TelescopingSum.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش جمع سری‌های تلوسکوپی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "1/(n²+2n) = 1/2·(1/n − 1/(n+2)) است. پس مجموع از n=1 تا N برابر 1/2(1 + 1/2 − 1/(N+1) − 1/(N+2)) است که در بی‌نهایت به 1/2×3/2 = 3/4 می‌رسد یعنی گزینهٔ ۱.",
+      "computation": "1/(n(n+2))=0.5*(1/n-1/(n+2)); sum=0.5*(1+1/2)=3/4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.60",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Trigonometric substitution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Trigonometric_substitution", "domain": "en.wikipedia.org", "conclusion_fa": "جایگزینی مثلثاتی x=2cos θ عبارت جذری √((2−x)/(2+x)) را ساده می‌کند."},
+        {"title": "Trigonometric Substitution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/TrigonometricSubstitution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش جایگزینی مثلثاتی برای انتگرال عبارت‌های جذری را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "با x=2cos θ داریم dx=−2sin θ dθ و √((2−x)/(2+x))=tan(θ/2). با تغییر حدود θ از π/2 تا 0، انتگرال به 2∫₀^{π/2} (1−cos θ)dθ می‌رسد که برابر 2(π/2−1) = π−2 یعنی گزینهٔ ۱ است.",
+      "computation": "x=2cos t -> 2*integral_0^{pi/2}(1-cos t)dt = pi-2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.61",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "تعادل از −(1/2)x²−x+22 = (x+1)² به x²+2x−14=0 و x* = √15−1 ≈ 2.873 می‌رسد و قیمت تعادلی y*=(x*+1)²=15 است. مازاد مصرف‌کننده = ∫₀^{x*}[(−(1/2)x²−x+22)−15]dx = 5√15−22/3 ≈ 12.03 است که در گزینه‌های {15, 13.5, 27, 17.5} نیست؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "x*=sqrt15-1≈2.873, y*=15; CS=5sqrt15-22/3≈12.03 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.62",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Integration by parts - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integration_by_parts", "domain": "en.wikipedia.org", "conclusion_fa": "فرمول ∫u dv = uv − ∫v du برای انتگرال حاصل‌ضرب توابع به‌کار می‌رود."},
+        {"title": "Integration by Parts -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/IntegrationbyParts.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول انتگرال جزء‌به‌جزء را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با u=e^x و dv=dx/(1+x)² داریم v=−1/(1+x). پس ∫₀¹ e^x/(1+x)² dx = [−e^x/(1+x)]₀¹ + ∫₀¹ e^x/(1+x) dx = (−e/2+1) + A = A+1−e/2 یعنی گزینهٔ ۲.",
+      "computation": "IBP: -e^x/(1+x)|_0^1 + A = 1-e/2+A",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.63",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Lagrange multiplier - Wikipedia", "url": "https://en.wikipedia.org/wiki/Lagrange_multiplier", "domain": "en.wikipedia.org", "conclusion_fa": "بهینه‌سازی مقید با شرط ∇f=λ∇g و حل هم‌زمان معادلهٔ قید انجام می‌شود."},
+        {"title": "Lagrange Multiplier -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/LagrangeMultiplier.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش ضریب لاگرانژ برای یافتن اکسترمم مقید را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با L=x²yz−λ(2x+y+3z−24)، مشتق‌ها 2xyz=2λ، x²z=λ و x²y=3λ می‌دهند. از xyz=x²z نتیجه y=x و از x²y=3xyz نتیجه x=3z است. با y=x و z=x/3 در شرط قید داریم 2x+x+x=24 پس x=6، y=6 و z=2 و W=6²×6×2=432 یعنی گزینهٔ ۴.",
+      "computation": "L=x^2 y z - lam(2x+y+3z-24) -> x=6,y=6,z=2, lam=72; W=432",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.64",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Chain rule - Wikipedia", "url": "https://en.wikipedia.org/wiki/Chain_rule", "domain": "en.wikipedia.org", "conclusion_fa": "برای z=f(U,V) با U,V توابعی از x,y، مشتق‌های جزئی از قاعدهٔ زنجیره‌ای ∂z/∂x = z_U U_x + z_V V_x و مشابه آن به‌دست می‌آید."},
+        {"title": "Chain Rule -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ChainRule.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "قاعدهٔ زنجیره‌ای برای توابع چندمتغیره را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "U=x²−y² و V=2xy می‌دهند U_x=2x، U_y=−2y، V_x=2y و V_y=2x. پس x z_x − y z_y = x(2x z_U+2y z_V) − y(−2y z_U+2x z_V) = 2(x²+y²)z_U + (2xy−2xy)z_V = 2(x²+y²) ∂z/∂U یعنی گزینهٔ ۲.",
+      "computation": "x(2x zU+2y zV)-y(-2y zU+2x zV)=2(x^2+y^2) zU",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1397.65",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "دترمینان A برابر −4 است و وارون A به‌صورت [[−2,2,−3],[5/4,−1,7/4],[−9/4,2,−11/4]] می‌شود. پس درایهٔ سطر سوم و ستون دوم برابر 2 است که در گزینه‌های {1/6, 2/9, −2/9, −1/6} نیست؛ ماتریس یا گزینه‌ها مخدوش است.",
+      "computation": "det=-4; inv[3,2]=2 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.46",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Mode (statistics) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Mode_(statistics)", "domain": "en.wikipedia.org", "conclusion_fa": "برای داده‌های گروه‌بندی‌شده مد = L + [d₁/(d₁+d₂)]w و میانگین از مجموع f·x_mid تقسیم بر n محاسبه می‌شود."},
+        {"title": "Mode -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Mode.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تعریف مد و کاربرد آن در توزیع‌های فراوانی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "مجموع فراوانی‌ها 16 و میانگین = (2×9+3×11+6×13+4×15+1×17)/16 = 206/16 = 12.875 است. مد = 12 + [(6−3)/((6−3)+(6−4))]×2 = 12+1.2 = 13.2. تفاضل |میانگین−مد| = 0.325 یعنی گزینهٔ ۱.",
+      "computation": "mean=206/16=12.875; mode=12+3/5*2=13.2; diff=0.325",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.47",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Confidence interval - Wikipedia", "url": "https://en.wikipedia.org/wiki/Confidence_interval", "domain": "en.wikipedia.org", "conclusion_fa": "بازهٔ اطمینان میانگین با انحراف معیار معلوم برابر x̄ ± z·σ/√n است."},
+        {"title": "Confidence Interval -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ConfidenceInterval.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول بازهٔ اطمینان برای میانگین جامعه را ارائه می‌کند."}
+      ],
+      "rationale_fa": "خطای معیار = 14/√49 = 2 و حاشیهٔ خطا = 1.96×2 = 3.92 است. پس بازهٔ اطمینان 150±3.92 یعنی (146.08, 153.92) است که گزینهٔ ۱ می‌شود.",
+      "computation": "SE=14/7=2; ME=1.96*2=3.92; CI=(150-3.92,150+3.92)=(146.08,153.92)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.48",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "ضریب تغییرات 0.16 و میانگین 25 می‌دهد σ = 0.16×25 = 4 و σ⁴ = 256. گشتاور چهارم مرکزی = 960/30 = 32. پس ضریب کشیدگی = μ₄/σ⁴ = 32/256 = 0.125 است که در گزینه‌های {0.15, 0.25, 0.5, صفر} نیست؛ داده‌های سؤال یا گزینه‌ها مخدوش است.",
+      "computation": "sigma=4, sigma^4=256, mu4=32, kurtosis=32/256=0.125 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.49",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Hypergeometric distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Hypergeometric_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "واریانس متغیر فوق‌هندسی برابر n·(K/N)·(1−K/N)·(N−n)/(N−1) است."},
+        {"title": "Hypergeometric Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/HypergeometricDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "میانگین و واریانس توزیع فوق‌هندسی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با N=7، K=4 و n=3 داریم Var(X)=3×(4/7)×(3/7)×((7−3)/(7−1)) = 3×(12/49)×(2/3) = 24/49 یعنی گزینهٔ ۱، نه گزینهٔ نامزد ۴ (12/49).",
+      "computation": "var=3*(4/7)*(3/7)*(4/6)=24/49 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1398.50",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Continuous uniform distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Continuous_uniform_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "برای توزیع یکنواخت روی [a,b] میانگین (a+b)/2، واریانس (b−a)²/12 و P(X≤x)=(x−a)/(b−a) است."},
+        {"title": "Uniform Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/UniformDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع چگالی و گشتاورهای توزیع یکنواخت را ارائه می‌کند."}
+      ],
+      "rationale_fa": "از میانگین 16 داریم a+b=32 و از واریانس 3 داریم (b−a)²=36 پس b−a=6. بنابراین a=13 و b=19. پس P(X≤15) = (15−13)/(19−13) = 2/6 = 1/3 یعنی گزینهٔ ۱، نه گزینهٔ نامزد ۳.",
+      "computation": "a=13,b=19; P(X<=15)=(15-13)/6=1/3 -> option 1",
+      "expertReviewed": false
+    }
+  ]
+}

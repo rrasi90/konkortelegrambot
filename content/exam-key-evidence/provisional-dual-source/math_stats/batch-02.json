@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 2,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1391.181",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Domain of a function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Domain_of_a_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دامنهٔ تابع شامل همهٔ ورودی‌هایی است که ضابطه در آن‌ها تعریف شده باشد؛ برای ریشهٔ دوم، عبارت زیر رادیکال باید نامنفی باشد."
+        },
+        {
+          "title": "Domain -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Domain.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف دامنهٔ تابع و شرط تعریف‌شده بودن عبارت زیر رادیکال را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "زیر رادیکال برابر (x−2)²+(y+1/2)²+3/4 است که برای هر نقطه حداقل 3/4 و مثبت است؛ پس مخرج هیچ‌جا صفر نمی‌شود و دامنه کل R² یعنی گزینهٔ ۴ است. گزینهٔ نامزد ۲ یک نقطه را حذف کرده که با ضابطهٔ چاپ‌شده ناسازگار است.",
+      "computation": "(x-2)^2+(y+1/2)^2+3/4 >= 3/4 > 0 -> domain R^2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.182",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Homogeneous function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Homogeneous_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قضیهٔ اویلر برای تابع همگن درجهٔ k می‌گوید x f_x + y f_y = k f."
+        },
+        {
+          "title": "Homogeneous Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/HomogeneousFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تابع همگن و رابطهٔ اویلر میان مشتق‌های جزئی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "عبارت داخل لگاریتم یعنی u = (x²+3y²)/(x+y) همگن درجهٔ یک است، پس x u_x + y u_y = u. مشتق زنجیره‌ای می‌دهد x z_x + y z_y = (x u_x + y u_y)/u = 1. گزینهٔ ۳ درست است و محاسبهٔ مستقل SymPy نیز ۱ را داد.",
+      "computation": "u=(x^2+3y^2)/(x+y); x*u_x+y*u_y=u; x*z_x+y*z_y=1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.183",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Differential of a function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Differential_of_a_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "دیفرانسیل کل تابع چندمتغیره dz = z_x dx + z_y dy است."
+        },
+        {
+          "title": "Total Differential -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/TotalDifferential.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول دیفرانسیل کل بر حسب مشتق‌های جزئی و دیفرانسیل متغیرها را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "با ضابطهٔ z = ∛(x³+4y³) در (2,1) داریم dz = (x² dx + 4y² dy)/z² = (4×0.05 + 4×0.06)/12^{2/3} = 11∛12/300 ≈ 0.084. هیچ گزینه‌ای ({0.175, 0.25, 0.15, 0.125}) با این مقدار نمی‌خواند؛ متن یا مقادیر dx و dy احتمالاً مخدوش است.",
+      "computation": "dz = (x^2 dx + 4y^2 dy)/(x^3+4y^3)^(2/3) at (2,1) = 0.0839457",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.184",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Chain rule - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chain_rule",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قاعدهٔ زنجیره‌ای برای مشتق جزئی با متغیرهای واسطه: ∂z/∂s = z_x x_s + z_y y_s."
+        },
+        {
+          "title": "Chain Rule -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ChainRule.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول مشتق ترکیبی چندمتغیره را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "در r = 2 و s = 2 داریم x = rs − s² = 0 و y = r − 4 = −2. چون z = −x²y، مشتق ∂z/∂s = −2x y (r − 2s) − x² y_s در این نقطه برابر صفر است. صفر در گزینه‌های {16, 24, 27, 15} نیست؛ متن سؤال یا مقادیر احتمالاً مخدوش است.",
+      "computation": "x=0,y=-2; dz/ds = 0",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.185",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Lagrange multiplier - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lagrange_multiplier",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "روش ضریب لاگرانژ برای بهینه‌سازی یک تابع تحت قید را توضیح می‌دهد."
+        },
+        {
+          "title": "Lagrange Multiplier -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LagrangeMultiplier.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "شرایط بهینگی تابع مقید با ضریب لاگرانژ را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "شرایط لاگرانژ می‌دهد yz = 2λ، xz = 3λ و xy = λ؛ در نتیجه y = 2x/3 و z = 2x و از قید 2x+3y+z=3 به x = 1/2، y = 1/3، z = 1 می‌رسیم. بیشترین مقدار xyz = 1/6 است که در گزینه‌های {1/8, 1/24, 1/27, 1/16} نیست؛ متن یا گزینه‌ها مخدوش است.",
+      "computation": "max xyz s.t. 2x+3y+z=3 -> (1/2,1/3,1), xyz=1/6",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.186",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Harmonic mean - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harmonic_mean",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانگین هارمونیک با وزن‌ها برابر است با مجموع وزن‌ها تقسیم بر مجموع w_i/x_i."
+        },
+        {
+          "title": "Harmonic Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/HarmonicMean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول میانگین هارمونیک و حالت وزنی آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "میانگین هارمونیک وزنی برابر 13 ÷ (2/20 + 5/25 + 6/30) = 13 ÷ (0.1 + 0.2 + 0.2) = 13 ÷ 0.5 = 26 است. گزینهٔ ۱ درست است.",
+      "computation": "13/(2/20+5/25+6/30)=26",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.187",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Expected value - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Expected_value",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای تابع غیرخطی، E[g(X)] ≠ g(E[X]) و باید از رابطهٔ Var(X) = E[X²] − (E[X])² استفاده کرد."
+        },
+        {
+          "title": "Variance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Variance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "رابطهٔ واریانس با گشتاور دوم و میانگین را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "اگر قطر D میانگین 10 و انحراف معیار 2.5 داشته باشد، E[D²] = 10² + 2.5² = 106.25 و میانگین مساحت π/4·E[D²] = 26.5625π است. گزینهٔ 31.25π با انحراف معیار 5 سازگار است، نه 2.5؛ متن یا گزینه‌ها مخدوش به نظر می‌رسد.",
+      "computation": "E[pi*D^2/4] = pi/4*(10^2+2.5^2) = 26.5625*pi",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.188",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Weighted arithmetic mean - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانگین داده‌های طبقه‌بندی‌شده برابر مجموع حاصل‌ضرب نمایندهٔ هر طبقه در فراوانی آن تقسیم بر مجموع فراوانی‌هاست."
+        },
+        {
+          "title": "Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Mean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف و فرمول میانگین وزنی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "مجموع فراوانی‌ها 125 و مجموع f·x برابر 30735 است، پس میانگین = 30735 ÷ 125 = 245.88. این مقدار در گزینه‌های {248.5, 247.5, 247, 248} نیست؛ احتمالاً یکی از نماینده‌ها یا فراوانی‌ها در رونویسی مخدوش شده است.",
+      "computation": "(219*35+235*25+251*24+267*27+283*14)/125 = 245.88",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.189",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Chebyshev's inequality - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حداقل نسبت داده‌ها در فاصلهٔ k انحراف معیار از میانگین برابر 1 − 1/k² است."
+        },
+        {
+          "title": "Chebyshev Inequality -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ChebyshevInequality.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول نامساوی چبیشف و کران احتمال انحراف از میانگین را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "فاصلهٔ (47, 65) یعنی |x − 56| < 9 و k = 9 ÷ 7.2 = 1.25 است. طبق چبیشف حداقل نسبت داده‌ها 1 − 1/(1.25²) = 1 − 0.64 = 0.36 یعنی 36 درصد است. گزینهٔ ۱ درست است.",
+      "computation": "k=9/7.2=1.25; 1-1/k^2=0.36 -> 36%",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.190",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Kurtosis - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kurtosis",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب کشیدگی مازاد برابر μ4/σ⁴ − 3 است و مقدار 0.5 نشان‌دهندهٔ کشیدگی کمی بیشتر از توزیع نرمال است."
+        },
+        {
+          "title": "Kurtosis -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Kurtosis.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول گشتاور چهارم مرکزی و ضریب کشیدگی (و کشیدگی مازاد) را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "میانگین 12 است، پس واریانس = 96 ÷ 24 = 4 و گشتاور چهارم مرکزی = 1344 ÷ 24 = 56. ضریب کشیدگی مازاد = 56 ÷ 4² − 3 = 3.5 − 3 = 0.5 است، یعنی گزینهٔ ۱. گزینهٔ نامزد ۳ (0.25) با این محاسبه نمی‌خواند.",
+      "computation": "var=96/24=4; mu4=1344/24=56; excess=56/16-3=0.5",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.191",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Law of total probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "اگر B_i افراز فضای نمونه باشند، P(A) = Σ P(B_i) P(A|B_i)."
+        },
+        {
+          "title": "Total Probability Theorem -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/TotalProbabilityTheorem.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "قضیهٔ احتمال کل برای افراز فضای نمونه را به همین صورت بیان می‌کند."
+        }
+      ],
+      "rationale_fa": "احتمال کل برابر Σ (1/3)(i/3) برای i = 1,2,3 است: (1/9)+(2/9)+(3/9) = 6/9 = 2/3. گزینهٔ ۱ درست است؛ گزینهٔ نامزد ۴ (1/4) با قضیهٔ احتمال کل نمی‌خواند.",
+      "computation": "sum_{i=1}^3 (1/3)*(i/3) = 2/3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.192",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Multinomial distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Multinomial_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال توزیع چندجمله‌ای برابر n!/(x1!…xk!) · p1^{x1}…pk^{xk} است."
+        },
+        {
+          "title": "Multinomial Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MultinomialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تابع جرم احتمال توزیع چندجمله‌ای را با ضریب چندجمله‌ای ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "احتمال برابر است با 9!/(5!2!2!) × (1/2)^5 × (1/3)^2 × (1/6)^2 = 756 × 1/10368 = 7/96. این مقدار گزینهٔ ۲ است، نه گزینهٔ نامزد ۳ (3/48 = 1/16).",
+      "computation": "9!/(5!2!2!)*(1/2)^5*(1/3)^2*(1/6)^2 = 7/96",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.193",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "اگر X و Y مستقل باشند کوواریانس آن‌ها صفر است؛ همچنین Cov(X,Y) = E[XY] − E[X]E[Y]."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف کوواریانس و رابطهٔ آن با گشتاورها و استقلال را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "جدول توزیع توأم از حاصل‌ضرب حاشیه‌ای‌ها به‌دست می‌آید: P(x=2)=0.4 و P(x=5)=0.6، و P(y)=0.2, 0.3, 0.5، پس X و Y مستقل‌اند و Cov(X,Y)=0. محاسبهٔ مستقیم نیز E[XY]=11.78 و E[X]E[Y]=3.8×3.1=11.78 را تأیید کرد. گزینهٔ ۱ درست است.",
+      "computation": "E[XY]=589/50=11.78; E[X]E[Y]=(19/5)(31/10)=11.78; cov=0",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.194",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Negative binomial distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Negative_binomial_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال اینکه rاُمین موفقیت در آزمایش nاُم رخ دهد برابر C(n−1, r−1) p^r (1−p)^{n−r} است."
+        },
+        {
+          "title": "Negative Binomial Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/NegativeBinomialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تابع جرم احتمال توزیع دوجمله‌ای منفی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "پنجمین تیر سومین اصابت است، پس در چهار تیر اول دقیقاً دو اصابت و دو خطا داریم و تیر پنجم اصابت است: C(4,2)(0.75)²(0.25)²(0.75) = 6 × (9/16)(1/16)(3/4) = 81/512. گزینهٔ ۴ درست است.",
+      "computation": "C(4,2)*(3/4)^2*(1/4)^2*(3/4)=81/512",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.195",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Poisson distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "توزیع پواسون با میانگین λ احتمال P(X=k)=e^{−λ}λ^k/k! را می‌دهد و approximation دوجمله‌ای با n بزرگ و p کوچک است."
+        },
+        {
+          "title": "Poisson Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PoissonDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تابع جرم احتمال پواسون را با پارامتر λ ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "λ = np = 1500 × 0.002 = 3. احتمال حداکثر دو کالای برچسب‌نخورده برابر P(0)+P(1)+P(2) = e^{−3}(1 + 3 + 9/2) = 17/(2e³) است. گزینهٔ ۱ درست است.",
+      "computation": "lambda=3; e^-3*(1+3+3^2/2)=17/(2e^3)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.196",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "خواص واریانس: Var(aX+bY)=a²Var(X)+b²Var(Y)+2abCov(X,Y)."
+        },
+        {
+          "title": "Variance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Variance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "رابطهٔ واریانس ترکیب خطی متغیرها و کوواریانس را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "Var(X−2Y) = Var(X) + 4Var(Y) − 4Cov(X,Y) = 2 + 4×3 − 4×1.5 = 2 + 12 − 6 = 8. گزینهٔ ۳ درست است؛ گزینهٔ نامزد ۲ (5) با این رابطه نمی‌خواند.",
+      "computation": "2+4*3-4*1.5=8",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.197",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Probability density function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Probability_density_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانگین و واریانس متغیر پیوسته از انتگرال‌های x f(x) و x² f(x) محاسبه می‌شوند."
+        },
+        {
+          "title": "Probability Density Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف تابع چگالی احتمال و رابطهٔ آن با گشتاورها را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "تابع چگالی f(x)=x/2 روی (0,2) نرمال است. E[X] = ∫₀² x²/2 dx = 4/3 و E[X²] = ∫₀² x³/2 dx = 2، پس Var(X) = 2 − (4/3)² = 2/9. گزینهٔ ۲ درست است، نه گزینهٔ نامزد ۴ (1/4).",
+      "computation": "E[X]=4/3; E[X^2]=2; Var=2-16/9=2/9",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.198",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Standard error - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Standard_error",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "خطای معیار میانگین نمونه برابر σ/√n است و در نمونه‌گیری بدون جایگزینی از جامعهٔ متناهی ضریب تصحیح √((N−n)/(N−1)) دارد."
+        },
+        {
+          "title": "Standard Error -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardError.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف خطای معیار و رابطهٔ آن با انحراف معیار و اندازهٔ نمونه را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "خطای معیار = √(σ²/n × (N−n)/(N−1)) = √(6/24 × 121/144) = √(1/4 × (11/12)²) = 11/24. گزینهٔ ۲ درست است؛ گزینهٔ نامزد ۳ (15/36 = 5/12) با این مقدار برابر نیست.",
+      "computation": "sqrt((6/24)*(121/144))=11/24",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.199",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Pearson correlation coefficient - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب همبستگی پیرسون برابر r = Σ(x−x̄)(y−ȳ) ÷ √(Σ(x−x̄)² Σ(y−ȳ)²) است."
+        },
+        {
+          "title": "Correlation Coefficient -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/CorrelationCoefficient.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول ضریب همبستگی و خواص آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "با داده‌های جدول داریم Σ(x−x̄)²=10، Σ(y−ȳ)²=38.8 و Σ(x−x̄)(y−ȳ)=−11؛ پس r = −11/√388 ≈ −0.55844. هیچ گزینه‌ای دقیقاً برابر آن نیست (نزدیک‌ترین گزینه ۳، یعنی −9/√260 ≈ −0.55816 است)؛ احتمالاً داده‌های جدول یا گزینه‌ها در رونویسی مخدوش شده‌اند.",
+      "computation": "r=-11/sqrt(10*38.8)=-11/sqrt(388)=-0.55844",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1391.200",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Sample size determination - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای برآورد میانگین با حاشیهٔ خطای E و سطح اطمینان z، اندازهٔ نمونه n = (zσ/E)² است."
+        },
+        {
+          "title": "Sample Size -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SampleSize.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "رابطهٔ حجم نمونه با خطای برآورد و انحراف معیار جامعه را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "برای سطح خطای 5 درصد z ≈ 1.96 است، پس n = (1.96×10/2)² = (9.8)² = 96.04 که به 96 گرد می‌شود. گزینهٔ ۳ درست است.",
+      "computation": "(1.96*10/2)^2=96.04 -> 96",
+      "expertReviewed": false
+    }
+  ]
+}

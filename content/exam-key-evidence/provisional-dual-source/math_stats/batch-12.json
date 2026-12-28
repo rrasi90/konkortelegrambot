@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 12,
+  "created_at": "2026-12-28",
+  "entries": [
+    {
+      "question_id": "q.k1401.59",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Binomial distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Binomial_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "اگر X~B(n,p) باشد، امید ریاضی آن np و واریانس آن np(1−p) است."},
+        {"title": "Binomial Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/BinomialDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "توزیع دو جمله‌ای را از n آزمایش مستقل با احتمال موفقیت p تعریف می‌کند و گشتاورهای آن را دربارهٔ میانگین ارائه می‌دهد."}
+      ],
+      "rationale_fa": "هر کالا مستقل از بقیه با احتمال p=۰٫۲ معیوب است؛ پس تعداد کالاهای معیوب X توزیع دوجمله‌ای B(۱۰۰, ۰٫۲) دارد. واریانس آن np(۱−p)=۱۰۰×۰٫۲×۰٫۸=۱۶ است، یعنی گزینهٔ ۲.",
+      "computation": "n=100, p=0.2; Var=np(1-p)=100*0.2*0.8=16 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.60",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Poisson distribution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Poisson_distribution", "domain": "en.wikipedia.org", "conclusion_fa": "برای متغیر پوآسون با پارامتر λ، تابع جرم احتمال P(X=k)=λ^k e^(−λ)/k! است و λ هم امید ریاضی و هم واریانس است."},
+        {"title": "Poisson Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/PoissonDistribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "توزیع پوآسون را حد توزیع دو جمله‌ای برحسب تعداد مورد انتظار موفقیت تعریف می‌کند."}
+      ],
+      "rationale_fa": "میانگین ۸ مشتری در ساعت است، پس در ۱۵ دقیقه (یک‌چهارم ساعت) λ=۸×۱۵/۶۰=۲. برای توزیع پوآسون P(X≥۲)=۱−P(X=۰)−P(X=۱)=۱−e⁻²−۲e⁻²=۱−۳e⁻² که گزینهٔ ۱ است.",
+      "computation": "lambda=8*15/60=2; P(X>=2)=1-e^-2-2e^-2=1-3e^-2 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.61",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "شرط تابع چگالی این است که ∫₀ᵏ(۱۶−۴x)/۹ dx=۱ شود. حاصل انتگرال [۱۶x−۲x²]/۹ از ۰ تا k برابر k(۱۶−۲k)/۹ است؛ با حل k(۱۶−۲k)=۹ داریم ۲k²−۱۶k+۹=۰ و k=۴±√۴۶/۲≈۰٫۶۰۹ یا ۷٫۳۹۱. برای گزینه‌های {۵/۶، ۱/۶، ۳/۲، ۱/۲} مقدار انتگرال به‌ترتیب ۲۱۵/۱۶۲، ۴۷/۱۶۲، ۱۳/۶ و ۵/۶ می‌شود و هیچ‌کدام ۱ نیست. پس صورت سؤال با گزینه‌ها سازگار نیست و کلید ثبت‌شده (گزینهٔ ۳) هم درست نیست.",
+      "computation": "int_0^k (16-4x)/9 dx = k(16-2k)/9 = 1 -> k=4+-sqrt(46)/2 ~ 0.6088 or 7.391; option values: 5/6 -> 215/162, 1/6 -> 47/162, 3/2 -> 13/6, 1/2 -> 5/6; none equals 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.62",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Standard error - Wikipedia", "url": "https://en.wikipedia.org/wiki/Standard_error", "domain": "en.wikipedia.org", "conclusion_fa": "خطای استاندارد میانگین برابر σ/√n است و برای نمونه‌گیری بدون جایگذاری از جامعهٔ متناهی باید در ضریب تصحیح جامعهٔ متناهی √((N−n)/(N−۱)) ضرب شود."},
+        {"title": "Sample Variance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SampleVariance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "واریانس نمونهٔ بی‌اریب از جامعه با تقسیم بر n−۱ تعریف می‌شود و مقدار مورد انتظار آن برابر واریانس جامعه است."}
+      ],
+      "rationale_fa": "میانگین توزیع نمونه‌گیری واریانس نمونه برابر σ² است؛ E(S²)=۱۶ پس σ=۴. جامعه ۴ عضو (N=۴) دارد و نمونه ۳تایی (n=۳) بدون جایگذاری است. خطای استاندارد میانگین با تصحیح جامعهٔ متناهی برابر σ/√n × √((N−n)/(N−۱)) = (۴/√۳)×√(۱/۳)=۴/۳ است. گزینهٔ ۱ به‌صورت √16/3 یعنی (√۱۶)/۳=۴/۳ نوشته شده و درست است؛ گزینهٔ ۴ (۲) از σ/√N به‌دست می‌آید که n را با N جابه‌جا می‌کند. پس پاسخ استنتاج‌شده گزینهٔ ۱ است و با گزینهٔ ثبت‌شده (گزینهٔ ۴) اختلاف دارد.",
+      "computation": "E(S^2)=sigma^2=16 -> sigma=4; N=4, n=3; SE=sigma/sqrt(n)*sqrt((N-n)/(N-1))=4/sqrt(3)*sqrt(1/3)=4/3; option1=(sqrt(16))/3=4/3, option4=2=sigma/sqrt(N) -> derived option 1 vs candidate 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.63",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Statistical hypothesis test - Wikipedia", "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_test", "domain": "en.wikipedia.org", "conclusion_fa": "آزمون فرضیه با فرض صفر H0 شروع می‌شود و ادعای پژوهش معمولاً در فرضیهٔ مقابل H1 نوشته می‌شود تا داده‌ها آن را بسنجند."},
+        {"title": "Null Hypothesis -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NullHypothesis.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرض صفر فرضیه‌ای است که برای رد احتمالی آزمون می‌شود و فرضیهٔ مقابل آن نقیض H0 است."}
+      ],
+      "rationale_fa": "ادعای پژوهش این است که نسبت ضایعات کارخانهٔ ۱ کمتر از کارخانهٔ ۲ است، یعنی p₁<p₂. این ادعا فرضیهٔ مقابل H₁ است و فرض صفر نقیض آن یعنی H₀: p₁≥p₂ است. چون متغیرها نسبت (p) هستند نه میانگین (μ)، گزینهٔ ۱ درست است.",
+      "computation": "claim: p1 < p2 (H1) -> H0: p1 >= p2 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.64",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Student's t-test - Wikipedia", "url": "https://en.wikipedia.org/wiki/Student%27s_t-test", "domain": "en.wikipedia.org", "conclusion_fa": "در آزمون t یک‌نمونه‌ای آماره برابر t=(x̄−μ₀)/(s/√n) است که s انحراف معیار نمونه و n حجم نمونه است."},
+        {"title": "Student's t-Distribution -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Studentst-Distribution.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "با داشتن اندازه‌گیری‌های مستقل، آمارهٔ t از تفاضل میانگین نمونه و میانگین جامعه تقسیم بر خطای استاندارد برآوردشده ساخته می‌شود."}
+      ],
+      "rationale_fa": "انحراف معیار نمونه s=√S²=√۰٫۱۶=۰٫۴ است. آمارهٔ آزمون t=(x̄−μ₀)/(s/√n)=(۱۶−۱۵)/(۰٫۴/√۲۵)=۱/۰٫۰۸=۱۲٫۵ است. گزینهٔ ۴ با نماد ۱۲/۵ (ویژهٔ اعشار) برابر ۱۲٫۵ است، پس گزینهٔ ۴ درست است.",
+      "computation": "S=sqrt(0.16)=0.4; t=(16-15)/(0.4/5)=1/0.08=12.5; option4=12/5=12.5 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1401.65",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Simple linear regression - Wikipedia", "url": "https://en.wikipedia.org/wiki/Simple_linear_regression", "domain": "en.wikipedia.org", "conclusion_fa": "شیب خط کمترین مربعات برابر β̂=(n∑x_i y_i−∑x_i∑y_i)/(n∑x_i²−(∑x_i)²) است."},
+        {"title": "Least Squares Fitting -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش کمترین مربعات خط را طوری برازش می‌دهد که مجموع مربعات انحرافات عمودی کمینه شود و پارامترهای خط از این شرط به‌دست می‌آیند."}
+      ],
+      "rationale_fa": "فرمول شیب خط کمترین مربعات b=(n∑xy−∑x∑y)/(n∑x²−(∑x)²) است. با n=۵ و مقادیر داده‌شده: صورت ۵×۱۹۵−۲۵×۴۵=۹۷۵−۱۱۲۵=−۱۵۰ و مخرج ۵×۱۴۵−۲۵²=۷۲۵−۶۲۵=۱۰۰ است؛ پس b=−۱۵۰/۱۰۰=−۱٫۵. گزینهٔ ۲ با نماد −۱/۵ برابر −۱٫۵ است.",
+      "computation": "b=(5*195-25*45)/(5*145-25^2)=-150/100=-1.5; option2=-1/5=-1.5 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.41",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Invertible matrix - Wikipedia", "url": "https://en.wikipedia.org/wiki/Invertible_matrix", "domain": "en.wikipedia.org", "conclusion_fa": "ماتریس مربعی وارون‌پذیر است اگر و تنها اگر دترمینان آن ناصفر باشد و در این صورت دستگاه A x = b برای هر بردار b جواب یکتا دارد."},
+        {"title": "Invertible Matrix -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/InvertibleMatrix.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "ماتریس‌های وارون‌پذیر را نامنفرد می‌نامند و وارون‌پذیری با ناصفر بودن دترمینان هم‌ارز است."}
+      ],
+      "rationale_fa": "ماتریس A بالامثلثی است و دترمینان آن برابر حاصل‌ضرب درایه‌های قطر اصلی یعنی ۴×۴×(−۱)×۷=−۱۱۲ است. جایگاه B در سطر اول و ستون چهارم بالای قطر اصلی است و در دترمینان اثری ندارد، پس برای هر مقدار حقیقی B دترمینان ناصفر است. بنابراین دستگاه به ازای هر B و هر بردار (a₁,…,a₄) جواب یکتا دارد، یعنی گزینهٔ ۲.",
+      "computation": "det(A)=4*4*(-1)*7=-112 != 0 for all B; upper triangular -> unique solution for every B and every RHS -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.42",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Limit of a sequence - Wikipedia", "url": "https://en.wikipedia.org/wiki/Limit_of_a_sequence", "domain": "en.wikipedia.org", "conclusion_fa": "حد دنباله مقدار یا رفتار پایانی جمله‌ها را وقتی n به بی‌نهایت می‌رود توصیف می‌کند و با قوانین حد و مقادیر حدی توابع محاسبه می‌شود."},
+        {"title": "Limit -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Limit.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "حد، مقداری است که دنباله یا تابع به آن نزدیک می‌شود."}
+      ],
+      "rationale_fa": "می‌نویسیم (n²/(۲n+۱)) sin(π/n) = (n/(۲+۱/n)) × n sin(π/n). وقتی n→∞، n sin(π/n)→π (چون sin(π/n)≈π/n) و n/(۲+۱/n)→۱/۲. پس حد برابر (۱/۲)×π=π/۲ است، یعنی گزینهٔ ۱. محاسبهٔ عددی برای n=۱۰۰۰ مقدار ۱٫۵۷۰۰۰۸ می‌دهد که به π/۲≈۱٫۵۷۰۸ نزدیک است.",
+      "computation": "n^2/(2n+1)*sin(pi/n) = n/(2+1/n) * n*sin(pi/n); limit = (1/2)*pi = pi/2; n=1000 -> 1.570008 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.43",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Floor and ceiling functions - Wikipedia", "url": "https://en.wikipedia.org/wiki/Floor_and_ceiling_functions", "domain": "en.wikipedia.org", "conclusion_fa": "تابع کف [x] بزرگ‌ترین عدد صحیح کوچک‌تر یا مساوی x است؛ برای x منفی کوچک و غیرصحیح برابر −۱ و برای x مثبت نزدیک صفر برابر ۰ می‌شود."},
+        {"title": "Floor Function -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/FloorFunction.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تابع کف بزرگ‌ترین عدد صحیح کمتر یا مساوی x را برمی‌گرداند."}
+      ],
+      "rationale_fa": "چون x→۰⁻ است، برای هر k، اگر k فرد باشد x^k منفی و نزدیک صفر است، پس [x^k]=−۱؛ اگر k زوج باشد x^k مثبت و نزدیک صفر است، پس [x^k]=۰. در میان k=۱ تا ۲۰ ده عدد فرد و ده عدد زوج وجود دارد، پس حد مجموع برابر ۱۰×(−۱)=−۱۰ است، یعنی گزینهٔ ۱.",
+      "computation": "x->0-: floor(x^k)=-1 for odd k (10 values), 0 for even k -> sum=-10 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.44",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Inflection point - Wikipedia", "url": "https://en.wikipedia.org/wiki/Inflection_point", "domain": "en.wikipedia.org", "conclusion_fa": "در نقطهٔ عطف f″(x)=۰ است یا تغییر علامت می‌دهد و نقطه از حالت تقعر بالا به پایین یا برعکس می‌رود."},
+        {"title": "Inflection Point -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/InflectionPoint.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "نقطهٔ عطف نقطه‌ای روی منحنی است که علامت تقعر در آن تغییر می‌کند."},
+        {"title": "Derivative test - Wikipedia", "url": "https://en.wikipedia.org/wiki/Derivative_test", "domain": "en.wikipedia.org", "conclusion_fa": "در نقطهٔ بحرانی، اگر مشتق دوم منفی باشد تابع ماکزیمم نسبی دارد."},
+        {"title": "Second Derivative Test -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SecondDerivativeTest.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "اگر f′(x)=۰ و f″(x)<۰ باشد، تابع در x ماکزیمم نسبی دارد."}
+      ],
+      "rationale_fa": "نقطهٔ (۱,۱) روی f(x)=ax³+bx²+۳ است، پس a+b+۳=۱ یعنی a+b=−۲. شرط نقطهٔ عطف بودن f″(۱)=۶a+۲b=۰ یعنی b=−۳a است. از این دو معادله a=۱ و b=−۳ به دست می‌آید و f(x)=x³−۳x²+۳. آنگاه f′(x)=۳x²−۶x=۳x(x−۲) و نقاط بحرانی x=۰ و x=۲ هستند. f″(x)=۶x−۶، پس f″(۰)=−۶<۰ و x=۰ ماکزیمم نسبی است؛ مقدار f(۰)=۳. بنابراین جواب (۰,۳) یعنی گزینهٔ ۴ است و گزینهٔ ثبت‌شده (گزینهٔ ۳) با این محاسبه اختلاف دارد.",
+      "computation": "f(1)=1 -> a+b=-2; f''(1)=6a+2b=0 -> a=1,b=-3; f=x^3-3x^2+3; f'=3x(x-2); f''(0)=-6<0 -> local max at (0,3) option 4 vs candidate option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.45",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Integral - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integral", "domain": "en.wikipedia.org", "conclusion_fa": "انتگرال معین تابع را با قضیهٔ اساسی حسابان محاسبه می‌کنند و مساحت بین دو منحنی از انتگرال قدرمطلق اختلاف آن‌ها بین نقاط تقاطع به‌دست می‌آید."},
+        {"title": "Definite Integral -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/DefiniteIntegral.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "قضیهٔ دوم اساسی حسابان انتگرال معین را از راه پادمشتق محاسبه می‌کند."}
+      ],
+      "rationale_fa": "نقاط تقاطع از x²/۴=۸/(x²+۴) به‌دست می‌آید: x²(x²+۴)=۳۲، پس با t=x² داریم t²+۴t−۳۲=۰ و t=۴ یا t=−۸؛ بنابراین x=±۲. در این بازه منحنی گویا بالای سهمی است. حاصل ∫₋₂² ۸/(x²+۴) dx = ۴[arctan(x/۲)]₋₂² = ۴(π/۴+π/۴)=۲π و ∫₋₂² x²/۴ dx = x³/۱۲ از −۲ تا ۲ = ۱۶/۱۲=۴/۳ است. پس مساحت ۲π−۴/۳ یعنی گزینهٔ ۳.",
+      "computation": "intersections x=+-2; int_-2^2 8/(x^2+4) dx=2*pi; int_-2^2 x^2/4 dx=4/3; area=2*pi-4/3 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.46",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Integration by substitution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integration_by_substitution", "domain": "en.wikipedia.org", "conclusion_fa": "در تغییر متغیر x=g(t) دیفرانسیل dx=g′(t)dt می‌شود و کران‌های انتگرال هم تغییر می‌کنند."},
+        {"title": "Integration by parts - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integration_by_parts", "domain": "en.wikipedia.org", "conclusion_fa": "فرمول جزءبه‌جزء ∫u dv=uv−∫v du است."},
+        {"title": "Definite Integral -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/DefiniteIntegral.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "انتگرال معین با پادمشتق و جایگذاری کران‌ها محاسبه می‌شود."}
+      ],
+      "rationale_fa": "با جایگذاری t=√x داریم x=t² و dx=۲t dt. کران‌ها: x=۰ به t=۰ و x=π²/۴ به t=π/۲ می‌رود. پس انتگرال به ∫₀^{π/۲} ۲t sin t dt تبدیل می‌شود. با جزءبه‌جزء یا پادمشتق −۲t cos t+۲ sin t، مقدار در π/۲ برابر ۲×۱+۰=۲ و در ۰ برابر ۰ است؛ پس حاصل ۲ یعنی گزینهٔ ۴.",
+      "computation": "t=sqrt(x), dx=2t dt, bounds 0..pi/2; int_0^(pi/2) 2t sin t dt=[2(sin t - t cos t)]=2 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.47",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Logarithm - Wikipedia", "url": "https://en.wikipedia.org/wiki/Logarithm", "domain": "en.wikipedia.org", "conclusion_fa": "لگاریتم طبیعی معکوس تابع نمایی با پایهٔ e است و تنها برای اعداد مثبت تعریف می‌شود؛ ln ۱=۰ و برای ۰<x<۱ منفی است."},
+        {"title": "Natural Logarithm -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/NaturalLogarithm.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "لگاریتم طبیعی لگاریتم با پایهٔ e است."}
+      ],
+      "rationale_fa": "می‌نویسیم y=½ ln(x⁴/(x⁴+۱)). برای هر x≠۰، کسر x⁴/(x⁴+۱) در بازهٔ (۰,۱) قرار دارد، پس لگاریتم آن منفی است. وقتی x→۰ مقدار کسر→۰ و y→−∞؛ وقتی |x|→∞ کسر→۱ از پایین و y→۰⁻. به دلیل پیوستگی، همهٔ مقادیر (−∞,۰) پوشش داده می‌شوند، پس برد (−∞,۰) یعنی گزینهٔ ۲.",
+      "computation": "y=0.5*ln(x^4/(x^4+1)); argument in (0,1) for x != 0; limits: x->0 -> -inf, |x|->inf -> 0-; range (-inf,0) -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.48",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Asymptote - Wikipedia", "url": "https://en.wikipedia.org/wiki/Asymptote", "domain": "en.wikipedia.org", "conclusion_fa": "مجانب خطی در معادله y=mx+c است که فاصلهٔ منحنی از آن با رفتن x یا y به بی‌نهایت به صفر میل می‌کند و m و c از حدهای f(x)/x و f(x)−mx به‌دست می‌آیند."},
+        {"title": "Asymptote -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Asymptote.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "مجانب خط یا منحنی است که منحنی داده‌شده به‌طور دلخواه به آن نزدیک می‌شود."}
+      ],
+      "rationale_fa": "با گذاشتن u=۱/x در رابطهٔ f(۱/x)=۲^x داریم x=۱/u و f(u)=۲^{۱/u}. بنابراین h(x)=x/f(x)=x/۲^{۱/x}=x e^{−ln۲/x}. وقتی x→∞، بسط e^{−ln۲/x}=۱−ln۲/x+O(۱/x²) می‌دهد h(x)=x−ln۲+O(۱/x). پس h(x)−(x−ln۲)→۰ و خط مجانب مایل y=x−ln۲ یعنی گزینهٔ ۴ است.",
+      "computation": "f(1/x)=2^x -> f(x)=2^(1/x); h=x/2^(1/x)=x*exp(-ln2/x)=x-ln2+O(1/x); oblique asymptote y=x-ln2 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.49",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Skewness - Wikipedia", "url": "https://en.wikipedia.org/wiki/Skewness", "domain": "en.wikipedia.org", "conclusion_fa": "چولگی سمت راست (مثبت) وقتی است که دنبالهٔ راست توزیع کشیده‌تر باشد و میانگین به سمت دنبالهٔ راست کشیده می‌شود."},
+        {"title": "Skewness -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Skewness.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "در چولگی مثبت دنبالهٔ سمت راست از دنبالهٔ سمت چپ برجسته‌تر است و توزیع چولگی مثبت دارد."},
+        {"title": "Harmonic mean - Wikipedia", "url": "https://en.wikipedia.org/wiki/Harmonic_mean", "domain": "en.wikipedia.org", "conclusion_fa": "میانگین هارمونیک یکی از میانگین‌های فیثاغورسی است و برای اعداد مثبت همواره از میانگین هندسی و حسابی کوچک‌تر است."},
+        {"title": "Arithmetic Mean -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ArithmeticMean.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "میانگین‌های حسابی و هندسی و هارمونیک از نامساوی AM≥GM≥HM برخوردارند."}
+      ],
+      "rationale_fa": "در داده‌های مثبت میانگین‌های فیثاغورسی نامساوی AM≥GM≥HM دارند، پس میانگین هارمونیک و هندسی از میانگین حسابی بزرگ‌تر نیستند. در توزیع با چولگی راست، دم بلند سمت راست میانگین حسابی را به سمت راست می‌کشد و میانگین حسابی از مد بزرگ‌تر می‌شود. بنابراین میانگین حسابی بیشترین مقدار را دارد، یعنی گزینهٔ ۳.",
+      "computation": "positive data: AM>=GM>=HM; right-skewed: mean pulled toward right tail, AM>mode; among {mode, GM, AM, HM} AM is largest -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.50",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Variance - Wikipedia", "url": "https://en.wikipedia.org/wiki/Variance", "domain": "en.wikipedia.org", "conclusion_fa": "واریانس جامعه میانگین مربعات انحراف مقادیر از میانگین است: σ²=(۱/N)Σ(xᵢ−μ)²."},
+        {"title": "Variance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Variance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "واریانس توزیع گسسته برابر Σp(x)(x−μ)² است و با گشتاور دوم مرکزی برابر است."}
+      ],
+      "rationale_fa": "میانگین ۷ است و جامعه ۵ عضو دارد، پس مجموع مقادیر ۳۵ است: ۳+۴+۶+۷+(۲a−۵)=۳۵ که می‌دهد ۲a+۱۵=۳۵ و a=۱۰. پس عضو پنجم ۲×۱۰−۵=۱۵ است و داده‌ها {۳،۴،۶،۷،۱۵} هستند. انحراف‌ها از میانگین ۷ برابر −۴،−۳،−۱،۰،۸ و مربع‌هایشان ۱۶،۹،۱،۰،۶۴ با مجموع ۹۰ است. واریانس جامعه ۹۰/۵=۱۸ یعنی گزینهٔ ۴.",
+      "computation": "sum=35 -> 3+4+6+7+2a-5=35 -> a=10 -> values {3,4,6,7,15}; mean 7; deviations^2=16+9+1+0+64=90; Var=90/5=18 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.51",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "با فرمول مد برای داده‌های گروه‌بندی‌شده، طبقهٔ مد ۱۰ تا ۱۵ است (بیشترین فراوانی ۱۴) و طول طبقه ۵. مد = ۱۰ + ۵×(۱۴−۹)/((۱۴−۹)+(۱۴−a)) = ۱۰+۲۵/(۱۹−a). برای گزینه‌های a∈{۴،۵،۶،۸} مد به‌ترتیب ۱۱٫۶۶۷، ۱۱٫۷۸۶، ۱۱٫۹۲۳ و ۱۲٫۲۷۳ می‌شود و هیچ‌کدام ۱۳٫۵ نیست. حل ۱۰+۲۵/(۱۹−a)=۱۳٫۵ می‌دهد ۱۹−a=۲۵/۳٫۵=۵۰/۷≈۷٫۱۴۳ و a≈۱۱٫۸۵۷ که در گزینه‌ها نیست. پس صورت سؤال یا ستون فراوانی مخدوش است و پاسخ قطعی نیست.",
+      "computation": "mode=10+5*(14-9)/((14-9)+(14-a))=10+25/(19-a); a=4:11.667,5:11.786,6:11.923,8:12.273; setting 13.5 -> a=83/7=11.857 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.52",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Permutation - Wikipedia", "url": "https://en.wikipedia.org/wiki/Permutation", "domain": "en.wikipedia.org", "conclusion_fa": "تعداد جایگشت‌های n شیء متمایز برابر n! است."},
+        {"title": "Permutation -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Permutation.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تعداد جایگشت‌ها روی مجموعهٔ n عضوی برابر n! است (n فاکتوریل)."}
+      ],
+      "rationale_fa": "مقادیر x_k اعداد صحیح نامنفی و متمایزند و مجموعشان ۱۰ است. کمترین مجموع ممکن برای ۵ عدد صحیح نامنفی متمایز برابر ۰+۱+۲+۳+۴=۱۰ است؛ پس تنها مجموعهٔ ممکن {۰،۱،۲،۳،۴} است. تعداد راه‌های نسبت‌دادن این ۵ مقدار به ۵ سهم متمایز برابر ۵!=۱۲۰ یعنی گزینهٔ ۲ است.",
+      "computation": "5 distinct nonnegative ints sum 10 -> min 0+1+2+3+4=10 -> set {0,1,2,3,4}; assignments 5!=120 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1402.53",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "اگر قبولی سه نفر مستقل باشد و P(A)=۱/۴، P(C)=۱/۳ و P(B)=b، احتمال اینکه با قبولی دقیقاً یک نفر، آن فرد B نباشد برابر ۵(۱−b)/(۵+b) است. برابری با ۳/۷ می‌دهد ۳۵−۳۵b=۱۵+۳b و b=۱۰/۱۹≈۰٫۵۲۶ که در گزینه‌های {۱/۳، ۲/۷، ۴/۷، ۲/۳} نیست. اگر سه رویداد ناسازگار فرض شوند، از (۱/۴+۱/۳)/(۱/۴+۱/۳+b)=۳/۷ به b=۷/۹ می‌رسیم که آن هم در گزینه‌ها نیست. پس فرض‌های صورت سؤال با دادهٔ ۳/۷ و گزینه‌ها سازگار نیست و پاسخ قطعی نیست.",
+      "computation": "independent: P(not B | exactly one)=(5(1-b)/12)/((5(1-b)/12)+b/2)=5(1-b)/(5+b)=3/7 -> b=10/19=0.526 not in {1/3,2/7,4/7,2/3}; mutually exclusive: (7/12)/(7/12+b)=3/7 -> b=7/9 not in options",
+      "expertReviewed": false
+    }
+  ]
+}

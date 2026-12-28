@@ -103,6 +103,43 @@ Rules:
 - Latin fragments inside Persian (brand names, code) keep Latin punctuation
   *inside the fragment*: «افزونه WooCommerce، نسخه‌ی ۹».
 
+### 4.1 «گیومه» for important things
+
+«گیومه» is not only for quotations. In Persian, anything important goes
+inside it. It replaces the bold and italic that English uses inside a
+sentence:
+
+- **Key terms and concepts**, at first or defining mention:
+  این روش را «یادگیری فعال» می‌نامند.
+- **Names of things the reader must find or type**: buttons, menus, tabs,
+  fields, file and section names: روی «ذخیره» بزنید. بخش «تنظیمات» را باز کنید.
+- **Titles** of books, articles, films, projects, products in prose:
+  کتاب «بوف کور»، پروژهٔ «نارنج».
+- **Quoted words and phrases**, and words used as words:
+  واژهٔ «می‌باشد» را به کار نبرید.
+- **The one point a sentence hinges on**, when it must not be missed:
+  پرداخت فقط تا «جمعه» ممکن است.
+
+Rules:
+
+1. The «» stays. When editing or rewriting a text, keep every «» the author
+   put there, and keep the words inside exactly as they are.
+2. Mark sparingly: once per thing (first or most important mention), at most
+   one or two per sentence. Marking everything marks nothing.
+3. No bold or italic for emphasis inside Persian sentences. Bold stays for
+   headings and table headers; never use italic in Persian.
+4. Punctuation goes outside «» unless it belongs to the quoted text:
+   روی «ذخیره» بزنید.
+5. No space inside the marks: «درست»، not « غلط ».
+6. Code, commands, file paths and URLs use `code`, not «».
+7. Nested quotes: use “ ” inside «»: «او گفت “نه” و رفت.»
+
+This rule applies to every register.
+
+Tools: `persian_cleanup.py --edit` keeps every «» and the words inside, and
+turns straight "..." into «...». `--preset persian` is for NLP datasets and
+strips all punctuation, «» included: never run it on text meant for readers.
+
 ## 5. Ezafe (کسره‌ی اضافه)
 
 The unwritten -e linking noun+modifier is usually implicit (کتابِ خوب → کتاب خوب).
@@ -260,6 +297,60 @@ they break exact-match search, and pasted into code or a filename they cause
 errors that cannot be seen. Use it for text meant to be **read**. Never use it
 for code, data, filenames or URLs. It changes how a text displays, never what
 it says, and has nothing to do with hiding authorship.
+
+**Arrows follow the reading direction.** «مقدمه ← روش» is right.
+In a right-to-left line, «→» between Persian words points back at the first
+one. Words are clearer still: «از مقدمه به روش». Two bare numbers with an arrow
+between them (`1.9 → 1.10`) swap sides in a Persian line: use words, or wrap the
+whole run in U+2066 … U+2069. A run of Latin names (`React → Vue`) keeps its
+order and needs nothing.
+
+**Code fences are always left-to-right,** and no mark inside them changes that.
+Persian prose, a Persian list or a tree diagram (├─ └─) goes into a paragraph,
+a blockquote or nested lists. The exception is Persian text the reader is meant
+to copy exactly.
+
+`scripts/rtl_output.py` checks a finished reply for all three faults (`--check`)
+or fixes them: it adds the RLM and turns or isolates the arrows. With `--fix` it
+also rewrites Persian fences as lists and blockquotes.
+
+### Chat and Markdown procedure
+
+1. Start every Persian paragraph, heading, or bullet with a Persian word.
+   Add a blank line between paragraphs. When a sentence mixes multiple paths,
+   names, and punctuation, give each operational rule its own bullet and keep
+   its Persian verb adjacent to the identifier it governs. Write nearby
+   punctuation in Persian and avoid stacking parentheses or slashes around the
+   Latin token.
+2. Keep a technical token (a path, URL, address, version, or code identifier)
+   together. Put commands, lists meant for copying, and strings that require
+   exact copying in fenced blocks or standalone lines. Keep their contents
+   free of directional formatting characters. Avoid HTML wrappers in chat
+   unless the renderer supports them.
+3. Treat leading or trailing punctuation in inline paths and endpoints as
+   part of the token. A leading or trailing slash can move even on a line
+   that starts in Persian. When keeping such a token inline, wrap the
+   **whole Markdown code span** with U+2066 (LEFT-TO-RIGHT ISOLATE)
+   and U+2069 (POP DIRECTIONAL ISOLATE). Place the pair outside the backticks so
+   the code itself stays copyable. Leave Persian commas and sentence punctuation
+   outside the pair. Do not blanket-insert marks into passages meant to be
+   copied as raw Markdown. For those passages, prefer short Persian blocks
+   and standalone code. The optional paragraph-start RLM in Rule 3 sets
+   direction on auto-direction surfaces and does not isolate inline text.
+4. Before posting, check the right-to-left reading order, whether punctuation
+   follows the intended clause, and whether identifiers read left-to-right
+   with intact slashes, dots, and colons. Preview the actual surface when
+   available. A linter checks text conventions and cannot confirm the chat
+   renderer's visual layout. If a surface still displays a mixed line poorly,
+   put the technical fragment in a fenced block and use Persian prose on
+   either side.
+
+For a runbook with a path, a container name, and a web server, use three
+short statements, for example:
+
+- کانتینر سرویس را در وضعیت فعلی نگه دار.
+- فایل‌های مسیر ⁦`/opt/app`⁩ را تغییر نده.
+- تنظیمات سرور `Nginx` را تغییر نده.
 
 **Formats that carry direction in markup do not need marks.** Set the direction
 there instead: HTML `dir="rtl"` plus `<bdi>` around Latin fragments

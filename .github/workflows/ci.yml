@@ -47,6 +47,9 @@ jobs:
       - run: npm run validate:pipeline
       - run: npm run validate:pipeline:staging
       - run: npm run validate:pipeline:staging:all
+      - run: npm run audit:lesson-profiles:check
+      - run: npm run check:lesson-profile-levels
+      - run: npm run check:approvals
       - name: Explanation ledger audit and apply gate
         run: |
           node scripts/content/audit-explanation-ledger.mjs --check

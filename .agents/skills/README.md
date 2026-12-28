@@ -13,7 +13,7 @@
 |---|---|---|
 | `elite-frontend-ux` | `SKILL.md` | قاعدهٔ رنگ ۶۰-۳۰-۱۰، یک اکسنت جسور، هدف لمسی ≥۴۴px، تایپوگرافی ≥۱۶px، ممنوعیت گرادیان‌های تزئینی |
 | `modern-web-guidance` | `SKILL.md` + `guides/` | استانداردهای مدرن وب، عملکرد رندر و مرورگر |
-| `persian-writing` | `SKILL.md` + `references/` + `scripts/fa_lint.py` | رسم‌الخط فارسی، نیم‌فاصله، ی/ک فارسی، اعداد فارسی، `bidi` و کنترل کیفیت متن |
+| `persian-writing` | `SKILL.md` + `references/` + `scripts/` (`fa_lint.py`، `rtl_output.py`، `persian_cleanup.py` و…) | قانون سراسری نگارش فارسی در کل مخزن برگرفته از [`ali2000hos/persian-writing`](https://github.com/ali2000hos/persian-writing) نسخهٔ ۲.۱.۱: رسم‌الخط، نیم‌فاصله، ی/ک و اعداد فارسی، `bidi`، سبک و ممیزی متن |
 | `flashcard-reasoning` | `SKILL.md` | طراحی کارت‌های استدلالی، تریدآف، خطای رایج و قیاس (~۲۰ ثانیه، تک‌مفهومی) |
 | `cognitive-flashcards` | `SKILL.md` + `references/` | لایه‌های L1 (یادآوری)، L2 (فهم)، L3 (مرز) و اصل حداقل اطلاعات |
 | `telegram-miniapp` | `SKILL.md` | الگوی `Telegram.WebApp`، `BackButton`، `disableVerticalSwipes`، `startapp` و امنیت `initData` |
@@ -62,6 +62,7 @@
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 PYTHONIOENCODING=utf-8 python .agents/skills/persian-writing/scripts/fa_lint.py --check <file>
+PYTHONDONTWRITEBYTECODE=1 PYTHONIOENCODING=utf-8 python .agents/skills/persian-writing/scripts/rtl_output.py --check <file>
 PYTHONDONTWRITEBYTECODE=1 PYTHONIOENCODING=utf-8 python .agents/skills/persian-writing/scripts/persian_cleanup.py --edit --in <file> --out <file>
 ```
 

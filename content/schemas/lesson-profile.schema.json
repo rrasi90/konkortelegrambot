@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ael.local/schemas/lesson-profile.schema.json",
+  "title": "AEL Lesson Profile Registry",
+  "description": "قرارداد مسطح رجیستری پروفایل درس. نگاشت هر درس پایپ‌لاین به یک پروفایل یا استثنای صریح؛ بدون شاهد سطح یا کلید رسمی.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "generated_by",
+    "staging_version",
+    "source_generated_at",
+    "total_profiles",
+    "profiles"
+  ],
+  "properties": {
+    "schema_version": { "const": "ael.lesson-profiles.v2" },
+    "generated_by": { "type": "string", "minLength": 1 },
+    "staging_version": { "type": "string", "minLength": 1 },
+    "source_generated_at": { "type": "string" },
+    "total_profiles": { "type": "integer", "minimum": 0 },
+    "profiles": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "profile_id",
+          "runtime_section_id",
+          "pipeline_course_ids",
+          "course_id",
+          "section_id",
+          "title_fa",
+          "program_scope",
+          "catalog_subject_ids",
+          "status",
+          "exclusion_reason",
+          "staging_source",
+          "funnel_status",
+          "first_blocking_gate",
+          "failed_gates",
+          "gates",
+          "next_action",
+          "counts",
+          "known_issues_count",
+          "changelog_count",
+          "notes_path",
+          "card_path"
+        ],
+        "properties": {
+          "profile_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "runtime_section_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "pipeline_course_ids": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "pattern": "^course\\.[a-z0-9_.]+$" }
+          },
+          "course_id": { "type": "string", "pattern": "^course\\.[a-z0-9_.]+$" },
+          "section_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "title_fa": { "type": "string", "minLength": 1 },
+          "program_scope": { "enum": ["master", "doctorate", "tourism"] },
+          "catalog_subject_ids": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "status": {
+            "enum": ["active", "excluded_with_reason", "needs_owner_decision"]
+          },
+          "exclusion_reason": { "type": ["string", "null"] },
+          "staging_source": {
+            "enum": ["all-courses-20261224", "phd-tourism-2170-20261220"]
+          },
+          "funnel_status": { "type": "string", "minLength": 1 },
+          "first_blocking_gate": { "type": "string", "minLength": 1 },
+          "failed_gates": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "gates": {
+            "type": "object",
+            "additionalProperties": { "enum": ["pass", "warn", "fail", "blocked"] }
+          },
+          "next_action": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["code", "owner", "instruction"],
+            "properties": {
+              "code": { "type": "string", "minLength": 1 },
+              "owner": { "type": "string", "minLength": 1 },
+              "instruction": { "type": "string", "minLength": 1 }
+            }
+          },
+          "counts": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "occurrences",
+              "topics",
+              "low_confidence_mappings",
+              "flashcards",
+              "explanations_total",
+              "explanations_official",
+              "explanations_provisional",
+              "explanations_derived_verified",
+              "explanations_derived_needs_review",
+              "explanations_no_correct_option",
+              "explanations_multi_answer",
+              "explanations_unresolved",
+              "explanations_other",
+              "escalations",
+              "stories",
+              "audio_metadata"
+            ],
+            "properties": {
+              "occurrences": { "type": "integer", "minimum": 0 },
+              "topics": { "type": "integer", "minimum": 0 },
+              "low_confidence_mappings": { "type": "integer", "minimum": 0 },
+              "flashcards": { "type": "integer", "minimum": 0 },
+              "explanations_total": { "type": "integer", "minimum": 0 },
+              "explanations_official": { "type": "integer", "minimum": 0 },
+              "explanations_provisional": { "type": "integer", "minimum": 0 },
+              "explanations_derived_verified": { "type": "integer", "minimum": 0 },
+              "explanations_derived_needs_review": { "type": "integer", "minimum": 0 },
+              "explanations_no_correct_option": { "type": "integer", "minimum": 0 },
+              "explanations_multi_answer": { "type": "integer", "minimum": 0 },
+              "explanations_unresolved": { "type": "integer", "minimum": 0 },
+              "explanations_other": { "type": "integer", "minimum": 0 },
+              "escalations": { "type": "integer", "minimum": 0 },
+              "stories": { "type": "integer", "minimum": 0 },
+              "audio_metadata": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "known_issues_count": { "type": "integer", "minimum": 0 },
+          "changelog_count": { "type": "integer", "minimum": 0 },
+          "notes_path": { "type": "string", "minLength": 1 },
+          "card_path": { "type": "string", "minLength": 1 },
+          "quality_ratios": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "explanation_coverage_pct",
+              "official_key_share_pct",
+              "provisional_key_share_pct",
+              "low_confidence_mapping_pct",
+              "flashcards_per_topic"
+            ],
+            "properties": {
+              "explanation_coverage_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+              "official_key_share_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+              "provisional_key_share_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+              "low_confidence_mapping_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+              "flashcards_per_topic": { "type": "number", "minimum": 0 }
+            }
+          },
+          "level_evidence": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["total", "approved", "pending_review", "rejected"],
+            "properties": {
+              "total": { "type": "integer", "minimum": 0 },
+              "approved": { "type": "integer", "minimum": 0 },
+              "pending_review": { "type": "integer", "minimum": 0 },
+              "rejected": { "type": "integer", "minimum": 0 }
+            }
+          },
+          "audio_rights": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["rights_status", "audio_metadata_count", "reason_code"],
+            "properties": {
+              "rights_status": {
+                "enum": ["not_started", "cleared", "conditional", "blocked_rights"]
+              },
+              "audio_metadata_count": { "type": "integer", "minimum": 0 },
+              "reason_code": { "type": "string", "minLength": 1 }
+            }
+          },
+          "exam_blueprint": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "coefficient_by_program": {
+                "type": "object",
+                "additionalProperties": { "type": "number", "minimum": 0 }
+              },
+              "questions_per_booklet": { "type": "integer", "minimum": 0 },
+              "year_span": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["from_year", "to_year"],
+                "properties": {
+                  "from_year": { "type": "integer", "minimum": 1350 },
+                  "to_year": { "type": "integer", "minimum": 1350 }
+                }
+              },
+              "reference_sources": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "curriculum_meta": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "prerequisites": {
+                "type": "array",
+                "items": { "type": "string", "minLength": 1 }
+              },
+              "is_umbrella_course": { "type": "boolean" },
+              "level_distribution": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["foundation", "intermediate", "advanced"],
+                "properties": {
+                  "foundation": { "type": "integer", "minimum": 0 },
+                  "intermediate": { "type": "integer", "minimum": 0 },
+                  "advanced": { "type": "integer", "minimum": 0 }
+                }
+              }
+            }
+          },
+          "governance": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "last_audited_at": { "type": ["string", "null"] },
+              "content_version": { "type": ["string", "null"] },
+              "owner_approval_ref": { "type": ["string", "null"] },
+              "sme_reviewer": { "type": ["string", "null"] },
+              "lifecycle_stage": {
+                "enum": ["draft", "active", "excluded_with_reason", "needs_owner_decision"]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

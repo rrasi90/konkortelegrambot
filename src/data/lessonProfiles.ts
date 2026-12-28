@@ -53,8 +53,9 @@ export const LESSON_PROFILES: readonly LessonProfileDefinition[] = [
   { id: 'accounting', sectionId: 'accounting', titleFa: 'حسابداری مالی و صنعتی', subjectIds: ['financial_management'], scope: 'master' },
   { id: 'transportation', sectionId: 'transportation', titleFa: 'دانش حمل‌ونقل', subjectIds: [], scope: 'master' },
   { id: 'business_transportation', sectionId: 'business_transportation', titleFa: 'دانش مدیریت بازرگانی و حمل‌ونقل', subjectIds: [], scope: 'master' },
-  { id: 'phd_specialized', sectionId: 'phd_specialized', titleFa: 'دروس تخصصی دکتری مدیریت', subjectIds: ['research_methodology'], scope: 'doctorate' },
-  { id: 'tourism_research_methods', sectionId: 'tourism_research_methods', titleFa: 'روش تحقیق و آمار گردشگری', subjectIds: ['math_stats', 'research_methodology'], scope: 'tourism' },
+  { id: 'phd_specialized', sectionId: 'phd_specialized', titleFa: 'دروس تخصصی دکتری مدیریت (بخش‌های ترکیبی چتری)', subjectIds: ['research_methodology'], scope: 'doctorate' },
+  { id: 'phd_aptitude', sectionId: 'phd_aptitude', titleFa: 'آزمون استعداد تحصیلی دکتری', subjectIds: [], scope: 'doctorate' },
+  { id: 'tourism_research_methods', sectionId: 'tourism_research_methods', titleFa: 'روش‌های تحقیق در گردشگری', subjectIds: ['math_stats', 'research_methodology'], scope: 'tourism' },
   { id: 'tourism_policy', sectionId: 'tourism_policy', titleFa: 'اصول و مبانی خط‌مشی‌گذاری در گردشگری', subjectIds: ['tourism_policy'], scope: 'tourism' },
   { id: 'tourism_planning_management', sectionId: 'tourism_planning_management', titleFa: 'برنامه‌ریزی توسعه و مدیریت گردشگری', subjectIds: ['tourism_planning_management'], scope: 'tourism' },
 ];

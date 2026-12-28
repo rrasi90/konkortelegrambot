@@ -23,7 +23,9 @@ the register BEFORE writing, using the procedure below — never by feel.
 ### The detection procedure (apply in this order)
 
 1. **Explicit instruction wins.** «رسمی بنویس»، «خودمونی باشه»، «لحن اداری» —
-   obey it, whatever the document type.
+   obey it, whatever the document type. A style named earlier in the
+   conversation holds until the user changes it. The three named styles
+   (خودمونی، معمولی، رسمی) are defined in `styles.md`.
 2. **Deliverable type, not request tone.** Users type casually: «یه پروپوزال
    واسه مشتری بنویس» is a casual REQUEST for a formal DELIVERABLE. Classify
    the artifact, ignore the register the user typed in. This is the single
@@ -59,6 +61,21 @@ the register:
   it only feels mandatory because bad letters normalized it).
 - Requests: «خواهشمند است دستور فرمایید...» is the standard polite-request
   formula and is correct here, though it would be fossil anywhere else.
+
+### Invoices, contracts, terms
+
+- Invoice columns: «شرح»، «تعداد»، «مبلغ واحد»، «جمع»، «تخفیف»، «مالیات بر
+  ارزش افزوده»، «مبلغ قابل پرداخت». State the currency once for the whole
+  document («همه‌ی مبالغ به تومان است») and never mix تومان and ریال.
+- Amounts that bind (contracts, cheques, invoices) also appear in words:
+  «۱۲٬۵۰۰٬۰۰۰ تومان (دوازده میلیون و پانصد هزار تومان)».
+- Contracts: «ماده‌ی ۱»، «تبصره»، «طرف اول / طرف دوم». Every obligation is a
+  sentence with a subject; a passive that hides who must act («تصمیم گرفته
+  شد») is a defect in a contract, not a style choice.
+- Terms and privacy pages: «شما» for the user and «ما» for the company,
+  consistently; don't slide between «کاربر» and «شما» inside one section.
+- Dates in the official Jalali form (`locale.md`); add the Gregorian date only
+  for a counterparty outside Iran.
 
 ### Formal-but-human (the register AI gets most wrong)
 
@@ -96,7 +113,14 @@ first and only relax it if the document type allows.
 
 ### Colloquial written Persian (محاوره‌نویسی)
 
-For social/chat contexts, written Persian mirrors speech:
+For social/chat contexts, written Persian mirrors speech. Set the dial first
+and hold it: **light** colloquial for text that lives inside a product
+(onboarding, UI, newsletters: spoken verbs like میشه، می‌تونید، but «را» and
+«آن» kept) and **full** colloquial for chat, Instagram, Telegram and stories
+(spoken verbs plus «رو»، «اون / اونا»). A user who only says «خودمونی باشه»
+usually means light inside a product, full in a feed. Sound shifts like ان →
+ون (خونه، نون) belong to full colloquial only, and never touch proper nouns or
+abstract words (ایران، زبان، سازمان stay as they are).
 
 - **Verb forms:** است → ـه (خوبه)، می‌خواهم → می‌خوام، می‌روم → میرم،
   می‌شود → میشه، بگذار → بذار
@@ -228,7 +252,8 @@ morphology). Use گاهی، دوم اینکه، به‌ناچار. (Real Arabic 
 ### T16. Bold-header bullet lists
 The «**سرعت بالا:** توضیح» list format is ChatGPT furniture. In prose
 deliverables, write paragraphs. Bullets only when the content is truly a list —
-and then plain bullets, no bold-colon headers.
+and then plain bullets, no bold-colon headers. To mark what matters inside
+a sentence, put it in «گیومه» (orthography.md §4.1), not in bold.
 
 ### T17. Sycophantic chat residue
 سؤال بسیار خوبی است!، البته!، خوشحال می‌شوم کمک کنم، امیدوارم مفید بوده باشد —
@@ -243,6 +268,46 @@ passive hiding the actor (تصمیم گرفته شد — by whom?); excessive he
 («سئو زبانِ اعتماد است»); emojis decorating headings; Title Case in Latin
 brand names mid-Persian is fine, but no ALL-CAPS shouting.
 
+### T19. Calques of English function words
+Each is native Persian once; the
+tell is the habit.
+- **«یک» on every singular noun**, above all in a predicate: «او یک معلم خوب است» → «معلم
+  خوبی است». «یک» and «ی» are both native indefinites («یک روز» or «روزی», «یه» in speech).
+- **«به عنوان» for *as*, line after line** → «در مقام پدر»، «من که پدرم».
+- **«این امر / این موضوع / این مسئله»** as a sentence subject (English *this*): name the thing.
+- **«را تجربه کنید»** (*experience X*) → «لذت ببرید / حس کنید / ببینید».
+- **«را فراهم می‌کند / ارائه می‌دهد / تضمین می‌کند»** (*provides / offers / ensures*): say what
+  it actually does.
+- **«اجازه دهید»** for *Let's…* → «بیایید», or just start.
+- **«اطمینان حاصل کنید»** (*make sure*) → «مطمئن شوید / حواستان باشد».
+- **A reflexive Persian doesn't need:** «دستان خود را شست» → «دستش را شست» (`translation.md` P10).
+- **Helper-verb officialese:** «مورد استفاده قرار می‌گیرد» → «استفاده می‌شود»; «دارای سه اتاق
+  است» → «سه اتاق دارد»; «به عمل آورد / صورت گرفت / انجام پذیرفت» → «کرد / شد / انجام شد»;
+  «توسط» + agent → an active sentence.
+
+### T20. Register slips
+- «شما» and full written verbs inside casual dialogue where «تو» and spoken forms belong.
+- Literary diction («لیکن»، «همانا»، «می‌نماید») on a neutral source.
+- Arabic broken plurals where a Persian plural is normal: «اطبا» → «پزشکان»، «کتب» → «کتاب‌ها»
+  (established ones such as «طلاب» or «علما» in their own context are fine).
+- Hedging stacks: «ممکن است بتواند تا حدودی…» — one hedge says it. In a translation keep exactly
+  the hedges the source has (`lexicon.md`).
+
+### T21. Staged emphasis
+Say the thing without the drum roll:
+- **The fake secret:** «چیزی که کمتر کسی می‌داند»، «راز اصلی اینجاست»، «نکته‌ای که اغلب نادیده
+  گرفته می‌شود» → state the claim, with its reason if it needs one.
+- **The question that answers itself:** «اما چرا؟ پاسخ ساده است.»، «آیا این کافی است؟ قطعاً نه.»
+  → give the answer. A question the reader really has to think about stays.
+- **The dramatic colon:** «بهترین بخش: خودش یاد می‌گیرد.» → «خودش هم یاد می‌گیرد.» Colons before a
+  list, a quotation, a label or a definition are normal.
+- **«می‌تواند» in every sentence:** «می‌تواند کمک کند… می‌تواند باعث شود…» takes no position. If the
+  effect is certain, use the plain verb; if not, name the condition («اگر موجودی به‌روز باشد، …»).
+  In a translation or a paraphrased source keep the hedge as it is.
+
+> ❌ راز فروش بیشتر چیست؟ پاسخ ساده است: سرعت سایت می‌تواند همه‌چیز را تغییر دهد.
+> ✅ سایت که کند باشد، بخشی از مشتری‌ها قبل از دیدن قیمت می‌روند.
+
 ## Part 3: What NOT to flag
 
 - **Correct formal Persian is not a tell.** A contract in proper formal register
@@ -256,6 +321,11 @@ brand names mid-Persian is fine, but no ALL-CAPS shouting.
   Forcing pure-Persian coinages (تارنما for سایت) sounds weirder than the loan.
 - **One همچنین, one خیلی, one exclamation** — isolated instances mean nothing.
   Look for clusters.
+- **Native forms the rules above leave alone:** «یک / یه» as an ordinary indefinite («یه روز
+  آمد»); «… است که …» for real emphasis («اوست که باید تصمیم بگیرد»); «قرار دارد» for location in
+  descriptive text («تهران در دامنهٔ البرز قرار دارد»); «شد» passives in news, science, legal text
+  and set verbs («جلسه لغو شد»); «از سوی» for an institution in news; «به یکدیگر» in written prose;
+  a plural or singular verb with an inanimate plural subject (both are correct).
 
 ## Part 3.5: Why machine prose reads flat — the underlying mechanism
 
@@ -348,11 +418,22 @@ protect them through the rewrite.
 
 1. Identify register from context (Part 1). Academic → also read `academic.md`.
 2. Draft.
-3. Audit against T1–T18 and orthography (`orthography.md`; fix with
+3. Audit against T1–T21 and orthography (`orthography.md`; fix with
    `scripts/persian_cleanup.py --edit`, then lint with `scripts/fa_lint.py --check`).
 4. Ask: «اگه یه ایرانی اینو ببینه، اسکرین‌شات می‌گیره بنویسه "متن هوش مصنوعی"؟»
    Name the remaining tells honestly.
 5. Rewrite into the final. Deliver only the final unless asked for the audit.
+
+### Light edit: only when the user asks for it
+
+«فقط غلط‌هاش رو بگیر»، «کم‌ترین تغییر»، «لحن خودم بمونه»، "light edit": the text is the user's own
+and must stay theirs. Fix what is wrong (spelling, نیم‌فاصله, punctuation, grammar) and rewrite only
+the phrases that match a tell. Leave every other sentence word for word, including its humour,
+hesitation, slang and uneven rhythm. If a fix would change the meaning, ask or point it out. Without
+such a request, follow the process above.
+
+> «راستش این پروژه خیلی اذیتمون کرد. لازم به ذکر است که در نهایت به نتیجه رسید.»
+> → «راستش این پروژه خیلی اذیتمون کرد. در نهایت به نتیجه رسید.» Only the filler went.
 
 ### Worked example (formal-but-human — **website copy**, the loosest end of
 this register; a proposal would keep the same directness but formal vocabulary

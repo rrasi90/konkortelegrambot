@@ -15,7 +15,7 @@ import { ContentReportButton } from './ContentReportButton';
 import { TopicDiagramVisualizer } from './TopicDiagramVisualizer';
 import { queueMistakeReview } from '../utils/mistakeReview';
 import { TourismYearlyExamView } from './TourismYearlyExamView';
-import { MISTAKE_ERROR_LABELS, type MistakeErrorType } from '../utils/mistakeNotebook';
+import type { MistakeErrorType } from '../utils/mistakeNotebook';
 import { toFaDigits } from '../utils/persianDigits';
 import { AnswerSheet } from './AnswerSheet';
 import { isFlagEnabled } from '../lib/flags';
@@ -343,7 +343,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
         } catch {
           setGradingStatus((prev) => ({ ...prev, [q.id]: 'failed' }));
           setRevealedQuestions((prev) => ({ ...prev, [q.id]: false }));
-          setGradingNotice('تصحیح آنلاین در دسترس نیست — این پاسخ هنوز توسط سرور ثبت و تأیید نشده است. پس از برقراری اتصال دوباره تلاش کنید.');
+          setGradingNotice('اتصال قطع شد؛ این پاسخ هنوز ثبت نشده است. اینترنت را بررسی کن و دوباره تلاش کن.');
         }
       })();
     }
@@ -892,10 +892,14 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
 
             {reviewNotice && onRecordMistakeReason && (
               <div className="glass p-4">
-                <div className="text-base font-bold text-[var(--text)]">علت این خطا چه بود؟</div>
-                <p className="mt-1 text-sm leading-6 text-[var(--text-2)]">ثبت علت، پرسش مرور بعدی را هدفمند می‌کند.</p>
-                <div className="mt-2.5 grid grid-cols-2 gap-2">
-                  {(['concept_gap', 'prerequisite_failure', 'misread', 'slip'] as MistakeErrorType[]).map((reason) => (
+                <div className="text-base font-bold text-[var(--text)]">چرا اشتباه شد؟</div>
+                <p className="mt-1 text-sm leading-6 text-[var(--text-2)]">یکی از سه گزینه را بزن تا مرور بعدی روی همان نقطه تمرکز کند.</p>
+                <div className="mt-2.5 grid grid-cols-3 gap-2">
+                  {([
+                    { reason: 'concept_gap' as MistakeErrorType, label: 'نمی‌دانستم' },
+                    { reason: 'misread' as MistakeErrorType, label: 'اشتباه خواندم' },
+                    { reason: 'slip' as MistakeErrorType, label: 'بی‌دقتی کردم' },
+                  ]).map(({ reason, label }) => (
                     <button
                       key={reason}
                       type="button"
@@ -909,7 +913,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                           : 'glass-subcard text-[var(--text-2)] hover:text-[var(--text)]'
                       }`}
                     >
-                      {MISTAKE_ERROR_LABELS[reason]}
+                      {label}
                     </button>
                   ))}
                 </div>
@@ -1007,7 +1011,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                             <MathText text={serverReveal.explanation} />
                           ) : (
                             <span className="text-[var(--text-2)]">
-                              توضیح تشریحی برای این سؤال ثبت نشده است؛ کلید سرور نمایش داده می‌شود.
+                              توضیح تشریحی برای این سؤال ثبت نشده است.
                             </span>
                           )}
                         </div>
@@ -1127,7 +1131,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                           <MathText text={activeReveal.explanation} />
                         ) : (
                           <span className="text-[var(--text-2)]">
-                            توضیح تشریحی برای این سؤال ثبت نشده است؛ کلید سرور نمایش داده می‌شود.
+                            توضیح تشریحی برای این سؤال ثبت نشده است.
                           </span>
                         )}
                       </div>
@@ -1139,7 +1143,7 @@ export const YearlyKonkorExamView: React.FC<YearlyKonkorExamViewProps> = ({
                     </>
                   ) : (
                     <div className="text-[var(--text-2)]">
-                      پاسخ تشریحی و کلید پس از تأیید سمت سرور نمایش داده می‌شود (تصحیح آنلاین در دسترس نیست).
+                      پاسخ تشریحی پس از برقراری اتصال نمایش داده می‌شود؛ اینترنت را بررسی کن و دوباره تلاش کن.
                     </div>
                   )}
 

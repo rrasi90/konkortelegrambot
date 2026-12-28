@@ -20,7 +20,7 @@ import { MathText } from './MathText';
 import { ContentReportButton } from './ContentReportButton';
 import { SessionReport } from './SessionReportView';
 import type { MistakeReviewOutcome } from '../utils/mistakeReview';
-import { MISTAKE_ERROR_LABELS, type MistakeErrorType } from '../utils/mistakeNotebook';
+import type { MistakeErrorType } from '../utils/mistakeNotebook';
 import {
   Clock,
   CheckCircle2,
@@ -123,7 +123,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
         setCcReveal({ correctOption: reveal.correctOption, explanation: reveal.explanation });
       } catch {
         setCcReveal(null);
-        setGradingNotice('بررسی مفهوم نیاز به اتصال آنلاین دارد.');
+        setGradingNotice('اتصال قطع شد؛ برای بررسی مفهوم به اینترنت نیاز است. دوباره تلاش کن.');
       }
     })();
   };
@@ -262,7 +262,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
     } catch (err) {
       if (err instanceof GradingUnavailableError) {
         setIsGrading(false);
-        setGradingNotice('تصحیح آنلاین در دسترس نیست — پاسخ شما بدون ثبت نتیجه ماند. برای تمرین معتبر به اینترنت متصل شوید.');
+        setGradingNotice('اتصال قطع شد؛ این پاسخ ثبت نشد. اینترنت را بررسی کن و دوباره تلاش کن.');
         return;
       }
       setIsGrading(false);
@@ -537,7 +537,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                   <MathText text={ccReveal.explanation} />
                 ) : (
                   <span className="text-[var(--text-3)]">
-                    توضیح تشریحی برای این سؤال ثبت نشده است؛ گزینهٔ صحیح سمت سرور تأیید شد.
+                    توضیح تشریحی برای این سؤال ثبت نشده است؛ گزینهٔ صحیح ثبت شد.
                   </span>
                 )}
               </div>
@@ -723,9 +723,9 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
           </div>
 
           <div className="text-xs text-[var(--text-2)] leading-6">
-            {activeReveal?.keySource === 'derived' && (
+            {activeReveal?.keySource && (
               <div className="mb-2 chip text-[11px] font-bold text-[var(--text-2)]">
-                <span>کلید استنباطی؛ بدون پاسخنامهٔ رسمی</span>
+                <span>{activeReveal.keySource === 'derived' ? 'پاسخ پیشنهادی علمی' : 'کلید رسمی'}</span>
               </div>
             )}
             <span className="font-bold text-[var(--text)]">پاسخ تشریحی تست مرجع: </span>
@@ -733,7 +733,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
               <MathText text={activeReveal.explanation} />
             ) : (
               <span className="text-[var(--text-3)]">
-                توضیح تشریحی برای این سؤال ثبت نشده است؛ کلید سرور نمایش داده می‌شود.
+                توضیح تشریحی برای این سؤال ثبت نشده است.
               </span>
             )}
           </div>
@@ -960,7 +960,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                     ) : activeReport.rolledBack ? (
                       <>
                         <RotateCcw className="w-4 h-4 text-[var(--attention)] shrink-0" />
-                        <span>ثبت به عنوان بی‌دقتی (جریمه بازگردانی شد)</span>
+                        <span>ثبت به عنوان بی‌دقتی؛ جریمه پس گرفته شد</span>
                       </>
                     ) : (
                       <>
@@ -984,10 +984,14 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
 
                 {!activeReport.wasCorrect && !activeReport.wasSkipped && (
                   <div className="mt-3 glass-subcard p-3.5">
-                    <div className="text-base font-bold text-[var(--text)]">علت این خطا چه بود؟</div>
-                    <p className="mt-1 text-sm leading-6 text-[var(--text-2)]">ثبت علت، کارت مرور بعدی را هدفمند می‌کند.</p>
-                    <div className="mt-2.5 grid grid-cols-2 gap-2">
-                      {(['concept_gap', 'prerequisite_failure', 'misread', 'slip'] as MistakeErrorType[]).map((reason) => (
+                    <div className="text-base font-bold text-[var(--text)]">چرا اشتباه شد؟</div>
+                    <p className="mt-1 text-sm leading-6 text-[var(--text-2)]">یکی از سه گزینه را بزن تا مرور بعدی روی همان نقطه تمرکز کند.</p>
+                    <div className="mt-2.5 grid grid-cols-3 gap-2">
+                      {([
+                        { reason: 'concept_gap' as MistakeErrorType, label: 'نمی‌دانستم' },
+                        { reason: 'misread' as MistakeErrorType, label: 'اشتباه خواندم' },
+                        { reason: 'slip' as MistakeErrorType, label: 'بی‌دقتی کردم' },
+                      ]).map(({ reason, label }) => (
                         <button
                           key={reason}
                           type="button"
@@ -1001,7 +1005,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                               : 'glass-subcard text-[var(--text-2)] hover:text-[var(--text)]'
                           }`}
                         >
-                          {MISTAKE_ERROR_LABELS[reason]}
+                          {label}
                         </button>
                       ))}
                     </div>
@@ -1016,7 +1020,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                   activeReport.canRollbackAsSlip && (
                     <div className="mt-3 pt-3 border-t border-[var(--border)] flex flex-wrap items-center justify-between gap-2">
                       <span className="text-xs text-[var(--text-2)]">
-                        مفهوم را بلد بودید و فقط در خواندن گزینه دچار بی‌دقتی شدید؟
+                        مفهوم را بلد بودید و فقط گزینه را اشتباه دیدید؟
                       </span>
                       <button
                         type="button"
@@ -1024,7 +1028,7 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                         className="cta-secondary min-h-[36px] px-3.5 text-xs font-bold flex items-center gap-1.5"
                       >
                         <RotateCcw className="w-3.5 h-3.5" />
-                        <span>ثبت به عنوان بی‌دقتی</span>
+                        <span>این را اشتباه خواندم</span>
                       </button>
                     </div>
                   )}
@@ -1050,13 +1054,16 @@ export const StudySessionView: React.FC<StudySessionViewProps> = ({
                 </div>
 
                 <div className="text-[var(--text)] leading-7 whitespace-pre-line">
-                  {activeReveal?.keySource === 'derived' && (
+                  {activeReveal?.keySource && (
                     <div className="mb-2 chip text-[11px] font-bold text-[var(--text-2)]">
-                      <span>کلید استنباطی؛ بدون پاسخنامهٔ رسمی</span>
+                      <span>{activeReveal.keySource === 'derived' ? 'پاسخ پیشنهادی علمی' : 'کلید رسمی'}</span>
                     </div>
                   )}
                   <MathText text={activeReveal?.explanation ?? ''} />
                 </div>
+                <p className="text-[11px] leading-6 text-[var(--text-3)]">
+                  این توضیح برای یادگیری است؛ گزینهٔ درست را دوباره با کلمات خودت توضیح بده تا در ذهن بماند.
+                </p>
 
                 {(activeReveal?.trapNote && (
                   <div className="glass bg-[var(--attention-soft)] ring-1 ring-[var(--attention-border)] p-3.5 text-[var(--text)] space-y-1">

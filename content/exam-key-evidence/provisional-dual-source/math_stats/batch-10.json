@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 10,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1399.51",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Law of total probability - Wikipedia", "url": "https://en.wikipedia.org/wiki/Law_of_total_probability", "domain": "en.wikipedia.org", "conclusion_fa": "احتمال کل رویداد از جمع وزن‌دار احتمال‌های شرطی روی افرازهای فضای نمونه محاسبه می‌شود."},
+        {"title": "Total Probability Theorem -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/TotalProbabilityTheorem.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "قضیهٔ احتمال کل را برای افرازهای فضای نمونه ارائه می‌کند."}
+      ],
+      "rationale_fa": "احتمال درست بررسی‌شدن = 0.6×0.99 + 0.4×0.98 = 0.594 + 0.392 = 0.986 یعنی گزینهٔ ۳.",
+      "computation": "0.6*0.99+0.4*0.98=0.986",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.52",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Probability density function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Probability_density_function", "domain": "en.wikipedia.org", "conclusion_fa": "چگالی احتمال باید نامنفی و انتگرال آن روی کل دامنه برابر 1 باشد."},
+        {"title": "Probability Density Function -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "شرط نرمال‌سازی تابع چگالی احتمال را ارائه می‌کند."}
+      ],
+      "rationale_fa": "شرط نرمال‌سازی: ∫₀¹ kx(1−x) dx = k(1/2−1/3) = k/6 = 1 پس k=6 یعنی گزینهٔ ۲.",
+      "computation": "integral_0^1 k x(1-x) dx = k/6 = 1 -> k=6",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.53",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Covariance - Wikipedia", "url": "https://en.wikipedia.org/wiki/Covariance", "domain": "en.wikipedia.org", "conclusion_fa": "کوواریانس برابر E(XY)−E(X)E(Y) است و نبود رابطهٔ خطی با صفر بودن کوواریانس متناظر است."},
+        {"title": "Covariance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Covariance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول کوواریانس و رابطهٔ آن با همبستگی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "حاشیه‌ای‌ها P(X=a)=0.5، P(X=1)=0.5 و P(Y=1)=0.6، P(Y=0)=0.4 هستند. پس E[X]=0.5a+0.5، E[Y]=0.6 و E[XY]=0.2a+0.4 (سهم (1,1)=0.4). کوواریانس = (0.2a+0.4)−0.6(0.5a+0.5) = 0.1−0.1a است که با صفر شدن a=1 می‌دهد یعنی گزینهٔ ۴.",
+      "computation": "EX=0.5a+0.5, EY=0.6, EXY=0.2a+0.4; cov=0.1-0.1a=0 -> a=1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.54",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Variance - Wikipedia", "url": "https://en.wikipedia.org/wiki/Variance", "domain": "en.wikipedia.org", "conclusion_fa": "واریانس نمونه با مخرج n−1 تعریف می‌شود و برای نمونهٔ دوتایی برابر (xi−xj)²/2 است."},
+        {"title": "Variance -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Variance.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول واریانس و رابطهٔ آن با مجموع مجذور انحرافات را ارائه می‌کند."}
+      ],
+      "rationale_fa": "جامعه {5,7,8,9,11} با میانگین 8 و Σ(x−x̄)² = 20 است. برای هر زوج، واریانس نمونه =(xi−xj)²/2 است؛ میانگین آن روی همهٔ 10 زوج = Σ(xi−xj)²/(2×10) و Σ(xi−xj)² = NΣ(x−x̄)² = 5×20 = 100 می‌دهد 100/20 = 5 یعنی گزینهٔ ۴.",
+      "computation": "N=5, sum sq dev=20, sum pair diffs^2=5*20=100; average S^2=100/(2*10)=5",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.55",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Sample size determination - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sample_size_determination", "domain": "en.wikipedia.org", "conclusion_fa": "حجم نمونه برای برآورد میانگین برابر n=(zσ/E)² است."},
+        {"title": "Sample Size -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/SampleSize.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "فرمول حجم نمونه بر اساس سطح خطا، انحراف معیار و دقت برآورد را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با z=1.96، σ=1 و E=0.10 داریم n = (1.96×1/0.10)² = 19.6² = 384.16 که به نزدیک‌ترین گزینه یعنی 384 (گزینهٔ ۱) گرد می‌شود.",
+      "computation": "(1.96*1/0.10)^2=384.16 ~ 384",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.56",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "F-test - Wikipedia", "url": "https://en.wikipedia.org/wiki/F-test", "domain": "en.wikipedia.org", "conclusion_fa": "برای مقایسهٔ واریانس دو جامعه، آمارهٔ آزمون نسبت واریانس‌های نمونه F=s₁²/s₂² است."},
+        {"title": "F-Test -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/F-Test.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "آزمون F برای برابری واریانس‌ها و نسبت واریانس‌های نمونه را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "ریسک با انحراف معیار/واریانس سنجیده می‌شود و فرضیه دربارهٔ کمتر بودن ریسک بورس از مسکن است؛ آمارهٔ آزمون F = s_بورس²/s_مسکن² = 4²/8² = 16/64 = 0.25 یعنی گزینهٔ ۲.",
+      "computation": "F=s1^2/s2^2=16/64=0.25",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.57",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Coefficient of determination - Wikipedia", "url": "https://en.wikipedia.org/wiki/Coefficient_of_determination", "domain": "en.wikipedia.org", "conclusion_fa": "ضریب تعیین R² سهم واریانس y که با x تبیین می‌شود را می‌دهد و در رگرسیون ساده برابر r² است."},
+        {"title": "Correlation Coefficient -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/CorrelationCoefficient.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "ضریب همبستگی r و رابطهٔ آن با کوواریانس و انحراف‌های معیار را ارائه می‌کند."}
+      ],
+      "rationale_fa": "ضریب تعیین R² = cov²/(Sx²·Sy²) = (−15)²/(16×25) = 225/400 = 0.5625 ≈ 0.56 یعنی 56 درصد تغییرات y با x تبیین می‌شود؛ گزینهٔ ۳.",
+      "computation": "R2=cov^2/(Sx2*Sy2)=225/400=0.5625 -> 0.56",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.58",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Limit of a function - Wikipedia", "url": "https://en.wikipedia.org/wiki/Limit_of_a_function", "domain": "en.wikipedia.org", "conclusion_fa": "حد توابع گویا در بی‌نهایت با تقسیم چندجمله‌ای و بررسی جملهٔ باقیمانده محاسبه می‌شود."},
+        {"title": "Limit -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Limit.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "مفهوم حد در بی‌نهایت و رفتار مجانبی توابع را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "با تقسیم چندجمله‌ای: (2x²+5x−3)/(x−2) = 2x+9 + 15/(x−2). در بی‌نهایت جملهٔ کسری به صفر می‌رود، پس باید ax+b=2x+9 باشد؛ بنابراین a=2 و b=9 یعنی گزینهٔ ۴.",
+      "computation": "division: quotient 2x+9, remainder 15; a=2,b=9",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.59",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Telescoping series - Wikipedia", "url": "https://en.wikipedia.org/wiki/Telescoping_series", "domain": "en.wikipedia.org", "conclusion_fa": "سری با تجزیهٔ جمله به تفاضل، به مجموع حدی جمله‌های ابتدایی و انتهایی تبدیل می‌شود."},
+        {"title": "Telescoping Sum -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/TelescopingSum.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش جمع سری‌های تلوسکوپی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "داریم 1/(n(n+2)) = 1/2·(1/n − 1/(n+2)). پس مجموع = 1/2(1 + 1/2) = 3/4. گزینهٔ ۳ عبارت 3/4 را دارد (گزینهٔ نامزد ۱ یعنی 25/48 درست نیست).",
+      "computation": "sum=0.5*(1+1/2)=3/4 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.60",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Integration by substitution - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integration_by_substitution", "domain": "en.wikipedia.org", "conclusion_fa": "با تغییر متغیر t=√x و جایگزینی حدود، انتگرال به شکل ساده‌تری برحسب t تبدیل می‌شود."},
+        {"title": "Integration -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/Integration.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش‌های انتگرال‌گیری از جمله تغییر متغیر را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با t=√x داریم x=t² و dx=2t dt؛ انتگرال = ∫₂³ 2t/[t(t−1)] dt = ∫₂³ 2/(t−1) dt = 2[ln(t−1)]₂³ = 2 ln2 = ln4 یعنی گزینهٔ ۳.",
+      "computation": "t=sqrt x; integral_2^3 2/(t-1) dt = 2 ln2 = ln4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.61",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Integral - Wikipedia", "url": "https://en.wikipedia.org/wiki/Integral", "domain": "en.wikipedia.org", "conclusion_fa": "مساحت ناحیهٔ بین دو نمودار از انتگرال قدرمطلق اختلاف توابع بین نقاط تقاطع به‌دست می‌آید."},
+        {"title": "Definite Integral -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/DefiniteIntegral.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "انتگرال معین به‌عنوان مساحت علامت‌دار و کاربرد آن در محاسبهٔ مساحت را توضیح می‌دهد."}
+      ],
+      "rationale_fa": "تقاطع دو منحنی از x²/4 = 8/(x²+4) به x⁴+4x²−32=0 می‌رسد که x²=4 یعنی x=±2 می‌دهد. مساحت = ∫_{−2}² [8/(x²+4)−x²/4] dx = 2π−4/3 یعنی گزینهٔ ۳.",
+      "computation": "intersections x=±2; area=integral_{-2}^2 (8/(x^2+4)-x^2/4) dx = 2pi-4/3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.62",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Invertible matrix - Wikipedia", "url": "https://en.wikipedia.org/wiki/Invertible_matrix", "domain": "en.wikipedia.org", "conclusion_fa": "درایه‌های وارون ماتریس از همسازه‌ها و دترمینان به‌صورت (A^{-1})_{ij}=C_{ji}/det(A) به‌دست می‌آیند."},
+        {"title": "Matrix Inverse -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/MatrixInverse.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش محاسبهٔ ماتریس وارون با ماتریس الحاقی و دترمینان را ارائه می‌کند."}
+      ],
+      "rationale_fa": "det(A) = 1(15−6)−2(12−12)+3(4−10) = 9−18 = −9 و همسازهٔ C_{21} = −det[[2,3],[1,3]] = −3 است. پس درایهٔ (1,2) وارون = C_{21}/det = (−3)/(−9) = 1/3 یعنی گزینهٔ ۲.",
+      "computation": "det=-9; C21=-3; inv[1,2]=(-3)/(-9)=1/3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.63",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "System of linear equations - Wikipedia", "url": "https://en.wikipedia.org/wiki/System_of_linear_equations", "domain": "en.wikipedia.org", "conclusion_fa": "دستگاه سه‌معادله‌ای با دترمینان ناصفر جواب یکتا دارد؛ یعنی سه صفحه در یک نقطهٔ مشترک هم‌دیگر را قطع می‌کنند."},
+        {"title": "Cramer's Rule -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/CramersRule.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "برای دستگاه با دترمینان ناصفر جواب یکتا از نسبت دترمینان‌ها به‌دست می‌آید."}
+      ],
+      "rationale_fa": "دترمینان ماتریس ضرایب [[1,−2,4],[2,4,−1],[4,−1,5]] برابر −25 ≠ 0 است، پس دستگاه جواب یکتای (2/25, 13/25, 31/25) دارد. همچنین نرمال‌ها موازی نیستند و ضرب‌های داخلی آن‌ها −10، 26 و −1 (ناصفر) است. پس سه صفحه دو‌به‌دو در خطوطی هم‌رس در آن نقطه متقاطع‌اند، نه منطبق؛ گزینهٔ ۴، نه گزینهٔ نامزد ۳.",
+      "computation": "det=-25!=0; common point (2/25,13/25,31/25); normals not parallel/orthogonal -> intersecting, option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.64",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "داریم Z_x=(2x−3x²)e^{2y−3x} و Z_y=2x²e^{2y−3x}. در (2,3) نما 6−6=0 و e^0=1 می‌دهد Z_x=−8 و Z_y=8. پس دیفرانسیل کامل = −8(0.03)+8(0.02) = −0.08 است که در گزینه‌های {0.18, 0.16, 0.14, 0.12} نیست؛ نقطه یا گزینه‌ها مخدوش است.",
+      "computation": "Zx=-8, Zy=8; dZ=-8*0.03+8*0.02=-0.08 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1399.65",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {"title": "Partial derivative - Wikipedia", "url": "https://en.wikipedia.org/wiki/Partial_derivative", "domain": "en.wikipedia.org", "conclusion_fa": "مشتق‌های جزئی با نگه‌داشتن متغیرهای دیگر و اعمال قاعدهٔ زنجیره‌ای و ضرب محاسبه می‌شوند."},
+        {"title": "Partial Derivative -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/PartialDerivative.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "تعریف و قواعد مشتق‌گیری جزئی را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با f=1−2xy+y² و U=f^{−1/2} داریم U_x = y f^{−3/2} و U_y = (x−y) f^{−3/2}. پس xU_x−yU_y = [xy−xy+y²] f^{−3/2} = y² U³ یعنی گزینهٔ ۴.",
+      "computation": "Ux=y f^-3/2, Uy=(x-y) f^-3/2; xUx-yUy=y^2 f^-3/2 = y^2 U^3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.49",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "در بی‌نهایت √(x+1)−√(x−1) = 2/(√(x+1)+√(x−1)) → 0؛ صورت و مخرج هر دو رفتار 2x^{1/3} دارند. پس حد = 2x^{1/3}/(2x^{1/3}) = 1 است که در گزینه‌های {0, 1/2, 3/2, +∞} نیست. اگر ضریب جملهٔ مکعبی صورت 3 بود حد 3/2 می‌شد؛ رقم ضریب یا گزینه‌ها مخدوش است.",
+      "computation": "limit=1 not in options; if coeff 3 instead of 2 -> 3/2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.50",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "بسط دوجمله‌ای (1−x)^{1/3} = 1 − x/3 − x²/9 − 5x³/81 − 10x⁴/243 + … است. پس ضریب x³ برابر −5/81 می‌شود که در گزینه‌های {10/243, −10/243, 80/81, −80/81} نیست (ضریب −10/243 مربوط به جملهٔ x⁴ است)؛ توان سؤال یا گزینه‌ها مخدوش است.",
+      "computation": "series (1-x)^(1/3): 1 - x/3 - x^2/9 - 5x^3/81 - 10x^4/243; coeff x^3=-5/81 not in options",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.52",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "با ارقام فعلی دو دستگاه جواب مشترکی ندارند: از 2x+y−5z=9 و y−2z=6 داریم x=(3+3z)/2؛ با 3x−y+2z=−1 به z=1/9، x=5/3 و y=56/9 می‌رسیم، اما این مقادیر در معادلهٔ 5x+y−z=8 مقدار 130/9 ≈ 14.44 می‌دهند نه 8. پس صورت سؤال (ضرایب) مخدوش است و a+b قابل تعیین نیست.",
+      "computation": "from sys1 eq1&3 + sys2 eq2 -> z=1/9,x=5/3,y=56/9; 5x+y-z=130/9 != 8 (inconsistent)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.53",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {"title": "Invertible matrix - Wikipedia", "url": "https://en.wikipedia.org/wiki/Invertible_matrix", "domain": "en.wikipedia.org", "conclusion_fa": "وارون ماتریس مثلثی پایین با قطر ناصفر مثلثی پایین است و از بسط (2I+N)^{-1} یا همسازه‌ها محاسبه می‌شود."},
+        {"title": "Matrix Inverse -- Wolfram MathWorld", "url": "https://mathworld.wolfram.com/MatrixInverse.html", "domain": "mathworld.wolfram.com", "conclusion_fa": "روش‌های محاسبهٔ وارون ماتریس را ارائه می‌کند."}
+      ],
+      "rationale_fa": "با A=2I+N که N زیرقطری با درایه‌های 1 و N⁴=0 است، B=A^{-1} = (1/2)I − (1/4)N + (1/8)N² − (1/16)N³. درایهٔ b_32 (سطر 3، ستون 2، فاصلهٔ یک زیرقطری) برابر −1/4 است یعنی گزینهٔ ۲، نه گزینهٔ نامزد ۳ (−1/8).",
+      "computation": "B=Ainv=[[1/2,0,0,0],[-1/4,1/2,0,0],[1/8,-1/4,1/2,0],[-1/16,1/8,-1/4,1/2]]; b32=-1/4 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1400.54",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "rationale_fa": "سلسله‌مراتب نیازهای مازلو ساختاری رده‌ای/هرمی دارد که معمولاً با نمودار هرمی یا درختی نمایش داده می‌شود. هیچ‌یک از چهار گزینهٔ جعبه‌ای، بافت‌نگار، دایره‌ای و شاخه و برگ نمایش استاندارد هرم مازلو نیست و در منابع معتبر شاهد مستقیمی برای ترجیح دایره‌ای بر سایر گزینه‌ها برای این پرسش یافت نشد؛ گزینهٔ نامزد ۳ نیز با دو منبع مستقل تأیید نمی‌شود.",
+      "computation": "Maslow hierarchy convention: pyramid/tree diagram; options boxplot/histogram/pie/stem-and-leaf; no dual-source support",
+      "expertReviewed": false
+    }
+  ]
+}

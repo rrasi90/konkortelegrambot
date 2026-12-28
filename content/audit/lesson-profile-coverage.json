@@ -1,0 +1,238 @@
+{
+  "schema_version": "ael.lesson-profile-coverage.v1",
+  "generated_by": "scripts/audit/lesson-profiles.mts",
+  "registry_schema_version": "ael.lesson-profiles.v2",
+  "totals": {
+    "registry_profiles": 23,
+    "all_courses_taxonomy": 20,
+    "tourism_taxonomy": 3,
+    "mapped_courses": 23,
+    "missing_courses": 0,
+    "runtime_profiles": 21,
+    "active_profiles_present_in_runtime": 21,
+    "exceptions": 2
+  },
+  "evidence": {
+    "rows": 2,
+    "approved": 1,
+    "pending_review": 1,
+    "rejected": 0,
+    "approved_by_course": {
+      "course.management_theories": 1
+    }
+  },
+  "profiles": [
+    {
+      "profile_id": "phd_specialized",
+      "status": "active",
+      "program_scope": "doctorate",
+      "pipeline_course_ids": [
+        "course.phd_specialized"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "management_theories",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.management_theories"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "english",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.english"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "math_stats",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.math_stats"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "entrepreneurship",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.entrepreneurship"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "marketing",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.marketing"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "business_transportation",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.business_transportation"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "islamic",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.islamic"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "economics",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.economics"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "tourism_research_methods",
+      "status": "active",
+      "program_scope": "tourism",
+      "pipeline_course_ids": [
+        "course.phd2170.tourism_research_methods"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "tourism_policy",
+      "status": "active",
+      "program_scope": "tourism",
+      "pipeline_course_ids": [
+        "course.phd2170.tourism_policy"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "operations_research",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.operations_research"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "production",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.production"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "accounting",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.accounting"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "financial_management",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.financial_management"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "investment_risk",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.investment_risk"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "public_finance",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.public_finance"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "tourism_planning_management",
+      "status": "active",
+      "program_scope": "tourism",
+      "pipeline_course_ids": [
+        "course.phd2170.tourism_planning_management"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "transportation",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.transportation"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "human_resources",
+      "status": "active",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.human_resources"
+      ],
+      "runtime_present": true
+    },
+    {
+      "profile_id": "publishing",
+      "status": "excluded_with_reason",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.publishing"
+      ],
+      "runtime_present": false
+    },
+    {
+      "profile_id": "governmental_accounting",
+      "status": "needs_owner_decision",
+      "program_scope": "master",
+      "pipeline_course_ids": [
+        "course.governmental_accounting"
+      ],
+      "runtime_present": false
+    },
+    {
+      "profile_id": "phd_aptitude",
+      "status": "active",
+      "program_scope": "doctorate",
+      "pipeline_course_ids": [
+        "course.phd_aptitude"
+      ],
+      "runtime_present": true
+    }
+  ],
+  "warnings": [
+    "تفاوت عنوان runtime و رجیستری برای tourism_policy (در انتظار فاز هم‌خوان‌سازی).",
+    "تفاوت عنوان runtime و رجیستری برای tourism_planning_management (در انتظار فاز هم‌خوان‌سازی)."
+  ],
+  "errors": []
+}

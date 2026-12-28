@@ -18,6 +18,7 @@ import { YEARLY_PHD_BOOKLETS } from '../../src/data/phdKonkorBooklets';
 import { PHD_TOURISM_2170_BOOKLETS } from '../../src/data/phdTourism2170Docx';
 import { CLIENT_BANK_ANSWER_KEYS } from '../../apps/worker/src/data/client-bank-keys.server';
 import { getArshadCoverage, getDoctorateCoverage, isDoctorateQuestion } from '../../src/data/examCoverage';
+import { APPROVED_LESSON_LEVEL_BY_QUESTION_ID } from '../../src/data/lessonProfileLevels.generated';
 import { DOCTORATE_EXAM_YEAR_STRUCTURES } from '@ael/contracts';
 import { corroborates, docxText } from '../lib/docx-text.mts';
 
@@ -390,6 +391,9 @@ const preliminaryYears = [...statusByYear].filter(([, status]) => status === 'pr
 const unknownYears = [...statusByYear].filter(([, status]) => status === 'unknown').map(([year]) => year).sort((a, b) => a - b);
 if (preliminaryYears.length > 0) notices.push(`سند کلید این سال‌ها اولیه است، نه نهایی: ${preliminaryYears.join('، ')}`);
 if (unknownYears.length > 0) notices.push(`وضعیت سند کلید این سال‌ها نامشخص است: ${unknownYears.join('، ')}`);
+
+const approvedLevelQuestions = YEARLY_KONKOR_QUESTIONS.filter((q) => APPROVED_LESSON_LEVEL_BY_QUESTION_ID[q.id]).length;
+notices.push(`پوشش سطح تأییدشدهٔ سؤال‌ها: ${approvedLevelQuestions} از ${YEARLY_KONKOR_QUESTIONS.length}`);
 
 const master = getArshadCoverage();
 const doctorate = getDoctorateCoverage();

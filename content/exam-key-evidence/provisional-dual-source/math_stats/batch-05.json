@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 5,
+  "created_at": "2026-12-27",
+  "entries": [
+    {
+      "question_id": "q.k1393.49",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Permutation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Permutation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تعداد رمزهای چهارحرفی از حروف چندتکراره با شمارش جایگشت‌های چندمجموعه‌ای به‌دست می‌آید."
+        },
+        {
+          "title": "Permutation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Permutation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول جایگشت و تقسیم بر فاکتوریل تکرارها را برای شمارش ترتیب‌های متمایز ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "حروف METANAT شامل M، E، N، A، A، T، T است. حالت‌ها: چهار حرف متمایز ۵×۴×۳×۲ = ۱۲۰؛ یک جفت تکراری و دو حرف متمایز ۲×۶×۱۲ = ۱۴۴؛ دو جفت تکراری AA و TT برابر ۶ حالت. مجموع = ۲۷۰ رمز، یعنی گزینهٔ ۴.",
+      "computation": "P(5,4)=120; 2*C(4,2)*4!/2!=144; 4!/(2!2!)=6; total=270",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.50",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Rational function - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rational_function",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مجانب‌های عمودی در ریشه‌های مخرج پس از ساده‌سازی و مجانب افقی از مقایسهٔ درجه‌ها به‌دست می‌آیند."
+        },
+        {
+          "title": "Asymptote -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Asymptote.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "انواع مجانب عمودی، افقی و مایل و روش یافتن آن‌ها را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "مخرج (x−3)(x+2) است و تابع مجانب‌های عمودی x=3 و x=−2 و افقی y=0 دارد. خط 2y+x=4 فقط دو نقطه از سه تقاطع را قطع می‌کند: با x=3 نقطهٔ (3, 1/2)، با x=−2 نقطهٔ (−2, 3) و با y=0 نقطهٔ (4, 0). فاصلهٔ دو تقاطع عمودی‌ها 5√5/2 و فاصلهٔ (−2, 3) و (4, 0) برابر 3√5 است. هیچ‌یک دقیقاً گزینهٔ نامزد 2√2 نیست و صورت سؤال دربارهٔ اینکه کدام دو مجانب مقصودند ابهام دارد؛ پس حل‌نشده ثبت می‌شود.",
+      "computation": "asymptotes x=3,x=-2,y=0; intersections (3,1/2),(-2,3),(4,0); AB=5sqrt5/2, BC=3sqrt5",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.56",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Integration by parts - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Integration_by_parts",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "انتگرال x ln x با جزء‌به‌جزء برابر (x²/2)ln x − x²/4 است."
+        },
+        {
+          "title": "Integration by Parts -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/IntegrationbyParts.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول انتگرال جزء‌به‌جزء و محاسبهٔ انتگرال حاصل‌ضرب را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "روی [1, e] تابع x ln x مثبت است، پس مساحت = ∫ x ln x dx از ۱ تا e = [(x²/2)ln x − x²/4] = (e²/2 − e²/4) − (0 − 1/4) = (e² + 1)/4. این مقدار گزینهٔ ۲ است، نه گزینهٔ نامزد ۳ که (e²+1)/2 است.",
+      "computation": "integrate(x*ln(x),x,1,e)=(e^2+1)/4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.57",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Economic surplus - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Economic_surplus",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مازاد مصرف‌کننده مساحت میان منحنی تقاضا و خط قیمت تعادلی از صفر تا مقدار تعادلی است."
+        },
+        {
+          "title": "Consumer Surplus: Definition, Formula, and Elasticity",
+          "url": "https://corporatefinanceinstitute.com/resources/economics/consumer-surplus/",
+          "domain": "corporatefinanceinstitute.com",
+          "conclusion_fa": "تعریف و فرمول محاسبهٔ مازاد مصرف‌کننده به‌صورت سطح زیر تقاضا و بالای قیمت تعادلی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "تعادل از 2x+6 = −x²+2x+18 به x=2√3 و y=6+4√3 می‌رسد. مازاد مصرف‌کننده = ∫₀^{2√3} [(−x²+2x+18) − (6+4√3)] dx = 16√3 − 12 ≈ 15.71 است که در گزینه‌های {16/3, 26/3, 11, 10} نیست و گزینهٔ نامزد 16/3 = 5.33 هم فاصلهٔ زیادی دارد؛ ضابطه یا گزینه‌ها مخدوش است.",
+      "computation": "x*=2sqrt3, y*=6+4sqrt3; CS=16sqrt3-12≈15.7128",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.58",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Partial derivative - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Partial_derivative",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مشتق‌های جزئی مرتبهٔ دوم و قاعدهٔ ضرب و زنجیره در دو متغیر را تعریف می‌کند."
+        },
+        {
+          "title": "Partial Derivative -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/PartialDerivative.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "روش محاسبهٔ مشتق‌های جزئی و مرتبه‌های بالاتر را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "برای z = x y e^{y/x} داریم ∂z/∂y = (x+y)e^{y/x} و سپس ∂²z/∂x∂y = e^{y/x}[1 − y(x+y)/x²]. در (1,2) برابر e²(1−6) = −5e² ≈ −36.95 است که در گزینه‌های {1, 2, 3, 4} نیست؛ صورت سؤال یا نقطه یا ضابطه مخدوش است.",
+      "computation": "d2z/dxdy=e^(y/x)*(x^2-x*y-y^2)/x^2; at(1,2)=-5e^2≈-36.945",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.59",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Normal (geometry) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Normal_(geometry)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "بردار قائم بر رویهٔ هم‌تراز F(x,y,z)=c در نقطهٔ P با گرادیان ∇F در P موازی است."
+        },
+        {
+          "title": "Normal Vector -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/NormalVector.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "بردار قائم بر رویه را از گرادیان تابع هم‌تراز به‌دست می‌دهد."
+        }
+      ],
+      "rationale_fa": "رویهٔ هم‌تراز F(x,y,z)=x²+y²+z=2 است. گرادیان ∇F = (2x, 2y, 1) در (1,1,0) برابر (2,2,1) یعنی 2i+2j+k است؛ گزینهٔ ۱.",
+      "computation": "grad(x^2+y^2+z)=(2x,2y,1); at(1,1,0)=(2,2,1)",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1393.60",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Rank (linear algebra) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rank_(linear_algebra)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "رتبهٔ ماتریس برابر تعداد سطرهای مستقل خطی و مساوی بزرگ‌ترین مرتبهٔ مینور ناصفر است."
+        },
+        {
+          "title": "Matrix Rank -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MatrixRank.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "رتبهٔ ماتریس را با حذف گاوسی و دترمینال مینورها تعریف می‌کند."
+        }
+      ],
+      "rationale_fa": "دترمینان ماتریس ۴×۴ برابر −2 و ناصفر است، پس رتبهٔ ماتریس ۴ است که گزینهٔ ۱ است. گزینهٔ نامزد ۳ یعنی رتبهٔ ۲ نادرست است.",
+      "computation": "det([[1,1,2,4],[2,3,5,6],[0,2,1,1],[1,4,4,5]])=-2 => rank=4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.31",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Complement (set theory) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Complement_(set_theory)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تفاضل مجموعه‌ای A−B برابر A∩B' است و قوانین دمرگان برای متمم اجتماع و اشتراک را توضیح می‌دهد."
+        },
+        {
+          "title": "Set Difference -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SetDifference.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تفاضل مجموعه‌ها را به‌صورت اعضای یک مجموعه که در دیگری نیستند تعریف می‌کند."
+        }
+      ],
+      "rationale_fa": "داریم A−B' = A∩B و B−A' = B∩A = A∩B. بنابراین (A−B')∪(B−A') = A∩B یعنی گزینهٔ ۱؛ گزینهٔ نامزد ۳ یعنی B∪A' نادرست است. برای هر دو مقدار عضویت نیز این برابری را می‌توان راستی‌آزمایی کرد.",
+      "computation": "A-B'=A∩B; B-A'=B∩A; union=A∩B",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.38",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Maximum and minimum - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Maximum_and_minimum",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "نقاط بحرانی از صفر شدن مشتق اول و طبقه‌بندی آن‌ها با علامت مشتق یا مشتق دوم به‌دست می‌آید."
+        },
+        {
+          "title": "Local Minimum -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LocalMinimum.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تعریف کمینهٔ محلی و شرط مشتق برای یافتن آن را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "با y = x² e^{1/x} داریم y' = (2x−1)e^{1/x}؛ تنها نقطهٔ بحرانی x=1/2 است و y''(1/2)=2e²>0 پس کمینهٔ نسبی در x=1/2 رخ می‌دهد. تابع در x=0 تعریف نشده و گزینه‌ها x=1/2 را ندارند؛ گزینهٔ نامزد ۱ با x=−1/2 و بیشینه در x=0 نمی‌خواند.",
+      "computation": "y'=(2x-1)e^(1/x); critical x=1/2; y''(1/2)=2e^2>0 minimum; x=0 undefined",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.42",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Invertible matrix - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Invertible_matrix",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "وارون ماتریس سه در سه از الحاقی و دترمینان محاسبه می‌شود و درایهٔ وارون از کوفاکتور تقسیم بر دترمینان به‌دست می‌آید."
+        },
+        {
+          "title": "Matrix Inverse -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MatrixInverse.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول وارون ماتریس با الحاقی و دترمینان را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "دترمینان A برابر −4 است و A^{-1} = [[1, 1/2, −1], [−1/2, −1/4, 1], [1/2, 3/4, −1]]. درایهٔ سطر دوم و ستون سوم برابر 1 است که در گزینه‌های {8/9, −8/9, 2/3, −2/3} نیست؛ ماتریس یا گزینه‌ها مخدوش است.",
+      "computation": "det=-4; inv row2 col3=1; inv=[[1,1/2,-1],[-1/2,-1/4,1],[1/2,3/4,-1]]",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.45",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Geometric mean - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geometric_mean",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانگین هندسی n داده برابر ریشهٔ nاُم حاصل‌ضرب آن‌هاست و با تبدیل لگاریتمی محاسبه می‌شود."
+        },
+        {
+          "title": "Geometric Mean -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/GeometricMean.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول ریشهٔ nاُم حاصل‌ضرب داده‌ها را برای میانگین هندسی ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "حاصل‌ضرب پنج عدد 3/2، 27/16، 8/3، 3/24 و 2 برابر 27/16 و ریشهٔ پنجم آن حدود 1.110 است که در گزینه‌های {1/6, 1/5, 1/4, 1/2} نیست؛ گزینهٔ نامزد 1/2 هم فاصلهٔ زیادی دارد. احتمالاً یکی از داده‌ها یا کسرها در رونویسی مخدوش شده است.",
+      "computation": "product=27/16; fifth root≈1.11032",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.46",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Box plot - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Box_plot",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "جعبه از چارک اول تا سوم ساخته می‌شود و داده‌های داخل جعبه در بازهٔ [Q1, Q3] قرار می‌گیرند."
+        },
+        {
+          "title": "Boxplot -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/BoxPlot.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "ساختار نمودار جعبه‌ای و پنج‌مقداری‌ها و چارک‌ها را توضیح می‌دهد."
+        }
+      ],
+      "rationale_fa": "داده‌ها 14 مقدارند و میانه 52.5 است. با روش چارک‌های نیمه‌های جدا Q1=44 و Q3=61، داخل جعبه 8 داده است و واریانس جامعهٔ آن‌ها 22.98 و واریانس نمونه 26.27 می‌شود؛ با روش هینج Q1=46 و Q3=58.5 و واریانس جامعه 6.56 است. هیچ‌کدام در گزینه‌های {14/9, 15.1, 15.3, 16.2} نیست؛ داده‌ها یا گزینه‌ها مخدوش است.",
+      "computation": "Q1=44,Q3=61 inside 8 vals pvar=22.984; hinges pvar=6.556",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.47",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Quartile - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Quartile",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "چند روش رایج برای تعریف چارک‌ها را فهرست می‌کند؛ جایگاه چارک اول گاه n/4 و گاه (n+1)/4 است."
+        },
+        {
+          "title": "Quartile -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Quartile.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چارک‌ها را به‌صورت نقاط تقسیم‌کنندهٔ داده‌های مرتب به چهار بخش تعریف می‌کند."
+        }
+      ],
+      "rationale_fa": "فراوانی‌های تجمعی 5، 12، 22، 34، 40 با n=40 است. با روش جایگاه n/4 داریم Q1=13.4286 و Q3=17.3333 و انحراف چارکی 1.9524. با روش (n+1)/4 داریم Q1=13.5 و Q3=17.4583 و انحراف چارکی 95/48 ≈ 1.979 که به گزینهٔ ۱ (1.98) می‌خورد. چون تعریف چارک در صورت سؤال مشخص نشده و گزینهٔ نامزد ۲ (2.08) با هیچ روش رایجی برابر نیست، نیازمند بازبینی است.",
+      "computation": "n=40; Q1=13.4286,Q3=17.3333,QD=1.9524 (n/4); with (n+1)/4 QD=95/48≈1.9792",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.48",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس متغیر تصادفی از E[X²]−E[X]² یا مجموع احتمال‌ها ضرب در مجذور انحراف محاسبه می‌شود."
+        },
+        {
+          "title": "Variance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Variance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول واریانس و رابطهٔ گشتاورهای اول و دوم را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "برای Z=X+Y مقادیر 2 و 3 و 4 و 5 با احتمال‌های متناظر 0.1، 0.4، 0.2، 0.3 به‌دست می‌آیند (جمع ستون‌ها 1). E[Z]=3.7 و E[Z²]=14.7، پس Var(Z)=14.7−13.69=1.01 است که در گزینه‌های {0.32, 0.36, 0.41, 0.45} نیست؛ جدول یا گزینه‌ها مخدوش است.",
+      "computation": "EZ=37/10=3.7; EZ2=147/10=14.7; Var=101/100=1.01",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.49",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Multinomial distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Multinomial_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال توزیع چندجمله‌ای برابر ضریب چندجمله‌ای ضرب در توان‌های احتمال دسته‌هاست."
+        },
+        {
+          "title": "Multinomial Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/MultinomialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "تابع جرم احتمال چندجمله‌ای را با ضریب 6!/(3!2!1!) ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "احتمالپذیرش سه گروه 0.3+0.5+0.2=1 است. احتمال ترکیب 3 نفر از A، 2 نفر از B و 1 نفر از C برابر 6!/(3!2!1!) × 0.3³ × 0.5² × 0.2 = 60×0.00135 = 0.081 است که در گزینه‌های {0.185, 0.165, 0.145, 0.135} نیست؛ متن استدلال ثبت‌شده هم همین مقدار 0.081 را می‌دهد و گزینهٔ نامزد 0.135 را درست نمی‌داند.",
+      "computation": "60*(0.3)^3*(0.5)^2*(0.2)=0.081",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1394.50",
+      "candidate_option_1based": 4,
+      "derived_option_1based": null,
+      "adjudication_status": "unresolved_after_research",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Expected value - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Expected_value",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "امید ریاضی متغیر پیوسته برابر ∫ x f(x) dx است و تابع چگالی باید انتگرال ۱ داشته باشد."
+        },
+        {
+          "title": "Probability Density Function -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "شرط نرمال‌بودن تابع چگالی و فرمول امید ریاضی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "تابع f(x) = π/(6√x) روی (0, 9/4) انتگرال ∫ π/(6√x) dx = π/2 می‌دهد و تابع چگالی نرمال نیست. حتی با همین ضابطه E[X] = ∫ x f(x) dx = 3π/8 ≈ 1.178 است که در گزینه‌های {10/6, 9/6, 6/6, 8/6} نیست؛ ضریب یا بازهٔ تابع چگالی مخدوش است.",
+      "computation": "norm=pi/2; EX=3pi/8≈1.1781",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.46",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "multi_answer",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Median - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Median",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانه مقدار a را کمینه‌کنندهٔ مجموع |x_i−a| است و برای n زوج هر مقدار میان دو میانهٔ میانی این ویژگی را دارد."
+        },
+        {
+          "title": "Median -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Median.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانه را نقطهٔ تقسیم داده‌ها و کمینه‌کنندهٔ انحرافات مطلق معرفی می‌کند."
+        }
+      ],
+      "rationale_fa": "داده‌های مرتب 9، 9، 10، 11، 12، 12، 15، 16 هستند و میانهٔ بحرانی 11.5 است. برای هر a در بازهٔ [11, 12] مجموع |x_i−a| برابر ۱۶ و کمینه است. پس هم a=11 (گزینهٔ ۳) و هم a=12 (گزینهٔ ۴) پاسخ درست‌اند و سؤال چندپاسخ است.",
+      "computation": "sorted [9,9,10,11,12,12,15,16]; sum|x-a|=16 for a=11 and a=12; median interval [11,12]",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.47",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Coefficient of variation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب پراکندگی برابر σ/μ است و در y=ax+b، انحراف معیار در |a| و میانگین به‌صورت aμ+b تغییر می‌کند."
+        },
+        {
+          "title": "Standard Deviation -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardDeviation.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "انحراف معیار نسبت به جابه‌جایی ثابت بی‌تغییر و در مقیاس خطی ضربه‌پذیر است."
+        }
+      ],
+      "rationale_fa": "واریانس X برابر 6.25 و انحراف معیار X برابر 2.5 است. برای y=2x+1 میانگین 2×12+1=25 و انحراف معیار 2×2.5=5 می‌شود، پس ضریب پراکندگی 5/25 = 0.2 یعنی گزینهٔ ۱ است.",
+      "computation": "sigma_x=2.5; mean_y=25; sd_y=5; CV=5/25=0.2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.48",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Quartile - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Quartile",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "چارک‌ها از توزیع فراوانی تجمعی و درون‌یابی خطی در طبقهٔ متناظر به‌دست می‌آیند و انحراف چارکی برابر (Q3−Q1)/2 است."
+        },
+        {
+          "title": "Quartile -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Quartile.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چارک‌ها را نقاط تقسیم داده به چهار بخش و مبنای انحراف چارکی معرفی می‌کند."
+        }
+      ],
+      "rationale_fa": "فراوانی‌های تجمعی 5، 13، 24، 33، 40، 44 با n=44 است. جایگاه Q1 برابر 11 در طبقهٔ 10-13 و جایگاه Q3 برابر 33 در طبقهٔ 16-19 است: Q1 = 10 + (11−5)/8×3 = 12.25 و Q3 = 16 + (33−24)/9×3 = 19. انحراف چارکی = (19−12.25)/2 = 3.375 یعنی گزینهٔ ۳.",
+      "computation": "Q1=12.25; Q3=19; QD=3.375",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.k1395.49",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب چولگی گشتاوری برابر μ3/σ³ است و از گشتاور مرکزی سوم و انحراف معیار محاسبه می‌شود."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فرمول ضریب چولگی بر پایهٔ گشتاور سوم مرکزی را ارائه می‌کند."
+        }
+      ],
+      "rationale_fa": "چون ∑(x_i−15)=0 میانگین 15 است. واریانس = 126/56 = 9/4 و انحراف معیار = 3/2، و گشتاور سوم مرکزی = −140/56 = −5/2 است. پس چولگی = (−5/2)/(27/8) = −20/27 ≈ −0.741 یعنی گزینهٔ ۴.",
+      "computation": "var=9/4; sd=3/2; mu3=-5/2; skew=(-5/2)/(27/8)=-20/27≈-0.7407",
+      "expertReviewed": false
+    }
+  ]
+}

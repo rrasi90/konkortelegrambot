@@ -91,7 +91,15 @@
     "audit:lesson-funnel": "node scripts/audit/lesson-funnel.mjs",
     "derive:blind": "node --import tsx scripts/content/derive-answers-blind.mts",
     "validate:blind-derivation": "node scripts/content/validate-blind-derivation.mjs",
-    "import:derived-keys": "node --import tsx scripts/content/import-derived-keys.mts"
+    "import:derived-keys": "node --import tsx scripts/content/import-derived-keys.mts",
+    "build:lesson-profiles": "node scripts/audit/build-lesson-id-cards.mjs",
+    "check:lesson-profiles": "node scripts/audit/build-lesson-id-cards.mjs --check",
+    "audit:lesson-profiles": "node --import tsx scripts/audit/lesson-profiles.mts",
+    "audit:lesson-profiles:check": "node --import tsx scripts/audit/lesson-profiles.mts --check",
+    "check:approvals": "node scripts/audit/owner-approval-gate.mjs --check",
+    "approvals:summary": "node scripts/audit/owner-approval-gate.mjs --summary",
+    "build:lesson-profile-levels": "node scripts/audit/build-lesson-profile-levels.mjs",
+    "check:lesson-profile-levels": "node scripts/audit/build-lesson-profile-levels.mjs --check"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
