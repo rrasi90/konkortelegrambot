@@ -304,7 +304,7 @@
 
 - مسیرهای اصلی در موبایل، وب و محیط واقعی Telegram آزمایش شوند.
 - رابط فارسی و RTL، دسترس‌پذیری، خطاها و وضعیت‌های خالی بررسی شوند.
-- Performance در runtime واقعی Cloudflare و در بار هم‌زمان سنجیده شود؛ Benchmark محلی به‌جای آن معرفی نشود.
+- کارایی (Performance) در محیط اجرای واقعی بک‌اند زنده روی Altare و زیر بار هم‌زمان سنجیده شود؛ بنچمارک محلی جایگزین آن معرفی نشود و مسیر قدیمی Worker مبنای این سنجش نیست.
 - مانیتورینگ، SLA، بازیابی و برنامهٔ پاسخ به حادثه تعریف شوند.
 - انتشار عمومی تنها پس از عبور از Release Gate علمی، امنیتی، داده‌ای و عملیاتی مجاز باشد.
 
@@ -415,7 +415,7 @@
 - بانک سؤال و تمرین موضوعی.
 - ساخت صف سؤال بر اساس گرایش‌ها و وضعیت یادگیری.
 - آزمون تشخیصی و زیرساخت شبیه‌سازی آزمون.
-- ثبت پاسخ و تصحیح سمت سرور در مسیر Worker.
+- ثبت پاسخ و تصحیح سمت سرور در بک‌اند زندهٔ Rust.
 - دفتر خطا و گزارش عملکرد جلسه در مسیرهایی که پیاده‌سازی شده‌اند.
 - ساختار نسخه‌بندی‌شدهٔ آزمون بر اساس سال و سطح تحصیلی.
 
@@ -521,12 +521,12 @@
 | `skills/` | چهار مهارت معمار پایپ‌لاین چهارمرحله‌ای و مراجع آن‌ها | بله |
 | `docs/` | معماری، طراحی، ممیزی و بایگانی تاریخی | بله |
 | `.github/workflows/` | CI اصلی، CI بک‌اند Rust و گردش‌کارهای شاخه‌ای | بله |
-| `archive/` و `konkor/` | بخش‌های تاریخی و فایل‌های منبع دفترچه‌ها | آرشیو و منبع |
+| `archive/` و `konkor/` | بخش‌های تاریخی و داده‌های متنی آرشیو آزمون‌ها؛ PDF فقط در آرشیو محلی خارج از مخزن | آرشیو و منبع |
 
 ```text
 konkortelegrambot/
 │
-├── src/                         # اپ React و Vite (مسیر محلی/Legacy)
+├── src/                         # اپ React و Vite؛ منبع build:miniapp و اجرای محلی
 │   ├── components/               # صفحات و اجزای رابط
 │   ├── data/                     # داده‌های درسی، سؤال‌ها و آزمون‌های سالانه
 │   ├── engine/                   # پیاده‌سازی موتور مورد استفادهٔ React
@@ -555,7 +555,7 @@ konkortelegrambot/
 │
 ├── packages/
 │   ├── contracts/                # قراردادها و Typeهای مشترک
-│   ├── learning-engine/          # موتور یادگیری سمت Worker
+│   ├── learning-engine/          # موتور یادگیری مسیر قدیمی و ابزارهای هم‌سنجی
 │   └── utils/                    # محاسبات و اولویت‌بندی
 │
 ├── content/
@@ -564,8 +564,8 @@ konkortelegrambot/
 │   ├── markdown/                 # محتوای متنی و کتاب‌ها
 │   └── ...                       # داده‌ها و خروجی‌های پردازش محتوا
 │
-├── supabase/
-│   ├── migrations/               # مهاجرت‌های SQL
+├── supabase/                     # مسیر قدیمی (در تولید زنده استفاده نمی‌شود)
+│   ├── migrations/               # مهاجرت‌های SQL مسیر قدیمی
 │   ├── seeds/                    # داده‌های اولیه
 │   └── tests/                    # تست‌های یکپارچگی دیتابیس
 │
@@ -573,10 +573,27 @@ konkortelegrambot/
 ├── tools/                        # ابزارهای آفلاین محتوا، آزمون و آماده‌سازی صوت (audio-prep)
 ├── skills/                       # مهارت‌های معمار پایپ‌لاین چهارمرحله‌ای و مراجع
 ├── docs/                         # معماری، طراحی، پایپ‌لاین، API، عملیات و بایگانی (docs/archive/)
-├── .github/workflows/            # CI و مسیر GitHub Pages
+├── .github/workflows/            # CI، بک‌اند Rust و مسیر قدیمی GitHub Pages
 ├── package.json
 └── package-lock.json
 ```
+
+### ساختار آرشیو آزمون‌ها و سیاست PDF
+
+آرشیو منبع آزمون‌ها در مسیر محلی `C:\Star\exam-sources\کنکور` و **خارج از این مخزن** نگهداری می‌شود. هر دفترچه و کلید درخت کدگذاری‌شدهٔ زیر قرار می‌گیرد و نام پوشهٔ رشته به کد رسمی سازمان سنجش ختم می‌شود:
+
+```text
+کنکور/
+├── ارشد/<گروه>/<رشته> (<کد>)/
+├── دکتری/<گروه>/<رشته> (<کد>)/
+└── راهنمای سازمان سنجش/
+```
+
+- هر پوشهٔ کدگذاری‌شده سه فایل `آدرس.txt`، `آدرس.url` و `صفحه.html` دارد؛ لینک‌های «تشریحی» دانلود یا ذخیره نمی‌شوند.
+- هر PDF با `ketab-ocr v10` در ۱۲۰ DPI به یک فایل JSON کنار خودش تبدیل می‌شود؛ ساختار آن `schemaVersion`، `sourcePdf`، `sha256`، `title`، `degree`، `field`، `code`، `year`، `engine`، `dpi`، `pageCount`، `ocrDate` و `pages[{page,text}]` است.
+- PDFهای تکراری با هش `sha256` حذف می‌شوند؛ نسخهٔ JSON در همهٔ پوشه‌هایی که نسخهٔ تکراری را داشتند قرار می‌گیرد تا محتوای هیچ پوشه‌ای از دست نرود و حذف‌ها در گزارش ثبت می‌شود.
+- **هیچ PDF در سایت، مینی‌اپ، باندل، مخزن Git یا GitHub قرار نمی‌گیرد.** در سایت و GitHub فقط نسخهٔ JSON/TS مشتق‌شده مجاز است. PDFها فقط در آرشیو محلی خارج از مخزن و قرنطینه‌اند و نگهبان `npm run ael:pdf:check` جلوی ورود دوبارهٔ آن‌ها را می‌گیرد.
+- PDFهای بیرون از درخت `کنکور` نیز بر اساس کد و عنوان به همان پوشه‌های کدگذاری‌شده منتقل می‌شوند؛ برای «فقه شافعی (کد ۲۱۳۴)» پوشهٔ جدا ساخته می‌شود و راهنماهای سازمان سنجش در پوشهٔ «راهنمای سازمان سنجش» قرار می‌گیرند.
 
 ### جریان درخواست در مسیر Mini App
 
@@ -606,7 +623,7 @@ flowchart TD
 - Node.js نسخهٔ **۲۴ یا بالاتر**
 - npm همراه Node.js
 - Git
-- برای اجرای Worker محلی: ابزار Wrangler از طریق npx
+- برای اجرای مسیر قدیمی Worker به‌صورت محلی: ابزار Wrangler از طریق npx
 - برای تست دیتابیس محلی: وابستگی‌های ثبت‌شده در `package-lock.json`
 
 نسخهٔ Node در فایل `.nvmrc` برابر ۲۴ تعیین شده است.
@@ -654,9 +671,11 @@ Vite روی پورت **۳۰۰۰** اجرا می‌شود:
 
 خروجی `npm run build:legacy` در `dist-legacy/` قرار می‌گیرد و برای استفادهٔ محلی است. برای اجرای همان خروجی با سرور محلی، `DEV_SURFACE=react npm run dev:miniapp` را اجرا کنید.
 
-### بیلد ورودی عمومی
+### بیلد ورودی عمومی (مسیر قدیمی)
 
-`npm run build` تنها صفحهٔ ورود به Worker را در `dist/` می‌سازد. نشانی تأییدشدهٔ محیط یادگیری را با `VITE_AEL_APP_URL` به بیلد بدهید. برای پیش‌نمایش از `npm run preview` و برای بررسی از `npm run audit:client-bundle` استفاده کنید. آموزش، آزمون، احراز هویت و دریافت بازخورد در محیط Worker انجام می‌شود.
+در مسیر زندهٔ Altare، رابط مینی‌اپ با `npm run build:miniapp` ساخته و با `npm run sync:miniapp` در `apps/miniapp/` هم‌گام می‌شود و همان بک‌اند `Rust` آن را سرو می‌کند.
+
+دستور `npm run build` فقط صفحهٔ ورود مسیر قدیمی `apps/pages/` را در `dist/` می‌سازد و بخشی از استقرار زنده نیست. در همان مسیر قدیمی، نشانی تأییدشدهٔ محیط یادگیری با `VITE_AEL_APP_URL` به بیلد داده می‌شود و آموزش، آزمون، احراز هویت و دریافت بازخورد در `Worker` قدیمی انجام می‌شود. برای پیش‌نمایش همان مسیر از `npm run preview` و برای بررسی آن از `npm run audit:client-bundle` استفاده کنید.
 
 ---
 
@@ -674,10 +693,11 @@ Vite روی پورت **۳۰۰۰** اجرا می‌شود:
 | `npm run validate:pipeline:staging` | اعتبارسنجی staging گردشگری ۲۱۷۰ |
 | `npm run validate:pipeline:staging:all` | اعتبارسنجی staging همه دوره‌ها: ۲۰ درس، ۱۳۱ مبحث، ۶٬۳۱۹ رخداد و ۴۵۲ فلش‌کارت |
 | `npx vitest run src/tests/content/lessonProfiles.test.ts` | تست پروفایل درس، ترتیب سطح فلش‌کارت و آزمون‌ساز |
-| `npm run build:worker` | Build/Typecheck مربوط به Worker |
-| `npm run audit:miniapp` | اسکن Assetهای واقعی Mini App و بررسی تنظیمات Wrangler |
-| `npm run audit:client-bundle` | اسکن خروجی عمومی و کنترل حضور فایل‌های مجاز |
-| `npx --yes wrangler deploy --dry-run --config apps/worker/wrangler.jsonc` | اعتبارسنجی بستهٔ Worker بدون انتشار |
+| `npm run build:worker` | ساخت و بررسی نوع‌دهی Worker در مسیر قدیمی؛ برای Altare لازم نیست |
+| `cargo test --manifest-path backend/Cargo.toml` | تست‌های بک‌اند زندهٔ Rust |
+| `npm run audit:miniapp` | اسکن Assetهای واقعی Mini App؛ بررسی تنظیمات Wrangler مربوط به مسیر قدیمی است |
+| `npm run audit:client-bundle` | اسکن خروجی عمومی مسیر قدیمی و کنترل حضور فایل‌های مجاز |
+| `npx --yes wrangler deploy --dry-run --config apps/worker/wrangler.jsonc` | اعتبارسنجی بستهٔ Worker در مسیر قدیمی بدون انتشار؛ برای Altare لازم نیست |
 | `npm run test:db` | اجرای تازه، Replay با Ledger، کنترل Drift و Backup/Restore روی PostgreSQL توکار |
 | `node scripts/qa/e2e-miniapp.mjs` | اجرای سناریوهای E2E با Chrome؛ ابتدا سرور محلی را در ترمینال جداگانه با `npm run dev:miniapp` اجرا کنید. |
 
@@ -699,7 +719,7 @@ node scripts/qa/e2e-miniapp.mjs
 
 Workflow اصلی در `.github/workflows/ci.yml` با سه Job اجرا می‌شود:
 
-1. **Quality:** نصب، Typecheck معمولی و سخت‌گیرانه، تست‌ها، DB توکار، Engine Parity، اعتبارسنجی محتوا، اعتبارسنجی پایپ‌لاین و دو staging، ممیزی بانک سؤال و رجیستری canonical، هم‌گام‌بودن خروجی‌های قطعی کارخانهٔ آزمون، بیلد و اسکن ورودی عمومی، Build Worker، اسکن Mini App، Wrangler Dry Run، همگام‌سازی دادهٔ QA و ثبت دفتر تکمیل سؤال.
+1. **بررسی کیفیت (Quality):** نصب، Typecheck معمولی و سخت‌گیرانه، تست‌ها، DB توکار، Engine Parity، اعتبارسنجی محتوا، اعتبارسنجی پایپ‌لاین و دو staging، ممیزی بانک سؤال و رجیستری canonical، هم‌گام‌بودن خروجی‌های قطعی کارخانهٔ آزمون، بیلد و اسکن ورودی عمومی مسیر قدیمی، بررسی‌های Worker قدیمی (Build Worker، اسکن Mini App و Wrangler Dry Run)، همگام‌سازی دادهٔ QA و ثبت دفتر تکمیل سؤال.
 2. **Database:** اجرای Migrationها و تست‌های یکپارچگی PostgreSQL در سرویس CI.
 3. **Security:** دروازهٔ آسیب‌پذیری بحرانی وابستگی‌های Production و بارگذاری گزارش کامل `npm audit`.
 
@@ -707,11 +727,11 @@ Workflow اصلی در `.github/workflows/ci.yml` با سه Job اجرا می‌
 
 جریان `Rust Backend CI` در `.github/workflows/rust-backend-ci.yml` فقط با تغییر در `backend/` یا خود Workflow اجرا می‌شود، کد `backend/` را با کش Cargo می‌سازد و تست می‌کند و اکنون Least Privilege و `concurrency` هم دارد؛ Altare نیز از شاخهٔ `main` بیلد می‌گیرد.
 
-مسیر انتشار صفحهٔ ورودی فقط با اجرای دستی، تأیید `AEL_PAGES_RELEASE_APPROVED`، نشانی معتبر `AEL_APP_URL` و عبور از اسکن Bundle و فهرست فایل‌های مجاز اجرا می‌شود.
+مسیر انتشار صفحهٔ ورودی عمومی فقط مربوط به مسیر قدیمی GitHub Pages است و با اجرای دستی، تأیید `AEL_PAGES_RELEASE_APPROVED`، نشانی معتبر `AEL_APP_URL` و عبور از اسکن Bundle و فهرست فایل‌های مجاز اجرا می‌شود.
 
 Workflowهای `ocr-exam-booklets.yml`، `render-arshad-1405-review.yml` و `stage-ocr-exam-questions.yml` فقط به شاخه‌های کاری خاص یا اجرای دستی وصل‌اند و بخشی از مسیر زندهٔ `main` نیستند؛ `deploy-pages.yml` هم فقط با اجرای دستی مسیر قدیمی GitHub Pages را منتشر می‌کند.
 
-پیش از انتشار Worker، Migration شمارهٔ `0016` باید از مسیر Migration Ledger خود Supabase تأیید و اعمال شود. کاتالوگ خصوصی `v_worker_question_access` برای Worker لازم است. تست Replay از Ledger مستقل محیط آزمایشی استفاده می‌کند و Migrationهای قدیمی را تغییر نمی‌دهد.
+در مسیر قدیمی: پیش از انتشار Worker، Migration شمارهٔ `0016` باید از مسیر Migration Ledger خود Supabase تأیید و اعمال شود. کاتالوگ خصوصی `v_worker_question_access` برای Worker لازم است. تست Replay از Ledger مستقل محیط آزمایشی استفاده می‌کند و Migrationهای قدیمی را تغییر نمی‌دهد.
 
 ---
 
@@ -721,7 +741,7 @@ Workflowهای `ocr-exam-booklets.yml`، `render-arshad-1405-review.yml` و `sta
 
 | لایه | مسیر و ورودی | خروجی / مرز واقعی | فرمان‌های کلیدی |
 |---|---|---|---|
-| رابط Mini App | `src/` → Vite | `dist-miniapp/` و پس از همگام‌سازی `apps/miniapp/` که هم Worker قدیمی و هم بک‌اند زنده سرو می‌کنند | `npm run build:miniapp`، `npm run sync:miniapp`، `npm run audit:miniapp` |
+| رابط Mini App | `src/` → Vite | خروجی `dist-miniapp/` و پس از همگام‌سازی `apps/miniapp/` که بک‌اند زندهٔ Altare (و در مسیر قدیمی، Worker) سرو می‌کنند | `npm run build:miniapp`، `npm run sync:miniapp`، `npm run audit:miniapp` |
 | محتوا و ممیزی | فایل‌های Word/PDF مالک، `content/`، `data/` | بانک سؤال، رجیستری canonical، شواهد کلید، گزارش‌های قطعی `docs/exams` و `docs/audit` | `npm run validate:content`، `npm run build:canonical-registry`، `npm run audit:canonical-registry`، `npm run audit:exam-bank`، `npm run audit:exams:check`، `npm run validate:learning`، `npm run metrics:write` و `npm run metrics:check` |
 | بک‌اند Rust | `backend/`، `backend/migrations/`، کاتالوگ و بانک‌های `data/` و `content/` | باینری `konkor-backend`، PostgreSQL ۱۷ با مهاجرت‌های خودکار، ایمپورت idempotent کاتالوگ و بانک‌های سؤال/فلش‌کارت | `cargo check`، `cargo test`، `cargo run --bin import_content` |
 | پایپ‌لاین محتوای چهارمرحله‌ای | `skills/`، `content/schemas/`، `scripts/content/` و `content/exam-import-staging/` | staging همه دوره‌ها و گردشگری، گزارش‌های `pipeline-status.json`، شناسنامهٔ ۲۰ درس و ممیزی سطح | `npm run validate:pipeline`، `npm run validate:pipeline:staging`، `npm run validate:pipeline:staging:all`، `npm run build:lesson-profiles`، `npm run check:lesson-profiles`، `npm run build:pipeline:all` و `npm run build:pipeline:2170` |
@@ -740,17 +760,17 @@ Workflowهای `ocr-exam-booklets.yml`، `render-arshad-1405-review.yml` و `sta
 
 ### تصحیح پاسخ باید سمت سرور انجام شود
 
-در مسیر Worker:
+در مسیر زندهٔ Altare:
 
-1. کلاینت سؤال عمومی را بدون کلید پاسخ دریافت می‌کند.
-2. کلاینت شناسهٔ تلاش، شناسهٔ سؤال و گزینهٔ انتخابی را به API می‌فرستد.
-3. Worker پاسخ را با دادهٔ معتبر سمت سرور ارزیابی می‌کند.
-4. نتیجه و پاسخ مجاز پس از ثبت تلاش برگردانده می‌شود.
+1. کلاینت سؤال عمومی را بدون کلید پاسخ از `/api/questions` یا `/api/questions/{id}` دریافت می‌کند.
+2. کلاینت ابتدا با `POST /api/practice/attempts` بلیت تلاش یک‌بارمصرف می‌گیرد و سپس شناسهٔ تلاش، شناسهٔ سؤال و گزینهٔ انتخابی را به `POST /api/practice/answer` می‌فرستد.
+3. بک‌اند `Rust/Axum` پاسخ را با دادهٔ معتبر سمت سرور ارزیابی می‌کند و بلیت را یک‌بار مصرف می‌کند.
+4. نتیجه و کلید مجاز فقط برای همان تلاش برگردانده می‌شود. ارسال دوبارهٔ همان تلاش با همان گزینه همان نتیجه را با `replay: true` برمی‌گرداند و تلاش منقضی یا متعلق به کاربر دیگر رد می‌شود.
 
-نمونهٔ ارسال پاسخ:
+نمونهٔ ارسال پاسخ در مسیر زنده:
 
 ```http
-POST /api/answers
+POST /api/practice/answer
 Authorization: Bearer <session_token>
 Content-Type: application/json
 ```
@@ -762,6 +782,8 @@ Content-Type: application/json
   "selectedOption": 2
 }
 ```
+
+در مسیر قدیمی `apps/worker/`، ثبت پاسخ با `POST /api/answers` انجام می‌شود و مبنای رفتار زنده نیست.
 
 کلاینت نباید بتواند با دستکاری JavaScript یا درخواست HTTP نتیجهٔ تصحیح را جعل کند.
 
@@ -1024,9 +1046,9 @@ git push -u origin feat/short-description
 | [وضعیت سیستم و ممیزی داده](docs/audit/SYSTEM_STATE_FA.md) | خط مبنا، شواهد فنی، بدهی‌های باز و محدودیت شاخهٔ ممیزی ۶ دسامبر ۲۰۲۶ |
 | [ممیزی آمادگی سؤال](docs/audit/QUESTION_READINESS_AUDIT_FA.md) | روش ممیزی، وضعیت کلید، حقوق، نگاشت و صلاحیت؛ خروجی زنده روی ۷٬۴۵۶ سؤال |
 | [آمادگی انتشار](docs/audit/RELEASE_READINESS_FA.md) | دروازه‌های تولید، حکم NO_GO و موانع بیرونی |
-| [مرجع API](docs/api/api.md) | مسیرها، ورودی‌ها، خروجی‌ها و قواعد احراز هویت |
+| [مرجع API مسیر قدیمی](docs/api/api.md) | قرارداد تاریخی مسیر قدیمی `apps/worker/`؛ مسیرهای زندهٔ بک‌اند `Rust` در بخش API همین README آمده‌اند |
 | [ستون فقرات مسئله و راه‌حل محصول](docs/product/product-brief.md) | صورت‌بندی مسئلهٔ مرور جزیره‌ای و حلقهٔ تشخیص تا ترمیم |
-| [معماری هدف](docs/architecture/TARGET_ARCHITECTURE.md) | معماری مقصد و برنامهٔ حذف دوگانگی React و Worker |
+| [معماری هدف](docs/architecture/TARGET_ARCHITECTURE.md) | معماری مقصد و برنامهٔ حذف دوگانگی رابط React، بک‌اند `Rust` و مسیر قدیمی Worker |
 | [برنامه‌ریز تطبیقی](docs/architecture/ADAPTIVE_PLANNER.md) | منطق اولویت‌بندی، محدودیت زمان و تولید برنامهٔ روزانه |
 | [کاتالوگ سنجه‌های یادگیری](docs/archive/phase-4/LEARNING_ANALYTICS_METRICS.md) | تعریف ۱۳ سنجهٔ مبتنی بر شواهد و محدودیت‌های تفسیر آن‌ها |
 | [دروازهٔ پذیرش فاز ۵](docs/archive/phase-5/PHASE_5_EXECUTION_TRACKER.md) | وضعیت شواهد تست، آمادگی عملیاتی و تصمیم NO-GO / DEFER |
@@ -1189,7 +1211,7 @@ git push -u origin feat/short-description
 6. «استخراج متن» با «استفاده از اطلاعات» یکی نیست. گزارش باید نشان دهد هر بخش مرتبط در سؤال، کارت، پرونده، داستان یا خروجی مربوط مصرف شده یا با دلیل NOT_APPLICABLE شده است.
 7. همهٔ رکوردها با Schema اعتبارسنجی و مصرف‌کنندگان مقصد بررسی شوند. هر PARTIAL یا FAILED مانع اعلام استخراج کامل است.
 8. فقط پس از extraction_status=COMPLETE، coverage_status=COMPLETE، usage_status=COMPLETE، schema_validation=PASS و سازگاری حقوقی، فایل Word می‌تواند در آرشیو محلی منابع نگهداری شود؛ **ورود آن به موتور همچنان ممنوع است.**
-9. PDF و سایر فایل‌های مبدأ نیز فقط در آرشیو محلی/قرنطینهٔ مجاز و خارج از Runtime/Git نگهداری می‌شوند. نگهداری Word استثنای محدود آرشیو محلی است، نه مجوز ورود به موتور.
+9. PDF و سایر فایل‌های مبدأ فقط در آرشیو محلی/قرنطینهٔ مجاز و خارج از Runtime/Git نگهداری می‌شوند؛ **هیچ PDF در سایت، مینی‌اپ، باندل، مخزن Git یا GitHub قرار نمی‌گیرد و فقط نسخهٔ JSON/TS مشتق‌شده در سایت/GitHub مجاز است.** نگهداری Word استثنای محدود آرشیو محلی است، نه مجوز ورود به موتور.
 10. اگر هر شرط ناقص باشد، فایل در قرنطینه می‌ماند یا طبق سیاست حذف می‌شود. هیچ ایجنتی حق اعلام استخراج کامل بدون گزارش Coverage و شواهد را ندارد.
 11. پس از ثبت خروجی canonical، فایل‌های موقت و تصاویر OCR طبق سیاست نگهداری پاک می‌شوند؛ شناسه، هش و گزارش ممیزی منبع باقی می‌ماند.
 
@@ -1639,7 +1661,7 @@ npm run audit:exams
 - Eligibility برای نمایش/آزمون باید حقوق، وضعیت علمی، کلید، قرنطینه، مقطع و محدودهٔ Pack را کنترل کند.
 - Import در بانک یا وجود سؤال در یک فایل TypeScript به‌تنهایی به معنی مجاز بودن نمایش عمومی نیست.
 
-**یکپارچگی Runtime:** مسیر React/Legacy، Worker/Mini App و Backend Rust باید از قراردادهای سازگار و Gateهای معادل استفاده کنند. تا زمانی که Parity و منبع حقیقت مشترک اثبات نشده، تفاوت رفتار آن‌ها باید به‌عنوان شکاف ثبت شود؛ نباید فرض کرد وضعیت مجاز در یک مسیر خودبه‌خود در مسیر دیگر نیز همان نتیجه را می‌دهد.
+**یکپارچگی Runtime:** رابط React، مینی‌اپ سروشده توسط بک‌اند زندهٔ Rust و مسیر قدیمی Worker باید از قراردادهای سازگار و Gateهای معادل استفاده کنند. تا زمانی که Parity و منبع حقیقت مشترک اثبات نشده، تفاوت رفتار آن‌ها باید به‌عنوان شکاف ثبت شود؛ نباید فرض کرد وضعیت مجاز در یک مسیر خودبه‌خود در مسیر دیگر نیز همان نتیجه را می‌دهد.
 
 ### ۶.۱۳. مرحلهٔ یازده — بازخورد و چرخهٔ اصلاح
 
@@ -1830,7 +1852,7 @@ npm run audit:exams
 
 این README نمایی از ساختار و وضعیت مستندشدهٔ مخزن ربات کنکور است؛ به معنی تضمین قبولی در آزمون، تأیید علمی تمام محتوا، آمادگی Production یا فعال بودن تمام قابلیت‌ها در همهٔ رابط‌ها نیست.
 
-برای تصمیم انتشار، آخرین وضعیت GitHub Actions، تنظیمات Cloudflare، اتصال پایگاه داده، وضعیت Bot و گزارش‌های عملیاتی را مستقیماً بررسی کنید.
+برای تصمیم انتشار، آخرین وضعیت GitHub Actions، تنظیمات Altare (و در صورت استفاده از مسیر قدیمی، Cloudflare)، اتصال پایگاه داده، وضعیت Bot و گزارش‌های عملیاتی را مستقیماً بررسی کنید.
 
 <div align="center">
 
