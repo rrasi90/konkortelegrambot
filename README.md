@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Telegram-Mini%20App-26A5E4?logo=telegram&logoColor=white" alt="Telegram Mini App" />
 </p>
 
-[ستارهٔ قطبی](#-ستارهٔ-قطبی-و-راهبرد-محصول) · [پروفایل درس و سطح‌ها](#-پروفایل-درس-و-ترتیب-سطحها) · [شروع سریع](#-شروع-سریع) · [معماری](#-معماری-سامانه) · [وضعیت واقعی](#-وضعیت-فعلی-و-محدودیتها) · [تست‌ها](#-تست-و-اعتبارسنجی) · [مستندات](#-مستندات) · [معماری لایه اول](docs/architecture/LAYER_1_ACADEMIC_FOUNDATION_FA.md) · [راهبرد یادگیری داستان‌محور](docs/learning/LEARNING_EXPERIENCE_STRATEGY.md) · [قراردادهای کارخانهٔ محتوا](#-کارخانهٔ-تولید-محتوای-ربات-کنکور--قراردادهای-قفلشده)
+[ستارهٔ قطبی](#-ستارهٔ-قطبی-و-راهبرد-محصول) · [پروفایل درس و سطح‌ها](#-پروفایل-درس-و-ترتیب-سطحها) · [شروع سریع](#-شروع-سریع) · [معماری](#-معماری-سامانه) · [وضعیت واقعی](#-وضعیت-فعلی-و-محدودیتها) · [تست‌ها](#-تست-و-اعتبارسنجی) · [مهارت‌های عامل](.agents/skills/README.md) · [مستندات](#-مستندات) · [معماری لایه اول](docs/architecture/LAYER_1_ACADEMIC_FOUNDATION_FA.md) · [راهبرد یادگیری داستان‌محور](docs/learning/LEARNING_EXPERIENCE_STRATEGY.md) · [قراردادهای کارخانهٔ محتوا](#-کارخانهٔ-تولید-محتوای-ربات-کنکور--قراردادهای-قفلشده)
 
 </div>
 
@@ -44,6 +44,26 @@
 - انتخاب مقطع و درس در شروع کار باید تجربه را خلوت کند: داوطلب ابتدا مقطع را انتخاب کند، سپس رشته/مجموعه و درس‌های مرتبط را برگزیند؛ فقط محتوای همان انتخاب‌ها نمایش داده شود. تغییر این انتخاب‌ها باید از تنظیمات ممکن باشد. این یک الزام طراحی محصول است و به‌تنهایی ادعای پیاده‌سازی کامل آن در همهٔ رابط‌ها نیست.
 
 
+
+## 🧩 مهارت‌های عامل و نقشهٔ استفاده
+
+عامل‌های هوش مصنوعی این مخزن بر پایهٔ مجموعه‌ای از مهارت‌ها (Skills) کار می‌کنند که زیر `.agents/skills/` و کتابخانهٔ سیستم نگهداری می‌شوند. هر مهارت فقط در حوزهٔ مشخص خودش به کار می‌رود و جای قانون‌های پروژه را نمی‌گیرد. فهرست کامل، مسیر فایل‌ها و جدول تفصیلی در [نقشهٔ مهارت‌های پروژه](.agents/skills/README.md) آمده است.
+
+| بخش پروژه | مهارت‌های اصلی | کاربرد |
+|---|---|---|
+| رابط Mini App و طراحی (`src/components/`, `src/styles/`, `src/theme/`) | `elite-frontend-ux`, `modern-web-guidance`, `frontend-design`, `frontend-ui-engineering`, `design-system`, `react-best-practices`, `animations` | رنگ ۶۰-۳۰-۱۰، هدف لمسی ≥۴۴px، تایپوگرافی ≥۱۶px، میکروتعامل و عملکرد React |
+| دسترس‌پذیری و کیفیت وب در کامپوننت‌ها و صفحه‌ها | `accessibility`, `accessibility-review`, `core-web-vitals`, `performance`, `web-quality-audit`, `ui-verify`, `webapp-testing`, `browser-testing-with-devtools` | دسترس‌پذیری WCAG، شاخص‌های LCP/INP/CLS و تست مرورگر واقعی |
+| متن فارسی و RTL (`src/`, `content/`, `docs/`, `README.md`) | `persian-writing`, `rtl-design` | رسم‌الخط، نیم‌فاصله، اعداد فارسی، `bidi` و چیدمان راست‌به‌چپ |
+| تجربهٔ کاربری و پژوهش (`src/`, `docs/design/`) | `ux`, `ux-copy`, `behavioral-design`, `user-research`, `research-synthesis` | مسیر کاربر، ریزمتن، طراحی رفتاری و تحلیل پژوهش |
+| تلگرام و مینی‌اپ (`src/utils/telegramBridge.ts`, `apps/miniapp/`, `scripts/qa/telegram-bot-service.mjs`, `backend/src/auth.rs`) | `telegram-miniapp`, `telegram-miniapp-architecture`, `telegram-miniapp-auth-session`, `telegram-miniapp-bot-integration`, `telegram-miniapp-debug-qa`, `telegram-miniapp-native-capabilities`, `telegram-miniapp-ui-shell`, `tg-capability-map`, `tg-miniapp-launch-auth`, `tg-miniapp-ui` | اعتبارسنجی `initData`، دکمه‌ها و لینک‌های ربات، پوستهٔ UI و QA تلگرام |
+| فلش‌کارت و محتوای درسی (`src/data/`, `content/learning-*`) | `cognitive-flashcards`, `flashcard-reasoning`, `persian-writing` | کارت تک‌مفهومی L1/L2/L3 و کارت‌های استدلالی |
+| بانک سؤال و اعتبار علمی (`content/questions/`, `content/explanations/`, `content/exam-key-evidence/`, `scripts/audit/`) | `question-source-research`, `answer-adjudication`, `explanation-authoring`, `question-content-quality-control` | شواهد S0-S5، داوری کلید، توضیح هفت‌بخشی و کنترل کیفیت |
+| پایپ‌لاین چهارمرحله‌ای محتوا (`skills/`, `content/schemas/`) | `exam-knowledge-flashcard-architect`, `question-explanation-architect`, `scientific-storytelling-architect`, `persian-multivoice-audio-producer` | از جذب آزمون تا داستان و صدای چندگوینده |
+| بک‌اند Rust/Axum و دیتابیس (`backend/src/`, `backend/migrations/`) | `rust-engineer`, `api-designer`, `postgres-pro`, `database-optimizer`, `sql-pro`, `security-reviewer`, `sre-engineer` (کتابخانهٔ سیستم) | طراحی API، پرس‌وجو و مهاجرت PostgreSQL، امنیت و پایداری سرویس |
+| تست و تحویل (`src/tests/`, `apps/*/tests/`, `backend/src/`, `scripts/qa/`) | `test-master`, `playwright-expert`, `polish` (کتابخانهٔ سیستم و مخزن) | تست واحد و E2E، بازبینی و ساده‌سازی پیش از PR |
+| اسکریپت‌های OCR و پایتون (`tools/exam-import/`, `scripts/exams/*.py`) | `python-pro`, `managing-python-dependencies` | ورود دفترچه‌ها و پردازش دسته‌ای |
+
+> مهارت‌های سیستم از کتابخانهٔ عمومی `~/.gemini/config/skills/` خوانده می‌شوند و در مخزن کپی نمی‌شوند. قواعد فارسی و هر تغییر متن، پیش از تحویل با `fa_lint.py --check` و `rtl_output.py --check` بررسی می‌شود.
 
 ## 🧭 ستارهٔ قطبی و راهبرد محصول
 
@@ -1061,6 +1081,7 @@ git push -u origin feat/short-description
 | [گزارش E2E](docs/archive/reports/E2E_TEST_REPORT.md) | شواهد تست انتها‌به‌انتها |
 | [گزارش Engine Parity](docs/archive/reports/ENGINE_PARITY_REPORT.md) | مقایسهٔ سناریوهای موتور |
 | [اعتبارسنجی محتوای علمی](docs/archive/reports/SCIENTIFIC_CONTENT_VALIDATION.md) | روش و وضعیت بررسی محتوای علمی |
+| [نقشهٔ مهارت‌های عامل پروژه](.agents/skills/README.md) | فهرست کامل اسکیل‌های مخزن و سیستم و جدول اینکه هر مهارت در کدام بخش پروژه استفاده می‌شود |
 | [فهرست جامع مستندات](docs/README.md) | نقشهٔ پوشه‌های فعال و آرشیو مستندات پروژه |
 | [نقشهٔ اجرایی ممیزی درس‌ها v2.0](docs/ael-content/COURSE_AUDIT_ROADMAP.md) | چرخهٔ ۱۲مرحله‌ای ممیزی هر درس، معیارهای پذیرش و فاز ممیزی دفترچه‌ها |
 | [دفتر پیگیری ممیزی درس‌ها](docs/ael-content/COURSE_AUDIT_LEDGER.json) | وضعیت زندهٔ هر درس (ترتیب، درس فعال، شواهد، PR و CI) — با هر «ادامه بده» یک درس |
