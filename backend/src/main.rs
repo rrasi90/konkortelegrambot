@@ -1,5 +1,6 @@
 mod admin;
 mod auth;
+mod cache;
 mod common;
 mod config;
 mod database;
@@ -9,6 +10,7 @@ mod fsrs;
 mod importer;
 mod practice_keys;
 mod questions;
+mod ratelimit;
 mod reminders;
 mod reports;
 mod selections;
@@ -16,12 +18,12 @@ mod telegram;
 mod users;
 
 use axum::{
+    Json, Router,
     extract::{Request, State},
-    http::{header, StatusCode},
+    http::{StatusCode, header},
     middleware::{self, Next},
     response::{IntoResponse, Response},
     routing::{get, post, put},
-    Json, Router,
 };
 use serde_json::json;
 use sqlx::PgPool;
@@ -41,7 +43,10 @@ pub struct AppState {
     pub pool: PgPool,
     pub http: reqwest::Client,
     pub telegram: Arc<telegram::TelegramSender>,
-    pub(crate) client_keys: Arc<practice_keys::ClientKeyMap>,
+    pub(crate) client_keys: Arc<practice_keys::ClientKeyStore>,
+    pub cache: Arc<cache::ResponseCache>,
+    pub auth_limiter: Arc<ratelimit::RateLimiter>,
+    pub write_limiter: Arc<ratelimit::RateLimiter>,
 }
 
 /// Never let the SPA fallback answer for a missing `/assets/*` file with
@@ -49,7 +54,7 @@ pub struct AppState {
 /// and keep the app broken after a deploy.
 async fn guard_missing_assets(req: Request, next: Next) -> Response {
     let path = req.uri().path().to_string();
-    let response = next.run(req).await;
+    let mut response = next.run(req).await;
     if path.starts_with("/assets/") {
         let is_html = response
             .headers()
@@ -67,6 +72,28 @@ async fn guard_missing_assets(req: Request, next: Next) -> Response {
                 "Not Found",
             )
                 .into_response();
+        }
+    }
+
+    // Static Mini App assets: hashed bundles are immutable and safe to cache
+    // for a year; HTML entry points must always revalidate so a new deploy is
+    // picked up immediately. API responses manage their own headers.
+    if !path.starts_with("/api/") && response.status() == StatusCode::OK {
+        let cache_control = if path.starts_with("/assets/") {
+            "public, max-age=31536000, immutable"
+        } else if path == "/"
+            || path.ends_with(".html")
+            || path == "/sw.js"
+            || path == "/manifest.webmanifest"
+        {
+            "no-cache"
+        } else {
+            "public, max-age=3600"
+        };
+        if !response.headers().contains_key(header::CACHE_CONTROL)
+            && let Ok(value) = header::HeaderValue::from_str(cache_control)
+        {
+            response.headers_mut().insert(header::CACHE_CONTROL, value);
         }
     }
     response
@@ -171,6 +198,15 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         http,
         telegram,
         client_keys,
+        cache: Arc::new(cache::ResponseCache::new(Duration::from_secs(300))),
+        auth_limiter: Arc::new(ratelimit::RateLimiter::new(
+            cfg.rate_limit_auth_per_min,
+            Duration::from_secs(60),
+        )),
+        write_limiter: Arc::new(ratelimit::RateLimiter::new(
+            cfg.rate_limit_write_per_min,
+            Duration::from_secs(60),
+        )),
     });
 
     let api = Router::new()
@@ -209,12 +245,18 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
             "/api/practice/attempts",
             post(questions::create_practice_attempts),
         )
-        .route("/api/practice/answer", post(questions::submit_practice_answer))
+        .route(
+            "/api/practice/answer",
+            post(questions::submit_practice_answer),
+        )
         .route("/api/exams", post(exams::create_exam))
         .route("/api/exams/{id}", get(exams::get_exam))
         .route("/api/exams/{id}/submit", post(exams::submit_exam))
         .route("/api/flashcards", get(flashcards::list_flashcards))
-        .route("/api/flashcards/{id}/review", post(flashcards::review_flashcard))
+        .route(
+            "/api/flashcards/{id}/review",
+            post(flashcards::review_flashcard),
+        )
         .route("/api/reports", post(reports::create_report))
         .route("/api/feedback", post(reports::create_feedback))
         .route(
@@ -256,7 +298,11 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
             "/api/admin/telegram/webhook/set",
             post(admin::set_telegram_webhook),
         )
-        .with_state(state.clone());
+        .with_state(state.clone())
+        .layer(middleware::from_fn_with_state(
+            state.clone(),
+            ratelimit::rate_limit_middleware,
+        ));
 
     let app = if has_static {
         let serve_dir = ServeDir::new(&static_dir).fallback(ServeFile::new(index_file));
@@ -285,23 +331,54 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
     let import_state = state.clone();
     tokio::spawn(async move {
         match importer::import_if_needed(&import_state.pool, &repo_root).await {
-            Ok(summary) if !summary.skipped => tracing::info!(
-                levels = summary.levels,
-                subjects = summary.subjects,
-                majors = summary.majors,
-                major_subjects = summary.major_subjects,
-                arshad = summary.arshad_imported,
-                arshad_corrupt_skipped = summary.arshad_corrupt_skipped,
-                phd = summary.phd_imported,
-                phd_corrupt_skipped = summary.phd_corrupt_skipped,
-                flashcards = summary.flashcards_imported,
-                flashcards_skipped = summary.flashcards_skipped,
-                "bootstrap content import completed"
-            ),
+            Ok(summary) if !summary.skipped => {
+                import_state.cache.invalidate_all();
+                tracing::info!(
+                    levels = summary.levels,
+                    subjects = summary.subjects,
+                    majors = summary.majors,
+                    major_subjects = summary.major_subjects,
+                    arshad = summary.arshad_imported,
+                    arshad_corrupt_skipped = summary.arshad_corrupt_skipped,
+                    phd = summary.phd_imported,
+                    phd_corrupt_skipped = summary.phd_corrupt_skipped,
+                    flashcards = summary.flashcards_imported,
+                    flashcards_skipped = summary.flashcards_skipped,
+                    "bootstrap content import completed"
+                );
+            }
             Ok(_) => tracing::info!("content already imported; skipping bootstrap import"),
             Err(err) => {
                 tracing::error!(error = %err, "bootstrap content import failed");
             }
+        }
+    });
+
+    // Hourly housekeeping: expire stale practice attempt tickets and drop
+    // stale cache/limiter entries so memory stays bounded over long uptimes.
+    let cleanup_state = state.clone();
+    tokio::spawn(async move {
+        let mut ticker = tokio::time::interval(Duration::from_secs(3600));
+        ticker.tick().await; // first tick fires immediately; skip it
+        loop {
+            ticker.tick().await;
+            match sqlx::query("DELETE FROM practice_attempts WHERE expires_at < NOW()")
+                .execute(&cleanup_state.pool)
+                .await
+            {
+                Ok(result) => {
+                    if result.rows_affected() > 0 {
+                        tracing::info!(
+                            deleted = result.rows_affected(),
+                            "expired practice attempts cleaned"
+                        );
+                    }
+                }
+                Err(err) => tracing::warn!(error = %err, "practice attempt cleanup failed"),
+            }
+            cleanup_state.cache.cleanup();
+            cleanup_state.auth_limiter.cleanup();
+            cleanup_state.write_limiter.cleanup();
         }
     });
 

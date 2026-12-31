@@ -57,8 +57,8 @@ pub fn verify_telegram_init_data(
         }
     }
 
-    let received_hash = received_hash
-        .ok_or_else(|| AppError::Unauthorized("امضای initData یافت نشد".into()))?;
+    let received_hash =
+        received_hash.ok_or_else(|| AppError::Unauthorized("امضای initData یافت نشد".into()))?;
 
     let auth_date: i64 = pairs
         .get("auth_date")
@@ -129,8 +129,7 @@ fn percent_decode(input: &str) -> Result<String, AppError> {
 }
 
 pub fn issue_session_token(claims: &SessionClaims, secret: &str) -> Result<String, AppError> {
-    let payload_json = serde_json::to_vec(claims)
-        .map_err(|e| AppError::Internal(e.to_string()))?;
+    let payload_json = serde_json::to_vec(claims).map_err(|e| AppError::Internal(e.to_string()))?;
     let payload_hex = hex::encode(payload_json);
     let sig = sign_hex(&payload_hex, secret)?;
     Ok(format!("{payload_hex}.{sig}"))
@@ -154,7 +153,10 @@ pub fn verify_session_token(token: &str, secret: &str) -> Result<SessionClaims, 
     Ok(claims)
 }
 
-pub fn extract_session_from_headers(headers: &HeaderMap, secret: &str) -> Result<SessionClaims, AppError> {
+pub fn extract_session_from_headers(
+    headers: &HeaderMap,
+    secret: &str,
+) -> Result<SessionClaims, AppError> {
     let auth = headers
         .get("authorization")
         .and_then(|v| v.to_str().ok())

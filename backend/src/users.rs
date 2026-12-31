@@ -1,18 +1,16 @@
-use axum::{
-    extract::State,
-    http::HeaderMap,
-    Json,
-};
+use axum::{Json, extract::State, http::HeaderMap};
 use chrono::Utc;
 use serde::{Deserialize, Serialize};
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use std::sync::Arc;
 use uuid::Uuid;
 
 use crate::{
-    auth::{extract_session_from_headers, issue_session_token, verify_telegram_init_data, SessionClaims},
-    common::AppError,
     AppState,
+    auth::{
+        SessionClaims, extract_session_from_headers, issue_session_token, verify_telegram_init_data,
+    },
+    common::AppError,
 };
 
 #[derive(Debug, Deserialize)]
@@ -99,6 +97,7 @@ pub async fn auth_telegram(
 #[derive(Debug, Deserialize)]
 pub struct TelegramDemoRequest {
     #[serde(rename = "deviceLabel")]
+    #[allow(dead_code)]
     pub device_label: Option<String>,
 }
 
@@ -232,6 +231,14 @@ pub async fn update_subjects(
     Json(payload): Json<UpdateSubjectsRequest>,
 ) -> Result<Json<Value>, AppError> {
     let session = extract_session_from_headers(&headers, &state.config.session_secret)?;
+    let subject_ids: Vec<String> = payload
+        .subject_ids
+        .iter()
+        .take(50)
+        .map(|sid| sid.trim().to_string())
+        .filter(|sid| !sid.is_empty())
+        .collect();
+
     let mut tx = state.pool.begin().await?;
 
     sqlx::query("DELETE FROM user_subjects WHERE user_id = $1")
@@ -239,31 +246,30 @@ pub async fn update_subjects(
         .execute(&mut *tx)
         .await?;
 
-    for sid in payload.subject_ids.iter().take(50) {
-        let trimmed = sid.trim();
-        if !trimmed.is_empty() {
-            sqlx::query(
-                r#"
-                INSERT INTO user_subjects (user_id, subject_id)
-                SELECT $1, id FROM subjects WHERE id = $2
-                ON CONFLICT DO NOTHING
-                "#,
-            )
-            .bind(session.uid)
-            .bind(trimmed)
-            .execute(&mut *tx)
-            .await?;
-        }
+    if !subject_ids.is_empty() {
+        sqlx::query(
+            r#"
+            INSERT INTO user_subjects (user_id, subject_id)
+            SELECT $1, s.id
+            FROM unnest($2::text[]) AS t(subject_id)
+            JOIN subjects s ON s.id = t.subject_id
+            ON CONFLICT DO NOTHING
+            "#,
+        )
+        .bind(session.uid)
+        .bind(subject_ids.as_slice())
+        .execute(&mut *tx)
+        .await?;
     }
-
-    tx.commit().await?;
 
     let saved: Vec<String> = sqlx::query_scalar(
         "SELECT subject_id FROM user_subjects WHERE user_id = $1 ORDER BY subject_id",
     )
     .bind(session.uid)
-    .fetch_all(&state.pool)
+    .fetch_all(&mut *tx)
     .await?;
+
+    tx.commit().await?;
 
     Ok(Json(json!({ "ok": true, "selectedSubjects": saved })))
 }

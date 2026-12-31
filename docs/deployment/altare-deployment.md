@@ -5,11 +5,21 @@
 ## محدودهٔ سهمیهٔ رایگان
 
 - محیط اجرای بومی: <bdi>Rust Runtime (Latest)</bdi> بدون نیاز به <bdi>Docker</bdi>
-- پایگاه داده: <bdi>Altare Managed PostgreSQL 17</bdi> با ۱ دیتابیس، ۲۵۶ مگابایت حافظه، ۱ گیگابایت دیسک، اتصال اجباری <bdi>TLS</bdi> و پشتیبان شبانهٔ ۳ روزه
+- پایگاه داده: <bdi>Altare Managed PostgreSQL ۱۷</bdi> با ۱ دیتابیس، ۲۵۶ مگابایت حافظه، ۱ گیگابایت دیسک، اتصال اجباری <bdi>TLS</bdi> و پشتیبان شبانهٔ ۳ روزه
 - نام پیشنهادی سرویس: <bdi>`konkor-management`</bdi>
 - مسیر بررسی سلامت: <bdi>`/health`</bdi> و <bdi>`/ready`</bdi>
 
 هیچ نیازی به ارتقای پلن، خرید منابع اضافه، <bdi>Bolt</bdi> یا دامنهٔ خارجی نیست.
+
+## بسته‌بندی و فایل‌های لازم
+
+در مخزن هیچ <bdi>Dockerfile</bdi> یا پیکربندی بسته‌بندی مخصوص <bdi>Altare</bdi> وجود ندارد؛ اگر محیط اجرای <bdi>Altare</bdi> بستهٔ کامل مخزن را نمی‌پذیرد یا فقط فایل‌های لازم را می‌خواهد، این مجموعه کافی است:
+
+- پوشهٔ <bdi>`backend/`</bdi> به‌طور کامل: <bdi>`Cargo.toml`</bdi>، <bdi>`Cargo.lock`</bdi>، <bdi>`src/`</bdi> و <bdi>`migrations/`</bdi>
+- فایل‌های محتوایی که ایمپورتر می‌خواند: <bdi>`content/questions/bank-official_traced_arshad.json`</bdi>، <bdi>`content/questions/bank-official_traced_phd.json`</bdi>، <bdi>`content/flashcards-bank.json`</bdi> و داده‌های کاتالوگ
+- خروجی بیلد مینی‌اپ در <bdi>`apps/miniapp/`</bdi>
+
+فایل‌های <bdi>`tools/`</bdi>، <bdi>`docs/`</bdi>، <bdi>`content/exam-import-staging/`</bdi>، آرشیوهای <bdi>OCR</bdi>، <bdi>PDF</bdi>ها، اسکریپت‌های محلی و پوشه‌های کاری موقت برای اجرای سرور لازم نیستند و نباید در بستهٔ استقرار باشند. بیلد <bdi>Rust</bdi> به کامپایلر و لینکر <bdi>C</bdi> (برای وابستگی‌هایی مثل <bdi>`ring`</bdi>) نیاز دارد؛ روی ویندوز می‌توان از <bdi>`w64devkit`</bdi> یا <bdi>MSVC Build Tools</bdi> استفاده کرد. پیش از هر استقرار تولیدی، <bdi>`npm run check:production`</bdi> باید با موفقیت اجرا شود و پس از استقرار، مهاجرت‌های جدید از جمله <bdi>`0005_drop_search_text_norm.sql`</bdi> باید در پایگاه دادهٔ تولیدی ثبت شده باشند.
 
 ## پیش‌نیازها
 
@@ -32,10 +42,13 @@
 | <bdi>`ADMIN_TELEGRAM_IDS`</bdi> | شناسهٔ عددی تلگرام ادمین‌های اضافه، جداشده با ویرگول | اختیاری؛ شناسهٔ مالک <bdi>`345648482`</bdi> همیشه مجاز است |
 | <bdi>`ADMIN_TELEGRAM_USERNAMES`</bdi> | نام‌های کاربری ادمین‌های اضافه، جداشده با ویرگول | اختیاری؛ پیش‌فرض <bdi>`Rera101`</bdi> |
 | <bdi>`ADMIN_API_TOKEN`</bdi> | توکن حداقل ۱۶ نویسه‌ای برای هدر <bdi>`x-admin-token`</bdi> | اختیاری |
+| <bdi>`DB_MAX_CONNECTIONS`</bdi> | بیشینهٔ اتصال‌های استخر <bdi>PostgreSQL</bdi> (پیش‌فرض <bdi>`8`</bdi>، بازهٔ مجاز <bdi>`2`</bdi> تا <bdi>`24`</bdi>) | اختیاری |
+| <bdi>`RATE_LIMIT_AUTH_PER_MIN`</bdi> | سقف درخواست‌های احراز هویت برای هر <bdi>IP</bdi> در دقیقه (پیش‌فرض <bdi>`60`</bdi>) | اختیاری |
+| <bdi>`RATE_LIMIT_WRITE_PER_MIN`</bdi> | سقف درخواست‌های نوشتن برای هر کاربر در دقیقه (پیش‌فرض <bdi>`300`</bdi>) | اختیاری |
 
 ## مراحل استقرار
 
-۱. در پنل <bdi>Altare</bdi> یک پایگاه دادهٔ <bdi>Managed PostgreSQL 17</bdi> بسازید و مقدار <bdi>`DATABASE_URL`</bdi> را دریافت کنید.
+۱. در پنل <bdi>Altare</bdi> یک پایگاه دادهٔ <bdi>Managed PostgreSQL ۱۷</bdi> بسازید و مقدار <bdi>`DATABASE_URL`</bdi> را دریافت کنید.
 ۲. یک اپ با نام <bdi>`konkor-management`</bdi> و محیط اجرای <bdi>Rust</bdi> ایجاد کنید و آن را به شاخهٔ تأییدشده متصل کنید.
 ۳. متغیرهای محیطی جدول بالا را در بخش <bdi>Secrets</bdi> اپ ثبت کنید. هیچ توکن یا کلیدی نباید در کد یا مخزن <bdi>Git</bdi> قرار بگیرد.
 ۴. فرمان بیلد و اجرا را طوری تنظیم کنید که فایل‌های <bdi>`backend/`</bdi> کامپایل شوند و باینری <bdi>`konkor-backend`</bdi> روی <bdi>`0.0.0.0:$PORT`</bdi> گوش دهد.
