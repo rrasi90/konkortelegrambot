@@ -1,23 +1,23 @@
 {
   "schema": "ael.flashcard-quality-report.v1",
-  "generatedAt": "2026-12-20T00:49:22.471Z",
+  "generatedAt": "2027-01-01T19:50:52.532Z",
   "deckStats": {
     "authored": 75,
     "ankiUsable": 427,
     "ankiRaw": 873,
     "quarantinedImages": 443,
     "quarantinedIncomplete": 3,
-    "rewritten": 50
+    "rewritten": 215
   },
   "totals": {
-    "builtInActive": 502,
+    "builtInActive": 603,
     "unmappedSubject": 8,
     "ambiguousBus": 28,
-    "shortTermFront": 137,
-    "longBackSplitCandidate": 56,
-    "multiConceptCandidate": 41,
+    "shortTermFront": 0,
+    "longBackSplitCandidate": 0,
+    "multiConceptCandidate": 40,
     "ocrCorruption": 0,
-    "needsRewrite": 206,
+    "needsRewrite": 40,
     "byCourse": {
       "mb": 14,
       "sm": 95,
@@ -31,7 +31,10 @@
       "rm": 6,
       "hr": 2,
       "lang": 4,
-      "bus": 28
+      "bus": 28,
+      "tourism_research_methods": 32,
+      "tourism_policy": 39,
+      "tourism_planning_management": 30
     },
     "byResolvedSubject": {
       "management_theories": 116,
@@ -40,17 +43,19 @@
       "or_production": 6,
       "unmapped": 8,
       "financial_management": 4,
-      "research_methodology": 6,
+      "research_methodology": 38,
       "english": 4,
       "economics": 23,
-      "islamic": 5
+      "islamic": 5,
+      "tourism_policy": 39,
+      "tourism_planning_management": 30
     },
     "byType": {
       "comparison": 17,
-      "term": 420,
-      "concept": 6,
+      "term": 290,
+      "concept": 40,
       "formula": 6,
-      "question": 53
+      "question": 250
     }
   },
   "items": [
@@ -130,10 +135,9 @@
       "resolvedSubject": "management_theories",
       "type": "term",
       "frontWords": 14,
-      "backLength": 306,
+      "backLength": 213,
       "source": "Barney (1991)؛ منابع آموزشی VRIO",
       "issues": [
-        "long_back_split_candidate",
         "multi_concept_candidate"
       ],
       "needsRewrite": true
@@ -216,10 +220,9 @@
       "resolvedSubject": "math_stats",
       "type": "question",
       "frontWords": 14,
-      "backLength": 274,
+      "backLength": 185,
       "source": "فیلد؛ آذر-مؤمنی",
       "issues": [
-        "long_back_split_candidate",
         "multi_concept_candidate"
       ],
       "needsRewrite": true
@@ -327,11 +330,10 @@
       "resolvedSubject": null,
       "type": "term",
       "frontWords": 14,
-      "backLength": 262,
+      "backLength": 218,
       "source": "اورایلی و تاشمن ۲۰۰۴",
       "issues": [
         "unmapped_subject",
-        "long_back_split_candidate",
         "multi_concept_candidate"
       ],
       "needsRewrite": true
@@ -391,13 +393,12 @@
       "resolvedSubject": null,
       "type": "term",
       "frontWords": 8,
-      "backLength": 268,
+      "backLength": 186,
       "source": "Nonaka & Takeuchi (1995)",
       "issues": [
-        "unmapped_subject",
-        "long_back_split_candidate"
+        "unmapped_subject"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "fc-fin-001",
@@ -442,10 +443,9 @@
       "resolvedSubject": "research_methodology",
       "type": "concept",
       "frontWords": 18,
-      "backLength": 277,
+      "backLength": 231,
       "source": "حافظ‌نیا؛ هومن",
       "issues": [
-        "long_back_split_candidate",
         "multi_concept_candidate"
       ],
       "needsRewrite": true
@@ -469,13 +469,10 @@
       "resolvedSubject": "management_theories",
       "type": "term",
       "frontWords": 10,
-      "backLength": 262,
+      "backLength": 155,
       "source": "Bass & Avolio (1993/1994)؛ Robbins & Judge",
-      "issues": [
-        "long_back_split_candidate",
-        "multi_concept_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "fc-hr-002",
@@ -632,12 +629,10 @@
       "resolvedSubject": "management_theories",
       "type": "term",
       "frontWords": 5,
-      "backLength": 299,
+      "backLength": 205,
       "source": "Mintzberg (1980), Structure in 5s, Management Science, 26(3), 322–341",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "fc-mb-014",
@@ -678,12 +673,10 @@
       "resolvedSubject": "management_theories",
       "type": "term",
       "frontWords": 8,
-      "backLength": 298,
+      "backLength": 204,
       "source": "فرد دیوید",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "fc-sm-008",
@@ -922,10 +915,9 @@
       "resolvedSubject": "research_methodology",
       "type": "term",
       "frontWords": 13,
-      "backLength": 261,
+      "backLength": 230,
       "source": "Hair et al.",
       "issues": [
-        "long_back_split_candidate",
         "multi_concept_candidate"
       ],
       "needsRewrite": true
@@ -962,6 +954,1121 @@
       "frontWords": 9,
       "backLength": 216,
       "source": "متون حکمروایی",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc.phd2170.c1.t01.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 105,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t01.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 12,
+      "backLength": 98,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t01.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 17,
+      "backLength": 91,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t02.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 95,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t04.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 85,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t05.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 63,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t05.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 53,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t05.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 11,
+      "backLength": 93,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t06.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 109,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t06.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 123,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t08.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 106,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t09.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 99,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t09.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 124,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t10.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 12,
+      "backLength": 114,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t10.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 76,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t01.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 97,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t02.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 74,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t02.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 78,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t02.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 88,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t03.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 107,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t04.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 102,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t04.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 96,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t04.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 95,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t05.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 92,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t06.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 5,
+      "backLength": 98,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t06.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 145,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t07.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 106,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t08.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 101,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t09.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 94,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t10.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 110,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t11.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 108,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t12.a",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 127,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t01.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 4,
+      "backLength": 116,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t01.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 112,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t02.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 107,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t02.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 129,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t03.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 107,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t03.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 7,
+      "backLength": 112,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t04.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 117,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t04.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 108,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t05.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 104,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t06.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 112,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t06.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 110,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t07.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 100,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t08.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 85,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t09.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 86,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t10.a",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 9,
+      "backLength": 99,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t10.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 11,
+      "backLength": 108,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t01.d",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 13,
+      "backLength": 171,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t02.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 11,
+      "backLength": 149,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t02.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 157,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t03.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 6,
+      "backLength": 113,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t03.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 17,
+      "backLength": 159,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t03.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 12,
+      "backLength": 167,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t04.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 10,
+      "backLength": 103,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t04.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 130,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t05.d",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 147,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t06.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 103,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t07.a",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 118,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t07.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 150,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t07.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 148,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t08.b",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 12,
+      "backLength": 121,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t08.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 12,
+      "backLength": 121,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t09.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 131,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c1.t10.c",
+      "courseId": "tourism_research_methods",
+      "resolvedSubject": "research_methodology",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 130,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t01.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 10,
+      "backLength": 142,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t01.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 145,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t02.d",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 7,
+      "backLength": 149,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t02.e",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 119,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t03.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 130,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t03.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 124,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t04.d",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 149,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t05.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 11,
+      "backLength": 102,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t05.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 121,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t06.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 156,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t07.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 13,
+      "backLength": 116,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t07.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 14,
+      "backLength": 122,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t08.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 134,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t08.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 117,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t09.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 157,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t09.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 137,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t10.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 11,
+      "backLength": 150,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t10.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 13,
+      "backLength": 156,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t11.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 129,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t11.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 175,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t12.b",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "term",
+      "frontWords": 8,
+      "backLength": 138,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c2.t12.c",
+      "courseId": "tourism_policy",
+      "resolvedSubject": "tourism_policy",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 177,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t01.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 123,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t02.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 10,
+      "backLength": 141,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t03.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 12,
+      "backLength": 168,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t04.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 146,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t05.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "term",
+      "frontWords": 7,
+      "backLength": 163,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t05.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 12,
+      "backLength": 161,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [
+        "multi_concept_candidate"
+      ],
+      "needsRewrite": true
+    },
+    {
+      "id": "fc.phd2170.c3.t06.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 139,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t07.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 8,
+      "backLength": 133,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t07.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 10,
+      "backLength": 154,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t08.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 130,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t08.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 133,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t09.b",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "concept",
+      "frontWords": 9,
+      "backLength": 175,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t09.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 14,
+      "backLength": 143,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
+      "issues": [],
+      "needsRewrite": false
+    },
+    {
+      "id": "fc.phd2170.c3.t10.c",
+      "courseId": "tourism_planning_management",
+      "resolvedSubject": "tourism_planning_management",
+      "type": "question",
+      "frontWords": 13,
+      "backLength": 167,
+      "source": "درس‌نامهٔ آزمون دکتری مدیریت گردشگری (کد ۲۱۷۰)",
       "issues": [
         "multi_concept_candidate"
       ],
@@ -1540,12 +2647,10 @@
       "resolvedSubject": "marketing",
       "type": "question",
       "frontWords": 7,
-      "backLength": 326,
+      "backLength": 185,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_56",
@@ -1562,27 +2667,23 @@
       "id": "anki.anki_marketing_57",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 132,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_58",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 6,
-      "backLength": 295,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 207,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_59",
@@ -1643,14 +2744,12 @@
       "id": "anki.anki_marketing_64",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 70,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_65",
@@ -1678,27 +2777,23 @@
       "id": "anki.anki_marketing_67",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 67,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_68",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 200,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_69",
@@ -1737,53 +2832,45 @@
       "id": "anki.anki_marketing_72",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 129,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_73",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 66,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_74",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 180,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_75",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 62,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_76",
@@ -1800,14 +2887,12 @@
       "id": "anki.anki_marketing_77",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 80,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_78",
@@ -1824,27 +2909,23 @@
       "id": "anki.anki_marketing_79",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 116,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_80",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 109,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_81",
@@ -1861,14 +2942,12 @@
       "id": "anki.anki_marketing_82",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 91,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_83",
@@ -1896,66 +2975,56 @@
       "id": "anki.anki_marketing_85",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 134,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_86",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 51,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_87",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 171,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_88",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 118,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_89",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 150,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_90",
@@ -1994,40 +3063,34 @@
       "id": "anki.anki_marketing_93",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 96,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_94",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 126,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_95",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 116,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_96",
@@ -2187,40 +3250,34 @@
       "id": "anki.anki_marketing_114",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 126,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_115",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 31,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_116",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 25,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_117",
@@ -2248,27 +3305,23 @@
       "id": "anki.anki_marketing_119",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 9,
       "backLength": 64,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_120",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 11,
       "backLength": 97,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_121",
@@ -2307,54 +3360,45 @@
       "id": "anki.anki_marketing_125",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 149,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_126",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 155,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_127",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 168,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_130",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 304,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 193,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_132",
@@ -2426,14 +3470,12 @@
       "id": "anki.anki_marketing_138",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 53,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_139",
@@ -2450,14 +3492,12 @@
       "id": "anki.anki_marketing_140",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 49,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_141",
@@ -2496,14 +3536,12 @@
       "id": "anki.anki_marketing_144",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 235,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_145",
@@ -2520,40 +3558,34 @@
       "id": "anki.anki_marketing_146",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 126,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_147",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 43,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_148",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 98,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_149",
@@ -2570,14 +3602,12 @@
       "id": "anki.anki_marketing_150",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 91,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_151",
@@ -2693,53 +3723,45 @@
       "id": "anki.anki_marketing_162",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 9,
       "backLength": 142,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_163",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 118,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_164",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 168,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_165",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 66,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_166",
@@ -2767,14 +3789,12 @@
       "id": "anki.anki_marketing_168",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 147,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_169",
@@ -2824,27 +3844,23 @@
       "id": "anki.anki_marketing_173",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 150,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_174",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 117,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_175",
@@ -2894,27 +3910,23 @@
       "id": "anki.anki_marketing_180",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 100,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_181",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 63,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_183",
@@ -2931,15 +3943,12 @@
       "id": "anki.anki_marketing_184",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 268,
+      "type": "question",
+      "frontWords": 11,
+      "backLength": 193,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_185",
@@ -2967,27 +3976,23 @@
       "id": "anki.anki_marketing_187",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 69,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_188",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 108,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_189",
@@ -3026,14 +4031,12 @@
       "id": "anki.anki_marketing_192",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 128,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_194",
@@ -3083,93 +4086,78 @@
       "id": "anki.anki_marketing_198",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 146,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_199",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
+      "type": "question",
       "frontWords": 8,
-      "backLength": 317,
+      "backLength": 226,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_200",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 6,
-      "backLength": 358,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 209,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_201",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 9,
-      "backLength": 309,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 202,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_202",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 127,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_203",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
-      "backLength": 266,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 177,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_204",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 98,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_205",
@@ -3186,27 +4174,23 @@
       "id": "anki.anki_marketing_206",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 86,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_207",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 84,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_208",
@@ -3223,27 +4207,23 @@
       "id": "anki.anki_marketing_209",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 47,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_210",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 31,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_211",
@@ -3260,15 +4240,12 @@
       "id": "anki.anki_marketing_212",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 482,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 162,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_214",
@@ -3296,14 +4273,12 @@
       "id": "anki.anki_marketing_216",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 77,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_217",
@@ -3320,14 +4295,12 @@
       "id": "anki.anki_marketing_218",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 11,
-      "backLength": 465,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 243,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_219",
@@ -3344,132 +4317,111 @@
       "id": "anki.anki_marketing_220",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 108,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_221",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 115,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_222",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 4,
-      "backLength": 282,
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 174,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_223",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 316,
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 202,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_224",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 237,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_225",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 234,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_226",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 125,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_227",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 158,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_228",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
-      "backLength": 343,
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 191,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_229",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 257,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_230",
@@ -3486,14 +4438,12 @@
       "id": "anki.anki_marketing_231",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 123,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_232",
@@ -3510,15 +4460,12 @@
       "id": "anki.anki_marketing_233",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 287,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 154,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_236",
@@ -3557,14 +4504,12 @@
       "id": "anki.anki_marketing_239",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 156,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_240",
@@ -3713,14 +4658,12 @@
       "id": "anki.anki_marketing_254",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 216,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_255",
@@ -3781,40 +4724,34 @@
       "id": "anki.anki_marketing_260",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 99,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_262",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 138,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_263",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 82,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_264",
@@ -3864,14 +4801,12 @@
       "id": "anki.anki_marketing_268",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 153,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_269",
@@ -3888,14 +4823,12 @@
       "id": "anki.anki_marketing_270",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 94,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_271",
@@ -3923,12 +4856,12 @@
       "id": "anki.anki_marketing_273",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 178,
       "source": "ورودی انکی: marketing",
       "issues": [
-        "short_term_front"
+        "multi_concept_candidate"
       ],
       "needsRewrite": true
     },
@@ -3958,27 +4891,23 @@
       "id": "anki.anki_marketing_276",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 6,
-      "backLength": 267,
+      "type": "question",
+      "frontWords": 10,
+      "backLength": 148,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_278",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 410,
+      "type": "question",
+      "frontWords": 10,
+      "backLength": 185,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_280",
@@ -3995,14 +4924,12 @@
       "id": "anki.anki_marketing_281",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 110,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_282",
@@ -4030,14 +4957,12 @@
       "id": "anki.anki_marketing_284",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
+      "type": "question",
       "frontWords": 7,
-      "backLength": 344,
+      "backLength": 198,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_285",
@@ -4076,27 +5001,23 @@
       "id": "anki.anki_marketing_288",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
+      "type": "question",
       "frontWords": 3,
-      "backLength": 327,
+      "backLength": 149,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_289",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 9,
       "backLength": 139,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_290",
@@ -4135,14 +5056,12 @@
       "id": "anki.anki_marketing_293",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 205,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_294",
@@ -4159,27 +5078,23 @@
       "id": "anki.anki_marketing_295",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 186,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_296",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 221,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_297",
@@ -4196,14 +5111,12 @@
       "id": "anki.anki_marketing_298",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
+      "type": "question",
       "frontWords": 5,
-      "backLength": 360,
+      "backLength": 204,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_299",
@@ -4242,14 +5155,12 @@
       "id": "anki.anki_marketing_303",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 8,
-      "backLength": 310,
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 170,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_304",
@@ -4277,29 +5188,23 @@
       "id": "anki.anki_marketing_306",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 9,
-      "backLength": 287,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 184,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate",
-        "multi_concept_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_307",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 463,
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 184,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_308",
@@ -4351,14 +5256,12 @@
       "id": "anki.anki_marketing_312",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 486,
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 245,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_315",
@@ -4386,15 +5289,12 @@
       "id": "anki.anki_marketing_317",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 299,
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 218,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_318",
@@ -4411,14 +5311,12 @@
       "id": "anki.anki_marketing_319",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 120,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_320",
@@ -4435,53 +5333,45 @@
       "id": "anki.anki_marketing_321",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 114,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_322",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 149,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_323",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 149,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_324",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 117,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_326",
@@ -4498,28 +5388,23 @@
       "id": "anki.anki_marketing_327",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 395,
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 259,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_328",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 91,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_329",
@@ -4547,14 +5432,12 @@
       "id": "anki.anki_marketing_331",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 112,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_332",
@@ -4604,53 +5487,45 @@
       "id": "anki.anki_marketing_337",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 184,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_338",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 239,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_339",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 63,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_340",
       "courseId": "mkt",
       "resolvedSubject": "marketing",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 255,
       "source": "ورودی انکی: marketing",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_marketing_341",
@@ -4691,57 +5566,53 @@
       "id": "anki.anki_economics_micro_594",
       "courseId": "bus",
       "resolvedSubject": "economics",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 63,
       "source": "ورودی انکی: economics",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_economics_micro_595",
       "courseId": "bus",
       "resolvedSubject": "economics",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 72,
       "source": "ورودی انکی: economics",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_economics_micro_596",
       "courseId": "bus",
       "resolvedSubject": "economics",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 88,
       "source": "ورودی انکی: economics",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_economics_micro_597",
       "courseId": "bus",
       "resolvedSubject": "economics",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 79,
       "source": "ورودی انکی: economics",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_economics_micro_599",
@@ -4773,15 +5644,14 @@
       "id": "anki.anki_economics_micro_601",
       "courseId": "bus",
       "resolvedSubject": "economics",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 104,
       "source": "ورودی انکی: economics",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_economics_micro_615",
@@ -4813,15 +5683,14 @@
       "id": "anki.anki_economics_micro_617",
       "courseId": "bus",
       "resolvedSubject": "economics",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 34,
       "source": "ورودی انکی: economics",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_economics_micro_618",
@@ -4879,15 +5748,14 @@
       "id": "anki.anki_economics_micro_624",
       "courseId": "bus",
       "resolvedSubject": "economics",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 9,
       "backLength": 105,
       "source": "ورودی انکی: economics",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_economics_micro_625",
@@ -4958,15 +5826,14 @@
       "id": "anki.anki_management_theory_755",
       "courseId": "bus",
       "resolvedSubject": "islamic",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 104,
       "source": "ورودی انکی: islam",
       "issues": [
-        "ambiguous_course_id_bus",
-        "short_term_front"
+        "ambiguous_course_id_bus"
       ],
-      "needsRewrite": true
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_756",
@@ -4998,13 +5865,12 @@
       "id": "anki.anki_management_theory_759",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 328,
+      "type": "question",
+      "frontWords": 10,
+      "backLength": 219,
       "source": "ورودی انکی: management_theory",
       "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
+        "multi_concept_candidate"
       ],
       "needsRewrite": true
     },
@@ -5023,14 +5889,12 @@
       "id": "anki.anki_management_theory_761",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 125,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_762",
@@ -5069,42 +5933,34 @@
       "id": "anki.anki_management_theory_767",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 11,
-      "backLength": 522,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 248,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_768",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 15,
-      "backLength": 292,
+      "type": "question",
+      "frontWords": 9,
+      "backLength": 179,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate",
-        "multi_concept_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_770",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 291,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 192,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_771",
@@ -5132,14 +5988,12 @@
       "id": "anki.anki_management_theory_773",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 252,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_774",
@@ -5167,14 +6021,12 @@
       "id": "anki.anki_management_theory_776",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 171,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_778",
@@ -5191,14 +6043,12 @@
       "id": "anki.anki_management_theory_779",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 39,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_780",
@@ -5215,14 +6065,12 @@
       "id": "anki.anki_management_theory_781",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 152,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_783",
@@ -5239,14 +6087,12 @@
       "id": "anki.anki_management_theory_784",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 89,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_785",
@@ -5263,27 +6109,23 @@
       "id": "anki.anki_management_theory_786",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 5,
-      "backLength": 267,
+      "type": "question",
+      "frontWords": 3,
+      "backLength": 199,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_787",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 173,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_788",
@@ -5311,42 +6153,34 @@
       "id": "anki.anki_management_theory_790",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 276,
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 191,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_791",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 281,
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 193,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_792",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 117,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_793",
@@ -5374,15 +6208,12 @@
       "id": "anki.anki_management_theory_796",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 4,
-      "backLength": 337,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 219,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate",
-        "multi_concept_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_797",
@@ -5399,14 +6230,12 @@
       "id": "anki.anki_management_theory_798",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 289,
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 209,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_799",
@@ -5434,14 +6263,12 @@
       "id": "anki.anki_management_theory_801",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 8,
       "backLength": 82,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_802",
@@ -5469,53 +6296,45 @@
       "id": "anki.anki_management_theory_804",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 276,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 177,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_805",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 181,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_806",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 12,
-      "backLength": 261,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 207,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_807",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 4,
-      "backLength": 533,
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 230,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_810",
@@ -5534,14 +6353,12 @@
       "id": "anki.anki_management_theory_811",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 136,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_812",
@@ -5560,66 +6377,56 @@
       "id": "anki.anki_management_theory_813",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 196,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_814",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 232,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_815",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 116,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_817",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 141,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_818",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 102,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_819",
@@ -5669,14 +6476,12 @@
       "id": "anki.anki_management_theory_823",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 355,
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 213,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_824",
@@ -5704,41 +6509,34 @@
       "id": "anki.anki_management_theory_826",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 1,
-      "backLength": 403,
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 212,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_827",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 240,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_828",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 6,
       "backLength": 188,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_829",
@@ -5766,14 +6564,12 @@
       "id": "anki.anki_management_theory_832",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 301,
+      "type": "question",
+      "frontWords": 4,
+      "backLength": 170,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_833",
@@ -5790,14 +6586,12 @@
       "id": "anki.anki_management_theory_834",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 31,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_835",
@@ -5836,28 +6630,23 @@
       "id": "anki.anki_management_theory_840",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 8,
-      "backLength": 299,
+      "type": "question",
+      "frontWords": 10,
+      "backLength": 209,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate",
-        "multi_concept_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_842",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 3,
-      "backLength": 311,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 193,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_843",
@@ -5876,15 +6665,12 @@
       "id": "anki.anki_management_theory_844",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 303,
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 178,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_845",
@@ -5912,28 +6698,23 @@
       "id": "anki.anki_management_theory_856",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 4,
-      "backLength": 285,
+      "type": "question",
+      "frontWords": 5,
+      "backLength": 166,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_857",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 322,
+      "type": "question",
+      "frontWords": 8,
+      "backLength": 221,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_859",
@@ -5950,14 +6731,12 @@
       "id": "anki.anki_management_theory_860",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 3,
       "backLength": 157,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_861",
@@ -5974,68 +6753,56 @@
       "id": "anki.anki_management_theory_863",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 306,
+      "type": "question",
+      "frontWords": 6,
+      "backLength": 208,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_865",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 1,
+      "type": "question",
+      "frontWords": 5,
       "backLength": 192,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_866",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 153,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_867",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 4,
       "backLength": 133,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_868",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
-      "backLength": 360,
+      "type": "question",
+      "frontWords": 7,
+      "backLength": 204,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front",
-        "long_back_split_candidate"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_870",
@@ -6052,14 +6819,12 @@
       "id": "anki.anki_management_theory_871",
       "courseId": "sm",
       "resolvedSubject": "management_theories",
-      "type": "term",
-      "frontWords": 2,
+      "type": "question",
+      "frontWords": 7,
       "backLength": 248,
       "source": "ورودی انکی: management_theory",
-      "issues": [
-        "short_term_front"
-      ],
-      "needsRewrite": true
+      "issues": [],
+      "needsRewrite": false
     },
     {
       "id": "anki.anki_management_theory_873",
