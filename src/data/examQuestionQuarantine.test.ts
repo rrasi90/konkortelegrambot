@@ -4,8 +4,8 @@ import { YEARLY_KONKOR_BASE_QUESTIONS, YEARLY_KONKOR_QUESTIONS } from './yearlyK
 
 describe('exam question quarantine', () => {
   it('keeps every adjudicated quarantine id out of active exam banks', () => {
-    expect(EXAM_QUESTION_QUARANTINE).toHaveLength(508);
-    expect(EXAM_QUESTION_QUARANTINE_IDS.size).toBe(508);
+    expect(EXAM_QUESTION_QUARANTINE).toHaveLength(509);
+    expect(EXAM_QUESTION_QUARANTINE_IDS.size).toBe(509);
     expect(YEARLY_KONKOR_QUESTIONS.some((question) => EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id)))).toBe(false);
     expect(YEARLY_KONKOR_BASE_QUESTIONS.some((question) => EXAM_QUESTION_QUARANTINE_IDS.has(String(question.id)))).toBe(false);
     expect(YEARLY_KONKOR_QUESTIONS.some((question) => question.id === 'q.k1401.286')).toBe(true);

@@ -17,8 +17,8 @@
       "master": {
         "answer_conflict": 3,
         "answer_incorrect_or_invalid": 18,
-        "answer_unverified": 2,
-        "complete": 3935,
+        "answer_unverified": 3,
+        "complete": 3934,
         "explanation_incorrect_or_conflicting": 0,
         "explanation_insufficient": 522,
         "explanation_missing": 0,
@@ -63,8 +63,8 @@
       "1394": {
         "answer_conflict": 1,
         "answer_incorrect_or_invalid": 1,
-        "answer_unverified": 2,
-        "complete": 269,
+        "answer_unverified": 3,
+        "complete": 268,
         "explanation_insufficient": 38,
         "total": 311
       },
@@ -179,10 +179,10 @@
       "shallow": 270,
       "structured": 5698
     },
-    "healthyQuestions": 5600,
+    "healthyQuestions": 5599,
     "measuredQuestions": 6710,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 1479,
+    "problemQuestions": 1480,
     "rubricCounts": {
       "0": 0,
       "1": 896,
@@ -195,8 +195,8 @@
     "statusCounts": {
       "answer_conflict": 9,
       "answer_incorrect_or_invalid": 41,
-      "answer_unverified": 51,
-      "complete": 5600,
+      "answer_unverified": 52,
+      "complete": 5599,
       "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 618,
       "explanation_missing": 0,
@@ -216,7 +216,7 @@
       "documented_duplicate_option_source": 6,
       "explanation_not_measurable": 746,
       "key_disputed": 15,
-      "official_answer_non_primary_source": 78,
+      "official_answer_non_primary_source": 79,
       "official_vs_bank_conflict": 2,
       "options_not_auditable_in_bank": 801,
       "source_confirmed_option_defect": 9
@@ -238,24 +238,24 @@
     "chapter_map_record_missing": 560,
     "chapter_record_absent": 17,
     "chapter_unmapped": 3967,
-    "content_quarantined": 508,
+    "content_quarantined": 509,
     "derived_key_pending_expert_review": 1338,
     "key_disputed": 15,
-    "knowledge_node_missing": 543,
-    "official_answer_non_primary_source": 78,
+    "knowledge_node_missing": 544,
+    "official_answer_non_primary_source": 79,
     "official_exam_content_disputed": 60,
-    "official_exam_content_not_published": 508,
-    "official_exam_content_quarantined": 508,
-    "official_exam_mapping_missing": 543,
+    "official_exam_content_not_published": 509,
+    "official_exam_content_quarantined": 509,
+    "official_exam_mapping_missing": 544,
     "official_exam_profile_level_unknown": 377,
     "practice_content_disputed": 60,
-    "practice_content_not_published": 508,
-    "practice_content_quarantined": 508,
-    "registry_blocked": 508,
+    "practice_content_not_published": 509,
+    "practice_content_quarantined": 509,
+    "registry_blocked": 509,
     "source_confirmed_option_defect": 9,
-    "source_locator_missing": 917,
-    "source_reference_missing": 868,
-    "usage_policy_none": 508
+    "source_locator_missing": 918,
+    "source_reference_missing": 869,
+    "usage_policy_none": 509
   },
   "derivedKeyReview": {
     "confirmed": 0,
@@ -263,27 +263,27 @@
   },
   "eligibility": {
     "clientBundle": {
-      "allowed": 6144,
-      "excluded": 1312
+      "allowed": 6143,
+      "excluded": 1313
     },
     "officialExam": {
-      "allowed": 6527,
-      "excluded": 604,
+      "allowed": 6526,
+      "excluded": 605,
       "unknown": 325
     },
     "practice": {
-      "allowed": 6904,
-      "excluded": 552
+      "allowed": 6903,
+      "excluded": 553
     }
   },
   "examExclusionReasons": {
     "content_disputed": 60,
-    "content_not_published": 508,
-    "content_quarantined": 508,
-    "mapping_missing": 543,
+    "content_not_published": 509,
+    "content_quarantined": 509,
+    "mapping_missing": 544,
     "profile_level_unknown": 377
   },
-  "generatedAt": "2026-12-24T16:46:23.592Z",
+  "generatedAt": "2027-01-01T15:40:59.675Z",
   "inputs": {
     "bank": {
       "files": [
@@ -313,9 +313,9 @@
       "total": 6896
     },
     "clientKeyRegistry": {
-      "entries": 6681,
+      "entries": 7427,
       "path": "apps/worker/src/data/client-bank-keys.server.ts",
-      "uniqueIds": 6681
+      "uniqueIds": 7427
     },
     "keyFiles": [
       {
@@ -845,8 +845,8 @@
   },
   "practiceExclusionReasons": {
     "content_disputed": 60,
-    "content_not_published": 508,
-    "content_quarantined": 508
+    "content_not_published": 509,
+    "content_quarantined": 509
   },
   "releaseGate": {
     "decision": "blocked",
@@ -899,7 +899,7 @@
       {
         "id": "G6_practice_serving",
         "label": "صلاحیت واقعی برای سرو تمرین",
-        "measured": 552,
+        "measured": 553,
         "query": "evaluateQuestionEligibility(activity=practice, surface=server_session)",
         "status": "fail",
         "threshold": 0,
@@ -908,7 +908,7 @@
       {
         "id": "G7_exam_serving",
         "label": "صلاحیت واقعی برای آزمون رسمی",
-        "measured": 929,
+        "measured": 930,
         "query": "evaluateQuestionEligibility(activity=official_exam, surface=server_session)",
         "status": "fail",
         "threshold": 0,
@@ -917,7 +917,7 @@
       {
         "id": "G8_client_bundle",
         "label": "عدم افشای سؤال دارای حقوق نامعلوم در باندل کلاینت",
-        "measured": 535,
+        "measured": 1282,
         "query": "clientKey presence × evaluateQuestionEligibility(surface=client_bundle)",
         "status": "fail",
         "threshold": 0,
@@ -935,8 +935,8 @@
     ]
   },
   "releaseStatus": {
-    "blocked": 528,
-    "pending_review": 6595,
+    "blocked": 529,
+    "pending_review": 6594,
     "ready": 8,
     "unknown": 325
   },
@@ -1017,12 +1017,12 @@
       "q.k1393.48",
       "q.k1393.50",
       "q.k1393.58",
+      "q.k1394.135",
       "q.k1394.159",
       "q.k1394.78",
       "q.k1394.79",
       "q.k1397.246",
-      "q.k1399.148",
-      "q.k1400.54"
+      "q.k1399.148"
     ],
     "keyOrphans": [
       "orphan:exam-phd-docx-carried.json:q.phd1403.10",
@@ -1076,7 +1076,7 @@
     "bank": 6641,
     "bankOnly": 0,
     "canaries": 2,
-    "clientKeys": 6681,
+    "clientKeys": 7427,
     "exceptions": 7448,
     "keyOrphans": 74,
     "registry": 7456,

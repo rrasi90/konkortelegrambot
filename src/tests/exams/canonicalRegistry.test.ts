@@ -131,13 +131,13 @@ describe('canonical registry file', () => {
   it('شمارش وضعیت‌ها با snapshot محتوا می‌خواند', () => {
     expect(registry.counts.byStatus).toEqual({
       // ۷۴۶ سؤال گردشگری ۲۱۷۰ که کلید استنتاجی غیررسمی دارند نیز verified شدند.
-      verified: 6507,
+      verified: 6506,
       // ۵۰ رکورد partial پیشین + ۱۴ سؤال گردشگری ۲۱۷۰ که هنوز کلید ندارند.
       partial: 64,
       authored: 377,
       // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
-      // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند.
-      blocked: 508,
+      // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند + ۱ سؤال ناسازگار q.k1394.135.
+      blocked: 509,
       unknown: 0,
     });
     expect(registry.counts.byLevel).toEqual({ master: 4480, doctorate: 2599, unknown: 377 });
@@ -198,7 +198,7 @@ describe('exam rows follow their sources', () => {
 describe('quarantine stays blocked', () => {
   it('هر شناسهٔ کلیددار قرنطینه blocked با دلیل و چرخهٔ quarantined است', () => {
     const keyedQuarantine = [...EXAM_QUESTION_QUARANTINE_IDS].filter((id) => keyIds.has(id));
-    expect(keyedQuarantine).toHaveLength(491);
+    expect(keyedQuarantine).toHaveLength(492);
     for (const id of keyedQuarantine) {
       const record = recordsById.get(id);
       expect(record, id).toBeDefined();
@@ -246,10 +246,11 @@ describe('debt ratchet', () => {
       .map((entry) => entry.questionId)
       .sort();
     expect(currentDebt).toEqual(baselineIds);
-    // ۶۴ partial (۵۰ پیشین + ۱۴ گردشگری ۲۱۷۰ بدون کلید) + ۵۰۸ blocked = ۵۷۲؛
+    // ۶۴ partial (۵۰ پیشین + ۱۴ گردشگری ۲۱۷۰ بدون کلید) + ۵۰۹ blocked = ۵۷۳؛
     // ۷۴۶ کلید استنتاجی گردشگری ۲۱۷۰ بدهی را کاهش داد و baseline به‌روز شد.
     // ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
-    expect(currentDebt).toHaveLength(572);
+    // سؤال ناسازگار q.k1394.135 هم به قرنطینه رفت و بدهی را یک واحد بالا برد.
+    expect(currentDebt).toHaveLength(573);
   });
 });
 

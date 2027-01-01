@@ -1,9 +1,9 @@
 {
   "schema": "canonical-question-registry-debt-baseline-v1",
-  "generatedAt": "2026-12-31T22:59:07.290Z",
+  "generatedAt": "2027-01-01T15:43:28.142Z",
   "counts": {
     "partial": 64,
-    "blocked": 508,
+    "blocked": 509,
     "unknown": 0
   },
   "debt": [
@@ -59,6 +59,11 @@
     },
     {
       "questionId": "q.k1393.58",
+      "status": "blocked",
+      "reason": "quarantined:question_defective"
+    },
+    {
+      "questionId": "q.k1394.135",
       "status": "blocked",
       "reason": "quarantined:question_defective"
     },

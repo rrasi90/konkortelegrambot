@@ -9,18 +9,18 @@
   },
   "counts": {
     "examCandidates": 7079,
-    "rangeCovered": 7054,
-    "resolved": 7054,
+    "rangeCovered": 7053,
+    "resolved": 7053,
     "overriddenFromPrevious": 492,
     "byOutcome": {
-      "AUTO_ACCEPTED_EXACT_RANGE": 6844,
-      "UNRESOLVED_REGISTRY_BOOKLET_MISSING": 25,
+      "AUTO_ACCEPTED_EXACT_RANGE": 6843,
+      "UNRESOLVED_REGISTRY_BOOKLET_MISSING": 26,
       "COURSE_ACCEPTED_PRIOR_MAP_COMPOUND_RANGE": 210
     },
     "byLevel": {
       "master": {
-        "AUTO_ACCEPTED_EXACT_RANGE": 4464,
-        "UNRESOLVED_REGISTRY_BOOKLET_MISSING": 16
+        "AUTO_ACCEPTED_EXACT_RANGE": 4463,
+        "UNRESOLVED_REGISTRY_BOOKLET_MISSING": 17
       },
       "doctorate": {
         "UNRESOLVED_REGISTRY_BOOKLET_MISSING": 9,
@@ -4868,7 +4868,7 @@
     {"questionId":"q.k1394.132","questionNumber":132,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":"103C","bookletNumber":1,"examId":"master:1394:1142:103C"},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"AUTO_ACCEPTED_EXACT_RANGE","courseSectionId":"operations_research","candidateCourseSectionIds":["operations_research"],"rangeId":"master:1394:1142:103C#7","decisionMethod":"word_section_range","decisionConfidence":0.99,"decisionReason":"سؤال ۱۳۲ در بازهٔ ۱۳۱–۱۴۵ دفترچهٔ 103C است","changedFields":[]},
     {"questionId":"q.k1394.133","questionNumber":133,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":"103C","bookletNumber":1,"examId":"master:1394:1142:103C"},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"AUTO_ACCEPTED_EXACT_RANGE","courseSectionId":"operations_research","candidateCourseSectionIds":["operations_research"],"rangeId":"master:1394:1142:103C#7","decisionMethod":"word_section_range","decisionConfidence":0.99,"decisionReason":"سؤال ۱۳۳ در بازهٔ ۱۳۱–۱۴۵ دفترچهٔ 103C است","changedFields":[]},
     {"questionId":"q.k1394.134","questionNumber":134,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":"103C","bookletNumber":1,"examId":"master:1394:1142:103C"},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"AUTO_ACCEPTED_EXACT_RANGE","courseSectionId":"operations_research","candidateCourseSectionIds":["operations_research"],"rangeId":"master:1394:1142:103C#7","decisionMethod":"word_section_range","decisionConfidence":0.99,"decisionReason":"سؤال ۱۳۴ در بازهٔ ۱۳۱–۱۴۵ دفترچهٔ 103C است","changedFields":[]},
-    {"questionId":"q.k1394.135","questionNumber":135,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":"103C","bookletNumber":1,"examId":"master:1394:1142:103C"},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"AUTO_ACCEPTED_EXACT_RANGE","courseSectionId":"operations_research","candidateCourseSectionIds":["operations_research"],"rangeId":"master:1394:1142:103C#7","decisionMethod":"word_section_range","decisionConfidence":0.99,"decisionReason":"سؤال ۱۳۵ در بازهٔ ۱۳۱–۱۴۵ دفترچهٔ 103C است","changedFields":[]},
+    {"questionId":"q.k1394.135","questionNumber":135,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":null,"bookletNumber":null,"examId":null},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"UNRESOLVED_REGISTRY_BOOKLET_MISSING","courseSectionId":null,"candidateCourseSectionIds":[],"rangeId":null,"decisionMethod":"none","decisionConfidence":0,"decisionReason":"رجیستری برای این سؤال کد دفترچه ندارد و هویت دفترچه از شناسه قابل بازیابی نیست","changedFields":[]},
     {"questionId":"q.k1394.136","questionNumber":136,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":"103C","bookletNumber":1,"examId":"master:1394:1142:103C"},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"AUTO_ACCEPTED_EXACT_RANGE","courseSectionId":"operations_research","candidateCourseSectionIds":["operations_research"],"rangeId":"master:1394:1142:103C#7","decisionMethod":"word_section_range","decisionConfidence":0.99,"decisionReason":"سؤال ۱۳۶ در بازهٔ ۱۳۱–۱۴۵ دفترچهٔ 103C است","changedFields":[]},
     {"questionId":"q.k1394.137","questionNumber":137,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":"103C","bookletNumber":1,"examId":"master:1394:1142:103C"},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"AUTO_ACCEPTED_EXACT_RANGE","courseSectionId":"operations_research","candidateCourseSectionIds":["operations_research"],"rangeId":"master:1394:1142:103C#7","decisionMethod":"word_section_range","decisionConfidence":0.99,"decisionReason":"سؤال ۱۳۷ در بازهٔ ۱۳۱–۱۴۵ دفترچهٔ 103C است","changedFields":[]},
     {"questionId":"q.k1394.138","questionNumber":138,"examIdentity":{"examLevel":"master","examYear":1394,"examSetCode":null,"bookletControlCode":"103C","bookletNumber":1,"examId":"master:1394:1142:103C"},"previousCourseSectionId":"operations_research","algorithmVersion":"course-adjudication/1.1.0","adjudicatedAt":"2026-12-06","outcome":"AUTO_ACCEPTED_EXACT_RANGE","courseSectionId":"operations_research","candidateCourseSectionIds":["operations_research"],"rangeId":"master:1394:1142:103C#7","decisionMethod":"word_section_range","decisionConfidence":0.99,"decisionReason":"سؤال ۱۳۸ در بازهٔ ۱۳۱–۱۴۵ دفترچهٔ 103C است","changedFields":[]},

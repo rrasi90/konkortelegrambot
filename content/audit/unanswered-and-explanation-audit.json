@@ -15,8 +15,8 @@
     "master": {
       "answer_conflict": 3,
       "answer_incorrect_or_invalid": 18,
-      "answer_unverified": 2,
-      "complete": 3935,
+      "answer_unverified": 3,
+      "complete": 3934,
       "explanation_incorrect_or_conflicting": 0,
       "explanation_insufficient": 522,
       "explanation_missing": 0,
@@ -61,8 +61,8 @@
     "1394": {
       "answer_conflict": 1,
       "answer_incorrect_or_invalid": 1,
-      "answer_unverified": 2,
-      "complete": 269,
+      "answer_unverified": 3,
+      "complete": 268,
       "explanation_insufficient": 38,
       "total": 311
     },
@@ -176,7 +176,7 @@
     "shallow": 270,
     "structured": 5698
   },
-  "generatedAt": "2026-12-24T16:46:23.592Z",
+  "generatedAt": "2027-01-01T15:40:59.675Z",
   "lists": {
     "answer_conflict": [
       "q.k1391.202",
@@ -233,6 +233,7 @@
       "q.phd2169.1399.132E.5"
     ],
     "answer_unverified": [
+      "q.k1394.135",
       "q.k1394.78",
       "q.k1401.286",
       "q.phd1394.201",
@@ -1075,7 +1076,6 @@
       "q.k1394.13",
       "q.k1394.130",
       "q.k1394.131",
-      "q.k1394.135",
       "q.k1394.136",
       "q.k1394.139",
       "q.k1394.14",
@@ -9074,6 +9074,31 @@
       "sourceQuestionRef": "phd:2169/1399/132E#5",
       "storedAnswer": null,
       "subject": "math_stats"
+    },
+    {
+      "answerConcept": "official",
+      "answerSources": [
+        "exam-docx-keys.json"
+      ],
+      "bankQuestionRef": "bank-official_traced_arshad.json",
+      "bookletId": null,
+      "degreeLevel": "master",
+      "examCode": null,
+      "examYear": 1394,
+      "explanationDefects": [],
+      "explanationKind": "structured",
+      "explanationScore": 3,
+      "issues": [
+        "official_answer_non_primary_source"
+      ],
+      "keyIndexStatus": "valid",
+      "primaryStatus": "answer_unverified",
+      "questionId": "q.k1394.135",
+      "questionNumber": 135,
+      "recommendedAction": "attach_key_evidence_or_verify",
+      "sourceQuestionRef": null,
+      "storedAnswer": 3,
+      "subject": "operations_research"
     },
     {
       "answerConcept": "derived",
@@ -48810,18 +48835,18 @@
   "scope": {
     "auditedQuestions": 7456,
     "examQuestions": 6333,
-    "healthyQuestions": 5600,
+    "healthyQuestions": 5599,
     "measuredQuestions": 6710,
     "practiceAuthoredQuestions": 377,
-    "problemQuestions": 1479,
+    "problemQuestions": 1480,
     "unmeasurableQuestions": 746
   },
   "source": "scripts/audit/question-readiness.mjs",
   "statusCounts": {
     "answer_conflict": 9,
     "answer_incorrect_or_invalid": 41,
-    "answer_unverified": 51,
-    "complete": 5600,
+    "answer_unverified": 52,
+    "complete": 5599,
     "explanation_incorrect_or_conflicting": 0,
     "explanation_insufficient": 618,
     "explanation_missing": 0,
@@ -48841,7 +48866,7 @@
     "documented_duplicate_option_source": 6,
     "explanation_not_measurable": 746,
     "key_disputed": 15,
-    "official_answer_non_primary_source": 78,
+    "official_answer_non_primary_source": 79,
     "official_vs_bank_conflict": 2,
     "options_not_auditable_in_bank": 801,
     "source_confirmed_option_defect": 9
