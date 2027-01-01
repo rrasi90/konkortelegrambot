@@ -1,18 +1,14 @@
 use axum::{
+    Json,
     extract::{Path, State},
     http::HeaderMap,
-    Json,
 };
 use serde::{Deserialize, Serialize};
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use std::sync::Arc;
 use uuid::Uuid;
 
-use crate::{
-    auth::extract_session_from_headers,
-    common::AppError,
-    AppState,
-};
+use crate::{AppState, auth::extract_session_from_headers, common::AppError};
 
 #[derive(Debug, Deserialize)]
 pub struct CreateExamRequest {
@@ -63,7 +59,9 @@ pub async fn create_exam(
     .await?;
 
     if qids.is_empty() {
-        return Err(AppError::NotFound("سؤال معتبری برای این فیلتر یافت نشد".into()));
+        return Err(AppError::NotFound(
+            "سؤال معتبری برای این فیلتر یافت نشد".into(),
+        ));
     }
 
     let exam_id = Uuid::new_v4();
@@ -143,49 +141,90 @@ pub async fn submit_exam(
     let mut blank = 0i32;
 
     let mut tx = state.pool.begin().await?;
+
+    // Fetch every answered question's key in one query instead of one query
+    // per answer, then persist all answers with a single unnest-based upsert.
+    let candidate_ids: Vec<String> = qids
+        .iter()
+        .filter(|qid| {
+            payload
+                .answers
+                .get(*qid)
+                .copied()
+                .flatten()
+                .map(|sel| (0..=3).contains(&sel))
+                .unwrap_or(false)
+        })
+        .cloned()
+        .collect();
+
+    let mut keys: std::collections::HashMap<String, (Option<i32>, Value)> =
+        std::collections::HashMap::new();
+    if !candidate_ids.is_empty() {
+        let rows: Vec<(String, Option<i32>, Value)> = sqlx::query_as(
+            "SELECT id, correct_option, accepted_correct_options FROM questions WHERE id = ANY($1)",
+        )
+        .bind(candidate_ids.as_slice())
+        .fetch_all(&mut *tx)
+        .await?;
+        for (id, correct_option, accepted) in rows {
+            keys.insert(id, (correct_option, accepted));
+        }
+    }
+
+    let mut answer_rows: Vec<(Uuid, String, i32, bool)> = Vec::new();
     for qid in &qids {
         let selected = payload.answers.get(qid).copied().flatten();
-        if selected.is_none() {
+        let Some(sel) = selected else {
             blank += 1;
             continue;
-        }
-        let sel = selected.unwrap();
+        };
         if !(0..=3).contains(&sel) {
             wrong += 1;
             continue;
         }
-        let row: Option<(Option<i32>, Value)> = sqlx::query_as(
-            "SELECT correct_option, accepted_correct_options FROM questions WHERE id = $1",
-        )
-        .bind(qid)
-        .fetch_optional(&mut *tx)
-        .await?;
-
-        let is_correct = if let Some((corr, acc_val)) = row {
-            let acc: Vec<i32> = serde_json::from_value(acc_val).unwrap_or_default();
-            if !acc.is_empty() { acc.contains(&sel) } else { corr == Some(sel) }
-        } else {
-            false
+        let is_correct = match keys.get(qid) {
+            Some((corr, acc_val)) => {
+                let acc: Vec<i32> = serde_json::from_value(acc_val.clone()).unwrap_or_default();
+                if !acc.is_empty() {
+                    acc.contains(&sel)
+                } else {
+                    *corr == Some(sel)
+                }
+            }
+            None => false,
         };
+        if is_correct {
+            correct += 1;
+        } else {
+            wrong += 1;
+        }
+        answer_rows.push((Uuid::new_v4(), qid.clone(), sel, is_correct));
+    }
 
-        if is_correct { correct += 1; } else { wrong += 1; }
-
+    if !answer_rows.is_empty() {
+        let ids: Vec<Uuid> = answer_rows.iter().map(|row| row.0).collect();
+        let answer_qids: Vec<String> = answer_rows.iter().map(|row| row.1.clone()).collect();
+        let selected_options: Vec<i32> = answer_rows.iter().map(|row| row.2).collect();
+        let correct_flags: Vec<bool> = answer_rows.iter().map(|row| row.3).collect();
         sqlx::query(
             r#"
             INSERT INTO exam_answers (id, user_id, exam_id, question_id, selected_option, is_correct)
-            VALUES ($1, $2, $3, $4, $5, $6)
+            SELECT t.id, $2, $3, t.question_id, t.selected_option, t.is_correct
+            FROM unnest($1::uuid[], $4::text[], $5::int[], $6::boolean[])
+                 AS t(id, question_id, selected_option, is_correct)
             ON CONFLICT (exam_id, question_id) DO UPDATE SET
                 selected_option = EXCLUDED.selected_option,
                 is_correct = EXCLUDED.is_correct,
                 answered_at = NOW()
             "#,
         )
-        .bind(Uuid::new_v4())
+        .bind(ids.as_slice())
         .bind(session.uid)
         .bind(exam_id)
-        .bind(qid)
-        .bind(sel)
-        .bind(is_correct)
+        .bind(answer_qids.as_slice())
+        .bind(selected_options.as_slice())
+        .bind(correct_flags.as_slice())
         .execute(&mut *tx)
         .await?;
     }
