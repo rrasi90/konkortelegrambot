@@ -22,10 +22,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # The PDF guard compares against origin/main; fetch full history so the base ref exists.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -70,7 +70,7 @@ jobs:
         run: npm run audit:db
       - name: Upload reconciliation report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: data-quality-audit
           path: |
@@ -80,7 +80,7 @@ jobs:
           if-no-files-found: warn
       - name: Upload question completion issue register
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: question-completion-issue-register
           path: |
@@ -111,15 +111,15 @@ jobs:
       AEL_DISPOSABLE_DB: "1"
       DATABASE_URL: postgres://ael:ael@127.0.0.1:5432/ael_test
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: bash supabase/tests/run.sh
 
   security:
     name: Dependency & Supply Chain
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -132,7 +132,7 @@ jobs:
         run: npm audit --json > npm-audit-all.json || true
       - name: Upload dependency audit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: npm-audit
           path: npm-audit-*.json
