@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "generated_by": "scripts/exams/import-konkur-json-sources.mjs",
+  "generated_at": "2027-01-01T21:03:19.987Z",
+  "staging_version": "konkur-json-20270102",
+  "scope": "all_konkur_json_sources_ocr_archive",
+  "status": "staged_source_imported",
+  "pack_policy": "additive_staging_only_locked_pack_untouched",
+  "rights_status": "owner_attested",
+  "rights_note": "طبق اعلام مالک، مالکیت و حقوق مطالب تحویلی شخصاً تثبیت می‌شود و ورود منتظر بازبینی حقوقی نمی‌ماند؛ این وضعیت تأییدیهٔ حقوقی مستقل نیست.",
+  "stages": {
+    "stage1_fields_registry": "complete",
+    "stage1_booklets_inventory": "complete",
+    "stage1_answer_keys_inventory": "complete",
+    "stage1_subject_tables": "raw_extracted_unparsed",
+    "stage1_question_extraction": "pending_parser",
+    "stage1_answer_key_extraction": "pending_parser",
+    "stage2_explanations": "not_started",
+    "stage3_stories": "not_started",
+    "stage4_audio": "not_started"
+  },
+  "known_limits": [
+    "فایل‌های منبع خروجی خام OCR صفحه‌به‌صفحه (ketab-ocr v10، dpi 120) هستند و سؤال/گزینه/کلید ساختاریافته ندارند.",
+    "جدول مواد امتحانی از صفحهٔ اول به‌صورت خطوط خام جدا شده و هنوز به درس/شمارهٔ سؤال تجزیه نشده است.",
+    "۱۴۴ دفترچه تعداد سؤال اعلامی در صفحهٔ اول را با الگوی فعلی نداده‌اند؛ مقدارشان null است.",
+    "کدهای جدید و گرایش‌ها هنوز در data/catalog و پروفایل درس‌ها ثبت نشده‌اند؛ هر درس تازه پیش از فعال شدن پروفایل لازم دارد."
+  ],
+  "counts": {
+    "source_non_pdf_files": 2062,
+    "source_pdf_files_excluded": 1555,
+    "archived_files": 2062,
+    "archived_json_files": 1555,
+    "booklets": 1474,
+    "answer_keys": 63,
+    "guides": 18,
+    "other_non_json_files": 507,
+    "exam_sets": 108,
+    "master_exam_codes": 63,
+    "doctorate_exam_codes": 45,
+    "major_entries": 167,
+    "empty_source_dirs": 1,
+    "booklets_with_declared_count": 1330,
+    "booklets_without_declared_count": 144,
+    "booklets_with_subject_table_raw": 1281,
+    "folder_code_mismatches": 0,
+    "folder_field_mismatches": 0,
+    "archived_bytes": 130203570,
+    "excluded_pdf_bytes": 0
+  },
+  "next_steps": [
+    "تجزیهٔ جدول مواد امتحانی هر دفترچه به درس، تعداد و بازهٔ شمارهٔ سؤال با پرچم اطمینان.",
+    "استخراج سؤال‌ها و کلیدها از متن OCR با بازبینی انسانی برای دفترچه‌های کم‌اطمینان.",
+    "افزودن مجموعه‌های امتحانی و رشته‌های تازه به data/catalog و ساخت پروفایل درس برای هر درس تازه پیش از اتصال به مینی‌اپ."
+  ]
+}
