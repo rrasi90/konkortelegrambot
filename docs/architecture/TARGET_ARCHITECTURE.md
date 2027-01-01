@@ -1,5 +1,7 @@
 # TARGET_ARCHITECTURE
 
+> **Status note (2026-12-29):** The live deployment is the Rust/Axum backend in `backend/` on Altare with managed PostgreSQL 17 (`konkor-db`), serving the built Mini App from `apps/miniapp/`. The Cloudflare Worker in `apps/worker/` and the Supabase migrations remain as the legacy path. See [README](../../README.md) and the [Altare deployment guide](../deployment/altare-deployment.md).
+
 ## Overview
 Convert the dual React + Telegram Mini App architecture into a unified system with shared logic, data, and motor (learning engine).
 
@@ -8,7 +10,7 @@ Convert the dual React + Telegram Mini App architecture into a unified system wi
 | Issue | Current State | Problem |
 | ----- | ------------ | ------- |
 | **React Source of Content** | React application has independent content source | Data duplication |
-| **Worker Independent Data** | Worker has independent lesson/data store | Inconsistent state |
+| **Legacy Worker Independent Data** | Legacy Worker in `apps/worker/` has an independent lesson/data store while the live Rust backend in `backend/` uses PostgreSQL 17 | Inconsistent state across paths |
 | **Motor Discrepancy** | Learning motor packaged with React motor | Not shared |
 | **Logic Split** | TypeScript in app, SQL in worker | Dual implementation |
 
@@ -121,8 +123,8 @@ Create new package: `packages/content`
 **Critical**: Transfer main logic to single reference source.
 
 ### Current State
-- `src/engine/aelEngine.ts` - existing engine
-- Logic split: TypeScript in app, SQL in worker
+- `src/engine/aelEngine.ts` - existing engine used by the React app
+- Logic split: TypeScript in the React app, Rust and SQL in the live backend (`backend/src/`), and `@ael/engine` in the legacy Worker (`apps/worker/`)
 
 ### Migration Plan
 1. **Compare behaviors**: Run existing motor on fixed scenario set
@@ -225,7 +227,7 @@ GitHub Actions
 └── Build Artifacts
 ```
 
-**Note**: No need for VPS or DB migration initially. Stabilize existing Cloudflare Workers + Supabase. Versioned content files in repo can be distribution source.
+**Note**: The live path is the Rust/Axum backend on Altare with managed PostgreSQL 17. The legacy Cloudflare Worker + Supabase path is kept for reference only and is not deployed live. Versioned content files in repo remain the distribution source.
 
 ## 3.7 Gate 3 Acceptance Criteria
 

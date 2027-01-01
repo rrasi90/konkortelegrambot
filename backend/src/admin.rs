@@ -1,19 +1,19 @@
 use axum::{
+    Json,
     extract::{Path, Query, State},
     http::HeaderMap,
-    Json,
 };
 use serde::Deserialize;
-use serde_json::{json, Value};
-use sqlx::postgres::PgRow;
+use serde_json::{Value, json};
 use sqlx::Row;
+use sqlx::postgres::PgRow;
 use std::sync::Arc;
 use uuid::Uuid;
 
 use crate::{
+    AppState,
     auth::{constant_time_eq_str, extract_session_from_headers},
     common::AppError,
-    AppState,
 };
 
 const ALLOWED_STATUSES: &[&str] = &[
@@ -39,24 +39,24 @@ pub struct AdminActor {
 /// 1) optional `x-admin-token` matching `ADMIN_API_TOKEN` (server only), or
 /// 2) a valid Telegram session whose numeric id is in `ADMIN_TELEGRAM_IDS` or
 ///    whose Telegram username is in `ADMIN_TELEGRAM_USERNAMES`.
+///
 /// The owner account `@Rera101` (id 345648482) is always allowed. Every other
 /// account receives 403 from all `/api/admin/*` routes.
 pub async fn require_admin(state: &AppState, headers: &HeaderMap) -> Result<AdminActor, AppError> {
-    if let Some(expected) = state.config.admin_api_token.as_deref() {
-        if let Some(got) = headers
+    if let Some(expected) = state.config.admin_api_token.as_deref()
+        && let Some(got) = headers
             .get("x-admin-token")
             .and_then(|v| v.to_str().ok())
             .map(str::trim)
             .filter(|v| !v.is_empty())
-        {
-            if constant_time_eq_str(expected, got) {
-                return Ok(AdminActor {
-                    label: "api-token".to_string(),
-                    telegram_user_id: None,
-                });
-            }
-            return Err(AppError::Forbidden("توکن مدیریت نامعتبر است".into()));
+    {
+        if constant_time_eq_str(expected, got) {
+            return Ok(AdminActor {
+                label: "api-token".to_string(),
+                telegram_user_id: None,
+            });
         }
+        return Err(AppError::Forbidden("توکن مدیریت نامعتبر است".into()));
     }
 
     let session = extract_session_from_headers(headers, &state.config.session_secret)?;
@@ -152,11 +152,10 @@ pub async fn stats(
     )
     .fetch_one(&state.pool)
     .await?;
-    let threads_new: i64 = sqlx::query_scalar(
-        "SELECT COUNT(*) FROM feedback_threads WHERE status = 'new'",
-    )
-    .fetch_one(&state.pool)
-    .await?;
+    let threads_new: i64 =
+        sqlx::query_scalar("SELECT COUNT(*) FROM feedback_threads WHERE status = 'new'")
+            .fetch_one(&state.pool)
+            .await?;
     let content_reports_total: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM content_reports")
         .fetch_one(&state.pool)
         .await?;
@@ -304,13 +303,9 @@ fn study_user_json(row: &PgRow) -> Value {
     let first: Option<String> = row.get("first_name");
     let last: Option<String> = row.get("last_name");
     let telegram_user_id: i64 = row.get("telegram_user_id");
-    let full_name = format!(
-        "{} {}",
-        first.unwrap_or_default(),
-        last.unwrap_or_default()
-    )
-    .trim()
-    .to_string();
+    let full_name = format!("{} {}", first.unwrap_or_default(), last.unwrap_or_default())
+        .trim()
+        .to_string();
     let display_name = if !full_name.is_empty() {
         full_name
     } else if let Some(name) = username.as_deref().filter(|name| !name.trim().is_empty()) {
@@ -349,10 +344,7 @@ pub async fn analytics(
 
     let summary = study_summary(&state).await?;
     let user_rows = study_users(&state).await?;
-    let users: Vec<Value> = user_rows
-        .iter()
-        .map(study_user_json)
-        .collect();
+    let users: Vec<Value> = user_rows.iter().map(study_user_json).collect();
     let top_user = user_rows
         .iter()
         .find(|row| row.get::<i64, _>("seconds") > 0)
@@ -662,10 +654,10 @@ pub async fn list_reports(
         .as_deref()
         .map(str::trim)
         .filter(|s| !s.is_empty() && *s != "all");
-    if let Some(status) = status {
-        if !ALLOWED_STATUSES.contains(&status) {
-            return Err(AppError::BadRequest("وضعیت گزارش نامعتبر است".into()));
-        }
+    if let Some(status) = status
+        && !ALLOWED_STATUSES.contains(&status)
+    {
+        return Err(AppError::BadRequest("وضعیت گزارش نامعتبر است".into()));
     }
     let limit = query.limit.unwrap_or(200).clamp(1, 500);
 
@@ -740,14 +732,13 @@ pub async fn list_report_messages(
     Path(id): Path<String>,
 ) -> Result<Json<Value>, AppError> {
     require_admin(&state, &headers).await?;
-    let thread_id = Uuid::parse_str(&id)
-        .map_err(|_| AppError::NotFound("گفتگو پیدا نشد".into()))?;
+    let thread_id =
+        Uuid::parse_str(&id).map_err(|_| AppError::NotFound("گفتگو پیدا نشد".into()))?;
 
-    let exists: Option<Uuid> =
-        sqlx::query_scalar("SELECT id FROM feedback_threads WHERE id = $1")
-            .bind(thread_id)
-            .fetch_optional(&state.pool)
-            .await?;
+    let exists: Option<Uuid> = sqlx::query_scalar("SELECT id FROM feedback_threads WHERE id = $1")
+        .bind(thread_id)
+        .fetch_optional(&state.pool)
+        .await?;
     if exists.is_none() {
         return Err(AppError::NotFound("گفتگو پیدا نشد".into()));
     }
@@ -798,8 +789,8 @@ pub async fn update_report_status(
     if !ALLOWED_STATUSES.contains(&status) {
         return Err(AppError::BadRequest("وضعیت گزارش نامعتبر است".into()));
     }
-    let report_id = Uuid::parse_str(&id)
-        .map_err(|_| AppError::NotFound("گزارش پیدا نشد".into()))?;
+    let report_id =
+        Uuid::parse_str(&id).map_err(|_| AppError::NotFound("گزارش پیدا نشد".into()))?;
 
     let updated = sqlx::query(
         "UPDATE feedback_threads SET status = $2, updated_at = NOW() WHERE id = $1 RETURNING id",
@@ -810,13 +801,12 @@ pub async fn update_report_status(
     .await?;
 
     if updated.is_none() {
-        let updated_content = sqlx::query(
-            "UPDATE content_reports SET status = $2 WHERE id = $1 RETURNING id",
-        )
-        .bind(report_id)
-        .bind(status)
-        .fetch_optional(&state.pool)
-        .await?;
+        let updated_content =
+            sqlx::query("UPDATE content_reports SET status = $2 WHERE id = $1 RETURNING id")
+                .bind(report_id)
+                .bind(status)
+                .fetch_optional(&state.pool)
+                .await?;
         if updated_content.is_none() {
             return Err(AppError::NotFound("گزارش پیدا نشد".into()));
         }
@@ -851,15 +841,14 @@ pub async fn reply_to_report(
     let text: String = text.chars().take(4000).collect();
     let internal = payload.internal_note.unwrap_or(false);
 
-    let thread_id = Uuid::parse_str(&id)
-        .map_err(|_| AppError::NotFound("گفتگو پیدا نشد".into()))?;
-    let thread = sqlx::query(
-        "SELECT chat_id, telegram_user_id, status FROM feedback_threads WHERE id = $1",
-    )
-    .bind(thread_id)
-    .fetch_optional(&state.pool)
-    .await?
-    .ok_or_else(|| AppError::NotFound("گفتگو پیدا نشد".into()))?;
+    let thread_id =
+        Uuid::parse_str(&id).map_err(|_| AppError::NotFound("گفتگو پیدا نشد".into()))?;
+    let thread =
+        sqlx::query("SELECT chat_id, telegram_user_id, status FROM feedback_threads WHERE id = $1")
+            .bind(thread_id)
+            .fetch_optional(&state.pool)
+            .await?
+            .ok_or_else(|| AppError::NotFound("گفتگو پیدا نشد".into()))?;
 
     let chat_id = thread
         .get::<Option<i64>, _>("chat_id")
@@ -887,15 +876,18 @@ pub async fn reply_to_report(
         return Ok(Json(json!({ "ok": true, "internal": true })));
     }
 
-    let chat_id = chat_id
-        .ok_or_else(|| AppError::BadRequest("این گفتگو مقصد تلگرام ندارد".into()))?;
+    let chat_id =
+        chat_id.ok_or_else(|| AppError::BadRequest("این گفتگو مقصد تلگرام ندارد".into()))?;
     let token = state
         .config
         .telegram_bot_token
         .as_deref()
         .ok_or_else(|| AppError::Internal("TELEGRAM_BOT_TOKEN configured نیست".into()))?;
 
-    let result = state.telegram.send_message(token, chat_id, &text, None).await;
+    let result = state
+        .telegram
+        .send_message(token, chat_id, &text, None)
+        .await;
     let (status, delivered_id) = match result {
         Ok(message_id) => ("sent".to_string(), message_id),
         Err(()) => ("delivery_uncertain".to_string(), None),
@@ -994,11 +986,10 @@ async fn read_setting<T: for<'de> Deserialize<'de>>(
     state: &AppState,
     key: &str,
 ) -> Result<Option<T>, AppError> {
-    let value: Option<Value> =
-        sqlx::query_scalar("SELECT value FROM app_settings WHERE key = $1")
-            .bind(key)
-            .fetch_optional(&state.pool)
-            .await?;
+    let value: Option<Value> = sqlx::query_scalar("SELECT value FROM app_settings WHERE key = $1")
+        .bind(key)
+        .fetch_optional(&state.pool)
+        .await?;
     Ok(value.and_then(|v| serde_json::from_value(v).ok()))
 }
 
@@ -1052,7 +1043,7 @@ pub async fn update_settings(
     if let Some(welcome) = payload.welcome_message {
         let welcome = welcome.trim().to_string();
         let len = welcome.chars().count();
-        if len < 5 || len > 2000 {
+        if !(5..=2000).contains(&len) {
             return Err(AppError::BadRequest(
                 "متن خوش‌آمد باید بین ۵ تا ۲۰۰۰ نویسه باشد".into(),
             ));
@@ -1136,15 +1127,14 @@ pub async fn telegram_webhook_info(
         "{}/bot{token}/getWebhookInfo",
         state.telegram.api_base().trim_end_matches('/')
     );
-    let response = state
-        .http
-        .get(&endpoint)
-        .send()
-        .await
-        .map_err(|e| {
-            tracing::warn!(error_type = "telegram_webhook_info_failed", timed_out = e.is_timeout(), "getWebhookInfo failed");
-            AppError::Internal("ارتباط با تلگرام برقرار نشد".into())
-        })?;
+    let response = state.http.get(&endpoint).send().await.map_err(|e| {
+        tracing::warn!(
+            error_type = "telegram_webhook_info_failed",
+            timed_out = e.is_timeout(),
+            "getWebhookInfo failed"
+        );
+        AppError::Internal("ارتباط با تلگرام برقرار نشد".into())
+    })?;
     let data: Value = response
         .json()
         .await
@@ -1205,7 +1195,11 @@ pub async fn set_telegram_webhook(
         .send()
         .await
         .map_err(|e| {
-            tracing::warn!(error_type = "telegram_set_webhook_failed", timed_out = e.is_timeout(), "setWebhook failed");
+            tracing::warn!(
+                error_type = "telegram_set_webhook_failed",
+                timed_out = e.is_timeout(),
+                "setWebhook failed"
+            );
             AppError::Internal("ارتباط با تلگرام برقرار نشد".into())
         })?;
     let data: Value = response
@@ -1213,9 +1207,7 @@ pub async fn set_telegram_webhook(
         .await
         .map_err(|_| AppError::Internal("پاسخ تلگرام قابل خواندن نبود".into()))?;
     if data.get("ok").and_then(Value::as_bool) != Some(true) {
-        return Err(AppError::BadRequest(
-            "تنظیم وب‌هوک تلگرام ناموفق بود".into(),
-        ));
+        return Err(AppError::BadRequest("تنظیم وب‌هوک تلگرام ناموفق بود".into()));
     }
     Ok(Json(json!({ "ok": true, "url": webhook_url })))
 }
@@ -1283,7 +1275,11 @@ pub async fn broadcast_message(
     for chat_id in recipients.iter() {
         // The shared TelegramSender rate-limits every send, so the broadcast
         // loop no longer needs its own fixed sleep.
-        match state.telegram.send_message(token, *chat_id, &text, None).await {
+        match state
+            .telegram
+            .send_message(token, *chat_id, &text, None)
+            .await
+        {
             Ok(_) => sent += 1,
             Err(()) => failed += 1,
         }

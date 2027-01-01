@@ -1,18 +1,14 @@
 use axum::{
+    Json,
     extract::State,
     http::{HeaderMap, StatusCode},
-    Json,
 };
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use std::sync::Arc;
 use uuid::Uuid;
 
-use crate::{
-    auth::extract_session_from_headers,
-    common::AppError,
-    AppState,
-};
+use crate::{AppState, auth::extract_session_from_headers, common::AppError};
 
 #[derive(Debug, Deserialize)]
 pub struct CreateReportRequest {
@@ -29,7 +25,9 @@ pub async fn create_report(
     Json(payload): Json<CreateReportRequest>,
 ) -> Result<(StatusCode, Json<Value>), AppError> {
     if payload.details.trim().chars().count() < 10 {
-        return Err(AppError::BadRequest("توضیح مشکل باید حداقل ۱۰ نویسه باشد".into()));
+        return Err(AppError::BadRequest(
+            "توضیح مشکل باید حداقل ۱۰ نویسه باشد".into(),
+        ));
     }
     let user_id = extract_session_from_headers(&headers, &state.config.session_secret)
         .ok()

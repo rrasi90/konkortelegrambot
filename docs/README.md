@@ -7,19 +7,19 @@
 | پوشه | کاربرد | مرجع کلیدی |
 |---|---|---|
 | `docs/aer/` | تصمیم‌های معماری و گزارش‌های اجرایی مأموریت AER | [AER04_CANONICAL_EXAM_REGISTRY.md](aer/AER04_CANONICAL_EXAM_REGISTRY.md) |
-| `docs/architecture/` | معماری هدف، مدل جامع آزمون و طراحی موتورها | [TARGET_ARCHITECTURE.md](architecture/TARGET_ARCHITECTURE.md) |
+| `docs/architecture/` | معماری زنده، معماری هدف، مدل جامع آزمون و طراحی موتورها | [system-architecture.md](architecture/system-architecture.md) |
 | `docs/audit/` | خط مبنا، معماری، مدل داده، ماتریس قابلیت و گزارش دروازه‌ها | [GATE_0_REPORT.md](audit/GATE_0_REPORT.md) |
 | `docs/data/` | رجیستری ساختار رسمی آزمون و واژگان داده | [EXAM_STRUCTURE_REGISTRY.md](data/EXAM_STRUCTURE_REGISTRY.md) |
 | `docs/qa/` | ماتریس پوشش صلاحیت و شاهدهای کیفیت | [ELIGIBILITY_COVERAGE_MATRIX.md](qa/ELIGIBILITY_COVERAGE_MATRIX.md) |
-| `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) |
+| `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ، مربی و لیگ مطالعه و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) و [MINIAPP_MENTOR_LEAGUE_AND_SIMPLIFICATION_PLAN_FA.md](design/MINIAPP_MENTOR_LEAGUE_AND_SIMPLIFICATION_PLAN_FA.md) |
 | `docs/learning/` | راهبرد تجربهٔ یادگیری داستان‌محور و صوتی، استاندارد اسکیل‌های داستان‌نویسی، پادکست و پایلوت | [LEARNING_EXPERIENCE_STRATEGY.md](learning/LEARNING_EXPERIENCE_STRATEGY.md) |
 | `docs/pipeline/` | پایپ‌لاین چهارمرحله‌ای محتوای آزمون‌های دکتری | [TOURISM_2170_PIPELINE_STATUS_FA.md](pipeline/TOURISM_2170_PIPELINE_STATUS_FA.md) |
-| `docs/api/` | قرارداد مسیرهای API و احراز هویت ورکر | [api.md](api/api.md) |
+| `docs/api/` | مرجع مسیرهای API زنده در README و قرارداد تاریخی مسیر قدیمی ورکر | [api.md](api/api.md) |
 | `docs/product/` | تعریف مسئله و بوم محصول | [product-brief.md](product/product-brief.md) |
 | `docs/roadmap/` | نقشهٔ راه جامع و اولویت‌های اجرا | [AEL_Master_Roadmap_FA_2026-11-05.md](roadmap/AEL_Master_Roadmap_FA_2026-11-05.md) |
-| `docs/operations/` | چک‌لیست آمادگی استقرار و راهنمای عملیاتی | [PRODUCTION_READINESS_CHECKLIST.md](operations/PRODUCTION_READINESS_CHECKLIST.md) |
-| `docs/deploy/` | دستورالعمل استقرار زنده و سناریوهای بازگشت | [ACTIVATION_RUNBOOK_20261103.md](deploy/ACTIVATION_RUNBOOK_20261103.md) |
-| `docs/security/` | ممیزی‌های امنیتی و مرز تحویل محتوا | [SECURITY_AUDIT.md](security/SECURITY_AUDIT.md) |
+| `docs/operations/` | چک‌لیست تاریخی آمادگی مسیر قدیمی و راهنمای عملیاتی؛ مرجع استقرار زنده [altare-deployment.md](deployment/altare-deployment.md) است | [PRODUCTION_READINESS_CHECKLIST.md](operations/PRODUCTION_READINESS_CHECKLIST.md) |
+| `docs/deploy/` | ران‌بوک تاریخی استقرار مسیر قدیمی `Cloudflare`؛ مرجع استقرار زنده `docs/deployment/altare-deployment.md` است | [ACTIVATION_RUNBOOK_20261103.md](deploy/ACTIVATION_RUNBOOK_20261103.md) |
+| `docs/security/` | ممیزی‌های امنیتی تاریخ‌دار مسیر قدیمی و مرز تحویل محتوا؛ وضعیت زنده در [README.md](../README.md) | [SECURITY_AUDIT.md](security/SECURITY_AUDIT.md) |
 | `docs/ael-content/` | چرخهٔ ممیزی درس‌به‌درس و دفتر وضعیت درس‌ها | [COURSE_AUDIT_ROADMAP.md](ael-content/COURSE_AUDIT_ROADMAP.md) |
 | `docs/ael-next/` | راهنماهای اجرایی مسیر یادگیری، منابع و پذیرش | [00_START_HERE_FA.md](ael-next/00_START_HERE_FA.md) |
 | `docs/content-coverage/` | پوشش کتاب‌ها، فصل‌ها و ثبت کدهای آزمون | [BOOKS-COVERAGE.md](content-coverage/BOOKS-COVERAGE.md) |
@@ -59,7 +59,7 @@
 - [مبنای اجرای ممیزی سؤال](audit/QUESTION_READINESS_BASELINE.md): فرمان‌ها، کد خروج و اثر انگشت خروجی‌ها.
 - [تکلیف دفترچه‌های گزارش‌شدهٔ مالک](audit/ANSWER_KEY_OWNER_BOOKLETS_FA.md): متن دست‌نویسِ منتقل‌شده از گزارش تولیدی کلید پاسخ و اصول ثبت پاسخ مشتق‌شده.
 - [ممیزی سؤال‌های بی‌پاسخ و توضیح ناکافی](audit/UNANSWERED_AND_EXPLANATION_AUDIT_FA.md): مرحلهٔ شناسایی، فهرست مسئله‌دارها، امتیاز rubric توضیح و پروندهٔ نمونه‌های تطبیق‌داده‌شده.
-- [دفتر مسائل تکمیل بانک سؤال](../content/audit/completion-issue-register.csv) — ردیف اجرایی هر سؤال غیرسالم؛ بازتولید با `npm run audit:completion-register` و دریافت JSONL/CSV از artifact اجرای CI.
+- دفتر مسائل تکمیل بانک سؤال: فایل تولیدشدهٔ `content/audit/completion-issue-register.csv` در artifact اجرای CI؛ ردیف اجرایی هر سؤال غیرسالم و بازتولید با `npm run audit:completion-register`.
 - [فرهنگ متریک](audit/METRIC_DICTIONARY_FA.md) — تعریف اجرایی هر متریک و قاعدهٔ بازتولید.
 - [موانع باز](audit/OPEN_BLOCKERS.md) — موانع بیرونی، تصمیم‌های موکول‌شده و فرمان دقیق رفع.
 - [آمادگی انتشار](audit/RELEASE_READINESS_FA.md) — حکم `NO_GO` تولید، دروازه‌ها، ریسک‌ها، ترتیب استقرار و بازگشت.
