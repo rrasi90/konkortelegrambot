@@ -74,6 +74,11 @@ import type { NormalizedExamLevel, ProfileExamLevel } from '@ael/contracts';
 import { answerLearningQuiz, finishLearningQuiz, learningOverview, startLearningQuiz, startTransferQuiz } from './learning-paths';
 import { learningCourses } from './learning-catalog';
 import {
+  getWorkerExamMapCatalog,
+  getWorkerExamMapSummary,
+  isWorkerFoundationMasterQuestion,
+} from './exam-map-catalog';
+import {
   detectExamPhase,
   initializeFSRSState,
   Rating,
@@ -101,6 +106,7 @@ import { createAdminRouter } from './admin/routes';
 import { loadPublishedCatalog } from './catalog/service';
 import { MemoryAdminStore, SupabaseAdminStore, sha256Hex, type AdminStore } from './admin/store';
 import { hasPermission } from './admin/rbac';
+import { ExamContentRepository, ExamContentRepositoryError } from './exam-content-repository';
 
 export interface Env {
   ENVIRONMENT?: string;
@@ -705,7 +711,82 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     });
   }
 
-  app.get('/api/lessons', (c) => c.json({ courses: COURSES_LESSONS }));
+  app.get('/api/lessons', (c) =>
+    c.json({ courses: COURSES_LESSONS, examMap: getWorkerExamMapSummary() }),
+  );
+
+  // کاتالوگ اجرایی نقشهٔ ملی آزمون (درِس‌ها، مجموعه‌ها، جایگذاری و پایهٔ ارشد).
+  app.get('/api/exam-map', (c) => c.json(getWorkerExamMapCatalog()));
+
+  // مسیرهای canonical محتوای آزمون — فقط از PostgreSQL/Supabase REST، با projection و صفحه‌بندی محدود.
+  const examContentRoute = async (c: Context, handler: (repo: ExamContentRepository) => Promise<unknown>): Promise<Response> => {
+    const repo = ExamContentRepository.fromEnv(env);
+    if (!repo) return c.json({ error: 'EXAM_CONTENT_DB_NOT_CONFIGURED' }, 503);
+    try {
+      return c.json({ ok: true, data: await handler(repo) });
+    } catch (error) {
+      if (error instanceof ExamContentRepositoryError) {
+        return new Response(JSON.stringify({ error: error.message }), { status: error.status, headers: { 'content-type': 'application/json; charset=utf-8' } });
+      }
+      throw error;
+    }
+  };
+  const optionalNumberParam = (value: string | undefined): number | undefined =>
+    value === undefined || value === '' ? undefined : Number(value);
+  app.get('/api/exam-content/exam-map', (c) => examContentRoute(c, (repo) => repo.getExamMap({
+    level: c.req.query('level') || undefined,
+    year: optionalNumberParam(c.req.query('year')),
+    collection: c.req.query('collection') || undefined,
+    combination: c.req.query('combination') || undefined,
+  })));
+  app.get('/api/exam-content/questions', (c) => examContentRoute(c, (repo) => repo.searchQuestions({
+    query: c.req.query('q') || undefined,
+    year: optionalNumberParam(c.req.query('year')),
+    level: c.req.query('level') || undefined,
+    collection: c.req.query('collection') || undefined,
+    topic: c.req.query('topic') || undefined,
+    limit: optionalNumberParam(c.req.query('limit')),
+    offset: optionalNumberParam(c.req.query('offset')),
+  })));
+  // عمومی: فقط سؤال publishable و projection امن؛ پاسخ/توضیح/evidence هرگز برنمی‌گردد.
+  app.get('/api/exam-content/questions/:id', (c) => examContentRoute(c, async (repo) => {
+    const detail = await repo.getQuestion(c.req.param('id'));
+    if (!detail) return { question: null };
+    return detail;
+  }));
+  app.get('/api/exam-content/questions/:id/appearances', (c) => examContentRoute(c, (repo) => repo.getAppearances(c.req.param('id'))));
+  app.get('/api/exam-content/topics', (c) => examContentRoute(c, (repo) => repo.getTopics({
+    parent: c.req.query('parent') || undefined,
+    collection: c.req.query('collection') || undefined,
+    kind: c.req.query('kind') || undefined,
+    limit: optionalNumberParam(c.req.query('limit')),
+    offset: optionalNumberParam(c.req.query('offset')),
+  })));
+  app.get('/api/exam-content/flashcards', (c) => examContentRoute(c, (repo) => repo.getFlashcards({
+    topic: c.req.query('topic') || undefined,
+    course: c.req.query('course') || undefined,
+    limit: optionalNumberParam(c.req.query('limit')),
+    offset: optionalNumberParam(c.req.query('offset')),
+  })));
+
+  // مدیریتی: از احراز هویت/RBAC موجود استفاده می‌کند (ADMIN_API_TOKEN یا نشست ادمین با registry:read).
+  const examContentAdminAuthorized = async (c: AppContext): Promise<boolean> => {
+    if (isAdminAuthorized(c)) return true;
+    const identity = await adminIdentify(c);
+    return Boolean(identity && hasPermission(identity.roles, 'registry:read'));
+  };
+  const examContentAdminRoute = async (c: Context, handler: (repo: ExamContentRepository) => Promise<unknown>): Promise<Response> => {
+    if (!(await examContentAdminAuthorized(c))) return c.json({ error: 'دسترسی مدیریت مجاز نیست' }, 403);
+    return examContentRoute(c, handler);
+  };
+  app.get('/api/exam-content/admin/questions/:id', (c) => examContentAdminRoute(c, async (repo) => {
+    const detail = await repo.getQuestionAdmin(c.req.param('id'));
+    if (!detail) return { question: null };
+    return detail;
+  }));
+  app.get('/api/exam-content/admin/questions/:id/appearances', (c) =>
+    examContentAdminRoute(c, (repo) => repo.getAppearancesAdmin(c.req.param('id'))));
+  app.get('/api/exam-content/admin/coverage', (c) => examContentAdminRoute(c, (repo) => repo.getCoverage()));
 
   /**
    * مأموریت v2 — Phase 1/3/7:
@@ -3331,7 +3412,9 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
   app.post('/api/practice/attempts', async (c) => {
     const user = await currentUser(c);
     if (!user) return authError(c);
-    const body = (await c.req.json().catch(() => null)) as { questionIds?: unknown } | null;
+    const body = (await c.req.json().catch(() => null)) as
+      | { questionIds?: unknown; studyFoundation?: unknown }
+      | null;
     const questionIds = body?.questionIds;
     if (
       !Array.isArray(questionIds) ||
@@ -3352,13 +3435,21 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
     const state = await loadEngineState(user.id);
     const selection = await store.getActiveExamSelection(user.id);
     const candidateScope = resolveCandidateTrackScope(selection, user.activeTracks);
+    const profileExamLevel = toStructuralExamLevel(selection?.examLevel ?? null);
+    // حالت صریح «مطالعهٔ پایهٔ ارشد برای دکتری»: فقط وقتی پروفایل سرور دکتری است و
+    // سؤال در کاتالوگ به‌عنوان پایهٔ ارشد (۱۱۴۲) ثبت شده باشد. تمرین عادی و آزمون
+    // رسمی همچنان مرز سطح را سخت‌گیرانه حفظ می‌کنند.
+    const studyFoundationAllowed =
+      body?.studyFoundation === true && profileExamLevel === 'doctorate';
     const facts: QuestionEligibilityFacts[] = [];
     const preBlocked: { questionId: string; reason: string }[] = [];
     for (const id of questionIds as string[]) {
+      const foundationQuestion =
+        studyFoundationAllowed && isWorkerFoundationMasterQuestion(id);
       const catalogQuestion = state.questions.get(id);
       if (catalogQuestion) {
         const node = state.nodes.get(catalogQuestion.nodeId);
-        if (!node || !isTrackInCandidateScope(node.track, candidateScope)) {
+        if (!foundationQuestion && (!node || !isTrackInCandidateScope(node.track, candidateScope))) {
           preBlocked.push({
             questionId: id,
             reason: node ? 'candidate_scope_mismatch' : 'candidate_scope_unmapped',
@@ -3388,7 +3479,7 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
         continue;
       }
       const registryNode = registryFacts.nodeId ? state.nodes.get(registryFacts.nodeId) : undefined;
-      if (!registryNode || !isTrackInCandidateScope(registryNode.track, candidateScope)) {
+      if (!foundationQuestion && (!registryNode || !isTrackInCandidateScope(registryNode.track, candidateScope))) {
         preBlocked.push({
           questionId: id,
           reason: registryNode ? 'candidate_scope_mismatch' : 'candidate_scope_unmapped',
@@ -3397,17 +3488,49 @@ export function createApp(env: Env, options: CreateAppOptions = {}): Hono<{ Vari
       }
       facts.push(registryFacts);
     }
-    const practiceEligibility = evaluateQuestionSet(
-      facts,
-      {
-        examLevel: toStructuralExamLevel(selection?.examLevel ?? null),
-        profileVersion: buildProfileVersion({
-          examLevel: toStructuralExamLevel(selection?.examLevel ?? null),
-          examYear: selection?.examYear ?? null,
-        }),
-      },
-      { activity: 'practice', surface: 'server_session' },
+    const evaluatePart = (partFacts: QuestionEligibilityFacts[], examLevel: typeof profileExamLevel) =>
+      evaluateQuestionSet(
+        partFacts,
+        {
+          examLevel,
+          profileVersion: buildProfileVersion({
+            examLevel,
+            examYear: selection?.examYear ?? null,
+          }),
+        },
+        { activity: 'practice', surface: 'server_session' },
+      );
+    const foundationIds = new Set(
+      studyFoundationAllowed
+        ? facts
+            .filter((fact) => isWorkerFoundationMasterQuestion(fact.questionId))
+            .map((fact) => fact.questionId)
+        : [],
     );
+    const regularFacts = facts.filter((fact) => !foundationIds.has(fact.questionId));
+    const foundationFacts = facts.filter((fact) => foundationIds.has(fact.questionId));
+    const regularEligibility = evaluatePart(regularFacts, profileExamLevel);
+    const foundationEligibility = foundationFacts.length
+      ? evaluatePart(foundationFacts, 'master')
+      : null;
+    const allResults = [...regularEligibility.results, ...(foundationEligibility?.results ?? [])];
+    const exclusionReasons: Record<string, number> = {
+      ...regularEligibility.summary.exclusionReasons,
+    };
+    for (const [code, count] of Object.entries(foundationEligibility?.summary.exclusionReasons ?? {})) {
+      exclusionReasons[code] = (exclusionReasons[code] ?? 0) + count;
+    }
+    const practiceEligibility = {
+      results: allResults,
+      summary: {
+        ...regularEligibility.summary,
+        total: allResults.length,
+        allowed: allResults.filter((result) => result.decision === 'allowed').length,
+        excluded: allResults.filter((result) => result.decision === 'excluded').length,
+        unknown: allResults.filter((result) => result.decision === 'unknown').length,
+        exclusionReasons: exclusionReasons as typeof regularEligibility.summary.exclusionReasons,
+      },
+    };
     const evaluatedBlocked = practiceEligibility.results
       .filter((result) => result.decision !== 'allowed')
       .map((result) => result.questionId);
