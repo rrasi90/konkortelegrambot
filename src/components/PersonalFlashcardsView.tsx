@@ -1,31 +1,49 @@
-import React, { useMemo, useRef, useState } from 'react';
-import { AlertCircle, CheckCircle2, Plus, Trash2, Upload } from 'lucide-react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { AlertCircle, CheckCircle2, ListChecks, Plus, Trash2, Upload } from 'lucide-react';
 import { FLASHCARD_COURSES } from '../data/flashcards';
 import { ContentReportButton } from './ContentReportButton';
 import { DECK_STATS } from '../data/flashcardDeck';
 import {
   addUserFlashcard,
+  addUserQuestion,
   commitImportedCards,
   loadUserFlashcards,
   parseFlashcardImport,
   removeUserFlashcard,
   serializeFlashcardBackup,
+  USER_FLASHCARDS_EVENT,
   type UserFlashcard,
 } from '../utils/userFlashcards';
 import type { CardLayer } from '../data/flashcardDeck';
 import { GlassSelect } from './ui/glass-select';
+import { Segmented } from './ui';
+import { toFaDigits } from '../utils/persianDigits';
+
+type ComposerMode = 'card' | 'question';
+
+const MODE_OPTIONS: Array<{ id: ComposerMode; label: string }> = [
+  { id: 'card', label: 'ثبت کارت جدید' },
+  { id: 'question', label: 'ثبت سؤال جدید' },
+];
 
 const LAYER_HINT: Record<CardLayer, string> = {
-  L1: 'یادآوری: تعریف، فاکت یا فرمول کوتاه.',
+  L1: 'یادآوری: تعریف، فکت یا فرمول کوتاه.',
   L2: 'فهم: چرا، رابطه یا مقایسه.',
   L3: 'مرز: استثنا، محدودیت یا شرایط شکست.',
 };
 
+const EMPTY_OPTIONS = ['', '', '', ''];
+
 export const PersonalFlashcardsView: React.FC = () => {
   const [cards, setCards] = useState<UserFlashcard[]>(() => loadUserFlashcards());
+  const [mode, setMode] = useState<ComposerMode>('card');
   const [front, setFront] = useState('');
   const [back, setBack] = useState('');
   const [extra, setExtra] = useState('');
+  const [question, setQuestion] = useState('');
+  const [options, setOptions] = useState<string[]>(EMPTY_OPTIONS);
+  const [correctOption, setCorrectOption] = useState<number | null>(null);
+  const [explanation, setExplanation] = useState('');
   const [courseId, setCourseId] = useState('mkt');
   const [layer, setLayer] = useState<CardLayer>('L1');
   const [errors, setErrors] = useState<string[]>([]);
@@ -43,7 +61,17 @@ export const PersonalFlashcardsView: React.FC = () => {
 
   const refresh = () => setCards(loadUserFlashcards());
 
-  const handleAdd = () => {
+  useEffect(() => {
+    const onChange = () => refresh();
+    window.addEventListener(USER_FLASHCARDS_EVENT, onChange);
+    window.addEventListener('storage', onChange);
+    return () => {
+      window.removeEventListener(USER_FLASHCARDS_EVENT, onChange);
+      window.removeEventListener('storage', onChange);
+    };
+  }, []);
+
+  const handleAddCard = () => {
     const result = addUserFlashcard({ front, back, extra, courseId, layer });
     if (result.errors.length > 0) {
       setErrors(result.errors);
@@ -55,6 +83,27 @@ export const PersonalFlashcardsView: React.FC = () => {
     setFront('');
     setBack('');
     setExtra('');
+    refresh();
+  };
+
+  const handleAddQuestion = () => {
+    if (correctOption === null) {
+      setErrors(['گزینهٔ درست را مشخص کن.']);
+      setNotice(null);
+      return;
+    }
+    const result = addUserQuestion({ question, options, correctOption, explanation, courseId });
+    if (result.errors.length > 0) {
+      setErrors(result.errors);
+      setNotice(null);
+      return;
+    }
+    setErrors([]);
+    setNotice('سؤال ذخیره شد و در جلسهٔ مرور بعدی می‌آید.');
+    setQuestion('');
+    setOptions(EMPTY_OPTIONS);
+    setCorrectOption(null);
+    setExplanation('');
     refresh();
   };
 
@@ -74,7 +123,7 @@ export const PersonalFlashcardsView: React.FC = () => {
   const handleCommitImport = () => {
     if (importPreview.length === 0) return;
     commitImportedCards(importPreview);
-    setNotice(`${importPreview.length} کارت وارد شد.`);
+    setNotice(`${toFaDigits(importPreview.length)} کارت وارد شد.`);
     setImportPreview([]);
     setImportText('');
     setImportErrors([]);
@@ -104,121 +153,209 @@ export const PersonalFlashcardsView: React.FC = () => {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = 'ael-flashcards.json';
+    link.download = 'ael-flashcards-backup.json';
     link.click();
     URL.revokeObjectURL(url);
-    setNotice('پشتیبان JSON ساخته شد.');
+    setNotice('پشتیبان کارت‌ها ساخته شد.');
+  };
+
+  const setOptionAt = (index: number, value: string) => {
+    setOptions((prev) => prev.map((item, i) => (i === index ? value : item)));
   };
 
   return (
-    <div className="max-w-xl mx-auto space-y-4 my-4">
-      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+    <div className="mx-auto my-4 max-w-xl space-y-4" dir="rtl">
+      <div className="glass p-4">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <h2 className="text-base font-extrabold text-slate-900 dark:text-white">کارت‌های من</h2>
-            <p className="mt-1 text-sm leading-6 text-slate-500 dark:text-slate-400">
-              یک مفهوم در هر کارت. کارت خصوصی است و روی همین دستگاه ذخیره می‌شود؛ با پشتیبان JSON می‌توانی آن را منتقل کنی.
+            <h2 className="text-base font-extrabold text-[var(--text)]">کارت‌های من</h2>
+            <p className="mt-1 text-sm leading-6 text-[var(--text-2)]">
+              کارت یا سؤال خودت را بساز؛ خصوصی است و روی همین دستگاه می‌ماند.
             </p>
           </div>
-          <span className="shrink-0 rounded-full bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-xs font-bold text-slate-500 dark:text-slate-300">
-            {cards.length}
-          </span>
+          <span className="chip shrink-0">{toFaDigits(cards.length)} کارت</span>
         </div>
-        <div className="mt-3 rounded-xl bg-emerald-500/10 border border-emerald-500/20 px-3 py-2 text-xs leading-5 text-emerald-700 dark:text-emerald-300">
-          {DECK_STATS.ankiUsable} کارت متنی از فایل انکی آماده است. کارت‌های تصویری بدون فایل تصویر نمایش داده نمی‌شوند.
+        <div className="mt-3 rounded-xl border border-[var(--brand-border)] bg-[var(--brand-soft)] px-3 py-2 text-sm leading-6 text-[var(--text-2)]">
+          {toFaDigits(DECK_STATS.ankiUsable)} کارت متنی از فایل انکی آماده است. کارت‌های تصویری بدون فایل تصویر نمایش داده نمی‌شوند.
         </div>
       </div>
 
-      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4 space-y-3">
-        <div className="flex items-center gap-2 text-sm font-bold text-slate-800 dark:text-slate-100">
-          <Plus className="w-4 h-4 text-emerald-600" /> کارت تازه
-        </div>
-        <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
-          روی کارت
-          <textarea
-            value={front}
-            onChange={(event) => setFront(event.target.value)}
-            rows={2}
-            placeholder="مثلاً: نیاز پنهان"
-            className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-base text-slate-900 dark:text-slate-100"
-          />
-        </label>
-        <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
-          پاسخ
-          <textarea
-            value={back}
-            onChange={(event) => setBack(event.target.value)}
-            rows={3}
-            placeholder="یک جملهٔ کوتاه و دقیق."
-            className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-base text-slate-900 dark:text-slate-100"
-          />
-        </label>
-        <div className="grid grid-cols-2 gap-2">
-          <GlassSelect
-            label="درس"
-            value={courseId}
-            options={courseOptions.map((course) => ({ value: course.id, label: course.title }))}
-            onValueChange={(val) => setCourseId(val)}
-          />
-          <GlassSelect
-            label="لایه"
-            value={layer}
-            options={[
-              { value: 'L1', label: 'L1 — یادآوری' },
-              { value: 'L2', label: 'L2 — فهم' },
-              { value: 'L3', label: 'L3 — مرز' },
-            ]}
-            onValueChange={(val) => setLayer(val as CardLayer)}
-          />
-        </div>
-        <p className="text-[11px] leading-5 text-slate-500 dark:text-slate-400">{LAYER_HINT[layer]}</p>
-        <label className="block text-xs font-bold text-slate-600 dark:text-slate-300">
-          توضیح اختیاری
-          <input
-            value={extra}
-            onChange={(event) => setExtra(event.target.value)}
-            placeholder="منبع یا نکتهٔ کمکی"
-            className="mt-1 w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-sm text-slate-900 dark:text-slate-100"
-          />
-        </label>
+      <div className="glass space-y-3 p-4">
+        <Segmented<ComposerMode>
+          ariaLabel="نوع مورد جدید"
+          value={mode}
+          onChange={(next) => {
+            setMode(next);
+            setErrors([]);
+            setNotice(null);
+          }}
+          options={MODE_OPTIONS}
+        />
+
+        {mode === 'card' && (
+          <>
+            <label className="block text-sm font-bold text-[var(--text-2)]">
+              روی کارت
+              <textarea
+                value={front}
+                onChange={(event) => setFront(event.target.value)}
+                rows={2}
+                placeholder="مثلاً: نیاز پنهان"
+                className="mt-1 w-full rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-base text-[var(--text)]"
+              />
+            </label>
+            <label className="block text-sm font-bold text-[var(--text-2)]">
+              پاسخ
+              <textarea
+                value={back}
+                onChange={(event) => setBack(event.target.value)}
+                rows={3}
+                placeholder="یک جملهٔ کوتاه و دقیق."
+                className="mt-1 w-full rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-base text-[var(--text)]"
+              />
+            </label>
+            <div className="grid grid-cols-2 gap-2">
+              <GlassSelect
+                label="درس"
+                value={courseId}
+                options={courseOptions.map((course) => ({ value: course.id, label: course.title }))}
+                onValueChange={(val) => setCourseId(val)}
+              />
+              <GlassSelect
+                label="نوع یادگیری"
+                value={layer}
+                options={[
+                  { value: 'L1', label: 'یادآوری' },
+                  { value: 'L2', label: 'فهم' },
+                  { value: 'L3', label: 'مرز' },
+                ]}
+                onValueChange={(val) => setLayer(val as CardLayer)}
+              />
+            </div>
+            <p className="text-xs leading-5 text-[var(--text-3)]">{LAYER_HINT[layer]}</p>
+            <label className="block text-sm font-bold text-[var(--text-2)]">
+              نکتهٔ کمکی (اختیاری)
+              <input
+                value={extra}
+                onChange={(event) => setExtra(event.target.value)}
+                placeholder="منبع یا نکتهٔ کوتاه"
+                className="mt-1 w-full rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-base text-[var(--text)]"
+              />
+            </label>
+          </>
+        )}
+
+        {mode === 'question' && (
+          <>
+            <label className="block text-sm font-bold text-[var(--text-2)]">
+              متن سؤال
+              <textarea
+                value={question}
+                onChange={(event) => setQuestion(event.target.value)}
+                rows={3}
+                placeholder="سؤال را اینجا بنویس."
+                className="mt-1 w-full rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-base text-[var(--text)]"
+              />
+            </label>
+            <GlassSelect
+              label="درس"
+              value={courseId}
+              options={courseOptions.map((course) => ({ value: course.id, label: course.title }))}
+              onValueChange={(val) => setCourseId(val)}
+            />
+            <fieldset className="space-y-2">
+              <legend className="text-sm font-bold text-[var(--text-2)]">
+                گزینه‌ها؛ کنار گزینهٔ درست را بزن.
+              </legend>
+              {options.map((option, index) => {
+                const active = correctOption === index;
+                return (
+                  <div key={index} className="flex items-center gap-2">
+                    <label
+                      className={`flex min-h-[44px] min-w-[44px] shrink-0 cursor-pointer items-center justify-center rounded-xl border text-xs font-bold ${
+                        active
+                          ? 'border-[var(--brand)] bg-[var(--brand-soft)] text-[var(--brand)]'
+                          : 'border-[var(--border)] text-[var(--text-3)]'
+                      }`}
+                    >
+                      <input
+                        type="radio"
+                        name="ael-question-correct"
+                        className="sr-only"
+                        checked={active}
+                        onChange={() => setCorrectOption(index)}
+                      />
+                      <span aria-hidden="true">{active ? 'درست' : toFaDigits(index + 1)}</span>
+                      <span className="sr-only">گزینهٔ {toFaDigits(index + 1)} درست است</span>
+                    </label>
+                    <input
+                      value={option}
+                      onChange={(event) => setOptionAt(index, event.target.value)}
+                      aria-label={`گزینهٔ ${toFaDigits(index + 1)}`}
+                      placeholder={`گزینهٔ ${toFaDigits(index + 1)}`}
+                      className="min-h-[44px] w-full rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-base text-[var(--text)]"
+                    />
+                  </div>
+                );
+              })}
+            </fieldset>
+            <label className="block text-sm font-bold text-[var(--text-2)]">
+              توضیح (اختیاری)
+              <textarea
+                value={explanation}
+                onChange={(event) => setExplanation(event.target.value)}
+                rows={2}
+                placeholder="چرا این گزینه درست است؟"
+                className="mt-1 w-full rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-base text-[var(--text)]"
+              />
+            </label>
+          </>
+        )}
+
         {errors.length > 0 && (
-          <div className="rounded-xl border border-rose-500/30 bg-rose-500/10 p-3 text-xs leading-5 text-rose-700 dark:text-rose-300">
-            {errors.map((error) => <div key={error}>• {error}</div>)}
+          <div className="rounded-xl border border-rose-500/30 bg-rose-500/10 p-3 text-sm leading-6 text-rose-700 dark:text-rose-300">
+            {errors.map((error) => (
+              <div key={error}>• {error}</div>
+            ))}
           </div>
         )}
         {notice && (
-          <div className="flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-700 dark:text-emerald-300">
-            <CheckCircle2 className="w-4 h-4" /> {notice}
+          <div className="flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-3 py-2 text-sm text-emerald-700 dark:text-emerald-300">
+            <CheckCircle2 className="h-4 w-4 shrink-0" aria-hidden="true" /> {notice}
           </div>
         )}
         <button
           type="button"
-          onClick={handleAdd}
-          className="w-full rounded-xl bg-emerald-600 hover:bg-emerald-500 px-4 py-3 text-sm font-extrabold text-white cursor-pointer"
+          onClick={mode === 'card' ? handleAddCard : handleAddQuestion}
+          className="flex min-h-[48px] w-full items-center justify-center gap-2 rounded-xl bg-[var(--brand)] px-4 text-sm font-extrabold text-[var(--brand-ink)] cursor-pointer"
         >
-          ذخیرهٔ کارت
+          <Plus className="h-4 w-4" aria-hidden="true" />
+          {mode === 'card' ? 'ذخیرهٔ کارت' : 'ذخیرهٔ سؤال'}
         </button>
       </div>
 
-      <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
+      <div className="glass p-4">
         <button
           type="button"
           onClick={() => setImportOpen((open) => !open)}
-          className="flex w-full items-center justify-between gap-2 text-sm font-bold text-slate-800 dark:text-slate-100 cursor-pointer"
+          aria-expanded={importOpen}
+          className="flex min-h-[44px] w-full items-center justify-between gap-2 text-sm font-bold text-[var(--text)] cursor-pointer"
         >
-          <span className="flex items-center gap-2"><Upload className="w-4 h-4 text-emerald-600" /> ورود از انکی</span>
-          <span className="text-xs text-slate-400">{importOpen ? 'بستن' : 'باز کردن'}</span>
+          <span className="flex items-center gap-2">
+            <Upload className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" /> بازگردانی از پشتیبان یا فایل انکی
+          </span>
+          <span className="text-xs text-[var(--text-3)]">{importOpen ? 'بستن' : 'باز کردن'}</span>
         </button>
         {importOpen && (
           <div className="mt-3 space-y-3">
-            <p className="text-xs leading-5 text-slate-500 dark:text-slate-400">
-              هر خط یک کارت: روی کارت، TAB یا کاما، پاسخ. ستون سوم اختیاری است. فایل CSV، TSV یا JSON پشتیبان هم پذیرفته می‌شود.
+            <p className="text-sm leading-6 text-[var(--text-2)]">
+              هر خط یک کارت است: روی کارت، بعد پاسخ. فایل پشتیبان یا خروجی متنی انکی هم پذیرفته می‌شود.
             </p>
             <div className="flex flex-wrap gap-2">
               <button
                 type="button"
                 onClick={() => fileInputRef.current?.click()}
-                className="min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer"
+                className="min-h-[44px] rounded-xl border border-[var(--border)] px-3 py-2 text-sm font-bold text-[var(--text-2)] cursor-pointer"
               >
                 انتخاب فایل
               </button>
@@ -226,16 +363,18 @@ export const PersonalFlashcardsView: React.FC = () => {
                 ref={fileInputRef}
                 type="file"
                 accept=".tsv,.csv,.json,text/plain,application/json"
-                onChange={(event) => { void handleFile(event); }}
+                onChange={(event) => {
+                  void handleFile(event);
+                }}
                 className="hidden"
               />
               <button
                 type="button"
                 onClick={handleExport}
                 disabled={cards.length === 0}
-                className="min-h-[44px] rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-bold text-slate-700 dark:text-slate-200 disabled:opacity-40 cursor-pointer"
+                className="min-h-[44px] rounded-xl border border-[var(--border)] px-3 py-2 text-sm font-bold text-[var(--text-2)] disabled:opacity-40 cursor-pointer"
               >
-                پشتیبان JSON
+                گرفتن پشتیبان
               </button>
             </div>
             <textarea
@@ -243,14 +382,15 @@ export const PersonalFlashcardsView: React.FC = () => {
               onChange={(event) => setImportText(event.target.value)}
               rows={5}
               dir="ltr"
+              aria-label="متن کارت‌ها"
               placeholder={'نیاز پنهان\tمشتری می‌داند چه می‌خواهد اما بیان نمی‌کند.'}
-              className="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950 px-3 py-2 text-sm text-slate-900 dark:text-slate-100"
+              className="w-full rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-base text-[var(--text)]"
             />
             <div className="flex gap-2">
               <button
                 type="button"
                 onClick={handlePreviewImport}
-                className="flex-1 rounded-xl border border-slate-200 dark:border-slate-700 px-3 py-2.5 text-xs font-bold text-slate-700 dark:text-slate-200 cursor-pointer"
+                className="min-h-[44px] flex-1 rounded-xl border border-[var(--border)] px-3 text-sm font-bold text-[var(--text-2)] cursor-pointer"
               >
                 پیش‌نمایش
               </button>
@@ -258,20 +398,22 @@ export const PersonalFlashcardsView: React.FC = () => {
                 type="button"
                 onClick={handleCommitImport}
                 disabled={importPreview.length === 0}
-                className="flex-1 rounded-xl bg-emerald-600 disabled:opacity-40 px-3 py-2.5 text-xs font-bold text-white cursor-pointer"
+                className="min-h-[44px] flex-1 rounded-xl bg-[var(--brand)] px-3 text-sm font-bold text-[var(--brand-ink)] disabled:opacity-40 cursor-pointer"
               >
-                ذخیرهٔ {importPreview.length} کارت
+                ذخیرهٔ {toFaDigits(importPreview.length)} کارت
               </button>
             </div>
             {importErrors.length > 0 && (
-              <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-xs leading-5 text-amber-700 dark:text-amber-300">
-                {importErrors.slice(0, 6).map((error) => <div key={error}>• {error}</div>)}
-                {importErrors.length > 6 && <div>و {importErrors.length - 6} خطای دیگر.</div>}
+              <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-sm leading-6 text-amber-700 dark:text-amber-300">
+                {importErrors.slice(0, 6).map((error) => (
+                  <div key={error}>• {error}</div>
+                ))}
+                {importErrors.length > 6 && <div>و {toFaDigits(importErrors.length - 6)} خطای دیگر.</div>}
               </div>
             )}
             {importPreview.length > 0 && (
-              <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/10 p-3 text-xs text-emerald-700 dark:text-emerald-300">
-                {importPreview.length} کارت آمادهٔ ذخیره است.
+              <div className="rounded-xl border border-emerald-500/20 bg-emerald-500/10 p-3 text-sm text-emerald-700 dark:text-emerald-300">
+                {toFaDigits(importPreview.length)} کارت آمادهٔ ذخیره است.
               </div>
             )}
           </div>
@@ -280,52 +422,102 @@ export const PersonalFlashcardsView: React.FC = () => {
 
       <div className="space-y-2">
         {cards.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-6 text-center text-sm text-slate-500">
-            هنوز کارت شخصی نساخته‌ای. کارت اول را از بالا اضافه کن.
+          <div className="rounded-2xl border border-dashed border-[var(--border)] p-6 text-center text-sm leading-6 text-[var(--text-3)]">
+            هنوز کارت شخصی نساخته‌ای. اولین کارت یا سؤال را از بالا اضافه کن.
           </div>
         ) : (
-          cards.map((card) => (
-            <div key={card.id} className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-4">
-              <div className="flex items-start justify-between gap-3">
-                <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <span className="rounded-md bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 text-[10px] font-bold text-slate-500 dark:text-slate-300">{card.layer}</span>
-                    <span className="truncate text-xs text-slate-400">{courseOptions.find((course) => course.id === card.courseId)?.title ?? card.courseId}</span>
-                    {card.sourceQuestionId && (
-                      <span className="rounded-md bg-amber-500/10 px-1.5 py-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-300">از دفتر خطا</span>
+          cards.map((card) => {
+            const isQuestion = card.kind === 'question';
+            const courseTitle = courseOptions.find((course) => course.id === card.courseId)?.title ?? card.courseId;
+            return (
+              <div key={card.id} className="glass p-4">
+                <div className="flex items-start justify-between gap-3">
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="chip">{card.layer}</span>
+                      {isQuestion && (
+                        <span className="chip">
+                          <ListChecks className="h-3.5 w-3.5" aria-hidden="true" />
+                          سؤال
+                        </span>
+                      )}
+                      <span className="truncate text-xs text-[var(--text-3)]">{courseTitle}</span>
+                      {card.sourceQuestionId && (
+                        <span className="rounded-md bg-amber-500/10 px-1.5 py-0.5 text-[10px] font-bold text-amber-700 dark:text-amber-300">
+                          از دفتر خطا
+                        </span>
+                      )}
+                      {card.suspended && (
+                        <span className="rounded-md bg-slate-200 dark:bg-slate-700 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 dark:text-slate-300">
+                          متوقف برای مرور
+                        </span>
+                      )}
+                    </div>
+                    <div className="mt-2 text-base font-bold leading-7 text-[var(--text)]">{card.front}</div>
+
+                    {isQuestion && card.options && card.options.length > 0 ? (
+                      <div className="mt-2 space-y-1.5">
+                        <ol className="space-y-1.5">
+                          {card.options.map((option, index) => {
+                            const isCorrect = card.correctOption === index;
+                            return (
+                              <li
+                                key={`${card.id}-${index}`}
+                                className={`flex items-start gap-2 rounded-xl border px-3 py-2 text-sm leading-6 ${
+                                  isCorrect
+                                    ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+                                    : 'border-[var(--border)] text-[var(--text-2)]'
+                                }`}
+                              >
+                                <span className="shrink-0 font-bold">{toFaDigits(index + 1)})</span>
+                                <span className="min-w-0 flex-1">{option}</span>
+                                {isCorrect && <span className="shrink-0 text-xs font-bold">درست</span>}
+                              </li>
+                            );
+                          })}
+                        </ol>
+                        {card.explanation && (
+                          <p className="rounded-xl border border-[var(--border)] bg-[var(--brand-soft)] px-3 py-2 text-sm leading-6 text-[var(--text-2)]">
+                            توضیح: {card.explanation}
+                          </p>
+                        )}
+                      </div>
+                    ) : (
+                      <>
+                        <div className="mt-1 text-base leading-7 text-[var(--text-2)]">{card.back}</div>
+                        {card.extra && (
+                          <div className="mt-1 whitespace-pre-line text-sm leading-6 text-[var(--text-3)]">{card.extra}</div>
+                        )}
+                      </>
                     )}
-                    {card.suspended && (
-                      <span className="rounded-md bg-slate-200 dark:bg-slate-700 px-1.5 py-0.5 text-[10px] font-bold text-slate-600 dark:text-slate-300">متوقف برای مرور</span>
-                    )}
+
+                    <div className="mt-2">
+                      <ContentReportButton
+                        contentType="flashcard"
+                        contentId={card.id}
+                        screen="کارت‌های من"
+                        label="گزارش مشکل این کارت"
+                      />
+                    </div>
                   </div>
-                  <div className="mt-2 text-sm font-bold leading-6 text-slate-900 dark:text-white">{card.front}</div>
-                  <div className="mt-1 text-sm leading-6 text-slate-600 dark:text-slate-300">{card.back}</div>
-                  <div className="mt-2">
-                    <ContentReportButton
-                      contentType="flashcard"
-                      contentId={card.id}
-                      screen="کارت‌های من"
-                      label="گزارش مشکل این کارت"
-                    />
-                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleDelete(card.id)}
+                    aria-label="حذف کارت"
+                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-[var(--text-3)] hover:bg-rose-500/10 hover:text-rose-600 cursor-pointer"
+                  >
+                    <Trash2 className="h-4 w-4" aria-hidden="true" />
+                  </button>
                 </div>
-                <button
-                  type="button"
-                  onClick={() => handleDelete(card.id)}
-                  aria-label="حذف کارت"
-                  className="shrink-0 rounded-xl p-2 text-slate-400 hover:text-rose-600 hover:bg-rose-500/10 cursor-pointer"
-                >
-                  <Trash2 className="w-4 h-4" />
-                </button>
               </div>
-            </div>
-          ))
+            );
+          })
         )}
       </div>
 
-      <div className="flex items-start gap-2 rounded-xl border border-slate-200 dark:border-slate-800 px-3 py-2 text-[11px] leading-5 text-slate-500 dark:text-slate-400">
-        <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
-        پشتیبان JSON از همین بخش ساخته می‌شود. همگام‌سازی خودکار بین دستگاه‌ها هنوز به API پایدار وابسته است؛ کارت‌ها فعلاً در همین مرورگر ذخیره می‌شوند.
+      <div className="flex items-start gap-2 rounded-xl border border-[var(--border)] px-3 py-2 text-xs leading-5 text-[var(--text-3)]">
+        <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+        کارت‌ها روی همین دستگاه ذخیره می‌شوند. از همین بخش می‌توانی پشتیبان بگیری و روی دستگاه دیگر بازگردانی کنی.
       </div>
     </div>
   );
