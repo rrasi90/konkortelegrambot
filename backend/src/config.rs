@@ -6,6 +6,8 @@ pub struct AppConfig {
     pub port: u16,
     pub database_url: String,
     pub max_db_connections: u32,
+    pub rate_limit_write_per_min: u32,
+    pub rate_limit_auth_per_min: u32,
     pub telegram_bot_token: Option<String>,
     pub telegram_webhook_secret: Option<String>,
     pub telegram_api_base: String,
@@ -69,17 +71,32 @@ impl AppConfig {
             .and_then(|v| v.parse().ok())
             .unwrap_or(8080);
 
-        let database_url = env::var("DATABASE_URL")
-            .map_err(|_| "DATABASE_URL is required".to_string())?;
+        let database_url =
+            env::var("DATABASE_URL").map_err(|_| "DATABASE_URL is required".to_string())?;
 
-        // 100 concurrent webhook deliveries plus Mini App API traffic need more
-        // than the old 6-connection default; PostgreSQL 17 comfortably handles
-        // tens of pooled connections per instance.
+        // The Altare Managed PostgreSQL instance has 256 MB RAM and a shared
+        // CPU. Each pooled connection costs backend memory, so the default is
+        // kept small (8) and the hard ceiling is 24 instead of 40. Raise it
+        // only after watching connection waits in the logs.
         let max_db_connections: u32 = env::var("DB_MAX_CONNECTIONS")
             .ok()
             .and_then(|v| v.parse().ok())
-            .unwrap_or(16)
-            .clamp(2, 40);
+            .unwrap_or(8)
+            .clamp(2, 24);
+
+        // Per-client application rate limits (fixed 60-second window).
+        // Writes are keyed per authenticated user so a shared carrier IP never
+        // throttles a class; auth attempts are keyed per IP.
+        let rate_limit_write_per_min: u32 = env::var("RATE_LIMIT_WRITE_PER_MIN")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .unwrap_or(300)
+            .clamp(20, 5_000);
+        let rate_limit_auth_per_min: u32 = env::var("RATE_LIMIT_AUTH_PER_MIN")
+            .ok()
+            .and_then(|v| v.parse().ok())
+            .unwrap_or(60)
+            .clamp(5, 1_000);
 
         let telegram_bot_token = env::var("TELEGRAM_BOT_TOKEN")
             .ok()
@@ -130,8 +147,7 @@ impl AppConfig {
             return Err("SESSION_SECRET is required in production".to_string());
         }
 
-        let static_dir = env::var("STATIC_DIR")
-            .unwrap_or_else(|_| "apps/miniapp".to_string());
+        let static_dir = env::var("STATIC_DIR").unwrap_or_else(|_| "apps/miniapp".to_string());
 
         let allow_demo_auth = env::var("ALLOW_DEMO_AUTH")
             .ok()
@@ -174,6 +190,8 @@ impl AppConfig {
             port,
             database_url,
             max_db_connections,
+            rate_limit_write_per_min,
+            rate_limit_auth_per_min,
             telegram_bot_token,
             telegram_webhook_secret,
             telegram_api_base,

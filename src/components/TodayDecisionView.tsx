@@ -38,6 +38,8 @@ interface TodayDecisionViewProps {
   onSelectCourses: () => void;
   onOpenProgress: () => void;
   onChangeScope: () => void;
+  /** جای کارت همراه مطالعه؛ از App تزریق می‌شود تا این نما خالص بماند. */
+  mentorSlot?: React.ReactNode;
 }
 
 function trackLabel(subGroupId: string | null): string {
@@ -84,6 +86,7 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
   onSelectCourses,
   onOpenProgress,
   onChangeScope,
+  mentorSlot,
 }) => {
   const totalWork = dueReview + fresh + repair;
   const hasCourses = hasSelectedCourses(scope);
@@ -123,6 +126,8 @@ export const TodayDecisionView: React.FC<TodayDecisionViewProps> = ({
 
   return (
     <Page className="px-0 pt-1">
+      {mentorSlot && <div className="mb-4">{mentorSlot}</div>}
+
       {/* ردیف مقطع و درس‌های فعال */}
       <section aria-label="مقطع و درس‌های فعال" className="mb-4">
         <button

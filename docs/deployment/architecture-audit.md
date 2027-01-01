@@ -9,7 +9,8 @@
 ## ۱. معماری فعلی
 
 - **رابط کاربری (Mini App):** مبتنی بر <bdi>React 19</bdi> و <bdi>TypeScript</bdi> در مسیر `src/` که با Vite در `dist-miniapp/` ساخته و در `apps/miniapp/` همگام‌سازی می‌شود.
-- **لایهٔ API قبلی:** Cloudflare Worker مبتنی بر Hono در `apps/worker/` با ذخیره‌سازی Supabase/MemoryStore و کلیدهای پاسخ سمت سرور در `apps/worker/src/data/client-bank-keys.server.ts`.
+- **لایهٔ API زنده:** سرویس `backend/` با <bdi>Rust/Axum</bdi> و `PostgreSQL 17` در <bdi>Altare</bdi> که مینی‌اپ `apps/miniapp/` را سرو و تصحیح پاسخ را انجام می‌دهد؛ مرجع استقرار آن [راهنمای استقرار Altare](altare-deployment.md) است.
+- **لایهٔ API قبلی:** Cloudflare Worker مبتنی بر Hono در `apps/worker/` با ذخیره‌سازی Supabase/MemoryStore و کلیدهای پاسخ سمت سرور در `apps/worker/src/data/client-bank-keys.server.ts`؛ مسیر قدیمی و غیرزنده.
 - **نمونهٔ اولیهٔ Rust قبلی:** مسیر `apps/api-rust/` یک سرویس سبک SQLite/FTS5 (۱۸۶ خط) دارد که طبق قرارداد مخزن ایزوله نگه داشته می‌شود.
 - **موتورهای مشترک:** بسته‌های `packages/contracts/`، `packages/learning-engine/` و `packages/utils/`.
 - **بانک سؤال‌ها:** فایل‌های `content/questions/bank-official_traced_arshad.json` (۱۵/۰۸ مگابایت) و `content/questions/bank-official_traced_phd.json` (۶/۰۰ مگابایت).

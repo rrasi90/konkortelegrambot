@@ -35,7 +35,11 @@ const phdArchiveIds = new Set(
     String(question.id),
   ),
 );
-const unkeyedDocxIds = new Set(PHD_TOURISM_2170_DOCX_QUESTIONS.map((question) => String(question.id)));
+// سؤال‌های گردشگری که هنوز هیچ کلیدی در رجیستری سرور ندارند؛ ۷۴۶ مورد کلید
+// استنتاجی دارند و دیگر partial نیستند.
+const unkeyedDocxIds = new Set(
+  PHD_TOURISM_2170_DOCX_QUESTIONS.map((question) => String(question.id)).filter((id) => !keyIds.has(id)),
+);
 const registryUniverseIds = new Set([...keyIds, ...phdArchiveIds]);
 const docxIds = new Set(
   [
@@ -126,9 +130,10 @@ describe('canonical registry file', () => {
 
   it('شمارش وضعیت‌ها با snapshot محتوا می‌خواند', () => {
     expect(registry.counts.byStatus).toEqual({
-      verified: 5761,
-      // ۵۰ رکورد partial پیشین + ۷۶۰ سؤال گردشگری ۲۱۷۰ بدون کلید رسمی.
-      partial: 810,
+      // ۷۴۶ سؤال گردشگری ۲۱۷۰ که کلید استنتاجی غیررسمی دارند نیز verified شدند.
+      verified: 6507,
+      // ۵۰ رکورد partial پیشین + ۱۴ سؤال گردشگری ۲۱۷۰ که هنوز کلید ندارند.
+      partial: 64,
       authored: 377,
       // ۲۸ قرنطینهٔ پیشین + ۴۶۳ سؤال دکتری که پاسخ تحلیلی مشتق‌شده گرفتند اما
       // همچنان تا بازبینی منبع/حقوق در قرنطینه می‌مانند.
@@ -241,9 +246,10 @@ describe('debt ratchet', () => {
       .map((entry) => entry.questionId)
       .sort();
     expect(currentDebt).toEqual(baselineIds);
-    // ۸۱۰ partial (۵۰ پیشین + ۷۶۰ گردشگری ۲۱۷۰ بدون کلید) + ۵۰۸ blocked؛
+    // ۶۴ partial (۵۰ پیشین + ۱۴ گردشگری ۲۱۷۰ بدون کلید) + ۵۰۸ blocked = ۵۷۲؛
+    // ۷۴۶ کلید استنتاجی گردشگری ۲۱۷۰ بدهی را کاهش داد و baseline به‌روز شد.
     // ۴۶۳ شناسهٔ دکتری تازه با پاسخ تحلیلی مشتق‌شده ثبت شدند و عامدانه تا بازبینی منبع/حقوق در قرنطینه‌اند.
-    expect(currentDebt).toHaveLength(1318);
+    expect(currentDebt).toHaveLength(572);
   });
 });
 

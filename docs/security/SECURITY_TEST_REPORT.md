@@ -1,5 +1,9 @@
 # SECURITY TEST REPORT
 
+> **Historical status note (2026-12-29):** the tests below cover the legacy `apps/worker/` path at the
+> dates shown. The current live deployment is the `backend/` `Rust/Axum` service on `Altare`
+> `PostgreSQL 17`; see [Altare deployment](../deployment/altare-deployment.md).
+
 > **STATUS CORRECTION (Phase 5, 2026-11-02; extended by the comprehensive audit 2026-11-03):** the
 > previous content was an unchecked template (`⬜` on every row) with no executed results. This
 > version records only commands that were actually run on branch `fix/comprehensive-audit-20261102`.
