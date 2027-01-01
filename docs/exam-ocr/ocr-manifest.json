@@ -321,10 +321,7 @@
       "docx": "docs/exam-ocr/1142/1142-1397.docx",
       "pages": 20,
       "ocr_words": 6321,
-      "review_pages": [
-        19,
-        20
-      ],
+      "review_pages": [],
       "page_reports": [
         {
           "pdf_page": 1,
@@ -438,15 +435,34 @@
           "pdf_page": 19,
           "word_count": 3,
           "characters": 31,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. آزمون مشاوره (کد ۱۱۴۳) — 104E"
         },
         {
           "pdf_page": 20,
           "word_count": 3,
           "characters": 31,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. آزمون مشاوره (کد ۱۱۴۳) — 104E"
         }
-      ]
+      ],
+      "reviewed_pages": [
+        {
+          "pdf_page": 19,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "آزمون مشاوره (کد ۱۱۴۳) — 104E"
+        },
+        {
+          "pdf_page": 20,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "آزمون مشاوره (کد ۱۱۴۳) — 104E"
+        }
+      ],
+      "record_status": "WRONG_SET_SOURCE_QUARANTINED",
+      "record_note": "جلد و سرصفحه‌ها دفترچهٔ مشاوره کد ۱۱۴۳ با کنترل 104E را نشان می‌دهند؛ این فایل منبع ۱۱۴۲ نیست. PDF درست ۱۱۴۲/۱۳۹۷ در .ael-work/exam-source-backup با کنترل 116A موجود است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "arshad",
@@ -457,10 +473,7 @@
       "docx": "docs/exam-ocr/1142/1142-1398.docx",
       "pages": 20,
       "ocr_words": 6239,
-      "review_pages": [
-        19,
-        20
-      ],
+      "review_pages": [],
       "page_reports": [
         {
           "pdf_page": 1,
@@ -574,15 +587,34 @@
           "pdf_page": 19,
           "word_count": 0,
           "characters": 0,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. مشاوره - کد (۱۱۴۳) — 704A"
         },
         {
           "pdf_page": 20,
           "word_count": 0,
           "characters": 0,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. مشاوره - کد (۱۱۴۳) — 704A"
         }
-      ]
+      ],
+      "reviewed_pages": [
+        {
+          "pdf_page": 19,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "مشاوره - کد (۱۱۴۳) — 704A"
+        },
+        {
+          "pdf_page": 20,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "مشاوره - کد (۱۱۴۳) — 704A"
+        }
+      ],
+      "record_status": "WRONG_SET_SOURCE_QUARANTINED",
+      "record_note": "جلد و سرصفحه‌ها دفترچهٔ مشاوره کد ۱۱۴۳ با کنترل 704A را نشان می‌دهند؛ این فایل منبع ۱۱۴۲ نیست. PDF درست ۱۱۴۲/۱۳۹۸ در .ael-work/exam-source-backup با کنترل 716C موجود است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "arshad",
@@ -883,7 +915,10 @@
           "characters": 1188,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "WRONG_SET_SOURCE_QUARANTINED",
+      "record_note": "جلد PDF اصلی کد ۱۳۰۲ (علوم و مهندسی آب) با کنترل 317F و ۳۰۰ سؤال است، نه ۱۱۴۲. PDF درست ۱۱۴۲/۱۳۹۹ در .ael-work/exam-source-backup با کنترل 316A و ۲۹۵ سؤال موجود است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "arshad",
@@ -1160,7 +1195,10 @@
           "characters": 1713,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "WRONG_SET_SOURCE_QUARANTINED",
+      "record_note": "جلد PDF اصلی کد ۱۳۰۲ (علوم و مهندسی آب) با کنترل 717A و ۳۰۰ سؤال است، نه ۱۱۴۲. PDF درست ۱۱۴۲/۱۴۰۰ در .ael-work/exam-source-backup با کنترل 716C و ۲۹۵ سؤال موجود است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "arshad",
@@ -1448,9 +1486,7 @@
       "docx": "docs/exam-ocr/1142/1142-1402.docx",
       "pages": 40,
       "ocr_words": 11593,
-      "review_pages": [
-        40
-      ],
+      "review_pages": [],
       "page_reports": [
         {
           "pdf_page": 1,
@@ -1690,7 +1726,16 @@
           "pdf_page": 40,
           "word_count": 10,
           "characters": 68,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. مدیریت (کد ۱۱۴۲) — 818C"
+        }
+      ],
+      "reviewed_pages": [
+        {
+          "pdf_page": 40,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "مدیریت (کد ۱۱۴۲) — 818C"
         }
       ]
     },
@@ -1849,7 +1894,10 @@
           "characters": 2114,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "WRONG_SET_SOURCE_QUARANTINED",
+      "record_note": "جلد PDF اصلی کد ۱۲۷۲ (مهندسی متالورژی و مواد) با کنترل 142A و ۱۶۵ سؤال است، نه ۱۱۴۲. PDF درست ۱۱۴۲/۱۴۰۳ در .ael-work/exam-source-backup با کنترل 141C و ۲۸۵ سؤال موجود است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "arshad",
@@ -2501,7 +2549,10 @@
           "characters": 158,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "COVER_VERIFIED_CORRECT_OCR_MISREAD",
+      "record_note": "جلد بازبینی تصویری شد: سال ۱۳۹۷، کد ۲۱۶۲، کنترل 126D و ۸۰ سؤال. خوانش ۳۱۶۳ در متن OCR خطا است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "phd",
@@ -2586,7 +2637,10 @@
           "characters": 168,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "COVER_VERIFIED_CORRECT_OCR_MISREAD",
+      "record_note": "جلد بازبینی تصویری شد: سال ۱۳۹۸، کد ۲۱۶۲، کنترل 525B و ۸۰ سؤال. خوانش ۳۱۶۲/5251 در متن OCR خطا است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "phd",
@@ -2671,7 +2725,10 @@
           "characters": 166,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "COVER_VERIFIED_CORRECT_OCR_MISREAD",
+      "record_note": "جلد بازبینی تصویری شد: سال ۱۳۹۹، کد ۲۱۶۲، کنترل 125D و ۸۰ سؤال. خوانش‌های ۳۱۶۲/۳۱۶۳ در متن OCR خطا است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "phd",
@@ -2926,7 +2983,10 @@
           "characters": 161,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "COVER_VERIFIED_CORRECT_OCR_MISREAD",
+      "record_note": "جلد بازبینی تصویری شد: سال ۱۴۰۲، کد ۲۱۶۲، کنترل 325A و ۷۰ سؤال. خوانش ۱۴۰۳/3258 در متن OCR خطا است؛ دفترچهٔ ۱۴۰۳ با کنترل 620C فایل جداگانه است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "phd",
@@ -2937,10 +2997,7 @@
       "docx": "docs/exam-ocr/2162/2162-1403.docx",
       "pages": 44,
       "ocr_words": 13136,
-      "review_pages": [
-        43,
-        44
-      ],
+      "review_pages": [],
       "page_reports": [
         {
           "pdf_page": 1,
@@ -3198,13 +3255,29 @@
           "pdf_page": 43,
           "word_count": 9,
           "characters": 64,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. مدیریت (کد ۲۱۶۲) — 620 C"
         },
         {
           "pdf_page": 44,
           "word_count": 10,
           "characters": 67,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. مدیریت (کد ۲۱۶۲) — 620 C"
+        }
+      ],
+      "reviewed_pages": [
+        {
+          "pdf_page": 43,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "مدیریت (کد ۲۱۶۲) — 620 C"
+        },
+        {
+          "pdf_page": 44,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "مدیریت (کد ۲۱۶۲) — 620 C"
         }
       ]
     },
@@ -3459,7 +3532,10 @@
           "characters": 1464,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "COVER_AND_PAGE2_VERIFIED_CORRECT_OCR_MISREAD",
+      "record_note": "جلد و سرصفحهٔ صفحهٔ ۲ بازبینی تصویری شد: سال ۱۴۰۴، کد ۲۱۶۲، کنترل 820A و ۳۲۰ سؤال. خوانش ۳۱۶۲ روی سرصفحهٔ صفحهٔ ۲ خطای OCR است.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "phd",
@@ -3712,7 +3788,10 @@
           "characters": 1426,
           "status": "OCR_DONE"
         }
-      ]
+      ],
+      "record_status": "COVER_VERIFIED_CORRECT",
+      "record_note": "جلد بازبینی تصویری شد: سال ۱۴۰۴، کد ۲۱۶۲، کنترل 820A و ۳۲۰ سؤال.",
+      "record_verified_at": "2027-01-01"
     },
     {
       "level": "phd",
@@ -3723,9 +3802,7 @@
       "docx": "docs/exam-ocr/2162/2162-1405.docx",
       "pages": 44,
       "ocr_words": 14342,
-      "review_pages": [
-        44
-      ],
+      "review_pages": [],
       "page_reports": [
         {
           "pdf_page": 1,
@@ -3989,7 +4066,16 @@
           "pdf_page": 44,
           "word_count": 9,
           "characters": 65,
-          "status": "REVIEW"
+          "status": "BLANK_HEADER_ONLY",
+          "reviewed_at": "2027-01-01",
+          "review_note": "بازبینی تصویری صفحهٔ اسکن‌شده: صفحه هیچ سؤال یا گزینه‌ای ندارد؛ فقط سرصفحه و پانویس/واترمارک دارد. مدیریت (کد ۲۱۶۲) — 620A"
+        }
+      ],
+      "reviewed_pages": [
+        {
+          "pdf_page": 44,
+          "status": "BLANK_HEADER_ONLY",
+          "header": "مدیریت (کد ۲۱۶۲) — 620A"
         }
       ]
     },
@@ -4271,5 +4357,69 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [],
+  "review_resolution": {
+    "reviewed_at": "2027-01-01",
+    "method": "بازبینی تصویری رندر ۱۱۰ DPI از PDF بازیابی‌شده با تطبیق SHA-256 (چهار فایل از تاریخچهٔ گیت و یک فایل از .ael-work)",
+    "result": "هر هشت صفحهٔ REVIEW خالی هستند و فقط سرصفحه، پانویس و واترمارک سایت دارند؛ هیچ سؤال، گزینه یا جدولی ندارند.",
+    "reviewed_pages": [
+      {
+        "source_pdf": "MA_1142_1397.pdf",
+        "exam_code": "1142",
+        "year": 1397,
+        "pdf_page": 19,
+        "header": "آزمون مشاوره (کد ۱۱۴۳) — 104E"
+      },
+      {
+        "source_pdf": "MA_1142_1397.pdf",
+        "exam_code": "1142",
+        "year": 1397,
+        "pdf_page": 20,
+        "header": "آزمون مشاوره (کد ۱۱۴۳) — 104E"
+      },
+      {
+        "source_pdf": "MA_1142_1398.pdf",
+        "exam_code": "1142",
+        "year": 1398,
+        "pdf_page": 19,
+        "header": "مشاوره - کد (۱۱۴۳) — 704A"
+      },
+      {
+        "source_pdf": "MA_1142_1398.pdf",
+        "exam_code": "1142",
+        "year": 1398,
+        "pdf_page": 20,
+        "header": "مشاوره - کد (۱۱۴۳) — 704A"
+      },
+      {
+        "source_pdf": "MA_1142_1402.pdf",
+        "exam_code": "1142",
+        "year": 1402,
+        "pdf_page": 40,
+        "header": "مدیریت (کد ۱۱۴۲) — 818C"
+      },
+      {
+        "source_pdf": "PhD_2162_1403_620c.pdf",
+        "exam_code": "2162",
+        "year": 1403,
+        "pdf_page": 43,
+        "header": "مدیریت (کد ۲۱۶۲) — 620 C"
+      },
+      {
+        "source_pdf": "PhD_2162_1403_620c.pdf",
+        "exam_code": "2162",
+        "year": 1403,
+        "pdf_page": 44,
+        "header": "مدیریت (کد ۲۱۶۲) — 620 C"
+      },
+      {
+        "source_pdf": "PhD_2162_1405_official.pdf",
+        "exam_code": "2162",
+        "year": 1405,
+        "pdf_page": 44,
+        "header": "مدیریت (کد ۲۱۶۲) — 620A"
+      }
+    ],
+    "note": "سرصفحهٔ دفترچه‌های ارشد ۱۳۹۷ و ۱۳۹۸ کد ۱۱۴۳ را نشان می‌دهد و انتساب آن‌ها به ۱۱۴۲ را رد می‌کند."
+  }
 }

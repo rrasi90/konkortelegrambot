@@ -68,7 +68,16 @@
     ],
     "additional1399ProbableAdjacentCode": "2143",
     "verifiedOfficialQuestionFilesDownloaded": 0,
-    "verifiedOfficialAnswerKeyRevisionsImported": 0
+    "verifiedOfficialAnswerKeyRevisionsImported": 0,
+    "visualCoverVerification": {
+      "verifiedAt": "2027-01-01",
+      "entriesChecked": 10,
+      "entriesWithCorrectLocalScanAvailable": 10,
+      "entriesWithWrongSetOcrDocx": 5,
+      "entriesWithOcrCodeMisreadOnly": 5,
+      "rightsReviewed": 0,
+      "productionServable": 0
+    }
   },
   "entries": [
     {
@@ -76,8 +85,8 @@
       "year": 1397,
       "examCode": "1142",
       "currentLocalFile": "docs/exam-ocr/1142/1142-1397.docx",
-      "currentLocalStatus": "quarantined_wrong_set_1143",
-      "recoveryStatus": "source_found_cover_visually_checked_external",
+      "currentLocalStatus": "ocr_docx_from_wrong_set_1143_correct_local_pdf_available",
+      "recoveryStatus": "source_identity_verified_correct_local_scan_available_rights_review_open",
       "identifiedBooklet": {
         "coverTitle": "آزمون ورودی دوره‌های کارشناسی ارشد ناپیوسته داخل — سال ۱۳۹۷",
         "setCode": "1142",
@@ -116,12 +125,40 @@
         "downloadedToRepo": false,
         "ocrPerformedOnThisRecoveredCopy": false,
         "replacementOfCurrentQuarantinedFileAllowed": "after downloading and SHA/cover/page comparison",
-        "answerKeyImported": false
+        "answerKeyImported": false,
+        "correctLocalScanAvailable": true,
+        "currentOcrDocxQuarantined": true,
+        "nextAction": "OCR نسخهٔ محلی درست و مقایسهٔ صفحه‌به‌صفحه، سپس بازبینی حقوق نشر؛ نسخهٔ Word فعلی تا آن زمان قرنطینه می‌ماند و هیچ داده‌ای به Production ترویج نمی‌شود."
       },
       "rights": {
         "status": "review_required",
         "allowedUse": [],
         "note": "Public availability is not a republication licence."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد PDF محلی",
+        "scanPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114297.pdf",
+        "sha256": "0ca47cd8aad22947e9c02463ef07d78a3fce423e3ea06c98b195d9f79082bf6a",
+        "pages": 46,
+        "cover": {
+          "year": 1397,
+          "examCode": "1142",
+          "controlCode": "116A",
+          "questionCountPrinted": 295,
+          "bookletType": "A"
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد نسخهٔ محلی سال 1397، مجموعهٔ مدیریت کد ۱۱۴۲، کنترل 116A و 295 سؤال را نشان می‌دهد و با منبع بیرونی شناسایی‌شده هم‌خوان است.",
+        "currentOcrSource": {
+          "sourcePdf": "MA_1142_1397.pdf",
+          "actualExamCode": "1143",
+          "actualControlCode": "104E",
+          "description": "دفترچهٔ مشاوره کد ۱۱۴۳",
+          "quarantined": true
+        },
+        "note": "فایل Word فعلی در docs/exam-ocr از نسخهٔ اشتباه ساخته شده است؛ نسخهٔ PDF درست فقط در فضای کاری محلی .ael-work است و هنوز OCR نشده است."
       }
     },
     {
@@ -129,8 +166,8 @@
       "year": 1398,
       "examCode": "1142",
       "currentLocalFile": "docs/exam-ocr/1142/1142-1398.docx",
-      "currentLocalStatus": "quarantined_wrong_set_1143",
-      "recoveryStatus": "source_found_cover_visually_checked_external",
+      "currentLocalStatus": "ocr_docx_from_wrong_set_1143_correct_local_pdf_available",
+      "recoveryStatus": "source_identity_verified_correct_local_scan_available_rights_review_open",
       "identifiedBooklet": {
         "coverTitle": "آزمون ورودی دوره‌های کارشناسی ارشد ناپیوسته داخل — سال ۱۳۹۸",
         "setCode": "1142",
@@ -169,12 +206,40 @@
         "downloadedToRepo": false,
         "ocrPerformedOnThisRecoveredCopy": false,
         "replacementOfCurrentQuarantinedFileAllowed": "after downloading and SHA/cover/page comparison",
-        "answerKeyImported": false
+        "answerKeyImported": false,
+        "correctLocalScanAvailable": true,
+        "currentOcrDocxQuarantined": true,
+        "nextAction": "OCR نسخهٔ محلی درست و مقایسهٔ صفحه‌به‌صفحه، سپس بازبینی حقوق نشر؛ نسخهٔ Word فعلی تا آن زمان قرنطینه می‌ماند و هیچ داده‌ای به Production ترویج نمی‌شود."
       },
       "rights": {
         "status": "review_required",
         "allowedUse": [],
         "note": "Public availability is not a republication licence."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد PDF محلی",
+        "scanPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114298.pdf",
+        "sha256": "46d288c79b8927f6c5ff2521c4d12031f2bcaf83bd0e30c7b2aec78e067735a1",
+        "pages": 42,
+        "cover": {
+          "year": 1398,
+          "examCode": "1142",
+          "controlCode": "716C",
+          "questionCountPrinted": 295,
+          "bookletType": "C"
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد نسخهٔ محلی سال 1398، مجموعهٔ مدیریت کد ۱۱۴۲، کنترل 716C و 295 سؤال را نشان می‌دهد و با منبع بیرونی شناسایی‌شده هم‌خوان است.",
+        "currentOcrSource": {
+          "sourcePdf": "MA_1142_1398.pdf",
+          "actualExamCode": "1143",
+          "actualControlCode": "704A",
+          "description": "دفترچهٔ مشاوره کد ۱۱۴۳",
+          "quarantined": true
+        },
+        "note": "فایل Word فعلی در docs/exam-ocr از نسخهٔ اشتباه ساخته شده است؛ نسخهٔ PDF درست فقط در فضای کاری محلی .ael-work است و هنوز OCR نشده است."
       }
     },
     {
@@ -182,8 +247,8 @@
       "year": 1399,
       "examCode": "1142",
       "currentLocalFile": "docs/exam-ocr/1142/1142-1399.docx",
-      "currentLocalStatus": "needs_cover_review_control_317",
-      "recoveryStatus": "source_found_cover_visually_checked_external_control_mismatch_needs_reconciliation",
+      "currentLocalStatus": "ocr_docx_from_wrong_set_1302_correct_local_pdf_available",
+      "recoveryStatus": "source_identity_verified_correct_local_scan_available_rights_review_open",
       "identifiedBooklet": {
         "coverTitle": "آزمون ورودی دوره‌های کارشناسی ارشد ناپیوسته داخل — سال ۱۳۹۹",
         "setCode": "1142",
@@ -231,13 +296,40 @@
         "downloadedToRepo": false,
         "ocrPerformedOnThisRecoveredCopy": false,
         "existingControl317CandidateMustRemainSeparate": true,
-        "nextAction": "Acquire or retrieve 316A PDF, compare all pages against local 317 candidate, and determine which source matches the official set.",
-        "answerKeyImported": false
+        "nextAction": "OCR نسخهٔ محلی درست و مقایسهٔ صفحه‌به‌صفحه، سپس بازبینی حقوق نشر؛ نسخهٔ Word فعلی تا آن زمان قرنطینه می‌ماند و هیچ داده‌ای به Production ترویج نمی‌شود.",
+        "answerKeyImported": false,
+        "correctLocalScanAvailable": true,
+        "currentOcrDocxQuarantined": true
       },
       "rights": {
         "status": "review_required",
         "allowedUse": [],
         "note": "Public availability is not a republication licence."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد PDF محلی",
+        "scanPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT114299.pdf",
+        "sha256": "8b6ee476472956d9457a68f96666d9317ded39d35d5f8ab61d23443fd961f2a0",
+        "pages": 46,
+        "cover": {
+          "year": 1399,
+          "examCode": "1142",
+          "controlCode": "316A",
+          "questionCountPrinted": 295,
+          "bookletType": "A"
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد نسخهٔ محلی سال 1399، مجموعهٔ مدیریت کد ۱۱۴۲، کنترل 316A و 295 سؤال را نشان می‌دهد و با منبع بیرونی شناسایی‌شده هم‌خوان است.",
+        "currentOcrSource": {
+          "sourcePdf": "MA_1142_1399.pdf",
+          "actualExamCode": "1302",
+          "actualControlCode": "317F",
+          "description": "دفترچهٔ علوم و مهندسی آب کد ۱۳۰۲",
+          "quarantined": true
+        },
+        "note": "فایل Word فعلی در docs/exam-ocr از نسخهٔ اشتباه ساخته شده است؛ نسخهٔ PDF درست فقط در فضای کاری محلی .ael-work است و هنوز OCR نشده است."
       }
     },
     {
@@ -245,8 +337,8 @@
       "year": 1400,
       "examCode": "1142",
       "currentLocalFile": "docs/exam-ocr/1142/1142-1400.docx",
-      "currentLocalStatus": "needs_cover_review_control_717",
-      "recoveryStatus": "full_question_page_and_commercial_bundle_found",
+      "currentLocalStatus": "ocr_docx_from_wrong_set_1302_correct_local_pdf_available",
+      "recoveryStatus": "source_identity_verified_correct_local_scan_available_rights_review_open",
       "sources": [
         {
           "role": "scanned_questions_and_solutions",
@@ -268,7 +360,11 @@
       "ingestion": {
         "downloadedToRepo": false,
         "localCandidateNeedsControl717VisualReview": true,
-        "answerKeyImported": false
+        "answerKeyImported": false,
+        "ocrPerformedOnThisRecoveredCopy": false,
+        "correctLocalScanAvailable": true,
+        "currentOcrDocxQuarantined": true,
+        "nextAction": "OCR نسخهٔ محلی درست و مقایسهٔ صفحه‌به‌صفحه، سپس بازبینی حقوق نشر؛ نسخهٔ Word فعلی تا آن زمان قرنطینه می‌ماند و هیچ داده‌ای به Production ترویج نمی‌شود."
       },
       "rights": {
         "status": "review_required",
@@ -378,6 +474,31 @@
           }
         ],
         "note": "Counts and question-number ranges are visible in the page's section headings. This is the site's full 295-question architecture, not the narrower eight-course subset counted in the older coverage document."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد PDF محلی",
+        "scanPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT11421400.pdf",
+        "sha256": "f27435e089a07b441abfed593d3db54cba96847bc061dc21bd183b59f3aed7b0",
+        "pages": 42,
+        "cover": {
+          "year": 1400,
+          "examCode": "1142",
+          "controlCode": "716C",
+          "questionCountPrinted": 295,
+          "bookletType": "C"
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد نسخهٔ محلی سال 1400، مجموعهٔ مدیریت کد ۱۱۴۲، کنترل 716C و 295 سؤال را نشان می‌دهد و با منبع بیرونی شناسایی‌شده هم‌خوان است.",
+        "currentOcrSource": {
+          "sourcePdf": "MA_1142_1400.pdf",
+          "actualExamCode": "1302",
+          "actualControlCode": "717A",
+          "description": "دفترچهٔ علوم و مهندسی آب کد ۱۳۰۲",
+          "quarantined": true
+        },
+        "note": "فایل Word فعلی در docs/exam-ocr از نسخهٔ اشتباه ساخته شده است؛ نسخهٔ PDF درست فقط در فضای کاری محلی .ael-work است و هنوز OCR نشده است."
       }
     },
     {
@@ -385,8 +506,8 @@
       "year": 1403,
       "examCode": "1142",
       "currentLocalFile": "docs/exam-ocr/1142/1142-1403.docx",
-      "currentLocalStatus": "quarantined_wrong_set_1272",
-      "recoveryStatus": "full_question_page_and_commercial_bundle_found",
+      "currentLocalStatus": "ocr_docx_from_wrong_set_1272_correct_local_pdf_available",
+      "recoveryStatus": "source_identity_verified_correct_local_scan_available_rights_review_open",
       "sources": [
         {
           "role": "scanned_questions_and_solutions",
@@ -408,8 +529,11 @@
       "ingestion": {
         "downloadedToRepo": false,
         "localCandidateMustRemainQuarantined": true,
-        "nextAction": "Acquire correct 1142/1403 PDF; do not rename or edit the current 1272/142A file.",
-        "answerKeyImported": false
+        "nextAction": "OCR نسخهٔ محلی درست و مقایسهٔ صفحه‌به‌صفحه، سپس بازبینی حقوق نشر؛ نسخهٔ Word فعلی تا آن زمان قرنطینه می‌ماند و هیچ داده‌ای به Production ترویج نمی‌شود.",
+        "answerKeyImported": false,
+        "ocrPerformedOnThisRecoveredCopy": false,
+        "correctLocalScanAvailable": true,
+        "currentOcrDocxQuarantined": true
       },
       "rights": {
         "status": "review_required",
@@ -519,6 +643,31 @@
           }
         ],
         "note": "Counts and question-number ranges are visible in the page's section headings. This is the site's full 285-question architecture, not the narrower eight-course subset counted in the older coverage document."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد PDF محلی",
+        "scanPath": ".ael-work/exam-source-backup/konkor/master/ارشد مدیریت/pdf/IT11421403.pdf",
+        "sha256": "81f509c45967aad0ab862275d8ee8f69404d92f1efd30e798f8e718fbd1abf66",
+        "pages": 38,
+        "cover": {
+          "year": 1403,
+          "examCode": "1142",
+          "controlCode": "141C",
+          "questionCountPrinted": 285,
+          "bookletType": "C"
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد نسخهٔ محلی سال 1403، مجموعهٔ مدیریت کد ۱۱۴۲، کنترل 141C و 285 سؤال را نشان می‌دهد و با منبع بیرونی شناسایی‌شده هم‌خوان است.",
+        "currentOcrSource": {
+          "sourcePdf": "MA_1142_1403.pdf",
+          "actualExamCode": "1272",
+          "actualControlCode": "142A",
+          "description": "دفترچهٔ مهندسی متالورژی و مواد کد ۱۲۷۲",
+          "quarantined": true
+        },
+        "note": "فایل Word فعلی در docs/exam-ocr از نسخهٔ اشتباه ساخته شده است؛ نسخهٔ PDF درست فقط در فضای کاری محلی .ael-work است و هنوز OCR نشده است."
       }
     },
     {
@@ -526,8 +675,8 @@
       "year": 1397,
       "examCode": "2162",
       "currentLocalFile": "docs/exam-ocr/2162/2162-1397.docx",
-      "currentLocalStatus": "quarantined_wrong_set_3163",
-      "recoveryStatus": "commercial_bundle_and_independent_bibliographic_sources_found",
+      "currentLocalStatus": "ocr_docx_matches_correct_scan_cover_verified_ocr_code_misread",
+      "recoveryStatus": "source_identity_verified_correct_scan_in_history_rights_review_open",
       "sources": [
         {
           "role": "question_and_answer_bundle_1396_1404",
@@ -557,13 +706,34 @@
       "ingestion": {
         "downloadedToRepo": false,
         "currentWrongSetFileMustRemainQuarantined": true,
-        "nextAction": "Obtain the 2162/1397 booklet from the named collection; do not relabel the local 3163/126D scan.",
-        "answerKeyImported": false
+        "nextAction": "اصلاح متن OCR جلد و سرصفحه‌های خطاخوانده‌شده و بازبینی حقوق نشر؛ تا آن زمان هیچ رکور�� سؤال یا کلید جدیدی وارد و به Production ترویج نمی‌شود.",
+        "answerKeyImported": false,
+        "ocrPerformedOnThisRecoveredCopy": true,
+        "correctLocalScanAvailable": true,
+        "ocrTextNeedsCorrection": true
       },
       "rights": {
         "status": "review_required",
         "allowedUse": [],
         "note": "Purchase access does not automatically grant republication rights."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد و سرصفحهٔ PDF موجود در تاریخچهٔ گیت",
+        "scanPath": "3d8a7031:konkor/downloads/PhD_2162_1397.pdf",
+        "workspaceExtract": ".ael-work/exam-ocr-recovery/history/PhD_2162_1397.pdf",
+        "sha256": "8e194f3f169efc5360d6e46131fd6c19bc71caa69bf214ba3036ae7ee842a2ca",
+        "pages": 12,
+        "cover": {
+          "year": 1397,
+          "examCode": "2162",
+          "controlCode": "126D",
+          "questionCountPrinted": 80
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد سال 1397، کد ۲۱۶۲، کنترل 126D و 80 سؤال دارد؛ خوانش OCR کد ۳۱۶۲/۳۱۶۳ در متن Word خطای OCR بوده است.",
+        "ocrNeedsCorrection": true
       }
     },
     {
@@ -571,8 +741,8 @@
       "year": 1398,
       "examCode": "2162",
       "currentLocalFile": "docs/exam-ocr/2162/2162-1398.docx",
-      "currentLocalStatus": "quarantined_wrong_set_3162",
-      "recoveryStatus": "commercial_bundle_and_independent_bibliographic_sources_found",
+      "currentLocalStatus": "ocr_docx_matches_correct_scan_cover_verified_ocr_code_misread",
+      "recoveryStatus": "source_identity_verified_correct_scan_in_history_rights_review_open",
       "sources": [
         {
           "role": "question_and_answer_bundle_1396_1404",
@@ -610,13 +780,34 @@
       "ingestion": {
         "downloadedToRepo": false,
         "currentWrongSetFileMustRemainQuarantined": true,
-        "nextAction": "Acquire the 2162/1398 booklet/answer material; do not relabel the local 3162/5251 scan.",
-        "answerKeyImported": false
+        "nextAction": "اصلاح متن OCR جلد و سرصفحه‌های خطاخوانده‌شده و بازبینی حقوق نشر؛ تا آن زمان هیچ رکور�� سؤال یا کلید جدیدی وارد و به Production ترویج نمی‌شود.",
+        "answerKeyImported": false,
+        "ocrPerformedOnThisRecoveredCopy": true,
+        "correctLocalScanAvailable": true,
+        "ocrTextNeedsCorrection": true
       },
       "rights": {
         "status": "review_required",
         "allowedUse": [],
         "note": "Purchase access does not automatically grant republication rights."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد و سرصفحهٔ PDF موجود در تاریخچهٔ گیت",
+        "scanPath": "3d8a7031:konkor/downloads/PhD_2162_1398.pdf",
+        "workspaceExtract": ".ael-work/exam-ocr-recovery/history/PhD_2162_1398.pdf",
+        "sha256": "b8c9474faf4c7ec4e20e83d8ce1777ca771c4e8d47161ded3c4b0a84130b2528",
+        "pages": 12,
+        "cover": {
+          "year": 1398,
+          "examCode": "2162",
+          "controlCode": "525B",
+          "questionCountPrinted": 80
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد سال 1398، کد ۲۱۶۲، کنترل 525B و 80 سؤال دارد؛ خوانش OCR کد ۳۱۶۲/۳۱۶۳ در متن Word خطای OCR بوده است.",
+        "ocrNeedsCorrection": true
       }
     },
     {
@@ -624,8 +815,8 @@
       "year": 1399,
       "examCode": "2162",
       "currentLocalFile": "docs/exam-ocr/2162/2162-1399.docx",
-      "currentLocalStatus": "quarantined_wrong_set_3162",
-      "recoveryStatus": "commercial_bundle_and_multiple_specific_question_answer_parts_found",
+      "currentLocalStatus": "ocr_docx_matches_correct_scan_cover_verified_ocr_code_misread",
+      "recoveryStatus": "source_identity_verified_correct_scan_in_history_rights_review_open",
       "sources": [
         {
           "role": "question_and_answer_bundle_1396_1404",
@@ -663,8 +854,11 @@
       "ingestion": {
         "downloadedToRepo": false,
         "currentWrongSetFileMustRemainQuarantined": true,
-        "nextAction": "Acquire the full 2162/1399 exam parts and verify their booklet numbers against the official cover.",
-        "answerKeyImported": false
+        "nextAction": "اصلاح متن OCR جلد و سرصفحه‌های خطاخوانده‌شده و بازبینی حقوق نشر؛ تا آن زمان هیچ رکور�� سؤال یا کلید جدیدی وارد و به Production ترویج نمی‌شود.",
+        "answerKeyImported": false,
+        "ocrPerformedOnThisRecoveredCopy": true,
+        "correctLocalScanAvailable": true,
+        "ocrTextNeedsCorrection": true
       },
       "rights": {
         "status": "review_required",
@@ -744,15 +938,33 @@
         "verification": "text headings inspected; PDF screenshot cache miss prevented image-level confirmation of the 2143/1423 conflict",
         "answerKeys": "guide lists admission codes only; no official question booklet or answer key PDF was acquired/imported through this evidence"
       },
-      "scopeFinding": "The 1399 Management PhD family contains multiple independently coded exam sets. The local OCR scan for the named 2162 year is a wrong-set 3162 candidate. The 1399 source inventory must expand to separate question booklets for 2162–2169 and Finance 2171, with specialist/restricted codes retained separately."
+      "scopeFinding": "The 1399 Management PhD family contains multiple independently coded exam sets. The local OCR scan for the named 2162 year is a wrong-set 3162 candidate. The 1399 source inventory must expand to separate question booklets for 2162–2169 and Finance 2171, with specialist/restricted codes retained separately.",
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد و سرصفحهٔ PDF موجود در تاریخچهٔ گیت",
+        "scanPath": "3d8a7031:konkor/downloads/PhD_2162_1399.pdf",
+        "workspaceExtract": ".ael-work/exam-ocr-recovery/history/PhD_2162_1399.pdf",
+        "sha256": "26bf5f263327bcabb925a31074a830e96822571645d803716b36258939a17d91",
+        "pages": 12,
+        "cover": {
+          "year": 1399,
+          "examCode": "2162",
+          "controlCode": "125D",
+          "questionCountPrinted": 80
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد سال 1399، کد ۲۱۶۲، کنترل 125D و 80 سؤال دارد؛ خوانش OCR کد ۳۱۶۲/۳۱۶۳ در متن Word خطای OCR بوده است.",
+        "ocrNeedsCorrection": true
+      }
     },
     {
       "level": "phd",
       "year": 1402,
       "examCode": "2162",
       "currentLocalFile": "docs/exam-ocr/2162/2162-1402.docx",
-      "currentLocalStatus": "variant_only_cover_says_1403_2162_3258",
-      "recoveryStatus": "year_and_exam_code_corroborated_commercial_bundle_lists_question_and_key",
+      "currentLocalStatus": "ocr_docx_matches_correct_scan_cover_verified_ocr_code_misread",
+      "recoveryStatus": "source_identity_verified_correct_scan_in_history_rights_review_open",
       "sources": [
         {
           "role": "institution_shared_booklet_attachment",
@@ -792,13 +1004,34 @@
       "ingestion": {
         "downloadedToRepo": false,
         "mislabelled_1403_variantMustRemainSeparate": true,
-        "nextAction": "Download the attached 1402 PDF from the public Negareh Telegram post or retrieve the corresponding official Sanjesh booklet, inspect the cover/set/control code, then OCR and reconcile against local 1403/3258 variant. Retrieve official key index and identify the 2162 booklet/control variant; do not infer answer values from unrelated code or another variant.",
-        "answerKeyImported": false
+        "nextAction": "اصلاح متن OCR جلد و سرصفحه‌های خطاخوانده‌شده و بازبینی حقوق نشر؛ تا آن زمان هیچ رکور�� سؤال یا کلید جدیدی وارد و به Production ترویج نمی‌شود.",
+        "answerKeyImported": false,
+        "ocrPerformedOnThisRecoveredCopy": true,
+        "correctLocalScanAvailable": true,
+        "ocrTextNeedsCorrection": true
       },
       "rights": {
         "status": "review_required",
         "allowedUse": [],
         "note": "Purchase access does not automatically grant republication rights."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد و سرصفحهٔ PDF موجود در تاریخچهٔ گیت",
+        "scanPath": "3d8a7031:konkor/downloads/PhD_2162_1402.pdf",
+        "workspaceExtract": ".ael-work/exam-ocr-recovery/history/PhD_2162_1402.pdf",
+        "sha256": "5fbb5b6b172ea02679cfc685cf7c1f53de20d9a042d8a848d0382dabd24d49ad",
+        "pages": 12,
+        "cover": {
+          "year": 1402,
+          "examCode": "2162",
+          "controlCode": "325A",
+          "questionCountPrinted": 70
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد سال 1402، کد ۲۱۶۲، کنترل 325A و 70 سؤال دارد؛ خوانش OCR کد ۳۱۶۲/۳۱۶۳ در متن Word خطای OCR بوده است. سال و کنترل روی جلد ۱۴۰۲ و 325A است؛ خوانش ۱۴۰۳ و 3258 در OCR خطا بوده است. دفترچهٔ جداگانهٔ ۲۱۶۲/۱۴۰۳ با کنترل 620C دست‌نخورده می‌ماند.",
+        "ocrNeedsCorrection": true
       }
     },
     {
@@ -806,8 +1039,8 @@
       "year": 1404,
       "examCode": "2162",
       "currentLocalFile": "docs/exam-ocr/2162/2162-1404.docx",
-      "currentLocalStatus": "needs_internal_code_review_3162_header_conflict",
-      "recoveryStatus": "commercial_bundle_and_bibliographic_collection_found",
+      "currentLocalStatus": "ocr_docx_matches_correct_scan_cover_verified_ocr_code_misread",
+      "recoveryStatus": "source_identity_verified_correct_scan_in_history_rights_review_open",
       "sources": [
         {
           "role": "question_and_answer_bundle_1396_1404",
@@ -829,13 +1062,34 @@
       "ingestion": {
         "downloadedToRepo": false,
         "currentInternalHeaderConflictMustRemainOpen": true,
-        "nextAction": "Acquire the 2162/1404 material or the exact official scan and compare each page; external catalogues corroborate the year/code but do not clear the local internal-header conflict.",
-        "answerKeyImported": false
+        "nextAction": "اصلاح متن OCR جلد و سرصفحه‌های خطاخوانده‌شده و بازبینی حقوق نشر؛ تا آن زمان هیچ رکور�� سؤال یا کلید جدیدی وارد و به Production ترویج نمی‌شود.",
+        "answerKeyImported": false,
+        "ocrPerformedOnThisRecoveredCopy": true,
+        "correctLocalScanAvailable": true,
+        "ocrTextNeedsCorrection": true
       },
       "rights": {
         "status": "review_required",
         "allowedUse": [],
         "note": "Purchase access does not automatically grant republication rights."
+      },
+      "updatedAt": "2027-01-01",
+      "localVerification": {
+        "verifiedAt": "2027-01-01",
+        "method": "بازبینی تصویری جلد و سرصفحهٔ PDF موجود در تاریخچهٔ گیت",
+        "scanPath": "3d8a7031:konkor/downloads/PhD_2162_1404_official.pdf",
+        "workspaceExtract": ".ael-work/exam-ocr-recovery/history/PhD_2162_1404_official.pdf",
+        "sha256": "848bf7b76acbaea8e1065d3924d4d65d880381d9b1b8a8b3bea2d921443d1e39",
+        "pages": 40,
+        "cover": {
+          "year": 1404,
+          "examCode": "2162",
+          "controlCode": "820A",
+          "questionCountPrinted": 320
+        },
+        "correctSetConfirmed": true,
+        "evidence": "جلد سال 1404، کد ۲۱۶۲، کنترل 820A و 320 سؤال دارد؛ خوانش OCR کد ۳۱۶۲/۳۱۶۳ در متن Word خطای OCR بوده است. سرصفحهٔ صفحهٔ ۲ نیز به‌صورت تصویری بررسی شد و «مدیریت (کد ۲۱۶۲) 820A» را نشان می‌دهد.",
+        "ocrNeedsCorrection": true
       }
     }
   ],
@@ -868,5 +1122,6 @@
     "officialAnswerKeyRevision": "none",
     "rightsPermission": "not_obtained",
     "productionRelease": "blocked"
-  }
+  },
+  "updatedAt": "2027-01-01"
 }

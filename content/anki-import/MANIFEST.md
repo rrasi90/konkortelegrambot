@@ -4,15 +4,20 @@
 
 | فایل | منبع | توضیحات |
 |---|---|---|
-| `cards-sqlite.json` | `anki-extracted-cards.json` | ۲۲۴۶۲ کارت از SQLite (`notes` + `cards`) |
+| `cards-sqlite.json` | `anki-extracted-cards.json` | ۲۲۴۶۲ کارت از SQLite (`notes` و `cards`) |
 | `skills-map.json` | `anki-content-integration.json` | اتصال کارت‌ها به مهارت‌های `skills.json` |
-| `report.md` | `content-analysis-report.md` | گزارش تحلیل Bloom Taxonomy |
-| `collection-from-backup.anki2` | `.colpkg` بکاپ | نسخه SQLite از `.colpkg` |
-| `media-images/` (فقط مسیر) | `collection.media` | ۶۵ عکس درس‌نامه (XML/Office) — جدا نگهداری شد |
+| `report.md` | `content-analysis-report.md` | گزارش تحلیل طبقه‌بندی بلوم |
 
-## اطلاعات حذف شده (به جز عکس‌ها)
-- عکس‌ها (`media-images`) در مسیر اصلی `content/anki-media-images/` باقی ماندند و در `anki-import/` فقط مسیر آن‌ها ثبت شده است.
-- `.colpkg` در `content/anki-backup-unpacked/` باقی ماند.
+## وضعیت ۶۵ عکس درس‌نامه
+
+عکس‌های درس‌نامه (`collection.media`) شامل ۶۵ تصویر از اسلایدهای فارسی درس توسعهٔ محصول و خلاقیت است. این تصاویر در پاک‌سازی ساختار مخزن در کامیت `5317bc8d` از مسیر فعال حذف شدند تا فایل‌های سنگین و استفاده‌نشده در مخزن نمانند. مجموع حجم آن‌ها حدود ۶٫۸ مگابایت است و در تاریخچهٔ گیت قابل بازیابی هستند:
+
+```bash
+git show 5317bc8d~1:content/anki-media-images/<filename>
+```
+
+فهرست کامل ۶۵ نام فایل با خروجی متن استخراج‌شده در `content/anki-ocr-results.json` و `content/anki-ocr-report.md` ثبت شده است. هر ۶۵ نام در تاریخچهٔ گیت با فهرست OCR برابر است. متن OCR این تصاویر کیفیت متوسط دارد (میانگین اطمینان حدود ۰٫۶۶) و برای ورود مستقیم به بانک سؤال یا فلش‌کارت مناسب نیست؛ این تصاویر فقط برای بازبینی دستی و استخراج محتوای درس‌نامه در تاریخچه باقی مانده‌اند و در بستهٔ محتوایی فعال وارد نشده‌اند.
 
 ## تاریخ واردات
-2026-10-31
+
+۲۰۲۶-۱۰-۳۱
