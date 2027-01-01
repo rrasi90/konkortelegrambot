@@ -1,5 +1,7 @@
 # NEXT ACTIONS — اولویت‌بندی بعد از consolidation 20261107
 
+> **یادداشت وضعیت (۲۰۲۶-۱۲-۲۹):** این فهرست تاریخی و مربوط به مسیر قدیمی `Worker`/`Supabase` است. مسیر زندهٔ امروز `backend/` با `Rust/Axum` و `PostgreSQL 17` در `Altare` است؛ [README.md](../../README.md) و [راهنمای استقرار Altare](../deployment/altare-deployment.md) مرجع وضعیت زنده‌اند.
+
 **Base:** main `718c54c` / branch `7ceb5f7` (consolidation)
 **Updated:** 2026-11-07
 

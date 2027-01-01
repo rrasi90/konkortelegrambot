@@ -1,19 +1,19 @@
 use axum::{
+    Json,
     extract::{Path, Query, State},
     http::HeaderMap,
-    Json,
 };
 use chrono::{DateTime, Utc};
 use serde::{Deserialize, Serialize};
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use std::sync::Arc;
 use uuid::Uuid;
 
 use crate::{
+    AppState,
     auth::extract_session_from_headers,
     common::AppError,
-    fsrs::{schedule_next, FsrsCardState},
-    AppState,
+    fsrs::{FsrsCardState, schedule_next},
 };
 
 #[derive(Debug, Deserialize)]
@@ -35,7 +35,6 @@ pub struct FlashcardRow {
     pub difficulty: String,
     pub front: String,
     pub back: String,
-    pub source_text: String,
 }
 
 /// Fail-closed: if `subject_id` is provided and doesn't match any real card, returns empty list.
@@ -48,7 +47,7 @@ pub async fn list_flashcards(
 
     let cards = sqlx::query_as::<_, FlashcardRow>(
         r#"
-        SELECT id, subject_id, course_id, chapter, topic, card_type, layer, difficulty, front, back, source_text
+        SELECT id, subject_id, course_id, chapter, topic, card_type, layer, difficulty, front, back
         FROM flashcards
         WHERE active = TRUE
           AND quarantined = FALSE
@@ -90,15 +89,16 @@ pub async fn review_flashcard(
 ) -> Result<Json<Value>, AppError> {
     let session = extract_session_from_headers(&headers, &state.config.session_secret)?;
     if !(1..=4).contains(&payload.rating) {
-        return Err(AppError::BadRequest("امتیاز مرور باید بین ۱ تا ۴ باشد".into()));
+        return Err(AppError::BadRequest(
+            "امتیاز مرور باید بین ۱ تا ۴ باشد".into(),
+        ));
     }
 
-    let exists: Option<String> = sqlx::query_scalar(
-        "SELECT id FROM flashcards WHERE id = $1 AND active = TRUE",
-    )
-    .bind(&flashcard_id)
-    .fetch_optional(&state.pool)
-    .await?;
+    let exists: Option<String> =
+        sqlx::query_scalar("SELECT id FROM flashcards WHERE id = $1 AND active = TRUE")
+            .bind(&flashcard_id)
+            .fetch_optional(&state.pool)
+            .await?;
     if exists.is_none() {
         return Err(AppError::NotFound("فلش‌کارت یافت نشد".into()));
     }
@@ -197,5 +197,7 @@ pub async fn review_flashcard(
 
     tx.commit().await?;
 
-    Ok(Json(json!({ "ok": true, "flashcardId": flashcard_id, "fsrs": next })))
+    Ok(Json(
+        json!({ "ok": true, "flashcardId": flashcard_id, "fsrs": next }),
+    ))
 }

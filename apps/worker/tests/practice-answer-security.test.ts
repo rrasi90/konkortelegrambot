@@ -69,9 +69,12 @@ const realBankId = [...CLIENT_BANK_ANSWER_KEY_BY_ID.keys()].find((id) => {
 const SECOND_MAPPED_BANK_ID = 'q.bus.eng.1';
 const canaryId = SECURITY_CANARY_IDS[0];
 // کلیدهای استنباطی دکتری که تازه اضافه شده‌اند در قرنطینه‌اند و بلیت نمی‌گیرند؛
-// این تست باید یک کلید derived قابل‌سرو (رجیستری verified و نگاشت‌شده) بردارد.
+// این تست باید یک کلید derived قابل‌سرو (رجیستری verified و نگاشت‌شده) با متن
+// برچسب «کلید استنباطی» بردارد؛ کلیدهای پایلوت همان بانک متن «پاسخ تأییدشدهٔ
+// مستقل (غیررسمی)» دارند و این تست را زودگذر نمی‌کنند.
 const derivedKey = [...CLIENT_BANK_ANSWER_KEY_BY_ID.values()].find((k) => {
   if (k.bank !== 'examArchiveDerived') return false;
+  if (!k.explanation.includes('کلید استنباطی')) return false;
   const record = getCanonicalRecord(k.id);
   return record?.status === 'verified' && record.usagePolicy !== 'none' && !!record.nodeId;
 });
