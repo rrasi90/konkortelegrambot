@@ -8,6 +8,7 @@ mod exams;
 mod flashcards;
 mod fsrs;
 mod importer;
+mod league;
 mod practice_keys;
 mod questions;
 mod ratelimit;
@@ -259,6 +260,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
         )
         .route("/api/reports", post(reports::create_report))
         .route("/api/feedback", post(reports::create_feedback))
+        .route("/api/league/activity", post(league::record_activity))
+        .route("/api/league/leaderboard", get(league::leaderboard))
         .route(
             "/api/reminders",
             get(reminders::get_reminder).put(reminders::save_reminder),

@@ -53,6 +53,9 @@ import { gradeAnswerOnServer, GradingUnavailableError } from './lib/serverGradin
 import { AudioLessonsView } from './components/AudioLessonsView';
 import { PlacementModal } from './components/PlacementModal';
 import { OnboardingModal, OnboardingResult } from './components/OnboardingModal';
+import { MentorBubble } from './components/MentorCharacter';
+import { StudyLeagueCard } from './components/StudyLeagueCard';
+import { saveMentorId } from './utils/mentor';
 import { syncExamProfile } from './lib/examSelection';
 import { authedFetch } from './lib/serverGrading';
 import { getSubjectById } from './data/catalog';
@@ -588,6 +591,9 @@ export default function App() {
       window.localStorage.setItem('ael.onboarding', JSON.stringify(next));
     } catch {
       /* ذخیرهٔ محلی نباید تجربه را بشکند */
+    }
+    if (next.mentorId) {
+      saveMentorId(next.mentorId);
     }
     if (next.selectedSubjectIds && next.selectedSubjectIds.length > 0) {
       setActiveSubjectIds(next.selectedSubjectIds);
@@ -1307,6 +1313,7 @@ export default function App() {
             onSelectCourses={() => setActiveTab('preferences')}
             onOpenProgress={() => setActiveTab('map')}
             onChangeScope={() => setIsSettingsOpen(true)}
+            mentorSlot={<MentorBubble />}
           />
         )}
 
@@ -1395,6 +1402,7 @@ export default function App() {
               setActiveTab('audio');
             }}
             onResetToZeroState={handleResetToZeroState}
+            leagueSlot={<StudyLeagueCard />}
           />
         )}
 
@@ -2034,6 +2042,9 @@ export default function App() {
         <OnboardingModal
           onComplete={(r) => {
             setOnboarding(r);
+            if (r.mentorId) {
+              saveMentorId(r.mentorId);
+            }
             if (r.selectedSubjectIds && r.selectedSubjectIds.length > 0) {
               setActiveSubjectIds(r.selectedSubjectIds);
             }

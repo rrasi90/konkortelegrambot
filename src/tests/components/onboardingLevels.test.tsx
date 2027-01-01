@@ -31,6 +31,8 @@ describe('آنبوردینگ سه‌مرحله‌ای داده‌محور', () =
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
     expect(screen.getByText('درس‌های موردنظر خود را انتخاب کنید')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    expect(screen.getByText('کدام همراه در مسیر مطالعه کنارت باشد؟')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /شروع کنیم/ }));
 
     expect(onComplete).toHaveBeenCalledTimes(1);
@@ -57,10 +59,13 @@ describe('آنبوردینگ سه‌مرحله‌ای داده‌محور', () =
 
     fireEvent.change(timeInput, { target: { value: '07:30' } });
     await user.click(screen.getByRole('button', { name: /یادآور روزانه روشن است/ }));
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    expect(screen.getByText('کدام همراه در مسیر مطالعه کنارت باشد؟')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /شروع کنیم/ }));
 
     const result = onComplete.mock.calls[0][0];
     expect(result.reminder).toEqual({ enabled: false, timeLocal: '07:30' });
+    expect(result.mentorId).toBe('owl');
     expect(Array.isArray(result.selectedSubjectIds)).toBe(true);
     expect((result.selectedSubjectIds ?? []).length).toBeGreaterThan(0);
   });
@@ -77,6 +82,8 @@ describe('آنبوردینگ سه‌مرحله‌ای داده‌محور', () =
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
 
     expect(screen.getByText('تاریخ آزمون و ساعت یادآوری روزانه')).toBeTruthy();
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    expect(screen.getByText('کدام همراه در مسیر مطالعه کنارت باشد؟')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /شروع کنیم/ }));
 
     expect(onComplete).toHaveBeenCalledTimes(1);
@@ -100,6 +107,8 @@ describe('آنبوردینگ سه‌مرحله‌ای داده‌محور', () =
     expect(screen.getByText('درس‌های مرتبط با رشتهٔ انتخابی شما')).toBeTruthy();
     expect(screen.getByText('اصول و مبانی خط‌مشی‌گذاری در گردشگری')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    await user.click(screen.getByRole('button', { name: /ادامه/ }));
+    expect(screen.getByText('کدام همراه در مسیر مطالعه کنارت باشد؟')).toBeTruthy();
     await user.click(screen.getByRole('button', { name: /شروع کنیم/ }));
 
     const result = onComplete.mock.calls[0][0];

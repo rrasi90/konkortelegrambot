@@ -32,6 +32,23 @@ export interface UserFlashcard {
   reviewReason?: MistakeReviewReason;
   /** کارت حل‌شده از صف مرور خارج می‌شود بدون اینکه حذف شود. */
   suspended?: boolean;
+  /** نوع کارت شخصی؛ نبودنش یعنی کارت مرور ساده. */
+  kind?: 'card' | 'question';
+  /** گزینه‌های سؤال چهارگزینه‌ای برای کارت‌های از نوع پرسش. */
+  options?: string[];
+  /** شمارهٔ گزینهٔ درست (از صفر) برای کارت‌های از نوع پرسش. */
+  correctOption?: number;
+  /** توضیح اختیاری برای کارت‌های از نوع پرسش. */
+  explanation?: string;
+}
+
+export interface UserQuestionInput {
+  question: string;
+  options: string[];
+  /** شمارهٔ گزینهٔ درست از صفر. */
+  correctOption: number;
+  explanation?: string;
+  courseId?: string;
 }
 
 export interface MistakeReviewInput {
@@ -163,6 +180,62 @@ export function addUserFlashcard(input: UserFlashcardInput): { card: UserFlashca
     createdAt: new Date().toISOString(),
   };
   write([card, ...existing]);
+  return { card, errors: [] };
+}
+
+/**
+ * سؤال چهارگزینه‌ای شخصی را ذخیره می‌کند. روی کارت متن سؤال و پاسخ کارت
+ * گزینهٔ درست است؛ گزینه‌ها و توضیح اختیاری در «توضیح» کارت می‌آیند.
+ */
+export function addUserQuestion(input: UserQuestionInput): { card: UserFlashcard | null; errors: string[] } {
+  const question = stripAnkiHtml(input.question).trim();
+  const options = (input.options ?? []).map((option) => stripAnkiHtml(option).trim());
+  const explanation = stripAnkiHtml(input.explanation ?? '').trim();
+  const fa = (value: number) => String(value).replace(/\d/g, (digit) => '۰۱۲۳۴۵۶۷۸۹'[Number(digit)]);
+  const errors: string[] = [];
+  if (!question) errors.push('متن سؤال نمی‌تواند خالی باشد.');
+  if (question.length > 600) errors.push('متن سؤال بلند است؛ آن را کوتاه‌تر کن.');
+  if (options.length !== 4) errors.push('سؤال چهارگزینه‌ای باید دقیقاً چهار گزینه داشته باشد.');
+  options.forEach((option, index) => {
+    if (!option) errors.push(`گزینهٔ ${fa(index + 1)} خالی است.`);
+  });
+  const filled = options.filter(Boolean);
+  if (new Set(filled.map((option) => normalizeCardText(option))).size !== filled.length) {
+    errors.push('گزینه‌های تکراری مجاز نیست.');
+  }
+  if (!Number.isInteger(input.correctOption) || input.correctOption < 0 || input.correctOption > 3) {
+    errors.push('گزینهٔ درست را مشخص کن.');
+  }
+  if (explanation.length > 420) errors.push('توضیح حداکثر دو جمله باشد؛ جزئیات بیشتر را کوتاه کن.');
+  const existing = read();
+  const normalized = normalizeCardText(question);
+  if (normalized && existing.some((card) => normalizeCardText(card.front) === normalized)) {
+    errors.push('سؤال مشابه در کارت‌های من وجود دارد.');
+  }
+  if (errors.length > 0) return { card: null, errors };
+  if (existing.length >= MAX_CARDS) {
+    return { card: null, errors: ['سقف کارت‌های شخصی پر شده است.'] };
+  }
+  const correctText = options[input.correctOption];
+  const optionsText = options
+    .map((option, index) => `${fa(index + 1)}) ${option}`)
+    .join('\n');
+  const card: UserFlashcard = {
+    id: newId(),
+    front: question,
+    back: correctText,
+    extra: [optionsText, explanation ? `توضیح: ${explanation}` : ''].filter(Boolean).join('\n\n'),
+    courseId: input.courseId?.trim() || 'mb',
+    layer: 'L2',
+    createdAt: new Date().toISOString(),
+    kind: 'question',
+    options,
+    correctOption: input.correctOption,
+    ...(explanation ? { explanation } : {}),
+  };
+  if (!write([card, ...existing])) {
+    return { card: null, errors: ['ذخیرهٔ سؤال در این دستگاه ممکن نشد.'] };
+  }
   return { card, errors: [] };
 }
 
@@ -352,6 +425,18 @@ function parseJsonImport(text: string, fallbackCourseId: string, fallbackLayer: 
         ...(typeof item.sourceNodeId === 'string' ? { sourceNodeId: item.sourceNodeId } : {}),
         ...(typeof item.sourceLabel === 'string' ? { sourceLabel: item.sourceLabel } : {}),
         ...(item.suspended === true ? { suspended: true } : {}),
+        ...(item.kind === 'question'
+          ? {
+              kind: 'question' as const,
+              ...(Array.isArray(item.options)
+                ? { options: item.options.filter((value): value is string => typeof value === 'string') }
+                : {}),
+              ...(typeof item.correctOption === 'number' && Number.isInteger(item.correctOption)
+                ? { correctOption: item.correctOption }
+                : {}),
+              ...(typeof item.explanation === 'string' ? { explanation: item.explanation } : {}),
+            }
+          : {}),
       });
     });
     return { cards, errors };
@@ -426,6 +511,7 @@ export function serializeFlashcardBackup(cards: UserFlashcard[] = read()): strin
 
 export function userCardToStudyCard(card: UserFlashcard, courseTitle: string): StudyCard {
   const fromMistake = Boolean(card.sourceQuestionId);
+  const isQuestion = card.kind === 'question';
   return {
     id: card.id,
     courseId: card.courseId,
@@ -433,12 +519,16 @@ export function userCardToStudyCard(card: UserFlashcard, courseTitle: string): S
     front: card.front,
     back: card.back,
     extra: card.extra || undefined,
-    source: card.sourceLabel || 'کارت شخصی',
+    source: card.sourceLabel || (isQuestion ? 'سؤال شخصی' : 'کارت شخصی'),
     layer: card.layer,
-    type: fromMistake ? 'question' : 'term',
+    type: isQuestion || fromMistake ? 'question' : 'term',
     difficulty: card.layer === 'L3' ? 'advanced' : card.layer === 'L2' ? 'intermediate' : 'basic',
     origin: 'user',
-    tags: fromMistake ? ['کارت شخصی', 'مرور خطا'] : ['کارت شخصی'],
+    tags: isQuestion
+      ? ['کارت شخصی', 'سؤال شخصی']
+      : fromMistake
+        ? ['کارت شخصی', 'مرور خطا']
+        : ['کارت شخصی'],
     nodeId: card.sourceNodeId,
     reviewReason: card.reviewReason,
   };
