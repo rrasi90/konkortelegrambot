@@ -9,9 +9,13 @@ import {
   ChevronRight,
   Bell,
   BookOpen,
+  Heart,
 } from 'lucide-react';
 import { jalaliToIso, gregorianToJalaliFromIso, formatJalaliFa } from '../utils/jalali';
 import { isValidTime } from '../utils/studySettings';
+import { MENTOR_LIST, type MentorId } from '../data/mentors';
+import { saveMentorId } from '../utils/mentor';
+import { MentorCharacter } from './MentorCharacter';
 import {
   getMajorsByLevel,
   getSubjectsForMajor,
@@ -52,6 +56,8 @@ export interface OnboardingResult {
   selectedSubjectIds?: string[];
   /** ساعت یادآور روزانه که بعداً از تنظیمات هم قابل تغییر است. */
   reminder?: { enabled: boolean; timeLocal: string };
+  /** همراه مطالعهٔ انتخاب‌شده در ثبت‌نام؛ از صفحهٔ امروز هم قابل تغییر است. */
+  mentorId?: MentorId;
 }
 
 function toCatalogLevelId(level: OnboardLevel): CatalogLevelId {
@@ -69,8 +75,9 @@ function majorSubjectsHintFa(majorId: string): string {
 export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => void }> = ({
   onComplete,
 }) => {
-  const [step, setStep] = useState<1 | 2 | 3 | 4>(1);
+  const [step, setStep] = useState<1 | 2 | 3 | 4 | 5>(1);
   const [level, setLevel] = useState<OnboardLevel | null>(null);
+  const [mentorId, setMentorId] = useState<MentorId>('owl');
   const [selected, setSelected] = useState<Set<OnboardTrack>>(new Set());
   const [selectedSubjects, setSelectedSubjects] = useState<Set<string>>(new Set());
   const [examDate, setExamDate] = useState<string>('');
@@ -178,6 +185,7 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
       selectedSubjects.size > 0
         ? [...selectedSubjects]
         : availableSubjects.map((s) => s.id);
+    saveMentorId(mentorId);
     onComplete({
       track: primary,
       tracks,
@@ -187,6 +195,7 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
       reminder: skipSchedule
         ? { enabled: false, timeLocal: reminderTime || '21:00' }
         : { enabled: reminderEnabled, timeLocal: reminderTime },
+      mentorId,
     });
   };
 
@@ -222,9 +231,10 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
             {step === 2 && 'رشته و گرایش خود را انتخاب کنید'}
             {step === 3 && 'درس‌های موردنظر خود را انتخاب کنید'}
             {step === 4 && 'تاریخ آزمون و ساعت یادآوری روزانه'}
+            {step === 5 && 'همراه مطالعه‌ات را انتخاب کن'}
           </h2>
           <div className="mt-3 flex gap-1.5" dir="ltr">
-            {[1, 2, 3, 4].map((s) => (
+            {[1, 2, 3, 4, 5].map((s) => (
               <div
                 key={s}
                 className={`h-1 flex-1 rounded-full transition-colors ${
@@ -562,10 +572,10 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
               </button>
               <button
                 type="button"
-                onClick={() => finish(false)}
+                onClick={() => setStep(5)}
                 className="flex min-h-[48px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] cursor-pointer"
               >
-                شروع کنیم
+                ادامه
                 <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               </button>
             </div>
@@ -576,6 +586,60 @@ export const OnboardingModal: React.FC<{ onComplete: (r: OnboardingResult) => vo
             >
               بعداً تنظیم می‌کنم
             </button>
+          </div>
+        )}
+
+        {step === 5 && (
+          <div className="space-y-4 p-5">
+            <div className="flex items-center gap-2 text-sm font-bold text-slate-200">
+              <Heart className="h-4 w-4 text-[var(--brand)]" aria-hidden="true" />
+              کدام همراه در مسیر مطالعه کنارت باشد؟
+            </div>
+            <p className="text-xs leading-6 text-slate-400">
+              همراه مطالعه در صفحهٔ امروز جمله‌های انگیزشی می‌گوید و یادت می‌اندازد که یک قدم جلوتری. هر وقت خواستی از همان صفحه عوضش کن.
+            </p>
+            <div className="grid grid-cols-1 gap-2">
+              {MENTOR_LIST.map((mentor) => {
+                const active = mentorId === mentor.id;
+                return (
+                  <button
+                    key={mentor.id}
+                    type="button"
+                    onClick={() => setMentorId(mentor.id)}
+                    aria-pressed={active}
+                    className={`flex min-h-[56px] items-center gap-3 rounded-2xl border px-3 py-2.5 text-start transition-colors cursor-pointer ${
+                      active
+                        ? 'border-[var(--brand)] bg-[var(--brand-soft)] text-white'
+                        : 'border-slate-700 bg-slate-800/60 text-slate-200 hover:border-[var(--brand-border)]'
+                    }`}
+                  >
+                    <MentorCharacter mentorId={mentor.id} size={56} decorative />
+                    <span className="min-w-0">
+                      <span className="block text-sm font-bold">{mentor.name}</span>
+                      <span className="mt-0.5 block text-[11px] font-medium text-slate-400">{mentor.title}</span>
+                      <span className="mt-0.5 block text-xs leading-5 text-slate-300">{mentor.intro}</span>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+            <div className="flex items-center justify-between gap-2 pt-1">
+              <button
+                type="button"
+                onClick={() => setStep(4)}
+                className="min-h-[44px] rounded-xl px-3 text-xs text-slate-400 hover:text-slate-200 cursor-pointer"
+              >
+                بازگشت
+              </button>
+              <button
+                type="button"
+                onClick={() => finish(false)}
+                className="flex min-h-[48px] items-center gap-2 rounded-xl bg-[var(--brand)] px-5 text-sm font-bold text-[var(--brand-ink)] hover:bg-[var(--brand-hover)] cursor-pointer"
+              >
+                شروع کنیم
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
           </div>
         )}
       </div>

@@ -1,5 +1,7 @@
 # طرح اجرایی و مراحل
 
+> **یادداشت وضعیت (۲۰۲۶-۱۲-۲۹):** این سند تاریخی است و مسیر قدیمی `Cloudflare Workers`/`Supabase` را ثبت می‌کند. مسیر زندهٔ امروز `backend/` با `Rust/Axum` و `PostgreSQL 17` در `Altare` است؛ [README.md](../../README.md) و [راهنمای استقرار Altare](../deployment/altare-deployment.md) مرجع وضعیت زنده‌اند.
+
 > بنچمارک ویژگی‌ها با محصول الگوی کاربر (واژه‌راه) و ادغام آن‌ها در فازها: [feature-benchmark-vajerah](../product/feature-benchmark-vajerah.md)
 
 ## فاز ۰ — اسکلت و مشخصات (انجام‌شده)

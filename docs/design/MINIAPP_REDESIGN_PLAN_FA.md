@@ -53,7 +53,8 @@
 | اپ اصلی React 19 + Vite + Tailwind 4 | `src/` | ۲۲ کامپوننت، ~۱۳٬۵۰۰ خط؛ همین اپ، مینی‌اپ را می‌سازد |
 | بیلد مینی‌اپ | `npm run build:miniapp` | خروجی در `dist-miniapp/` |
 | دارایی‌های سروشده | `apps/miniapp/` | کپی دستی `dist-miniapp` (index.html + assets) |
-| بک‌اند | `apps/worker/` | Hono روی Cloudflare Workers؛ `wrangler.jsonc` دارایی‌ها را از `apps/miniapp` سرو می‌کند |
+| بک‌اند زنده | `backend/` | `Rust/Axum` روی `PostgreSQL 17` در `Altare`؛ مینی‌اپ `apps/miniapp/` را سرو می‌کند |
+| بک‌اند قدیمی | `apps/worker/` | Hono روی Cloudflare Workers؛ `wrangler.jsonc` دارایی‌ها را از `apps/miniapp` سرو می‌کرد؛ مسیر قدیمی و غیرزنده |
 | موتور یادگیری | `packages/learning-engine`, `src/engine/` | FSRS، طبقه‌بندی خطا، موج ترمیم، تسلط |
 | محتوا | `content/` | بانک سؤال، درسنامه‌ها، کتب مرجع، سرفصل‌ها |
 | ذخیره‌سازی | Telegram CloudStorage + localStorage | بازیابی/آشتی وضعیت در `src/App.tsx` |

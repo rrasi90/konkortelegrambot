@@ -1,7 +1,9 @@
 # ثبت تصمیم‌های پروژه AEL (DECISIONS)
 
 - **نسخه:** ۱ — ۵ نوامبر ۲۰۲۶
-- **سابقهٔ تصمیم‌های قبلی:** [docs/archive/decisions/decision-log.md](docs/archive/decisions/decision-log.md) (D1 تا D5) و **بخش ۱۹ نقشهٔ راه** [docs/roadmap/AEL_Master_Roadmap_FA_۲۰۲۶-11-05.md](docs/roadmap/AEL_Master_Roadmap_FA_2026-11-05.md) برای پیش‌فرض‌های تا-تعیین-نهایی.
+- **سابقهٔ تصمیم‌های قبلی:** [docs/archive/decisions/decision-log.md](docs/archive/decisions/decision-log.md) (D1 تا D5) و **بخش ۱۹ نقشهٔ راه** [docs/roadmap/AEL_Master_Roadmap_FA_2026-11-05.md](docs/roadmap/AEL_Master_Roadmap_FA_2026-11-05.md) برای پیش‌فرض‌های تا-تعیین-نهایی.
+
+> **یادداشت وضعیت (۲۰۲۶-۱۲-۲۹):** تصمیم‌های زیر تاریخ خودشان را نگه می‌دارند. مسیر زندهٔ امروز `backend/` با `Rust/Axum` و `PostgreSQL 17` در `Altare` است و تصمیم‌های مربوط به `Worker`، `wrangler`، `Cloudflare` و `Supabase` فقط بر مسیر قدیمی اعمال می‌شوند. مرجع وضعیت زنده [README.md](README.md) و [راهنمای استقرار Altare](docs/deployment/altare-deployment.md) است.
 
 | شناسه | تصمیم | دلیل | اثر | تاریخ |
 |---|---|---|---|---|

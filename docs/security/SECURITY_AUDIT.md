@@ -6,6 +6,10 @@
 > are recorded in `SECURITY_TEST_REPORT.md`; a full OWASP assessment and external pentest remain
 > `NOT_STARTED`.
 
+> **Historical status note (2026-12-29):** the legacy `apps/worker/` path described below is not
+> the current deployment. The live service is `backend/` (`Rust/Axum` + `PostgreSQL 17` on `Altare`);
+> see [Altare deployment](../deployment/altare-deployment.md).
+
 ## OWASP API Security Top 10 Assessment
 
 This audit addresses the security findings identified in the roadmap for the Konkor platform.

@@ -1,7 +1,7 @@
 use axum::{
+    Json,
     http::StatusCode,
     response::{IntoResponse, Response},
-    Json,
 };
 use serde_json::json;
 
@@ -67,17 +67,19 @@ impl IntoResponse for AppError {
     }
 }
 
+#[allow(dead_code)]
 pub fn normalize_persian(input: &str) -> String {
     input
         .replace('\u{064A}', "\u{06CC}") // Arabic Yeh -> Persian Yeh
         .replace('\u{0643}', "\u{06A9}") // Arabic Kaf -> Persian Kaf
-        .replace('\u{200C}', " ")        // ZWNJ -> space
+        .replace('\u{200C}', " ") // ZWNJ -> space
         .split_whitespace()
         .collect::<Vec<_>>()
         .join(" ")
         .to_lowercase()
 }
 
+#[allow(dead_code)]
 pub fn is_typed_answer_correct(expected: &str, submitted: &str) -> bool {
     let a = normalize_persian(expected);
     let b = normalize_persian(submitted);

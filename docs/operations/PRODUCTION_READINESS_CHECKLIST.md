@@ -1,5 +1,11 @@
 # PRODUCTION READINESS CHECKLIST
 
+> **Historical status note (2026-12-29):** this checklist preserves evidence for the legacy
+> `Worker`/`Supabase` path at the dates shown. The current live deployment is the `backend/`
+> `Rust/Axum` service on `Altare` `PostgreSQL 17`; see
+> [Altare deployment](../deployment/altare-deployment.md) and [README](../../README.md).
+> Entries below are historical evidence and are not the current deployment path.
+
 > **STATUS CORRECTION (Phase 0 audit, 2026-11-01 — commit d7c8dd0):** the original ✅ / "ready for
 > final release" claims were unsupported and contradicted the evidence.
 >
