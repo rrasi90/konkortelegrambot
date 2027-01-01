@@ -263,7 +263,7 @@ async fn study_summary(state: &AppState) -> Result<StudySummary, AppError> {
             COALESCE((SELECT SUM(d.seconds) FROM durations d JOIN users u ON u.id = d.user_id), 0)::bigint AS total_seconds
         "#
     );
-    let row = sqlx::query(&sql).fetch_one(&state.pool).await?;
+    let row = sqlx::query(sqlx::AssertSqlSafe(sql)).fetch_one(&state.pool).await?;
     Ok(StudySummary {
         total_users: row.get("total_users"),
         active_users: row.get("active_users"),
@@ -295,7 +295,7 @@ async fn study_users(state: &AppState) -> Result<Vec<PgRow>, AppError> {
         LIMIT 200
         "#
     );
-    Ok(sqlx::query(&sql).fetch_all(&state.pool).await?)
+    Ok(sqlx::query(sqlx::AssertSqlSafe(sql)).fetch_all(&state.pool).await?)
 }
 
 fn study_user_json(row: &PgRow) -> Value {

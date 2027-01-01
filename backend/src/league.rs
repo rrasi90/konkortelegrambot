@@ -153,7 +153,7 @@ pub async fn leaderboard(
         "#
     );
 
-    let rows = sqlx::query_as::<_, LeaderboardRow>(&sql)
+    let rows = sqlx::query_as::<_, LeaderboardRow>(sqlx::AssertSqlSafe(sql))
         .bind(session.uid)
         .fetch_all(&state.pool)
         .await?;
