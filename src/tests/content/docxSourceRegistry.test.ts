@@ -14,6 +14,7 @@ import manifestJson from '../../../content/exam-sources/docx-manifest.json';
 import adjudicationsJson from '../../../content/exam-adjudication/agent-adjudications.json';
 import ledgerJson from '../../../content/exam-quality/exam-problem-ledger.json';
 import keyReconciliationJson from '../../../content/exam-key-evidence/key-reconciliation-2026-12-06.json';
+import knownKeyConflictsJson from '../../../content/exam-key-evidence/known-key-conflicts.json';
 import mapJson from '../../../docs/content-coverage/QUESTION-CHAPTER-MAP.json';
 import { mapSectionTitle, type SectionRange } from '../../../scripts/exams/build-docx-source-registry.mts';
 import { classifyExamStatus } from '../../domain/examQuality';
@@ -239,11 +240,17 @@ describe('تطبیق کلید', () => {
     expect(reconciliation.counts.resolvableFromDocx).toBe(0);
   });
 
-  it('دو تعارض پیشین با جدول Word تعیین تکلیف شده‌اند', () => {
+  it('دو تعارض پیشین با داوری مالک حل شده‌اند و دیگر باز نیستند', () => {
+    const knownConflicts = knownKeyConflictsJson as unknown as {
+      conflicts: { id: string; bankKey: number; officialKey: number; verdict: string }[];
+    };
     for (const questionId of ['q.k1396.38', 'q.k1399.198']) {
+      const conflict = knownConflicts.conflicts.find((item) => item.id === questionId);
+      expect(conflict, questionId).toBeDefined();
+      expect(conflict!.verdict, questionId).toBe('bank_correct');
+      expect(conflict!.bankKey, questionId).toBe(conflict!.officialKey);
       const entry = reconciliation.disputed.find((item) => item.questionId === questionId);
-      expect(entry, questionId).toBeDefined();
-      expect(entry!.outcome).toBe('docx_confirms_served');
+      expect(entry, questionId).toBeUndefined();
     }
   });
 });

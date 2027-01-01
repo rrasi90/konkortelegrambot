@@ -1,11 +1,12 @@
 //! Standalone idempotent importer. The server also runs this automatically when
 //! content versions are missing; this binary remains for manual re-imports.
 
+#[allow(dead_code)]
 #[path = "../importer.rs"]
 mod importer;
 
 use serde_json::json;
-use sqlx::{postgres::PgPoolOptions, PgPool};
+use sqlx::{PgPool, postgres::PgPoolOptions};
 use std::{env, path::Path, time::Duration};
 
 async fn run_import(pool: &PgPool) -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
