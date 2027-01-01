@@ -8,7 +8,7 @@
 //! - Never mark content `verified` unless the source explicitly says so.
 //! - Quarantine unresolved/no-answer questions from public access.
 
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use sqlx::PgPool;
 use std::{collections::HashMap, error::Error, fs, path::Path};
 
@@ -25,7 +25,7 @@ async fn upsert_questions_batch(pool: &PgPool, batch: &mut Vec<Value>) -> Import
             id, level_id, subject_id, exam_year, exam_code, question_number,
             stem, options_json, correct_option, accepted_correct_options,
             explanation, trap_note, source_text, key_status, verified,
-            quarantined, visible_public, search_text_norm, content_version
+            quarantined, visible_public, content_version
         )
         SELECT
             t.id,
@@ -34,7 +34,7 @@ async fn upsert_questions_batch(pool: &PgPool, batch: &mut Vec<Value>) -> Import
             t.exam_year, t.exam_code, t.question_number,
             t.stem, t.options_json, t.correct_option, t.accepted_correct_options,
             t.explanation, t.trap_note, t.source_text, t.key_status, t.verified,
-            t.quarantined, t.visible_public, t.search_text_norm, t.content_version
+            t.quarantined, t.visible_public, t.content_version
         FROM jsonb_to_recordset($1::jsonb) AS t(
             id text,
             level_id text,
@@ -53,7 +53,6 @@ async fn upsert_questions_batch(pool: &PgPool, batch: &mut Vec<Value>) -> Import
             verified boolean,
             quarantined boolean,
             visible_public boolean,
-            search_text_norm text,
             content_version text
         )
         ON CONFLICT (id) DO UPDATE SET
@@ -77,9 +76,30 @@ async fn upsert_questions_batch(pool: &PgPool, batch: &mut Vec<Value>) -> Import
             verified = EXCLUDED.verified,
             quarantined = EXCLUDED.quarantined,
             visible_public = EXCLUDED.visible_public,
-            search_text_norm = EXCLUDED.search_text_norm,
             content_version = EXCLUDED.content_version,
             updated_at = NOW()
+        WHERE
+            questions.level_id IS DISTINCT FROM EXCLUDED.level_id
+            OR questions.subject_id IS DISTINCT FROM EXCLUDED.subject_id
+            OR questions.exam_year IS DISTINCT FROM EXCLUDED.exam_year
+            OR questions.exam_code IS DISTINCT FROM EXCLUDED.exam_code
+            OR questions.question_number IS DISTINCT FROM EXCLUDED.question_number
+            OR questions.stem IS DISTINCT FROM EXCLUDED.stem
+            OR questions.options_json IS DISTINCT FROM EXCLUDED.options_json
+            OR questions.correct_option IS DISTINCT FROM COALESCE(EXCLUDED.correct_option, questions.correct_option)
+            OR (jsonb_array_length(EXCLUDED.accepted_correct_options) > 0
+                AND questions.accepted_correct_options IS DISTINCT FROM EXCLUDED.accepted_correct_options)
+            OR (EXCLUDED.explanation <> ''
+                AND questions.explanation IS DISTINCT FROM EXCLUDED.explanation)
+            OR (EXCLUDED.trap_note <> ''
+                AND questions.trap_note IS DISTINCT FROM EXCLUDED.trap_note)
+            OR (EXCLUDED.source_text <> ''
+                AND questions.source_text IS DISTINCT FROM EXCLUDED.source_text)
+            OR questions.key_status IS DISTINCT FROM EXCLUDED.key_status
+            OR questions.verified IS DISTINCT FROM EXCLUDED.verified
+            OR questions.quarantined IS DISTINCT FROM EXCLUDED.quarantined
+            OR questions.visible_public IS DISTINCT FROM EXCLUDED.visible_public
+            OR questions.content_version IS DISTINCT FROM EXCLUDED.content_version
         "#,
     )
     .bind(payload)
@@ -134,6 +154,21 @@ async fn upsert_flashcards_batch(pool: &PgPool, batch: &mut Vec<Value>) -> Impor
             quarantined = FALSE,
             active = TRUE,
             updated_at = NOW()
+        WHERE
+            flashcards.subject_id IS DISTINCT FROM EXCLUDED.subject_id
+            OR flashcards.course_id IS DISTINCT FROM EXCLUDED.course_id
+            OR flashcards.chapter IS DISTINCT FROM EXCLUDED.chapter
+            OR flashcards.topic IS DISTINCT FROM EXCLUDED.topic
+            OR flashcards.card_type IS DISTINCT FROM EXCLUDED.card_type
+            OR flashcards.layer IS DISTINCT FROM EXCLUDED.layer
+            OR flashcards.difficulty IS DISTINCT FROM EXCLUDED.difficulty
+            OR flashcards.front IS DISTINCT FROM EXCLUDED.front
+            OR flashcards.back IS DISTINCT FROM EXCLUDED.back
+            OR flashcards.source_text IS DISTINCT FROM EXCLUDED.source_text
+            OR flashcards.tags_json IS DISTINCT FROM EXCLUDED.tags_json
+            OR flashcards.verified = TRUE
+            OR flashcards.quarantined = TRUE
+            OR flashcards.active = FALSE
         "#,
     )
     .bind(payload)
@@ -165,17 +200,6 @@ const CATALOG_VERSION_KEY: &str = "catalog-v1";
 const ARSHAD_VERSION_KEY: &str = "bank-arshad-v2";
 const PHD_VERSION_KEY: &str = "bank-phd-v2";
 const FLASHCARDS_VERSION_KEY: &str = "flashcards-v1";
-
-fn normalize_persian(input: &str) -> String {
-    input
-        .replace('\u{064A}', "\u{06CC}")
-        .replace('\u{0643}', "\u{06A9}")
-        .replace('\u{200C}', " ")
-        .split_whitespace()
-        .collect::<Vec<_>>()
-        .join(" ")
-        .to_lowercase()
-}
 
 fn is_corrupt_explanation(text: &str) -> bool {
     text.contains("????")
@@ -211,7 +235,7 @@ fn bool_field(item: &Value, keys: &[&str]) -> Option<bool> {
     None
 }
 
-fn array_field<'a>(value: &'a Value, keys: &[&str]) -> Vec<Value> {
+fn array_field(value: &Value, keys: &[&str]) -> Vec<Value> {
     if let Some(items) = value.as_array() {
         return items.clone();
     }
@@ -259,7 +283,15 @@ pub fn map_subject_id(raw: &str) -> Option<&'static str> {
 }
 
 fn infer_subject_id(item: &Value) -> Option<String> {
-    if let Some(section) = str_field(item, &["courseSectionId", "course_section_id", "subjectId", "subject_id"]) {
+    if let Some(section) = str_field(
+        item,
+        &[
+            "courseSectionId",
+            "course_section_id",
+            "subjectId",
+            "subject_id",
+        ],
+    ) {
         return map_subject_id(section).map(|s| s.to_string());
     }
     if let Some(course) = str_field(item, &["courseId", "course_id"]) {
@@ -272,7 +304,10 @@ fn infer_subject_id(item: &Value) -> Option<String> {
     None
 }
 
-pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, usize, usize, usize)> {
+pub async fn import_catalog(
+    pool: &PgPool,
+    root: &Path,
+) -> ImportResult<(usize, usize, usize, usize)> {
     let mut levels_count = 0usize;
     let mut subjects_count = 0usize;
     let mut majors_count = 0usize;
@@ -283,9 +318,12 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
         let raw: Value = serde_json::from_str(&fs::read_to_string(&levels_path)?)?;
         let items = array_field(&raw, &["levels"]);
         for (idx, item) in items.iter().enumerate() {
-            let Some(id) = item.get("id").and_then(|v| v.as_str()) else { continue };
+            let Some(id) = item.get("id").and_then(|v| v.as_str()) else {
+                continue;
+            };
             let title = str_field(item, &["titleFa", "title_fa", "title"]).unwrap_or(id);
-            let order = i64_field(item, &["order", "sortOrder", "sort_order"]).unwrap_or(idx as i64) as i32;
+            let order =
+                i64_field(item, &["order", "sortOrder", "sort_order"]).unwrap_or(idx as i64) as i32;
             let active = bool_field(item, &["active"]).unwrap_or(true);
             sqlx::query(
                 r#"
@@ -295,6 +333,9 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
                     title_fa = EXCLUDED.title_fa,
                     sort_order = EXCLUDED.sort_order,
                     active = EXCLUDED.active
+                WHERE exam_levels.title_fa IS DISTINCT FROM EXCLUDED.title_fa
+                   OR exam_levels.sort_order IS DISTINCT FROM EXCLUDED.sort_order
+                   OR exam_levels.active IS DISTINCT FROM EXCLUDED.active
                 "#,
             )
             .bind(id)
@@ -312,9 +353,12 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
         let raw: Value = serde_json::from_str(&fs::read_to_string(&subjects_path)?)?;
         let items = array_field(&raw, &["subjects"]);
         for item in &items {
-            let Some(id) = item.get("id").and_then(|v| v.as_str()) else { continue };
+            let Some(id) = item.get("id").and_then(|v| v.as_str()) else {
+                continue;
+            };
             let title = str_field(item, &["titleFa", "title_fa", "title"]).unwrap_or(id);
-            let short = str_field(item, &["shortTitleFa", "short_title_fa", "shortTitle"]).unwrap_or(title);
+            let short =
+                str_field(item, &["shortTitleFa", "short_title_fa", "shortTitle"]).unwrap_or(title);
             let hue = str_field(item, &["hue", "color"]).unwrap_or("#10b981");
             let active = bool_field(item, &["active"]).unwrap_or(true);
             sqlx::query(
@@ -326,6 +370,10 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
                     short_title_fa = EXCLUDED.short_title_fa,
                     hue = EXCLUDED.hue,
                     active = EXCLUDED.active
+                WHERE subjects.title_fa IS DISTINCT FROM EXCLUDED.title_fa
+                   OR subjects.short_title_fa IS DISTINCT FROM EXCLUDED.short_title_fa
+                   OR subjects.hue IS DISTINCT FROM EXCLUDED.hue
+                   OR subjects.active IS DISTINCT FROM EXCLUDED.active
                 "#,
             )
             .bind(id)
@@ -344,7 +392,9 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
         let raw: Value = serde_json::from_str(&fs::read_to_string(&majors_path)?)?;
         let items = array_field(&raw, &["majors"]);
         for item in &items {
-            let Some(id) = item.get("id").and_then(|v| v.as_str()) else { continue };
+            let Some(id) = item.get("id").and_then(|v| v.as_str()) else {
+                continue;
+            };
             let level_id = str_field(item, &["levelId", "level_id"]);
             let title = str_field(item, &["titleFa", "title_fa", "title"]).unwrap_or(id);
             let family = str_field(item, &["family"]).unwrap_or("");
@@ -364,6 +414,12 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
                         hint_fa = EXCLUDED.hint_fa,
                         exam_code = EXCLUDED.exam_code,
                         active = EXCLUDED.active
+                    WHERE majors.level_id IS DISTINCT FROM EXCLUDED.level_id
+                       OR majors.title_fa IS DISTINCT FROM EXCLUDED.title_fa
+                       OR majors.family IS DISTINCT FROM EXCLUDED.family
+                       OR majors.hint_fa IS DISTINCT FROM EXCLUDED.hint_fa
+                       OR majors.exam_code IS DISTINCT FROM EXCLUDED.exam_code
+                       OR majors.active IS DISTINCT FROM EXCLUDED.active
                     "#,
                 )
                 .bind(id)
@@ -387,9 +443,13 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
         let raw: Value = serde_json::from_str(&fs::read_to_string(&mappings_path)?)?;
         if let Some(map) = raw.get("majorSubjects").and_then(|v| v.as_object()) {
             for (major_id, subjects_value) in map {
-                let Some(subject_ids) = subjects_value.as_array() else { continue };
+                let Some(subject_ids) = subjects_value.as_array() else {
+                    continue;
+                };
                 for (idx, subject_value) in subject_ids.iter().enumerate() {
-                    let Some(subject_id) = subject_value.as_str() else { continue };
+                    let Some(subject_id) = subject_value.as_str() else {
+                        continue;
+                    };
                     let result = sqlx::query(
                         r#"
                         INSERT INTO major_subjects (major_id, subject_id, sort_order)
@@ -397,6 +457,7 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
                         WHERE EXISTS (SELECT 1 FROM majors WHERE id = $1)
                           AND EXISTS (SELECT 1 FROM subjects WHERE id = $2)
                         ON CONFLICT (major_id, subject_id) DO UPDATE SET sort_order = EXCLUDED.sort_order
+                        WHERE major_subjects.sort_order IS DISTINCT FROM EXCLUDED.sort_order
                         "#,
                     )
                     .bind(major_id)
@@ -412,7 +473,12 @@ pub async fn import_catalog(pool: &PgPool, root: &Path) -> ImportResult<(usize, 
         }
     }
 
-    Ok((levels_count, subjects_count, majors_count, major_subjects_count))
+    Ok((
+        levels_count,
+        subjects_count,
+        majors_count,
+        major_subjects_count,
+    ))
 }
 
 pub async fn import_question_bank(
@@ -431,12 +497,16 @@ pub async fn import_question_bank(
     let mut batch_index: HashMap<String, usize> = HashMap::new();
 
     for item in &items {
-        let Some(id) = item.get("id").and_then(|v| v.as_str()) else { continue };
-        let Some(stem) = str_field(item, &["questionText", "stem", "question", "text"]) else { continue };
+        let Some(id) = item.get("id").and_then(|v| v.as_str()) else {
+            continue;
+        };
+        let Some(stem) = str_field(item, &["questionText", "stem", "question", "text"]) else {
+            continue;
+        };
 
         let options = item.get("options").cloned().unwrap_or_else(|| json!([]));
-        let correct_option = i64_field(item, &["correctOption", "correct_option", "answer"])
-            .map(|n| n as i32);
+        let correct_option =
+            i64_field(item, &["correctOption", "correct_option", "answer"]).map(|n| n as i32);
 
         let raw_exp = str_field(item, &["explanation"]).unwrap_or("");
         let explanation = if is_corrupt_explanation(raw_exp) {
@@ -447,15 +517,31 @@ pub async fn import_question_bank(
         };
 
         let trap = str_field(item, &["trapNote", "trap_note", "trap"]).unwrap_or("");
-        let source = str_field(item, &["sourceReference", "source_reference", "source", "source_text"]).unwrap_or("");
+        let source = str_field(
+            item,
+            &[
+                "sourceReference",
+                "source_reference",
+                "source",
+                "source_text",
+            ],
+        )
+        .unwrap_or("");
         let exam_year = i64_field(item, &["examYear", "year"]).map(|n| n as i32);
-        let q_num = i64_field(item, &["bookletQuestionNumber", "questionNumber", "number"]).map(|n| n as i32);
-        let exam_code = str_field(item, &["bookletCode", "booklet_code", "examCode", "exam_code"]);
+        let q_num = i64_field(item, &["bookletQuestionNumber", "questionNumber", "number"])
+            .map(|n| n as i32);
+        let exam_code = str_field(
+            item,
+            &["bookletCode", "booklet_code", "examCode", "exam_code"],
+        );
 
         let level_id = map_exam_level(str_field(item, &["examLevel", "exam_level"]), default_level);
         let subject_id = infer_subject_id(item);
 
-        let verification = str_field(item, &["verificationStatus", "verification_status", "key_status"]);
+        let verification = str_field(
+            item,
+            &["verificationStatus", "verification_status", "key_status"],
+        );
         let key_status = verification.unwrap_or("pending");
         let verified = bool_field(item, &["verified"]).unwrap_or(false);
         let explicit_quarantine = bool_field(item, &["quarantined"]).unwrap_or(false);
@@ -470,7 +556,6 @@ pub async fn import_question_bank(
             .or_else(|| item.get("accepted_correct_options"))
             .cloned()
             .unwrap_or_else(|| json!([]));
-        let search_norm = normalize_persian(&format!("{stem} {explanation}"));
 
         let record = json!({
             "id": id,
@@ -490,7 +575,6 @@ pub async fn import_question_bank(
             "verified": verified,
             "quarantined": quarantined,
             "visible_public": visible_public,
-            "search_text_norm": search_norm,
             "content_version": version_key,
         });
         if let Some(&idx) = batch_index.get(id) {
@@ -710,10 +794,19 @@ mod tests {
     fn maps_known_section_aliases_to_catalog_subjects() {
         assert_eq!(map_subject_id("operations_research"), Some("or_production"));
         assert_eq!(map_subject_id("production"), Some("or_production"));
-        assert_eq!(map_subject_id("human_resources"), Some("management_theories"));
-        assert_eq!(map_subject_id("investment_risk"), Some("financial_management"));
+        assert_eq!(
+            map_subject_id("human_resources"),
+            Some("management_theories")
+        );
+        assert_eq!(
+            map_subject_id("investment_risk"),
+            Some("financial_management")
+        );
         assert_eq!(map_subject_id("accounting"), Some("financial_management"));
-        assert_eq!(map_subject_id("public_finance"), Some("financial_management"));
+        assert_eq!(
+            map_subject_id("public_finance"),
+            Some("financial_management")
+        );
         assert_eq!(map_subject_id("english"), Some("english"));
         assert_eq!(map_subject_id("tourism_policy"), Some("tourism_policy"));
     }
@@ -732,7 +825,10 @@ mod tests {
             "courseSectionId": "operations_research",
             "courseId": "statistics.management"
         });
-        assert_eq!(infer_subject_id(&with_section).as_deref(), Some("or_production"));
+        assert_eq!(
+            infer_subject_id(&with_section).as_deref(),
+            Some("or_production")
+        );
 
         let course_only = json!({ "courseId": "english.language" });
         assert_eq!(infer_subject_id(&course_only).as_deref(), Some("english"));

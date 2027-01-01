@@ -1,0 +1,543 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 18,
+  "created_at": "2026-12-28",
+  "entries": [
+    {
+      "question_id": "q.phd2162.1399.125D.13",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Analysis of variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Analysis_of_variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در تحلیل واریانس یک‌عامله `F=(SS_Tr/(k−1))/(SSE/(N−k))` و `SSE=SST−SS_Tr` است."
+        },
+        {
+          "title": "F-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "آمارهٔ آزمون برابری میانگین‌ها در طرح کاملاً تصادفی نسبت میانگین مربعات تیمار به میانگین مربعات خطاست."
+        },
+        {
+          "title": "F-Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/F-Test.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آمارهٔ F نسبت دو تخمین واریانس است و با مقدار بحرانی توزیع F مقایسه می‌شود."
+        }
+      ],
+      "rationale_fa": "چهار شرکت یعنی `k=۴` و `N=۱۵`؛ درجات آزادی تیمار `k−1=۳` و خطا `N−k=۱۱` است. مجموع مربعات خطا `SSE=SST−SS_Tr=630−300=330` می‌شود. پس `F=(300/3)/(330/11)=100/30=3.33` که گزینهٔ ۳ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "k=4,N=15,SSE=630-300=330, F=(300/3)/(330/11)=100/30=3.333 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.14",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس مجموع دو متغیر تصادفی `Var(X+Y)=Var(X)+Var(Y)+2Cov(X,Y)` است."
+        },
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "کوواریانس میزان هم‌تغییری دو متغیر را نشان می‌دهد و در فرمول واریانس مجموع با ضریب ۲ وارد می‌شود."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "کوواریانس `Cov(X,Y)` در بسط واریانس مجموع دو متغیر ظاهر می‌شود."
+        }
+      ],
+      "rationale_fa": "طبق فرض `Var(X)=0.5Var(Y)` و `Cov(X,Y)=0.5` است. با `Var(X+Y)=Var(X)+Var(Y)+2Cov(X,Y)=7` داریم `0.5Var(Y)+Var(Y)+1=7`، پس `1.5Var(Y)=6` و `Var(Y)=4` می‌شود؛ یعنی گزینهٔ ۱ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "0.5V+V+2*0.5=7 => 1.5V=6 => V=4 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.15",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Fisher transformation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fisher_transformation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در تبدیل فیشر، `z=artanh(r)` توزیع تقریباً نرمال با واریانس `1/(N−3)` دارد."
+        },
+        {
+          "title": "Correlation Coefficient -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/CorrelationCoefficient.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "برای آزمون ضریب همبستگی، تبدیل فیشر توزیع نمونه‌ای را تقریباً نرمال و واریانس آن را پایدار می‌کند."
+        }
+      ],
+      "rationale_fa": "برای آزمون فرضیهٔ ضریب همبستگی از تبدیل فیشر `z=artanh(r)` استفاده می‌شود که توزیع تقریباً نرمال با واریانس `1/(n−3)` دارد. با `n=۱۱` واریانس آمارهٔ آزمون برابر `1/(11−3)=1/8=0.125` است؛ یعنی گزینهٔ ۴ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "Var(Fisher z)=1/(n-3)=1/8=0.125 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1399.125D.16",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Simple linear regression - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simple_linear_regression",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در فرض‌های رگرسیون خطی، میانگین خطاها صفر و واریانس آن‌ها ثابت (هم‌واریانسی) و خطاها مستقل و نرمال فرض می‌شوند."
+        },
+        {
+          "title": "Least Squares Fitting -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مدل رگرسیونی خطی خطاهایی با میانگین صفر و پراکندگی ثابت در نظر می‌گیرد."
+        }
+      ],
+      "rationale_fa": "فرض‌های کلاسیک مدل رگرسیون عبارت‌اند از میانگین صفر خطاها، واریانس ثابت خطاها (هم‌واریانسی)، استقلال خطاها و نرمال بودن آن‌ها. جملهٔ «واریانس خطاها به ازای مقادیر X متغیر باشد» ناقض فرض هم‌واریانسی و نادرست است؛ پس گزینهٔ ۳ درست است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "regression assumptions: E[e]=0, Var(e)=const, independent, normal; varying variance is false -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.1",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Median - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Median",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانه در داده‌های گروه‌بندی‌شده با جایگاه `N/2` و درون‌یابی در طبقهٔ میانه به‌دست می‌آید."
+        },
+        {
+          "title": "Median -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Median.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانه مقداری است که نیمی از مشاهدات کمتر و نیمی بیشتر از آن‌اند."
+        }
+      ],
+      "rationale_fa": "با فراوانی‌های `a−1`، `a−2`، `a` و `a−5` در جدول، به ازای `a=۴` فراوانی آخر منفی می‌شود و به ازای `a=۵` فراوانی‌ها ۴، ۳، ۵ و ۰ و مجموع آن‌ها ۱۲ است؛ با مراکز طبقات ۳، ۷، ۱۱ و ۱۵ میانه در طبقهٔ دوم و حدود ۷٫۶۷ قرار می‌گیرد، نه ۱۰. تنها اگر فراوانی آخر به‌جای `a−5` برابر ۳ باشد، `a=۴` میانهٔ ۱۰ می‌دهد. صورت جدول یا گزینه‌ها ناسازگار است و نیاز به بازبینی انسانی دارد.",
+      "computation": "literal table: a=4 gives freq -1; a=5 gives 4,3,5,0 median~7.67 != 10; candidate a=4 inconsistent",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.2",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب چولگی پیرسون `(mean−mode)/sd` است و چولگی مثبت زمانی رخ می‌دهد که میانگین از مد بزرگ‌تر باشد."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "چولگی مثبت یعنی دنبالهٔ راست بلندتر و مد در سمت چپ میانگین است."
+        },
+        {
+          "title": "Coefficient of variation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب تغییرات نسبت انحراف معیار به میانگین است و با تغییر مقیاس و انتقال ثابت به‌صورت متناسب تغییر می‌کند."
+        }
+      ],
+      "rationale_fa": "چون میانگین ۵، مد ۳ و ضریب چولگی پیرسون ۱ است، از `(5−3)/sd_x=1` نتیجه می‌شود `sd_x=2`. با `y=2x−2` میانگین y برابر `2×5−2=8` و انحراف معیار آن `2×2=4` است؛ پس `CV_y=4/8=0.5` که گزینهٔ ۲ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "sd_x=(5-3)/1=2; mean_y=8, sd_y=4; CV=4/8=0.5 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.3",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Geometric distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Geometric_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "توزیع هندسی شمار آزمایش‌های لازم تا اولین موفقیت را مدل می‌کند و احتمال موفقیت در آزمایش k-ام برابر `(1−p)^{k−1}p` است."
+        },
+        {
+          "title": "Geometric Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/GeometricDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "توزیع هندسی احتمال نخستین موفقیت در آزمایش مشخص را با پارامتر احتمال موفقیت p می‌دهد."
+        }
+      ],
+      "rationale_fa": "پیشامد «اولین کالای معیوب در انتخاب پنجم دیده می‌شود» یعنی چهار کالای سالم و سپس یک کالای معیوب؛ این وضعیت را توزیع هندسی با احتمال `(1−p)^4 p` مدل می‌کند. پس گزینهٔ ۱ درست است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "first success on 5th trial => geometric distribution -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.4",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Law of total probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قانون احتمال کل می‌گوید `P(A)=Σ P(A|B_i)P(B_i)` برای افرازهایی از فضای نمونه."
+        },
+        {
+          "title": "Total Probability Theorem -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/TotalProbabilityTheorem.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "احتمال یک پیشامد از مجموع احتمال‌های شرطی وزن‌دار با احتمال هر بخش به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "سهم معیوب کل برابر مجموع وزن‌دار نرخ‌های معیوب سه شرکت است: `0.6×0.04 + 0.3×P + 0.1×0.10 = 0.049`. از این رابطه `0.024 + 0.3P + 0.01 = 0.049`، پس `0.3P=0.015` و `P=0.05` می‌شود؛ یعنی گزینهٔ ۳ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "0.6*0.04+0.3P+0.1*0.10=0.049 => 0.3P=0.015 => P=0.05 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.5",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Exponential distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exponential_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای توزیع نمایی با نرخ λ تابع بقا `P(X>x)=e^{−λx}` است."
+        },
+        {
+          "title": "Exponential Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ExponentialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "توزیع نمایی با پارامتر نرخ λ چگالی `λe^{−λx}` و تابع بقای `e^{−λx}` دارد."
+        }
+      ],
+      "rationale_fa": "تابع چگالی `f(x)=5e^{−5x}` نشان می‌دهد نرخ توزیع نمایی `λ=5` است. پس `P(X>5)=∫_5^∞ 5e^{−5x}dx=e^{−25}` که گزینهٔ ۲ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "P(X>5)=exp(-5*5)=exp(-25) -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.6",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Bias of an estimator - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bias_of_an_estimator",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برآوردگر نااریب است اگر امید ریاضی آن برابر پارامتر واقعی باشد؛ در ترکیب خطی برآوردگرهای نااریب، مجموع وزن‌ها باید یک باشد."
+        },
+        {
+          "title": "Estimator -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Estimator.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "نااریبی یعنی مقدار مورد انتظار برآوردگر با پارامتر برابر است."
+        }
+      ],
+      "rationale_fa": "از آنجا که هر سه متغیر نااریب‌اند، `E(θ̂)=(1/3)θ+θ+αθ`. برای نااریب بودن باید مجموع ضرایب برابر ۱ باشد: `1/3+1+α=1`، پس `α=−1/3` که گزینهٔ ۱ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "1/3+1+alpha=1 => alpha=-1/3 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.7",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Sample size determination - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای برآورد نسبت با حداکثر خطای E، حجم نمونه `n=z²p(1−p)/E²` است و برای بیشترین اندازه p=0.5 بیشینه می‌شود."
+        },
+        {
+          "title": "Sample Size -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SampleSize.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "حجم نمونه لازم با مربع نسبت مقدار بحرانی به دقت موردنظر و واریانس نسبت تعیین می‌شود."
+        }
+      ],
+      "rationale_fa": "برای برآورد نسبت، حالتی که بیشترین حجم نمونه را می‌دهد `p=0.5` است. با `z=1.96` و `E=0.03` داریم `n=(1.96²×0.25)/0.03²=1067.11` که به بالا گرد می‌شود و ۱۰۶۸ می‌دهد؛ گزینهٔ ۲ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "n=1.96^2*0.25/0.03^2=1067.11 => ceil 1068 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.8",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Confidence interval - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "فاصلهٔ اطمینان ۹۵ درصد برای میانگین با انحراف معیار معلوم `x̄±z_{0.025}σ/√n` است."
+        },
+        {
+          "title": "Normal distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Normal_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای سطح اطمینان ۹۵ درصد مقدار بحرانی نرمال دوطرفه ۱٫۹۶ است."
+        },
+        {
+          "title": "Confidence Interval -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConfidenceInterval.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "نیم‌عرض فاصلهٔ اطمینان از ضرب مقدار بحرانی در خطای معیار به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "نیم‌عرض فاصلهٔ اطمینان برابر `(45.8−26.2)/2=9.8` است. از رابطهٔ `z×σ/√n=9.8` با `z=1.96` و `√n=6` داریم `σ=9.8×6/1.96=30`؛ یعنی گزینهٔ ۳ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "half-width=(45.8-26.2)/2=9.8; sigma=9.8*6/1.96=30 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.9",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Z-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Z-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "آمارهٔ آزمون Z برای میانگین جامعه `z=(x̄−μ0)/(σ/√n)` است."
+        },
+        {
+          "title": "Statistical hypothesis test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Statistical_hypothesis_test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "آمارهٔ استانداردشده فاصلهٔ میانگین نمونه از مقدار فرض صفر را بر خطای معیار می‌سنجد."
+        },
+        {
+          "title": "Standard Error -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardError.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "خطای معیار میانگین نمونه `σ/√n` است."
+        }
+      ],
+      "rationale_fa": "میانگین فرض صفر ۸۳، میانگین نمونه ۸۰، واریانس ۱۰۰ و `n=144` است؛ پس انحراف معیار ۱۰ و خطای معیار `10/12` است. آمارهٔ آزمون `z=(80−83)/(10/12)=−3.6` می‌شود که گزینهٔ ۲ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "z=(80-83)/sqrt(100/144)=-3/(10/12)=-3.6 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.10",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Confidence interval - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Confidence_interval",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "اگر مقدار صفر در فاصلهٔ اطمینان تفاضل میانگین‌ها قرار گیرد، در آن سطح اطمینان تفاوت معناداری بین دو میانگین وجود ندارد."
+        },
+        {
+          "title": "Confidence Interval -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConfidenceInterval.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "فاصلهٔ اطمینان مجموعه‌ای از مقادیر محتمل پارامتر است و شمول مقدار صفر یعنی عدم تفاوت معنادار."
+        }
+      ],
+      "rationale_fa": "فاصلهٔ اطمینان ۹۹ درصد برای `μ1−μ2` برابر `(−5.2, 18.5)` است و مقدار صفر را در بر می‌گیرد. پس در سطح اطمینان ۹۹ درصد تفاوت معناداری بین دو میانگین وجود ندارد؛ گزینهٔ ۲ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "CI (-5.2,18.5) includes 0 => no significant difference -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.11",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "F-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "آزمون F برای مقایسهٔ واریانس دو جامعه از نسبت واریانس‌های نمونه و درجات آزادی `n1−1` و `n2−1` استفاده می‌کند."
+        },
+        {
+          "title": "F-Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/F-Test.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آمارهٔ F نسبت دو تخمین واریانس است و با مقدار بحرانی توزیع F مقایسه می‌شود."
+        }
+      ],
+      "rationale_fa": "انحراف معیار شهری ۸ و روستایی ۹ است، پس `F=s_urban²/s_rural²=64/81≈0.790` (یا معکوس آن `81/64≈1.266`) به‌دست می‌آید. هیچ‌یک از گزینه‌های ۱٫۵۶، ۱٫۶۵، ۰٫۷۵ و ۰٫۸۶ با این مقدار برابر نیست (گزینهٔ ۱٫۵۶ نزدیک به نسبت حجم نمونه‌ها یعنی `25/16=1.5625` است). پاسخ نامزد گزینهٔ ۳ (۰٫۷۵) نیز مقدار دقیق نیست؛ بنابراین صورت سؤال یا داده‌ها نیاز به بازبینی دارد.",
+      "computation": "F=8^2/9^2=0.7901; reciprocal=1.2656; options 1.56,1.65,0.75,0.86 none; n1/n2=25/16=1.5625; candidate 0.75",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.12",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Analysis of variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Analysis_of_variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در طرح بلوک‌های تصادفی `SSE=SST−SS_Tr−SS_Block` و میانگین مربعات خطا `MSE=SSE/((r−1)(c−1))` است."
+        },
+        {
+          "title": "F-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/F-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "جدول تحلیل واریانس خطا را از باقیماندهٔ تغییرات پس از حذف اثر تیمار و بلوک به‌دست می‌آورد."
+        },
+        {
+          "title": "F-Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/F-Test.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "میانگین مربعات خطا نسبت مجموع مربعات خطا به درجات آزادی آن است."
+        }
+      ],
+      "rationale_fa": "در طرح بلوک‌های تصادفی با ۳ تیمار و ۴ بلوک، `SSE=280−200−50=30` و درجات آزادی خطا `(3−1)(4−1)=6` است. پس `MSE=30/6=5` می‌شود که گزینهٔ ۳ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "SSE=280-200-50=30; df=(3-1)*(4-1)=6; MSE=30/6=5 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.13",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "کوواریانس متغیر با خودش `Cov(X,X)=Var(X)` است؛ کوواریانس می‌تواند منفی یا بزرگ‌تر از یک باشد."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "کوواریانس دو متغیر همسان برابر واریانس آن متغیر است."
+        },
+        {
+          "title": "Variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس همان کوواریانس متغیر با خودش است."
+        }
+      ],
+      "rationale_fa": "برای هر متغیر تصادفی `Cov(X,X)=E[(X−μ)(X−μ)]=Var(X)` است؛ پس گزینهٔ ۴ درست است و با پاسخ نامزد هم‌خوانی دارد. گزینه‌های دیگر نادرست‌اند: کوواریانس می‌تواند خارج از بازهٔ `[−1,1]` باشد و با ضریب همبستگی یا حاصل‌ضرب واریانس‌ها یکی نیست.",
+      "computation": "Cov(X,X)=Var(X) -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.14",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Simple linear regression - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simple_linear_regression",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "شیب رگرسیون خطی ساده `b=r×s_y/s_x` است."
+        },
+        {
+          "title": "Least Squares Fitting -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "شیب برازش کمترین مربعات از همبستگی و نسبت انحراف معیارها به‌دست می‌آید."
+        },
+        {
+          "title": "Pearson correlation coefficient - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب همبستگی پیرسون برابر `Cov(X,Y)/(σ_X σ_Y)` است و شیب رگرسیون y بر x از آن محاسبه می‌شود."
+        }
+      ],
+      "rationale_fa": "شیب رگرسیون y بر x برابر `b=r×s_y/s_x` است. با `r=0.8`، واریانس x برابر ۴ یعنی `s_x=2` و واریانس y برابر ۳۶ یعنی `s_y=6` داریم `b=0.8×(6/2)=2.4` که گزینهٔ ۲ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "b=r*sy/sx=0.8*6/2=2.4 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.15",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Pearson's chi-squared test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در آزمون نیکویی برازش، فراوانی‌های نظری از توزیع فرضی محاسبه می‌شوند و مجموع فراوانی‌های تجربی و نظری برابر حجم نمونه است."
+        },
+        {
+          "title": "Chi-Squared Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Chi-SquaredTest.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آزمون مجذور خی فراوانی‌های تجربی و نظری را مقایسه می‌کند و فراوانی‌های نظری از احتمال‌های توزیع فرضی به‌دست می‌آیند."
+        }
+      ],
+      "rationale_fa": "در ۱۰۰ بار پرتاب سکه، توزیع دوجمله‌ای با `n=2` و `p=0.5` برای شمار خط‌ها احتمال‌های ۰٫۲۵، ۰٫۵۰ و ۰٫۲۵ و فراوانی‌های نظری ۲۵، ۵۰ و ۲۵ را می‌دهد. پس `a=50` و `b=25` است؛ یعنی گزینهٔ ۴ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "binomial(2,0.5)*100 => 25,50,25 => a=50,b=25 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1400.325B.16",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": false,
+      "sources": [
+        {
+          "title": "Pearson's chi-squared test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای جدول ۲×۲ آزمون استقلال، فراوانی نظری `E_ij=R_i×C_j/N` و آمارهٔ `χ²=Σ(O−E)²/E` است؛ این آزمون در جدول ۲×۲ معادل آزمون Z نسبت‌هاست."
+        },
+        {
+          "title": "Chi-Squared Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Chi-SquaredTest.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آزمون مجذور خی استقلال دو متغیر دسته‌ای را با جمع مربعات اختلاف فراوانی‌های تجربی و نظری می‌سنجد."
+        },
+        {
+          "title": "Z-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Z-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "آمارهٔ Z برای تفاضل دو نسبت `(p̂1−p̂2)/√(p(1−p)(1/n1+1/n2))` با نسبت تجمیعی p است."
+        }
+      ],
+      "rationale_fa": "جدول ۲×۲ است و جمع کل ۱۰۰؛ فراوانی‌های نظری ۲۴٫۷۵، ۲۰٫۲۵، ۳۰٫۲۵ و ۲۴٫۷۵ می‌شوند و `χ²≈0.0102`. معادل آن آزمون Z تفاضل نسبت‌هاست: `p̂1=25/45=0.556`، `p̂2=30/55=0.545`، `p=0.55` و `z≈0.101` که با گرد کردن به یک رقم اعشار برابر ۰٫۱ یعنی گزینهٔ ۲ است. پاسخ نامزد گزینهٔ ۳ (۲) با هیچ‌یک از دو محاسبهٔ هم‌ارز هم‌خوان نیست و اختلاف ثبت می‌شود؛ مقدار خی‌دو نیز ۰٫۰۱۰۲ است، نه ۰٫۰۶۸.",
+      "computation": "chi2=0.01020; two-prop z=0.1010 ~ 0.1 (option 2); candidate 3 (2) unsupported",
+      "expertReviewed": false
+    }
+  ]
+}
