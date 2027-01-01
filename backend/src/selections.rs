@@ -1,16 +1,16 @@
 use axum::{
+    Json,
     extract::{Path, State},
     http::HeaderMap,
-    Json,
 };
 use chrono::{DateTime, Utc};
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use sqlx::Row;
 use std::sync::Arc;
 use uuid::Uuid;
 
-use crate::{auth::extract_session_from_headers, common::AppError, AppState};
+use crate::{AppState, auth::extract_session_from_headers, common::AppError};
 
 #[derive(Debug, Clone)]
 struct ExamSelectionRecord {
@@ -42,7 +42,9 @@ fn normalize_profile_exam_level(value: &Value) -> Option<String> {
         .collect();
     let compact = cleaned.split_whitespace().collect::<Vec<_>>().join(" ");
     match compact.as_str() {
-        "master" | "masters" | "arshad" | "ارشد" | "کارشناسی ارشد" => Some("master".into()),
+        "master" | "masters" | "arshad" | "ارشد" | "کارشناسی ارشد" => {
+            Some("master".into())
+        }
         "doctorate" | "phd" | "ph d" | "دکتری" | "دکترا" | "پی اچ دی" => {
             Some("doctorate".into())
         }
@@ -222,13 +224,14 @@ fn scoped_courses(
     all: Vec<CourseSelectionRecord>,
     selection: Option<&ExamSelectionRecord>,
 ) -> Vec<CourseSelectionRecord> {
-    if let Some(sel) = selection {
-        if let (Some(level), Some(group)) = (sel.exam_level.as_deref(), Some(sel.sub_group_id.as_str())) {
-            return all
-                .into_iter()
-                .filter(|row| row.exam_level == level && row.sub_group_id == group)
-                .collect();
-        }
+    if let Some(sel) = selection
+        && let (Some(level), Some(group)) =
+            (sel.exam_level.as_deref(), Some(sel.sub_group_id.as_str()))
+    {
+        return all
+            .into_iter()
+            .filter(|row| row.exam_level == level && row.sub_group_id == group)
+            .collect();
     }
     all
 }
@@ -299,7 +302,9 @@ pub async fn save_exam_selection(
     }
     .ok_or_else(|| AppError::BadRequest("سال کنکور نامعتبر است (1390–1420)".into()))?;
     if !(1390..=1420).contains(&exam_year) {
-        return Err(AppError::BadRequest("سال کنکور نامعتبر است (1390–1420)".into()));
+        return Err(AppError::BadRequest(
+            "سال کنکور نامعتبر است (1390–1420)".into(),
+        ));
     }
 
     let raw_sub_group_input = payload
@@ -321,21 +326,20 @@ pub async fn save_exam_selection(
 
     let combination_code = parse_optional_code(payload.combination_code.as_ref())?;
     let set_code = parse_optional_code(payload.set_code.as_ref())?;
-    if let Some(code) = combination_code.as_deref() {
-        if !combination_codes(raw_sub_group).contains(&code) {
-            return Err(AppError::BadRequest(
-                "کد ترکیب انتخابی با زیرگروه رسمی سازگار نیست".into(),
-            ));
-        }
+    if let Some(code) = combination_code.as_deref()
+        && !combination_codes(raw_sub_group).contains(&code)
+    {
+        return Err(AppError::BadRequest(
+            "کد ترکیب انتخابی با زیرگروه رسمی سازگار نیست".into(),
+        ));
     }
 
     let exam_level = match payload.exam_level.as_ref() {
         None | Some(Value::Null) => None,
         Some(v) if v.as_str().map(|s| s.trim().is_empty()).unwrap_or(false) => None,
-        Some(v) => Some(
-            normalize_profile_exam_level(v)
-                .ok_or_else(|| AppError::BadRequest("سطح آزمون نامعتبر است؛ «کارشناسی»، «ارشد» یا «دکتری».".into()))?,
-        ),
+        Some(v) => Some(normalize_profile_exam_level(v).ok_or_else(|| {
+            AppError::BadRequest("سطح آزمون نامعتبر است؛ «کارشناسی»، «ارشد» یا «دکتری».".into())
+        })?),
     };
 
     let mut tx = state.pool.begin().await?;
@@ -462,7 +466,9 @@ pub async fn save_course_selections(
         .and_then(Value::as_array)
         .ok_or_else(|| AppError::BadRequest("فهرست درس‌ها لازم است".into()))?;
     if raw_courses.len() > 50 {
-        return Err(AppError::BadRequest("تعداد درس‌ها بیش از حد مجاز است".into()));
+        return Err(AppError::BadRequest(
+            "تعداد درس‌ها بیش از حد مجاز است".into(),
+        ));
     }
     let mut course_ids: Vec<String> = Vec::new();
     for raw in raw_courses {
@@ -517,14 +523,17 @@ pub async fn save_course_selections(
     .fetch_all(&mut *tx)
     .await?;
 
-    for (index, course_id) in course_ids.iter().enumerate() {
+    if !course_ids.is_empty() {
+        let ids: Vec<Uuid> = course_ids.iter().map(|_| Uuid::new_v4()).collect();
+        let priorities: Vec<i16> = (0..course_ids.len() as i16).collect();
         sqlx::query(
             r#"
             INSERT INTO learning_course_selections (
                 id, user_id, exam_level, sub_group_id, course_id,
                 is_active, priority, selected_at, deactivated_at
             )
-            VALUES ($1, $2, $3, $4, $5, TRUE, $6, NOW(), NULL)
+            SELECT t.id, $2, $3, $4, t.course_id, TRUE, t.priority, NOW(), NULL
+            FROM unnest($1::uuid[], $5::text[], $6::smallint[]) AS t(id, course_id, priority)
             ON CONFLICT (user_id, exam_level, sub_group_id, course_id) DO UPDATE SET
                 is_active = TRUE,
                 priority = EXCLUDED.priority,
@@ -535,34 +544,41 @@ pub async fn save_course_selections(
                 END
             "#,
         )
-        .bind(Uuid::new_v4())
+        .bind(ids.as_slice())
         .bind(session.uid)
         .bind(&exam_level)
         .bind(&sub_group_id)
-        .bind(course_id)
-        .bind(index as i16)
+        .bind(course_ids.as_slice())
+        .bind(priorities.as_slice())
         .execute(&mut *tx)
         .await?;
     }
 
-    for row in &existing {
-        let id: String = row.get("course_id");
-        let was_active: bool = row.get("is_active");
-        if was_active && !course_ids.iter().any(|keep| keep == &id) {
-            sqlx::query(
-                r#"
-                UPDATE learning_course_selections
-                SET is_active = FALSE, deactivated_at = NOW()
-                WHERE user_id = $1 AND exam_level = $2 AND sub_group_id = $3 AND course_id = $4
-                "#,
-            )
-            .bind(session.uid)
-            .bind(&exam_level)
-            .bind(&sub_group_id)
-            .bind(&id)
-            .execute(&mut *tx)
-            .await?;
-        }
+    let to_deactivate: Vec<String> = existing
+        .iter()
+        .filter(|row| {
+            let id: String = row.get("course_id");
+            let was_active: bool = row.get("is_active");
+            was_active && !course_ids.iter().any(|keep| keep == &id)
+        })
+        .map(|row| row.get::<String, _>("course_id"))
+        .collect();
+    if !to_deactivate.is_empty() {
+        sqlx::query(
+            r#"
+            UPDATE learning_course_selections
+            SET is_active = FALSE, deactivated_at = NOW()
+            WHERE user_id = $1 AND exam_level = $2 AND sub_group_id = $3
+              AND course_id = ANY($4)
+              AND is_active = TRUE
+            "#,
+        )
+        .bind(session.uid)
+        .bind(&exam_level)
+        .bind(&sub_group_id)
+        .bind(to_deactivate.as_slice())
+        .execute(&mut *tx)
+        .await?;
     }
     tx.commit().await?;
 

@@ -1,5 +1,7 @@
 # مرجع API
 
+> وضعیت سند (۲۰۲۶-۱۲-۲۹): این فایل قرارداد مسیرهای مسیر قدیمی `apps/worker/` (`Hono` روی `Cloudflare Workers`) را مستند می‌کند و مسیر زنده نیست. مسیرهای زندهٔ بک‌اند `Rust/Axum` در `backend/` روی `Altare` در بخش API فایل [README](../../README.md) آمده و جزئیات استقرار در [راهنمای Altare](../deployment/altare-deployment.md) است.
+
 پایه: `apps/worker` (Hono روی Cloudflare Workers). همهٔ پاسخ‌ها JSON. خطاها: `{ "error": "پیام فارسی" }`.
 
 ## احراز هویت
@@ -16,7 +18,7 @@ Authorization: Bearer <session_token>
 
 ### `POST /api/auth/demo`
 
-ورود نمایشی — فقط وقتی `ALLOW_DEMO_AUTH=true` (برای توسعه). پاسخ مانند بالا.
+ورود نمایشی: فقط وقتی `ALLOW_DEMO_AUTH=true` (برای توسعه). پاسخ مانند بالا.
 
 ## مسیرها
 
@@ -53,7 +55,7 @@ Authorization: Bearer <session_token>
 ```
 
 رفتار:
-- **idempotent:** تلاش تکراری با همان `attemptId` همان گزارش قبلی را با `replay: true` برمی‌گرداند.
+- **تکرارپذیری (idempotent):** تلاش تکراری با همان `attemptId` همان گزارش قبلی را با `replay: true` برمی‌گرداند.
 - پاسخ درست‌بودن سمت سرور تعیین می‌شود؛ کلاینت نمی‌تواند نتیجه را جعل کند.
 
 پاسخ:
@@ -79,7 +81,7 @@ Authorization: Bearer <session_token>
 
 ### `GET /api/map`
 
-نقشهٔ مسیر: درس‌ها → فصل‌ها → مبحث‌ها با تسلط و وضعیت (فقط گرایش‌های فعال).
+نقشهٔ مسیر: درس‌ها به فصل‌ها و مبحث‌ها با تسلط و وضعیت (فقط گرایش‌های فعال).
 
 ### `GET /api/home`
 
@@ -101,11 +103,11 @@ Authorization: Bearer <session_token>
 
 ### `GET /api/night-quiz`
 
-کوییز شبانه: سؤال‌هایی که کاربر امروز غلط جواب داده (ترتیب شانسی، بدون کلید صحیح). پاسخ‌ها از همان `POST /api/answers` با `attemptId` تازه عبور می‌کنند — یعنی ثبت مجدد واقعی است و تسلط را به‌روز می‌کند.
+کوییز شبانه: سؤال‌هایی که کاربر امروز غلط جواب داده (ترتیب شانسی، بدون کلید صحیح). پاسخ‌ها از همان `POST /api/answers` با `attemptId` تازه عبور می‌کنند؛ یعنی ثبت مجدد واقعی است و تسلط را به‌روز می‌کند.
 
 ### `PUT /api/settings`
 
-تنظیم تاریخ کنکور: `{ "examDate": "YYYY-MM-DD" }` (یا `null` برای حذف). فرمت نامعتبر ۴۰۰ می‌دهد؛ تاریخِ وجودنداشته مثل `2026-02-30` هم رد می‌شود (ممیزی A-14 — regex تنها کافی نبود و `daysLeft` را NaN/خاموش می‌کرد).
+تنظیم تاریخ کنکور: `{ "examDate": "YYYY-MM-DD" }` (یا `null` برای حذف). فرمت نامعتبر ۴۰۰ می‌دهد؛ تاریخِ ناموجود مثل `2026-02-30` هم رد می‌شود (ممیزی A-14: regex تنها کافی نبود و `daysLeft` را NaN/خاموش می‌کرد).
 
 ### آمار در پاسخ ثبت
 
@@ -113,7 +115,7 @@ Authorization: Bearer <session_token>
 
 > ممیزی A-05: سکه فقط برای **اولین حل درست** هر سؤال در هر روز صادر می‌شود. اثر موتور حافظه (FSRS) روی تکرار مرور همچنان اعمال می‌شود. پاسخ تکراریِ همان `attemptId` با `replay: true` برمی‌گردد و آمار را دوباره افزایش نمی‌دهد؛ اگر بلیت در مسابقهٔ هم‌زمان مصرف شده باشد `409` داده می‌شود (نه `500`).
 
-## Phase 4 — تشخیص، ساختار آزمون و شبیه‌سازی
+## فاز ۴: تشخیص، ساختار آزمون و شبیه‌سازی
 
 ### `GET /api/diagnostic?count=10`
 
@@ -144,8 +146,8 @@ Authorization: Bearer <session_token>
 
 بدنه: `{ "examYear": 1406, "subGroupId": "…", "combinationCode": "…", "setCode": "…" }`.
 
-- `examYear` عدد صحیح ۱۳۹۰–۱۴۲۰؛ `subGroupId` رشتهٔ غیرخالی حداکثر ۶۴ کاراکتر و باید در کاتالوگ رسمی زیرگروه‌ها وجود داشته باشد؛ شناسهٔ ناشناخته `400` می‌گیرد.
-- `combinationCode` و `setCode` اختیاری‌اند (رشته/عدد تا ۱۶ کاراکتر)؛ مقدار نامعتبر `400`. کد ترکیب باید در فهرست `combinationCodes` همان زیرگروه باشد و پاسخ رد شامل `allowedCombinationCodes` است.
+- مقدار `examYear` عدد صحیح ۱۳۹۰–۱۴۲۰؛ `subGroupId` رشتهٔ غیرخالی حداکثر ۶۴ کاراکتر و باید در کاتالوگ رسمی زیرگروه‌ها وجود داشته باشد؛ شناسهٔ ناشناخته `400` می‌گیرد.
+- کدهای `combinationCode` و `setCode` اختیاری‌اند (رشته/عدد تا ۱۶ کاراکتر)؛ مقدار نامعتبر `400`. کد ترکیب باید در فهرست `combinationCodes` همان زیرگروه باشد و پاسخ رد شامل `allowedCombinationCodes` است.
 - ذخیره‌سازی و ثبت `audit_logs` انجام می‌شود. دومین ثبت برای همان سال، همان ردیف را به‌روز می‌کند (upsert روی قید `(user_id, exam_year)`؛ ممیزی A-03). پاسخ: `{ ok: true, selection }`.
 
 ### `GET /api/exam-structure?level=doctorate&year=1405`
@@ -158,7 +160,7 @@ Authorization: Bearer <session_token>
 
 شروع جلسهٔ شبیه‌سازی رسمی. بدنه: `{ "level": "doctorate", "examYear": 1405, "subGroupId": "…", "combinationCode": "…", "scale": 1 }`.
 
-- `level` نامعتبر `400`؛ سطح بدون شبیه‌سازی سروری `503` با `path`.
+- سطح `level` نامعتبر `400`؛ سطح بدون شبیه‌سازی سروری `503` با `path`.
 - نبود سؤال قابل‌استفاده برای سال/گرایش: `409` همراه `disclosures`.
 - برای هر جای پاسخ‌برگ، بلیت `attemptType=exam_simulation` صادر می‌شود؛ خطای بلیت/ذخیره‌سازی `503`.
 - پاسخ شامل `session` (ساختار، تخصیص دروس، `coverageRatio`، `negativeMarkingRatio`، `officiality`, `contentOrigins`, زمان شروع/انقضا) و `items` است.
@@ -171,7 +173,7 @@ Authorization: Bearer <session_token>
 
 - شناسهٔ جلسه/تلاش/سؤال الزامی و `selectedOption` عدد صحیح؛ وگرنه `400`.
 - جلسهٔ ناشناس `404`؛ جلسهٔ غیرفعال یا منقضی `409`؛ بلیت مصرف‌شده/پاسخ تکراری `409`.
-- پاسخ همیشه `{ "recorded": true }` است — **درستی پاسخ عمداً اعلام نمی‌شود** (رفتار آزمون رسمی).
+- پاسخ همیشه `{ "recorded": true }` است؛ **درستی پاسخ عمداً اعلام نمی‌شود** (رفتار آزمون رسمی).
 
 ### `POST /api/exam-simulation/submit`
 
@@ -183,7 +185,7 @@ Authorization: Bearer <session_token>
 
 وضعیت و آیتم‌های جلسه (بدون کلید پاسخ) به‌همراه `report` در صورت نمره‌دهی و `disclosures`. جلسهٔ ناشناس `404`.
 
-## Phase 4 — ماژول زبان و تحلیل یادگیری
+## فاز ۴: ماژول زبان و تحلیل یادگیری
 
 ### `GET /api/english/skills`
 
@@ -199,7 +201,7 @@ Authorization: Bearer <session_token>
 
 - گره‌های دیدنی = هستهٔ مشترک + گرایش‌های فعال؛ سؤال‌های ۱۴۰۴ در هیچ شاخصی شمرده نمی‌شوند.
 - شاخص بدون شاهد `null` است (نه صفر و نه ۵۰). `errorTypeDistribution` دارای ۱۰ علت + `unknown` + `none` است.
-- `metricCatalog` تعریف/منبع هر ۱۳ شاخص را می‌دهد؛ `excludedVanityMetrics = [login_count, streak_days, xp, coins, session_count]` صریحاً از پاسخ حذف شده‌اند.
+- فیلد `metricCatalog` تعریف و منبع هر ۱۳ شاخص را می‌دهد؛ `excludedVanityMetrics = [login_count, streak_days, xp, coins, session_count]` صریحاً از پاسخ حذف شده‌اند.
 - تمرکز شاخص‌ها بر شاهد ذخیره‌شده است: پاسخ‌های ۳۰ روز، `mastery_history` هفت روز، کارت‌های FSRS و وضعیت مهارت‌ها.
 
 ## سلامت و مشاهده‌پذیری
@@ -210,7 +212,7 @@ Authorization: Bearer <session_token>
 
 ### `GET /api/health/detail`
 
-`Authorization: Bearer <ADMIN_API_TOKEN>` لازم است؛ بدون آن `403` (بدون افشای اینکه توکن غیب است، کوتاه است یا اشتباه).
+هدر `Authorization: Bearer <ADMIN_API_TOKEN>` لازم است؛ بدون آن `403` (بدون افشای اینکه توکن غیب است، کوتاه است یا اشتباه).
 
 پاسخ تنها **حالت‌ها** را می‌گوید و هیچ مقدار secret یا طول آن را فاش نمی‌کند:
 

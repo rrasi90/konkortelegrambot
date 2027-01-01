@@ -1,18 +1,15 @@
 use axum::{
+    Json,
     extract::{Path, Query, State},
     http::HeaderMap,
-    Json,
+    response::Response,
 };
 use serde::{Deserialize, Serialize};
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use std::sync::Arc;
 use uuid::Uuid;
 
-use crate::{
-    auth::extract_session_from_headers,
-    common::AppError,
-    AppState,
-};
+use crate::{AppState, auth::extract_session_from_headers, common::AppError};
 
 #[derive(Debug, Serialize, sqlx::FromRow)]
 pub struct SubjectRow {
@@ -22,23 +19,76 @@ pub struct SubjectRow {
     pub hue: String,
 }
 
-pub async fn list_subjects(State(state): State<Arc<AppState>>) -> Result<Json<Value>, AppError> {
+/// Cached near-static catalogue payload: one query instead of N+1 round trips.
+pub async fn list_subjects(
+    State(state): State<Arc<AppState>>,
+    headers: HeaderMap,
+) -> Result<Response, AppError> {
+    if let Some(response) = state.cache.cached("subjects", &headers) {
+        return Ok(response);
+    }
     let subjects = sqlx::query_as::<_, SubjectRow>(
         "SELECT id, title_fa, short_title_fa, hue FROM subjects WHERE active = TRUE ORDER BY id",
     )
     .fetch_all(&state.pool)
     .await?;
-    Ok(Json(json!({ "ok": true, "subjects": subjects })))
+    Ok(state.cache.store(
+        "subjects",
+        &headers,
+        &json!({ "ok": true, "subjects": subjects }),
+    ))
 }
 
-#[derive(Debug, Serialize, sqlx::FromRow)]
-pub struct MajorRow {
-    pub id: String,
-    pub level_id: String,
-    pub family: String,
-    pub title_fa: String,
-    pub hint_fa: String,
-    pub exam_code: Option<String>,
+#[derive(Debug, sqlx::FromRow)]
+struct MajorAggregateRow {
+    id: String,
+    level_id: String,
+    family: String,
+    title_fa: String,
+    hint_fa: String,
+    exam_code: Option<String>,
+    subject_ids: Vec<String>,
+}
+
+impl MajorAggregateRow {
+    fn into_json(self) -> Value {
+        json!({
+            "id": self.id,
+            "level_id": self.level_id,
+            "family": self.family,
+            "title_fa": self.title_fa,
+            "hint_fa": self.hint_fa,
+            "exam_code": self.exam_code,
+            "subject_ids": self.subject_ids,
+        })
+    }
+}
+
+const KNOWN_MAJOR_LEVELS: [&str; 3] = ["bachelor", "master", "doctorate"];
+
+/// Single aggregate query (majors + grouped subject ids) instead of one query
+/// per major.
+async fn fetch_majors(state: &AppState, level_id: Option<&str>) -> Result<Vec<Value>, AppError> {
+    let rows = sqlx::query_as::<_, MajorAggregateRow>(
+        r#"
+        SELECT m.id, m.level_id, m.family, m.title_fa, m.hint_fa, m.exam_code,
+               COALESCE(
+                   array_agg(ms.subject_id ORDER BY ms.sort_order, ms.subject_id)
+                       FILTER (WHERE ms.subject_id IS NOT NULL),
+                   ARRAY[]::text[]
+               ) AS subject_ids
+        FROM majors m
+        LEFT JOIN major_subjects ms ON ms.major_id = m.id
+        WHERE m.active = TRUE
+          AND ($1::text IS NULL OR m.level_id = $1)
+        GROUP BY m.id, m.level_id, m.family, m.title_fa, m.hint_fa, m.exam_code
+        ORDER BY m.level_id, m.title_fa, m.id
+        "#,
+    )
+    .bind(level_id)
+    .fetch_all(&state.pool)
+    .await?;
+    Ok(rows.into_iter().map(MajorAggregateRow::into_json).collect())
 }
 
 #[derive(Debug, Deserialize)]
@@ -50,45 +100,30 @@ pub struct ListMajorsQuery {
 pub async fn list_majors(
     State(state): State<Arc<AppState>>,
     Query(q): Query<ListMajorsQuery>,
-) -> Result<Json<Value>, AppError> {
-    let rows = sqlx::query_as::<_, MajorRow>(
-        r#"
-        SELECT id, level_id, family, title_fa, hint_fa, exam_code
-        FROM majors
-        WHERE active = TRUE
-          AND ($1::text IS NULL OR level_id = $1)
-        ORDER BY level_id, title_fa, id
-        "#,
-    )
-    .bind(q.level_id)
-    .fetch_all(&state.pool)
-    .await?;
+    headers: HeaderMap,
+) -> Result<Response, AppError> {
+    let level_id = q
+        .level_id
+        .map(|value| value.trim().to_string())
+        .filter(|value| !value.is_empty());
+    let cache_key = match level_id.as_deref() {
+        None => Some("majors:all".to_string()),
+        Some(level) if KNOWN_MAJOR_LEVELS.contains(&level) => Some(format!("majors:{level}")),
+        Some(_) => None,
+    };
 
-    let mut majors = Vec::with_capacity(rows.len());
-    for row in rows {
-        let subject_rows = sqlx::query_scalar::<_, String>(
-            "SELECT subject_id FROM major_subjects WHERE major_id = $1 ORDER BY sort_order, subject_id",
-        )
-        .bind(&row.id)
-        .fetch_all(&state.pool)
-        .await?;
-        majors.push(json!({
-            "id": row.id,
-            "level_id": row.level_id,
-            "levelId": row.level_id,
-            "family": row.family,
-            "title_fa": row.title_fa,
-            "titleFa": row.title_fa,
-            "hint_fa": row.hint_fa,
-            "hintFa": row.hint_fa,
-            "exam_code": row.exam_code,
-            "examCode": row.exam_code,
-            "subject_ids": subject_rows,
-            "subjectIds": subject_rows,
-        }));
+    if let Some(key) = cache_key.as_deref()
+        && let Some(response) = state.cache.cached(key, &headers)
+    {
+        return Ok(response);
     }
 
-    Ok(Json(json!({ "ok": true, "majors": majors })))
+    let majors = fetch_majors(&state, level_id.as_deref()).await?;
+    let payload = json!({ "ok": true, "majors": majors });
+    match cache_key.as_deref() {
+        Some(key) => Ok(state.cache.store(key, &headers, &payload)),
+        None => Ok(crate::cache::uncached_json_response(&payload, &headers)),
+    }
 }
 
 #[derive(Debug, Serialize, sqlx::FromRow)]
@@ -98,57 +133,79 @@ pub struct LevelRow {
     pub sort_order: i32,
 }
 
+#[derive(Debug, sqlx::FromRow)]
+struct CatalogSubjectRow {
+    id: String,
+    title_fa: String,
+    short_title_fa: String,
+    hue: String,
+    question_count: i64,
+}
+
+async fn fetch_levels(state: &AppState) -> Result<Vec<LevelRow>, AppError> {
+    Ok(sqlx::query_as::<_, LevelRow>(
+        "SELECT id, title_fa, sort_order FROM exam_levels WHERE active = TRUE ORDER BY sort_order, id",
+    )
+    .fetch_all(&state.pool)
+    .await?)
+}
+
+async fn fetch_catalog_subjects(state: &AppState) -> Result<Vec<Value>, AppError> {
+    let rows = sqlx::query_as::<_, CatalogSubjectRow>(
+        r#"
+        SELECT s.id, s.title_fa, s.short_title_fa, s.hue,
+               (SELECT COUNT(*)
+                FROM questions q
+                WHERE q.subject_id = s.id
+                  AND q.visible_public = TRUE
+                  AND q.quarantined = FALSE) AS question_count
+        FROM subjects s
+        WHERE s.active = TRUE
+        ORDER BY s.id
+        "#,
+    )
+    .fetch_all(&state.pool)
+    .await?;
+    Ok(rows
+        .into_iter()
+        .map(|row| {
+            json!({
+                "id": row.id,
+                "title_fa": row.title_fa,
+                "short_title_fa": row.short_title_fa,
+                "hue": row.hue,
+                "question_count": row.question_count,
+            })
+        })
+        .collect())
+}
+
 /// کاتالوگ کامل (سطوح، درس‌ها، رشته‌ها و نگاشت) به‌همراه تعداد سؤال عمومی هر درس،
 /// تا مینی‌اپ بتواند درس‌های بدون بانک سؤال را صادقانه از درس‌های پوشش‌دار جدا کند.
 pub async fn list_catalog(
     State(state): State<Arc<AppState>>,
-) -> Result<Json<Value>, AppError> {
-    let levels = sqlx::query_as::<_, LevelRow>(
-        "SELECT id, title_fa, sort_order FROM exam_levels WHERE active = TRUE ORDER BY sort_order, id",
-    )
-    .fetch_all(&state.pool)
-    .await?;
-
-    let subject_rows = sqlx::query_as::<_, SubjectRow>(
-        "SELECT id, title_fa, short_title_fa, hue FROM subjects WHERE active = TRUE ORDER BY id",
-    )
-    .fetch_all(&state.pool)
-    .await?;
-
-    let mut subjects = Vec::with_capacity(subject_rows.len());
-    for row in subject_rows {
-        let question_count: i64 = sqlx::query_scalar(
-            "SELECT COUNT(*) FROM questions WHERE subject_id = $1 AND visible_public = TRUE AND quarantined = FALSE",
-        )
-        .bind(&row.id)
-        .fetch_one(&state.pool)
-        .await?;
-        subjects.push(json!({
-            "id": row.id,
-            "title_fa": row.title_fa,
-            "titleFa": row.title_fa,
-            "short_title_fa": row.short_title_fa,
-            "shortTitleFa": row.short_title_fa,
-            "hue": row.hue,
-            "question_count": question_count,
-            "questionCount": question_count,
-        }));
+    headers: HeaderMap,
+) -> Result<Response, AppError> {
+    if let Some(response) = state.cache.cached("catalog", &headers) {
+        return Ok(response);
     }
 
-    let majors_value = list_majors(
-        State(state.clone()),
-        Query(ListMajorsQuery { level_id: None }),
-    )
-    .await?
-    .0;
-    let majors = majors_value.get("majors").cloned().unwrap_or_else(|| json!([]));
+    let (levels, subjects, majors) = tokio::try_join!(
+        fetch_levels(&state),
+        fetch_catalog_subjects(&state),
+        fetch_majors(&state, None),
+    )?;
 
-    Ok(Json(json!({
-        "ok": true,
-        "levels": levels,
-        "subjects": subjects,
-        "majors": majors,
-    })))
+    Ok(state.cache.store(
+        "catalog",
+        &headers,
+        &json!({
+            "ok": true,
+            "levels": levels,
+            "subjects": subjects,
+            "majors": majors,
+        }),
+    ))
 }
 
 #[derive(Debug, Deserialize)]
@@ -200,7 +257,9 @@ pub async fn list_questions(
     .fetch_all(&state.pool)
     .await?;
 
-    Ok(Json(json!({ "ok": true, "questions": rows, "limit": limit, "offset": offset })))
+    Ok(Json(
+        json!({ "ok": true, "questions": rows, "limit": limit, "offset": offset }),
+    ))
 }
 
 pub async fn get_question(
@@ -240,6 +299,7 @@ pub struct PracticeAnswerRequest {
 
 #[derive(Debug, sqlx::FromRow)]
 struct QuestionKeyRow {
+    id: String,
     correct_option: Option<i32>,
     accepted_correct_options: Value,
     explanation: String,
@@ -260,21 +320,11 @@ struct ResolvedKey {
 /// Resolves the answer key for a question: unified Postgres first, then the
 /// server-only client bank registry (concept checks and authored/mock banks
 /// that are only shipped as public stems to the Mini App).
-async fn resolve_practice_key(
+fn resolve_key_from_row(
     state: &AppState,
     question_id: &str,
+    row: Option<QuestionKeyRow>,
 ) -> Result<ResolvedKey, AppError> {
-    let row = sqlx::query_as::<_, QuestionKeyRow>(
-        r#"
-        SELECT correct_option, accepted_correct_options, explanation, trap_note, key_status, quarantined
-        FROM questions
-        WHERE id = $1
-        "#,
-    )
-    .bind(question_id)
-    .fetch_optional(&state.pool)
-    .await?;
-
     let in_db = row.is_some();
 
     if let Some(row) = row {
@@ -300,14 +350,14 @@ async fn resolve_practice_key(
             // سؤال‌های دارای کلید بدون توضیح نمانند (بدون تغییر کلید رسمی).
             let mut explanation = row.explanation;
             let mut trap_note = row.trap_note;
-            if explanation.trim().is_empty() || trap_note.trim().is_empty() {
-                if let Some(key) = state.client_keys.get(question_id) {
-                    if explanation.trim().is_empty() {
-                        explanation = key.explanation.clone();
-                    }
-                    if trap_note.trim().is_empty() {
-                        trap_note = key.trap_note.clone();
-                    }
+            if (explanation.trim().is_empty() || trap_note.trim().is_empty())
+                && let Some(key) = state.client_keys.get(question_id)
+            {
+                if explanation.trim().is_empty() {
+                    explanation = key.explanation;
+                }
+                if trap_note.trim().is_empty() {
+                    trap_note = key.trap_note;
                 }
             }
             return Ok(ResolvedKey {
@@ -325,8 +375,8 @@ async fn resolve_practice_key(
         return Ok(ResolvedKey {
             correct_option: key.correct_option,
             accepted: crate::practice_keys::accepted_options_for(question_id, key.correct_option),
-            explanation: key.explanation.clone(),
-            trap_note: key.trap_note.clone(),
+            explanation: key.explanation,
+            trap_note: key.trap_note,
             key_source: if key.bank == "examArchiveDerived" {
                 "derived"
             } else {
@@ -337,6 +387,54 @@ async fn resolve_practice_key(
     }
 
     Err(AppError::NotFound("سؤال یافت نشد".into()))
+}
+
+async fn resolve_practice_key(
+    state: &AppState,
+    question_id: &str,
+) -> Result<ResolvedKey, AppError> {
+    let row = sqlx::query_as::<_, QuestionKeyRow>(
+        r#"
+        SELECT id, correct_option, accepted_correct_options, explanation, trap_note, key_status, quarantined
+        FROM questions
+        WHERE id = $1
+        "#,
+    )
+    .bind(question_id)
+    .fetch_optional(&state.pool)
+    .await?;
+    resolve_key_from_row(state, question_id, row)
+}
+
+/// Batch variant used when issuing many attempt tickets: one query for all
+/// question keys instead of one round trip per question.
+async fn resolve_practice_keys_batch(
+    state: &AppState,
+    question_ids: &[String],
+) -> Result<Vec<ResolvedKey>, AppError> {
+    let rows = sqlx::query_as::<_, QuestionKeyRow>(
+        r#"
+        SELECT id, correct_option, accepted_correct_options, explanation, trap_note, key_status, quarantined
+        FROM questions
+        WHERE id = ANY($1)
+        "#,
+    )
+    .bind(question_ids)
+    .fetch_all(&state.pool)
+    .await?;
+
+    let mut by_id: std::collections::HashMap<String, QuestionKeyRow> =
+        std::collections::HashMap::with_capacity(rows.len());
+    for row in rows {
+        by_id.insert(row.id.clone(), row);
+    }
+
+    let mut keys = Vec::with_capacity(question_ids.len());
+    for question_id in question_ids {
+        let row = by_id.remove(question_id);
+        keys.push(resolve_key_from_row(state, question_id, row)?);
+    }
+    Ok(keys)
 }
 
 fn build_reveal(
@@ -379,30 +477,36 @@ pub async fn create_practice_attempts(
             ));
         }
     }
-    for id in &question_ids {
-        resolve_practice_key(&state, id).await.map_err(|err| match err {
+    resolve_practice_keys_batch(&state, &question_ids)
+        .await
+        .map_err(|err| match err {
             AppError::NotFound(_) => {
                 AppError::NotFound("شناسهٔ سؤال در بانک سمت سرور یافت نشد".into())
             }
             other => other,
         })?;
-    }
 
-    let mut tx = state.pool.begin().await?;
-    let mut attempts = Vec::with_capacity(question_ids.len());
-    for question_id in &question_ids {
-        let attempt_id = Uuid::new_v4();
-        sqlx::query(
-            "INSERT INTO practice_attempts (id, user_id, question_id) VALUES ($1, $2, $3)",
-        )
-        .bind(attempt_id)
-        .bind(session.uid)
-        .bind(question_id)
-        .execute(&mut *tx)
-        .await?;
-        attempts.push(json!({ "attemptId": attempt_id, "questionId": question_id }));
-    }
-    tx.commit().await?;
+    let attempt_ids: Vec<Uuid> = question_ids.iter().map(|_| Uuid::new_v4()).collect();
+    sqlx::query(
+        r#"
+        INSERT INTO practice_attempts (id, user_id, question_id)
+        SELECT t.id, $2, t.question_id
+        FROM unnest($1::uuid[], $3::text[]) AS t(id, question_id)
+        "#,
+    )
+    .bind(attempt_ids.as_slice())
+    .bind(session.uid)
+    .bind(question_ids.as_slice())
+    .execute(&state.pool)
+    .await?;
+
+    let attempts: Vec<Value> = attempt_ids
+        .iter()
+        .zip(question_ids.iter())
+        .map(|(attempt_id, question_id)| {
+            json!({ "attemptId": attempt_id, "questionId": question_id })
+        })
+        .collect();
 
     Ok(Json(json!({ "ok": true, "attempts": attempts })))
 }
@@ -431,7 +535,9 @@ pub async fn submit_practice_answer(
     let session = extract_session_from_headers(&headers, &state.config.session_secret)?;
 
     if !(0..=3).contains(&payload.selected_option) {
-        return Err(AppError::BadRequest("گزینه انتخاب‌شده باید بین ۰ تا ۳ باشد".into()));
+        return Err(AppError::BadRequest(
+            "گزینه انتخاب‌شده باید بین ۰ تا ۳ باشد".into(),
+        ));
     }
 
     let attempt_id = payload
@@ -532,19 +638,23 @@ pub async fn submit_practice_answer(
     .fetch_optional(&state.pool)
     .await?;
 
-    if let Some(row) = recorded {
-        if row.user_id == session.uid
-            && row.question_id == payload.question_id
-            && row.consumed_at.is_some()
-        {
-            if row.selected_option != Some(payload.selected_option) {
-                return Err(AppError::Conflict(
-                    "این تلاش قبلاً با گزینهٔ دیگری ثبت شده است.".into(),
-                ));
-            }
-            let recorded_correct = row.is_correct.unwrap_or(was_correct);
-            return Ok(build_reveal(&payload.question_id, &key, recorded_correct, true));
+    if let Some(row) = recorded
+        && row.user_id == session.uid
+        && row.question_id == payload.question_id
+        && row.consumed_at.is_some()
+    {
+        if row.selected_option != Some(payload.selected_option) {
+            return Err(AppError::Conflict(
+                "این تلاش قبلاً با گزینهٔ دیگری ثبت شده است.".into(),
+            ));
         }
+        let recorded_correct = row.is_correct.unwrap_or(was_correct);
+        return Ok(build_reveal(
+            &payload.question_id,
+            &key,
+            recorded_correct,
+            true,
+        ));
     }
     Err(AppError::Conflict(
         "این تلاش هم‌زمان مصرف شد؛ صف را تازه‌سازی کنید.".into(),

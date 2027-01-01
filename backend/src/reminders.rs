@@ -1,13 +1,9 @@
-use axum::{extract::State, http::HeaderMap, Json};
+use axum::{Json, extract::State, http::HeaderMap};
 use serde::{Deserialize, Serialize};
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use std::sync::Arc;
 
-use crate::{
-    auth::extract_session_from_headers,
-    common::AppError,
-    AppState,
-};
+use crate::{AppState, auth::extract_session_from_headers, common::AppError};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ReminderSettings {
@@ -47,20 +43,13 @@ pub async fn get_reminder(
     headers: HeaderMap,
 ) -> Result<Json<Value>, AppError> {
     let session = extract_session_from_headers(&headers, &state.config.session_secret)?;
-    let pref: Option<Value> = sqlx::query_scalar(
-        "SELECT reminder_pref FROM user_settings WHERE user_id = $1",
-    )
-    .bind(session.uid)
-    .fetch_optional(&state.pool)
-    .await?;
+    let pref: Option<Value> =
+        sqlx::query_scalar("SELECT reminder_pref FROM user_settings WHERE user_id = $1")
+            .bind(session.uid)
+            .fetch_optional(&state.pool)
+            .await?;
 
-    let reminder = pref.and_then(|value| {
-        if value.as_object().map(|o| o.is_empty()).unwrap_or(true) {
-            None
-        } else {
-            Some(value)
-        }
-    });
+    let reminder = pref.filter(|value| !value.as_object().map(|o| o.is_empty()).unwrap_or(true));
 
     Ok(Json(json!({ "ok": true, "reminder": reminder })))
 }
@@ -92,9 +81,7 @@ pub async fn save_reminder(
     weekdays.sort_unstable();
     weekdays.dedup();
     if weekdays.is_empty() {
-        return Err(AppError::BadRequest(
-            "حداقل یک روز ارسال انتخاب کن".into(),
-        ));
+        return Err(AppError::BadRequest("حداقل یک روز ارسال انتخاب کن".into()));
     }
 
     let normalized = ReminderSettings {
@@ -106,8 +93,7 @@ pub async fn save_reminder(
         quiet_end: payload.quiet_end,
         only_when_due: payload.only_when_due,
     };
-    let value = serde_json::to_value(&normalized)
-        .map_err(|e| AppError::Internal(e.to_string()))?;
+    let value = serde_json::to_value(&normalized).map_err(|e| AppError::Internal(e.to_string()))?;
 
     sqlx::query(
         r#"
