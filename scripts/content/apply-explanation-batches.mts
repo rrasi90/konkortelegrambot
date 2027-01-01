@@ -63,7 +63,16 @@ const adjudicatedIds = (() => {
       const ledger = JSON.parse(readFileSync(join(root, rel), 'utf8')) as {
         items?: { id: string; disposition: string }[];
       };
-      for (const item of ledger.items ?? []) byId.set(item.id, item.disposition);
+      const isOwnerLedger = rel.includes('owner-approved-research-decisions');
+      for (const item of ledger.items ?? []) {
+        // مالک با `owner_confirmed` کلید فعلی را تأیید می‌کند، نه اینکه منبع
+        // رسمی جعل کند؛ پس یادداشت بازداوری ثبت‌شدهٔ پیشین باید بماند.
+        // `owner_decision` (تغییر/افزودن کلید) دفتر تازه‌تر است و جای قبلی را می‌گیرد.
+        if (isOwnerLedger && item.disposition === 'owner_confirmed' && byId.get(item.id) === 'adjudicated') {
+          continue;
+        }
+        byId.set(item.id, item.disposition);
+      }
     } catch {
       // دفتر غایب یعنی همان رفتار پیشین؛ اسکریپت داوری جای دیگر خطا را گزارش می‌کند.
     }

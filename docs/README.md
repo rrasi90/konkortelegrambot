@@ -11,7 +11,7 @@
 | `docs/audit/` | خط مبنا، معماری، مدل داده، ماتریس قابلیت و گزارش دروازه‌ها | [GATE_0_REPORT.md](audit/GATE_0_REPORT.md) |
 | `docs/data/` | رجیستری ساختار رسمی آزمون و واژگان داده | [EXAM_STRUCTURE_REGISTRY.md](data/EXAM_STRUCTURE_REGISTRY.md) |
 | `docs/qa/` | ماتریس پوشش صلاحیت و شاهدهای کیفیت | [ELIGIBILITY_COVERAGE_MATRIX.md](qa/ELIGIBILITY_COVERAGE_MATRIX.md) |
-| `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) |
+| `docs/design/` | مشخصات تجربهٔ کاربری، بازطراحی مینی‌اپ، مربی و لیگ مطالعه و پیش‌نمایش‌های بصری | [MINIAPP_REDESIGN_PLAN_FA.md](design/MINIAPP_REDESIGN_PLAN_FA.md) و [MINIAPP_MENTOR_LEAGUE_AND_SIMPLIFICATION_PLAN_FA.md](design/MINIAPP_MENTOR_LEAGUE_AND_SIMPLIFICATION_PLAN_FA.md) |
 | `docs/learning/` | راهبرد تجربهٔ یادگیری داستان‌محور و صوتی، استاندارد اسکیل‌های داستان‌نویسی، پادکست و پایلوت | [LEARNING_EXPERIENCE_STRATEGY.md](learning/LEARNING_EXPERIENCE_STRATEGY.md) |
 | `docs/pipeline/` | پایپ‌لاین چهارمرحله‌ای محتوای آزمون‌های دکتری | [TOURISM_2170_PIPELINE_STATUS_FA.md](pipeline/TOURISM_2170_PIPELINE_STATUS_FA.md) |
 | `docs/api/` | مرجع مسیرهای API زنده در README و قرارداد تاریخی مسیر قدیمی ورکر | [api.md](api/api.md) |

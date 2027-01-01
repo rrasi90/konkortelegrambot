@@ -42,7 +42,7 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     }
   });
 
-  it('۳. پوشش رجیستری: ۶٬۶۷۹ کلید واقعی + ۲ canary؛ منابع و شمارش هر بانک باید دقیق باشد و شناسهٔ تکراری/بی‌شناسه ممنوع است', () => {
+  it('۳. پوشش رجیستری: ۷٬۴۲۵ کلید واقعی + ۲ canary؛ منابع و شمارش هر بانک باید دقیق باشد و شناسهٔ تکراری/بی‌شناسه ممنوع است', () => {
     const real = CLIENT_BANK_ANSWER_KEYS.filter((k) => !k.id.startsWith('sec.'));
     // شمارش به تفکیک بانک (با اجرای import:exam-docx / import:exam-phd-docx و keys:sync بازتولید می‌شود):
     // از ۱۴۰۵/۰۹ دفترچه‌های ارشد ۱۱۴۲ (۱۳۹۱ تا ۱۴۰۵) و دفترچه‌های دکتری (هستهٔ ۲۱۶۲
@@ -50,14 +50,15 @@ describe('گارد رجیستری کلید سمت سرور (R-036 remediation)',
     // از فایل‌های Word مالک وارد شده‌اند؛ شناسه‌های قدیمی هم‌ارز بازنشسته و کلید رسمی‌شان
     // منتقل شده است. کلیدهای استنباطی ۱۴۰۵ با کلید رسمی docx جایگزین شده‌اند.
     // konkorData ۳۵۹ + referenceBooksRepo ۲۷ + yearlyKonkorExams ۴۰ (زبان دکتری ۱۴۰۵)
-    // + examArchiveDocx ۴٬۴۱۶ + examArchivePhdDocx ۱٬۳۰۸ (۱٬۲۸۳ کلید DOCX
+    // + examArchiveDocx ۴٬۴۲۵ + examArchivePhdDocx ۱٬۳۱۰ (۱٬۲۸۵ کلید DOCX
     //   و ۲۵ پاسخ‌نامهٔ میزبانی‌شدهٔ دکتری ۱۴۰۴، 950A)
     // + examArchivePersian ۱ + examArchiveConfirmed ۱۰
     // + examArchiveSourceVerified ۴۴ (منابع ثالثِ مدعی تطبیق با کلید سنجش)
-    // + examArchiveDerived ۴۶۳ (۳۲ کلید استنباطی ۱۴۰۵ + ۴۳۱ پاسخ تحلیلی مشتق‌شدهٔ
-    //   دفترچه‌های دکتری ۱۳۹۶/۱۳۹۹/۱۴۰۳/۱۴۰۴ با اطمینان بالا/متوسط)
-    // = ۶٬۶۷۹ کلید واقعی (پس از همگام‌سازی ۱۴۰۵/۰۹)
-    expect(real.length).toBe(6679);
+    // + examArchiveDerived ۱٬۲۰۹ (۳۲ کلید استنباطی ۱۴۰۵ + ۴۳۱ پاسخ تحلیلی مشتق‌شدهٔ
+    //   دفترچه‌های دکتری ۱۳۹۶/۱۳۹۹/۱۴۰۳/۱۴۰۴ با اطمینان بالا/متوسط
+    //   + ۷۴۶ کلید استنتاجی گردشگری ۲۱۷۰ با برچسب غیررسمی)
+    // = ۷٬۴۲۵ کلید واقعی (پس از همگام‌سازی گردشگری ۲۱۷۰)
+    expect(real.length).toBe(7425);
     const conceptChecks = real.filter((k) => k.id.endsWith('#conceptCheck'));
     expect(conceptChecks.length).toBe(25);
     const ids = new Set(real.map((k) => k.id));
