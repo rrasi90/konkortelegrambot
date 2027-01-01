@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "policy": "dual_source_derived_not_official",
+  "section_id": "math_stats",
+  "batch": 19,
+  "created_at": "2026-12-28",
+  "entries": [
+    {
+      "question_id": "q.phd2162.1401.125D.1",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Box plot - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Box_plot",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "نمودار جعبه‌ای میانه، چارک اول و سوم، دامنه و مقادیر پرت را نشان می‌دهد و برای مقایسهٔ توزیع دو یا چند مجموعه داده مناسب است."
+        },
+        {
+          "title": "BoxPlot -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/BoxPlot.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "نمودار جعبه‌ای خلاصهٔ پنج‌عددی داده‌ها را ارائه می‌دهد و مرکز و پراکندگی را هم‌زمان نمایش می‌دهد."
+        }
+      ],
+      "rationale_fa": "نمودار جعبه‌ای میانه به‌عنوان پارامتر مرکزی و چارک‌ها و دامنه به‌عنوان معیارهای پراکندگی را هم‌زمان نشان می‌دهد و برای مقایسهٔ دو مجموعه داده مناسب است. نمودارهای میله‌ای، پارتو و شاخه و برگ چنین خلاصه‌ای از مرکز و پراکندگی ارائه نمی‌دهند؛ پس گزینهٔ ۳ درست است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "box plot shows median, quartiles and spread simultaneously -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.2",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Mode (statistics) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "مد در داده‌های گروه‌بندی‌شده با `L + (d1/(d1+d2))×h` برآورد می‌شود که `d1` و `d2` تفاوت فراوانی طبقهٔ مد با طبقات قبل و بعدند."
+        },
+        {
+          "title": "Mode -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Mode.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مد مقدار یا طبقه‌ای است که بیشترین فراوانی را در توزیع داده‌ها دارد."
+        }
+      ],
+      "rationale_fa": "با `d1 = d2/2` نسبت `d1/(d1+d2)` برابر `1/3` است. از `L + (1/3)×6 = 12` نتیجه می‌شود `L = 10`؛ پس طبقهٔ مد `10−16` است که گزینهٔ ۳ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "d1=d2/2 => L+6*(1/3)=12 => L=10 => class 10-16 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.3",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "چولگی پیرسون با درگیرکردن میانگین و میانه در رابطهٔ `3(mean−median)/sd` سنجیده می‌شود و علامت آن جهت دنبالهٔ توزیع را نشان می‌دهد."
+        },
+        {
+          "title": "Skewness -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Skewness.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "ضریب چولگی عدم تقارن توزیع را می‌سنجد و مقدار مثبت یعنی دنبالهٔ راست بلندتر است."
+        },
+        {
+          "title": "Coefficient of variation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب تغییرات نسبت انحراف معیار به میانگین است و برای مقایسهٔ پراکندگی نسبت به مقیاس به‌کار می‌رود."
+        }
+      ],
+      "rationale_fa": "ضریب چولگی پیرسون برابر `3(mean−median)/sd` است؛ با `mean=10` و `median=8` و چولگی ۱ داریم `3(2)/sd = 1`، پس `sd = 6`. ضریب تغییرات `CV = sd/mean = 6/10 = 0.6` می‌شود که گزینهٔ ۴ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "sd=3*(10-8)/1=6; CV=6/10=0.6 -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.4",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Conditional probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال شرطی `P(A|B)=P(A∩B)/P(B)` است و در نتیجه `P(A∩B)=P(A|B)P(B)`."
+        },
+        {
+          "title": "Conditional Probability -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConditionalProbability.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "احتمال شرطی `P(A|B)` احتمال وقوع A را با فرض وقوع B می‌سنجد."
+        }
+      ],
+      "rationale_fa": "از `P(A'|B)=0.4` داریم `P(A|B)=0.6`، پس `P(A∩B)=0.6P(B)`. رابطهٔ اجتماع دو پیشامد `P(A∪B)=P(A)+P(B)−P(A∩B)` می‌دهد `0.9=0.6+P(B)−0.6P(B)`، یعنی `0.4P(B)=0.3` و `P(B)=0.75`. آن‌گاه `P(A∩B)=0.6×0.75=0.45` که گزینهٔ ۳ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "P(A|B)=1-0.4=0.6; 0.9=0.6+0.4P(B) => P(B)=0.75; P(AnB)=0.45 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.5",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "no_correct_option",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Conditional probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال شرطی `P(A|C)=P(A∩C)/P(C)` است و مجموع احتمال‌های حاشیه‌ای یک متغیر در جدول توأم برابر یک است."
+        },
+        {
+          "title": "Conditional Probability -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConditionalProbability.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "احتمال شرطی از نسبت احتمال توأم به احتمال شرط محاسبه می‌شود."
+        }
+      ],
+      "rationale_fa": "در جدول احتمال توأم، مجموع ردیف D برابر ۰٫۶ است، پس `P(C)=1−0.6=0.4` و `P(A∩C)=0.3` داده شده است. بنابراین `P(A|C)=0.3/0.4=0.75` می‌شود؛ اما گزینه‌ها ۰٫۴۰، ۰٫۲۵، ۰٫۲۴ و ۰٫۵ هستند و ۰٫۷۵ در آن‌ها نیست. گزینهٔ ۰٫۲۵ همان `P(A'|C)=0.1/0.4` است و با سؤال اشتباه گرفته شده؛ صورت سؤال یا گزینه‌ها ناسازگارند و پاسخ درست وجود ندارد.",
+      "computation": "P(C)=1-0.6=0.4; P(A|C)=0.3/0.4=0.75; options 0.40,0.25,0.24,0.5 (0.25=P(A'|C)); no correct option",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.6",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Exponential distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exponential_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "برای توزیع نمایی با نرخ `λ` تابع بقا `P(X>x)=e^{−λx}` و خاصیت بی‌حافظگی برقرار است."
+        },
+        {
+          "title": "Exponential Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ExponentialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "توزیع نمایی با پارامتر نرخ `λ` تابع بقای `e^{−λx}` و خاصیت بی‌حافظگی دارد."
+        }
+      ],
+      "rationale_fa": "چگالی `f(x)=0.01e^{−x/100}` توزیع نمایی با نرخ `λ=0.01` است. با خاصیت بی‌حافظگی، `P(X≤1000 | X≥800)=P(X≤200)=1−e^{−0.01×200}=1−e^{−2}` که گزینهٔ ۱ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "memoryless exponential: P(X<=200)=1-exp(-0.01*200)=1-exp(-2) -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.7",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Sample size determination - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sample_size_determination",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "حجم نمونه برای برآورد نسبت با حداکثر خطای `e` برابر `n=z²p(1−p)/e²` است و در `p=0.5` بیشینه می‌شود."
+        },
+        {
+          "title": "Sample Size -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/SampleSize.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "حجم نمونه لازم از مربع مقدار بحرانی و واریانس نسبت تقسیم بر مربع خطا به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "برای حالتی که بیشترین حجم نمونه را می‌دهد `p=0.5` قرار می‌گیرد و `p(1−p)=0.25` است. با `z=2` و `e=0.01` داریم `n=(2²×0.25)/0.01²=1/0.0001=10000` که گزینهٔ ۳ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "n=z^2*0.25/e^2=4*0.25/0.0001=10000 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.8",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Power (statistics) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Power_(statistics)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "توان آزمون برابر `1−β` است؛ یعنی احتمال رد `H0` وقتی `H1` درست است."
+        },
+        {
+          "title": "Hypothesis testing - StatLect",
+          "url": "https://www.statlect.com/fundamentals-of-statistics/hypothesis-testing",
+          "domain": "www.statlect.com",
+          "conclusion_fa": "تابع توان احتمال رد فرض صفر به ازای مقادیر مختلف پارامتر تحت فرضیهٔ مقابل را نشان می‌دهد."
+        }
+      ],
+      "rationale_fa": "توان آزمون احتمال رد `H0` در حالتی است که `H1` درست باشد و برابر `1−β` است. گزینهٔ ۱ خطای نوع اول `α`، گزینهٔ ۳ خطای نوع دوم `β` و گزینهٔ ۴ پذیرش `H0` درست را بیان می‌کند. پس گزینهٔ ۲ درست است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "power=1-beta=P(reject H0 | H1 true) -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.9",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Z-test - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Z-test",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "آمارهٔ آزمون نسبت `z=(p̂−p0)/√(p0(1−p0)/n)` است."
+        },
+        {
+          "title": "Standard Error -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardError.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "خطای معیار نسبت `√(p(1−p)/n)` است و آمارهٔ استانداردشده از تقسیم اختلاف بر آن به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "فرض صفر `p0=0.5` است و در نمونه `p̂=0.55` با `n=100` به‌دست آمده. خطای معیار `√(0.5×0.5/100)=0.05` و آمارهٔ آزمون `z=(0.55−0.5)/0.05=1` است؛ یعنی گزینهٔ ۱ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "z=(0.55-0.5)/sqrt(0.25/100)=0.05/0.05=1 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.10",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Binomial distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Binomial_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "میانگین توزیع دوجمله‌ای `np` و واریانس آن `np(1−p)` است."
+        },
+        {
+          "title": "Binomial Distribution -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/BinomialDistribution.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "توزیع دوجمله‌ای با پارامترهای `n` و `p` تعریف می‌شود و میانگین و واریانس آن از این روابط به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "برای توزیع دوجمله‌ای `np=12` و `np(1−p)=3` است. از تقسیم این دو رابطه `1−p=3/12=0.25`، پس `p=0.75` و `n=12/0.75=16` می‌شود؛ یعنی گزینهٔ ۳ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "np=12, np(1-p)=3 => 1-p=0.25, p=0.75, n=16 -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.11",
+      "candidate_option_1based": 2,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Standard error - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Standard_error",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "واریانس میانگین نمونه `σ²/n` و خطای معیار آن `σ/√n` است."
+        },
+        {
+          "title": "Standard Error -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/StandardError.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "خطای معیار انحراف معیار توزیع نمونه‌گیری آماره است و پراکندگی میانگین نمونه را بر حسب پراکندگی جامعه و حجم نمونه بیان می‌کند."
+        }
+      ],
+      "rationale_fa": "میانگین جامعه `6` و واریانس آن `σ²=6` است. برای نمونه‌های `4`تایی با جایگذاری `Var(x̄)=σ²/n=6/4=1.5` می‌شود، اما در گزینه‌ها ۱٫۵ نیست و گزینهٔ ۱ مقدار ۱٫۶ را نشان می‌دهد که احتمالاً غلط تایپی ۱٫۵ است. گزینهٔ ۳ (۰٫۴) نیز نزدیک به حالت بدون جایگذاری `6/4×(5−4)/(5−1)=0.375` است و پاسخ نامزد گزینهٔ ۲ (۰٫۸) با هیچ‌یک از دو حالت هم‌خوان نیست؛ بنابراین سؤال نیاز به بازبینی دارد.",
+      "computation": "mean=6,pop var=6; with replacement var(xbar)=6/4=1.5 (options 1.6,0.8,0.4,0.2); without replacement=0.375~0.4; candidate 0.8 unsupported",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.12",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Chi-squared distribution - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chi-squared_distribution",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "توزیع مجذور خی با `k` درجهٔ آزادی مجموع مربعات `k` نرمال استاندارد مستقل است و برای آزمون واریانس با `n−1` درجهٔ آزادی به‌کار می‌رود."
+        },
+        {
+          "title": "1.3.5.8. Chi-Square Test for the Variance - NIST",
+          "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda358.htm",
+          "domain": "www.itl.nist.gov",
+          "conclusion_fa": "آزمون مجذور خی واریانس جامعهٔ نرمال از آمارهٔ `T=(N−1)(s/σ0)²` با `N−1` درجهٔ آزادی استفاده می‌کند."
+        }
+      ],
+      "rationale_fa": "برای آزمون واریانس جامعهٔ نرمال با `H0: σ²=σ0²`، آمارهٔ آزمون `(n−1)s²/σ0²` توزیع مجذور خی با `n−1` درجهٔ آزادی دارد. با `n=10` درجهٔ آزادی `9` است، پس توزیع `χ²_9` است؛ یعنی گزینهٔ ۳ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "df=n-1=10-1=9 -> chi2 distribution with 9 df -> option 3",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.13",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Analysis of variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Analysis_of_variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "تحلیل واریانس برای مقایسهٔ میانگین سه گروه یا بیشتر از آمارهٔ `F` استفاده می‌کند."
+        },
+        {
+          "title": "F-Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/F-Test.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آمارهٔ `F` نسبت دو تخمین واریانس است و در مقایسهٔ میانگین‌های چند جامعه از طریق تحلیل واریانس به‌کار می‌رود."
+        }
+      ],
+      "rationale_fa": "مقایسهٔ میانگین سه جامعه یا بیشتر با تحلیل واریانس انجام می‌شود و آمارهٔ آزمون آن `F` است. آماره‌های `Z`، `t` و `χ²` برای این مقایسهٔ هم‌زمان سه جامعه به‌کار نمی‌روند؛ پس گزینهٔ ۱ درست است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "compare means of 3 populations => ANOVA F statistic -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.14",
+      "candidate_option_1based": 1,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Analysis of variance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Analysis_of_variance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در تحلیل واریانس یک‌عامله، درجات آزادی صورت `k−1` و مخرج `N−k` است که `k` تعداد تیمارها و `N` تعداد کل مشاهدات است."
+        },
+        {
+          "title": "F-Test -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/F-Test.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "آمارهٔ `F` نسبت میانگین مربعات تیمار به میانگین مربعات خطا و دارای دو درجهٔ آزادی متناظر است."
+        }
+      ],
+      "rationale_fa": "سه تیمار با چهار مشاهده در هر تیمار داریم، پس `k=3` و `N=12`. درجات آزادی صورت `k−1=2` و مخرج `N−k=12−3=9` می‌شود؛ یعنی `(2, 9)`. در گزینه‌ها عدد ۹ دیده نمی‌شود (گزینه‌ها ۱۰ و ۲، ۱۲ و ۲، ۲ و ۱۵، ۲ و ۱۲ هستند) و گزینهٔ ۱ با `(2, 10)` یا `(10, 2)` نزدیک‌ترین است اما مقدار درست نیست؛ پاسخ نامزد نیز پشتیبانی نمی‌شود و سؤال نیاز به بازبینی دارد.",
+      "computation": "k=3, N=12 => df=(k-1, N-k)=(2,9); options 10-2, 12-2, 2-15, 2-12 none contain 9; candidate 1 unsupported",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.15",
+      "candidate_option_1based": 1,
+      "derived_option_1based": 1,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Covariance - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Covariance",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "کوواریانس دو متغیر از رابطهٔ `Cov(X,Y)=r σ_X σ_Y` با ضریب همبستگی پیرسون به‌دست می‌آید."
+        },
+        {
+          "title": "Covariance -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Covariance.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "کوواریانس با ضریب همبستگی و انحراف معیارهای دو متغیر در رابطه است و جهت هم‌تغییری را نشان می‌دهد."
+        }
+      ],
+      "rationale_fa": "با ضریب همبستگی `r=0.40` و انحراف معیارهای `σ_x=2` و `σ_y=4` داریم `Cov(X,Y)=r σ_x σ_y=0.4×2×4=3.2`. این مقدار گزینهٔ ۱ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "Cov=r*sx*sy=0.4*2*4=3.2 -> option 1",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1401.125D.16",
+      "candidate_option_1based": 4,
+      "derived_option_1based": 4,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Simple linear regression - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Simple_linear_regression",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "در جدول تحلیل واریانس رگرسیون، درجهٔ آزادی رگرسیون برابر تعداد متغیرهای مستقل و درجهٔ آزادی کل برابر `n−1` است."
+        },
+        {
+          "title": "Least Squares Fitting -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "برازش رگرسیون خطی مجموع مربعات را به بخش‌های رگرسیون و خطا تجزیه می‌کند و درجات آزادی متناظر با تعداد پارامترها و حجم نمونه‌اند."
+        }
+      ],
+      "rationale_fa": "درجهٔ آزادی رگرسیون برابر ۴ است که همان تعداد متغیرهای مستقل است. درجهٔ آزادی خطا ۱۶ است، پس درجهٔ آزادی کل `4+16=20` می‌شود و تعداد نمونه `n=20+1=21` است. بنابراین تعداد نمونه ۲۱ و تعداد متغیرهای مستقل ۴ است؛ با خواندن از راست به چپ گزینهٔ «۴ - ۲۱» یعنی گزینهٔ ۴ درست است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "df_total=4+16=20 => n=21; predictors=df_reg=4 => (4,21) -> option 4",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.1",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Skewness - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Skewness",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "چولگی پیرسون بر پایهٔ فاصلهٔ میانگین از مد `(mean−mode)/sd` است و مقدار مثبت به دنبالهٔ راست اشاره دارد."
+        },
+        {
+          "title": "Mode -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Mode.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "مد مقداری است که بیشترین فراوانی را دارد و همراه میانگین و انحراف معیار در سنجش چولگی به‌کار می‌رود."
+        },
+        {
+          "title": "Coefficient of variation - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "ضریب تغییرات نسبت انحراف معیار به میانگین است، یعنی `CV=sd/mean`."
+        }
+      ],
+      "rationale_fa": "از `CV=sd/mean=0.2` داریم `sd=0.2×mean`. از رابطهٔ چولگی `(mean−mode)/sd=2` و `mode=6` نتیجه می‌شود `mean−6=2sd`. با جایگذاری `sd=0.2 mean` داریم `mean−6=0.4 mean`، پس `0.6 mean=6` و `mean=10`. آن‌گاه `sd=2` و واریانس `sd²=4` می‌شود؛ یعنی گزینهٔ ۲ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "skew=(mean-mode)/sd=2, CV=sd/mean=0.2 => mean=10, sd=2, var=4 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.2",
+      "candidate_option_1based": 2,
+      "derived_option_1based": 2,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Law of total probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Law_of_total_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "قانون احتمال کل برای پیشامدهای افرازکننده `P(R)=Σ P(R|B_i)P(B_i)` است."
+        },
+        {
+          "title": "Total Probability Theorem -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/TotalProbabilityTheorem.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "احتمال یک پیشامد از مجموع احتمال‌های شرطی وزن‌دار با احتمال هر بخش به‌دست می‌آید."
+        }
+      ],
+      "rationale_fa": "اگر توپ انتقالی قرمز باشد (احتمال `3/8`) کیسهٔ دوم ۵ قرمز از ۱۰ توپ دارد و اگر غیرقرمز باشد (احتمال `5/8`) کیسهٔ دوم ۴ قرمز از ۱۰ توپ دارد. طبق قانون احتمال کل `P(قرمز)=(3/8)(5/10)+(5/8)(4/10)=15/80+20/80=35/80=7/16` می‌شود که گزینهٔ ۲ است و با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "P(red)=(3/8)*(5/10)+(5/8)*(4/10)=7/16 -> option 2",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.3",
+      "candidate_option_1based": 3,
+      "derived_option_1based": null,
+      "adjudication_status": "derived_needs_review",
+      "matches_candidate": null,
+      "sources": [
+        {
+          "title": "Conditional probability - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Conditional_probability",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "احتمال وقوع اجتماع دو پیشامد از `P(A∩B)=P(A|B)P(B)=P(B|A)P(A)` و اجتماع آن‌ها از `P(A∪B)=P(A)+P(B)−P(A∩B)` به‌دست می‌آید."
+        },
+        {
+          "title": "Conditional Probability -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/ConditionalProbability.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "احتمال شرطی و اجتماع دو پیشامد را می‌توان با استفاده از احتمال توأم و احتمال حاشیه‌ای محاسبه کرد."
+        }
+      ],
+      "rationale_fa": "در خوانش ظاهری صورت سؤال، `P(ناراضی)=0.25`، `P(ناراضی | ساعت ۷-۱۰)=0.30` و `P(ساعت ۷-۱۰ | ناراضی)=0.60` است. آن‌گاه `P(ناراضی ∩ ساعت)=0.30×0.25=0.075` و `P(ساعت)=0.075/0.60=0.125` می‌شود، پس اجتماع برابر `0.25+0.125−0.075=0.30` یعنی ۳۰ درصد است که در گزینه‌ها نیست. اگر دو احتمال شرطی جابه‌جا خوانده شوند، `P(ناراضی ∩ ساعت)=0.60×0.25=0.15`، `P(ساعت)=0.15/0.30=0.5` و اجتماع `0.25+0.5−0.15=0.60` یعنی ۶۰ درصد (گزینهٔ ۳) می‌شود. جمله‌بندی شرط‌ها مبهم است و سؤال نیاز به بازبینی دارد.",
+      "computation": "literal P(H|D)=0.3,P(D|H)=0.6 => union=0.30 (not in options); swapped => union=0.60 (option 3); ambiguous wording",
+      "expertReviewed": false
+    },
+    {
+      "question_id": "q.phd2162.1402.325A.4",
+      "candidate_option_1based": 3,
+      "derived_option_1based": 3,
+      "adjudication_status": "derived_verified",
+      "matches_candidate": true,
+      "sources": [
+        {
+          "title": "Efficiency (statistics) - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Efficiency_(statistics)",
+          "domain": "en.wikipedia.org",
+          "conclusion_fa": "خطای میانگین مربعات `MSE=Var(θ̂)+Bias(θ̂)²` و کارایی نسبی دو برآوردگر از نسبت خدشه‌های مربعی آن‌ها محاسبه می‌شود."
+        },
+        {
+          "title": "Estimator -- Wolfram MathWorld",
+          "url": "https://mathworld.wolfram.com/Estimator.html",
+          "domain": "mathworld.wolfram.com",
+          "conclusion_fa": "برای مقایسهٔ برآوردگرها واریانس و اریبی هر دو در خطای میانگین مربعات وارد می‌شوند."
+        }
+      ],
+      "rationale_fa": "برآوردگر `θ̂_1` نااریب با واریانس ۱۶ است، پس `MSE_1=0²+16=16`. برآوردگر `θ̂_2` اریبی ۳ و واریانس ۹ دارد، پس `MSE_2=3²+9=18`. کارایی نسبی `θ̂_1` نسبت به `θ̂_2` برابر `MSE_2/MSE_1=18/16=9/8` است؛ یعنی گزینهٔ ۳ که با پاسخ نامزد هم‌خوانی دارد.",
+      "computation": "MSE1=0+16=16; MSE2=3^2+9=18; RE=MSE2/MSE1=18/16=9/8 -> option 3",
+      "expertReviewed": false
+    }
+  ]
+}

@@ -1,7 +1,9 @@
 # راهنمای جامع عملیاتی ایجنت‌ها (Agent Operations & Deployment Handbook)
 ## سامانه یادگیری تطبیقی کنکور دکتری مدیریت + مینی‌اپ و ربات تلگرام
 
-این راهنما برای هدایت هر ایجنت هوش مصنوعی (AI Coding Assistant) یا کارشناس فنی تدوین شده است تا بتواند چرخهٔ کامل توسعه، اعتبارسنجی با تست‌ها، همگام‌سازی با گیت‌هاب و استقرار زنده روی کلودفلر را بدون نقص انجام دهد.
+این راهنما برای هدایت هر ایجنت هوش مصنوعی (AI Coding Assistant) یا کارشناس فنی تدوین شده است تا بتواند چرخهٔ کامل توسعه، اعتبارسنجی با تست‌ها، همگام‌سازی با گیت‌هاب و استقرار زنده روی `Altare` (و در صورت نیاز مسیر قدیمی کلودفلر) را بدون نقص انجام دهد.
+
+> **مسیر زنده (۲۰۲۶-۱۲-۲۹):** استقرار زنده روی `backend/` با `Rust/Axum` و `PostgreSQL 17` در `Altare` است و مرجع آن [راهنمای استقرار Altare](../deployment/altare-deployment.md) است. بخش‌های `Cloudflare Workers` و `wrangler` در این سند مسیر قدیمی `apps/worker/` را توضیح می‌دهند و مبنای استقرار زنده نیستند.
 
 ---
 
@@ -13,8 +15,9 @@
   * `packages/contracts`: تعاریف مشترک TypeScript، اینترفیس‌ها، تایپ‌های `TrackId` (شامل `industrial`) و مدل‌های داده.
   * `packages/learning-engine`: موتور ریاضی یادگیری تطبیقی بر پایه الگوریتم FSRS، شوک هم‌خانواده (Sibling Shock) و موج چندلایه‌ای.
   * `packages/utils`: توابع محاسباتی اولویت‌بندی، اضطرار و ارزش آزمون.
-  * `apps/worker`: بک‌اند سرورلس مبتنی بر Hono برای اجرا در Cloudflare Workers (`apps/worker/src/index.ts`).
-  * `apps/miniapp`: فرانت‌اند سبک و بومی تلگرام مینی‌اپ بدون وابستگی سنگین (`index.html`, `app.js`, `styles.css`).
+  * `backend/`: بک‌اند زندهٔ `Rust/Axum` روی `PostgreSQL 17` در `Altare` با میزبانی `apps/miniapp/`.
+  * `apps/worker`: بک‌اند سرورلس مبتنی بر Hono برای اجرا در Cloudflare Workers (`apps/worker/src/index.ts`)؛ مسیر قدیمی و غیرزنده.
+  * پوشهٔ `apps/miniapp`: خروجی بیلد مینی‌اپ (`index.html` و `assets/`) که بک‌اند زندهٔ `Rust` سرو می‌کند؛ منبع آن `src/` است.
   * `content/`: بانک دانش سرفصل‌های دکتری، مهارت‌های خرد (`skills.json`) و نمونه سؤالات آزمون.
 
 ---
@@ -52,12 +55,13 @@ git push origin main
 
 پیش از هر دیپلوی، **تمام ۶۵ تست سیستم باید با موفقیت ۱۰۰٪ پاس شوند**.
 
-### گام ۱: کامپایل پکیج‌های وابسته
+### گام ۱: کامپایل پکیج‌های وابسته (برای مسیر قدیمی Worker)
 ```bash
 npm run --prefix packages/contracts build
 npm run --prefix packages/learning-engine build
 npm run --prefix apps/worker build
 ```
+برای بک‌اند زنده، تست‌های `Rust` را با `cargo test --manifest-path backend/Cargo.toml` اجرا کنید.
 
 ### گام ۲: اجرای تست‌ها
 ```bash
@@ -72,9 +76,9 @@ npm test
 
 ---
 
-## ۴. استقرار زنده در کلودفلر ورکرز (Cloudflare Workers Deployment)
+## ۴. استقرار در کلودفلر ورکرز (Cloudflare Workers Deployment — مسیر قدیمی)
 
-کل سیستم (شامل API بک‌اند و دارایی‌های استاتیک مینی‌اپ) به صورت سرورلس روی Cloudflare Workers مستقر است و بدون نیاز به روشن بودن لپ‌تاپ یا سرور محلی، به صورت **۲۴/۷ و رایگان** فعال است.
+این بخش فقط مسیر قدیمی `apps/worker/` را توضیح می‌دهد. برای استقرار زنده به [راهنمای استقرار Altare](../deployment/altare-deployment.md) مراجعه کنید. در مسیر قدیمی، API و دارایی‌های استاتیک مینی‌اپ به صورت سرورلس روی Cloudflare Workers مستقر بودند.
 
 ### اطلاعات حساب مستقر:
 * **حساب کلودفلر:** `rrasi9999@atomicmail.io`
@@ -94,9 +98,9 @@ npx wrangler deploy --cwd apps/worker
 
 ---
 
-## ۵. تنظیم و تأیید وبهوک ربات تلگرام (Telegram Webhook)
+## ۵. تنظیم و تأیید وبهوک ربات تلگرام (Telegram Webhook — مسیر قدیمی)
 
-وبهوک ربات تلگرام (`@AmozeshKonkoorbot`) باید به مسیر ورکر کلودفلر متصل باشد:
+در مسیر قدیمی، وبهوک ربات تلگرام (`@AmozeshKonkoorbot`) به مسیر ورکر کلودفلر متصل می‌شد. مسیر زندهٔ وبهوک در بک‌اند `Rust` با `POST /api/telegram/webhook` است و نشانی آن از [راهنمای استقرار Altare](../deployment/altare-deployment.md) می‌آید.
 
 * **آدرس وبهوک:**
   `https://adaptive-exam-worker.ael-worker.workers.dev/api/telegram/webhook`
@@ -115,9 +119,9 @@ curl "https://api.telegram.org/bot<TELEGRAM_BOT_TOKEN>/getWebhookInfo"
 
 ---
 
-## ۶. اسکریپت ممیزی خودکار کارکرد زنده (Live Smoke Test)
+## ۶. اسکریپت ممیزی خودکار کارکرد زنده (Live Smoke Test — مسیر قدیمی)
 
-پس از هر دیپلوی، ایجنت می‌تواند این اسکریپت کوتاه Node.js را برای اطمینان از سلامت کامل ۵ بخش اصلی اجرا کند:
+این اسکریپت فقط مسیر قدیمی ورکر کلودفلر را بررسی می‌کند. برای مسیر زنده، سلامت سرویس `Rust` را از `GET /health` و `GET /ready` در نشانی `Altare` بسنجید. اسکریپت مسیر قدیمی:
 
 ```javascript
 // تست سریع سلامت و ممیزی اندپوینت‌های زنده

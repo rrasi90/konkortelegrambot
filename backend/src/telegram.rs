@@ -1,19 +1,15 @@
 use axum::{
+    Json,
     extract::State,
     http::{HeaderMap, StatusCode},
-    Json,
 };
 use serde::Deserialize;
-use serde_json::{json, Value};
+use serde_json::{Value, json};
 use std::sync::Arc;
 use std::time::Duration;
 use tokio::time::Instant;
 
-use crate::{
-    auth::constant_time_eq_str,
-    common::AppError,
-    AppState,
-};
+use crate::{AppState, auth::constant_time_eq_str, common::AppError};
 
 const DEFAULT_WELCOME: &str = "به ربات آموزش کنکور مدیریت خوش آمدید. برای شروع مطالعه، تست‌زنی و مرور فلش‌کارت‌ها دکمهٔ زیر را بزنید.";
 const REMINDER_TEXT: &str = "⏰ یادآور روزانه\n\nبرای اینکه مرور امروز از یادت نرود، از داخل مینی‌اپ وارد تنظیمات شو، ساعت مطالعه روزانه را انتخاب کن و یک زمان ثابت برای یادآور بگذار. یک زمان ثابت مثل ۲۱:۰۰ عادت‌سازی را ساده‌تر می‌کند.";
@@ -39,15 +35,11 @@ fn fa_digits(value: i64) -> String {
         .collect()
 }
 
-fn is_admin_sender(
-    state: &AppState,
-    sender_id: Option<i64>,
-    username: Option<&str>,
-) -> bool {
-    if let Some(id) = sender_id {
-        if state.config.admin_telegram_ids.contains(&id) {
-            return true;
-        }
+fn is_admin_sender(state: &AppState, sender_id: Option<i64>, username: Option<&str>) -> bool {
+    if let Some(id) = sender_id
+        && state.config.admin_telegram_ids.contains(&id)
+    {
+        return true;
     }
     if let Some(name) = username {
         let normalized = name.trim().trim_start_matches('@').to_lowercase();
@@ -302,7 +294,10 @@ async fn answer_callback_query(
     token: &str,
     callback_id: &str,
 ) {
-    let endpoint = format!("{}/bot{token}/answerCallbackQuery", api_base.trim_end_matches('/'));
+    let endpoint = format!(
+        "{}/bot{token}/answerCallbackQuery",
+        api_base.trim_end_matches('/')
+    );
     let result = http
         .post(&endpoint)
         .json(&json!({ "callback_query_id": callback_id }))
@@ -318,13 +313,12 @@ async fn answer_callback_query(
 }
 
 async fn load_welcome_message(state: &AppState) -> String {
-    let value: Option<Value> = sqlx::query_scalar(
-        "SELECT value FROM app_settings WHERE key = 'welcome_message'",
-    )
-    .fetch_optional(&state.pool)
-    .await
-    .ok()
-    .flatten();
+    let value: Option<Value> =
+        sqlx::query_scalar("SELECT value FROM app_settings WHERE key = 'welcome_message'")
+            .fetch_optional(&state.pool)
+            .await
+            .ok()
+            .flatten();
     value
         .and_then(|v| serde_json::from_value::<String>(v).ok())
         .map(|s| s.trim().to_string())
@@ -378,7 +372,10 @@ pub async fn handle_webhook(
     .rows_affected();
 
     if inserted == 0 {
-        return Ok((StatusCode::OK, Json(json!({ "ok": true, "duplicate": true }))));
+        return Ok((
+            StatusCode::OK,
+            Json(json!({ "ok": true, "duplicate": true })),
+        ));
     }
 
     // Inline keyboard buttons (callback_query) never include `message` at the
@@ -399,7 +396,10 @@ pub async fn handle_webhook(
             .bind(update.update_id)
             .bind(callback.message.as_ref().map(|m| m.chat.id))
             .bind(kind)
-            .bind(format!("callback:{}", callback.data.clone().unwrap_or_default()))
+            .bind(format!(
+                "callback:{}",
+                callback.data.clone().unwrap_or_default()
+            ))
             .bind(&update.raw)
             .execute(&state.pool)
             .await
@@ -408,42 +408,42 @@ pub async fn handle_webhook(
             }
         }
 
-        if callback.data.as_deref() == Some("reminder_info") {
-            if let Some(chat_id) = callback.message.as_ref().map(|m| m.chat.id) {
-                let state_bg = state.clone();
-                let callback_id = callback.id.clone();
-                tokio::spawn(async move {
-                    let Some(token) = state_bg.config.telegram_bot_token.clone() else {
-                        return;
-                    };
-                    answer_callback_query(
-                        &state_bg.http,
-                        &state_bg.config.telegram_api_base,
-                        &token,
-                        &callback_id,
-                    )
-                    .await;
-                    let reply_markup = state_bg.config.public_base_url.clone().map(|url| {
-                        json!({
-                            "inline_keyboard": [[{
-                                "text": "باز کردن تنظیمات",
-                                "web_app": { "url": url }
-                            }]]
-                        })
-                    });
-                    if state_bg
-                        .telegram
-                        .send_message(&token, chat_id, REMINDER_TEXT, reply_markup)
-                        .await
-                        .is_err()
-                    {
-                        tracing::warn!(
-                            error_type = "telegram_reminder_reply_failed",
-                            "failed to send reminder reply"
-                        );
-                    }
+        if callback.data.as_deref() == Some("reminder_info")
+            && let Some(chat_id) = callback.message.as_ref().map(|m| m.chat.id)
+        {
+            let state_bg = state.clone();
+            let callback_id = callback.id.clone();
+            tokio::spawn(async move {
+                let Some(token) = state_bg.config.telegram_bot_token.clone() else {
+                    return;
+                };
+                answer_callback_query(
+                    &state_bg.http,
+                    &state_bg.config.telegram_api_base,
+                    &token,
+                    &callback_id,
+                )
+                .await;
+                let reply_markup = state_bg.config.public_base_url.clone().map(|url| {
+                    json!({
+                        "inline_keyboard": [[{
+                            "text": "باز کردن تنظیمات",
+                            "web_app": { "url": url }
+                        }]]
+                    })
                 });
-            }
+                if state_bg
+                    .telegram
+                    .send_message(&token, chat_id, REMINDER_TEXT, reply_markup)
+                    .await
+                    .is_err()
+                {
+                    tracing::warn!(
+                        error_type = "telegram_reminder_reply_failed",
+                        "failed to send reminder reply"
+                    );
+                }
+            });
         }
         return Ok((StatusCode::OK, Json(json!({ "ok": true }))));
     }
@@ -464,11 +464,7 @@ pub async fn handle_webhook(
             )
             .trim()
             .to_string();
-            if full.is_empty() {
-                None
-            } else {
-                Some(full)
-            }
+            if full.is_empty() { None } else { Some(full) }
         });
 
         // Archive every inbound message so the operator can read it in the admin panel.
@@ -504,8 +500,7 @@ pub async fn handle_webhook(
             || normalized_text.starts_with("/admin ")
             || normalized_text.starts_with("/admin@");
         if !edit && is_admin_command {
-            let sender_is_admin =
-                is_admin_sender(&state, sender_id, sender_username.as_deref());
+            let sender_is_admin = is_admin_sender(&state, sender_id, sender_username.as_deref());
             let chat_id = msg.chat.id;
             let state_bg = state.clone();
             tokio::spawn(async move {
@@ -553,11 +548,7 @@ pub async fn handle_webhook(
             });
             return Ok((StatusCode::OK, Json(json!({ "ok": true }))));
         }
-        if !edit
-            && (text.starts_with("/start")
-                || text.starts_with("/help")
-                || is_reminder)
-        {
+        if !edit && (text.starts_with("/start") || text.starts_with("/help") || is_reminder) {
             let chat_id = msg.chat.id;
             let state_bg = state.clone();
 
@@ -586,7 +577,10 @@ pub async fn handle_webhook(
                     .await
                     .is_err()
                 {
-                    tracing::warn!(error_type = "telegram_start_reply_failed", "failed to send bot reply");
+                    tracing::warn!(
+                        error_type = "telegram_start_reply_failed",
+                        "failed to send bot reply"
+                    );
                 }
             });
         }
@@ -598,10 +592,10 @@ pub async fn handle_webhook(
 #[cfg(test)]
 mod tests {
     use super::*;
+    use axum::Router;
     use axum::extract::State as AxumState;
     use axum::http::StatusCode as AxumStatus;
     use axum::response::IntoResponse;
-    use axum::Router;
     use std::collections::VecDeque;
     use std::sync::Mutex;
 
@@ -622,10 +616,7 @@ mod tests {
             .push((std::time::Instant::now(), body));
         let next = mock.responses.lock().unwrap().pop_front();
         match next {
-            Some((code, body)) => (
-                AxumStatus::from_u16(code).unwrap(),
-                Json(body),
-            ),
+            Some((code, body)) => (AxumStatus::from_u16(code).unwrap(), Json(body)),
             None if mock.default_ok => (
                 AxumStatus::OK,
                 Json(json!({ "ok": true, "result": { "message_id": 100 } })),

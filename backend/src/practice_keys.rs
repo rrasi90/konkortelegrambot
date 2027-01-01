@@ -1,4 +1,4 @@
-use std::{collections::HashMap, fs, path::Path};
+use std::{collections::HashMap, fs, ops::Range, path::Path};
 
 /// One answer key entry from the server-only client bank registry
 /// (`apps/worker/src/data/client-bank-keys.server.ts`).
@@ -10,30 +10,77 @@ pub struct ClientBankKey {
     pub trap_note: String,
 }
 
-pub type ClientKeyMap = HashMap<String, ClientBankKey>;
+/// Compact view of the 12 MB answer-key registry.
+///
+/// Instead of parsing every line into four owned `String`s at boot (which
+/// roughly doubles resident memory on the 256 MB Altare instance), the raw
+/// file text is kept once and only a tiny `id -> byte range` index is built.
+/// A lookup parses just the one line it needs and drops it afterwards.
+pub struct ClientKeyStore {
+    raw: String,
+    offsets: HashMap<String, Range<usize>>,
+}
+
+impl ClientKeyStore {
+    fn empty() -> Self {
+        Self {
+            raw: String::new(),
+            offsets: HashMap::new(),
+        }
+    }
+
+    fn from_text(text: String) -> Self {
+        let mut offsets = HashMap::new();
+        let mut line_start = 0usize;
+        for line in text.split_inclusive('\n') {
+            let trimmed = line.trim();
+            if let Some(id) = parse_id_from_line(trimmed) {
+                let leading = line.len() - line.trim_start().len();
+                let start = line_start + leading;
+                let end = start + trimmed.len();
+                offsets.insert(id, start..end);
+            }
+            line_start += line.len();
+        }
+        Self { raw: text, offsets }
+    }
+
+    /// Parses the registry line for `question_id` on demand.
+    pub fn get(&self, question_id: &str) -> Option<ClientBankKey> {
+        let range = self.offsets.get(question_id)?;
+        let line = self.raw.get(range.clone())?;
+        parse_key_line(line).map(|(_, key)| key)
+    }
+
+    pub fn len(&self) -> usize {
+        self.offsets.len()
+    }
+
+    #[allow(dead_code)]
+    pub fn is_empty(&self) -> bool {
+        self.offsets.is_empty()
+    }
+}
 
 /// Loads the server-only client bank answer registry (concept checks, authored
 /// chapter questions and the school's question bank) at startup.
-/// The file is tiny to parse (one object per line) and never shipped to clients.
-pub fn load_client_bank_keys(root: &Path) -> ClientKeyMap {
+/// Only the id index is built eagerly; full entries are parsed on lookup.
+pub fn load_client_bank_keys(root: &Path) -> ClientKeyStore {
     let path = root.join("apps/worker/src/data/client-bank-keys.server.ts");
     let Ok(text) = fs::read_to_string(&path) else {
         tracing::warn!(path = %path.display(), "client bank key registry not found");
-        return HashMap::new();
+        return ClientKeyStore::empty();
     };
 
-    let mut map = HashMap::new();
-    for line in text.lines() {
-        let trimmed = line.trim();
-        if !trimmed.starts_with("{ id:") {
-            continue;
-        }
-        if let Some((id, key)) = parse_key_line(trimmed) {
-            map.insert(id, key);
-        }
-    }
-    tracing::info!(keys = map.len(), "loaded client bank answer keys");
-    map
+    let store = ClientKeyStore::from_text(text);
+    tracing::info!(keys = store.len(), "loaded client bank answer keys");
+    store
+}
+
+fn parse_id_from_line(line: &str) -> Option<String> {
+    let rest = line.strip_prefix("{ id: ")?;
+    let (id, _) = take_quoted(rest)?;
+    Some(id)
 }
 
 fn parse_key_line(line: &str) -> Option<(String, ClientBankKey)> {
@@ -109,6 +156,20 @@ mod tests {
         assert!(key.explanation.contains('\n'));
         assert!(key.explanation.contains("\"ب\""));
         assert_eq!(key.trap_note, "دام");
+    }
+
+    #[test]
+    fn store_indexes_lines_and_parses_on_lookup() {
+        let line = r#"{ id: "q.test.2", bank: "examArchiveDerived", correctOption: 1, explanation: "one", trapNote: "two" },"#;
+        let text = format!("// header\n{line}\n// footer\n");
+        let store = ClientKeyStore::from_text(text);
+        assert_eq!(store.len(), 1);
+        let key = store.get("q.test.2").expect("indexed key");
+        assert_eq!(key.bank, "examArchiveDerived");
+        assert_eq!(key.correct_option, 1);
+        assert_eq!(key.explanation, "one");
+        assert_eq!(key.trap_note, "two");
+        assert!(store.get("q.missing").is_none());
     }
 
     #[test]
