@@ -69,6 +69,8 @@ interface ProgressScreenProps {
   onNavigateTab: (tab: 'study' | 'map' | 'lessons' | 'exams' | 'notebook' | 'patches' | 'subject_hub') => void;
   onSelectSubject: (subjectId: KonkorCourseSectionId) => void;
   onResetToZeroState: () => void;
+  /** جای کارت لیگ مطالعه؛ از App تزریق می‌شود. */
+  leagueSlot?: React.ReactNode;
 }
 
 function getDaysUntil(iso: string | null): number | null {
@@ -108,6 +110,7 @@ export const ProgressScreen: React.FC<ProgressScreenProps> = ({
   onStartPracticeNode,
   onNavigateTab,
   onSelectSubject,
+  leagueSlot,
 }) => {
   const [subTab, setSubTab] = useState<ProgressSubTab>('summary');
 
@@ -192,6 +195,7 @@ export const ProgressScreen: React.FC<ProgressScreenProps> = ({
 
       {subTab === 'summary' && (
         <div className="space-y-5">
+          {leagueSlot}
           {/* کارت اصلی آمادگی با فرمول شیشهٔ مایع ۲۰۲۶ */}
           <section className="glass p-5 sm:p-6">
             <div className="flex flex-wrap items-center justify-between gap-5">
