@@ -1,5 +1,7 @@
 # ADAPTIVE_PLANNER
 
+> **Status note (2026-12-29):** this document describes the adaptive planner and references the legacy `apps/worker/` implementation. The current live deployment is the `backend/` `Rust/Axum` service on `Altare` `PostgreSQL 17`; see [Altare deployment](../deployment/altare-deployment.md).
+
 ## Overview
 Engine that generates personalized daily study plans based on exam structure, user knowledge state, and cognitive science principles.
 

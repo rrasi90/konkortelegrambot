@@ -9,6 +9,7 @@ pub struct FsrsCardState {
     pub difficulty: f64,
     pub reps: i32,
     pub lapses: i32,
+    #[allow(dead_code)]
     pub state: String,
     pub correct_count: i32,
     pub wrong_count: i32,
@@ -32,7 +33,11 @@ pub struct FsrsScheduleResult {
 
 /// Deterministic FSRS-5-lite scheduler:
 /// rating: 1 = Again, 2 = Hard, 3 = Good, 4 = Easy
-pub fn schedule_next(current: &FsrsCardState, rating: i32, now: DateTime<Utc>) -> FsrsScheduleResult {
+pub fn schedule_next(
+    current: &FsrsCardState,
+    rating: i32,
+    now: DateTime<Utc>,
+) -> FsrsScheduleResult {
     let rating = rating.clamp(1, 4);
     let elapsed_days = current
         .last_review_at
