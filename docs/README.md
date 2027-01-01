@@ -24,6 +24,7 @@
 | `docs/ael-next/` | راهنماهای اجرایی مسیر یادگیری، منابع و پذیرش | [00_START_HERE_FA.md](ael-next/00_START_HERE_FA.md) |
 | `docs/content-coverage/` | پوشش کتاب‌ها، فصل‌ها و ثبت کدهای آزمون | [BOOKS-COVERAGE.md](content-coverage/BOOKS-COVERAGE.md) |
 | `docs/exam-ocr/` | خروجی OCR دفترچه‌ها برای خط استیجینگ آزمون | — |
+| `docs/exam-data/` | ممیزی بسته‌های استیجینگ محتوای آزمون پیش از هر ارتقا | [ALL_COURSES_STAGING_AUDIT_FA.md](exam-data/ALL_COURSES_STAGING_AUDIT_FA.md) |
 
 ## تجربه و طراحی یادگیری
 
